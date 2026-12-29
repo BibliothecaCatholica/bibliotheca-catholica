@@ -1,0 +1,1475 @@
+{
+  "id": "ia-brieftextbookofl00copprich",
+  "kind": "ocr-transcription",
+  "title": "A Brief Text-Book of Logic and Mental Philosophy",
+  "author": "Charles, S.J. Coppens",
+  "rights": "Public domain in the USA. First published 1891; the scanned printing is of 1891.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "brieftextbookofl00copprich",
+      "url": "https://archive.org/details/brieftextbookofl00copprich",
+      "year": 1891,
+      "publisher": "New York : Schwartz, Kirwin & Fauss",
+      "ocr": "brieftextbookofl00copprich_djvu.xml",
+      "ocrSha256": "626af11740f666415b6bfbdbc2813828fe118a77a43bc7518daef136570a5d45",
+      "leaves": [
+        0,
+        299
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8928,
+          "tesseract": 246
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (246 of 9174 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 77954,
+  "unknownWords": 219,
+  "readRate": 0.9972,
+  "flaggedBlocks": 161,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Iflln"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Monterey"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "mmn"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "\"Inscru-tabili\"",
+        "exhaustless"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Cognoscive"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "{abstraho,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Porphyrian"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "ebriety"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "conjunctive,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "B=C,.*."
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "A=B,",
+        "B=C;",
+        "A=C",
+        "A=B;"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "A=B,B=C,.'.A=C,",
+        "A=C"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Illinois;"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Illinois."
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "conjunctive."
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "copulatively:"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "conjunctive",
+        "conjunctive"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "{doopo^,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "(8:s-A7uya,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "epichirema",
+        "χεῖρ"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "{pla\\Eyo^lal,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "{avaXoyo<>,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "well-estab-",
+        "Hshed"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "asseritur",
+        "negatur^^"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "ignorantiam"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "invidiam"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "elenchi^"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Arbues"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "{6vvHE6L<i,"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "cognoscible,",
+        "cognoscible"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "cognoscible"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Balmes's"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "self-contradict-ory."
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Cartesius,"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "cognoscive",
+        "cognoscive"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "sensory;"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "exteriority,",
+        "McCosh]"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Beitrage",
+        "Theorie",
+        "Sinneswahrneh-mung:"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "sense-percep-tions"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "legit,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "cognoscible"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "{ab-straho),"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "natiu-al"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "phan-tasms—e."
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Iftheconclusion"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Hecker"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "posits"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "apotu"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "(sensibile"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "figm-e"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "{upivooy"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "AygozAeti-cally"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Lamennais,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "cognoscible"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "ovra,",
+        "Hodjuoi,",
+        "‘Organology,’"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "synonyme"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "synonyme"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "propor-"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "focussing"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Ontologists,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "ex-sisteniia,"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "individualizes"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "norma,"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "placenta"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "[Karrjyope'iv,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "sub-stantiality"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "habiliment."
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "sub-stans,"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "pow-er.",
+        "McCosh,",
+        "Hcism"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "snpposit;",
+        "supposit"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "supposit;",
+        "supposit",
+        "suppositorum;",
+        "supposit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "supposit,",
+        "Underst,"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "in-hesion",
+        "inhesion"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "\\dis-cretus,",
+        "[continere,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "habiliment."
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "imponderable"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "aevum"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "Habiliment"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "principiant"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "prin-cipiant.",
+        "prin-cipiant"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "prin-cipiant"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "principiant"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "principiant",
+        "principiant"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "principiants"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "real-ity—i."
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "oxidized.",
+        "Supematu-rally,"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "outputting"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "J'go^",
+        "vagary"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "hydrogen,"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "Molloy",
+        "Creante"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "hydrogen.",
+        "hydrogen,",
+        "molecules"
+      ]
+    },
+    {
+      "block": 894,
+      "words": [
+        "molecules"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "hydrogen",
+        "molecule"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "hydrogen"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Boscowich,",
+        "(uovds,"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "molecule",
+        "hydrogen",
+        "spectra",
+        "ish",
+        "spectra",
+        "Pesch,",
+        "Itistitutiones",
+        "Naitf"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "atomic"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "hydrogen"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "atomic",
+        "atomic"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "atomic"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "impenetrability,"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "Impenetrability"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "intussusception"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "carbonic"
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "mimosa,\""
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Tilmann",
+        "Pesch,",
+        "annulated"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "sense-percep-tions,"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "mum-mified"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "Paleontology"
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "(Pesch,"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "self-con-tradictory."
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "sense-cogni-tion,"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "sense-percep-tion"
+      ]
+    },
+    {
+      "block": 1012,
+      "words": [
+        "cestimativa^"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "Somnambulism"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "somnambulism",
+        "magnetizer"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "Jouin's"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "Ontologists,"
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "ustice,"
+      ]
+    },
+    {
+      "block": 1030,
+      "words": [
+        "sense-per-ception.",
+        "fi-om"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Amer."
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "Ontologists",
+        "otologists"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "Ontologism"
+      ]
+    },
+    {
+      "block": 1042,
+      "words": [
+        "Ontologism."
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "cognoscible",
+        "cognoscible",
+        "fi-om"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "in-telligibihty,",
+        "Ontolo-gism.",
+        "Ontologists",
+        "Gioberti",
+        "creans",
+        "existen-tias;",
+        "Rothenflue",
+        "Ontologism"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "con-tradicHon,"
+      ]
+    },
+    {
+      "block": 1093,
+      "words": [
+        "(Pesch,"
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "Giinther"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "vagary",
+        "best-con-structed"
+      ]
+    },
+    {
+      "block": 1103,
+      "words": [
+        "Creante,"
+      ]
+    },
+    {
+      "block": 1127,
+      "words": [
+        "en-hghtened"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "re-sponsibiUties"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "possessio;"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "compatibly"
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "Aevum,"
+      ]
+    },
+    {
+      "block": 1310,
+      "words": [
+        "Atomic"
+      ]
+    },
+    {
+      "block": 1319,
+      "words": [
+        "Boscowich,"
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "Cognoscive"
+      ]
+    },
+    {
+      "block": 1343,
+      "words": [
+        "Conjunctive,"
+      ]
+    },
+    {
+      "block": 1361,
+      "words": [
+        "syl-gism,"
+      ]
+    },
+    {
+      "block": 1370,
+      "words": [
+        "Epicherema,"
+      ]
+    },
+    {
+      "block": 1406,
+      "words": [
+        "Habiliment,"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "iPo;"
+      ]
+    },
+    {
+      "block": 1425,
+      "words": [
+        "Impenetrability,"
+      ]
+    },
+    {
+      "block": 1432,
+      "words": [
+        "Inhesion,"
+      ]
+    },
+    {
+      "block": 1451,
+      "words": [
+        "McCosh,"
+      ]
+    },
+    {
+      "block": 1470,
+      "words": [
+        "Ontologists,"
+      ]
+    },
+    {
+      "block": 1474,
+      "words": [
+        "Paleontology,"
+      ]
+    },
+    {
+      "block": 1477,
+      "words": [
+        "Porphyrian"
+      ]
+    },
+    {
+      "block": 1497,
+      "words": [
+        "Principiant,"
+      ]
+    },
+    {
+      "block": 1545,
+      "words": [
+        "Somnambulism,"
+      ]
+    },
+    {
+      "block": 1562,
+      "words": [
+        "Supposit,"
+      ]
+    },
+    {
+      "block": 1563,
+      "words": [
+        "affinna>"
+      ]
+    },
+    {
+      "block": 1582,
+      "words": [
+        "Ahterican"
+      ]
+    },
+    {
+      "block": 1597,
+      "words": [
+        "18Nov'57HM"
+      ]
+    }
+  ],
+  "corrections": 79,
+  "correctionList": [
+    {
+      "ocr": "maice",
+      "reading": "mace"
+    },
+    {
+      "ocr": "I^tin",
+      "reading": "Itin"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "eUiptical",
+      "reading": "elliptical"
+    },
+    {
+      "ocr": "inteUigent",
+      "reading": "intelligent"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "inteUigent",
+      "reading": "intelligent"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Simihtude",
+      "reading": "Similitude"
+    },
+    {
+      "ocr": "prov^e",
+      "reading": "prove"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "imphed",
+      "reading": "implied"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "tactual",
+      "reading": "factual"
+    },
+    {
+      "ocr": "StiU",
+      "reading": "Still"
+    },
+    {
+      "ocr": "rehable",
+      "reading": "reliable"
+    },
+    {
+      "ocr": "matenal",
+      "reading": "material"
+    },
+    {
+      "ocr": "fnends",
+      "reading": "friends"
+    },
+    {
+      "ocr": "unwiUing",
+      "reading": "unwilling"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "probabihties",
+      "reading": "probabilities"
+    },
+    {
+      "ocr": "rehable",
+      "reading": "reliable"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "intelligibihty",
+      "reading": "intelligibility"
+    },
+    {
+      "ocr": "possibihty",
+      "reading": "possibility"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "pecuhar",
+      "reading": "peculiar"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "i^d)",
+      "reading": "id)"
+    },
+    {
+      "ocr": "canse",
+      "reading": "cause"
+    },
+    {
+      "ocr": "eftect",
+      "reading": "effect"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "accidentaUy",
+      "reading": "accidentally"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "nnivocal",
+      "reading": "univocal"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "i^A)",
+      "reading": "iA)"
+    },
+    {
+      "ocr": "accomphshing",
+      "reading": "accomplishing"
+    },
+    {
+      "ocr": "imphes",
+      "reading": "implies"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "nutntion",
+      "reading": "nutrition"
+    },
+    {
+      "ocr": "inteUigent",
+      "reading": "intelligent"
+    },
+    {
+      "ocr": "bi^te",
+      "reading": "bite"
+    },
+    {
+      "ocr": "fiill",
+      "reading": "full"
+    },
+    {
+      "ocr": "feehngs",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "bhss",
+      "reading": "bliss"
+    },
+    {
+      "ocr": "inteUigible",
+      "reading": "intelligible"
+    },
+    {
+      "ocr": "intelhgible",
+      "reading": "intelligible"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "underhes",
+      "reading": "underlies"
+    },
+    {
+      "ocr": "(Man^s",
+      "reading": "(Mans"
+    },
+    {
+      "ocr": "inteUigence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "ord^r,",
+      "reading": "ordr,"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "imphes",
+      "reading": "implies"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "potentiahty",
+      "reading": "potentiality"
+    },
+    {
+      "ocr": "potentiahty",
+      "reading": "potentiality"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "creatur^a",
+      "reading": "creatura"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "modems",
+      "reading": "moderns"
+    }
+  ],
+  "text": "data/texts/ia-brieftextbookofl00copprich.txt",
+  "sha256": "8cdb03e721bb286c7931fed81256a551be6fab6de00fa5654785ad4aafebac5b",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 77954,
+    "unknown": 219,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8928,
+      "tesseract": 246
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 63
+      },
+      "completeness": {
+        "ocr2Words": 77787,
+        "shortLeaves": [],
+        "leavesLostText": [
+          3
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 77954,
+        "ratio": 1.0021,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 77945,
+        "unread": 218,
+        "readRate": 0.9972
+      },
+      "grc": {
+        "words": 9,
+        "unread": 1,
+        "unreadForms": {
+          "χεῖρ": 1
+        },
+        "readRate": 0.8889
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 77949,
+        "unread": 218,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      299
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 22,
+    "droppedHeadings": 24,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D517: New York: Schwartz, Kirwin & Fauss, 1891; confirm on the title page"
+}

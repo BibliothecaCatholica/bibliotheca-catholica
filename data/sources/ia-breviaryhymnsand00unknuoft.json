@@ -1,0 +1,412 @@
+{
+  "id": "ia-breviaryhymnsand00unknuoft",
+  "kind": "ocr-transcription",
+  "title": "Breviary hymns and missal sequences",
+  "author": "Edward G., Archbishop Bagshawe",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "breviaryhymnsand00unknuoft",
+      "url": "https://archive.org/details/breviaryhymnsand00unknuoft",
+      "year": 1900,
+      "publisher": "London : Catholic Truth Society",
+      "ocr": "breviaryhymnsand00unknuoft_djvu.xml",
+      "ocrSha256": "f2f6dea73a79c75b0121b539d123a3f9258dbe2def0b54e0935377aede9c44c8",
+      "leaves": [
+        0,
+        235
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6144,
+          "tesseract": 34
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (34 of 6178 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33023,
+  "unknownWords": 49,
+  "readRate": 0.9985,
+  "flaggedBlocks": 46,
+  "flagged": [
+    {
+      "block": 25,
+      "words": [
+        "Victimce",
+        "Paschali"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Hermengild,....."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "J5i",
+        "Nepomucene,...."
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Falconieri,...."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "'tween"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "endue."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "somnolence"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "healthgiving"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "bidst"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "deignedst"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "drivest"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "'Tween"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "deplorest"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "buyest"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "streamst"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "mountedst"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "throwest"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "Conceivedst,"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "gladdest"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "reign'st"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "pointest"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "o'ercomes,"
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "Hermengild,"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "sharest"
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "onflowing"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "triumphest"
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "Slavians,"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "Slavians"
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "Slavians"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "Slavian"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "Monaldus,"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "Bonajuncta"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "Ugucci,",
+        "Sostineus,"
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "Manettus,"
+      ]
+    },
+    {
+      "block": 1253,
+      "words": [
+        "Amideus,"
+      ]
+    },
+    {
+      "block": 1276,
+      "words": [
+        "Cantius'"
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "Greatestand"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "relievest,"
+      ]
+    },
+    {
+      "block": 1312,
+      "words": [
+        "wardest"
+      ]
+    },
+    {
+      "block": 1345,
+      "words": [
+        "heavest"
+      ]
+    },
+    {
+      "block": 1348,
+      "words": [
+        "leav'st"
+      ]
+    },
+    {
+      "block": 1355,
+      "words": [
+        "kindlest"
+      ]
+    },
+    {
+      "block": 1452,
+      "words": [
+        "Bewaiiest"
+      ]
+    },
+    {
+      "block": 1501,
+      "words": [
+        "walk'st"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thec",
+      "reading": "thee"
+    }
+  ],
+  "text": "data/texts/ia-breviaryhymnsand00unknuoft.txt",
+  "sha256": "794fd6408dda68ef9ad7bcb51e84941ce7eaed29af61371f8d657289adcdf620",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33023,
+    "unknown": 49,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6144,
+      "tesseract": 34
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 6
+      },
+      "completeness": {
+        "ocr2Words": 33491,
+        "shortLeaves": [
+          11
+        ],
+        "leavesLostText": [
+          0,
+          2,
+          6,
+          11
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 33023,
+        "ratio": 0.986,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33023,
+        "unread": 49,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33023,
+        "unread": 49,
+        "readByList": 0,
+        "readRate": 0.9985
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      235
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E199: London: Catholic Truth Society, 1900; confirm on the title page"
+}

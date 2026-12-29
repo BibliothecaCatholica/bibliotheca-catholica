@@ -1,0 +1,174 @@
+{
+ "edition": "ia-christiantrumpet00ross",
+ "ia": "christiantrumpet00ross",
+ "readGate": {
+  "gate": 0.995,
+  "words": 81902,
+  "unknown": 81,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9483,
+   "tesseract": 136
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 40
+   },
+   "completeness": {
+    "ocr2Words": 83198,
+    "shortLeaves": [
+     294
+    ],
+    "leavesLostText": [
+     33,
+     169,
+     277,
+     294
+    ],
+    "leavesOutOfOrder": [
+     148
+    ],
+    "outputWords": 81902,
+    "ratio": 0.9844,
+    "leavesMissingRuns": [
+     294
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 81902,
+    "unread": 81,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 81883,
+    "unread": 81,
+    "readByList": 0,
+    "readRate": 0.999
+   },
+   "fr": {
+    "name": "French",
+    "words": 19,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   301
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 276,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 40,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "d'Ars": 4,
+  "Bobola": 3,
+  "Devoile": 2,
+  "Vinfame": 2,
+  "Lazza-retti": 2,
+  "Laz-zaretti": 2,
+  "ojroiigTit": 1,
+  "sj-stematically": 1,
+  "jaculd": 1,
+  "Massimin...59": 1,
+  "Salette...63": 1,
+  "Bliard...76": 1,
+  "Girand....84": 1,
+  "Bibli-oteca": 1,
+  "Malaehy": 1,
+  "Holzhauser....172": 1,
+  "comma-nicate": 1,
+  "Ledi-tius": 1,
+  "Greve": 1,
+  "Tableltes": 1,
+  "soci-ties": 1,
+  "Charn-bord": 1,
+  "date'd": 1,
+  "preva-lebunt": 1,
+  "Massi-min": 1,
+  "Mel-anie": 1,
+  "infidel-ity—and": 1,
+  "conse-erated": 1,
+  "d'Oria": 1,
+  "Curcque": 1,
+  "Cathe-linean": 1,
+  "often-menfioned": 1,
+  "bilo-cation": 1,
+  "d'Haine": 1,
+  "Fougeres": 1,
+  "hydram": 1,
+  "Ausonise": 1,
+  "csedet": 1,
+  "eequus": 1,
+  "ane": 1,
+  "gov-en": 1,
+  "perfec-man": 1,
+  "yor6'6": 1,
+  "chirographic": 1,
+  "J-JL": 1,
+  "ex-tremities": 1,
+  "Edgitha": 1,
+  "Kiggio": 1,
+  "him-gry": 1,
+  "Gros-setto": 1,
+  "Godl": 1,
+  "septieme": 1,
+  "Venfantemant": 1,
+  "car-bonari": 1,
+  "ever-in-creasing": 1,
+  "per-vertest": 1,
+  "man-ners,\"were": 1,
+  "Mig": 1,
+  "Hydas-pes": 1,
+  "Firmia-nus": 1,
+  "Gene-brardus": 1,
+  "judgment,—tem-pus": 1,
+  "ulus": 1,
+  "presideret": 1,
+  "testa-mony": 1,
+  "Pom-bal": 1,
+  "Pitig-liano": 1,
+  "Soubi-rous": 1,
+  "May-enne": 1,
+  "Pouille": 1,
+  "Wur-temberg": 1,
+  "Hilde": 1
+ }
+}

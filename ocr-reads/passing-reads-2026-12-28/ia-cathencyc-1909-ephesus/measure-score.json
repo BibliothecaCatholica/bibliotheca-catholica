@@ -1,0 +1,130 @@
+{
+ "edition": "ia-cathencyc-1909-ephesus",
+ "ia": "07470918.5.emory.edu",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6779,
+  "unknown": 34,
+  "readRate": 0.995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 776,
+   "tesseract": 19
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 19
+   },
+   "completeness": {
+    "ocr2Words": 6766,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 6779,
+    "ratio": 1.0019,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 6777,
+    "unread": 34,
+    "readRate": 0.995
+   },
+   "grc": {
+    "words": 2,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 6761,
+    "unread": 34,
+    "readByList": 0,
+    "readRate": 0.995
+   },
+   "fr": {
+    "name": "French",
+    "words": 16,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   555,
+   559
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 51,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Candi-dian": 2,
+  "Pele-cete": 1,
+  "Asim": 1,
+  "christ-lich": 1,
+  "Aidin": 1,
+  "Chapot": 1,
+  "GupE": 1,
+  "Cruse-Blicher": 1,
+  "Ephése": 1,
+  "Ephese": 1,
+  "PAULY-WISSOWA": 1,
+  "Stinivtcuov": 1,
+  "Tpiix-qviaiov": 1,
+  "pli": 1,
+  "0eAi-i;s": 1,
+  "fleA-rijs": 1,
+  "far6o-Ta<ris": 1,
+  "con-ciliabuhtm": 1,
+  "Bynodicon": 1,
+  "Traqx-diam": 1,
+  "lrencei": 1,
+  "Traqædia": 1,
+  "conciliaires": 1,
+  "Mcmoires": 1,
+  "Archeol": 1,
+  "franraise": 1,
+  "Koptisrhe": 1,
+  "Vin-dicia": 1,
+  "Bethuxe-Baker": 1,
+  "Nestori-us": 1,
+  "tV": 1,
+  "aidevrlav": 1,
+  "wpareia": 1
+ }
+}

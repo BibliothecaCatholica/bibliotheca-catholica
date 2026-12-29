@@ -1,0 +1,973 @@
+{
+  "id": "ia-bwb_t4-ahw-678",
+  "kind": "ocr-transcription",
+  "title": "Democracy and Bellarmine",
+  "author": "John Clement, S.T.D. Rager",
+  "rights": "Public domain in the USA. First published 1926; the scanned printing is of 1926.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bwb_T4-AHW-678",
+      "url": "https://archive.org/details/bwb_T4-AHW-678",
+      "year": 1926,
+      "publisher": null,
+      "ocr": "bwb_T4-AHW-678_djvu.xml",
+      "ocrSha256": "a7dab2bc11262cb3e024a489bd6ded025636c3fa3593668044ee557d93d85e9b",
+      "leaves": [
+        0,
+        161
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4501,
+          "tesseract": 84
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 250 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (84 of 4585 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 40803,
+  "unknownWords": 128,
+  "readRate": 0.9969,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ls",
+        "/237.007RL2D>C1/"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Tet",
+        "oir)",
+        "ik"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "nee",
+        "ie",
+        "Mhapccw",
+        "—rcclesiastical,",
+        "ee",
+        "Lil",
+        "Ee",
+        "ee"
+      ],
+      "n": 11
+    },
+    {
+      "block": 34,
+      "words": [
+        "transtulerit.”"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "pgs."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Contro-versiae",
+        "ehrwiirdige",
+        "Vorkdmpfer"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "formi-"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Pe",
+        "ching",
+        "jfllar",
+        "eem",
+        "Barbarinus,",
+        "LER®A]",
+        "ft",
+        "‘erved"
+      ],
+      "n": 9
+    },
+    {
+      "block": 98,
+      "words": [
+        "cen-semus",
+        "aris-tocratia"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "placuisse"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "trustiest"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "PXDeRonmano"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Ibslibety"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "referendum"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "appel-oe"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "magistratu"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "acknow-"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "qe,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "emmSt",
+        "eter,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "DaniehCh"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "mon-archiam,",
+        "nolint,",
+        "Pxeyany,",
+        "(Cla,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "implicita"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "subjecto,",
+        "dominetur.",
+        "conservandi,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "trary.”"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "mul-titudinis,",
+        "magis-tratus,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Sle"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Chex"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Chex"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "perman-"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Vea"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "obligate"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "pocos:"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "appor-",
+        "tionment"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "yay,"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Neeatcis"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "otc."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "oustanding"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "gions.",
+        "mortalia,"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "wibsGapalli:"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Turre-cremata,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "mlbe"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "aggrandize"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "peltele"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "liceity"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "ns"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "culates,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "extortionate",
+        "citizenry"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "eff-ciency"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "affrmare,"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Dewkeg,",
+        "Gane"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "rea-"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Ryan,”"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Dewmkeg",
+        "ble",
+        "chwav"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "preachment,"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "“Ru-dulpho"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "*«Ticendum",
+        "consctentia."
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "dominare,",
+        "con-siderent,",
+        "praeesse"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Dominare-Katakurieusin."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "IbSCapSVIID"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "GlbeGapyoxl,",
+        "Rellar-mine"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Matthact"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "O’Rahil-ly,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "DerGlertesi\\Capy"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "controversie."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "denun-"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "ciation"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "anarch-istic"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Teologt",
+        "Marsilu"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Hergenrother,",
+        "Kirchenge-schichte,"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Appelton,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Bellarnunianum,"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "Irsh"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Ehrwiirdige"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Ryan,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Cuivili-zation,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Lip-pincott,"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Reginune"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "eee",
+        "ee",
+        "ee.",
+        "etd",
+        "Sar",
+        "ee",
+        "ee"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "politicai",
+      "reading": "political"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "iacked",
+      "reading": "lacked"
+    },
+    {
+      "ocr": "torce",
+      "reading": "force"
+    },
+    {
+      "ocr": "Sota",
+      "reading": "Sofa"
+    },
+    {
+      "ocr": "Ferus",
+      "reading": "Ferns"
+    },
+    {
+      "ocr": "iaudably",
+      "reading": "laudably"
+    },
+    {
+      "ocr": "Caivin",
+      "reading": "Calvin"
+    },
+    {
+      "ocr": "principie",
+      "reading": "principle"
+    },
+    {
+      "ocr": "iegem",
+      "reading": "legem"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "weil",
+      "reading": "well"
+    }
+  ],
+  "text": "data/texts/ia-bwb_t4-ahw-678.txt",
+  "sha256": "0774ebe34b670bc4754f601af2ef41055185f090506788a59ea1eb1bd4b97256",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alensis",
+    "Alliaco",
+    "Almain",
+    "Almair",
+    "Althusius",
+    "Americana",
+    "Anti-Bellarminianum",
+    "Apologiam",
+    "Appleton",
+    "Augusto",
+    "Bachelet",
+    "Bannez",
+    "Barclaium",
+    "Basilicon",
+    "Bellarmaine",
+    "Bellarmini",
+    "Bellarmino",
+    "Bluntchli",
+    "Bosporus",
+    "Breisgau",
+    "Brentius",
+    "Bryce",
+    "Burgandy",
+    "Caesari",
+    "Carolingian",
+    "Catesby",
+    "Cathrein",
+    "Centinus",
+    "Chartrand",
+    "Christianae",
+    "Christianize",
+    "Cinzia",
+    "Cive",
+    "Conciliorum",
+    "Controversiis",
+    "Cordubensis",
+    "Covarruvias",
+    "Cronin",
+    "DeVos",
+    "Decl",
+    "Defensione",
+    "Devivier",
+    "Dietrickstein",
+    "Doron",
+    "Driedo",
+    "Dunne",
+    "Démocratie",
+    "Elémentaire",
+    "Emmerich",
+    "Encyclopedists",
+    "Erlangen",
+    "Exemptione",
+    "Fidelitatis",
+    "Fondamentaux",
+    "Forzani",
+    "Frentz",
+    "Fynes",
+    "Gaetani",
+    "Gandavo",
+    "Gettell",
+    "Ginn",
+    "Gisler",
+    "Giuleano",
+    "Gosselin",
+    "Graecis",
+    "Gulielmum",
+    "Herodis",
+    "Highpriest",
+    "Hirschheim",
+    "Hogan",
+    "Holzwarth",
+    "Immortale",
+    "Indianapolitanus",
+    "Janssen",
+    "Kardinal",
+    "Kelley",
+    "Kirsh",
+    "Kurth",
+    "Laicis",
+    "Larence",
+    "Laski",
+    "Lavisse",
+    "Legislatore",
+    "Lexikon",
+    "Liberatore",
+    "Libertate",
+    "Lothar",
+    "Marsica",
+    "Masterson",
+    "Melanchton",
+    "Modernismus",
+    "Molina",
+    "Mondovi",
+    "Moryson",
+    "Naegel",
+    "Naturel",
+    "Navarrus",
+    "Neapoli",
+    "Nembroth",
+    "Nodo",
+    "Palude",
+    "Panormitanus",
+    "Paoli",
+    "Papae",
+    "Papsttum",
+    "Paraus",
+    "Patriarcha",
+    "Piphius",
+    "Pontificalis",
+    "Popp",
+    "Praefatio",
+    "Praeterea",
+    "Pufendorf",
+    "Qualityprint",
+    "Raitz",
+    "Rambaud",
+    "Recognito",
+    "Responsio",
+    "Risposta",
+    "Roberti",
+    "Roberto",
+    "Rolbiecki",
+    "Routledge",
+    "Rudolpho",
+    "Sanderus",
+    "Sarpi",
+    "Schoolman",
+    "Seignobos",
+    "Servitae",
+    "Shahan",
+    "Shelbyville",
+    "Smalcald",
+    "Stillé",
+    "Stuttgart",
+    "Summula",
+    "Taparelli",
+    "Tarrugi",
+    "Tertii",
+    "Thurston",
+    "Tocqueville",
+    "Torti",
+    "Translatione",
+    "Triplici",
+    "Triumphus",
+    "Turrecremata",
+    "Ubaldinus",
+    "Utilissimum",
+    "Valdensis",
+    "Vareilles-Sommieres",
+    "Vattel",
+    "Volkes",
+    "Wetzer",
+    "Wheaton",
+    "Zwinglian",
+    "absoluta",
+    "absolutos",
+    "aequalibus",
+    "aligned",
+    "animata",
+    "anointment",
+    "appointee",
+    "aristocratiam",
+    "casibus",
+    "chacun",
+    "coelestia",
+    "commodissima",
+    "consequitur",
+    "considerata",
+    "consideratam",
+    "constituere",
+    "conveniret",
+    "corruptionem",
+    "crystallization",
+    "crystallizing",
+    "cuius",
+    "definitio",
+    "descendendo",
+    "dimocratia",
+    "dimocratiam",
+    "discursum",
+    "dubitat",
+    "executant",
+    "exercere",
+    "export",
+    "fairminded",
+    "fiduciary",
+    "formis",
+    "governorship",
+    "gravioribus",
+    "gubernanda",
+    "gubernatio",
+    "habebant",
+    "habenda",
+    "haereticos",
+    "impie",
+    "incidence",
+    "incompatibly",
+    "integrant",
+    "interstatal",
+    "introducta",
+    "issuance",
+    "jubentur",
+    "leane",
+    "lui-meme",
+    "magistratus",
+    "magnifie",
+    "maladministration",
+    "malpractices",
+    "monarchiam",
+    "monarchic",
+    "multitudini",
+    "multitudinis",
+    "mutare",
+    "nascuntur",
+    "naturaliter",
+    "necessario",
+    "numquam",
+    "obligandi",
+    "obligating",
+    "observanda",
+    "pactis",
+    "particulari",
+    "persume",
+    "perturbatores",
+    "plurium",
+    "poinion",
+    "politicam",
+    "popularize",
+    "popularizing",
+    "positivo",
+    "pourtant",
+    "probavit",
+    "proponuntur",
+    "proxima",
+    "puniendi",
+    "rebuttal",
+    "regiminis",
+    "retineat",
+    "securitatem",
+    "selfcontrol",
+    "statuere",
+    "supermacy",
+    "temperatam",
+    "temperatum",
+    "transferat",
+    "transferre",
+    "transferri",
+    "unalienable",
+    "usuros",
+    "utiliorem"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 40803,
+    "unknown": 128,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4501,
+      "tesseract": 84
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 55
+      },
+      "completeness": {
+        "ocr2Words": 40631,
+        "shortLeaves": [
+          1
+        ],
+        "leavesLostText": [
+          1,
+          34
+        ],
+        "leavesOutOfOrder": [
+          34,
+          61,
+          104,
+          153
+        ],
+        "outputWords": 40803,
+        "ratio": 1.0042,
+        "leavesMissingRuns": [
+          1,
+          16
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 40803,
+        "unread": 128,
+        "readRate": 0.9969
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40635,
+        "unread": 126,
+        "readByList": 0,
+        "readRate": 0.9969
+      },
+      "la": {
+        "name": "Latin",
+        "words": 110,
+        "unread": 1,
+        "readByList": 8,
+        "readRate": 0.9909
+      },
+      "fr": {
+        "name": "French",
+        "words": 57,
+        "unread": 1,
+        "readByList": 7,
+        "readRate": 0.9825
+      },
+      "it": {
+        "name": "Italian",
+        "words": 1,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      161
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 250,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E222: printing to be read from the title page (catalog year 1926); confirm on the title page"
+}

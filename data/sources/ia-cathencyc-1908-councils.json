@@ -1,0 +1,559 @@
+{
+  "id": "ia-cathencyc-1908-councils",
+  "kind": "ocr-transcription",
+  "title": "Councils, General (The Catholic Encyclopedia, vol. 4, 1908)",
+  "author": "",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "07470918.4.emory.edu",
+      "url": "https://archive.org/details/07470918.4.emory.edu",
+      "year": 1908,
+      "publisher": "New York, R. Appleton",
+      "ocr": "07470918.4.emory.edu_djvu.xml",
+      "ocrSha256": "8d6a7c638ac8fc4999599b970c64b73de8612421f9084aec8788a16856c8296b",
+      "leaves": [
+        473,
+        487
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1981,
+          "tesseract": 69
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 93 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (69 of 2050 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 16460,
+  "unknownWords": 81,
+  "readRate": 0.9951,
+  "flaggedBlocks": 39,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Grice"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "VioUet-le-Duc"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "encyclopedic,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "presi-d",
+        "poHti-cal",
+        "Rene",
+        "justiceship"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "latrodnia,"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "{oUoviiAvrf)",
+        "E'phesinum)"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "(rimSoi.",
+        "ivSTniavaai"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "universalia,",
+        "oUovixivT],"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "(6/iooucrios),"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "(fleoTixos)"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Monothel-ism"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "modem",
+        "modem"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "chorepiscopi",
+        "nullius,"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Pharen-sis)"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "ceoumenicity",
+        "co-operafors.",
+        "oecumenicity.",
+        "oecumenicity"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "oecumenic.",
+        "(Nicaean)"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "'onstantinople",
+        "post-jaclum"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "ap-probante",
+        "declarat,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "juhere",
+        "KiKeieiv^"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "aboA-e."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "rómov)"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "prEecepto"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "im-portance—for",
+        "presidens",
+        "definiens",
+        "ilefiniens,",
+        "decisirum)."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "ahundanliam,"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "oecumen-icity",
+        "oecumenicity"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "immobilis",
+        "nuUius"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "proesulum",
+        "quattuor"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "ecu-menici",
+        "Mdliodns",
+        "estab-",
+        "Ushed",
+        "\"Cseremoniale",
+        "Patritius",
+        "provisory"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "directrix;",
+        "ca-remoniarum;",
+        "excusationum",
+        "quere-larum",
+        "ecclesiastiez"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "co-oper-ative"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "accepistis"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Ixxviii,",
+        "Stahl)",
+        "definitionum\","
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Conciliab"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "[prcedicantes]"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "SiarvTrda-eis",
+        "Knvbvei",
+        "eura|£as",
+        "Bea-fwt",
+        "Spoi"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "prooemium"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "historicse\");",
+        "S£eculum",
+        "Concilien-geschichte,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Baro-nius—republished",
+        "conciliorum",
+        "recentiorumCollectio"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "Poli",
+      "reading": "Poll"
+    },
+    {
+      "ocr": "tics",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "OEcumenieal",
+      "reading": "OEcumenical"
+    },
+    {
+      "ocr": "Ecumenieal",
+      "reading": "Ecumenical"
+    },
+    {
+      "ocr": "niay",
+      "reading": "may"
+    },
+    {
+      "ocr": "clat",
+      "reading": "dat"
+    },
+    {
+      "ocr": "iino",
+      "reading": "uno"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "infalhbility",
+      "reading": "infallibility"
+    },
+    {
+      "ocr": "rernoval",
+      "reading": "removal"
+    },
+    {
+      "ocr": "SuRlus",
+      "reading": "SuRius"
+    }
+  ],
+  "text": "data/texts/ia-cathencyc-1908-councils.txt",
+  "sha256": "e3c7f3033ca68c22d2c17c266a0349b435d8e17cb79cbce920956d90bd395f9c",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Augustum",
+    "Ballerini",
+    "Candidian",
+    "Chintilian",
+    "Collatio",
+    "Commeno",
+    "Commissio",
+    "Concilii",
+    "Conciliorum",
+    "Concilium",
+    "Confessio",
+    "Congregatio",
+    "Coudert",
+    "Decretalium",
+    "Dioscurus",
+    "Encyc",
+    "Hermiane",
+    "Lacensis",
+    "Libergier",
+    "Libergiers",
+    "Mansi",
+    "Maria-Laach",
+    "Melisseno",
+    "Minturno",
+    "Nepesina",
+    "Orientis",
+    "Photian",
+    "Pontificalis",
+    "Pontificem",
+    "Regularibus",
+    "Roncaglia",
+    "Sisenand",
+    "Suscipimus",
+    "Synodus",
+    "Theodosios",
+    "Theotimus",
+    "Tridentini",
+    "addible",
+    "approbante",
+    "cardinalitia",
+    "causam",
+    "chicanery",
+    "chiese",
+    "circumscriptions",
+    "commissarii",
+    "conciliabula",
+    "conciliabulum",
+    "concilii",
+    "concilium",
+    "conscius",
+    "construxit",
+    "consultative",
+    "controversiarum",
+    "conveniente",
+    "decernit",
+    "definit",
+    "deputatio",
+    "dogmata",
+    "dogmatica",
+    "eique",
+    "expendendis",
+    "formalia",
+    "generalia",
+    "gestum",
+    "infallibilities",
+    "instruente",
+    "judgeship",
+    "missionibus",
+    "moralium",
+    "obediendum",
+    "obsecundator",
+    "pertinebat",
+    "plenaria",
+    "plenissimum",
+    "pronaon",
+    "propositionibus",
+    "protocols",
+    "recipiendis",
+    "reformatione",
+    "regularium",
+    "representat",
+    "sacrorum",
+    "sanatory",
+    "schema",
+    "schemata",
+    "sessione",
+    "subscripsi",
+    "suscipiens",
+    "symbolorum",
+    "synodi",
+    "synodo",
+    "universalem",
+    "universali"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 16460,
+    "unknown": 81,
+    "readRate": 0.9951,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1981,
+      "tesseract": 69
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 45
+      },
+      "completeness": {
+        "ocr2Words": 16448,
+        "shortLeaves": [],
+        "leavesLostText": [
+          483
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 16460,
+        "ratio": 1.0007,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 16459,
+        "unread": 81,
+        "readRate": 0.9951
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 16420,
+        "unread": 79,
+        "readByList": 0,
+        "readRate": 0.9952
+      },
+      "fr": {
+        "name": "French",
+        "words": 27,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.963
+      },
+      "la": {
+        "name": "Latin",
+        "words": 12,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.9167
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      473,
+      487
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 93,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "one article cut from shared pages; author and title page still to be confirmed"
+}

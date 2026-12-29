@@ -1,0 +1,136 @@
+{
+ "edition": "ia-breviaryhymnsand00unknuoft",
+ "ia": "breviaryhymnsand00unknuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 33024,
+  "unknown": 49,
+  "readRate": 0.9985,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6145,
+   "tesseract": 33
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "completeness": {
+    "ocr2Words": 33491,
+    "shortLeaves": [
+     11
+    ],
+    "leavesLostText": [
+     0,
+     2,
+     6,
+     11
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 33024,
+    "ratio": 0.9861,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 33024,
+    "unread": 49,
+    "readRate": 0.9985
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 33024,
+    "unread": 49,
+    "readByList": 0,
+    "readRate": 0.9985
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   235
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Slavians": 3,
+  "Hermengild": 2,
+  "may'st": 2,
+  "Victimce": 1,
+  "Paschali": 1,
+  "J5i": 1,
+  "Nepomucene": 1,
+  "Falconieri": 1,
+  "tween": 1,
+  "endue": 1,
+  "somnolence": 1,
+  "healthgiving": 1,
+  "bidst": 1,
+  "deignedst": 1,
+  "drivest": 1,
+  "Tween": 1,
+  "deplorest": 1,
+  "buyest": 1,
+  "streamst": 1,
+  "mountedst": 1,
+  "throwest": 1,
+  "Conceivedst": 1,
+  "gladdest": 1,
+  "reign'st": 1,
+  "pointest": 1,
+  "o'ercomes": 1,
+  "sharest": 1,
+  "onflowing": 1,
+  "triumphest": 1,
+  "Slavian": 1,
+  "Monaldus": 1,
+  "Bonajuncta": 1,
+  "Ugucci": 1,
+  "Sostineus": 1,
+  "Manettus": 1,
+  "Amideus": 1,
+  "Cantius": 1,
+  "Greatestand": 1,
+  "relievest": 1,
+  "wardest": 1,
+  "heavest": 1,
+  "leav'st": 1,
+  "kindlest": 1,
+  "Bewaiiest": 1,
+  "walk'st": 1
+ }
+}

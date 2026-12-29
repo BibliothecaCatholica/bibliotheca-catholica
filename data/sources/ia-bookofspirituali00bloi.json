@@ -1,0 +1,651 @@
+{
+  "id": "ia-bookofspirituali00bloi",
+  "kind": "ocr-transcription",
+  "title": "A Book of Spiritual Instruction",
+  "author": "Ludovicus Blosius, tr. Wilberforce",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bookofspirituali00bloi",
+      "url": "https://archive.org/details/bookofspirituali00bloi",
+      "year": 1900,
+      "publisher": null,
+      "ocr": "bookofspirituali00bloi_djvu.xml",
+      "ocrSha256": "75e7a8b73d1fe788459164454d4f280bbce96aeb76d34d7e9b35d69a666230dc",
+      "leaves": [
+        0,
+        217
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6792,
+          "tesseract": 78
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (78 of 6870 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 54034,
+  "unknownWords": 96,
+  "readRate": 0.9982,
+  "flaggedBlocks": 75,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "*.i\\h^i",
+        "FEHHt«LE"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Echius,",
+        "Echius",
+        "Endologia,\""
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "dyingwords"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Wallgornera,"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Denziger's"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Zli"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Liessies,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Trutha,",
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Liessies,*"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Liessies",
+        "Belg-ium.",
+        "Liessies"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "superessential.]"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "thoug-h"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Superessential"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "intempestuam",
+        "asperitatem,\""
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "selfdenial.]"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Introversio",
+        "intro,",
+        "dwellingin"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "\"introvert\""
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "conversingwith"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "tiow-a-days,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "lovingresignation"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "templative"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "mig-ht"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "salu-jtary"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "recive"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Transformatur",
+        "transmutatur",
+        "strongexpressions"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "superessential"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "wa-y"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "scrupu-"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "anythinguncharitable,"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "enlarg-ed"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "satisfiest"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "knowingnothing-,\""
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Deicolor",
+        "perfusa"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "g-oes"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "duringthe",
+        "Thoug-h"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "deordinations"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "usingthe"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "remainingin",
+        "delig-ht",
+        "longjourney"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "experienceth"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "turbing,"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "ance"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "spring-ingup"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Eckius."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "Liessies,"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "vellous"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "atruth"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "^ecrts"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "superessential"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "harrassed"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Mag-dalen"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Viator,\""
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Ixxxiii,"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Liessies."
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Cafferata"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Diisseldorf"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Gilmour."
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Tientsin"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Comtesse",
+        "Courson."
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "Doneraile",
+        "Cloyne)."
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "D'Hulst."
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "shetch-book.",
+        "Rox-burghe"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "Julie",
+        "Billiart.\""
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "Roxburghe,"
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "larg-er",
+        "Eng-lish",
+        "73o.pag-es,"
+      ]
+    },
+    {
+      "block": 996,
+      "words": [
+        "Typica,"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "bevelled"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Mortuary"
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "urg-es"
+      ]
+    },
+    {
+      "block": 1008,
+      "words": [
+        "Arrang-ed"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "Arvisenet."
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "tt"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "w^ay",
+      "reading": "way"
+    },
+    {
+      "ocr": "dw^ell",
+      "reading": "dwell"
+    },
+    {
+      "ocr": "f^A.11",
+      "reading": "fA.11"
+    },
+    {
+      "ocr": "aff^ect",
+      "reading": "affect"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dehvers",
+      "reading": "delivers"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "neghgences",
+      "reading": "negligences"
+    },
+    {
+      "ocr": "fiow",
+      "reading": "flow"
+    },
+    {
+      "ocr": "Sister^s",
+      "reading": "Sisters"
+    }
+  ],
+  "text": "data/texts/ia-bookofspirituali00bloi.txt",
+  "sha256": "7ec4e7c90aa2b245e94e194d7c3b3e8b7fbea3ee7607b782f39312ff01b41052",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 54034,
+    "unknown": 96,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6792,
+      "tesseract": 78
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 25
+      },
+      "completeness": {
+        "ocr2Words": 53851,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          2,
+          171
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 54034,
+        "ratio": 1.0034,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 54034,
+        "unread": 96,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 54031,
+        "unread": 96,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      217
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 42,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E041: London: Art and Book Company, 1900; confirm on the title page"
+}

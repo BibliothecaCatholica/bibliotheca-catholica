@@ -1,0 +1,1089 @@
+{
+  "id": "ia-bookofcontemplat00unde",
+  "kind": "ocr-transcription",
+  "title": "The Cloud of Unknowing",
+  "author": "Anonymous, ed. Evelyn Underhill",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bookofcontemplat00unde",
+      "url": "https://archive.org/details/bookofcontemplat00unde",
+      "year": 1922,
+      "publisher": "London : J.M. Watkins",
+      "ocr": "bookofcontemplat00unde_djvu.xml",
+      "ocrSha256": "cdd2227e0e6ecb04e767b0b109895a628dd9a3bfa422b43cd6aa6d05959ce93d",
+      "leaves": [
+        0,
+        329
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7153,
+          "tesseract": 89
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (89 of 7242 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 44895,
+  "unknownWords": 218,
+  "readRate": 0.9951,
+  "flaggedBlocks": 134,
+  "flagged": [
+    {
+      "block": 21,
+      "words": [
+        "Dionise",
+        "Diuinite,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Dionise"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "pierceth"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "sovereignest",
+        "onehead"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "activistic"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "self-purifica-tion—",
+        "swink"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "sanctimonious,",
+        "auditive",
+        "ghostli-ness.\""
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "automatisms",
+        "feigneth",
+        "automatisms"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "supersensual"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "supersensual"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "supersensual"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Mechthild",
+        "bemeaneth...",
+        "saidest"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Neoplatonic"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "aspirest"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Ampleforth;",
+        "flavourless"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Dionise",
+        "Diuinite",
+        "Pepwell,",
+        "\"listy\"",
+        "''listily,\""
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "sovereignest"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "ronners"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "purvey",
+        "purvey"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "listiness"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "defailing",
+        "defailing"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "wottest",
+        "sithen"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "listily"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "sithen"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "wottest"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "dispended",
+        "forby,",
+        "willable",
+        "knowledgeable",
+        "knowledgeable",
+        "knowledgeable"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "defailing"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "dispendest"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "wottest"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "weeneth"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "fullhead"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "listily,"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "coveteth"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "wottest",
+        "answeredest",
+        "receivedest"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "weeneth"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "folden"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "ridest"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "plesaunce"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "purposeth",
+        "onehead",
+        "affectuous"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "weenest"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "trowest",
+        "trowest"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "unlistiness"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "fairhead,",
+        "Covetyse.",
+        "plesaunce,",
+        "glosing",
+        "Lechery."
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "weighest",
+        "travailedst"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "quaketh,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "tother",
+        "tother"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "swink"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "herefore"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "belapped"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "sinfullest"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "biddeth"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "wretchedest"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "whereso"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "soothfastness,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "sovereignest",
+        "listy"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "sithen"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "tother",
+        "soothlier"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "tother:"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "purvey",
+        "purvey"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "recketh",
+        "reeveth"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "bemean"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "recketh"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "tother"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "tother"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "blabbering"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "coveteth"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "foredone"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "foredone",
+        "venge",
+        "wode"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "foredone"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "herefore",
+        "foredone"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "boldeneth"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "wottest",
+        "wottest",
+        "wittest"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "shortlier",
+        "whereso",
+        "covetise",
+        "wottest"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "haddest",
+        "wottest"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "sovereignest"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "cryeth"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "pierceth",
+        "ghostliness",
+        "pierceth",
+        "mumbled",
+        "herefore",
+        "pierceth"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "pieroeth"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "pierceth",
+        "cryeth."
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "clearlier"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "intentively",
+        "intentively",
+        "forby"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "beforesaid."
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "bemeaning",
+        "Covetyse,",
+        "Lechery."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "wottest",
+        "cumber-ing"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "bemeaning"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "changeably",
+        "haddest"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "wottest"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "wottest"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "forsobbed",
+        "forsunken",
+        "wotteth",
+        "wotteth",
+        "reeveth"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "sithen",
+        "banneth;",
+        "unbe:"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "unlisty"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "listi-ness"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "listily,",
+        "listily,"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "gamesome"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "follily"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "onehead"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "wottest",
+        "listily"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "ghostliness,"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "tother",
+        "noye"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "listy"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "tother"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "wottest"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "weeneth",
+        "covetyse"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "covetyse"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "soothfastness",
+        "underprop",
+        "soothfastness,"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "figureth"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "figureth",
+        "enflameth",
+        "tother,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "feigneth"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "clotheth",
+        "bemeanings.",
+        "bemeanings"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "bemeaning"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "howso",
+        "bemeaning:",
+        "bemeanings."
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "bemean-ing"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "seemli-ness,"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "onehead"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "seemliness",
+        "seemliest"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "bemeaning"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "ghostliness,"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "newlings"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "grumbleth",
+        "grumbleth",
+        "grumbleth",
+        "plesaunce"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "attainest",
+        "onehead"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "trulier,"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "sooth-lier"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "fordone"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "sithen",
+        "sithen"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "ronkers",
+        "ronners,"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "sovereignest"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "F'cap"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "tfie",
+        "F'cap"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "F'cap"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "F'cap"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "F'cap"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Svo,"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "Resig-nation"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "(sk)"
+      ]
+    }
+  ],
+  "corrections": 17,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "author^s",
+      "reading": "authors"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "shait",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "man^s",
+      "reading": "mans"
+    },
+    {
+      "ocr": "defail",
+      "reading": "detail"
+    },
+    {
+      "ocr": "iame",
+      "reading": "lame"
+    },
+    {
+      "ocr": "loue",
+      "reading": "lone"
+    },
+    {
+      "ocr": "defail",
+      "reading": "detail"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    },
+    {
+      "ocr": "fieshliness",
+      "reading": "fleshliness"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "loue",
+      "reading": "lone"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "God^s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-bookofcontemplat00unde.txt",
+  "sha256": "9a03be5b44da67d1909c7d4fcba20c60a353aca1d74abecfacf909f67bfe910e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 44895,
+    "unknown": 218,
+    "readRate": 0.9951,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7153,
+      "tesseract": 89
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 49752,
+        "shortLeaves": [
+          5,
+          59
+        ],
+        "leavesLostText": [
+          5,
+          45,
+          47,
+          53,
+          55,
+          57,
+          59,
+          326
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 44895,
+        "ratio": 0.9024,
+        "leavesMissingRuns": [
+          47,
+          59
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 44895,
+        "unread": 218,
+        "readRate": 0.9951
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 44898,
+        "unread": 218,
+        "readByList": 0,
+        "readRate": 0.9951
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      329
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D289: London: J.M. Watkins, 1922 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,454 @@
+{
+  "id": "ia-bookofloverbelov00llul",
+  "kind": "ocr-transcription",
+  "title": "The Book of the Lover and the Beloved",
+  "author": "Ramon Llull",
+  "rights": "Public domain in the USA. First published 1923; the scanned printing is of 1923.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bookofloverbelov00llul",
+      "url": "https://archive.org/details/bookofloverbelov00llul",
+      "year": 1923,
+      "publisher": "London : Society for promoting Christian knowledge; New York and Toronto : The Macmillan Co.",
+      "ocr": "bookofloverbelov00llul_djvu.xml",
+      "ocrSha256": "03c61a7265f7521526293bd6a5a4eca9b311d57f595a38140f4080fce7f3ff84",
+      "leaves": [
+        0,
+        125
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2902,
+          "tesseract": 129
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (129 of 3031 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23084,
+  "unknownWords": 89,
+  "readRate": 0.9961,
+  "flaggedBlocks": 47,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Llull,",
+        "Ramon,"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Majorcan"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Blanquerna,",
+        "Els",
+        "Deu,",
+        "Desconort,"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "sub-ditute"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Majorcan",
+        "Ramon"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Picany,"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Ramon,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Randa,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Randa",
+        "conor"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Berengario,",
+        "Miramar"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Miramar,",
+        "Majorcan"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Bugia,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Averroism,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Bugia.",
+        "Bugia.",
+        "Ramon",
+        "Bugia,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Ramon",
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Amieh"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Randa.",
+        "Rosselló,"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "templating",
+        "mattins,",
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "inconstancies,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Ramon",
+        "Ramon),",
+        "(Els",
+        "Deu",
+        "Nombres",
+        "Salamancan",
+        "Desconort,",
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Blanquerna,",
+        "EvaSt,",
+        "Aloma.",
+        "Aloma",
+        "Blanquerna,",
+        "Aloma,",
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Aloma",
+        "Blanquerna",
+        "Blan-querna’s",
+        "EvaSt",
+        "Aloma",
+        "Blanquerna",
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Ramon"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "sufism,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Menendez",
+        "Pelayo"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "fai,",
+        "posso",
+        "patire;"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "preso",
+        "famme"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "languire,",
+        "desioso."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "delettoso,",
+        "Annegame"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "comeft"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "wouldft"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "fervency"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "wa&",
+        "do£t",
+        "comeft"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Ha£t"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Wellbeloved:"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "treasuers"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Wellbeloved"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "wouldft"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "non-exiSlence"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "doft"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "per-fections,—yea,"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "ioo"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "goeft"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "vainglories."
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "fafted",
+      "reading": "fatted"
+    }
+  ],
+  "text": "data/texts/ia-bookofloverbelov00llul.txt",
+  "sha256": "4bd6e00845eafbe5814b047757d1c782af52edc4376b936b807093e2d148c001",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23084,
+    "unknown": 89,
+    "readRate": 0.9961,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2902,
+      "tesseract": 129
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 22956,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9
+        ],
+        "leavesOutOfOrder": [
+          44
+        ],
+        "outputWords": 23084,
+        "ratio": 1.0056,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23084,
+        "unread": 89,
+        "readRate": 0.9961
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23084,
+        "unread": 89,
+        "readByList": 0,
+        "readRate": 0.9961
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      125
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E219: London: Society for promoting Christian knowledge; New York and Toronto: The Macmillan Co, 1923; confirm on the title page"
+}

@@ -1,0 +1,155 @@
+{
+ "edition": "ia-bwb_w9-apb-493",
+ "ia": "bwb_W9-APB-493",
+ "readGate": {
+  "gate": 0.995,
+  "words": 56063,
+  "unknown": 65,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 44,
+   "archive.org": 6299
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 38
+   },
+   "completeness": {
+    "ocr2Words": 56133,
+    "shortLeaves": [],
+    "leavesLostText": [
+     7,
+     199
+    ],
+    "leavesOutOfOrder": [
+     40,
+     132,
+     197,
+     201
+    ],
+    "outputWords": 56063,
+    "ratio": 0.9988,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 56063,
+    "unread": 65,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 56053,
+    "unread": 65,
+    "readByList": 0,
+    "readRate": 0.9988
+   },
+   "fr": {
+    "name": "French",
+    "words": 10,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   201
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 189,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 2,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "medizval": 7,
+  "ee": 3,
+  "Curie": 2,
+  "aot": 1,
+  "Alinart": 1,
+  "communidades": 1,
+  "Guzmani": 1,
+  "Chronicha": 1,
+  "medizvale": 1,
+  "Lopearrez": 1,
+  "eet": 1,
+  "authen-ticiities": 1,
+  "Villaneuve": 1,
+  "Adelais": 1,
+  "cometothem": 1,
+  "Castel-naudary": 1,
+  "ie": 1,
+  "learn-ing—a": 1,
+  "Garri-gua": 1,
+  "yalsenhe": 1,
+  "contem": 1,
+  "Pefiafort": 1,
+  "friarsremainedalone": 1,
+  "Shida": 1,
+  "eventu": 1,
+  "phys-cian": 1,
+  "Bie": 1,
+  "practt-cally": 1,
+  "Confirmatio": 1,
+  "Con-stitutio": 1,
+  "General-issimum": 1,
+  "Toulousois": 1,
+  "Garriguat": 1,
+  "intoarealfever": 1,
+  "biblice": 1,
+  "bn": 1,
+  "wedi": 1,
+  "handiest": 1,
+  "predicare": 1,
+  "Wal-lachia": 1,
+  "Requedat": 1,
+  "Jarrett": 1,
+  "rc": 1,
+  "sss": 1,
+  "enh": 1,
+  "Orde": 1,
+  "Shabana": 1,
+  "Sedeertes": 1,
+  "mittee": 1,
+  "STpsncbreoescagesn": 1,
+  "eeteaas": 1,
+  "np": 1,
+  "Ssraeeme": 1,
+  "Soetsottensseae": 1,
+  "BIGrieke": 1,
+  "erent": 1
+ }
+}

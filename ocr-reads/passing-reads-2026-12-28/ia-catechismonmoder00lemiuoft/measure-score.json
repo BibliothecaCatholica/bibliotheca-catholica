@@ -1,0 +1,122 @@
+{
+ "edition": "ia-catechismonmoder00lemiuoft",
+ "ia": "catechismonmoder00lemiuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 32277,
+  "unknown": 45,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4284,
+   "tesseract": 52
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 114
+   },
+   "completeness": {
+    "ocr2Words": 32100,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 32277,
+    "ratio": 1.0055,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 32277,
+    "unread": 45,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 32278,
+    "unread": 45,
+    "readByList": 0,
+    "readRate": 0.9986
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   161
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Encycl": 5,
+  "Pascendi": 2,
+  "Gregis": 2,
+  "Lemius": 2,
+  "collectivity": 2,
+  "doctorate": 2,
+  "rAOB": 1,
+  "se-ducers,\"f": 1,
+  "d'erreurs": 1,
+  "Wratislau": 1,
+  "Exsurge": 1,
+  "indi": 1,
+  "fluous": 1,
+  "conscientia": 1,
+  "sciousness": 1,
+  "souls-umlerstood": 1,
+  "terium": 1,
+  "perfusion": 1,
+  "ivhen": 1,
+  "Syll": 1,
+  "delete": 1,
+  "complexus": 1,
+  "apriorism": 1,
+  "Penta-teuch": 1,
+  "redaction": 1,
+  "overbearance": 1,
+  "bestoiv": 1,
+  "getics": 1,
+  "comi": 1,
+  "but_espe-cially": 1,
+  "decentralized": 1,
+  "SylL": 1,
+  "belaud": 1,
+  "Mterni": 1,
+  "Alloc": 1,
+  "Nobilissvma": 1
+ }
+}

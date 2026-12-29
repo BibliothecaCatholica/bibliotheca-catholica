@@ -1,0 +1,165 @@
+{
+ "edition": "ia-canadianmartyrs00deviuoft",
+ "ia": "canadianmartyrs00deviuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 50909,
+  "unknown": 101,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5629,
+   "tesseract": 87
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 42
+   },
+   "completeness": {
+    "ocr2Words": 50654,
+    "shortLeaves": [],
+    "leavesLostText": [
+     184
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 50909,
+    "ratio": 1.005,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 50909,
+    "unread": 101,
+    "readRate": 0.998
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 50897,
+    "unread": 101,
+    "readByList": 0,
+    "readRate": 0.998
+   },
+   "fr": {
+    "name": "French",
+    "words": 12,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   189
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Ossossane": 14,
+  "LeJeune": 8,
+  "Cahiague": 5,
+  "Chastellain": 3,
+  "ianuarii": 2,
+  "sionary": 2,
+  "Andagaron": 2,
+  "mu": 1,
+  "Permissu": 1,
+  "Superiorum": 1,
+  "Delegatus": 1,
+  "Marianopolitanus": 1,
+  "BrCbeuf": 1,
+  "turies": 1,
+  "noviceshiip": 1,
+  "cpmp-fire": 1,
+  "Pentang": 1,
+  "pos-to": 1,
+  "Brebreuf": 1,
+  "Parkman": 1,
+  "Recolletines": 1,
+  "deit": 1,
+  "Talued": 1,
+  "Ossossaiie": 1,
+  "Teanatostaye": 1,
+  "arquebuse": 1,
+  "adjudication": 1,
+  "secrate": 1,
+  "gov": 1,
+  "ernor": 1,
+  "Quen": 1,
+  "crease": 1,
+  "Ossassane": 1,
+  "Premiere": 1,
+  "vity": 1,
+  "glamor": 1,
+  "Lozere": 1,
+  "Frangois": 1,
+  "disppointments": 1,
+  "M6nard": 1,
+  "gonquins": 1,
+  "LeMoyne": 1,
+  "martyrivm": 1,
+  "ef": 1,
+  "situa": 1,
+  "postcript": 1,
+  "Blackrobes": 1,
+  "tember": 1,
+  "Kendaougue": 1,
+  "vil-the": 1,
+  "lage": 1,
+  "casion": 1,
+  "biberr": 1,
+  "furture": 1,
+  "Blackrobe": 1,
+  "Anadaragon": 1,
+  "tomorow": 1,
+  "Relatons": 1,
+  "d'Aiguillon": 1,
+  "squatted": 1,
+  "medi-cine-men": 1,
+  "aborigine": 1,
+  "imbided": 1,
+  "Genesee": 1,
+  "Oeuvrcs": 1,
+  "ambuscade": 1,
+  "belabor": 1,
+  "Tionontoguen": 1,
+  "upperhand": 1,
+  "gound": 1,
+  "adian": 1,
+  "postulatum": 1
+ }
+}

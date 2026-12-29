@@ -1,0 +1,597 @@
+{
+  "id": "ia-bookofdivineconsolation",
+  "kind": "ocr-transcription",
+  "title": "The book of divine consolation of the Blessed Angela of Foligno",
+  "author": "of Foligno Angela",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "BookOfDivineConsolation",
+      "url": "https://archive.org/details/BookOfDivineConsolation",
+      "year": 1908,
+      "publisher": "London, Chatto and Windus; New York, Duffield & co.",
+      "ocr": "BookOfDivineConsolation_djvu.xml",
+      "ocrSha256": "c8eebb607531df38e3794ccf0d1d8b16056954a38643dbc3e0cacf23de36a81d",
+      "leaves": [
+        0,
+        317
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8607,
+          "tesseract": 34
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (34 of 8641 lines). The scanner's \"Digitized by Google\" stamp was dropped on 312 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73431,
+  "unknownWords": 108,
+  "readRate": 0.9985,
+  "flaggedBlocks": 69,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "“watermark”"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "atjhttp:",
+        "qooqle."
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "ftett-ex?",
+        "Ys",
+        "t-cS?",
+        "’.S'etl^p/r/Ys;"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "^r-io-zf^"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Mexxastris:"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "{recto"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "(recto"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Castalian"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "milite»",
+        "rotonda».”",
+        "Perfec.,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Guyon,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Dialogo"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Paitentia,",
+        "dottrina;",
+        "víGoni,",
+        "diuine",
+        "cófolaticni",
+        "dutto",
+        "lin/",
+        "gua"
+      ],
+      "n": 14
+    },
+    {
+      "block": 106,
+      "words": [
+        "Pamtsjintegritas",
+        "d^cordes",
+        "logc",
+        "Vixp*'",
+        "VEXtLLVM",
+        "OMNtV"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "conciusti]"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Qulgenuit,",
+        "adorauit."
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "attaineth"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Feliciano,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Petruccio;"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Petruccio"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Celestino"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "experienceth"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "shareth"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "imploreth",
+        "permitteth"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "permitteth",
+        "permitteth"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "faultily"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "wrètchedness"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "recogniseth"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "airways",
+        "assumeth"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "performeth"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "ignosce",
+        "nesciunt"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "permitteth"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "permitteth"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "attaineth"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "medita"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "tl%r\\"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "examineth"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "faultily,"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "attaineth",
+        "obtainest"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "sefarabit"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "penetrateth"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "commenceth",
+        "sinketh"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "cracketh"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "counselleth"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "awakeneth",
+        "inciteth"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "irv*",
+        "ttwi*"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "behaveth"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "pre-supposeth"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "induceth"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "upraiseth"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "willst,"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "frequenteth"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "hearkenest"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "Siricus"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "acteth"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "costeth"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Myseli"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "kneeleth"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "resembleth",
+        "produceth"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "permitteth",
+        "permitteth"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "consoleth"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "consoleth"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Qonscience"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "procureth",
+        "behaveth"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Untouchable"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "self-sufficiencies"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "samite,"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "firi",
+      "reading": "fin"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "joumeyings",
+      "reading": "journeyings"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-bookofdivineconsolation.txt",
+  "sha256": "a0736c09a2771d1a5d0a18e5c5ffad2d78cbfa52a409761a69b87e35d950858f",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 73431,
+    "unknown": 108,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8607,
+      "tesseract": 34
+    },
+    "scripts": {
+      "latin": {
+        "words": 73431,
+        "unread": 108,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 73408,
+        "unread": 107,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "fr": {
+        "name": "French",
+        "words": 18,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9444
+      },
+      "it": {
+        "name": "Italian",
+        "words": 5,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      317
+    ],
+    "scanStamps": {
+      "linesDropped": 312,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 5,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D404: London, Chatto and Windus; New York, Duffield & co, 1908; confirm on the title page"
+}

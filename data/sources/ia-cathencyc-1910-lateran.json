@@ -1,0 +1,258 @@
+{
+  "id": "ia-cathencyc-1910-lateran",
+  "kind": "ocr-transcription",
+  "title": "Lateran Councils (The Catholic Encyclopedia, vol. 9, 1910)",
+  "author": "",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "07470918.9.emory.edu",
+      "url": "https://archive.org/details/07470918.9.emory.edu",
+      "year": 1910,
+      "publisher": "New York, R. Appleton",
+      "ocr": "07470918.9.emory.edu_djvu.xml",
+      "ocrSha256": "1736126f6fb0aad0373a0e732e4e662933ed664b6453eaca425f2e931e8c1598",
+      "leaves": [
+        34,
+        37
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 598,
+          "tesseract": 38
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 33 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (38 of 636 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 5170,
+  "unknownWords": 22,
+  "readRate": 0.9957,
+  "flaggedBlocks": 9,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Pontifi-calis\",",
+        "Pan-vinio.",
+        "mar-t_\\'rs,",
+        "Istrian"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "Annibaldeschi."
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "patriarchio",
+        "Latera-nense",
+        "Sreverano,"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Musoici",
+        "secolo",
+        "l'antichissimo"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Petro-brusians"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "FouBTH"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "conciliahulum",
+        "conciliahulum.",
+        "rc-establishment"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Con-cordantia",
+        "Latera-nensis",
+        "his-torico-theologica",
+        "noxis",
+        "Hepele,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "cotidianus,"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Aurclius",
+      "reading": "Aurelius"
+    },
+    {
+      "ocr": "Councii",
+      "reading": "Council"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Coimcil",
+      "reading": "Council"
+    },
+    {
+      "ocr": "eonvoked",
+      "reading": "convoked"
+    }
+  ],
+  "text": "data/texts/ia-cathencyc-1910-lateran.txt",
+  "sha256": "0121e69579692d8976124b2b7ff049a9fd2baaae67add6e8f283a69b94290618",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Annulment",
+    "Basiliques",
+    "Bruys",
+    "Burdinus",
+    "Chiesa",
+    "Commentatio",
+    "Concilii",
+    "Crema",
+    "Discussio",
+    "Eglises",
+    "Lateranensi",
+    "Lateranensibus",
+    "Lateranensis",
+    "Mosaique",
+    "Pierleoni",
+    "Pontificalis",
+    "Pragmatic",
+    "Sitino",
+    "Stazioni",
+    "Struma",
+    "anteriori",
+    "apsidale",
+    "archdeaconries",
+    "architrave",
+    "chiese",
+    "concilii",
+    "conciliorum",
+    "decreti",
+    "discussionis",
+    "hellenizing",
+    "latinitas",
+    "parietinis",
+    "pleno"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 5170,
+    "unknown": 22,
+    "readRate": 0.9957,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 598,
+      "tesseract": 38
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 17
+      },
+      "completeness": {
+        "ocr2Words": 5159,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 5170,
+        "ratio": 1.0021,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 5170,
+        "unread": 22,
+        "readRate": 0.9957
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 5143,
+        "unread": 22,
+        "readByList": 0,
+        "readRate": 0.9957
+      },
+      "fr": {
+        "name": "French",
+        "words": 22,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      34,
+      37
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 33,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "one article cut from shared pages; author and title page still to be confirmed"
+}

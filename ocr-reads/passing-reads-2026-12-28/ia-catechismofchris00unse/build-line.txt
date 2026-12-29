@@ -1,0 +1,3 @@
+ia-catechismofchris00unse 99bfb463d775 74140 words, read rate 99.76%, 20 repairs, 110 flagged
+WARNING ia-catechismofchris00unse: the output has 74140 words, OCR-2 read 73788 (100.5%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: [1, 322, 323]; leaves where OCR-2 read a run of words that the chosen lines do not have: [2]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-catechismofchris00unse: 5 lines that look like body text were taken out as a running head or page number, on leaves [6, 7, 81, 206, 322] (first: 'Catechism of Christian Doctrine'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

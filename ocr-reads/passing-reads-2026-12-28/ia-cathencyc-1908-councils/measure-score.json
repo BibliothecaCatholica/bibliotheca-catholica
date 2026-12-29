@@ -1,0 +1,182 @@
+{
+ "edition": "ia-cathencyc-1908-councils",
+ "ia": "07470918.4.emory.edu",
+ "readGate": {
+  "gate": 0.995,
+  "words": 16463,
+  "unknown": 80,
+  "readRate": 0.9951,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1986,
+   "tesseract": 64
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 45
+   },
+   "completeness": {
+    "ocr2Words": 16448,
+    "shortLeaves": [],
+    "leavesLostText": [
+     483
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 16463,
+    "ratio": 1.0009,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 16462,
+    "unread": 80,
+    "readRate": 0.9951
+   },
+   "grc": {
+    "words": 1,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 16422,
+    "unread": 78,
+    "readByList": 0,
+    "readRate": 0.9953
+   },
+   "fr": {
+    "name": "French",
+    "words": 28,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.9643
+   },
+   "la": {
+    "name": "Latin",
+    "words": 12,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.9167
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   473,
+   487
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 93,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "modem": 3,
+  "oecumenicity": 3,
+  "Grice": 1,
+  "VioUet-le-Duc": 1,
+  "I'an": 1,
+  "encyclopedic": 1,
+  "presi-d": 1,
+  "poHti-cal": 1,
+  "Rene": 1,
+  "justiceship": 1,
+  "latrodnia": 1,
+  "oUoviiAvrf": 1,
+  "E'phesinum": 1,
+  "rimSoi": 1,
+  "ivSTniavaai": 1,
+  "universalia": 1,
+  "oUovixivT": 1,
+  "6/iooucrios": 1,
+  "fleoTixos": 1,
+  "Monothel-ism": 1,
+  "chorepiscopi": 1,
+  "nullius": 1,
+  "Pharen-sis": 1,
+  "ceoumenicity": 1,
+  "co-operafors": 1,
+  "oecumenic": 1,
+  "Nicaean": 1,
+  "onstantinople": 1,
+  "post-jaclum": 1,
+  "ap-probante": 1,
+  "declarat": 1,
+  "juhere": 1,
+  "KiKeieiv": 1,
+  "aboA-e": 1,
+  "Tvirov": 1,
+  "prEecepto": 1,
+  "im-portance—for": 1,
+  "presidens": 1,
+  "definiens": 1,
+  "ilefiniens": 1,
+  "decisirum": 1,
+  "ahundanliam": 1,
+  "oecumen-icity": 1,
+  "immobilis": 1,
+  "nuUius": 1,
+  "proesulum": 1,
+  "quattuor": 1,
+  "ecu-menici": 1,
+  "Mdliodns": 1,
+  "estab": 1,
+  "Ushed": 1,
+  "Cseremoniale": 1,
+  "Patritius": 1,
+  "provisory": 1,
+  "directrix": 1,
+  "ca-remoniarum": 1,
+  "excusationum": 1,
+  "quere-larum": 1,
+  "ecclesiastiez": 1,
+  "co-oper-ative": 1,
+  "accepistis": 1,
+  "Ixxviii": 1,
+  "Stahl": 1,
+  "definitionum": 1,
+  "Conciliab": 1,
+  "prcedicantes": 1,
+  "SiarvTrda-eis": 1,
+  "Knvbvei": 1,
+  "Bea-fwt": 1,
+  "Spoi": 1,
+  "prooemium": 1,
+  "historicse": 1,
+  "Concilien-geschichte": 1,
+  "Baro-nius—republished": 1,
+  "conciliorum": 1,
+  "recentiorumCollectio": 1
+ }
+}

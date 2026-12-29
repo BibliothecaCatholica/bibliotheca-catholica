@@ -1,0 +1,270 @@
+{
+  "id": "ia-cathencyc-1909-ephesus",
+  "kind": "ocr-transcription",
+  "title": "Ephesus, Council Of (The Catholic Encyclopedia, vol. 5, 1909)",
+  "author": "",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "07470918.5.emory.edu",
+      "url": "https://archive.org/details/07470918.5.emory.edu",
+      "year": 1909,
+      "publisher": "New York, R. Appleton",
+      "ocr": "07470918.5.emory.edu_djvu.xml",
+      "ocrSha256": "09da98f0d8b71cad4d1a456e66a3255e250d7a869cfa5d3637f3800a46a3543c",
+      "leaves": [
+        555,
+        559
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 776,
+          "tesseract": 19
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 51 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (19 of 795 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 6775,
+  "unknownWords": 32,
+  "readRate": 0.9953,
+  "flaggedBlocks": 9,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Pele-cete",
+        "Asim,",
+        "christ-lich."
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "Aidin"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "Chapot,",
+        "GupE,",
+        "Cruse-Blicher,",
+        "Ephése;",
+        "Ephese",
+        "PAULY-WISSOWA,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Candi-dian,"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Stinivtcuov",
+        "Tpiix-qviaiov",
+        "pli",
+        "[0eAi-i;s]"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Candi-dian"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "con-ciliabuhtm"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Bynodicon",
+        "Traqx-diam",
+        "lrencei,",
+        "Traqædia",
+        "conciliaires",
+        "Mcmoires",
+        "Archeol.",
+        "franraise"
+      ],
+      "n": 12
+    },
+    {
+      "block": 20,
+      "words": [
+        "tV",
+        "aidevrlav",
+        "wpareia.."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "christl",
+      "reading": "christi"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Caire",
+      "reading": "Care"
+    }
+  ],
+  "text": "data/texts/ia-cathencyc-1909-ephesus.txt",
+  "sha256": "05b8bea1e930675f4c015313d83761161fcd0ad4f7f06d5a544760bdb8fa9bff",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Adassi",
+    "Akten",
+    "Altelot",
+    "Amelli",
+    "Aya",
+    "Borg",
+    "Brockhoff",
+    "Candidian",
+    "Catalonian",
+    "Comptes",
+    "Cyrilli",
+    "Ephesiaca",
+    "Ephesinum",
+    "Ephesiorum",
+    "Eugenicus",
+    "Forschungen",
+    "Gesch",
+    "Jhdt",
+    "Konzil",
+    "Koush",
+    "Kraatz",
+    "Lachanodracon",
+    "Manissa",
+    "Mansi",
+    "Mesarites",
+    "Mocius",
+    "Nestorianizing",
+    "Parabolani",
+    "Quartodeciman",
+    "Real-Encyc",
+    "Seljuk",
+    "Smyrna-Aidin",
+    "Solouk",
+    "Texte",
+    "Thracesians",
+    "Timur-Leng",
+    "Untergang",
+    "Velitr",
+    "anathématismes",
+    "caza",
+    "d'Asie",
+    "d'hist",
+    "ersten",
+    "justificatives",
+    "l'Acad",
+    "rendus",
+    "synodi",
+    "vierten",
+    "vilayet",
+    "voyageur",
+    "zum"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 6775,
+    "unknown": 32,
+    "readRate": 0.9953,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 776,
+      "tesseract": 19
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 20
+      },
+      "completeness": {
+        "ocr2Words": 6766,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 6775,
+        "ratio": 1.0013,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 6771,
+        "unread": 32,
+        "readRate": 0.9953
+      },
+      "grc": {
+        "words": 4,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6755,
+        "unread": 32,
+        "readByList": 0,
+        "readRate": 0.9953
+      },
+      "fr": {
+        "name": "French",
+        "words": 16,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      555,
+      559
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 51,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "one article cut from shared pages; author and title page still to be confirmed"
+}

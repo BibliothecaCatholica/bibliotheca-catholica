@@ -1,0 +1,880 @@
+{
+  "id": "ia-christiantrumpet00ross",
+  "kind": "ocr-transcription",
+  "title": "Christian Trumpet",
+  "author": "Gaudentius Rossi",
+  "rights": "Public domain in the USA. First published 1873; the scanned printing is of 1873.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "christiantrumpet00ross",
+      "url": "https://archive.org/details/christiantrumpet00ross",
+      "year": 1873,
+      "publisher": null,
+      "ocr": "christiantrumpet00ross_djvu.xml",
+      "ocrSha256": "ab8e6c13a5d49dbc927edd86ca159f71dd10516ed8b529c9ade46476a60cc30c",
+      "leaves": [
+        0,
+        301
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9480,
+          "tesseract": 139
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 276 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (139 of 9619 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 81895,
+  "unknownWords": 81,
+  "readRate": 0.999,
+  "flaggedBlocks": 65,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "ojroiigTit"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "sj-stematically"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "jaculd"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Massimin...59"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Salette...63",
+        "Bliard...76"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Girand....84"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Bibli-oteca"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Malaehy,",
+        "Holzhauser....172",
+        "Bobola,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "comma-nicate"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Ledi-tius,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Greve,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Tableltes"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "soci-ties,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Charn-bord"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "date'd"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "preva-lebunt."
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Massi-min"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Mel-anie."
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "infidel-ity—and"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Devoile,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "conse-erated"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "d'Oria"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Curcque:",
+        "d'Ars"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Cathe-linean"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Devoile,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "often-menfioned"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "bilo-cation"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "d'Haine,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "Fougeres,"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "hydram,",
+        "Ausonise",
+        "csedet,"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "eequus"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "ane"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "gov-en,",
+        "perfec-man"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "yor6'6-",
+        "chirographic"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "J-JL"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Vinfame,",
+        "Vinfame."
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "ex-tremities"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Edgitha,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Kiggio."
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "him-gry"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Lazza-retti",
+        "Gros-setto,",
+        "Laz-zaretti:"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Lazza-retti;"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Laz-zaretti,"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Godl...."
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Bobola!"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Bobola"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "septieme",
+        "Venfantemant."
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "car-bonari,"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "ever-in-creasing"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "per-vertest"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "man-ners,\"were"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Mig"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "Hydas-pes,"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "Firmia-nus,",
+        "Gene-brardus,"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "judgment,—tem-pus"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "ulus,"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "presideret"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "testa-mony"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Pom-bal;"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Pitig-liano,"
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "Soubi-rous;",
+        "May-enne",
+        "Pouille,"
+      ]
+    },
+    {
+      "block": 881,
+      "words": [
+        "Wur-temberg,"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Hilde-",
+        "d'Ars,"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "Washiugton",
+      "reading": "Washington"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "kiug",
+      "reading": "king"
+    },
+    {
+      "ocr": "rubeus",
+      "reading": "rubens"
+    },
+    {
+      "ocr": "Chnrch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "thaf",
+      "reading": "that"
+    },
+    {
+      "ocr": "lioly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Canori",
+      "reading": "Canon"
+    },
+    {
+      "ocr": "Verita",
+      "reading": "Venta"
+    },
+    {
+      "ocr": "W^here",
+      "reading": "Where"
+    },
+    {
+      "ocr": "latius",
+      "reading": "latins"
+    },
+    {
+      "ocr": "erea",
+      "reading": "erca"
+    },
+    {
+      "ocr": "Eugenie",
+      "reading": "Eugenic"
+    },
+    {
+      "ocr": "doiug",
+      "reading": "doing"
+    }
+  ],
+  "text": "data/texts/ia-christiantrumpet00ross.txt",
+  "sha256": "a45184af33dba7cf6ae34f74390b304ceae2c96d6dbf157dd5214679b288ee9f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Adson",
+    "Agathias",
+    "Albon",
+    "Algerines",
+    "Amedeus",
+    "Ancenis",
+    "Antichristi",
+    "Antichristo",
+    "Apocalypsim",
+    "Apostolicus",
+    "Appellatur",
+    "Archidosso",
+    "Asine",
+    "Augustburg",
+    "Avenir",
+    "Balneis",
+    "Bamburg",
+    "Barnabo",
+    "Beaulot",
+    "Beauregard",
+    "Becanus",
+    "Belluno",
+    "Bernardette",
+    "Bertine",
+    "Biondi",
+    "Birger",
+    "Bliard",
+    "Botin",
+    "Bournay",
+    "Braschi",
+    "Bricon",
+    "Bridgitine",
+    "Bruillard",
+    "Cairashi",
+    "Campagnes",
+    "Cannart",
+    "Capellari",
+    "Capetian",
+    "Capt",
+    "Carbonari",
+    "Castellani",
+    "Castigioni",
+    "Catholique",
+    "Ceretto",
+    "Chalcondyle",
+    "Chambord",
+    "Chiarormonti",
+    "Civitta",
+    "Cochin",
+    "Coluber",
+    "Constitues",
+    "Corenc",
+    "Courroisier",
+    "Cummiskey",
+    "Curicque",
+    "D'Orval",
+    "D'Orval's",
+    "Danea",
+    "Danei",
+    "Darboy",
+    "Darlington",
+    "Davion",
+    "Dealbertis",
+    "Delatrie",
+    "Demonville",
+    "Denbeigh",
+    "Depopulation",
+    "Doellinger",
+    "Doellingerite",
+    "Dominabitur",
+    "Dujardin",
+    "Ecuador",
+    "Errington",
+    "Etrurie",
+    "Eucomenius",
+    "Eutimius",
+    "Famesone",
+    "Ferretti",
+    "Freiberg",
+    "Frochon",
+    "Frohsdorf",
+    "Funalis",
+    "Fussari",
+    "Gartner",
+    "Gavazzi",
+    "Gekner",
+    "Genet",
+    "Geneve",
+    "Genga",
+    "Genzano",
+    "Gerin",
+    "Gesualda",
+    "Ghue",
+    "Gionnetti",
+    "Girand",
+    "Godefrid",
+    "Golaze",
+    "Hamale",
+    "Hemptinne",
+    "Hinemar",
+    "Holzhauser",
+    "Hospitaliers",
+    "Hypolitus",
+    "Hyppolitus",
+    "Imbert",
+    "Inferieure",
+    "Ingeburgis",
+    "Kanseler",
+    "Kruth",
+    "Labro",
+    "Lataste",
+    "Lateau",
+    "Laverdant",
+    "Lazzaretti",
+    "Lazzarists",
+    "Lazzarre",
+    "Lecce",
+    "Leyette",
+    "Limena",
+    "Lionello",
+    "Liranus",
+    "Longanau",
+    "Lubec",
+    "Maggioli",
+    "Maleton",
+    "Malvenda",
+    "Mande",
+    "Manoville",
+    "Mareno",
+    "Massabielle",
+    "Massimin",
+    "Mastai",
+    "Matarelli",
+    "Mathien",
+    "Medietate",
+    "Melanie",
+    "Menestrier",
+    "Mentana",
+    "Migremus",
+    "Milmore",
+    "Montezuma",
+    "Montoya",
+    "Moreri",
+    "Musselmen",
+    "Nabuchodnosor",
+    "Nauta",
+    "Neckton",
+    "Newsham",
+    "Notali",
+    "Nucci",
+    "O'Mahony",
+    "Olivetine",
+    "Oracolo",
+    "Orval",
+    "Ovada",
+    "Paola",
+    "Pastorini",
+    "Pedicini",
+    "Pepini",
+    "Pereyra",
+    "Piedmontese",
+    "Pinsko",
+    "Poer",
+    "Polock",
+    "Pontificii",
+    "Pontmain",
+    "Porsate",
+    "Primatius",
+    "Raux",
+    "Recvaux",
+    "Religiosus",
+    "Richaudeau",
+    "Robiano",
+    "Rodolphus",
+    "Rousselot",
+    "Rupe",
+    "Sacconi",
+    "Sachelli",
+    "Salette",
+    "Sandini",
+    "Stabia",
+    "Sternent",
+    "Sternet",
+    "Stigard",
+    "Strambi",
+    "Stuttgart",
+    "Surget",
+    "Sybill",
+    "Taegi",
+    "Taggia",
+    "Taigi",
+    "Theophilatus",
+    "Tonare",
+    "Vallemont",
+    "Vatiguerro",
+    "Vendite",
+    "Ventimiglia",
+    "Viannay",
+    "Vianney",
+    "Volksblatt",
+    "Walmesly",
+    "Werdin",
+    "Wittman",
+    "aboutira",
+    "agiographers",
+    "aliger",
+    "annorum",
+    "assumetur",
+    "bilocation",
+    "bovis",
+    "capiat",
+    "captivatus",
+    "completa",
+    "complevit",
+    "consummari",
+    "coreligionist",
+    "crise",
+    "depascet",
+    "depopulata",
+    "deseret",
+    "dilacerated",
+    "disownest",
+    "dixisse",
+    "draconis",
+    "ecraser",
+    "euphonic",
+    "euphonious",
+    "extinguet",
+    "feriant",
+    "feriunt",
+    "forewarn",
+    "fraternizing",
+    "fulminating",
+    "gubernans",
+    "hermitical",
+    "incipiat",
+    "incipite",
+    "inferi",
+    "intrepida",
+    "joanem",
+    "jram",
+    "ligione",
+    "lilii",
+    "loquor",
+    "lustrum",
+    "manking",
+    "metuendus",
+    "migremus",
+    "millium",
+    "obi",
+    "oportebit",
+    "ortodox",
+    "pellentur",
+    "petroliers",
+    "petto",
+    "plaudente",
+    "potifical",
+    "prefixum",
+    "prevalebunt",
+    "prophecied",
+    "rapax",
+    "recuperabit",
+    "reliquis",
+    "resurrectio",
+    "rostro",
+    "sanctissimi",
+    "sanctuario",
+    "similiar",
+    "sitibundus",
+    "spirit-rappers",
+    "statuet",
+    "surget",
+    "typographic",
+    "tyranni",
+    "ungue",
+    "villicationis"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 81895,
+    "unknown": 81,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9480,
+      "tesseract": 139
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 42
+      },
+      "completeness": {
+        "ocr2Words": 83198,
+        "shortLeaves": [
+          294
+        ],
+        "leavesLostText": [
+          33,
+          169,
+          277,
+          294
+        ],
+        "leavesOutOfOrder": [
+          148
+        ],
+        "outputWords": 81895,
+        "ratio": 0.9843,
+        "leavesMissingRuns": [
+          294
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 81895,
+        "unread": 81,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 81877,
+        "unread": 81,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "fr": {
+        "name": "French",
+        "words": 19,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      301
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 276,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 40,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D518: printing to be read from the title page (catalog year 1873); confirm on the title page"
+}

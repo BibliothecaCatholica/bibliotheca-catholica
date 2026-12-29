@@ -1,0 +1,117 @@
+{
+ "edition": "ia-cathencyc-1911-nicaea",
+ "ia": "07470918.11.emory.edu",
+ "readGate": {
+  "gate": 0.995,
+  "words": 3845,
+  "unknown": 18,
+  "readRate": 0.9953,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 451,
+   "tesseract": 21
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 22
+   },
+   "completeness": {
+    "ocr2Words": 3823,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 3845,
+    "ratio": 1.0058,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 3839,
+    "unread": 17,
+    "readRate": 0.9956
+   },
+   "grc": {
+    "words": 6,
+    "unread": 1,
+    "unreadForms": {
+     "θυττων": 1
+    },
+    "readRate": 0.8333
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 3833,
+    "unread": 16,
+    "readByList": 0,
+    "readRate": 0.9958
+   },
+   "fr": {
+    "name": "French",
+    "words": 6,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.8333
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   64,
+   66
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 23,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Palaeologi": 1,
+  "Yechil": 1,
+  "CuiNzET": 1,
+  "d'Asie": 1,
+  "Mosaiken": 1,
+  "encychca": 1,
+  "ofwova-iov": 1,
+  "iroTpi": 1,
+  "θυττων": 1,
+  "Nica-a": 1,
+  "QEcumeni-cal": 1,
+  "concilia-bulumoi": 1,
+  "Spos": 1,
+  "oeco-nomus": 1,
+  "HEFELE-LECLERCQ": 1,
+  "Nicæna": 1,
+  "Texte": 1,
+  "Con-cile": 1
+ }
+}

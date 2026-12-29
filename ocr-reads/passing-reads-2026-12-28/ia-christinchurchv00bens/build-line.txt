@@ -1,0 +1,2 @@
+ia-christinchurchv00bens 2867f9f33ba9 51167 words, read rate 99.79%, 169 repairs, 74 flagged
+WARNING ia-christinchurchv00bens: the output has 51167 words, OCR-2 read 51107 (100.1%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [3, 7, 10, 58]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

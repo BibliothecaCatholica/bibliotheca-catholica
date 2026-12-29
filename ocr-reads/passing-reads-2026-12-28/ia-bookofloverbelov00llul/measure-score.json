@@ -1,0 +1,137 @@
+{
+ "edition": "ia-bookofloverbelov00llul",
+ "ia": "bookofloverbelov00llul",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23126,
+  "unknown": 87,
+  "readRate": 0.9962,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2944,
+   "tesseract": 87
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 2
+   },
+   "completeness": {
+    "ocr2Words": 22956,
+    "shortLeaves": [],
+    "leavesLostText": [
+     9
+    ],
+    "leavesOutOfOrder": [
+     44
+    ],
+    "outputWords": 23126,
+    "ratio": 1.0074,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23126,
+    "unread": 87,
+    "readRate": 0.9962
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23126,
+    "unread": 87,
+    "readByList": 0,
+    "readRate": 0.9962
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   125
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Blanquerna": 13,
+  "Ramon": 8,
+  "Aloma": 5,
+  "Bugia": 4,
+  "Majorcan": 3,
+  "Randa": 3,
+  "Els": 2,
+  "Deu": 2,
+  "Desconort": 2,
+  "Miramar": 2,
+  "EvaSt": 2,
+  "comeft": 2,
+  "wouldft": 2,
+  "Wellbeloved": 2,
+  "Llull": 1,
+  "sub-ditute": 1,
+  "Picany": 1,
+  "conor": 1,
+  "Berengario": 1,
+  "Averroism": 1,
+  "Amieh": 1,
+  "Rossello": 1,
+  "templating": 1,
+  "mattins": 1,
+  "inconstancies": 1,
+  "Nombres": 1,
+  "Salamancan": 1,
+  "Blan-querna’s": 1,
+  "sufism": 1,
+  "Menendez": 1,
+  "Pelayo": 1,
+  "fai": 1,
+  "posso": 1,
+  "patire": 1,
+  "preso": 1,
+  "famme": 1,
+  "languire": 1,
+  "desioso": 1,
+  "delettoso": 1,
+  "Annegame": 1,
+  "fervency": 1,
+  "wa": 1,
+  "treasuers": 1,
+  "non-exiSlence": 1,
+  "doft": 1,
+  "per-fections,—yea": 1,
+  "ioo": 1,
+  "goeft": 1,
+  "vainglories": 1
+ }
+}

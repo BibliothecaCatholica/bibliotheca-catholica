@@ -1,0 +1,725 @@
+{
+  "id": "ia-catechismofsumma00pg",
+  "kind": "ocr-transcription",
+  "title": "Catechism of the Summa theologica of Saint Thomas Aquinas",
+  "author": "Thomas Pègues",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "catechismofsumma00pg",
+      "url": "https://archive.org/details/catechismofsumma00pg",
+      "year": 1922,
+      "publisher": "London : Burns, Oates & Washbourne",
+      "ocr": "catechismofsumma00pg_djvu.xml",
+      "ocrSha256": "f864dca2a060a8f8f018fa3b991b77ef50a31e4eb329ea0e305f49244a04a4a2",
+      "leaves": [
+        2,
+        343
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11337,
+          "tesseract": 401
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (401 of 11738 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 91763,
+  "unknownWords": 75,
+  "readRate": 0.9992,
+  "flaggedBlocks": 71,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Deriventur"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "JUL14l97i)"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Pegues"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Theologicam"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "insistency"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "j^g"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "i5o"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "l8l"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "bility;"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "ig2"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "CHA*iTITY"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "LVl."
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "IVIan"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "inHis"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "impHes"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "denaturalize"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "(Xn.4,"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "OZy*."
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "fneant"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "thei'e"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Orderof"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "inscrutability"
+      ]
+    },
+    {
+      "block": 1124,
+      "words": [
+        "Forti-tude—Temperance."
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "(XXIL-XLVHL)."
+      ]
+    },
+    {
+      "block": 1726,
+      "words": [
+        "divinize"
+      ]
+    },
+    {
+      "block": 1738,
+      "words": [
+        "6;CXn.3)."
+      ]
+    },
+    {
+      "block": 1905,
+      "words": [
+        "hebetude"
+      ]
+    },
+    {
+      "block": 2058,
+      "words": [
+        "divinizes"
+      ]
+    },
+    {
+      "block": 2068,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 2070,
+      "words": [
+        "himselj"
+      ]
+    },
+    {
+      "block": 2087,
+      "words": [
+        "outbalances"
+      ]
+    },
+    {
+      "block": 2137,
+      "words": [
+        "excelleiice^"
+      ]
+    },
+    {
+      "block": 2424,
+      "words": [
+        "torpidity"
+      ]
+    },
+    {
+      "block": 2509,
+      "words": [
+        "his'acts"
+      ]
+    },
+    {
+      "block": 2669,
+      "words": [
+        "Ohj."
+      ]
+    },
+    {
+      "block": 2746,
+      "words": [
+        "acquittance"
+      ]
+    },
+    {
+      "block": 2833,
+      "words": [
+        "genuflexion,"
+      ]
+    },
+    {
+      "block": 2851,
+      "words": [
+        "utilize"
+      ]
+    },
+    {
+      "block": 2898,
+      "words": [
+        "avoid^with"
+      ]
+    },
+    {
+      "block": 2943,
+      "words": [
+        "well-bein^"
+      ]
+    },
+    {
+      "block": 2945,
+      "words": [
+        "r6le"
+      ]
+    },
+    {
+      "block": 2987,
+      "words": [
+        "acquittance"
+      ]
+    },
+    {
+      "block": 3123,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 3274,
+      "words": [
+        "avengement,",
+        "avengement"
+      ]
+    },
+    {
+      "block": 3357,
+      "words": [
+        "corre-spotuis"
+      ]
+    },
+    {
+      "block": 3492,
+      "words": [
+        "transcendency"
+      ]
+    },
+    {
+      "block": 3630,
+      "words": [
+        "superexalted"
+      ]
+    },
+    {
+      "block": 3911,
+      "words": [
+        "Hfe;"
+      ]
+    },
+    {
+      "block": 3983,
+      "words": [
+        "permanency"
+      ]
+    },
+    {
+      "block": 4052,
+      "words": [
+        "defrocked"
+      ]
+    },
+    {
+      "block": 4059,
+      "words": [
+        "con-fected"
+      ]
+    },
+    {
+      "block": 4065,
+      "words": [
+        "confected"
+      ]
+    },
+    {
+      "block": 4171,
+      "words": [
+        "thename"
+      ]
+    },
+    {
+      "block": 4296,
+      "words": [
+        "prohibitory",
+        "diriment"
+      ]
+    },
+    {
+      "block": 4297,
+      "words": [
+        "prohibitory"
+      ]
+    },
+    {
+      "block": 4298,
+      "words": [
+        "pro-hibitory"
+      ]
+    },
+    {
+      "block": 4303,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4304,
+      "words": [
+        "impotency",
+        "diriment"
+      ]
+    },
+    {
+      "block": 4306,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4307,
+      "words": [
+        "diriment",
+        "impo-tency,"
+      ]
+    },
+    {
+      "block": 4308,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4309,
+      "words": [
+        "clandestinity."
+      ]
+    },
+    {
+      "block": 4310,
+      "words": [
+        "clandestinity?"
+      ]
+    },
+    {
+      "block": 4313,
+      "words": [
+        "{Codcy"
+      ]
+    },
+    {
+      "block": 4348,
+      "words": [
+        "ofthe"
+      ]
+    },
+    {
+      "block": 4489,
+      "words": [
+        "spiritualise"
+      ]
+    },
+    {
+      "block": 4498,
+      "words": [
+        "scnsihiliiy"
+      ]
+    },
+    {
+      "block": 4500,
+      "words": [
+        "aeriform,"
+      ]
+    },
+    {
+      "block": 4608,
+      "words": [
+        "perpetuum"
+      ]
+    },
+    {
+      "block": 4610,
+      "words": [
+        "Ptintid"
+      ]
+    },
+    {
+      "block": 4617,
+      "words": [
+        "QUtEN"
+      ]
+    }
+  ],
+  "corrections": 48,
+  "correctionList": [
+    {
+      "ocr": "Tuomas",
+      "reading": "Thomas"
+    },
+    {
+      "ocr": "Siimma",
+      "reading": "Summa"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "mysteiy",
+      "reading": "mystery"
+    },
+    {
+      "ocr": "God^s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "God^s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "tnan",
+      "reading": "trian"
+    },
+    {
+      "ocr": "God^s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "w^hereas",
+      "reading": "whereas"
+    },
+    {
+      "ocr": "one^s",
+      "reading": "ones"
+    },
+    {
+      "ocr": "man^s",
+      "reading": "mans"
+    },
+    {
+      "ocr": "man^s",
+      "reading": "mans"
+    },
+    {
+      "ocr": "infallihle",
+      "reading": "infallible"
+    },
+    {
+      "ocr": "infallihle",
+      "reading": "infallible"
+    },
+    {
+      "ocr": "rehes",
+      "reading": "relies"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "man^s",
+      "reading": "mans"
+    },
+    {
+      "ocr": "one*s",
+      "reading": "ones"
+    },
+    {
+      "ocr": "w^hether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "fihal",
+      "reading": "filial"
+    },
+    {
+      "ocr": "Lord^s",
+      "reading": "Lords"
+    },
+    {
+      "ocr": "v^^ater",
+      "reading": "vater"
+    },
+    {
+      "ocr": "onc^s",
+      "reading": "oncs"
+    },
+    {
+      "ocr": "one^s",
+      "reading": "ones"
+    },
+    {
+      "ocr": "tow^ards",
+      "reading": "towards"
+    },
+    {
+      "ocr": "one^s",
+      "reading": "ones"
+    },
+    {
+      "ocr": "God*s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "law^fully",
+      "reading": "lawfully"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "tnan",
+      "reading": "trian"
+    },
+    {
+      "ocr": "Christ*s",
+      "reading": "Christs"
+    },
+    {
+      "ocr": "capabihty",
+      "reading": "capability"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "antl",
+      "reading": "anti"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Lord^s",
+      "reading": "Lords"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^hereas",
+      "reading": "whereas"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "betw^een",
+      "reading": "between"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    }
+  ],
+  "text": "data/texts/ia-catechismofsumma00pg.txt",
+  "sha256": "bbeedd06ac13525d60d3e7820fc7b5c252847eb9d685c40c6ecba6a78be754e2",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 91763,
+    "unknown": 75,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11337,
+      "tesseract": 401
+    },
+    "scripts": {
+      "latin": {
+        "words": 91763,
+        "unread": 75,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 91791,
+        "unread": 75,
+        "readByList": 0,
+        "readRate": 0.9992
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      343
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D424: London: Burns, Oates & Washbourne, 1922; confirm on the title page"
+}

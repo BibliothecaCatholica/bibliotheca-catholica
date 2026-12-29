@@ -1,0 +1,145 @@
+{
+ "edition": "ia-canonicalelectio00gall",
+ "ia": "canonicalelectio00gall",
+ "readGate": {
+  "gate": 0.995,
+  "words": 43066,
+  "unknown": 50,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4589,
+   "tesseract": 43
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 20
+   },
+   "completeness": {
+    "ocr2Words": 46883,
+    "shortLeaves": [
+     8
+    ],
+    "leavesLostText": [
+     8
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 43066,
+    "ratio": 0.9186,
+    "leavesMissingRuns": [
+     8
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 43066,
+    "unread": 50,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 43037,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.9988
+   },
+   "fr": {
+    "name": "French",
+    "words": 29,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   131
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 216,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 9,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "commode": 2,
+  "scru-tineers": 2,
+  "isae": 1,
+  "Baitimorensis": 1,
+  "Osuf.1": 1,
+  "Cancellar": 1,
+  "pro-mulgated—and": 1,
+  "institu": 1,
+  "patrona'tus": 1,
+  "consulta-tive": 1,
+  "quasi-intoxi-cated": 1,
+  "electionibus": 1,
+  "justo\":3": 1,
+  "5Sigis": 1,
+  "TConsti": 1,
+  "tole-rati": 1,
+  "evi-tanda": 1,
+  "priva": 1,
+  "abbreviate": 1,
+  "3Turrecrem": 1,
+  "beneficies": 1,
+  "ineligi-bility": 1,
+  "prel-acies": 1,
+  "praeb": 1,
+  "superior—notwith-standing": 1,
+  "extraju-dicial": 1,
+  "elec": 1,
+  "Lavonus": 1,
+  "sanior": 1,
+  "ofttwo-thirds": 1,
+  "detestabile": 1,
+  "prel": 1,
+  "Bisnops-eleet": 1,
+  "scru-tineer": 1,
+  "Exclu-siva": 1,
+  "confirmatione": 1,
+  "Laytnann": 1,
+  "Ojetti": 1,
+  "Consequcndum": 1,
+  "Sep-tentrionalis": 1,
+  "Excardinatione": 1,
+  "Creatione": 1,
+  "Congregatione": 1,
+  "Metropolitis": 1,
+  "Mixtae": 1,
+  "Sanatione": 1,
+  "Introductione": 1,
+  "dW": 1
+ }
+}

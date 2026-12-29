@@ -1,0 +1,252 @@
+{
+  "id": "ia-cathencyc-1911-nicaea",
+  "kind": "ocr-transcription",
+  "title": "Nicaea, Councils Of (The Catholic Encyclopedia, vol. 11, 1911)",
+  "author": "",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "07470918.11.emory.edu",
+      "url": "https://archive.org/details/07470918.11.emory.edu",
+      "year": 1911,
+      "publisher": "New York, R. Appleton",
+      "ocr": "07470918.11.emory.edu_djvu.xml",
+      "ocrSha256": "e07bd0403485de8954ec6b11194787f6b9ea6d213d132c17770146654c2b354e",
+      "leaves": [
+        64,
+        66
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 447,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 23 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 472 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 3842,
+  "unknownWords": 17,
+  "readRate": 0.9956,
+  "flaggedBlocks": 9,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Palaeologi.",
+        "Yechil-"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "CuiNzET,",
+        "d'Asie,",
+        "Mosaiken"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "encychca\","
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "[ofwova-iov",
+        "iroTpi],"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "θυττων"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Nica-a."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "concilia-bulumoi",
+        "Spos,"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "oeco-nomus."
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "HEFELE-LECLERCQ,",
+        "Nicæna",
+        "Texte",
+        "Con-cile"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "metropohtan",
+      "reading": "metropolitan"
+    },
+    {
+      "ocr": "Vinccntius",
+      "reading": "Vincentius"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "Charlemagrie",
+      "reading": "Charlemagne"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    }
+  ],
+  "text": "data/texts/ia-cathencyc-1911-nicaea.txt",
+  "sha256": "c56f3be3793a1ddf48c4dca8bb8b5b3c13e3cfae36ba1078f75e6e3921556dd2",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Botaniates",
+    "Brusa",
+    "Contz",
+    "Djami",
+    "Donnus",
+    "Erthogrul",
+    "Gelzer",
+    "Geog",
+    "Ghemlek",
+    "Isnik",
+    "Koimesis",
+    "Lapsi",
+    "Lascari",
+    "Magnaura",
+    "Mineure",
+    "Orkhan",
+    "Syrische",
+    "Turquie",
+    "impeditis",
+    "ordinationem",
+    "sandjak",
+    "sedibus",
+    "vilayet"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 3842,
+    "unknown": 17,
+    "readRate": 0.9956,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 447,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 23
+      },
+      "completeness": {
+        "ocr2Words": 3823,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 3842,
+        "ratio": 1.005,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 3836,
+        "unread": 16,
+        "readRate": 0.9958
+      },
+      "grc": {
+        "words": 6,
+        "unread": 1,
+        "unreadForms": {
+          "θυττων": 1
+        },
+        "readRate": 0.8333
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 3830,
+        "unread": 15,
+        "readByList": 0,
+        "readRate": 0.9961
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8333
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      64,
+      66
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 23,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "one article cut from shared pages; author and title page still to be confirmed"
+}

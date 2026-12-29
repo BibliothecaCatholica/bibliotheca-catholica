@@ -1,0 +1,2 @@
+ia-bwb_t4-ahw-678 0774ebe34b67 40803 words, read rate 99.69%, 12 repairs, 79 flagged
+WARNING ia-bwb_t4-ahw-678: the output has 40803 words, OCR-2 read 40631 (100.4%); leaves with much less text than OCR-2: [1]; leaves with 20 or more words of OCR-2's text missing from the output: [1, 16]; leaves where OCR-2 read a run of words that the chosen lines do not have: [1, 34]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

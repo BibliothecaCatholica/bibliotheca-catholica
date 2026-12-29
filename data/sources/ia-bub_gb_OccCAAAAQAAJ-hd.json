@@ -1,0 +1,2407 @@
+{
+  "id": "ia-bub_gb_OccCAAAAQAAJ-hd",
+  "kind": "ocr-transcription",
+  "title": "A treatise on the true devotion to the blessed virgin, tr. by F.W. Faber",
+  "author": "Louis-Marie Grignion de Montfort",
+  "rights": "Public domain in the USA. First published 1843; the scanned printing is of 1863.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bub_gb_OccCAAAAQAAJ",
+      "url": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
+      "year": 1863,
+      "publisher": "Burns & Lambert",
+      "ocr": "bub_gb_OccCAAAAQAAJ_djvu.xml",
+      "ocrSha256": "fddf06b9581bc3c4bb4dd561bc153c5b7890b67270a38c4f78ce57536b616b38",
+      "leaves": [
+        4,
+        209
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4696,
+          "tesseract": 1766
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 111 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (1766 of 6462 lines). The scanner's \"Digitized by Google\" stamp was dropped on 189 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 48779,
+  "unknownWords": 263,
+  "readRate": 0.9946,
+  "flaggedBlocks": 100,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "LOmS-HAEEB,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Pbbfags",
+        "Fbbxoh",
+        "£DJxunr...."
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "ofhces"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Ftactices."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Sdvre,"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "mestic"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "PrU$to/tka"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Clorivi-"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "examinatur."
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Laurent-sur-Sevre"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "cidi"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "im-measnrable;"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "es-peoially",
+        "ca-thedrab"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "firuitfiil"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "isnot",
+        "maysayihat"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "firee-tliinkers"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "hcereditarej"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "parturio",
+        "formetur",
+        "callsthedeath",
+        "ofthejuat",
+        "com-plaoence"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "singu-hir"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "CEcolampadius"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "fifiy-eighth",
+        "cwitatenij"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "hisidiaheris"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "ti-iumph."
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "sagitte"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "feai-ing,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "exspectavL"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "NonprcBmnuxt"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "meâ",
+        "tar-dfistis;",
+        "quserite"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "defi-ciat",
+        "arà",
+        "con-summationis",
+        "oonsummatus"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "accijnenSy"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Bonaventore,",
+        "subjeots",
+        "immambficiufUuryet",
+        "siilj^iciuntur^"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "gluttou-ous"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "dejects."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "seoond,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "be-heve"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Peccavi",
+        "fiJae,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "prac-tioe.",
+        "ianidUgoL"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "tlu-ee",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "conse-erated"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "eommu-nioate"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "aquissimum",
+        "ipsoa",
+        "per-petumn"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "compa-ravit,",
+        "tmitj"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "oth^",
+        "dul-dren,",
+        "pla-cUa",
+        "fado",
+        "-eept"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "gratie,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "gratisB"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Im^gitorem",
+        "graiioB",
+        "fiuasiL"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "commti-nicates"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "scru-polons"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "jAerartida",
+        "so-lidiiy",
+        "Tbeatin",
+        "well-kuown"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "perse-cntions"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "magm",
+        "voleiitiy^"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "In-fiamate"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "chilf-dren",
+        "en«gaged"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "sa-tis&ctory",
+        "greaisr",
+        "Kbythispraor"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Akpractioe:",
+        "Maryholdsyonup,",
+        "efluant;",
+        "de-imttdamonesj",
+        "nenoceant;",
+        "FHHrnn^"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "fii-m"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "aneoram",
+        "Migarmu.",
+        "FiddU",
+        "permaneti",
+        "diligOj",
+        "re-l|Mmsible"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "ex-trane,",
+        "Digi"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "defen-sionem",
+        "possidens,",
+        "eahoe"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "in-dostries^"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Digitized",
+        "iqakitualit",
+        "treai",
+        "Therepro-bate",
+        "cer-tain",
+        "iyeslr",
+        "aotonly",
+        "ibrearditfidfor"
+      ],
+      "n": 11
+    },
+    {
+      "block": 265,
+      "words": [
+        "predes-tuuito"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "dioitia"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Guerio,",
+        "JMiiare",
+        "9imt",
+        "Aln'oha",
+        "qm^"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "custo-diunt"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "McUedicti",
+        "amnea",
+        "nant"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "dilesA^",
+        "auUm",
+        "liabui;",
+        "conse-erated",
+        "hereditare."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "ej^abmtur",
+        "gloritAuniwr;",
+        "mperexaltaium"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "genera-tionibns",
+        "impleminij",
+        "indniaminij",
+        "eariarimiy",
+        "^Gome,",
+        "rqpeats",
+        "bimini",
+        "Jngwn"
+      ],
+      "n": 10
+    },
+    {
+      "block": 289,
+      "words": [
+        "ihe",
+        "fdDiow",
+        "'yovL"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "detinetj"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "siff-naculum"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "conso-.",
+        "tiiat"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "intulis-tis",
+        "differ-emse",
+        "moidd"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "partici-patiou",
+        "so-journ"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "No-verim"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "p7xe8idiimu"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Proliibentur",
+        "italice",
+        "catenates",
+        "exprimentia.",
+        "libelli",
+        "prescribentur.",
+        "Confraternitates",
+        "catennlas"
+      ],
+      "n": 16
+    },
+    {
+      "block": 322,
+      "words": [
+        "gaUey-slaves,",
+        "damnantur",
+        "extinguantur.",
+        "Societatibus",
+        "ritum",
+        "quodeumque",
+        "mancipatum",
+        "ejusmodi"
+      ],
+      "n": 13
+    },
+    {
+      "block": 326,
+      "words": [
+        "i>trtim»",
+        "projiciamus",
+        "l7ijice",
+        "compedes",
+        "subjke",
+        "hunierum",
+        "abjicias",
+        "fUius"
+      ],
+      "n": 12
+    },
+    {
+      "block": 328,
+      "words": [
+        "shi-very",
+        "Tronsou,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "puflfed-up",
+        "Am-boise",
+        "Qhrist,",
+        "venio,",
+        "vohmtatem",
+        "gratiae.",
+        "solummodh",
+        "magnijicus"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Capistran,",
+        "Fruitoflife."
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "securè",
+        "facias,",
+        "propinquum",
+        "oetenm",
+        "acediarij"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "anen-tion,"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "j^i«mma^tni£72^ic^ic)m&t4«|",
+        "metet."
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Benzonius,",
+        "brachio",
+        "dispersit",
+        "superhos",
+        "sni."
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "aguntur^"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "exsultet"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "en^mes,",
+        "denl,"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "commovebitur.",
+        "Accipio",
+        "prabe"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "ancilta"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "'Tmui",
+        "dimittam",
+        "introducam"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Bcmai^d,",
+        "Ilcec",
+        "meamaodma",
+        "jiduda^",
+        "lioec"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "adoremus,",
+        "respicias,",
+        "videant",
+        "aquitates",
+        "iniquo",
+        "doloso",
+        "erue",
+        "tet"
+      ],
+      "n": 11
+    },
+    {
+      "block": 369,
+      "words": [
+        "Tinity,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "terior"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "oonductest,",
+        "nourishest",
+        "proteotest,"
+      ]
+    }
+  ],
+  "corrections": 351,
+  "correctionList": [
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "aseetical",
+      "reading": "ascetical"
+    },
+    {
+      "ocr": "Saiut",
+      "reading": "Saint"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Bome",
+      "reading": "Borne"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiiry",
+      "reading": "fury"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "wonderfiil",
+      "reading": "wonderful"
+    },
+    {
+      "ocr": "honouriug",
+      "reading": "honouring"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "Monsieiir",
+      "reading": "Monsieur"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "faithfiil",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "sanctuaiy",
+      "reading": "sanctuary"
+    },
+    {
+      "ocr": "Slie",
+      "reading": "She"
+    },
+    {
+      "ocr": "compeUed",
+      "reading": "compelled"
+    },
+    {
+      "ocr": "fiilly",
+      "reading": "fully"
+    },
+    {
+      "ocr": "miUions",
+      "reading": "millions"
+    },
+    {
+      "ocr": "chiirch",
+      "reading": "church"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "foimd",
+      "reading": "found"
+    },
+    {
+      "ocr": "tiim",
+      "reading": "tum"
+    },
+    {
+      "ocr": "nnderstand",
+      "reading": "understand"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "eontinued",
+      "reading": "continued"
+    },
+    {
+      "ocr": "inasmnch",
+      "reading": "inasmuch"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "commimicated",
+      "reading": "communicated"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "Bonaventnre",
+      "reading": "Bonaventure"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "cliild",
+      "reading": "child"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "vohis",
+      "reading": "vobis"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "imknown",
+      "reading": "unknown"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "scliisms",
+      "reading": "schisms"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "tuiim",
+      "reading": "tuum"
+    },
+    {
+      "ocr": "mnch",
+      "reading": "much"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Esan",
+      "reading": "Esau"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "Neitlier",
+      "reading": "Neither"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "fiirther",
+      "reading": "further"
+    },
+    {
+      "ocr": "Tliee",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "Tliee",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "lieretics",
+      "reading": "heretics"
+    },
+    {
+      "ocr": "tliousand",
+      "reading": "thousand"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "zternum",
+      "reading": "æternum"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "straiglit",
+      "reading": "straight"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "wben",
+      "reading": "when"
+    },
+    {
+      "ocr": "qnit",
+      "reading": "quit"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "iUam",
+      "reading": "illam"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "ecee",
+      "reading": "ecce"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "devotiou",
+      "reading": "devotion"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "renounee",
+      "reading": "renounce"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "facihty",
+      "reading": "facility"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "imworthiness",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "aceount",
+      "reading": "account"
+    },
+    {
+      "ocr": "eame",
+      "reading": "came"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "repeUed",
+      "reading": "repelled"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Medjator",
+      "reading": "Mediator"
+    },
+    {
+      "ocr": "briug",
+      "reading": "bring"
+    },
+    {
+      "ocr": "Becanse",
+      "reading": "Because"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "humilify",
+      "reading": "humility"
+    },
+    {
+      "ocr": "snfficient",
+      "reading": "sufficient"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "be*cause",
+      "reading": "because"
+    },
+    {
+      "ocr": "mirade",
+      "reading": "miracle"
+    },
+    {
+      "ocr": "diabohcal",
+      "reading": "diabolical"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "n^ore",
+      "reading": "nore"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "imcovering",
+      "reading": "uncovering"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "chents",
+      "reading": "clients"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ehange",
+      "reading": "change"
+    },
+    {
+      "ocr": "elients",
+      "reading": "clients"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "eheered",
+      "reading": "cheered"
+    },
+    {
+      "ocr": "profoimd",
+      "reading": "profound"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "abont",
+      "reading": "about"
+    },
+    {
+      "ocr": "elient",
+      "reading": "client"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "contraiy",
+      "reading": "contrary"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "iiar",
+      "reading": "liar"
+    },
+    {
+      "ocr": "famiharly",
+      "reading": "familiarly"
+    },
+    {
+      "ocr": "hohly",
+      "reading": "holily"
+    },
+    {
+      "ocr": "eqnal",
+      "reading": "equal"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "eonforms",
+      "reading": "conforms"
+    },
+    {
+      "ocr": "fhough",
+      "reading": "though"
+    },
+    {
+      "ocr": "gratefiil",
+      "reading": "grateful"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Christiau",
+      "reading": "Christian"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "fresli",
+      "reading": "fresh"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "bou^t",
+      "reading": "bout"
+    },
+    {
+      "ocr": "eonsecrate",
+      "reading": "consecrate"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tmion",
+      "reading": "union"
+    },
+    {
+      "ocr": "quibns",
+      "reading": "quibus"
+    },
+    {
+      "ocr": "approaeh",
+      "reading": "approach"
+    },
+    {
+      "ocr": "imworthy",
+      "reading": "unworthy"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "confidenee",
+      "reading": "confidence"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "vietory",
+      "reading": "victory"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "aninia",
+      "reading": "anima"
+    },
+    {
+      "ocr": "Dominurn",
+      "reading": "Dominum"
+    },
+    {
+      "ocr": "Motlier",
+      "reading": "Mother"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "althongh",
+      "reading": "although"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "tranqnilly",
+      "reading": "tranquilly"
+    },
+    {
+      "ocr": "perliaps",
+      "reading": "perhaps"
+    },
+    {
+      "ocr": "jnst",
+      "reading": "just"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "imite",
+      "reading": "unite"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "throngh",
+      "reading": "through"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hbel",
+      "reading": "libel"
+    },
+    {
+      "ocr": "refiited",
+      "reading": "refuted"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "necessify",
+      "reading": "necessity"
+    },
+    {
+      "ocr": "voeation",
+      "reading": "vocation"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "anirno",
+      "reading": "animo"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "nuTf",
+      "reading": "nuTt"
+    },
+    {
+      "ocr": "eonversion",
+      "reading": "conversion"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "faitliful",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "tal^e",
+      "reading": "tale"
+    },
+    {
+      "ocr": "motlier",
+      "reading": "mother"
+    },
+    {
+      "ocr": "experienee",
+      "reading": "experience"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "fidelify",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "pimishing",
+      "reading": "punishing"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "worid",
+      "reading": "world"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eannot",
+      "reading": "cannot"
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "eritical",
+      "reading": "critical"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "hberal",
+      "reading": "liberal"
+    },
+    {
+      "ocr": "wbat",
+      "reading": "what"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "eurseth",
+      "reading": "curseth"
+    },
+    {
+      "ocr": "contraiy",
+      "reading": "contrary"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "eare",
+      "reading": "care"
+    },
+    {
+      "ocr": "easa",
+      "reading": "casa"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "fatlier",
+      "reading": "father"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "dweUing",
+      "reading": "dwelling"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "pnre",
+      "reading": "pure"
+    },
+    {
+      "ocr": "mueh",
+      "reading": "much"
+    },
+    {
+      "ocr": "Motber",
+      "reading": "Mother"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "imhappy",
+      "reading": "unhappy"
+    },
+    {
+      "ocr": "coutent",
+      "reading": "content"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "decli",
+      "reading": "decii"
+    },
+    {
+      "ocr": "fhem",
+      "reading": "them"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "suceour",
+      "reading": "succour"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "sueh",
+      "reading": "such"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "wliite",
+      "reading": "white"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "imderstands",
+      "reading": "understands"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Peceatores",
+      "reading": "Peccatores"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "fiattened",
+      "reading": "flattened"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "beeause",
+      "reading": "because"
+    },
+    {
+      "ocr": "w^ill",
+      "reading": "will"
+    },
+    {
+      "ocr": "exxx",
+      "reading": "cxxx"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "imtil",
+      "reading": "until"
+    },
+    {
+      "ocr": "totani",
+      "reading": "totam"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "pnre",
+      "reading": "pure"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "tiius",
+      "reading": "tuus"
+    },
+    {
+      "ocr": "aninia",
+      "reading": "anima"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "steUa",
+      "reading": "stella"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tbemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliought",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "preserv^e",
+      "reading": "preserve"
+    },
+    {
+      "ocr": "cliain",
+      "reading": "chain"
+    },
+    {
+      "ocr": "patu",
+      "reading": "path"
+    },
+    {
+      "ocr": "cbildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "Tliirdly",
+      "reading": "Thirdly"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "tbink",
+      "reading": "think"
+    },
+    {
+      "ocr": "foUowing",
+      "reading": "following"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlirone",
+      "reading": "throne"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "Rosaiy",
+      "reading": "Rosary"
+    },
+    {
+      "ocr": "relisli",
+      "reading": "relish"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "uectar",
+      "reading": "nectar"
+    },
+    {
+      "ocr": "nrgently",
+      "reading": "urgently"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Praetices",
+      "reading": "Practices"
+    },
+    {
+      "ocr": "stmt",
+      "reading": "sunt"
+    },
+    {
+      "ocr": "conrageous",
+      "reading": "courageous"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "nnion",
+      "reading": "union"
+    },
+    {
+      "ocr": "sanie",
+      "reading": "same"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hnmility",
+      "reading": "humility"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "nnto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "ejns",
+      "reading": "ejus"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "veriite",
+      "reading": "venite"
+    },
+    {
+      "ocr": "tast",
+      "reading": "fast"
+    },
+    {
+      "ocr": "fhanks",
+      "reading": "thanks"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "heav^y",
+      "reading": "heavy"
+    }
+  ],
+  "text": "data/texts/ia-bub_gb_OccCAAAAQAAJ-hd.txt",
+  "sha256": "e7821388a108fee0ec1870faa14569b507cddd7f2f53d3f41985f4e06d3a6223",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accepi",
+    "Amboise",
+    "Baptismate",
+    "Bathsebee",
+    "Birbac",
+    "Blain",
+    "Congreganists",
+    "Couronne",
+    "Creati",
+    "Esclavage",
+    "Excellentiorem",
+    "Grignon",
+    "Laborastis",
+    "Langeac",
+    "Mancipia",
+    "Noverim",
+    "Odilon",
+    "Olier",
+    "Phalacius",
+    "Traham",
+    "Vautier",
+    "ablactatus",
+    "abrenuntiare",
+    "absconditis",
+    "addicere",
+    "adjutor",
+    "administrantur",
+    "aggrandise",
+    "alveo",
+    "amaritudinibus",
+    "ardeat",
+    "armatus",
+    "bail",
+    "benedictam",
+    "cadens",
+    "calcaneo",
+    "capiat",
+    "chisellings",
+    "circuibunt",
+    "cogitatione",
+    "cohortabitur",
+    "collaudare",
+    "concalescat",
+    "confection",
+    "confraternitatibus",
+    "consiliis",
+    "conveniens",
+    "credideris",
+    "cupio",
+    "currite",
+    "debiles",
+    "delectetur",
+    "demonstro",
+    "desideria",
+    "devotum",
+    "dilecta",
+    "diunt",
+    "dominabitur",
+    "effluite",
+    "elati",
+    "elevatum",
+    "exaltatum",
+    "exaltavi",
+    "excrescat",
+    "exterminator",
+    "ferveat",
+    "finium",
+    "flagret",
+    "fugam",
+    "impium",
+    "incalescite",
+    "inveniar",
+    "laudi",
+    "legit",
+    "luctari",
+    "magnificet",
+    "mancipio",
+    "mancipiorum",
+    "mandatis",
+    "mansuros",
+    "morior",
+    "mumble",
+    "numismata",
+    "offensam",
+    "offerendum",
+    "omittere",
+    "optimus",
+    "pacifica",
+    "pergitis",
+    "pinguedine",
+    "pompis",
+    "posuerit",
+    "properate",
+    "pulcherrimus",
+    "redeat",
+    "repleatur",
+    "repletur",
+    "sacrata",
+    "schiavi",
+    "sentiebam",
+    "simplicitas",
+    "solidest",
+    "thesaurizat",
+    "trickeries",
+    "trusteeship",
+    "veniendi",
+    "vertam",
+    "vesperam",
+    "videam",
+    "vovent",
+    "vovimus"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 48779,
+    "unknown": 263,
+    "readRate": 0.9946,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4696,
+      "tesseract": 1766
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 91
+      },
+      "completeness": {
+        "ocr2Words": 48654,
+        "shortLeaves": [],
+        "leavesLostText": [
+          155,
+          166,
+          169
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 48779,
+        "ratio": 1.0026,
+        "leavesMissingRuns": [
+          4
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 48779,
+        "unread": 263,
+        "readRate": 0.9946
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48588,
+        "unread": 257,
+        "readByList": 0,
+        "readRate": 0.9947
+      },
+      "la": {
+        "name": "Latin",
+        "words": 171,
+        "unread": 3,
+        "readByList": 3,
+        "readRate": 0.9825
+      },
+      "fr": {
+        "name": "French",
+        "words": 26,
+        "unread": 3,
+        "readByList": 0,
+        "readRate": 0.8846
+      },
+      "it": {
+        "name": "Italian",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      4,
+      209
+    ],
+    "scanStamps": {
+      "linesDropped": 189,
+      "cutFromLines": [
+        "t Digitized by Google"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 111,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  }
+}

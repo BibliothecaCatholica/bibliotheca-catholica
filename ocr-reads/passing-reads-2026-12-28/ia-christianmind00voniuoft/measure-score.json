@@ -1,0 +1,142 @@
+{
+ "edition": "ia-christianmind00voniuoft",
+ "ia": "christianmind00voniuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 42697,
+  "unknown": 68,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5366,
+   "tesseract": 104
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 42738,
+    "shortLeaves": [
+     2
+    ],
+    "leavesLostText": [
+     2
+    ],
+    "outputWords": 42697,
+    "ratio": 0.999,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 42697,
+    "unread": 68,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 42697,
+    "unread": 68,
+    "readByList": 0,
+    "readRate": 0.9984
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   229
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "lifegiving": 3,
+  "Vic": 2,
+  "vitalities": 2,
+  "bilateral": 2,
+  "unilateral": 2,
+  "spiritistic": 2,
+  "Digitized": 1,
+  "IVIicrosoft": 1,
+  "attestatione": 1,
+  "censoris": 1,
+  "deputati": 1,
+  "Buckfastriensi": 1,
+  "Anschario": 1,
+  "Vonier": 1,
+  "exaratum": 1,
+  "permittimus": 1,
+  "Sublaci": 1,
+  "sigilli": 1,
+  "Frihurgi": 1,
+  "Brisgoviac": 1,
+  "Buckfast": 1,
+  "Foreword": 1,
+  "fullgrown": 1,
+  "tellect": 1,
+  "supercreation": 1,
+  "incomprehensibly": 1,
+  "etherial": 1,
+  "containment": 1,
+  "rabbinic": 1,
+  "wholeheartedly": 1,
+  "all-suffi-ciency": 1,
+  "noire": 1,
+  "eminentiae": 1,
+  "xzicrc": 1,
+  "xzimq": 1,
+  "causa-tive": 1,
+  "xTiafxa": 1,
+  "Pleroma": 1,
+  "mutualities": 1,
+  "dition": 1,
+  "survivance": 1,
+  "selfconsciousness": 1,
+  "selfconscious": 1,
+  "osculo": 1,
+  "permanency": 1,
+  "tritmiphans": 1,
+  "militans": 1,
+  "triiimphans": 1,
+  "illtreated": 1,
+  "assessorial": 1,
+  "specialissinia": 1,
+  "specia-lissinia": 1,
+  "antinominian": 1,
+  "vzscerzbus": 1,
+  "Divisus": 1,
+  "apostrophy": 1,
+  "baptizati": 1,
+  "vaingloryings": 1,
+  "lubri-cities": 1,
+  "coigne": 1,
+  "enthronisation": 1
+ }
+}

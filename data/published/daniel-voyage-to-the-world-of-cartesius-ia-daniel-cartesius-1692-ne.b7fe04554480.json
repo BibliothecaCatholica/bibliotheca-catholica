@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-daniel-cartesius-1692-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.b7fe04554480.epub"
+  },
+  "fringe": false,
+  "slug": "daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.b7fe04554480",
+  "title": "A Voyage to the World of Cartesius",
+  "author": "Gabriel Daniel",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-daniel-cartesius-1692-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "daniel-voyage-to-the-world-of-cartesius",
+  "editionId": "ia-daniel-cartesius-1692-ne",
+  "hostedEditionId": "ia-daniel-cartesius-1692-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.b7fe04554480.epub",
+    "bytes": 547257,
+    "sha256": "b7fe04554480d415faf2eeb7d927b9d4579ca0f487499c19fbf4c5ec1d596013",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.b7fe04554480.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.b7fe04554480.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 783,
+  "batch": "batch-1"
+ },
+ "seq": 830
+}

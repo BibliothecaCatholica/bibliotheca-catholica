@@ -1,0 +1,152 @@
+{
+ "edition": "ia-littlemanualofthesacredheart",
+ "ia": "LittleManualOfTheSacredHeart",
+ "readGate": {
+  "gate": 0.995,
+  "words": 30899,
+  "unknown": 60,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5338,
+   "tesseract": 125
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 45
+   },
+   "completeness": {
+    "ocr2Words": 31145,
+    "shortLeaves": [
+     29
+    ],
+    "leavesLostText": [
+     29,
+     98,
+     111,
+     114,
+     192
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 30899,
+    "ratio": 0.9921,
+    "leavesMissingRuns": [
+     189
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 30899,
+    "unread": 60,
+    "readRate": 0.9981
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 30899,
+    "unread": 60,
+    "readByList": 0,
+    "readRate": 0.9981
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   215
+  ],
+  "scanStamps": {
+   "linesDropped": 206,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 11,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "automated": 3,
+  "marginalia": 1,
+  "guidelines": 1,
+  "digitize": 1,
+  "watermark": 1,
+  "qooqle": 1,
+  "Harbard": 1,
+  "Prayere": 1,
+  "Mech-tilde": 1,
+  "adjuto": 1,
+  "flagrans": 1,
+  "quaesumus": 1,
+  "inflammet": 1,
+  "penetralibus": 1,
+  "vehementur": 1,
+  "accen-di": 1,
+  "unitate": 1,
+  "De-us,per": 1,
+  "ssecu-la": 1,
+  "Archconfraternity": 1,
+  "tern-pie": 1,
+  "sacrifica-tor": 1,
+  "morior": 1,
+  "indul": 1,
+  "conse": 1,
+  "ycur": 1,
+  "pardon'd": 1,
+  "receivedst": 1,
+  "Protectory": 1,
+  "willful": 1,
+  "Domonic": 1,
+  "aversons": 1,
+  "espe-aially": 1,
+  "fa-vora": 1,
+  "umeraverunt": 1,
+  "BARC-AY": 1,
+  "Inulgences": 1,
+  "xiti-xvii": 1,
+  "assurest": 1,
+  "Kemusat": 1,
+  "COn-turaally": 1,
+  "Quinquagesima": 1,
+  "Triduo": 1,
+  "Protase": 1,
+  "re-ljgious": 1,
+  "Bridgettine": 1,
+  "T7venty-six": 1,
+  "Calenda": 1,
+  "tic": 1,
+  "Philadelphiensis": 1,
+  "Girard": 1,
+  "Seraphia": 1,
+  "Tolentino": 1,
+  "Cupertino": 1,
+  "Jerpetual": 1,
+  "Coleman": 1,
+  "Hedwige": 1,
+  "Cantius": 1
+ }
+}

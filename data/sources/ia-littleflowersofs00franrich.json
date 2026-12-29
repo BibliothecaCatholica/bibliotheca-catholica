@@ -1,0 +1,560 @@
+{
+  "id": "ia-littleflowersofs00franrich",
+  "kind": "ocr-transcription",
+  "title": "The Little Flowers of Saint Francis of Assisi",
+  "author": "Anonymous Franciscan",
+  "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "littleflowersofs00franrich",
+      "url": "https://archive.org/details/littleflowersofs00franrich",
+      "year": 1905,
+      "publisher": "London, Kegan Paul, Trench, Trübner and co., ltd.",
+      "ocr": "littleflowersofs00franrich_djvu.xml",
+      "ocrSha256": "2aeef911c1b1723cb21d976cd2c3182ac2985e9687d5e71ae7c1e7f4e77e9b09",
+      "leaves": [
+        0,
+        315
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9526,
+          "tesseract": 21
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (21 of 9547 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 70089,
+  "unknownWords": 101,
+  "readRate": 0.9986,
+  "flaggedBlocks": 61,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "^/rU"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "ct",
+        "iSl"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Okey,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Ruffino,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "electuary"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Ruffino,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "illtreats"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "i-tation"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "probrium,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "murmurest"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "appointest"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Bettona"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Savurniano.",
+        "Cannaio"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Borgogna"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "seemst"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Rinieri,",
+        "Rinieri,",
+        "Rinieri"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Rinieri,",
+        "Rinieri,",
+        "Rinieri",
+        "Rinieri",
+        "Rinieri,"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "sackful"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Ruffino,",
+        "Ruffino,",
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Ruffino",
+        "Ruffino",
+        "Ruffino,",
+        "Ruffino",
+        "Ruffino,",
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Ruffino,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Ruffino",
+        "Ruffino,",
+        "Ruffino",
+        "Sabassio,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Ruifino"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Ruffino,",
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Ruffino",
+        "Ruffino",
+        "Ruffino."
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Ortolana,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Slavonians,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Murro."
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Trave",
+        "Bonanti",
+        "Sancino;"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Monticello,",
+        "Servodio"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Siruolo,"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Farona"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Ricanati,"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Rubbiano,"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "electuary"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "electuary",
+        "electuary"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "electuary"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Lucidus",
+        "Montino"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Lucidus",
+        "Rubbiano,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "pridie,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "\"IhaveinTus-cany"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "commentingon"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "solitarily"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "hostelries"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Ruffino",
+        "Ruffino",
+        "Ruffino",
+        "Ruffino,",
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Jacopa"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Jacopa"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Jacopa,",
+        "Jacopa",
+        "Jacopa,",
+        "Jacopa"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Jacopa",
+        "Jacopa"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Jacopa",
+        "Jeronimo,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Alvernialast"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Battifolle,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Landolfo,",
+        "Landolfo",
+        "Landolfo,",
+        "Landolfo"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Landolfo,"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Viterbese;"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Ruffino"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Amazialbene",
+        "Amazialbene;"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Amazialbene!\""
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Bagnioreggio"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "thircl",
+      "reading": "third"
+    },
+    {
+      "ocr": "Wolt",
+      "reading": "Wolf"
+    },
+    {
+      "ocr": "zternam",
+      "reading": "æternam"
+    },
+    {
+      "ocr": "weari",
+      "reading": "wean"
+    },
+    {
+      "ocr": "s^ave",
+      "reading": "save"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "See^saw",
+      "reading": "Seesaw"
+    }
+  ],
+  "text": "data/texts/ia-littleflowersofs00franrich.txt",
+  "sha256": "c4048ef9d48155d955a498a9815df82348d27efa0efee562dc430dd5944d8499",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 70089,
+    "unknown": 101,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9526,
+      "tesseract": 21
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 8
+      },
+      "completeness": {
+        "ocr2Words": 77024,
+        "shortLeaves": [
+          303
+        ],
+        "leavesLostText": [
+          1,
+          3,
+          5,
+          11,
+          303
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 70089,
+        "ratio": 0.91,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 70089,
+        "unread": 101,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 70091,
+        "unread": 101,
+        "readByList": 0,
+        "readRate": 0.9986
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      315
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 10,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D341: London, Kegan Paul, Trench, Trübner and co., ltd, 1905; confirm on the title page"
+}

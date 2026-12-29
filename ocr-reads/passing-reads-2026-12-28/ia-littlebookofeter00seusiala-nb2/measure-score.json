@@ -1,0 +1,108 @@
+{
+ "edition": "ia-littlebookofeter00seusiala-nb2",
+ "ia": "littlebookofeter00seusiala",
+ "readGate": {
+  "gate": 0.995,
+  "words": 45541,
+  "unknown": 26,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5582,
+   "tesseract": 34
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 8
+   },
+   "completeness": {
+    "ocr2Words": 45688,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     3,
+     169
+    ],
+    "outputWords": 45541,
+    "ratio": 0.9968,
+    "leavesMissingRuns": [
+     169
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 45541,
+    "unread": 26,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 45541,
+    "unread": 26,
+    "readByList": 0,
+    "readRate": 0.9994
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   175
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "Thurgarton": 1,
+  "Sebastopolii": 1,
+  "Salford": 1,
+  "Foreword": 1,
+  "Diepenbrock": 1,
+  "allowest": 1,
+  "sorrily": 1,
+  "Sei'vant": 1,
+  "garnish": 1,
+  "Canlicorum": 1,
+  "actest": 1,
+  "continuest": 1,
+  "disarmest": 1,
+  "derivest": 1,
+  "reciprocation": 1,
+  "gloat": 1,
+  "disenthrall": 1,
+  "swervest": 1,
+  "comeliest": 1,
+  "outflowing": 1,
+  "outflowings": 1,
+  "forgavest": 1,
+  "stoodst": 1,
+  "foundest": 1,
+  "Hilgard": 1,
+  "MAYlrt1994": 1
+ }
+}

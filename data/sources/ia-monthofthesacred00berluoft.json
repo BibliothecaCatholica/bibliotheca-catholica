@@ -1,0 +1,414 @@
+{
+  "id": "ia-monthofthesacred00berluoft",
+  "kind": "ocr-transcription",
+  "title": "Month of the Sacred Heart, or, Practical meditations for each day of the month of June",
+  "author": "Martin Berlioux",
+  "rights": "Public domain in the USA. First published 1885; the scanned printing is of 1885.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "monthofthesacred00berluoft",
+      "url": "https://archive.org/details/monthofthesacred00berluoft",
+      "year": 1885,
+      "publisher": "Dublin : M.H. Gill & Son",
+      "ocr": "monthofthesacred00berluoft_djvu.xml",
+      "ocrSha256": "299ce3688a2c61dcf5a413665e38904c368c42b91f8d2a02adc2cbe48a330a14",
+      "leaves": [
+        0,
+        187
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4689,
+          "tesseract": 104
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (104 of 4793 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33022,
+  "unknownWords": 43,
+  "readRate": 0.9987,
+  "flaggedBlocks": 33,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "YlC."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Berlioux's"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "llth"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Accedet",
+        "altum.",
+        "pre-seuce"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "devo-don,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Belzunce,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "divitiarum!"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "sacratum"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "sacratum"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "coveteous,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Mossoul"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "lateris",
+        "inebria"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "transjlxum,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "consummavi."
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "endea-rour"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Vianney,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Ccetera"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "tepidus",
+        "evomere."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "whc"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "nion.",
+        "manducat"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Discedite"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Mazas,",
+        "venio",
+        "itisthat"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "nion.",
+        "hav-ng"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "nion;"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "dilecta"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "haustible;"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Kinwalous,",
+        "Eorysthenus,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "nion,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Piedmontese,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Ulass",
+        "britjj"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "requirest"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Lauthecourt,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "un-searchable"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "Monsiguor",
+      "reading": "Monsignor"
+    },
+    {
+      "ocr": "Heait",
+      "reading": "Heat"
+    },
+    {
+      "ocr": "uovenas",
+      "reading": "novenas"
+    },
+    {
+      "ocr": "Jnly",
+      "reading": "July"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "ouly",
+      "reading": "only"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "indnce",
+      "reading": "induce"
+    },
+    {
+      "ocr": "Gral",
+      "reading": "Gal"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "smaU",
+      "reading": "small"
+    },
+    {
+      "ocr": "Pnce",
+      "reading": "Price"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Eucharistie",
+      "reading": "Eucharistic"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "beseeeh",
+      "reading": "beseech"
+    },
+    {
+      "ocr": "reiguest",
+      "reading": "reignest"
+    },
+    {
+      "ocr": "takcst",
+      "reading": "takest"
+    }
+  ],
+  "text": "data/texts/ia-monthofthesacred00berluoft.txt",
+  "sha256": "3c3ed6dfa552ba6dc9558ea169e49d30ca5e06369839afbdd3d486e4d7aca91c",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33022,
+    "unknown": 43,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4689,
+      "tesseract": 104
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 229
+      },
+      "completeness": {
+        "ocr2Words": 32868,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          4,
+          15,
+          127
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 33022,
+        "ratio": 1.0047,
+        "leavesMissingRuns": [
+          15,
+          127
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33022,
+        "unread": 43,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33022,
+        "unread": 43,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      187
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E137: Dublin: M.H. Gill & Son, 1885; confirm on the title page"
+}

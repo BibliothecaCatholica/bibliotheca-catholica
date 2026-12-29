@@ -1,0 +1,146 @@
+{
+ "edition": "ia-meditationsforla00jarriala",
+ "ia": "meditationsforla00jarriala",
+ "readGate": {
+  "gate": 0.995,
+  "words": 139472,
+  "unknown": 57,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 12518,
+   "tesseract": 25
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 13
+   },
+   "completeness": {
+    "ocr2Words": 139432,
+    "shortLeaves": [
+     2
+    ],
+    "leavesLostText": [
+     2,
+     323
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 139472,
+    "ratio": 1.0003,
+    "leavesMissingRuns": [
+     2,
+     16
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 139472,
+    "unread": 57,
+    "readRate": 0.9996
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 139472,
+    "unread": 57,
+    "readByList": 0,
+    "readRate": 0.9996
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   329
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 64,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "trafficked": 2,
+  "pleasureable": 2,
+  "coarsening": 2,
+  "iuiii": 1,
+  "Msffr": 1,
+  "McCUSKERN": 1,
+  "Bellord": 1,
+  "meditator": 1,
+  "compatibly": 1,
+  "outpacing": 1,
+  "explainable": 1,
+  "Boylike": 1,
+  "outfaced": 1,
+  "interrelation": 1,
+  "consentaneousness": 1,
+  "bodyless": 1,
+  "mortmain": 1,
+  "nationalistic": 1,
+  "Meustrier": 1,
+  "waxlike": 1,
+  "glaze": 1,
+  "monotonies": 1,
+  "plausibilities": 1,
+  "enshrine": 1,
+  "boggles": 1,
+  "severable": 1,
+  "truculence": 1,
+  "phj-sical": 1,
+  "acquaint-ances—namely": 1,
+  "unescapable": 1,
+  "underpay": 1,
+  "Csesarship": 1,
+  "rhodomontade": 1,
+  "self-glorifica-tion": 1,
+  "creaturehood": 1,
+  "conjoint": 1,
+  "bypaths": 1,
+  "meritable": 1,
+  "noisier": 1,
+  "battlecries": 1,
+  "macadamized": 1,
+  "irre-sponsiveness": 1,
+  "infall-ible:—that": 1,
+  "tanglements": 1,
+  "scapegoat": 1,
+  "outstayed": 1,
+  "disheartenment": 1,
+  "denunciatory": 1,
+  "straightaway": 1,
+  "aping": 1,
+  "comeliest": 1,
+  "unprepossessing": 1,
+  "self-com-placency": 1,
+  "Hilgard": 1
+ }
+}

@@ -1,0 +1,731 @@
+{
+  "id": "ia-mediaevalphiloso00wulf",
+  "kind": "ocr-transcription",
+  "title": "Mediaeval philosophy illustrated from the system of Thomas Aquinas",
+  "author": "Maurice Marie Charles Joseph de Wulf",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "mediaevalphiloso00wulf",
+      "url": "https://archive.org/details/mediaevalphiloso00wulf",
+      "year": 1922,
+      "publisher": "Cambridge : Harvard University Press",
+      "ocr": "mediaevalphiloso00wulf_djvu.xml",
+      "ocrSha256": "789e60303ad9d1bc7923866300fd9a39a04437eac6ed8f0037ad107433f49c21",
+      "leaves": [
+        2,
+        175
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4749,
+          "tesseract": 120
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 145 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (120 of 4869 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 40561,
+  "unknownWords": 79,
+  "readRate": 0.9981,
+  "flaggedBlocks": 54,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "scolastiqne",
+        "Prin-cipauté"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "sitr",
+        "etude.)"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "neo-scolastique."
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "édit.",
+        "frangaise"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Godejroid"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "*Vceuvre",
+        "Beaute."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Oxrorp"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "yr-^'"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "KNO^\\^^EDGE"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Vni.",
+        "Xn.",
+        "Grolt"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "intro-"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "irreductible"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "{sensibile",
+        "{sensibile"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "tL",
+        "ftv",
+        "elj-ai"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "(compositioy"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "etduXa"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "betw'een"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "ajfficiuntur.^",
+        "worls,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "specificationis)."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "dimin-"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Trpoorr]",
+        "ovaia"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "sians);"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "{jpotentiae)"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "cotivertuntur,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "(trans-cendunf)"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "irreducibil-ity"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "actuali-zation.^"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "necessariis."
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "\"Conse-"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "variahUity"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "agihilium"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "tribuendi."
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "guhernationis)"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "individ-"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "rudimen-mentary"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "conrenieniia"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "animatum,",
+        "imperaniis",
+        "executionifi).-",
+        "etatisme,"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "distributionin,",
+        "pracsidentem",
+        "(determinare",
+        "detcrminationem",
+        "{acccplio"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "ibus."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "cognoscihilis",
+        "diversitntem",
+        "scien-tiarum"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "L'wuvre",
+        "beauti."
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "commensurafio",
+        "proporiio"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Maanus,"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Davidcm,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "daritas"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "(accidentalis)"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "{deoopetv,",
+        "{irpaTTtiv,"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "<t>v(ns,"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "GiLsoN,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Personlichkeit",
+        "MUnchen,"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Nys,",
+        "DeWulf."
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "ScHUTZ,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "nrff"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "||lll||ll{|!l|l|l|llll|llll||l|llll||llllll|ll|l|p^"
+      ]
+    }
+  ],
+  "corrections": 26,
+  "correctionList": [
+    {
+      "ocr": "M^I.",
+      "reading": "MI."
+    },
+    {
+      "ocr": "tranquiUity",
+      "reading": "tranquillity"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "exliibited",
+      "reading": "exhibited"
+    },
+    {
+      "ocr": "solv^ed",
+      "reading": "solved"
+    },
+    {
+      "ocr": "honum",
+      "reading": "bonum"
+    },
+    {
+      "ocr": "individnation",
+      "reading": "individuation"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ThcoL",
+      "reading": "TheoL"
+    },
+    {
+      "ocr": "fhis",
+      "reading": "this"
+    },
+    {
+      "ocr": "lius",
+      "reading": "hus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "quahfying",
+      "reading": "qualifying"
+    },
+    {
+      "ocr": "qiiam",
+      "reading": "quam"
+    },
+    {
+      "ocr": "Y^es,",
+      "reading": "Yes,"
+    },
+    {
+      "ocr": "ThcoL",
+      "reading": "TheoL"
+    },
+    {
+      "ocr": "l^e",
+      "reading": "le"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "hnked",
+      "reading": "linked"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "jiisti",
+      "reading": "justi"
+    },
+    {
+      "ocr": "justiim",
+      "reading": "justum"
+    },
+    {
+      "ocr": "rnembers",
+      "reading": "members"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    }
+  ],
+  "text": "data/texts/ia-mediaevalphiloso00wulf.txt",
+  "sha256": "8a53b7d934c9ae31891edefc3a5bc089e1311acd2fe55a24b9fc9970eac0f8e3",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abaelard",
+    "Alcan",
+    "Averroists",
+    "Belgique",
+    "Buridan",
+    "Coffey",
+    "Conscientia",
+    "Eisler",
+    "Epuisé",
+    "Exodi",
+    "Extrait",
+    "Firenze",
+    "Gedankenwelt",
+    "Godefroid",
+    "Hofman",
+    "Institut",
+    "Latta",
+    "Molecules",
+    "Monadology",
+    "Monopsychism",
+    "Nuntiant",
+    "Pelzer",
+    "Phaedon",
+    "Philosophes",
+    "Quidditas",
+    "Regimine",
+    "Schoolman",
+    "Tetens",
+    "Theodicy",
+    "Thomisme",
+    "Tubingen",
+    "Universale",
+    "absolutum",
+    "abstrahentium",
+    "acceptarum",
+    "accidentia",
+    "actualizations",
+    "actualizing",
+    "actuum",
+    "adaequatio",
+    "adaequatum",
+    "adequatio",
+    "aequalitas",
+    "aestimatio",
+    "allocating",
+    "architectonice",
+    "atomic",
+    "axiomata",
+    "baseball",
+    "chlorine",
+    "classifies",
+    "cogniti",
+    "cognoscendum",
+    "cognoscente",
+    "cognoscentis",
+    "cognoscit",
+    "collaborat",
+    "collectivity",
+    "compenetrate",
+    "compenetrates",
+    "compenetration",
+    "completa",
+    "complexus",
+    "condense",
+    "conformatur",
+    "conveniens",
+    "couronné",
+    "cule",
+    "d'art",
+    "decipitur",
+    "dirigentis",
+    "divisio",
+    "ducens",
+    "dynamism",
+    "electron",
+    "elegans",
+    "exercitationis",
+    "exigentia",
+    "formae",
+    "formarum",
+    "fundamentaliter",
+    "geometric",
+    "gravures",
+    "humanorum",
+    "hydrogen",
+    "illimitata",
+    "immortalitate",
+    "imprimit",
+    "individua",
+    "intelligibilis",
+    "irrecepta",
+    "ishes",
+    "juxtapose",
+    "juxtaposed",
+    "juxtaposes",
+    "legitimatizes",
+    "mechanistic",
+    "mixtum",
+    "molecule",
+    "monocellular",
+    "moveri",
+    "movetur",
+    "médiévale",
+    "nocivum",
+    "numerosa",
+    "objicitur",
+    "operantis",
+    "partium",
+    "pedagogic",
+    "percipient",
+    "potentiis",
+    "praecisio",
+    "proportionatas",
+    "propositio",
+    "propriorum",
+    "pulcri",
+    "pulcro",
+    "quantified",
+    "quently",
+    "querci",
+    "quidditas",
+    "rationali",
+    "reditio",
+    "reflectitur",
+    "resplendentia",
+    "sauter",
+    "schoolman",
+    "sensum",
+    "sidered",
+    "sponsible",
+    "stantialis",
+    "suprasensible",
+    "synteresis",
+    "tautologies",
+    "teleology",
+    "texte",
+    "tonality",
+    "trahere",
+    "uals",
+    "unicellular",
+    "universalization",
+    "universalizing",
+    "venari",
+    "volitum",
+    "voluntatum"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 40561,
+    "unknown": 79,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4749,
+      "tesseract": 120
+    },
+    "scripts": {
+      "latin": {
+        "words": 40561,
+        "unread": 79,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40447,
+        "unread": 75,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "fr": {
+        "name": "French",
+        "words": 61,
+        "unread": 3,
+        "readByList": 5,
+        "readRate": 0.9508
+      },
+      "la": {
+        "name": "Latin",
+        "words": 45,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 9,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.8889
+      },
+      "it": {
+        "name": "Italian",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      175
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 145,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 14,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E179: Cambridge: Harvard University Press, 1922; confirm on the title page"
+}

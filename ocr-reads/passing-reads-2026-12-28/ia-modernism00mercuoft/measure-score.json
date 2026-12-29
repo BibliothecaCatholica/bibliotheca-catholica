@@ -1,0 +1,106 @@
+{
+ "edition": "ia-modernism00mercuoft",
+ "ia": "modernism00mercuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 7577,
+  "unknown": 26,
+  "readRate": 0.9966,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1186,
+   "tesseract": 2
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 43
+   },
+   "completeness": {
+    "ocr2Words": 7564,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "outputWords": 7577,
+    "ratio": 1.0017,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 7577,
+    "unread": 26,
+    "readRate": 0.9966
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 7577,
+    "unread": 26,
+    "readByList": 0,
+    "readRate": 0.9966
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   69
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Pascendi": 4,
+  "pele-mele": 1,
+  "Pascendt": 1,
+  "Gregis": 1,
+  "disintegrates": 1,
+  "bacillus": 1,
+  "Kiposta": 1,
+  "Evanuerunt": 1,
+  "con-tationibus": 1,
+  "gregis": 1,
+  "modifiable": 1,
+  "climatized": 1,
+  "exegetic": 1,
+  "signatories": 1,
+  "uncon": 1,
+  "repre": 1,
+  "Dollin-ger": 1,
+  "condense": 1,
+  "Ubaghs": 1,
+  "Laforet": 1,
+  "filosofia": 1,
+  "cumber": 1,
+  "u-nism": 1
+ }
+}

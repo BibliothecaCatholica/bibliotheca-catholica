@@ -1,0 +1,233 @@
+{
+  "id": "ia-modernism00mercuoft",
+  "kind": "ocr-transcription",
+  "title": "Modernism",
+  "author": "Desiré Joseph Mercier",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "modernism00mercuoft",
+      "url": "https://archive.org/details/modernism00mercuoft",
+      "year": 1910,
+      "publisher": "London : Burns & Oates",
+      "ocr": "modernism00mercuoft_djvu.xml",
+      "ocrSha256": "94eab9b0940e95c530d5be2a7afbd59677ebc6d36d7276c4fb0474a24389ed7b",
+      "leaves": [
+        0,
+        69
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1186,
+          "tesseract": 2
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (2 of 1188 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 7562,
+  "unknownWords": 24,
+  "readRate": 0.9968,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "pele-mele"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Pascendt",
+        "Gregis,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "disintegrates"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "bacillus",
+        "Kiposta"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Evanuerunt",
+        "con-tationibus"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "\"Pascendi",
+        "gregis\"",
+        "\"Pascendi\""
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "modifiable"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "climatized"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "exegetic",
+        "Pascendi;"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Pascendi,"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "signatories,"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Dollin-ger"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "condense"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Ubaghs,",
+        "Laforet"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "filosofia."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "cumber"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "u-nism."
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "profouud",
+      "reading": "profound"
+    }
+  ],
+  "text": "data/texts/ia-modernism00mercuoft.txt",
+  "sha256": "6bac7d4e16298e48d70f0121b81ebaf0896ab855318f790684249f2303f489b2",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 7562,
+    "unknown": 24,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1186,
+      "tesseract": 2
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 43
+      },
+      "completeness": {
+        "ocr2Words": 7564,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 7562,
+        "ratio": 0.9997,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 7562,
+        "unread": 24,
+        "readRate": 0.9968
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 7562,
+        "unread": 24,
+        "readByList": 0,
+        "readRate": 0.9968
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      69
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E211: London: Burns & Oates, 1910; confirm on the title page"
+}

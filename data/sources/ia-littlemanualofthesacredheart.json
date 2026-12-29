@@ -1,0 +1,510 @@
+{
+  "id": "ia-littlemanualofthesacredheart",
+  "kind": "ocr-transcription",
+  "title": "Little Manual Of The Sacred Heart",
+  "author": "Catholic Church",
+  "rights": "Public domain in the USA. First published 1887; the scanned printing is of 1887.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "LittleManualOfTheSacredHeart",
+      "url": "https://archive.org/details/LittleManualOfTheSacredHeart",
+      "year": 1887,
+      "publisher": "New York, J. Schaefer",
+      "ocr": "LittleManualOfTheSacredHeart_djvu.xml",
+      "ocrSha256": "101493b525e0fc26d9eab96038fda69dd0797a34ad8cb20d09e6066051217753",
+      "leaves": [
+        0,
+        215
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5334,
+          "tesseract": 129
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (129 of 5463 lines). The scanner's \"Digitized by Google\" stamp was dropped on 206 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 30892,
+  "unknownWords": 62,
+  "readRate": 0.998,
+  "flaggedBlocks": 48,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle.",
+        "Harbard"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "EYEB&EVBB*"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Prayere",
+        "Mech-tilde"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "adjuto-"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "flagrans"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "quaesumus,",
+        "inflammet,",
+        "penetralibus",
+        "vehementur",
+        "accen-di.",
+        "unitate",
+        "De-us,per",
+        "ssecu-la"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Archconfraternity"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "tern-pie",
+        "sacrifica-tor:",
+        "morior."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "indul~"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "conse-!"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "ycur"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "pardon'd"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "receivedst"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Protectory"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Domonic"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "aversons,"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "espe-aially"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "fa-vora"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "umeraverunt"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "BARC-AY"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Inulgences,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "xiti-xvii."
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "assurest"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "Kemusat"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "COn-turaally"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "Quinquagesima."
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Triduo"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Protase,"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "i8y^y"
+      ]
+    },
+    {
+      "block": 950,
+      "words": [
+        "re-ljgious."
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "Bridgettine"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "T7venty-six"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Calenda"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "tic"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Philadelphiensis."
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "Girard"
+      ]
+    },
+    {
+      "block": 996,
+      "words": [
+        "Seraphia,"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Tolentino.—"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "Cupertino.—"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "Jerpetual,"
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "Coleman,"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "Hedwige,"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "Cantius"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "baste",
+      "reading": "haste"
+    },
+    {
+      "ocr": "Eudeavor",
+      "reading": "Endeavor"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "e^en",
+      "reading": "een"
+    },
+    {
+      "ocr": "negleet",
+      "reading": "neglect"
+    },
+    {
+      "ocr": "homb",
+      "reading": "bomb"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Nerl",
+      "reading": "Neri"
+    },
+    {
+      "ocr": "eannot",
+      "reading": "cannot"
+    },
+    {
+      "ocr": "Suudays",
+      "reading": "Sundays"
+    },
+    {
+      "ocr": "Pjus",
+      "reading": "Pius"
+    },
+    {
+      "ocr": "Catholie",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "mo^t",
+      "reading": "mot"
+    },
+    {
+      "ocr": "giory",
+      "reading": "glory"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    }
+  ],
+  "text": "data/texts/ia-littlemanualofthesacredheart.txt",
+  "sha256": "5ba9fa8c3d6d62709244ef10374a6da2f95743892bd8e42d1b2b56215244a553",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 30892,
+    "unknown": 62,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5334,
+      "tesseract": 129
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 47
+      },
+      "completeness": {
+        "ocr2Words": 31145,
+        "shortLeaves": [
+          29
+        ],
+        "leavesLostText": [
+          29,
+          98,
+          111,
+          114,
+          192
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 30892,
+        "ratio": 0.9919,
+        "leavesMissingRuns": [
+          189
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 30892,
+        "unread": 62,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 30894,
+        "unread": 62,
+        "readByList": 0,
+        "readRate": 0.998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      215
+    ],
+    "scanStamps": {
+      "linesDropped": 206,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E138: New York, J. Schaefer, 1887; confirm on the title page"
+}

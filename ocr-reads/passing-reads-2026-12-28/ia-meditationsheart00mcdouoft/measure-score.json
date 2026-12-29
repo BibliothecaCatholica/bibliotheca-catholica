@@ -1,0 +1,111 @@
+{
+ "edition": "ia-meditationsheart00mcdouoft",
+ "ia": "meditationsheart00mcdouoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 39755,
+  "unknown": 34,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5167,
+   "tesseract": 22
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 118
+   },
+   "completeness": {
+    "ocr2Words": 39667,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 39755,
+    "ratio": 1.0022,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 39755,
+    "unread": 34,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 39755,
+    "unread": 34,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   181
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "yd": 5,
+  "Croiset": 4,
+  "Greyfie": 2,
+  "Debrosse": 2,
+  "jSSf": 1,
+  "fcstat": 1,
+  "Ardu": 1,
+  "sj": 1,
+  "jth": 1,
+  "Sancian": 1,
+  "busiest": 1,
+  "velleities": 1,
+  "Osorius": 1,
+  "Gautrelet": 1,
+  "Roehampton": 1,
+  "vigorates": 1,
+  "Nolden": 1,
+  "Al-coque": 1,
+  "Levy-Chateaumorand": 1,
+  "Trousset": 1,
+  "Desprez": 1,
+  "ten-sified": 1,
+  "Unfriended": 1,
+  "Roll'd": 1,
+  "McDonnell": 1
+ }
+}

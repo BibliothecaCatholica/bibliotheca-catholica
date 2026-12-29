@@ -1,0 +1,69 @@
+{
+ "edition": "ia-mainstreetpoem00klimrich",
+ "ia": "mainstreetpoem00klimrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 7269,
+  "unknown": 6,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1329,
+   "tesseract": 11
+  },
+  "scripts": {
+   "latin": {
+    "words": 7269,
+    "unread": 6,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 7269,
+    "unread": 6,
+    "readByList": 0,
+    "readRate": 0.9992
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   93
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 37,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "r61e": 2,
+  "Garesche": 1,
+  "Bregy": 1,
+  "JUNl": 1,
+  "ttfl": 1
+ }
+}

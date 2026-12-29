@@ -1,0 +1,504 @@
+{
+  "id": "ia-lourdesfranc00bensuoft",
+  "kind": "ocr-transcription",
+  "title": "Lourdes",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lourdesfranc00bensuoft",
+      "url": "https://archive.org/details/lourdesfranc00bensuoft",
+      "year": 1914,
+      "publisher": "London, Manresa Press",
+      "ocr": "lourdesfranc00bensuoft_djvu.xml",
+      "ocrSha256": "63d93326d57c9bc0fe11db466021152f3b0496d78378b3762401f6ce4087fe7e",
+      "leaves": [
+        0,
+        125
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 50,
+          "archive.org": 2524
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 77 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 2574 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 20417,
+  "unknownWords": 66,
+  "readRate": 0.9968,
+  "flaggedBlocks": 43,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "2Líbraty—12"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Afait,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "nrr"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "miraculee"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Zaute-bourgeoise,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Argeles,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Argel^s,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "brancardief"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "miracuUs"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "miracule",
+        "miracule"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "(Tatrophie",
+        "dquin.",
+        "difficilement",
+        "tr^s",
+        "Amenee",
+        "I'a",
+        "d^barrassde",
+        "I'appareil"
+      ],
+      "n": 10
+    },
+    {
+      "block": 89,
+      "words": [
+        "miraculee",
+        "(Euvre",
+        "everishness;"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "^^•is^i",
+        "tW."
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "finikin"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "rniracules"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "adoronsV",
+        "adoronsT"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "aimonsT'"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "perissonsT",
+        "perissonsT'"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "seculorum."
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "VieV"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "priez",
+        "nousT''"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Hosannal"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Hosannal",
+        "Hosannal"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "etes"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "pitie"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "miracules"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "miracules."
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "congue"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "miracules",
+        "iniracule"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "brancar-diers"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "etes",
+        "Dieul"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Viet",
+        "rnalade!",
+        "fentendel"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "iniracules"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "lesi07i"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "puru-lent"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "^UfA^^",
+        "%^m3KK^^BlKBIIKBSBBmKKK^mSSl^^"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Affliciorum"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Sapientice,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "dierSy"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "circu-ation"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "fessor"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Bre-]",
+        "viary."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "T-ourdes."
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "dehberate",
+      "reading": "deliberate"
+    },
+    {
+      "ocr": "liiy",
+      "reading": "lily"
+    },
+    {
+      "ocr": "arriv^e",
+      "reading": "arrive"
+    },
+    {
+      "ocr": "Eugenie",
+      "reading": "Eugenic"
+    },
+    {
+      "ocr": "P^re",
+      "reading": "Pre"
+    },
+    {
+      "ocr": "i^s",
+      "reading": "is"
+    },
+    {
+      "ocr": "vvork",
+      "reading": "work"
+    }
+  ],
+  "text": "data/texts/ia-lourdesfranc00bensuoft.txt",
+  "sha256": "e8a9d4b8fc2e2b5119d6836e04bcc0f3fa812bbde9eaf7fe84e75dd8de0c6615",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Antigonish",
+    "Anvers",
+    "Apostolicam",
+    "Atteridge",
+    "Audivin",
+    "Ayez",
+    "Bardou",
+    "Bernadette",
+    "Bethesda",
+    "Boissarie",
+    "Boissarie's",
+    "Borel",
+    "Bosc",
+    "Dantois",
+    "Dease",
+    "Depuis",
+    "Deschamps",
+    "Emilie",
+    "Euphrasie",
+    "Ferraud",
+    "Goodier",
+    "Gosset",
+    "Hedezeele",
+    "Honorie",
+    "Jarrett",
+    "Joyce",
+    "Juliette",
+    "Lansman",
+    "Maisie",
+    "Meunier",
+    "Moderne",
+    "Momeleu",
+    "Mourat",
+    "Natalie",
+    "Nieurlet",
+    "Noelites",
+    "Noemie",
+    "Oostacker",
+    "Paritura",
+    "Sansen",
+    "Sauvez-nous",
+    "Simonet",
+    "Tarbes",
+    "Touchet",
+    "Trotman",
+    "Vandenabeele",
+    "Vorst",
+    "arthritis",
+    "atrophy",
+    "ayez",
+    "brancardier",
+    "brancardiers",
+    "catacombic",
+    "centimetres",
+    "cystic",
+    "deepish",
+    "disembowelment",
+    "endo-pericarditis",
+    "facilement",
+    "gangrenous",
+    "guéri",
+    "guérissez",
+    "interloper",
+    "kilometres",
+    "musketeer",
+    "myelitis",
+    "neurasthenia",
+    "nullified",
+    "ombrellino",
+    "parait",
+    "piscine",
+    "piscines",
+    "plainsong",
+    "renal",
+    "traumatism",
+    "tuba",
+    "tuberoses"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 20417,
+    "unknown": 66,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 50,
+      "archive.org": 2524
+    },
+    "scripts": {
+      "latin": {
+        "words": 20417,
+        "unread": 66,
+        "readRate": 0.9968
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20287,
+        "unread": 57,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "fr": {
+        "name": "French",
+        "words": 124,
+        "unread": 9,
+        "readByList": 16,
+        "readRate": 0.9274
+      },
+      "la": {
+        "name": "Latin",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      125
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 77,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E052: London, Manresa Press, 1914 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,133 @@
+{
+ "edition": "ia-mysticalknowledg00loui",
+ "ia": "mysticalknowledg00loui",
+ "readGate": {
+  "gate": 0.995,
+  "words": 12827,
+  "unknown": 43,
+  "readRate": 0.9966,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2138,
+   "tesseract": 34
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 2
+   },
+   "completeness": {
+    "ocr2Words": 13191,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 12827,
+    "ratio": 0.9724,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 12827,
+    "unread": 43,
+    "readRate": 0.9966
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 12823,
+    "unread": 43,
+    "readByList": 0,
+    "readRate": 0.9966
+   },
+   "la": {
+    "name": "Latin",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   117
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 5,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Saviniano": 2,
+  "Louismet": 2,
+  "Bergh": 2,
+  "perlecto": 1,
+  "praesente": 1,
+  "opuscule": 1,
+  "lin": 1,
+  "Anglica": 1,
+  "conscripto": 1,
+  "Congregatione": 1,
+  "Cassinensi": 1,
+  "primaeua": 1,
+  "quinimo": 1,
+  "scitu": 1,
+  "utilissima": 1,
+  "concinuatum": 1,
+  "examinauerit": 1,
+  "inuenerit": 1,
+  "permittimus": 1,
+  "typis": 1,
+  "edatur": 1,
+  "Sublaci": 1,
+  "Proto-Caenobi": 1,
+  "Scholasticae": 1,
+  "Iunii": 1,
+  "Serafini": 1,
+  "Etcheverry": 1,
+  "Secretarius": 1,
+  "Vic": 1,
+  "Novembris": 1,
+  "Buckfast": 1,
+  "xm": 1,
+  "oAnimalis": 1,
+  "Jn": 1,
+  "count-enance—for": 1,
+  "Tenebre": 1,
+  "Exode": 1,
+  "outflowing": 1,
+  "nameo": 1,
+  "uue": 1
+ }
+}

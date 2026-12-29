@@ -1,0 +1,494 @@
+{
+  "id": "ia-maryinthegospels",
+  "kind": "ocr-transcription",
+  "title": "Mary in the Gospels",
+  "author": "J. Spencer Northcote",
+  "rights": "Public domain in the USA. First published 1867; the scanned printing is of 1867.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "MaryInTheGospels",
+      "url": "https://archive.org/details/MaryInTheGospels",
+      "year": 1867,
+      "publisher": "London : Burns, Lambert, & Oates",
+      "ocr": "MaryInTheGospels_djvu.xml",
+      "ocrSha256": "9d0828b078dde9077e1d8d788a65dc70f8abdf7043914ca8d47f9988515721bc",
+      "leaves": [
+        0,
+        358
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9598,
+          "tesseract": 127
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (127 of 9725 lines). The scanner's \"Digitized by Google\" stamp was dropped on 348 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 72883,
+  "unknownWords": 65,
+  "readRate": 0.9991,
+  "flaggedBlocks": 55,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle.",
+        "yGoogk"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Ghungelists."
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "~2*o-yGoogk"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Gallwey,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "VEglise."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Osoott,",
+        "Patroc."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "mandment,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "hfe,"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "asy"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "beforo"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "f^Eiph.L4."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "doable"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "natum"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Caschse,",
+        "Manete,",
+        "Galandii,"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "passum,",
+        "iminolatuin"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "4ris"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Collyridians"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Antidico-",
+        "Marianites,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Lukef"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Boaz"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Judsea,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "IrenaBus"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "andhis"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "xiiL"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "illu-urinated"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "rPHE"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "tween"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "ex-ception—the"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "interpreta-'"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "adordd"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Bnt",
+        "Joann."
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Joann."
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "popularityt"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Brentius"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Seing"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "scurityin"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "testants;"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Kedeemer's"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Tuit."
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "xiiL"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Tuit."
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "world-quick-ening,"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "comon"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "xt."
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "imi-"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Agricolse,"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Justitice."
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "beautifies"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Eedemp-tion"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "fection,"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "asja",
+      "reading": "asia"
+    },
+    {
+      "ocr": "rnot",
+      "reading": "mot"
+    },
+    {
+      "ocr": "xiil",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "conie",
+      "reading": "come"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "speakiug",
+      "reading": "speaking"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "iiii",
+      "reading": "liii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-maryinthegospels.txt",
+  "sha256": "7a4068e66cd36c4f2dcdaea3c28f1ab3a17de069cd3e27f5e26f74d5cd69a1fc",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 72883,
+    "unknown": 65,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9598,
+      "tesseract": 127
+    },
+    "scripts": {
+      "latin": {
+        "words": 72883,
+        "unread": 65,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 72873,
+        "unread": 65,
+        "readByList": 0,
+        "readRate": 0.9991
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      358
+    ],
+    "scanStamps": {
+      "linesDropped": 348,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 14,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D247: London: Burns, Lambert, & Oates, 1867 (catalog record, unchecked); read the title page before using the credit"
+}

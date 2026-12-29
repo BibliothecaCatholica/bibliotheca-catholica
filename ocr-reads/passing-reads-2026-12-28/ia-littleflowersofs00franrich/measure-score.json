@@ -1,0 +1,139 @@
+{
+ "edition": "ia-littleflowersofs00franrich",
+ "ia": "littleflowersofs00franrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 70093,
+  "unknown": 101,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9529,
+   "tesseract": 18
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 8
+   },
+   "completeness": {
+    "ocr2Words": 77024,
+    "shortLeaves": [
+     303
+    ],
+    "leavesLostText": [
+     1,
+     3,
+     5,
+     11,
+     303
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 70093,
+    "ratio": 0.91,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 70093,
+    "unread": 101,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 70093,
+    "unread": 101,
+    "readByList": 0,
+    "readRate": 0.9986
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   315
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 10,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Ruffino": 28,
+  "Jacopa": 9,
+  "Rinieri": 8,
+  "electuary": 5,
+  "Landolfo": 5,
+  "Amazialbene": 3,
+  "Rubbiano": 2,
+  "Lucidus": 2,
+  "rU": 1,
+  "ct": 1,
+  "iSl": 1,
+  "Okey": 1,
+  "illtreats": 1,
+  "i-tation": 1,
+  "probrium": 1,
+  "murmurest": 1,
+  "appointest": 1,
+  "Bettona": 1,
+  "Savurniano": 1,
+  "Cannaio": 1,
+  "Borgogna": 1,
+  "seemst": 1,
+  "sackful": 1,
+  "Sabassio": 1,
+  "Ruifino": 1,
+  "Ortolana": 1,
+  "Slavonians": 1,
+  "Murro": 1,
+  "Trave": 1,
+  "Bonanti": 1,
+  "Sancino": 1,
+  "Monticello": 1,
+  "Servodio": 1,
+  "Siruolo": 1,
+  "Farona": 1,
+  "Ricanati": 1,
+  "Montino": 1,
+  "pridie": 1,
+  "IhaveinTus-cany": 1,
+  "commentingon": 1,
+  "solitarily": 1,
+  "hostelries": 1,
+  "Jeronimo": 1,
+  "Alvernialast": 1,
+  "Battifolle": 1,
+  "Viterbese": 1,
+  "Bagnioreggio": 1
+ }
+}

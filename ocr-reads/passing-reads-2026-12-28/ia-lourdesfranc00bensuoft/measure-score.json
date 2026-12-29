@@ -1,0 +1,130 @@
+{
+ "edition": "ia-lourdesfranc00bensuoft",
+ "ia": "lourdesfranc00bensuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 20422,
+  "unknown": 60,
+  "readRate": 0.9971,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 49,
+   "archive.org": 2525
+  },
+  "scripts": {
+   "latin": {
+    "words": 20422,
+    "unread": 60,
+    "readRate": 0.9971
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 20289,
+    "unread": 52,
+    "readByList": 0,
+    "readRate": 0.9974
+   },
+   "fr": {
+    "name": "French",
+    "words": 124,
+    "unread": 8,
+    "readByList": 16,
+    "readRate": 0.9355
+   },
+   "la": {
+    "name": "Latin",
+    "words": 9,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   125
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 77,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Hosannal": 3,
+  "miracules": 3,
+  "miraculee": 2,
+  "miracule": 2,
+  "perissonsT": 2,
+  "etes": 2,
+  "2Líbraty—12": 1,
+  "Afait": 1,
+  "nrr": 1,
+  "Zaute-bourgeoise": 1,
+  "Argeles": 1,
+  "brancardief": 1,
+  "miracuUs": 1,
+  "Tatrophie": 1,
+  "dquin": 1,
+  "difficilement": 1,
+  "Amenee": 1,
+  "I'a": 1,
+  "I'appareil": 1,
+  "enfermd": 1,
+  "guerie": 1,
+  "everishness": 1,
+  "tW": 1,
+  "finikin": 1,
+  "rniracules": 1,
+  "adoronsV": 1,
+  "adoronsT": 1,
+  "aimonsT": 1,
+  "seculorum": 1,
+  "VieV": 1,
+  "priez": 1,
+  "nousT": 1,
+  "pitie": 1,
+  "congue": 1,
+  "iniracule": 1,
+  "brancar-diers": 1,
+  "Dieul": 1,
+  "Viet": 1,
+  "rnalade": 1,
+  "fentendel": 1,
+  "iniracules": 1,
+  "lesi07i": 1,
+  "puru-lent": 1,
+  "UfA": 1,
+  "Affliciorum": 1,
+  "Sapientice": 1,
+  "dierSy": 1,
+  "circu-ation": 1,
+  "fessor": 1,
+  "Bre": 1,
+  "viary": 1,
+  "T-ourdes": 1
+ }
+}

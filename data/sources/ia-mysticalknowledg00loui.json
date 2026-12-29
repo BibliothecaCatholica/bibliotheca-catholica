@@ -1,0 +1,278 @@
+{
+  "id": "ia-mysticalknowledg00loui",
+  "kind": "ocr-transcription",
+  "title": "The mystical knowledge of God",
+  "author": "Savinien Louismet",
+  "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "mysticalknowledg00loui",
+      "url": "https://archive.org/details/mysticalknowledg00loui",
+      "year": 1917,
+      "publisher": "New York : P.J. Kenedy & Sons",
+      "ocr": "mysticalknowledg00loui_djvu.xml",
+      "ocrSha256": "0240aed574c91ac1a04ce6318c63542cc845098360efc08745ce1defaa2042e5",
+      "leaves": [
+        0,
+        117
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2136,
+          "tesseract": 36
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (36 of 2172 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 12821,
+  "unknownWords": 45,
+  "readRate": 0.9965,
+  "flaggedBlocks": 16,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "tS>H"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "jUi\\DA",
+        "perlecto",
+        "praesente",
+        "opuscule,",
+        "lin",
+        "Anglica",
+        "conscripto",
+        "Saviniano"
+      ],
+      "n": 15
+    },
+    {
+      "block": 26,
+      "words": [
+        "Bergh,",
+        "Saviniano",
+        "Louismet",
+        "concinuatum,",
+        "examinauerit,",
+        "inuenerit,",
+        "permittimus,",
+        "typis"
+      ],
+      "n": 9
+    },
+    {
+      "block": 27,
+      "words": [
+        "Sublaci,",
+        "Proto-Caenobi",
+        "Scholasticae."
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Iunii",
+        "Serafini,",
+        "Etcheverry,",
+        "Secretarius,",
+        "Bergh,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Vic.",
+        "Novembris"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Buckfast,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "xm."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "oAnimalis"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "(Jn."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "count-enance—for"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Tenebre,\""
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "(Exode"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "nameo"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "uue"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "Cantjcle",
+      "reading": "Canticle"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "bora",
+      "reading": "hora"
+    },
+    {
+      "ocr": "taie",
+      "reading": "tale"
+    },
+    {
+      "ocr": "xxxiu",
+      "reading": "xxxiii"
+    },
+    {
+      "ocr": "lov^e,",
+      "reading": "love,"
+    },
+    {
+      "ocr": "ga^e,",
+      "reading": "gae,"
+    },
+    {
+      "ocr": "v^ery",
+      "reading": "very"
+    }
+  ],
+  "text": "data/texts/ia-mysticalknowledg00loui.txt",
+  "sha256": "d91f0b1e62853ac9a0ce5e2025f1aa996120272d9ad39c19c2dd755ff16172ee",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 12821,
+    "unknown": 45,
+    "readRate": 0.9965,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2136,
+      "tesseract": 36
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 13191,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 12821,
+        "ratio": 0.972,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 12821,
+        "unread": 45,
+        "readRate": 0.9965
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 12820,
+        "unread": 45,
+        "readByList": 0,
+        "readRate": 0.9965
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      117
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 5,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E154: New York: P.J. Kenedy & Sons, 1917; confirm on the title page"
+}

@@ -1,0 +1,131 @@
+{
+ "edition": "ia-monthofthesacred00berluoft",
+ "ia": "monthofthesacred00berluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 33027,
+  "unknown": 43,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4691,
+   "tesseract": 102
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 227
+   },
+   "completeness": {
+    "ocr2Words": 32868,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     4,
+     15,
+     127
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 33027,
+    "ratio": 1.0048,
+    "leavesMissingRuns": [
+     15,
+     127
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 33027,
+    "unread": 43,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 33027,
+    "unread": 43,
+    "readByList": 0,
+    "readRate": 0.9987
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   187
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "nion": 4,
+  "sacratum": 2,
+  "YlC": 1,
+  "Berlioux's": 1,
+  "llth": 1,
+  "Accedet": 1,
+  "altum": 1,
+  "pre-seuce": 1,
+  "devo-don": 1,
+  "Belzunce": 1,
+  "divitiarum": 1,
+  "coveteous": 1,
+  "Mossoul": 1,
+  "lateris": 1,
+  "inebria": 1,
+  "transjlxum": 1,
+  "consummavi": 1,
+  "endea-rour": 1,
+  "Vianney": 1,
+  "Ccetera": 1,
+  "tepidus": 1,
+  "evomere": 1,
+  "whc": 1,
+  "manducat": 1,
+  "Discedite": 1,
+  "Mazas": 1,
+  "venio": 1,
+  "itisthat": 1,
+  "hav-ng": 1,
+  "dilecta": 1,
+  "haustible": 1,
+  "Kinwalous": 1,
+  "Eorysthenus": 1,
+  "Piedmontese": 1,
+  "Ulass": 1,
+  "britjj": 1,
+  "requirest": 1,
+  "Lauthecourt": 1,
+  "un-searchable": 1
+ }
+}

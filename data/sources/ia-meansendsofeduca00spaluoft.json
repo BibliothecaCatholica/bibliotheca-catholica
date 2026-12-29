@@ -1,0 +1,621 @@
+{
+  "id": "ia-meansendsofeduca00spaluoft",
+  "kind": "ocr-transcription",
+  "title": "Means and Ends of Education",
+  "author": "John Lancaster Spalding",
+  "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "meansendsofeduca00spaluoft",
+      "url": "https://archive.org/details/meansendsofeduca00spaluoft",
+      "year": 1903,
+      "publisher": "Chicago : A.C. McClurg and company",
+      "ocr": "meansendsofeduca00spaluoft_djvu.xml",
+      "ocrSha256": "b422d87028b3042e08458fb2354477a346154679ef82eec148c1b563b7ff2fba",
+      "leaves": [
+        0,
+        243
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6670,
+          "tesseract": 31
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (31 of 6701 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 51822,
+  "unknownWords": 102,
+  "readRate": 0.998,
+  "flaggedBlocks": 75,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "$>paltimfl."
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "McCLURG"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Peoria"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Vau-venargues,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "sciolism:"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "ahun-gered"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "dehumanizes"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "enrooted"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "merriest"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "irresponsive,",
+        "utterest"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Bruyere,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "whattheysee",
+        "enrooted"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "cor-rectest,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "millionnaires"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "sicklied"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "forebode"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "goitre,",
+        "goitre.\""
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Chautauquas"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "self-con-sciousness.",
+        "frolicked"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Misereor"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "exhaustless"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "educable"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "appall"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "idealogue;",
+        "idealogue",
+        "conscienceless"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "psittacisms,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "upbuilds"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "vociferation,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "ever-increas-ing"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "donotjreally",
+        "externalities"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "thanbrutes.",
+        "Hencejhg",
+        "sppks",
+        "mapy",
+        "theJBest'."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "interfuse"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Pestalozzi"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "bec-ause"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "growest,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Obermann.",
+        "Obermann!",
+        "bedbugs."
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "sciolists",
+        "sciolist"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "mollusks,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Scherr,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "sciolist,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "mannish"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "childward"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "venality,"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "dehumanizing"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "educableness,"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "enrooted",
+        "self-con-sciousness"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "all-con-quering"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Ichthyosauri.",
+        "anthropomorphized,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "lackest;",
+        "reverberate."
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "clea-r"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Comenius",
+        "Herbart,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "upbuild"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Biichner,",
+        "carbonic",
+        "ammonia.\"",
+        "carbonic",
+        "ammonia,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "what_Jie._has."
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "educable."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "sloven"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "manipulating",
+        "mephitic"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Guic-ciardini,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "globule"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Issaurat,"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Issaurat"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "cosmists"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "millionnaires"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "lechery",
+        "Pestalozzi,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Caldwell,"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "upglowing"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "inappeasable",
+        "atomic"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Kedron,",
+        "upbearing"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "substanceless"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "beautifies"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "pertinency",
+        "movent,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "omissible;"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "culti-"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "upbuild"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "bloomy"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Sp&ie.ing,"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Bliicher",
+      "reading": "Blucher"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "omncs",
+      "reading": "omnes"
+    }
+  ],
+  "text": "data/texts/ia-meansendsofeduca00spaluoft.txt",
+  "sha256": "b978c955a12b47e54adba310e9155af976da93601deea93119dbec771867e78e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 51822,
+    "unknown": 102,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6670,
+      "tesseract": 31
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 5
+      },
+      "completeness": {
+        "ocr2Words": 51922,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2,
+          3,
+          83,
+          89
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 51822,
+        "ratio": 0.9981,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 51822,
+        "unread": 102,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 51822,
+        "unread": 102,
+        "readByList": 0,
+        "readRate": 0.998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      243
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E124: Chicago: A.C. McClurg and company, 1903 (catalog record, unchecked); read the title page before using the credit"
+}

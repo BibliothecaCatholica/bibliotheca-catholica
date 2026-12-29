@@ -1,0 +1,836 @@
+{
+  "id": "ia-meditationsonthe02barruoft",
+  "kind": "ocr-transcription",
+  "title": "Meditations on the Mysteries of Our Holy Faith (6 vols.), vol. 2",
+  "author": "Luis de la Puente",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "meditationsonthe02barruoft",
+      "url": "https://archive.org/details/meditationsonthe02barruoft",
+      "year": 1916,
+      "publisher": "New York, Cincinnati [etc.] Benzinger brothers",
+      "ocr": "meditationsonthe02barruoft_djvu.xml",
+      "ocrSha256": "928e1f567bf7f8f3634731d6b8bc0b4f06d301d171c5015d9fd0c83cc16962e8",
+      "leaves": [
+        0,
+        365
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10908,
+          "tesseract": 78
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (78 of 10986 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73902,
+  "unknownWords": 129,
+  "readRate": 0.9983,
+  "flaggedBlocks": 97,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "TCHOiv",
+        "uerstein",
+        "l>y"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "mprimi"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "míbíl"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "xvn.",
+        "xxn."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "xxvin."
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "xxxn.—",
+        "xxxvn."
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "xn.",
+        "xni.",
+        "xxn.",
+        "xxvn.",
+        "xxvni.—"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "xn."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Sume,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "viour's"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "insti-titution"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "conse"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Kedron."
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Pe"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "fellow-apos",
+        "tles"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "self-decep"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "strik-estthouMe!\""
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "vation;"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "chastized"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "chastizeth"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Kedron,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Flury,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "illtreats"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "viour's"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "crossbeam"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "crossbeam",
+        "crossbeam"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "unstintingly."
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Ixviii."
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "waterbrooks,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "cenaculum."
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "ginner",
+        "intelli",
+        "gence"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Victimae",
+        "Paschali,"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "Victimae",
+        "Paschali,"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "wrere"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "Eeceive"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "Ixxxiii"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "ition.—"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Incarnas"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "Ixxxvi."
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "imac-cessible\""
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Cqlloquy"
+      ]
+    },
+    {
+      "block": 1070,
+      "words": [
+        "veer"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "corypheus"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "Ixxxv."
+      ]
+    },
+    {
+      "block": 1127,
+      "words": [
+        "silt"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "TiiiiiD"
+      ]
+    },
+    {
+      "block": 1237,
+      "words": [
+        "Sangrail."
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "shelve"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "\"Rea"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "Ixi."
+      ]
+    },
+    {
+      "block": 1288,
+      "words": [
+        "Ixxxvii."
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "pit-nary"
+      ]
+    },
+    {
+      "block": 1471,
+      "words": [
+        "indul",
+        "gence,"
+      ]
+    },
+    {
+      "block": 1687,
+      "words": [
+        "ountainhead"
+      ]
+    },
+    {
+      "block": 1767,
+      "words": [
+        "Redem-ptoris,\""
+      ]
+    },
+    {
+      "block": 1786,
+      "words": [
+        "Bartimaeus,"
+      ]
+    },
+    {
+      "block": 1814,
+      "words": [
+        "Kedron."
+      ]
+    },
+    {
+      "block": 1923,
+      "words": [
+        "Ginhac,"
+      ]
+    },
+    {
+      "block": 2012,
+      "words": [
+        "Kedron,"
+      ]
+    },
+    {
+      "block": 2027,
+      "words": [
+        "Lodolph"
+      ]
+    },
+    {
+      "block": 2070,
+      "words": [
+        "centu",
+        "rion's"
+      ]
+    },
+    {
+      "block": 2129,
+      "words": [
+        "cont'd."
+      ]
+    },
+    {
+      "block": 2327,
+      "words": [
+        "\"titabat"
+      ]
+    },
+    {
+      "block": 2329,
+      "words": [
+        "\"8ume,"
+      ]
+    },
+    {
+      "block": 2355,
+      "words": [
+        "tipiritns,\""
+      ]
+    },
+    {
+      "block": 2357,
+      "words": [
+        "\"Victimae",
+        "Paschali,\""
+      ]
+    },
+    {
+      "block": 2413,
+      "words": [
+        "Tissor."
+      ]
+    },
+    {
+      "block": 2490,
+      "words": [
+        "ROHNER-BRENNAN.",
+        "BUSINGER-BRENNAN."
+      ]
+    },
+    {
+      "block": 2491,
+      "words": [
+        "COCHEM-HAMMER."
+      ]
+    },
+    {
+      "block": 2494,
+      "words": [
+        "nfi"
+      ]
+    },
+    {
+      "block": 2499,
+      "words": [
+        "WlNTS'",
+        "I1Iustrated'",
+        "Yols."
+      ]
+    },
+    {
+      "block": 2504,
+      "words": [
+        "ROLFUS-BRAENDLE."
+      ]
+    },
+    {
+      "block": 2520,
+      "words": [
+        "BUCHMANN-BRENNAN.",
+        "I2mo."
+      ]
+    },
+    {
+      "block": 2523,
+      "words": [
+        "SCHL-EN."
+      ]
+    },
+    {
+      "block": 2524,
+      "words": [
+        "Yols."
+      ]
+    },
+    {
+      "block": 2530,
+      "words": [
+        "Rrsso."
+      ]
+    },
+    {
+      "block": 2558,
+      "words": [
+        "olics"
+      ]
+    },
+    {
+      "block": 2568,
+      "words": [
+        "Het,"
+      ]
+    },
+    {
+      "block": 2570,
+      "words": [
+        "%2S£ll££-"
+      ]
+    },
+    {
+      "block": 2572,
+      "words": [
+        "pe"
+      ]
+    },
+    {
+      "block": 2574,
+      "words": [
+        "nc."
+      ]
+    },
+    {
+      "block": 2577,
+      "words": [
+        "GIRAUD-THURSTON."
+      ]
+    },
+    {
+      "block": 2583,
+      "words": [
+        "Mur,-"
+      ]
+    },
+    {
+      "block": 2587,
+      "words": [
+        "SCHIELER-HEUSER."
+      ]
+    },
+    {
+      "block": 2592,
+      "words": [
+        "ROHNER-BRENNAN."
+      ]
+    },
+    {
+      "block": 2665,
+      "words": [
+        "estmg"
+      ]
+    },
+    {
+      "block": 2710,
+      "words": [
+        "Cl'PA."
+      ]
+    },
+    {
+      "block": 2721,
+      "words": [
+        "EYERY-DAY"
+      ]
+    },
+    {
+      "block": 2746,
+      "words": [
+        "fi£"
+      ]
+    },
+    {
+      "block": 2748,
+      "words": [
+        "ftS?-",
+        "Hffil",
+        "J&I^^A£.™E"
+      ]
+    },
+    {
+      "block": 2752,
+      "words": [
+        "rORTlNE.",
+        "M?TLT°Y"
+      ]
+    },
+    {
+      "block": 2755,
+      "words": [
+        "fifi"
+      ]
+    },
+    {
+      "block": 2770,
+      "words": [
+        "l^^l?RK'"
+      ]
+    },
+    {
+      "block": 2771,
+      "words": [
+        "SpALDiNG"
+      ]
+    },
+    {
+      "block": 2792,
+      "words": [
+        "4J*x3;",
+        "4tfx3J*:",
+        "5tfx3f$;",
+        "6j4x4J/2;"
+      ]
+    },
+    {
+      "block": 2796,
+      "words": [
+        "l«mo.",
+        "ICmo."
+      ]
+    },
+    {
+      "block": 2797,
+      "words": [
+        "frfToS^U^",
+        "l1riE2TABERNACLE.",
+        "Ho'uVs",
+        "Devo",
+        "SHOtRT8VlilbTSgTOmT°HE"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "Ecee",
+      "reading": "Ecce"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "Nathanacl",
+      "reading": "Nathanael"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "Tliou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "sliined",
+      "reading": "shined"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "comcth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "hlessed",
+      "reading": "blessed"
+    },
+    {
+      "ocr": "Dcus",
+      "reading": "Deus"
+    },
+    {
+      "ocr": "saitli",
+      "reading": "saith"
+    },
+    {
+      "ocr": "Lorcl",
+      "reading": "Lord"
+    },
+    {
+      "ocr": "disgiiise",
+      "reading": "disguise"
+    },
+    {
+      "ocr": "wisli",
+      "reading": "wish"
+    },
+    {
+      "ocr": "sliow",
+      "reading": "show"
+    },
+    {
+      "ocr": "Arirnathea",
+      "reading": "Arimathea"
+    },
+    {
+      "ocr": "frace",
+      "reading": "trace"
+    },
+    {
+      "ocr": "Euchanstic",
+      "reading": "Eucharistic"
+    }
+  ],
+  "text": "data/texts/ia-meditationsonthe02barruoft.txt",
+  "sha256": "322d29e0dc25dd79134ad0d6ace881a115388c46f773f4abfb6039b14a1a0a20",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 73902,
+    "unknown": 129,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10908,
+      "tesseract": 78
+    },
+    "scripts": {
+      "latin": {
+        "words": 73902,
+        "unread": 129,
+        "readRate": 0.9983
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 73893,
+        "unread": 128,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8889
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      365
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L064: read the title page before using the credit"
+}

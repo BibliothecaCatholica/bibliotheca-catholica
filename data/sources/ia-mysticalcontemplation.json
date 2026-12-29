@@ -1,0 +1,643 @@
+{
+  "id": "ia-mysticalcontemplation",
+  "kind": "ocr-transcription",
+  "title": "Mystical contemplation, or, The principles of mystical theology",
+  "author": "E Lamballe",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "MysticalContemplation",
+      "url": "https://archive.org/details/MysticalContemplation",
+      "year": 1913,
+      "publisher": "New York : Benziger Bros.",
+      "ocr": "MysticalContemplation_djvu.xml",
+      "ocrSha256": "5ab7c065411a65aba40ac13136651cacf0002395299728793e51611084bd14af",
+      "leaves": [
+        0,
+        232
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6591,
+          "tesseract": 96
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (96 of 6687 lines). The scanner's \"Digitized by Google\" stamp was dropped on 240 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49976,
+  "unknownWords": 123,
+  "readRate": 0.9975,
+  "flaggedBlocks": 68,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ongoing"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Kihil"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "facientes"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "proemium;"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "facientes?"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "facientes."
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "exterim"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "efficiatur",
+        "prompte",
+        "mobilis",
+        "Inspiratio",
+        "motionem",
+        "exteriori"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Mazzella,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "mota.",
+        "motio",
+        "exteriori.",
+        "moventwr",
+        "interiorem",
+        "instinctum",
+        "moventur",
+        "meliori"
+      ],
+      "n": 16
+    },
+    {
+      "block": 103,
+      "words": [
+        "distinguuntur",
+        "perjiciunt",
+        "operandi",
+        "conditionem",
+        "munero.*"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "comiliari"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Billot,",
+        "Mazzella,",
+        "Terrien,",
+        "Froget,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Diadochus,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "pro-ponuntur",
+        "requifuntur",
+        "intelleotu"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "motio",
+        "exteriori;"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "cognisable"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "motio",
+        "exterioi."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Poulain,",
+        "d'oraison,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "espbce"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Poulain,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Theotima,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "amplifies"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Gantick,"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "tire-cawr,",
+        "tire-bouchon,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Poulain"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Poulain"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "pedagogic"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "persecudonem...,",
+        "ccelorum...",
+        "videbunt...,"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Theotima,",
+        "Theotima,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Facienti",
+        "denegat"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "ineffabilem",
+        "gustemus."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "refertos",
+        "conscripsit,",
+        "caelestis",
+        "conscripsit."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Poulain).",
+        "Tronson"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "unseemlily"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Bouix-Peyre,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "praydr"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Saudreau,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Arintero,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Ft,",
+        "Garate,",
+        "Garate"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Arintero,",
+        "JSvolvoidn",
+        "mistica,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Garate"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Intro",
+        "-duetion"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "intercalate"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "pupae"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "noria"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Ordces"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        ")igitizecf]"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "tractions"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "spection"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "intro-]"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "bedaubed."
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Theotima,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "noria"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "repre-"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "scriptions"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Theotima,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Theotima,"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "(ft)"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Saudreau,"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "ensphered"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Saudreau"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Poulain",
+        "Scaramelli",
+        "long-con-tinued"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Poulain."
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Poulain;",
+        "Poulain",
+        "Poulain"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Poulain",
+        "Poulain"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "Lehodey,",
+        "Poulain",
+        "Oraison",
+        "mentale,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Poulain,"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "xvil",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "ilis",
+      "reading": "ills"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "iust",
+      "reading": "lust"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Cantide",
+      "reading": "Canticle"
+    }
+  ],
+  "text": "data/texts/ia-mysticalcontemplation.txt",
+  "sha256": "007c709c256f0124b92a3c28ef4cc237ad6b0ac556d6ba0f56ee38102122e377",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 49976,
+    "unknown": 123,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6591,
+      "tesseract": 96
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 13
+      },
+      "completeness": {
+        "ocr2Words": 49913,
+        "shortLeaves": [],
+        "leavesLostText": [
+          83
+        ],
+        "leavesOutOfOrder": [
+          29,
+          54,
+          55,
+          57,
+          58,
+          62,
+          67,
+          86,
+          100,
+          106,
+          120,
+          134,
+          144,
+          147,
+          176,
+          180,
+          185,
+          196,
+          210
+        ],
+        "outputWords": 49976,
+        "ratio": 1.0013,
+        "leavesMissingRuns": [
+          29
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 49976,
+        "unread": 123,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 49898,
+        "unread": 120,
+        "readByList": 0,
+        "readRate": 0.9976
+      },
+      "la": {
+        "name": "Latin",
+        "words": 62,
+        "unread": 3,
+        "readByList": 7,
+        "readRate": 0.9516
+      },
+      "fr": {
+        "name": "French",
+        "words": 14,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      232
+    ],
+    "scanStamps": {
+      "linesDropped": 240,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E197: New York: Benziger Bros, 1913; confirm on the title page"
+}

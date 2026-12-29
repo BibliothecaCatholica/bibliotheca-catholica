@@ -1,0 +1,325 @@
+{
+  "id": "ia-meditationsheart00mcdouoft",
+  "kind": "ocr-transcription",
+  "title": "Meditations on the Sacred Heart",
+  "author": "Joseph McDonnell",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "meditationsheart00mcdouoft",
+      "url": "https://archive.org/details/meditationsheart00mcdouoft",
+      "year": 1913,
+      "publisher": "New York : Benziger",
+      "ocr": "meditationsheart00mcdouoft_djvu.xml",
+      "ocrSha256": "8ee699424319565b70b2df7ab85bc810742c39fedaf859d174f394a361df21b3",
+      "leaves": [
+        0,
+        181
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5167,
+          "tesseract": 22
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (22 of 5189 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 39754,
+  "unknownWords": 34,
+  "readRate": 0.9991,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "jSSf"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "©fcstat."
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Ardu"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "sj."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "yd"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "yd"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "jth"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Sancian,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "yd"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Croiset,",
+        "Croiset,"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "yd"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Croiset,"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Croiset,"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "busiest"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "velleities,"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Osorius;"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Gautrelet,"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Roehampton,"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "vigorates"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Nolden,"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "yd"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Al-coque."
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Greyfie,",
+        "Levy-Chateaumorand,"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Greyfie',"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "Debrosse,"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "Trousset",
+        "Debrosse"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "Desprez,"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "ten-sified"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "Unfriended"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Roll'd"
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "McDonnell,"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "info",
+      "reading": "into"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "Chanty",
+      "reading": "Charity"
+    }
+  ],
+  "text": "data/texts/ia-meditationsheart00mcdouoft.txt",
+  "sha256": "00c88a4f8bea021baee355d5caa9f507f37b22788ee7adc45103f24b15c22e71",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 39754,
+    "unknown": 34,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5167,
+      "tesseract": 22
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 119
+      },
+      "completeness": {
+        "ocr2Words": 39667,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 39754,
+        "ratio": 1.0022,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 39754,
+        "unread": 34,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 39754,
+        "unread": 34,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      181
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E181: New York: Benziger, 1913; confirm on the title page"
+}

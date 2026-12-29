@@ -1,0 +1,159 @@
+{
+ "edition": "ia-meditationsonlif00tauluoft",
+ "ia": "meditationsonlif00tauluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 107410,
+  "unknown": 81,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 14714,
+   "tesseract": 351
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 50
+   },
+   "completeness": {
+    "ocr2Words": 107437,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     461
+    ],
+    "outputWords": 107410,
+    "ratio": 0.9997,
+    "leavesMissingRuns": [
+     461
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 107410,
+    "unread": 81,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 107408,
+    "unread": 80,
+    "readByList": 0,
+    "readRate": 0.9993
+   },
+   "fr": {
+    "name": "French",
+    "words": 2,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.5
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   473
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "clotheth": 4,
+  "shrinketh": 3,
+  "weighest": 2,
+  "addresseth": 2,
+  "crosseth": 2,
+  "permitteth": 2,
+  "beheldest": 2,
+  "vX": 1,
+  "Crui": 1,
+  "Birminghamiensis": 1,
+  "Pusillanimium": 1,
+  "Mectilde": 1,
+  "Bekehrung": 1,
+  "Ascetica": 1,
+  "Thauleri": 1,
+  "Excrcitia": 1,
+  "Hawkesyard": 1,
+  "Thirl": 1,
+  "addrcsseth": 1,
+  "exulteth": 1,
+  "clothest": 1,
+  "grewest": 1,
+  "openedst": 1,
+  "masticateth": 1,
+  "preventest": 1,
+  "undergoeth": 1,
+  "lowereth": 1,
+  "numercu": 1,
+  "gladdenest": 1,
+  "darkenest": 1,
+  "Moabitish": 1,
+  "overpowereth": 1,
+  "sellest": 1,
+  "combateth": 1,
+  "exposeth": 1,
+  "hastenest": 1,
+  "smitest": 1,
+  "offendest": 1,
+  "glowest": 1,
+  "transformest": 1,
+  "persecuteth": 1,
+  "savaQe": 1,
+  "suffocate": 1,
+  "thirstiness": 1,
+  "ignomany": 1,
+  "forye": 1,
+  "conferreth": 1,
+  "pardonest": 1,
+  "gladdeneth": 1,
+  "exhaustless": 1,
+  "BekolcL": 1,
+  "ho7no": 1,
+  "sentencest": 1,
+  "Dothaim": 1,
+  "shuttest": 1,
+  "foresawest": 1,
+  "tighteneth": 1,
+  "heedest": 1,
+  "hopedst": 1,
+  "marvelHng": 1,
+  "moderateth": 1,
+  "tempereth": 1,
+  "expresseth": 1,
+  "relateth": 1,
+  "deptns": 1,
+  "plucketh": 1,
+  "hnished": 1,
+  "arouseth": 1,
+  "congealeth": 1,
+  "warnieth": 1,
+  "cenacle": 1
+ }
+}

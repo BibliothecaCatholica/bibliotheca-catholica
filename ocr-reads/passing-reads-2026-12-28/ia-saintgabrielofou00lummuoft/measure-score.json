@@ -1,0 +1,120 @@
+{
+ "edition": "ia-saintgabrielofou00lummuoft",
+ "ia": "saintgabrielofou00lummuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 12048,
+  "unknown": 56,
+  "readRate": 0.9954,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1689,
+   "tesseract": 10
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 102
+   },
+   "completeness": {
+    "ocr2Words": 12045,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     28
+    ],
+    "outputWords": 12048,
+    "ratio": 1.0002,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 12048,
+    "unread": 56,
+    "readRate": 0.9954
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 12048,
+    "unread": 56,
+    "readByList": 0,
+    "readRate": 0.9954
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   83
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Possenti": 9,
+  "Confrater": 6,
+  "Pacifica": 4,
+  "camellias": 2,
+  "Fabi": 2,
+  "Morro-valle": 2,
+  "Plunket": 2,
+  "Habp": 1,
+  "Mibil": 1,
+  "iborrotos": 1,
+  "Jflotoer": 1,
+  "Civitanova": 1,
+  "aptest": 1,
+  "Bonaccia": 1,
+  "dilly": 1,
+  "Tedeschini": 1,
+  "Morrovalle": 1,
+  "Pieventorina": 1,
+  "per-fection": 1,
+  "refec-tory": 1,
+  "willful": 1,
+  "jflatoer": 1,
+  "tfje": 1,
+  "Parocchi": 1,
+  "Mazzarella": 1,
+  "gastralgia": 1,
+  "tubercular": 1,
+  "Tattoni": 1,
+  "purulent": 1,
+  "Ciaverelli": 1,
+  "Tauri": 1,
+  "Acquasanta": 1,
+  "Mancini": 1,
+  "arthritis": 1,
+  "atrophy": 1,
+  "oni": 1
+ }
+}

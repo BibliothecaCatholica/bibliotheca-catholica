@@ -1,0 +1,1535 @@
+{
+  "id": "ia-precesgertrudianae",
+  "kind": "ocr-transcription",
+  "title": "Preces Gertrudianae",
+  "author": "Gertrude the Great",
+  "rights": "Public domain in the USA. First published 1861; the scanned printing is of 1861.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "PrecesGertrudianae",
+      "url": "https://archive.org/details/PrecesGertrudianae",
+      "year": 1861,
+      "publisher": null,
+      "ocr": "PrecesGertrudianae_djvu.xml",
+      "ocrSha256": "8898a4b353b71816d4fc4a87e0cfdeb2154ea15ac2a32ce32da8e4e50503d063",
+      "leaves": [
+        0,
+        296
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 16967,
+          "tesseract": 204
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (204 of 17171 lines). The scanner's \"Digitized by Google\" stamp was dropped on 260 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 62289,
+  "unknownWords": 253,
+  "readRate": 0.9959,
+  "flaggedBlocks": 172,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle.",
+        "Jd"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Gertrudianar:"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Jd",
+        "Gertrudiance,",
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "actions,covfident-ly"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "eter-ruffled"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Gerti-ude"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "ttis",
+        "pi-iest",
+        "reciU"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "mostBlessed"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "cious"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "thyonly-begotten"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "OALMIGHTYLove,"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "gly"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "POST-COMMU-"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "ineft-able"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "sus,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "abrothermost"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "awaiteth"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "alTrinity,"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "cessible",
+        "inac-drous"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "suppliest"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "^AVEthee",
+        "uVh",
+        "poweifu1",
+        "crea"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "sweetlv",
+        "-ticipate"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "solute"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "only-begottenSon."
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "HYMXf"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "lefulgent"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "scat-terest"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Eu-ler"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "ct"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Meehtilde."
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "deific"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "dei-fic"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Mechtilde,",
+        "preci-"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "tran-scendency"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "sus,",
+        "terapta-everlasting",
+        "<fcc."
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "long-svf-fering"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "wn"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Fa-ther,forgive"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "hungest"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Splen-ther's"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "thaV"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "thir"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "strippingoffof"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "ee,"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Vir-gin*swomb,and"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "cruellybound,"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Mechtilde:"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "intoler-desire",
+        "whichthrilledthrougn"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Head,crown-ed"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "affec-cruelly"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "crea-the",
+        "tureslgive"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "titude",
+        "prehensible",
+        "omnipo-ali",
+        "tence,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "tumely,",
+        "phemy",
+        "tify",
+        "Peli-",
+        "Omost"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "sionate"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "deific",
+        "sus,",
+        "A-hien."
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "Merhtifde"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "hfe."
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Heartof",
+        "mostHoly"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "oftheLord:"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "showthy-self"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "gio-rious"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "com-mandedhim"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "Qthoumost"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "lours,",
+        "OMothermost",
+        "groanswrung",
+        "minein"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "bly",
+        "cle-",
+        "crea-",
+        "<fec."
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "stoodst"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "thatinfinite,ever-lasting,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "freedfrom"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "Mech-tilde"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "mewithtbe"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "wi"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "trious"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Mechtilde,",
+        "Patri-phets,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "sus,"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "sus,"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "MechliUle:",
+        "ingfor",
+        "imself,"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "sionate"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "deferrest"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "Heart,beseech-ing"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "ee",
+        "recordit",
+        "forme"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Thauler,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "equityofGod,judg-ing"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "blooi",
+        "scru-glorious",
+        "ef-",
+        "leuts",
+        "ceeding"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "berality",
+        "demned",
+        "rea-"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "dostevennow",
+        "thineownBlood.",
+        "asthouwillest",
+        "teuderHeart,"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "thyblessedBody."
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "tobearallourwoe"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "compas-sion,from"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "holyPassionandDeath",
+        "curred"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 1030,
+      "words": [
+        "Thywillbe"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "sionate"
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "fit-ture,"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "be-holdI,a",
+        "wili-est",
+        "favour,OthousweetJe-sus,"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "SELF-ACCUSA-"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "ustly",
+        "whereit"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "sionate"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "hangest"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "sus,"
+      ]
+    },
+    {
+      "block": 1093,
+      "words": [
+        "andguiltyand"
+      ]
+    },
+    {
+      "block": 1103,
+      "words": [
+        "remember-eththatwe"
+      ]
+    },
+    {
+      "block": 1112,
+      "words": [
+        "Sonaccomplish-ed"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "admin-",
+        "istration"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "pvl",
+        "wh",
+        "sweetLo-ver"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Iwa-ven"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "un-crament!"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "negligen-",
+        "votion,",
+        "tran-",
+        "scendently",
+        "meritori-"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "ofinexhaustiblesweet-ness,",
+        "notthypoor"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "consola-",
+        "han-this",
+        "life-giv-ceeding",
+        "crea-",
+        "ture."
+      ]
+    },
+    {
+      "block": 1185,
+      "words": [
+        "in-sufficiencies"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "he-seeching"
+      ]
+    },
+    {
+      "block": 1198,
+      "words": [
+        "spised,",
+        "cient",
+        "thatthey",
+        "ciful",
+        "jecttohissway?"
+      ]
+    },
+    {
+      "block": 1209,
+      "words": [
+        "nity,",
+        "handlethese"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "supremeworship,"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "ng"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "only-hegotten"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "everlastingthanksthat"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "8ury"
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "mostexact;"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "Heartin"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "ftffltttonal"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "compassionateFa-ther,",
+        "mostprecious"
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "beunableto",
+        "dutyto"
+      ]
+    },
+    {
+      "block": 1260,
+      "words": [
+        "renderthee"
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "thypainfuiCircum-cision,"
+      ]
+    },
+    {
+      "block": 1273,
+      "words": [
+        "wre.ch-ed"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "everflowing",
+        "awaythesins"
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "Ke-ality"
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "ee,"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "wili-est,",
+        "wili-est.",
+        "un-til,together"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "livingBread"
+      ]
+    },
+    {
+      "block": 1304,
+      "words": [
+        "wh"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "JesusChrist,"
+      ]
+    },
+    {
+      "block": 1351,
+      "words": [
+        "ar-rogance,and"
+      ]
+    },
+    {
+      "block": 1352,
+      "words": [
+        "Grantme",
+        "tobe",
+        "mypilgrimagethrough"
+      ]
+    },
+    {
+      "block": 1365,
+      "words": [
+        "foun*"
+      ]
+    },
+    {
+      "block": 1382,
+      "words": [
+        "Jd",
+        "u»ed"
+      ]
+    },
+    {
+      "block": 1406,
+      "words": [
+        "Mechtilde...151"
+      ]
+    },
+    {
+      "block": 1415,
+      "words": [
+        "ezcelsi*"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "lkvey.",
+        "aj»d",
+        "frawkh",
+        "orbat",
+        "struct,"
+      ]
+    },
+    {
+      "block": 1418,
+      "words": [
+        "Jd"
+      ]
+    }
+  ],
+  "corrections": 75,
+  "correctionList": [
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ilii",
+      "reading": "illi"
+    },
+    {
+      "ocr": "liowever",
+      "reading": "however"
+    },
+    {
+      "ocr": "Uoly",
+      "reading": "Holy"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "liand",
+      "reading": "hand"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "ohlation",
+      "reading": "oblation"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "otfer",
+      "reading": "offer"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "niany",
+      "reading": "many"
+    },
+    {
+      "ocr": "heyond",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "whicb",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "amicahle",
+      "reading": "amicable"
+    },
+    {
+      "ocr": "deat",
+      "reading": "deaf"
+    },
+    {
+      "ocr": "Beliold",
+      "reading": "Behold"
+    },
+    {
+      "ocr": "l0re",
+      "reading": "lore"
+    },
+    {
+      "ocr": "theni",
+      "reading": "them"
+    },
+    {
+      "ocr": "iost",
+      "reading": "lost"
+    },
+    {
+      "ocr": "hlow",
+      "reading": "blow"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "hrow",
+      "reading": "brow"
+    },
+    {
+      "ocr": "siifferings",
+      "reading": "sufferings"
+    },
+    {
+      "ocr": "wonnds",
+      "reading": "wounds"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "hounteous",
+      "reading": "bounteous"
+    },
+    {
+      "ocr": "tlesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "griet",
+      "reading": "grief"
+    },
+    {
+      "ocr": "all^S",
+      "reading": "allS"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "Dorai",
+      "reading": "Dora"
+    },
+    {
+      "ocr": "onines",
+      "reading": "omnes"
+    },
+    {
+      "ocr": "tliank",
+      "reading": "thank"
+    },
+    {
+      "ocr": "hless",
+      "reading": "bless"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "memher",
+      "reading": "member"
+    },
+    {
+      "ocr": "uuion",
+      "reading": "union"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wouidst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "wouidst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "compas*sion",
+      "reading": "compassion"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    },
+    {
+      "ocr": "sinf",
+      "reading": "sint"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tbee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "resolviug",
+      "reading": "resolving"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "nnion",
+      "reading": "union"
+    },
+    {
+      "ocr": "amnion",
+      "reading": "ammon"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wbich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    }
+  ],
+  "text": "data/texts/ia-precesgertrudianae.txt",
+  "sha256": "9a2c495a07893631ad6ef3c185eef34e143aaf55b28510893f50d7cf52c3720c",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 62289,
+    "unknown": 253,
+    "readRate": 0.9959,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 16967,
+      "tesseract": 204
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 107
+      },
+      "completeness": {
+        "ocr2Words": 62865,
+        "shortLeaves": [],
+        "leavesLostText": [
+          4,
+          119,
+          172
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 62289,
+        "ratio": 0.9908,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 62289,
+        "unread": 253,
+        "readRate": 0.9959
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 62292,
+        "unread": 253,
+        "readByList": 0,
+        "readRate": 0.9959
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      296
+    ],
+    "scanStamps": {
+      "linesDropped": 260,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 5,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D360: printing to be read from the title page (catalog year 1861); confirm on the title page"
+}

@@ -1,0 +1,3 @@
+ia-onunionwithgod00albeuoft 07b103d60fc7 13605 words, read rate 99.90%, 2 repairs, 9 flagged
+WARNING ia-onunionwithgod00albeuoft: the output has 13605 words, OCR-2 read 13741 (99.0%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 2]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-onunionwithgod00albeuoft: 5 lines that look like body text were taken out as a running head or page number, on leaves [24, 28, 44, 46, 56] (first: 'The Search after God'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

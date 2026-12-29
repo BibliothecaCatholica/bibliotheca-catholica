@@ -1,0 +1,407 @@
+{
+  "id": "ia-poemsfromtheworksofaubreydevere-nb2",
+  "kind": "ocr-transcription",
+  "title": "POEMS FROM THE WORKS OF AUBREY DE VERE",
+  "author": "Aubrey de Vere",
+  "rights": "Public domain in the USA. First published 1904; the scanned printing is of 1904.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "PoemsFromTheWorksOfAubreyDeVere",
+      "url": "https://archive.org/details/PoemsFromTheWorksOfAubreyDeVere",
+      "year": 1904,
+      "publisher": "London : CatholicTrust Society",
+      "ocr": "PoemsFromTheWorksOfAubreyDeVere_djvu.xml",
+      "ocrSha256": "0af92cb829a578c19be58cb1143034addf44b2577f88cb2882871ff4221c2484",
+      "leaves": [
+        0,
+        218
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5633,
+          "tesseract": 32
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 121 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (32 of 5665 lines). The scanner's \"Digitized by Google\" stamp was dropped on 247 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 28757,
+  "unknownWords": 33,
+  "readRate": 0.9989,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Quaerens",
+        "Gratize",
+        "^Eternus",
+        "Gratize"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Boeotian"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Daedalean"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Judaean"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Tolga's"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "Colum-kille:"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "Cumhal",
+        "effi-]"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Carbry,"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Feargai"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Gra-note,"
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "For-gial."
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "Daly"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "Oran"
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "frore,"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Oming"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "Glaaire,"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "jewell'd"
+      ]
+    },
+    {
+      "block": 1000,
+      "words": [
+        "pass'd"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "tf"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "ga-laxies"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "read'st"
+      ]
+    },
+    {
+      "block": 1378,
+      "words": [
+        "stampt,"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "Oreads",
+        "Msenads"
+      ]
+    },
+    {
+      "block": 1420,
+      "words": [
+        "Ambubajae.”"
+      ]
+    },
+    {
+      "block": 1556,
+      "words": [
+        "truthfullest"
+      ]
+    },
+    {
+      "block": 1564,
+      "words": [
+        "mpires"
+      ]
+    },
+    {
+      "block": 1587,
+      "words": [
+        "ized"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "Marle",
+      "reading": "Marie"
+    },
+    {
+      "ocr": "Baia",
+      "reading": "Bala"
+    }
+  ],
+  "text": "data/texts/ia-poemsfromtheworksofaubreydevere-nb2.txt",
+  "sha256": "0940415f274055c34495232926285d21146c9977dda024b1337d9b8977442a34",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Ascensio",
+    "Askeaton",
+    "Athenry",
+    "Athunree",
+    "Balor",
+    "Beigh",
+    "Bindest",
+    "Brendon",
+    "Brodar",
+    "Bunaw",
+    "Calwagh",
+    "Campeodar",
+    "Cathall",
+    "Cathbar",
+    "Cephisus",
+    "Chersonese",
+    "Cliens",
+    "Cuchullin",
+    "Dathi",
+    "Deirdre",
+    "Dool",
+    "Dungannon",
+    "Dunraven",
+    "Eleusis",
+    "Epiphaniae",
+    "Ethell",
+    "Fangless",
+    "Fedlim",
+    "Ferbis",
+    "Fingal",
+    "Foclut",
+    "Fodhla",
+    "Fraemberg",
+    "Fullfaced",
+    "Galloglass",
+    "Gavra",
+    "Gorham",
+    "Guire",
+    "Housemistress",
+    "Idyl",
+    "Imayn",
+    "Inisglaaire",
+    "Kenning",
+    "Kulm",
+    "Lebanonian",
+    "Lir",
+    "McPherson",
+    "Moher",
+    "Moirin",
+    "Moran",
+    "Murrough",
+    "Naisi",
+    "Nixon",
+    "Norna",
+    "Nuptiarum",
+    "Oisin",
+    "Ollave",
+    "Ossianic",
+    "Outshamed",
+    "Pentelicus",
+    "Phidian",
+    "Roisin",
+    "Sans-loy",
+    "Saturnian",
+    "Showerest",
+    "Sungod",
+    "Tirconnel",
+    "Torchbearer",
+    "Transfixa",
+    "Trinacrian",
+    "Uranian",
+    "Visitationis",
+    "Vistula",
+    "Warnia",
+    "Woodstock",
+    "affusing",
+    "aping",
+    "bawn",
+    "beknown",
+    "benignest",
+    "berried",
+    "breer",
+    "burgeon",
+    "buskin",
+    "ciency",
+    "clansman",
+    "cloudlike",
+    "ebon",
+    "feastful",
+    "fleshlier",
+    "floodlike",
+    "gewgaws",
+    "glitter'd",
+    "harpstring",
+    "hollies",
+    "huggest",
+    "lullabies",
+    "mavis",
+    "merrymaker",
+    "minstrelsies",
+    "modish",
+    "movere",
+    "needfuller",
+    "ongoing",
+    "orphic",
+    "phylactery",
+    "remands",
+    "saintliest",
+    "sanctitude",
+    "shadow-limned",
+    "shapelier",
+    "shipmates",
+    "sternliest-proved",
+    "thrushlike",
+    "tuggest",
+    "undersong",
+    "unfilmed",
+    "unmeshed",
+    "unsabbatic",
+    "upgrew",
+    "wax'd"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 28757,
+    "unknown": 33,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5633,
+      "tesseract": 32
+    },
+    "scripts": {
+      "latin": {
+        "words": 28757,
+        "unread": 33,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 28757,
+        "unread": 33,
+        "readByList": 0,
+        "readRate": 0.9989
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      218
+    ],
+    "scanStamps": {
+      "linesDropped": 247,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 121,
+    "foreignWords": {},
+    "droppedBodyLines": 25,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 2 #9: London: Catholic Truth Society, 1904; confirm title/copyright page before credit"
+}

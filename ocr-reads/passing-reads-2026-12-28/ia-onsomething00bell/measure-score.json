@@ -1,0 +1,151 @@
+{
+ "edition": "ia-onsomething00bell",
+ "ia": "onsomething00bell",
+ "readGate": {
+  "gate": 0.995,
+  "words": 62913,
+  "unknown": 65,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8260,
+   "tesseract": 172
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 34
+   },
+   "completeness": {
+    "ocr2Words": 63409,
+    "shortLeaves": [],
+    "leavesLostText": [
+     5,
+     10
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 62913,
+    "ratio": 0.9922,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 62913,
+    "unread": 65,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 62913,
+    "unread": 65,
+    "readByList": 0,
+    "readRate": 0.999
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   303
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 194,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Fmo": 2,
+  "Laudscer": 1,
+  "door-he/I": 1,
+  "Cobley's": 1,
+  "MissGros-ve-nor": 1,
+  "Hakvey": 1,
+  "evcry-thing": 1,
+  "Brigadier": 1,
+  "Bourton-on-the": 1,
+  "igenf": 1,
+  "ili": 1,
+  "trouvaille": 1,
+  "V7an": 1,
+  "super-stitious—it": 1,
+  "BCrappiness": 1,
+  "Bruyere": 1,
+  "Hrilonfcrry": 1,
+  "UlY88B8j": 1,
+  "Ceclurnenazenoi": 1,
+  "Picrochulian": 1,
+  "Theroigne": 1,
+  "Mericourt": 1,
+  "revelsnextdoorand": 1,
+  "Menehould": 1,
+  "Dumouriez's": 1,
+  "Montgol": 1,
+  "re-markahle": 1,
+  "Mono-motapa": 1,
+  "Mono-motapan": 1,
+  "Monomota-pan": 1,
+  "abhoi-rent": 1,
+  "littla": 1,
+  "admis-sible—at": 1,
+  "in-admissibility": 1,
+  "Jaboons": 1,
+  "Haekel": 1,
+  "1.;ative": 1,
+  "cy": 1,
+  "Paiicijsime": 1,
+  "learn-ing—as": 1,
+  "Saulce": 1,
+  "Herault": 1,
+  "moneydealtrs": 1,
+  "lollop": 1,
+  "Estrema-dura": 1,
+  "contein-porary": 1,
+  "Ja": 1,
+  "BllfBBJL": 1,
+  "Margeridc": 1,
+  "Limagne": 1,
+  "I'Arche": 1,
+  "midwav": 1,
+  "plash": 1,
+  "Upwaltham": 1,
+  "Gresivandan": 1,
+  "droughty": 1,
+  "Svo": 1,
+  "ios": 1,
+  "iip": 1,
+  "cs": 1,
+  "Egyptunder": 1,
+  "fok": 1,
+  "Thirty-Jive": 1,
+  "Glouces": 1
+ }
+}

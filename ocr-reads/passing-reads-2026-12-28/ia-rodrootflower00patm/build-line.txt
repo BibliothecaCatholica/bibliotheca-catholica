@@ -1,0 +1,2 @@
+ia-rodrootflower00patm 7810e5750e10 23333 words, read rate 99.77%, 37 repairs, 40 flagged
+WARNING ia-rodrootflower00patm: the output has 23333 words, OCR-2 read 23523 (99.2%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [3, 4, 221, 222]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

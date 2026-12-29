@@ -1,0 +1,112 @@
+{
+ "edition": "ia-onthanksgivingfr00fabeuoft",
+ "ia": "onthanksgivingfr00fabeuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23898,
+  "unknown": 36,
+  "readRate": 0.9985,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4341,
+   "tesseract": 24
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 160
+   },
+   "completeness": {
+    "ocr2Words": 24060,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 23898,
+    "ratio": 0.9933,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23898,
+    "unread": 36,
+    "readRate": 0.9985
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23898,
+    "unread": 36,
+    "readByList": 0,
+    "readRate": 0.9985
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   163
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Orlandini": 6,
+  "Lancisius": 5,
+  "tude": 2,
+  "Dbstat": 1,
+  "tmprimntivr": 1,
+  "an}r-one": 1,
+  "thismaybe": 1,
+  "chieily": 1,
+  "busiest": 1,
+  "incomp-rehensibility": 1,
+  "com-memorate": 1,
+  "Ephe-slans": 1,
+  "Varani": 1,
+  "condignum": 1,
+  "Consolini": 1,
+  "Blonay": 1,
+  "cisius": 1,
+  "aseitas": 1,
+  "andespeci-ally": 1,
+  "Exhaustless": 1,
+  "tothankour": 1,
+  "gion": 1,
+  "snappish": 1,
+  "Giacinta": 1,
+  "3rf": 1,
+  "Paste-frain": 1
+ }
+}

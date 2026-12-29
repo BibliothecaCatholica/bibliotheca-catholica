@@ -1,0 +1,209 @@
+{
+ "edition": "ia-revealedreligion",
+ "ia": "RevealedReligion",
+ "readGate": {
+  "gate": 0.995,
+  "words": 62360,
+  "unknown": 92,
+  "readRate": 0.9985,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8479,
+   "tesseract": 118
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 22
+   },
+   "completeness": {
+    "ocr2Words": 58639,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2,
+     38,
+     80,
+     129,
+     196,
+     258,
+     263,
+     265
+    ],
+    "leavesOutOfOrder": [
+     105,
+     144,
+     169,
+     183,
+     188,
+     252,
+     254
+    ],
+    "outputWords": 62360,
+    "ratio": 1.0635,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 62357,
+    "unread": 91,
+    "readRate": 0.9985
+   },
+   "grc": {
+    "words": 3,
+    "unread": 1,
+    "unreadForms": {
+     "ποιικίλαις": 1
+    },
+    "readRate": 0.6667
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 62323,
+    "unread": 91,
+    "readByList": 0,
+    "readRate": 0.9985
+   },
+   "fr": {
+    "name": "French",
+    "words": 22,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   },
+   "de": {
+    "name": "German",
+    "words": 8,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   266
+  ],
+  "scanStamps": {
+   "linesDropped": 273,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 169,
+  "foreignWords": {},
+  "droppedBodyLines": 3,
+  "droppedHeadings": 3,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Tubingen": 10,
+  "mu": 4,
+  "Aristeas": 2,
+  "tty": 1,
+  "Froschammer": 1,
+  "vemiinftigen": 1,
+  "Irenseus": 1,
+  "Vorzeit": 1,
+  "medi": 1,
+  "naturef": 1,
+  "Granzen": 1,
+  "Vemunft": 1,
+  "Ardeitung": 1,
+  "Chris-tianity—the": 1,
+  "appretiativ6": 1,
+  "con-elusions": 1,
+  "workmaD": 1,
+  "intel": 1,
+  "Jectual": 1,
+  "Acadcm": 1,
+  "ErhaUung": 1,
+  "Qrenzen": 1,
+  "aturalismus": 1,
+  "Gesamm": 1,
+  "flrmitate": 1,
+  "Encyclopadie": 1,
+  "Ajpoloy": 1,
+  "self-destruc-tive": 1,
+  "Diogen": 1,
+  "Dt": 1,
+  "Leorum": 1,
+  "Phád": 1,
+  "profanura": 1,
+  "Reveillifere": 1,
+  "Theophilan-thropy": 1,
+  "piaeter": 1,
+  "Mohler": 1,
+  "Recherchesphilosophiquessurlesprcuvesdu": 1,
+  "legerdemain": 1,
+  "Hysise": 1,
+  "Penstei": 1,
+  "ccxlil": 1,
+  "Prcefat": 1,
+  "ministree": 1,
+  "Sanhed": 1,
+  "bdenchtet": 1,
+  "ApotU": 1,
+  "Cyropsedia": 1,
+  "Pistis-sophia": 1,
+  "r4pan": 1,
+  "ποιικίλαις": 1,
+  "Apdtres": 1,
+  "Engelhard": 1,
+  "hav6": 1,
+  "Penseeg": 1,
+  "Kedemp-tion": 1,
+  "never-endmg": 1,
+  "Zerubabel": 1,
+  "Apollonium": 1,
+  "ioo": 1,
+  "Athenaum": 1,
+  "hourof": 1,
+  "Apofogie": 1,
+  "tne": 1,
+  "arawn": 1,
+  "Athenceum": 1,
+  "Cseremoniale": 1,
+  "Spii": 1,
+  "ablet": 1,
+  "Jessofft": 1,
+  "iseminently": 1,
+  "Gastaldi.....046": 1,
+  "drawing-rocm": 1,
+  "bjec": 1,
+  "Jean-Tacques": 1,
+  "Freeman*s": 1,
+  "CEcumenical": 1,
+  "aliisque": 1,
+  "iimi": 1
+ }
+}

@@ -1,0 +1,593 @@
+{
+  "id": "ia-saintdominicorde00ocon",
+  "kind": "ocr-transcription",
+  "title": "Saint Dominic and the Order of preachers",
+  "author": "John B. (John Bonaventure) O'Connor",
+  "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintdominicorde00ocon",
+      "url": "https://archive.org/details/saintdominicorde00ocon",
+      "year": 1917,
+      "publisher": "New York : Holy Name Bureau",
+      "ocr": "saintdominicorde00ocon_djvu.xml",
+      "ocrSha256": "7a8a4cc64f20720988d50e01ba067883bc2225bb3829733758c76767be11d267",
+      "leaves": [
+        2,
+        243
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7415,
+          "tesseract": 58
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 220 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (58 of 7473 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 56463,
+  "unknownWords": 47,
+  "readRate": 0.9992,
+  "flaggedBlocks": 35,
+  "flagged": [
+    {
+      "block": 117,
+      "words": [
+        "reSf>eCtS",
+        "foll°we<"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "newlyarrived",
+        "alltoo-many",
+        "compan¬"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "self-sac-rificing"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "au-thoritv,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Vit-torio,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "her-esy-lovers."
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "self-sanc-tification"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Ihe"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "suffi¬",
+        "vegeta¬"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Mac-chiavelli:"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Solem-nia)."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "one-har-monious"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "un-versity"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Cantimpre"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "tiberweg"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Bar-tolome",
+        "confrere,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "ium",
+        "nquisitionis",
+        "Dircctorium"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Xloerbeke,",
+        "p-rocedit,"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Cantimpre,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Physio-gnomica"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Cantimpre,",
+        "encyclo-pedic"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Cantimpre"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "ency-clopedic",
+        "twen-ty-four-volume"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Ctencia"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "osmographicus",
+        "in-cidence"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "redigetur)."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Wuer-schmidt"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Philippinos"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Her-mosilla"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Gusman,"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Sig-nori"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "thir"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Pas-savanti,"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "lan-tern-topped"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Bar-tholomewr",
+        "w-icked"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "tiied",
+      "reading": "tiled"
+    },
+    {
+      "ocr": "Tuomas",
+      "reading": "Thomas"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "tmum",
+      "reading": "unum"
+    },
+    {
+      "ocr": "Deurn",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "Cath*erine",
+      "reading": "Catherine"
+    }
+  ],
+  "text": "data/texts/ia-saintdominicorde00ocon.txt",
+  "sha256": "1a70ed0f3b6cac50acf6ef7662160e216cf582a01e86ea935e5a7af4af8d56ae",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aar",
+    "Abo",
+    "Abolynam",
+    "Alcunian",
+    "Altmayer",
+    "Amalric",
+    "Argentinians",
+    "Assizi",
+    "Assyriologist",
+    "Auch",
+    "Augustian",
+    "Augustino",
+    "Averrohists",
+    "Balmez",
+    "Banez",
+    "Barastre",
+    "Batalha",
+    "Belets",
+    "Bena",
+    "Berrio-Ochoa",
+    "Bianchedi",
+    "Biblique",
+    "Bogata",
+    "Buonomini",
+    "Cabezas",
+    "Caesalpino",
+    "Calaroga",
+    "Catalonian",
+    "Catharini",
+    "Cavalca",
+    "Cellani",
+    "Ceslaus",
+    "Chambly",
+    "Cipacoa",
+    "Columbensis",
+    "Comminges",
+    "Courcon",
+    "Courtet",
+    "Cruscean",
+    "Cuba",
+    "Curacao",
+    "Darlington",
+    "Delgado",
+    "Deza",
+    "Dhorme",
+    "Diemar",
+    "Dietenberger",
+    "Dnieper",
+    "Dummermuth",
+    "Ebron",
+    "Ecuador",
+    "Englebert",
+    "Ennezat",
+    "Erlangen",
+    "Eustorgius",
+    "Eymerich",
+    "Fanjeaux",
+    "Florentini",
+    "Floria",
+    "Forerio",
+    "Foscarari",
+    "Frangipani",
+    "Friesach",
+    "Geraldi",
+    "Giacondo",
+    "Godevaert",
+    "Grenada",
+    "Guglielmotti",
+    "Gumiel",
+    "Gustiniani",
+    "Havana",
+    "Hellmann",
+    "Henton",
+    "Inquisitorum",
+    "Jativa",
+    "Jostes",
+    "Kief",
+    "Kilwardby",
+    "Kurdistan",
+    "Lanciano",
+    "Larousse",
+    "Lavour",
+    "Lemos",
+    "Lepidi",
+    "Litten",
+    "Lizier",
+    "Loaysa",
+    "Lobate",
+    "Locorum",
+    "Malvenda",
+    "Mandonnet",
+    "Manila",
+    "Mansu",
+    "Marcillat",
+    "Massias",
+    "McNICHOLAS",
+    "Messianisme",
+    "Methode",
+    "Molina",
+    "Mompax",
+    "Moneta",
+    "Montecroce",
+    "Mosul",
+    "Mozambique",
+    "Naksivan",
+    "Nardo",
+    "Oderic",
+    "Odrowantz",
+    "Orazata",
+    "Orgagna",
+    "Pagel",
+    "Pagninus",
+    "Paluato",
+    "Panido",
+    "Parvi",
+    "Passavanti",
+    "Peschitto",
+    "Philippine",
+    "Phillippe",
+    "Pignotti",
+    "Plockow",
+    "Ponce",
+    "Poro",
+    "Praedicatorum",
+    "Premonstratensians",
+    "Prierias",
+    "Quito",
+    "Rainier",
+    "Raynaldus",
+    "Regimine",
+    "Rellach",
+    "Riccoldo",
+    "Rico",
+    "Ripelin",
+    "Rivalta",
+    "Rivolto",
+    "Ruthenians",
+    "Salagnac",
+    "Salvati",
+    "Sandomir",
+    "Saxonia",
+    "Scheil",
+    "Seila",
+    "Semitiques",
+    "Sillia",
+    "Skelly",
+    "Solemnia",
+    "Stagerite",
+    "Stagyrite",
+    "Stavensby",
+    "Stryode",
+    "Teneriffe",
+    "Tetzel",
+    "Theissling",
+    "Theophrastes",
+    "Thomiste",
+    "Tomista",
+    "Transylvania",
+    "Troppan",
+    "Tubera",
+    "Tuguegaro",
+    "Valencian",
+    "Vercellone",
+    "Vio",
+    "Volmar",
+    "Wallachia",
+    "Xantes",
+    "Zigliara",
+    "advisory",
+    "antedated",
+    "austerest",
+    "belligerency",
+    "besmirch",
+    "caliber",
+    "cient",
+    "compendia",
+    "correctories",
+    "correctory",
+    "curricula",
+    "desiccated",
+    "encyclopedic",
+    "encyclopedists",
+    "enshrine",
+    "epigraphy",
+    "errancy",
+    "ethnography",
+    "eulogistic",
+    "farsighted",
+    "fructified",
+    "gelical",
+    "hereticae",
+    "icans",
+    "impotency",
+    "injected",
+    "injecting",
+    "mandatory",
+    "master-furrier",
+    "meteorologist",
+    "mineralogy",
+    "pellier",
+    "permanency",
+    "podesta",
+    "pravitatis",
+    "preempted",
+    "pugiles",
+    "quaerens",
+    "rabbinic",
+    "reprisal",
+    "respectors",
+    "rigged",
+    "sobriquet",
+    "subjugators",
+    "subprior",
+    "supervisor",
+    "triology",
+    "unassimilable",
+    "uprearing",
+    "utary",
+    "visitator",
+    "vituperative"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 56463,
+    "unknown": 47,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7415,
+      "tesseract": 58
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 20
+      },
+      "completeness": {
+        "ocr2Words": 56369,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 56463,
+        "ratio": 1.0017,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 56463,
+        "unread": 47,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 56460,
+        "unread": 47,
+        "readByList": 0,
+        "readRate": 0.9992
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      243
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 220,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E205: New York: Holy Name Bureau, 1917; confirm on the title page"
+}

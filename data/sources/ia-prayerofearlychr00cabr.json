@@ -1,0 +1,980 @@
+{
+  "id": "ia-prayerofearlychr00cabr",
+  "kind": "ocr-transcription",
+  "title": "The Prayer of the Early Christians",
+  "author": "Fernand Cabrol",
+  "rights": "Public domain in the USA. First published 1930; the scanned printing is of 1930.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "prayerofearlychr00cabr",
+      "url": "https://archive.org/details/prayerofearlychr00cabr",
+      "year": 1930,
+      "publisher": "New York : Benziger Brothers",
+      "ocr": "prayerofearlychr00cabr_djvu.xml",
+      "ocrSha256": "ff3c2d04eee24e562a922165b8b3326e8a54ab083fda87bea36b5e78b089f9d5",
+      "leaves": [
+        2,
+        211
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6922,
+          "tesseract": 44
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 253 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (44 of 6966 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 60293,
+  "unknownWords": 111,
+  "readRate": 0.9982,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 28,
+      "words": [
+        "hitmonday,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Hoty"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "mie"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "cra",
+        "wi"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "accre-",
+        "edifica-"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Con-stantinian"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Xpice-os,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "corres-sponds",
+        "(revrekooTi"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Quinquagesima,",
+        "inci-dence"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Férusalem"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "cenaculum",
+        "cœnaculum,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "ory"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Bawri€eiv,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "consignatio,"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Japst,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "ExkAnota,"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Dobschiitz"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "/apsi"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Bénédict.,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "in-orderito"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Drap"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "kouijpiov,",
+        "(Philosoph."
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "fossores—grave-diggers—have",
+        "locult"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "ichtbus"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "to-dayin"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Jmsuffation"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "ryphone,"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "theologique,"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "archeol.,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Ethno-graphers"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "sth"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "patristique"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "aneity"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "deycers,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Oxyrhynchus"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "λετανία"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Oxyrhynchus"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "héol."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "ana-phoras,"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "(Aapóv"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Gaselce,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "£x@vs,",
+        "Lijeove",
+        "xpía-ros",
+        "vios",
+        "cwrnp)."
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "cetum."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "cetum."
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "lapst"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "to-day—it",
+        "(Jaique",
+        "Etymologicaly",
+        "Aaos—"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "seemli-ness"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "hereriæ"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Cristiani"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "tradttio"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "commendatiæ"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "bydroparastes"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "to-day—from"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "to-day—the"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "popul'aire"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "theo-phagia"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Orphisme"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "dEleusts"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "<fésus-Christ,"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "eth-nologique,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Mithratcisme"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Nôtscher,",
+        "Altorientalischer",
+        "alttestam.",
+        "Auferstebungs",
+        "Glauben,"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Mandaeans,"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Betuune-Baxer"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Dosscuutz"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Liturgeiges-chichtl."
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Ducuesne"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Grossi-Gonpr.",
+        "cristiant",
+        "architt."
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "Fahrhunderte,"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Tiibingen,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Lehre"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "abrb."
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Alterthiimer,"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Denzinger-Bannwart."
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "ecclesiastice"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Fahrh.",
+        "RauscHEN",
+        "Hemmer-Lrjav,",
+        "Pétude"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "Agonyclites,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Feriz,"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "ee",
+        "sontndil",
+        "Gimp",
+        "eet",
+        "Aig",
+        "ee",
+        "pra",
+        "api"
+      ],
+      "n": 10
+    }
+  ],
+  "corrections": 17,
+  "correctionList": [
+    {
+      "ocr": "anes",
+      "reading": "aries"
+    },
+    {
+      "ocr": "iiturgies",
+      "reading": "liturgies"
+    },
+    {
+      "ocr": "Barrei",
+      "reading": "Barrel"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Manichzan",
+      "reading": "Manichæan"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Ignatins",
+      "reading": "Ignatius"
+    },
+    {
+      "ocr": "feclings",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "xvili",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "oceasion",
+      "reading": "occasion"
+    },
+    {
+      "ocr": "tillest",
+      "reading": "fillest"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Czsarea",
+      "reading": "Cæsarea"
+    },
+    {
+      "ocr": "Eucharistie",
+      "reading": "Eucharistic"
+    },
+    {
+      "ocr": "xili",
+      "reading": "xiii"
+    }
+  ],
+  "text": "data/texts/ia-prayerofearlychr00cabr.txt",
+  "sha256": "e7e1e509b0451c6ad8b623c43a525cfeecfcf82f8bd81e6011cbd05752743f6b",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abercius",
+    "Afrique",
+    "Alexamenos",
+    "Allo",
+    "Amatucci",
+    "Anaphora",
+    "Arrian",
+    "Artorytrites",
+    "Ascandius",
+    "Atha",
+    "Attis",
+    "Autran",
+    "Balizeh",
+    "Batiffol",
+    "Beyrout",
+    "Biblique",
+    "Boissier",
+    "Boulanger",
+    "Bousset",
+    "Brisg",
+    "Brisgov",
+    "Bulletin",
+    "Burkitt",
+    "Cabaretiers",
+    "Cabrol",
+    "Callixti",
+    "Cheetham",
+    "Clemen",
+    "Clerum",
+    "Commodian",
+    "Concelebration",
+    "Conybeare",
+    "Cænaculum",
+    "Delehaye",
+    "Dictionnaire",
+    "Didache",
+    "Didascalia",
+    "Dieterich",
+    "Dieux",
+    "Disciplin",
+    "Diès",
+    "Dodgson",
+    "Ebert",
+    "Edmond",
+    "Eglises",
+    "Encænia",
+    "Equinoxis",
+    "Etheria",
+    "Ethnographers",
+    "Euchologium",
+    "Faune",
+    "Fernand",
+    "Flectamus",
+    "Florilegium",
+    "Forschungen",
+    "Frazer",
+    "Freib",
+    "Frib",
+    "Garucci",
+    "Gebet",
+    "Gourmont",
+    "Grandmaison",
+    "Hadrumetum",
+    "Hartel",
+    "Hemmer",
+    "Hochart",
+    "Huby",
+    "Hydroparastes",
+    "Incusatque",
+    "Infelixque",
+    "Jahrh",
+    "Kanons",
+    "Kirch",
+    "Kirchliche",
+    "Kunibert",
+    "Kyrios",
+    "Labriolle",
+    "Lebreton",
+    "Leclercq",
+    "Lejay",
+    "Lepin",
+    "Liturgica",
+    "Liturgie",
+    "Liturgische",
+    "Lucernarium",
+    "MacLean",
+    "Mandéenne",
+    "Mangenot",
+    "Marucchi",
+    "Mohlberg",
+    "Monog",
+    "Mysterien",
+    "Oderici",
+    "Oesterley",
+    "Orphism",
+    "Orphée",
+    "Paciandi",
+    "Papyri",
+    "Patristicum",
+    "Pectorius",
+    "Peristephanon",
+    "Philocalus",
+    "Pontificalis",
+    "Portese",
+    "Preuschen",
+    "Probst",
+    "Profero",
+    "Quasimodo",
+    "Raby",
+    "Real-Encyclopädie",
+    "Reinach",
+    "Reitzenstein",
+    "Religionen",
+    "Rendel",
+    "Rietzenstein",
+    "Rituale",
+    "Ruch",
+    "Rémy",
+    "Réville",
+    "Sacerdoce",
+    "Sakramentalien",
+    "Sakramente",
+    "Scapulam",
+    "Solesm",
+    "Soltau",
+    "Srawley",
+    "Statio",
+    "Taille",
+    "Taufe",
+    "Texte",
+    "Timothea",
+    "Tixeront",
+    "Traditio",
+    "Wilh",
+    "Wilmart",
+    "agonyclites",
+    "alten",
+    "anaphora",
+    "anaphoras",
+    "anaphoric",
+    "ancienne",
+    "angelology",
+    "antiadoptianiste",
+    "aperitio",
+    "apologétique",
+    "apostolique",
+    "artorytrites",
+    "assurest",
+    "aurium",
+    "biblique",
+    "bilateral",
+    "catechumenate",
+    "catholique",
+    "censing",
+    "cimiteri",
+    "cinere",
+    "collegia",
+    "committatur",
+    "concelebrate",
+    "concelebration",
+    "confitetur",
+    "crystallize",
+    "curulis",
+    "cynosure",
+    "d'Archéologie",
+    "d'archéologie",
+    "de-christianization",
+    "debilium",
+    "declarationum",
+    "definitionum",
+    "deren",
+    "dieux",
+    "digneris",
+    "ecclés",
+    "enunch",
+    "epiclesis",
+    "epigraphists",
+    "epigraphy",
+    "ersten",
+    "ethnographers",
+    "exhortest",
+    "exomolegesis",
+    "fermentum",
+    "flectamus",
+    "fractio",
+    "genua",
+    "hellenistischen",
+    "hostelries",
+    "hymnography",
+    "iconogr",
+    "incusat",
+    "instrumentorum",
+    "intueri",
+    "juvenum",
+    "lamenta",
+    "languentium",
+    "levate",
+    "linguam",
+    "litanic",
+    "liturgica",
+    "liturgie",
+    "lucernarium",
+    "lucet",
+    "meritoria",
+    "monog",
+    "monumenti",
+    "médiév",
+    "naissante",
+    "omophagia",
+    "ornati",
+    "orphanorum",
+    "parentalia",
+    "patristicum",
+    "penetrat",
+    "peregrinorum",
+    "perquisite",
+    "personne",
+    "plebium",
+    "populorum",
+    "porrectio",
+    "praelis",
+    "precor",
+    "primitivi",
+    "ratifieth",
+    "responsorial",
+    "ressuscités",
+    "saginatur",
+    "scapegoat",
+    "sectæ",
+    "senum",
+    "signo",
+    "sisting",
+    "statio",
+    "statuat",
+    "suspiria",
+    "symbole",
+    "symbolorum",
+    "taberna",
+    "texte",
+    "théol",
+    "théologiques",
+    "traité",
+    "translato",
+    "transsubstantiation",
+    "trickeries",
+    "tritheism",
+    "viduarum",
+    "vigiliar",
+    "vocalization",
+    "vota",
+    "wa",
+    "étude",
+    "évangélique"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 60293,
+    "unknown": 111,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6922,
+      "tesseract": 44
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 112
+      },
+      "completeness": {
+        "ocr2Words": 60155,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          57
+        ],
+        "leavesOutOfOrder": [
+          133
+        ],
+        "outputWords": 60293,
+        "ratio": 1.0023,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 60273,
+        "unread": 110,
+        "readRate": 0.9982
+      },
+      "grc": {
+        "words": 20,
+        "unread": 1,
+        "unreadForms": {
+          "λετανία": 1
+        },
+        "readRate": 0.95
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 60071,
+        "unread": 105,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "fr": {
+        "name": "French",
+        "words": 162,
+        "unread": 5,
+        "readByList": 14,
+        "readRate": 0.9691
+      },
+      "de": {
+        "name": "German",
+        "words": 21,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 19,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      211
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 254,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E105: New York: Benziger Brothers, 1930 (catalog record, unchecked); read the title page before using the credit"
+}

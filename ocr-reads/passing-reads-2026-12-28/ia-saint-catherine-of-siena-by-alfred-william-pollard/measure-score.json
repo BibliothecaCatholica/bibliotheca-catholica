@@ -1,0 +1,139 @@
+{
+ "edition": "ia-saint-catherine-of-siena-by-alfred-william-pollard",
+ "ia": "saint-catherine-of-siena-by-alfred-william-pollard",
+ "readGate": {
+  "gate": 0.995,
+  "words": 21507,
+  "unknown": 66,
+  "readRate": 0.9969,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 9,
+   "archive.org": 2134
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 3
+   },
+   "completeness": {
+    "ocr2Words": 21557,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 21507,
+    "ratio": 0.9977,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 21507,
+    "unread": 66,
+    "readRate": 0.9969
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 21502,
+    "unread": 66,
+    "readByList": 0,
+    "readRate": 0.9969
+   },
+   "it": {
+    "name": "Italian",
+    "words": 5,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   67
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Dottrina": 9,
+  "Lazzarino": 3,
+  "Beaufort": 3,
+  "Vignone": 2,
+  "Rinaldini": 2,
+  "Prignano": 2,
+  "Lp": 1,
+  "Wy": 1,
+  "Eufrosina": 1,
+  "whereafter": 1,
+  "Cristofaro": 1,
+  "hermitess": 1,
+  "nauseated": 1,
+  "paymaster": 1,
+  "Birgitta": 1,
+  "Vadaterra": 1,
+  "Gambacorti": 1,
+  "dall": 1,
+  "Anciolina": 1,
+  "pettily": 1,
+  "well-wilier": 1,
+  "unapt": 1,
+  "Caffarini": 1,
+  "extortionate": 1,
+  "wielder's": 1,
+  "Sarzana": 1,
+  "Dialogo": 1,
+  "Gano": 1,
+  "Guidini": 1,
+  "astrazione": 1,
+  "Trattato": 1,
+  "Providenzia": 1,
+  "Obbedienza": 1,
+  "tween": 1,
+  "illuminata": 1,
+  "prelacies": 1,
+  "trovava": 1,
+  "recreaZzione": 1,
+  "Grimoard": 1,
+  "Tebaldeschi": 1,
+  "donniciuola": 1,
+  "Serafini": 1,
+  "Fiori": 1,
+  "strappado": 1,
+  "Enea": 1,
+  "Sidgwick": 1,
+  "uploaded": 1,
+  "Broederhugo": 1,
+  "Wikimedia": 1,
+  "obi": 1,
+  "Clualo": 1
+ }
+}

@@ -1,0 +1,1194 @@
+{
+  "id": "ia-pathtorome00bell-nb",
+  "kind": "ocr-transcription",
+  "title": "THE PATH TO ROME",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "pathtorome00bell",
+      "url": "https://archive.org/details/pathtorome00bell",
+      "year": 1902,
+      "publisher": "New York, Longmans, Green and co.;",
+      "ocr": "pathtorome00bell_djvu.xml",
+      "ocrSha256": "2e6e8b5f431804d45b5b705c17b1b3b2ade13a53ab08dd3a68ecbb69d926071e",
+      "leaves": [
+        0,
+        477
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11871,
+          "tesseract": 93
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 391 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (93 of 11964 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 97919,
+  "unknownWords": 126,
+  "readRate": 0.9987,
+  "flaggedBlocks": 91,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "oV"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "baritoning"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Aposiopaesian"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "cross-nibbed"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Brule",
+        "Brule",
+        "Brule",
+        "con-ducteur"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "tirkin:"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Brule,"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Aupres"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Brule",
+        "re-vivifler"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Bergere,",
+        "Bergere,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "^ffe"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Cold-watham"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Plfl"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Ar-chettes"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Curi-cante"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Weissen-stein,"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "<rf?",
+        "IP^^Vi",
+        "^'gZM'L*",
+        "^?|ft_"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Nug-gin,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "■.Aj"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "moun-tain-living"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "rido-e",
+        "Glo-velier",
+        "Under-velier"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Bar-tholdi,"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "WlMH"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Phocean."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Phocean."
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Phocean;"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Por-rentruy."
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "reentrant",
+        "Brule,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "LlHl"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Brune-"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Ml"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Bene-dictory"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "cliche"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "browny"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "fc",
+        "fc",
+        "fc",
+        "Jn",
+        "Jn",
+        "^'vx.'wvN^Nyv-^."
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "$€(dv",
+        "aXcovai",
+        "/jivXoi,",
+        "aXeovcri",
+        "Ae7rra,\""
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "VlW,"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "R^m-7",
+        "Mtp'w^",
+        "Kjl"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "ft*-\"\""
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Weissen-stein."
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "^AiD6t"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "lilric&tti.."
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "chalets"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "vkff"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Ober-land."
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "horri-pilant"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "Delivrande"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "BoxH,^."
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Cf.A-ncfofttM.nv"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "chalets,",
+        "chalets"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "liiip^^l^:/*\\''"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "hest'erna"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "coupe."
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "i-uiujfcfe",
+        "fai",
+        "huit"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "marlin-spike,"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Gresivaudan:"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Bel-linzona",
+        "^^mlmffii",
+        "tne"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Hola!"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "jlfflgjl"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "praeveniens",
+        "lab",
+        "tnceptum"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Iffe"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "Hulloa!...\""
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Half-wav"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "redin-tegralio,"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Cales-tano,"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "diapephradizing"
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "Fromagioj"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "Tiz-zano"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Cer-egio"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "w^^p\"'-'.",
+        "T^ts-—"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "Cham-pionnet"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Bruckengebildung",
+        "Passen-mayer;"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "pic-ture-tree"
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "Poggi-bon-si,\""
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "lin-seed"
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "^mL^^T^-^^t\\",
+        "w^fts.--,",
+        "^^W^^^^£p"
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "exce"
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "praesidium!"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "-0W^l",
+        "J&i?f'lT'WT%i"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Heph-zibah.\""
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        ".-iasr"
+      ]
+    },
+    {
+      "block": 1187,
+      "words": [
+        "ifefc"
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "puo",
+        "1=£=t=tF*¥:fzi"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "self-absorpti6n;"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "niminy-piminy"
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "dogg-"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "xV\\X"
+      ]
+    }
+  ],
+  "corrections": 19,
+  "correctionList": [
+    {
+      "ocr": "eold",
+      "reading": "cold"
+    },
+    {
+      "ocr": "iEon",
+      "reading": "lEon"
+    },
+    {
+      "ocr": "tull",
+      "reading": "full"
+    },
+    {
+      "ocr": "faite",
+      "reading": "fate"
+    },
+    {
+      "ocr": "Ducuess",
+      "reading": "Duchess"
+    },
+    {
+      "ocr": "Griles",
+      "reading": "Giles"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "contusion",
+      "reading": "confusion"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "liens",
+      "reading": "hens"
+    },
+    {
+      "ocr": "Dornum",
+      "reading": "Domum"
+    },
+    {
+      "ocr": "tlbi",
+      "reading": "tibi"
+    },
+    {
+      "ocr": "Veii",
+      "reading": "Veil"
+    },
+    {
+      "ocr": "Mlssa",
+      "reading": "Missa"
+    },
+    {
+      "ocr": "X^X",
+      "reading": "XX"
+    }
+  ],
+  "text": "data/texts/ia-pathtorome00bell-nb.txt",
+  "sha256": "2c1d18568f81bdd4a2b769ba35beb8fc1b0af98d9abbf25d109d18a73edc9cf7",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aar",
+    "Acedes",
+    "Aede",
+    "Airolans",
+    "Airolo",
+    "Albergo",
+    "Amberley",
+    "Amershickel",
+    "Amiato",
+    "Amieson",
+    "Anacoluthon",
+    "Andiamo",
+    "Andorra",
+    "Antiqui",
+    "Archettes",
+    "Archimandrates",
+    "Arkansaw",
+    "Arlette",
+    "Arun",
+    "Aubusson",
+    "Bagni",
+    "Baphomet",
+    "Barbauld",
+    "Barine",
+    "Barlton",
+    "Barrois",
+    "Bavona",
+    "Beduzzo",
+    "Bellinzona",
+    "Belphegor",
+    "Biasca",
+    "Bilateral",
+    "Bismarckville",
+    "Bodio",
+    "Borda",
+    "Bourton",
+    "Bramimonde",
+    "Brienz",
+    "Brienzer",
+    "Bruttii",
+    "Burgage",
+    "Burgdorf",
+    "Calestano",
+    "Campogiamo",
+    "Canossa",
+    "Carran",
+    "Carrara",
+    "Ceregio",
+    "Cheviots",
+    "Chevreuse",
+    "Chiasso",
+    "Chinon",
+    "Cinquante",
+    "Climacteric",
+    "Climping",
+    "Colagna",
+    "Collagna",
+    "Commercy",
+    "Cornutorum",
+    "Cristophero",
+    "Delemont",
+    "Dervorguilla",
+    "Diablerets",
+    "Ditchling",
+    "Dithyramb",
+    "Dix",
+    "Duncton",
+    "Durat",
+    "Ehringen",
+    "Emmen",
+    "Empiricus",
+    "Energumen",
+    "Enza",
+    "Epinal",
+    "Epistemonoscoptes",
+    "Eurasia",
+    "Factorem",
+    "Faido",
+    "Farine",
+    "Fernhurst",
+    "Ferrea",
+    "Fingle",
+    "Firenzuola",
+    "Fittleworth",
+    "Foreword",
+    "Fornovo",
+    "Fortunatam",
+    "Frangi",
+    "Frocot",
+    "Furka",
+    "Gallicisms",
+    "Gansbrunnen",
+    "Garfagnana",
+    "Gengoult",
+    "Giromagny",
+    "Glovelier",
+    "Gottardo",
+    "Gregis",
+    "Gries",
+    "Grimsel",
+    "Han",
+    "Hannibalian",
+    "Hascisch-eaters",
+    "Hauptstein",
+    "Heiltz",
+    "Heltz",
+    "Hendiadys",
+    "Hercle",
+    "Hirsuti",
+    "Hospenthal",
+    "Huit",
+    "Italicam",
+    "Jaweh",
+    "Jed",
+    "Kader",
+    "Kiel",
+    "Knowle",
+    "Ladro",
+    "Lambro",
+    "Langnau",
+    "Lenae",
+    "Livret",
+    "Llorente",
+    "Long-shoremen",
+    "Luccans",
+    "Ludisti",
+    "Lyonnais",
+    "Maggia",
+    "Maigre",
+    "Malay",
+    "Mario",
+    "Matutinus",
+    "Maurupt",
+    "Medesano",
+    "Meiringen",
+    "Melegnano",
+    "Melisaunde",
+    "Metathesis",
+    "Molinar",
+    "Montefiascone",
+    "Moreton",
+    "Moroso-Malodoroso",
+    "Motherkin",
+    "Napa",
+    "Nenni",
+    "Neologisms",
+    "Nepios",
+    "Nufenen",
+    "Oberland",
+    "Owers",
+    "Pamela",
+    "Panurge",
+    "Parmense",
+    "Pettily",
+    "Piacenzan",
+    "Pichrocholian",
+    "Plinlimmon",
+    "Pol-Hercle",
+    "Pommodoro",
+    "Pontremoli",
+    "Porrentruy",
+    "Portrut",
+    "Pourquoi",
+    "Prefectorial",
+    "Principessa",
+    "Pslinthon",
+    "Refractor",
+    "Richepin",
+    "Ris",
+    "Roncaglia",
+    "Roncigleone",
+    "Ronciglione",
+    "Rugino",
+    "Rupt",
+    "Sanguinamento",
+    "Satyricus",
+    "Saxonthorpe",
+    "Schangnau",
+    "Secugnano",
+    "Sextam",
+    "Sillano",
+    "Sindaco",
+    "Socage",
+    "Soixante",
+    "Solothurn",
+    "Spezzia",
+    "Spitway",
+    "Tarbes",
+    "Taro",
+    "Thayon",
+    "Timberley",
+    "Tira-Buchon",
+    "Tira-buchon",
+    "Tizzanian",
+    "Tizzano",
+    "Toccia",
+    "Tonsuram",
+    "Toscanam",
+    "Toscanes",
+    "Tourdenoise",
+    "Trattoria",
+    "Trebbia",
+    "Trinum",
+    "Ulrichen",
+    "Undervelier",
+    "Ursanne",
+    "Vector",
+    "Vene",
+    "Vexin",
+    "Villey",
+    "Visne",
+    "Wein",
+    "Weissenstein",
+    "Wetterhorn",
+    "XXc",
+    "Yaw",
+    "Yquem",
+    "accipiens",
+    "administratif",
+    "agnostico-schismatical",
+    "aligned",
+    "almae",
+    "amethystine",
+    "annealed",
+    "antistrophe",
+    "architraves",
+    "assassinare",
+    "autoscopic",
+    "barrelkin",
+    "barrellet",
+    "beeswax",
+    "belaud",
+    "belauding",
+    "bibisti",
+    "bilingual",
+    "blizzard",
+    "boire",
+    "breweries",
+    "brume",
+    "buchon",
+    "busking",
+    "casserole",
+    "centimetres",
+    "chiama",
+    "chirrups",
+    "clairon",
+    "clamo",
+    "clueless",
+    "consecution",
+    "continuent",
+    "conturbat",
+    "cornu",
+    "cornuto",
+    "cornuum",
+    "crease",
+    "criss-cross",
+    "cultello",
+    "curtsied",
+    "cwm",
+    "daftness",
+    "debouch",
+    "deep-eaved",
+    "defaillance",
+    "deka",
+    "dispiriting",
+    "dissipatory",
+    "dix",
+    "dormire",
+    "droughty",
+    "drowsily",
+    "dutiable",
+    "eaved",
+    "embrasures",
+    "englobed",
+    "fleabite",
+    "fordable",
+    "foresta",
+    "forestiere",
+    "fredo",
+    "frisk",
+    "frousty",
+    "frustratur",
+    "gambol",
+    "glacis",
+    "glozed",
+    "gradient",
+    "granda",
+    "hartshorn",
+    "haversack",
+    "hectolitre",
+    "hectolitres",
+    "hendeka",
+    "hierachic",
+    "higglers",
+    "hullabooling",
+    "hunk",
+    "ignotas",
+    "imaginaries",
+    "impassability",
+    "impotencies",
+    "integrative",
+    "jaunt",
+    "kilometre",
+    "kilometres",
+    "kult-Historischer",
+    "l'a",
+    "lapdog",
+    "latinam",
+    "lepta",
+    "linesmen",
+    "linguam",
+    "litre",
+    "lob",
+    "logicality",
+    "lordless",
+    "machicolation",
+    "maenads",
+    "malignancies",
+    "massif",
+    "matelotte",
+    "melinite",
+    "metalled",
+    "millimetre",
+    "modar",
+    "molinar",
+    "morgue",
+    "mutoscopes",
+    "nigglers",
+    "nullorum",
+    "numine",
+    "offrir",
+    "pedestrem",
+    "perquisite",
+    "perquisites",
+    "plaguy",
+    "poco",
+    "polyktonous",
+    "pontoons",
+    "poulet",
+    "predestinarian",
+    "prolegomenaical",
+    "prossimma",
+    "purblind",
+    "rac-com",
+    "rain-freshet",
+    "rami",
+    "recusatum",
+    "redintegratio",
+    "regularest",
+    "rhodomontade",
+    "ris",
+    "ritornar",
+    "ritornare",
+    "roysterer",
+    "rubbishy",
+    "salami",
+    "saluto",
+    "sans-soucis",
+    "sera",
+    "slantwise",
+    "sogging",
+    "sonner",
+    "spaghetti",
+    "spez-za",
+    "spigots",
+    "spinnies",
+    "sprit-sail",
+    "stans",
+    "stuffless",
+    "tactu",
+    "tira",
+    "toshy",
+    "tourmente",
+    "traductionem",
+    "trapezium",
+    "traversa",
+    "traversar",
+    "trestle",
+    "trestles",
+    "twaddle",
+    "twirligigs",
+    "uncannily",
+    "underplace",
+    "unhooking",
+    "unimprisonable",
+    "unprisoning",
+    "vallons",
+    "valourless",
+    "verglas",
+    "waterway",
+    "worriment"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 97919,
+    "unknown": 126,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11871,
+      "tesseract": 93
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 27
+      },
+      "completeness": {
+        "ocr2Words": 97699,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          204,
+          231,
+          249,
+          272
+        ],
+        "outputWords": 97919,
+        "ratio": 1.0023,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 97919,
+        "unread": 126,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 97826,
+        "unread": 126,
+        "readByList": 0,
+        "readRate": 0.9987
+      },
+      "fr": {
+        "name": "French",
+        "words": 39,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 30,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 25,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      477
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 391,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "hosting list #2: New York: Longmans, 1902; confirm title/copyright page before credit"
+}

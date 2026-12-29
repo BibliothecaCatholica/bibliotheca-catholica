@@ -1,0 +1,137 @@
+{
+ "edition": "ia-octaviusofminuci00minuiala",
+ "ia": "octaviusofminuci00minuiala",
+ "readGate": {
+  "gate": 0.995,
+  "words": 28929,
+  "unknown": 62,
+  "readRate": 0.9979,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3425,
+   "tesseract": 69
+  },
+  "scripts": {
+   "latin": {
+    "words": 28929,
+    "unread": 62,
+    "readRate": 0.9979
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 28919,
+    "unread": 62,
+    "readByList": 0,
+    "readRate": 0.9979
+   },
+   "de": {
+    "name": "German",
+    "words": 8,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   115
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 174,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Csecilius": 3,
+  "Chaldaeans": 2,
+  "HRfSTtAN": 1,
+  "iMiNucius": 1,
+  "J-H-FREESE": 1,
+  "Companu": 1,
+  "eleventh-cen-tury": 1,
+  "Octavus": 1,
+  "Sabaeus": 1,
+  "Wou-wers": 1,
+  "Bahrens": 1,
+  "Schone": 1,
+  "Jwsée": 1,
+  "Real-cncycloptidie": 1,
+  "althirch-lichen": 1,
+  "romischen": 1,
+  "dc": 1,
+  "rAfrique": 1,
+  "Apolo-geticus": 1,
+  "Verhdlints": 1,
+  "doubful": 1,
+  "tianity": 1,
+  "a-yios": 1,
+  "yEsculapius": 1,
+  "admi": 1,
+  "listration": 1,
+  "taxgatht-rers": 1,
+  "Caca": 1,
+  "f-ga": 1,
+  "Carrhse": 1,
+  "Diranim": 1,
+  "dwellingplaces": 1,
+  "ayapai": 1,
+  "Protesilaus,4": 1,
+  "Dt-or": 1,
+  "querquero": 1,
+  "Ceecilius": 1,
+  "gua": 1,
+  "CEdipus": 1,
+  "broiher": 1,
+  "Kneid": 1,
+  "sEneid": 1,
+  "Chimsera": 1,
+  "Cyrenaic": 1,
+  "wellknown": 1,
+  "Aduiteria": 1,
+  "Harpocration": 1,
+  "Febris4": 1,
+  "Salii,3": 1,
+  "devoratis": 1,
+  "Prcep": 1,
+  "experti": 1,
+  "Thewell-known": 1,
+  "Pfuedo": 1,
+  "ALneid": 1,
+  "neid": 1,
+  "Scsevola,1": 1,
+  "62(Dictaean": 1,
+  "Sarapion's": 1
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "edition": "ia-poemsfromtheworksofaubreydevere-nb2",
+ "ia": "PoemsFromTheWorksOfAubreyDeVere",
+ "readGate": {
+  "gate": 0.995,
+  "words": 28760,
+  "unknown": 33,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5636,
+   "tesseract": 29
+  },
+  "scripts": {
+   "latin": {
+    "words": 28760,
+    "unread": 33,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 28760,
+    "unread": 33,
+    "readByList": 0,
+    "readRate": 0.9989
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   218
+  ],
+  "scanStamps": {
+   "linesDropped": 247,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 121,
+  "foreignWords": {},
+  "droppedBodyLines": 25,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Gratize": 2,
+  "digitized": 1,
+  "Quaerens": 1,
+  "Eternus": 1,
+  "Boeotian": 1,
+  "Daedalean": 1,
+  "Judaean": 1,
+  "Tolga's": 1,
+  "Colum-kille": 1,
+  "Cumhal": 1,
+  "effi": 1,
+  "Carbry": 1,
+  "Feargai": 1,
+  "Gra-note": 1,
+  "For-gial": 1,
+  "Daly": 1,
+  "Oran": 1,
+  "frore": 1,
+  "Oming": 1,
+  "Glaaire": 1,
+  "jewell'd": 1,
+  "pass'd": 1,
+  "tf": 1,
+  "ga-laxies": 1,
+  "read'st": 1,
+  "stampt": 1,
+  "Oreads": 1,
+  "Msenads": 1,
+  "Ambubajae": 1,
+  "truthfullest": 1,
+  "mpires": 1,
+  "ized": 1
+ }
+}

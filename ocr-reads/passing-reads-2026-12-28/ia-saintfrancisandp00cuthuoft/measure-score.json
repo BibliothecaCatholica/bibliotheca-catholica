@@ -1,0 +1,131 @@
+{
+ "edition": "ia-saintfrancisandp00cuthuoft",
+ "ia": "saintfrancisandp00cuthuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 15542,
+  "unknown": 42,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2268,
+   "tesseract": 10
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 59
+   },
+   "completeness": {
+    "ocr2Words": 19700,
+    "shortLeaves": [
+     12
+    ],
+    "leavesLostText": [
+     8,
+     12
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 15542,
+    "ratio": 0.7889,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 15542,
+    "unread": 42,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 15533,
+    "unread": 42,
+    "readByList": 0,
+    "readRate": 0.9973
+   },
+   "fr": {
+    "name": "French",
+    "words": 9,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   109
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Sassetta": 3,
+  "dence": 3,
+  "figurement": 2,
+  "ectionis": 2,
+  "Luchesio": 2,
+  "Povertate": 1,
+  "volere": 1,
+  "Berenson": 1,
+  "Beren": 1,
+  "legalistic": 1,
+  "soulful": 1,
+  "Barthol": 1,
+  "Conformitate": 1,
+  "cellerars": 1,
+  "Ixvi": 1,
+  "Jano": 1,
+  "Ixviii": 1,
+  "argentum": 1,
+  "examinatum": 1,
+  "poco": 1,
+  "stanchest": 1,
+  "stantly": 1,
+  "monade": 1,
+  "benevo": 1,
+  "lanea": 1,
+  "Verecondo": 1,
+  "Archivum": 1,
+  "Historicum": 1,
+  "dencies": 1,
+  "fluous": 1,
+  "sidering": 1,
+  "eco-express": 1,
+  "nomic": 1,
+  "fice": 1,
+  "mcsk": 1
+ }
+}

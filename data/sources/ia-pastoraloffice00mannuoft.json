@@ -1,0 +1,919 @@
+{
+  "id": "ia-pastoraloffice00mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Pastoral Office",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1883; the scanned printing is of 1883.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "pastoraloffice00mannuoft",
+      "url": "https://archive.org/details/pastoraloffice00mannuoft",
+      "year": 1883,
+      "publisher": "London : Printed for private use only",
+      "ocr": "pastoraloffice00mannuoft_djvu.xml",
+      "ocrSha256": "ce123774fec929b5505cb671a4d0885f6fc711fde3edcc1237ca746eea1b9bbd",
+      "leaves": [
+        0,
+        271
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6810,
+          "tesseract": 160
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 158 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (160 of 6970 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 53035,
+  "unknownWords": 107,
+  "readRate": 0.998,
+  "flaggedBlocks": 60,
+  "flagged": [
+    {
+      "block": 45,
+      "words": [
+        "subject-maiter"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "prseditus",
+        "pro-pagandi"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Dogmatlca"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Potesta",
+        "Cliiesa,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Eeturning"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "regcre"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Bogm."
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "tintial"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "orcli-nation"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "K\\ripov",
+        "StuKovias,",
+        "T^V",
+        "firiffKoirriv",
+        "avrov",
+        "AajSerw",
+        "erepos.",
+        "opa."
+      ],
+      "n": 10
+    },
+    {
+      "block": 185,
+      "words": [
+        "Johni."
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "interpo",
+        "Mparos,",
+        "a£f«jua"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Srnyrn."
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "avri^xov.",
+        "yup",
+        "avrbs",
+        "e^cb",
+        "avaQe^a",
+        "elvat",
+        "amd",
+        "Xpia"
+      ],
+      "n": 9
+    },
+    {
+      "block": 214,
+      "words": [
+        "(ydeloa",
+        "aarnbcies)"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "(rovg",
+        "ftgeo'fiuT&goug)"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "(discip-linam)"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Heret."
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Ixxv."
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "pos-"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "(i?g£yg/a?)i"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "perfector",
+        "Vindicie"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Sententiastse,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "ordinato'60"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Opuscule,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Episco-patum"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "(ouffialrj)",
+        "ordi-"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "(af%Jjy)",
+        "(SgXflvra)"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Eeiffensteuil"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "jurisdictio"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "con-creto,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Epis-copali",
+        "aclnexa:"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "of&jurisdictio"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "seconi"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "kipgdom;",
+        "o-oyepiment",
+        "genec",
+        "rst",
+        "politi-jer^^",
+        "whonf"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "inasi",
+        "tl"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "wheth(",
+        "exte]",
+        "secone",
+        "Tbeen",
+        ")ecause",
+        "ie"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "diep."
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "conscientice,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "(prala-tionem)"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "prseditus"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Elc-menta"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "deias",
+        "xonwovi"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "predicandum,",
+        "propinquissimae"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Columbce"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "adquirendce)",
+        "adipiscendce)",
+        "coenobites,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Bom."
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "adeptce",
+        "adeptce"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "Columbce"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "(prcelationis)",
+        "aliqualem"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "ἀνόμος",
+        "rity",
+        "autho"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "DiminutaB"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Larve",
+        "Pontificie,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "adeptce"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "Self-consciousnesP,"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "adquirendce,"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "adipiscendce,"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "exercenda,"
+      ]
+    }
+  ],
+  "corrections": 50,
+  "correctionList": [
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "jurisdietion",
+      "reading": "jurisdiction"
+    },
+    {
+      "ocr": "eujus",
+      "reading": "cujus"
+    },
+    {
+      "ocr": "Gahriel",
+      "reading": "Gabriel"
+    },
+    {
+      "ocr": "Epliesus",
+      "reading": "Ephesus"
+    },
+    {
+      "ocr": "Ecclcsia",
+      "reading": "Ecclesia"
+    },
+    {
+      "ocr": "ahroad",
+      "reading": "abroad"
+    },
+    {
+      "ocr": "dehtor",
+      "reading": "debtor"
+    },
+    {
+      "ocr": "Conseer",
+      "reading": "Consecr"
+    },
+    {
+      "ocr": "Autioch",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "Cajetau",
+      "reading": "Cajetan"
+    },
+    {
+      "ocr": "vari",
+      "reading": "van"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "memher",
+      "reading": "member"
+    },
+    {
+      "ocr": "hoth",
+      "reading": "both"
+    },
+    {
+      "ocr": "Eplies",
+      "reading": "Ephes"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "suhject",
+      "reading": "subject"
+    },
+    {
+      "ocr": "preshytery",
+      "reading": "presbytery"
+    },
+    {
+      "ocr": "ahove",
+      "reading": "above"
+    },
+    {
+      "ocr": "rememher",
+      "reading": "remember"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Dionysins",
+      "reading": "Dionysius"
+    },
+    {
+      "ocr": "ohscure",
+      "reading": "obscure"
+    },
+    {
+      "ocr": "suhject",
+      "reading": "subject"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "helong",
+      "reading": "belong"
+    },
+    {
+      "ocr": "liominis",
+      "reading": "hominis"
+    },
+    {
+      "ocr": "clivino",
+      "reading": "divino"
+    },
+    {
+      "ocr": "clivino",
+      "reading": "divino"
+    },
+    {
+      "ocr": "helong",
+      "reading": "belong"
+    },
+    {
+      "ocr": "puhlicly",
+      "reading": "publicly"
+    },
+    {
+      "ocr": "Bellarmiue",
+      "reading": "Bellarmine"
+    },
+    {
+      "ocr": "clivino",
+      "reading": "divino"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "suhstance",
+      "reading": "substance"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Par^ly",
+      "reading": "Parly"
+    },
+    {
+      "ocr": "iost",
+      "reading": "lost"
+    },
+    {
+      "ocr": "liomine",
+      "reading": "homine"
+    },
+    {
+      "ocr": "Jobn",
+      "reading": "John"
+    },
+    {
+      "ocr": "hlessed",
+      "reading": "blessed"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "helong",
+      "reading": "belong"
+    },
+    {
+      "ocr": "Officils",
+      "reading": "Officiis"
+    },
+    {
+      "ocr": "heyond",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "heyond",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "Aqninas",
+      "reading": "Aquinas"
+    }
+  ],
+  "text": "data/texts/ia-pastoraloffice00mannuoft.txt",
+  "sha256": "b2550634259ef4f701280d048ef346342de69b4e4093fb8ba6ff8b63e6918225",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accipite",
+    "Aerius",
+    "Aliffe",
+    "Azorius",
+    "Ballerini",
+    "Baluzii",
+    "Barbosa",
+    "Bellarm",
+    "Capisucchi",
+    "Charisma",
+    "Chiaramonti",
+    "Clavibus",
+    "Cochin",
+    "Constitutio",
+    "Contemplativa",
+    "Convenientia",
+    "Decretalium",
+    "Devoti",
+    "Elementa",
+    "Eugubium",
+    "Evangelum",
+    "Fagnani",
+    "Fagnanus",
+    "Febronian",
+    "Febronianism",
+    "Febronius",
+    "Fugisti",
+    "Gury",
+    "Hetalona",
+    "Hierarchia",
+    "Imperfecti",
+    "Kellison",
+    "L'Episcopato",
+    "Larissa",
+    "Maschat",
+    "Masurta",
+    "Mazella",
+    "Melipotamus",
+    "Nep",
+    "Nepotem",
+    "Orense",
+    "Pallavicini",
+    "Pitres",
+    "Polyc",
+    "Pom",
+    "Sacerdotio",
+    "Sacramentaria",
+    "Sacrif",
+    "Schmalzgrueber",
+    "Soliditate",
+    "Tarquini",
+    "Translatione",
+    "Turrecremata",
+    "Unitate",
+    "Venet",
+    "Zelus",
+    "acefalo",
+    "aptitudo",
+    "atholic",
+    "censuram",
+    "charisma",
+    "cial",
+    "clavium",
+    "consecravit",
+    "convenientia",
+    "defectu",
+    "deiformem",
+    "diligibilis",
+    "discens",
+    "docendum",
+    "docens",
+    "ecclesiasticum",
+    "eique",
+    "entitative",
+    "errante",
+    "exercitium",
+    "exigentia",
+    "exire",
+    "externo",
+    "externum",
+    "fecters",
+    "fecundates",
+    "gerimur",
+    "gerunt",
+    "givacedo",
+    "govei",
+    "gubernandi",
+    "habilitas",
+    "heterodoxies",
+    "igentia",
+    "injunctione",
+    "institutionis",
+    "ligandi",
+    "ministerium",
+    "mity",
+    "muneris",
+    "nance",
+    "opini",
+    "ordinantur",
+    "ordinationem",
+    "ordinationibus",
+    "orthy",
+    "ossia",
+    "otiosa",
+    "ovium",
+    "pascendi",
+    "pascere",
+    "perfectores",
+    "perogatives",
+    "perpetuandi",
+    "personale",
+    "positum",
+    "potior",
+    "pow",
+    "primiprimi",
+    "procedat",
+    "proficiscitur",
+    "propagandi",
+    "proponitur",
+    "proportione",
+    "pullulat",
+    "quieti",
+    "quoddam",
+    "radix",
+    "regendam",
+    "regendi",
+    "regendum",
+    "regiminis",
+    "respectu",
+    "restrictin",
+    "rrima",
+    "sacerdotio",
+    "schoolman",
+    "senserunt",
+    "sible",
+    "soliditate",
+    "solvendi",
+    "sostom",
+    "specificationis",
+    "springhead",
+    "summi",
+    "superessentially",
+    "superhumerals",
+    "suspensio",
+    "sustentatio",
+    "tacuisti",
+    "tametsi",
+    "tenentur",
+    "traditur",
+    "trast",
+    "tude",
+    "universale",
+    "utilitas",
+    "veci",
+    "vicem",
+    "voc",
+    "waterway",
+    "zelus"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 53035,
+    "unknown": 107,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6810,
+      "tesseract": 160
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 357
+      },
+      "completeness": {
+        "ocr2Words": 52592,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          13,
+          61,
+          103,
+          211
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 53035,
+        "ratio": 1.0084,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 53032,
+        "unread": 106,
+        "readRate": 0.998
+      },
+      "grc": {
+        "words": 3,
+        "unread": 1,
+        "unreadForms": {
+          "ἀνόμος": 1
+        },
+        "readRate": 0.6667
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 52973,
+        "unread": 101,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "la": {
+        "name": "Latin",
+        "words": 45,
+        "unread": 3,
+        "readByList": 5,
+        "readRate": 0.9333
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9
+      },
+      "it": {
+        "name": "Italian",
+        "words": 5,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      271
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 158,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D232: London: Printed for private use only, 1883 (catalog record, unchecked); read the title page before using the credit"
+}

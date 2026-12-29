@@ -1,0 +1,3 @@
+ia-owen-earlymartyrs a0c34bee0a7d 58053 words, read rate 99.68%, 18 repairs, 123 flagged
+WARNING ia-owen-earlymartyrs: the output has 58053 words, OCR-2 read 60983 (95.2%); leaves with much less text than OCR-2: [169]; leaves with 20 or more words of OCR-2's text missing from the output: [169]; leaves where OCR-2 read a run of words that the chosen lines do not have: [2, 3, 58, 60, 82, 86, 96, 102, 106, 169]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-owen-earlymartyrs: 1 lines that look like body text were taken out as a running head or page number, on leaves [171] (first: 'Incest, charge of, 140.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

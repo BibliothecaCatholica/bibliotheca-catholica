@@ -1,0 +1,644 @@
+{
+  "id": "ia-saintcajetan00mauluoft",
+  "kind": "ocr-transcription",
+  "title": "Saint Cajetan",
+  "author": "R. de (René) Maulde-La-Clavière",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintcajetan00mauluoft",
+      "url": "https://archive.org/details/saintcajetan00mauluoft",
+      "year": 1913,
+      "publisher": "London : R.&T. Washbourne",
+      "ocr": "saintcajetan00mauluoft_djvu.xml",
+      "ocrSha256": "132bd42baf7ecf69ac0e6018ce9837a516507574c733f072a8b0096917b1d9a6",
+      "leaves": [
+        0,
+        195
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5640,
+          "tesseract": 44
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 224 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (44 of 5684 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 45993,
+  "unknownWords": 47,
+  "readRate": 0.999,
+  "flaggedBlocks": 42,
+  "flagged": [
+    {
+      "block": 29,
+      "words": [
+        "Claviire"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Gaspare"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Gaspare,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Gaspare"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "fundamentis",
+        "Macdalenae.\"]"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Hiitten,"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "prelatic,"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "benitiers.",
+        "effervescence."
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "d'Auton"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Rtforme."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "legitimise"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "\"commen-salism,\""
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Lefevre"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "thtorie"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "materiali-ties,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "degeneracies"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Tiene's"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "felicitation"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "^monarchic"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Riforme.)"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "scan-dalised,——at",
+        "Phaedrus"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "material-ities,"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Sado-let's"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "6€<xdi}va%"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Academie"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "fortyeight"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Lippo-manno,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "d'Haussonville"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "ccelorum",
+        "malithe"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "subsidizing"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "d'Ayerbo,"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "tussle"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "diletta,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "fusilade."
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "lanno"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "(Panégyrigues"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Burckhardt's"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Sacré-Caeur.]"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Academie"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Academie"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "vexatus",
+        "Etrurise,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Claviere,"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Washhourne",
+      "reading": "Washbourne"
+    },
+    {
+      "ocr": "cappa",
+      "reading": "eappa"
+    },
+    {
+      "ocr": "tilth",
+      "reading": "filth"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "contusions",
+      "reading": "confusions"
+    }
+  ],
+  "text": "data/texts/ia-saintcajetan00mauluoft.txt",
+  "sha256": "a187ded39bedfd05379580b4d5e4f75a2b0e0c76a07520d719228caa1ea023a3",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Agustino",
+    "Aleandro",
+    "Aristotelis",
+    "Asolani",
+    "Augustanum",
+    "Badia",
+    "Barnabites",
+    "Barziza",
+    "Blasone",
+    "Bonziani",
+    "Bruto",
+    "Buoncompagni",
+    "Burckhardt",
+    "Caeli",
+    "Caietanus",
+    "Calasanctius",
+    "Calvi",
+    "Capecelatro",
+    "Capello",
+    "Capilupi",
+    "Caponi",
+    "Caracciolo",
+    "Carpentras",
+    "Carrara",
+    "Castaldo",
+    "Cavallo",
+    "Cazella",
+    "Cecchino",
+    "Chiaia",
+    "Chieti",
+    "Christoforo",
+    "Cicogna",
+    "Colombini",
+    "Consiglieri",
+    "Convertite",
+    "Corsi",
+    "Corteggio",
+    "Cortese",
+    "Corvisieri",
+    "Crema",
+    "Crispoldo",
+    "Datary",
+    "Dathi",
+    "Dedouvres",
+    "Disteso",
+    "Domicilla",
+    "Dumortier",
+    "Duruy",
+    "Ectore",
+    "Electress",
+    "Emiliani",
+    "Eretici",
+    "Faguet",
+    "Falcone",
+    "Federico",
+    "Fonsegrive",
+    "Fregosi",
+    "Fregoso",
+    "Fuscarenne",
+    "Gaete",
+    "Gaietani",
+    "Gaietanus",
+    "Gesuates",
+    "Ghisleri",
+    "Giberti",
+    "Giovio",
+    "Giudecca",
+    "Goritz",
+    "Grasse",
+    "Grimani",
+    "Guicciardini",
+    "Gyraldi",
+    "Herminjard",
+    "Hyeronimianum",
+    "Iracintho",
+    "Iscrizioni",
+    "Januario",
+    "Kiesling",
+    "Laocoon",
+    "Leonardi",
+    "Lippomanno",
+    "Lorenza",
+    "Macchiavelli",
+    "Maddaloni",
+    "Malaquais",
+    "Malipiero",
+    "Mancurti",
+    "Marforio",
+    "Marinoni",
+    "Marzio",
+    "Maulde",
+    "Mazenod",
+    "Meleto",
+    "Mignani",
+    "Monforte",
+    "Nitti",
+    "Ochino",
+    "Oliviero",
+    "Omont",
+    "Ottaviani",
+    "Pallavicini",
+    "Patavii",
+    "Peoria",
+    "Perretti",
+    "Pierluigi",
+    "Pozzuoli",
+    "Priuli",
+    "Progymnasma",
+    "Rampazzo",
+    "Ravioli",
+    "Regularium",
+    "Ricordi",
+    "Sadolet",
+    "Sadolet's",
+    "Sanudo",
+    "Schelhorn",
+    "Schiara",
+    "Secours",
+    "Seripando",
+    "Seyssel",
+    "Sfondrato",
+    "Solimena",
+    "Somaschi",
+    "Spalding",
+    "Stourm",
+    "Termoli",
+    "Theatinorum",
+    "Theatinus",
+    "Thienis",
+    "Thureau-Dangin",
+    "Tiene",
+    "Titioni",
+    "Tolentino",
+    "Tommasi",
+    "Torriani",
+    "Transtevere",
+    "Trophimo",
+    "Uovo",
+    "Vaccaro",
+    "Valentiniano",
+    "Vannucci",
+    "Veneziane",
+    "Veniero",
+    "Vermigli",
+    "Vicentino",
+    "Zaninelli",
+    "Zinelli",
+    "adorato",
+    "affiliating",
+    "avvenuto",
+    "babblement",
+    "bacchanalian",
+    "beretta",
+    "bestrode",
+    "canzone",
+    "caracoling",
+    "caritate",
+    "commentum",
+    "creatarum",
+    "crudelissime",
+    "debito",
+    "deportaverant",
+    "différentes",
+    "dilapidation",
+    "direptione",
+    "ediceret",
+    "enituit",
+    "epigraph",
+    "erexere",
+    "eulogistic",
+    "eventuality",
+    "excelso",
+    "fausto",
+    "foible",
+    "fulminate",
+    "fundator",
+    "giova",
+    "habitaculo",
+    "hoggino",
+    "humoristic",
+    "ideology",
+    "improvvisatori",
+    "instabilities",
+    "jurisconsulti",
+    "largeheartedness",
+    "litteratorum",
+    "metheoror",
+    "molare",
+    "monolithic",
+    "moreris",
+    "mumbled",
+    "oaf",
+    "ophthalmia",
+    "orchestral",
+    "pensionaries",
+    "piffari",
+    "placabilis",
+    "poni",
+    "posteros",
+    "prankish",
+    "proderet",
+    "propagaret",
+    "purblindness",
+    "questa",
+    "quiete",
+    "quietening",
+    "raffles",
+    "ragguaglio",
+    "reiters",
+    "remunerate",
+    "sacrosanctam",
+    "sanctuario",
+    "scientiarum",
+    "secretariat",
+    "secularise",
+    "sedente",
+    "septimo",
+    "sobriquet",
+    "suamque",
+    "temetipsum",
+    "townlet",
+    "traffickings",
+    "venerationem",
+    "wholeheartedly"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 45993,
+    "unknown": 47,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5640,
+      "tesseract": 44
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 45870,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 45993,
+        "ratio": 1.0027,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45993,
+        "unread": 47,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45915,
+        "unread": 44,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "fr": {
+        "name": "French",
+        "words": 38,
+        "unread": 3,
+        "readByList": 3,
+        "readRate": 0.9211
+      },
+      "it": {
+        "name": "Italian",
+        "words": 28,
+        "unread": 0,
+        "readByList": 6,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 12,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      195
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 224,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E226: London: R.&T. Washbourne, 1913; confirm on the title page"
+}

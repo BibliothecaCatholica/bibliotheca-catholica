@@ -1,0 +1,272 @@
+{
+  "id": "ia-saint-athanasius-the-father-of-orthodoxy",
+  "kind": "ocr-transcription",
+  "title": "Saint Athanasius, The Father of Orthodoxy",
+  "author": "Mother Francis Alice Monica Forbes",
+  "rights": "Public domain in the USA. First published 1919; the scanned printing is of 1919.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saint-athanasius-the-father-of-orthodoxy",
+      "url": "https://archive.org/details/saint-athanasius-the-father-of-orthodoxy",
+      "year": 1919,
+      "publisher": null,
+      "ocr": "saint-athanasius-the-father-of-orthodoxy_djvu.xml",
+      "ocrSha256": "66982ae791703f0d4c59ce3ac087220e68f83f609e573b4682ffdcaf46ad373e",
+      "leaves": [
+        0,
+        76
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2150,
+          "tesseract": 5
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (5 of 2155 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 20508,
+  "unknownWords": 32,
+  "readRate": 0.9984,
+  "flaggedBlocks": 24,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "amphitheater"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Lykopolis,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Baukalis."
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Baukalis,"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Spyridion,"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "homecoming."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "AEdesius,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "AEdesius"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "AEdesius."
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "AEdesius,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Palemon,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Palemon."
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Palemon."
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Palemon",
+        "Palemon"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Mareotis,",
+        "Ischyras,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Ischyras",
+        "Ischyras,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Ischyras",
+        "Ischyras"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Ischyras"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Syrianus",
+        "Syrianus"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Syrianus"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Syrianus,"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Siderius,",
+        "Siderius,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Siderius"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Nicoli,",
+        "Dall'Orto,",
+        "Wikimedia"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-saint-athanasius-the-father-of-orthodoxy.txt",
+  "sha256": "ffbf98c917209af70915a5ee9336b66d571c4d5d040804d97d54c6802797c7cd",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 20508,
+    "unknown": 32,
+    "readRate": 0.9984,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2150,
+      "tesseract": 5
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 0
+      },
+      "completeness": {
+        "ocr2Words": 20580,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          1
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 20508,
+        "ratio": 0.9965,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 20508,
+        "unread": 32,
+        "readRate": 0.9984
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20508,
+        "unread": 32,
+        "readByList": 0,
+        "readRate": 0.9984
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      76
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E142: printing to be read from the title page (catalog year 1919); confirm on the title page"
+}

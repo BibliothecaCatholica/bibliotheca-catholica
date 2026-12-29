@@ -1,0 +1,336 @@
+{
+  "id": "ia-onthanksgivingfr00fabeuoft",
+  "kind": "ocr-transcription",
+  "title": "On thanksgiving : from the writings of Father Faber",
+  "author": "Frederick William Faber",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onthanksgivingfr00fabeuoft",
+      "url": "https://archive.org/details/onthanksgivingfr00fabeuoft",
+      "year": 1911,
+      "publisher": "London : R. & T. Washbourne",
+      "ocr": "onthanksgivingfr00fabeuoft_djvu.xml",
+      "ocrSha256": "000c0bf3bcfebadc00c2d5e0305611416bd9af278bd2cb560ad04b3c03891e09",
+      "leaves": [
+        0,
+        163
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4339,
+          "tesseract": 26
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (26 of 4365 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23896,
+  "unknownWords": 37,
+  "readRate": 0.9985,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "(Dbstat."
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "tmprimntivr."
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "tude"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "thismaybe"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "chieily"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "busiest"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "incomp-rehensibility,",
+        "com-memorate"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Lancisius"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Lancisius."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Orlandini"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Orlandini"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Lancisius"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Orlandini"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Orlandini",
+        "Ephe-slans,\""
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Varani,\"",
+        "Orlandini"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Orlandini"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "condignum,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Consolini,"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Blonay,\""
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Lancisius,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "cisius"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "tude,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "(aseitas),"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Lancisius"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "andespeci-ally"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Exhaustless"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "tothankour"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "gion"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "snappish."
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Giacinta"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Artlinen^gilt,",
+        "within°rainedf>,tf>ersubst",
+        "3rf.",
+        "Paste-frain"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "Deuni",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "Excclsis",
+      "reading": "Excelsis"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "caust",
+      "reading": "canst"
+    },
+    {
+      "ocr": "supcradded",
+      "reading": "superadded"
+    },
+    {
+      "ocr": "vilcness",
+      "reading": "vileness"
+    }
+  ],
+  "text": "data/texts/ia-onthanksgivingfr00fabeuoft.txt",
+  "sha256": "44488f67966d5f5fd7ee57ac15b02e3773b28acf1181de113c4b815ca94fd32d",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23896,
+    "unknown": 37,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4339,
+      "tesseract": 26
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 160
+      },
+      "completeness": {
+        "ocr2Words": 24060,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 23896,
+        "ratio": 0.9932,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23896,
+        "unread": 37,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23896,
+        "unread": 37,
+        "readByList": 0,
+        "readRate": 0.9985
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      163
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E173: London: R. & T. Washbourne, 1911; confirm on the title page"
+}

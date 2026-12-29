@@ -1,0 +1,142 @@
+{
+ "edition": "ia-religionplainman00bensuoft",
+ "ia": "religionplainman00bensuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 35346,
+  "unknown": 58,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5212,
+   "tesseract": 41
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 309
+   },
+   "completeness": {
+    "ocr2Words": 40740,
+    "shortLeaves": [
+     16
+    ],
+    "leavesLostText": [
+     0,
+     2,
+     8,
+     16,
+     42,
+     66
+    ],
+    "outputWords": 35346,
+    "ratio": 0.8676,
+    "leavesMissingRuns": [
+     16
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 35346,
+    "unread": 58,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 35346,
+    "unread": 58,
+    "readByList": 0,
+    "readRate": 0.9984
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   191
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "cial": 2,
+  "Ezec": 2,
+  "underestimate": 2,
+  "Mansi": 2,
+  "CMft": 1,
+  "contemp-vij": 1,
+  "tuous": 1,
+  "Arindelensis": 1,
+  "Ashelooksoutontothereligiousworld": 1,
+  "institu": 1,
+  "fMatt": 1,
+  "Maher-shalal-hash-baz": 1,
+  "abstrac": 1,
+  "rosion": 1,
+  "admi": 1,
+  "prayerbook": 1,
+  "Zwinglians": 1,
+  "upsetters": 1,
+  "Boxley": 1,
+  "tation": 1,
+  "JMatt": 1,
+  "offi": 1,
+  "suc": 1,
+  "cessors": 1,
+  "immovability": 1,
+  "Scy": 1,
+  "thian": 1,
+  "fCf": 1,
+  "Chalmers": 1,
+  "philoso": 1,
+  "phy": 1,
+  "Homoousios": 1,
+  "plainsong": 1,
+  "rity": 1,
+  "tantalized": 1,
+  "Guinness": 1,
+  "thislastalternative": 1,
+  "Vl-Intellect": 1,
+  "cir": 1,
+  "fraudulence": 1,
+  "intelli-fible": 1,
+  "non-communica": 1,
+  "shechinah": 1,
+  "prac": 1,
+  "lations—blood-relations": 1,
+  "Tellyour": 1,
+  "sible": 1,
+  "immi": 1,
+  "supersensual": 1,
+  "dis-franchisement": 1,
+  "cation": 1,
+  "other-wisethanitbehoveth": 1,
+  "harmonv": 1,
+  "Fundam": 1
+ }
+}

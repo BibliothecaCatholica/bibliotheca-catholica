@@ -1,0 +1,338 @@
+{
+  "id": "ia-saintgabrielofou00lummuoft",
+  "kind": "ocr-transcription",
+  "title": "Saint Gabriel of Our Lady of Sorrows, Passionist : a youthful hero of sanctity",
+  "author": "Reginald Lummer",
+  "rights": "Public domain in the USA. First published 1920; the scanned printing is of 1920.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintgabrielofou00lummuoft",
+      "url": "https://archive.org/details/saintgabrielofou00lummuoft",
+      "year": 1920,
+      "publisher": "New York] : St. Michael's Passionist Monastery",
+      "ocr": "saintgabrielofou00lummuoft_djvu.xml",
+      "ocrSha256": "e7d130a394e9961765b01e46fdb5f8951703acb1c807391a5aada8b95f8c789b",
+      "leaves": [
+        0,
+        83
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1688,
+          "tesseract": 11
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (11 of 1699 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 12014,
+  "unknownWords": 58,
+  "readRate": 0.9952,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Habp"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "Hummer,.62"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Mibil"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "iborrotos."
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Jflotoer",
+        "camellias,",
+        "camellias"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Possenti."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Possenti,",
+        "sessor",
+        "Civitanova,"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Pacifica."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Pacifica,",
+        "Fabi,",
+        "Pacifica"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Fabi,",
+        "Pacifica,",
+        "Possenti"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "aptest"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Possenti"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Morro-valle,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Bonaccia,",
+        "dilly",
+        "Tedeschini,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Possenti.",
+        "Possenti"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Morrovalle"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Confrater"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Confrater",
+        "Morro-valle.",
+        "Pieventorina"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "per-fection,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "refec-tory,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "jflatoer",
+        "tfje",
+        "Possenti."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Parocchi,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Mazzarella,",
+        "gastralgia,",
+        "tubercular"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Tattoni",
+        "purulent",
+        "Confrater",
+        "Confrater"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Confrater",
+        "Confrater",
+        "Ciaverelli,",
+        "Tauri"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Acquasanta",
+        "Mancini,",
+        "arthritis.",
+        "atrophy,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Possenti,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Plunket.",
+        "Plunket,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Possenti,"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "oni"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-saintgabrielofou00lummuoft.txt",
+  "sha256": "bec63d58f41cb6d75eb39502852d2bd425a8090a7dcb97e66ee18aed818f3d82",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 12014,
+    "unknown": 58,
+    "readRate": 0.9952,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1688,
+      "tesseract": 11
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 102
+      },
+      "completeness": {
+        "ocr2Words": 12045,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          28
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 12014,
+        "ratio": 0.9974,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 12014,
+        "unread": 58,
+        "readRate": 0.9952
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 12014,
+        "unread": 58,
+        "readByList": 0,
+        "readRate": 0.9952
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      83
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E143: New York]: St. Michael's Passionist Monastery, 1920; confirm on the title page"
+}

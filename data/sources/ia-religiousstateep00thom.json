@@ -1,0 +1,440 @@
+{
+  "id": "ia-religiousstateep00thom",
+  "kind": "ocr-transcription",
+  "title": "The Religious State, the Episcopate and the Priestly Office",
+  "author": "Thomas Aquinas, tr. Procter",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "religiousstateep00thom",
+      "url": "https://archive.org/details/religiousstateep00thom",
+      "year": 1902,
+      "publisher": "St. Louis, Mo. : B. Herder",
+      "ocr": "religiousstateep00thom_djvu.xml",
+      "ocrSha256": "39a707ab2e161317e8833ce5193e5ff3cb747b3288c05d8acac75950328a6a65",
+      "leaves": [
+        0,
+        183
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4667,
+          "tesseract": 49
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (49 of 4716 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 37045,
+  "unknownWords": 71,
+  "readRate": 0.9981,
+  "flaggedBlocks": 44,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Westmonasteriensis",
+        "HILUs"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Impugnantes.”"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "stulti",
+        "faciet",
+        "iniquitatem",
+        "perficicit",
+        "simulationem.”"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "“Comprehensoribus,”"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "viator"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Quaestionibus",
+        "Octaginta",
+        "Editoi:.]"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Soliloquiorum,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Michseas"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "cogitationum",
+        "vestrarum"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "cogitatis"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "caenobites"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Astulplus,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Causae,",
+        "quaestiones.",
+        "Causae"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Retractationum:"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "contempla-tiva),"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "dissuasion;"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "(Enchirid.),"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "quaestion."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "-pliciter"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "monaJcos"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Coziest."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "-punctione"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "quaestione"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Quaestionum"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "quaestione"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Ecclesiast."
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "pastorate"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "distinctione:",
+        "amodo",
+        "oblitus",
+        "stando)"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Titum"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "archidiaconate;"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "concessione"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "pastorate",
+        "renuntiat.",
+        "conjugatorum}",
+        "TJxoratus).",
+        "pastorate"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "cle",
+        "Amovet;",
+        "excessu",
+        "privilegiatorum^&w.",
+        "plantar"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "distinctione",
+        "quaestion.",
+        "dicetur"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Hieronymum."
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "archidiaco-nate"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "tern-poral"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "archidiaconates"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "archidiacon-ates"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "archidiaconate"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "regularibus)."
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Admonet,",
+        "privileg.",
+        "plantare)"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "archidiaconate,",
+        "archidiaconate"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "ansAvered,",
+        "Secularisation"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "Ezecliiel",
+      "reading": "Ezechiel"
+    },
+    {
+      "ocr": "antem",
+      "reading": "autem"
+    },
+    {
+      "ocr": "regnlars",
+      "reading": "regulars"
+    }
+  ],
+  "text": "data/texts/ia-religiousstateep00thom.txt",
+  "sha256": "f4f8e5a34a099dd2ea607a289cb5207ba40ad69b39d6924a6847cd49b211b467",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 37045,
+    "unknown": 71,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4667,
+      "tesseract": 49
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 4
+      },
+      "completeness": {
+        "ocr2Words": 36896,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [
+          10,
+          11
+        ],
+        "outputWords": 37045,
+        "ratio": 1.004,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 37045,
+        "unread": 71,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 37030,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "fr": {
+        "name": "French",
+        "words": 13,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.6923
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      183
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E036: St. Louis: B. Herder; London: Sands, 1902; confirm on the title page"
+}

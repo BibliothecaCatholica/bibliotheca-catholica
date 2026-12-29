@@ -1,0 +1,221 @@
+{
+ "edition": "ia-prayerofearlychr00cabr",
+ "ia": "prayerofearlychr00cabr",
+ "readGate": {
+  "gate": 0.995,
+  "words": 60295,
+  "unknown": 108,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6924,
+   "tesseract": 42
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 111
+   },
+   "completeness": {
+    "ocr2Words": 60155,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2,
+     57
+    ],
+    "leavesOutOfOrder": [
+     133
+    ],
+    "outputWords": 60295,
+    "ratio": 1.0023,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 60277,
+    "unread": 107,
+    "readRate": 0.9982
+   },
+   "grc": {
+    "words": 18,
+    "unread": 1,
+    "unreadForms": {
+     "λετανία": 1
+    },
+    "readRate": 0.9444
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 60075,
+    "unread": 103,
+    "readByList": 0,
+    "readRate": 0.9983
+   },
+   "fr": {
+    "name": "French",
+    "words": 162,
+    "unread": 4,
+    "readByList": 15,
+    "readRate": 0.9753
+   },
+   "de": {
+    "name": "German",
+    "words": 21,
+    "unread": 0,
+    "readByList": 4,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 19,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   211
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 254,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "ee": 4,
+  "Oxyrhynchus": 2,
+  "cetum": 2,
+  "hitmonday": 1,
+  "Hoty": 1,
+  "mie": 1,
+  "cra": 1,
+  "wi": 1,
+  "accre": 1,
+  "edifica": 1,
+  "Con-stantinian": 1,
+  "Xpice-os": 1,
+  "corres-sponds": 1,
+  "revrekooTi": 1,
+  "Quinquagesima": 1,
+  "inci-dence": 1,
+  "Férusalem": 1,
+  "cenaculum": 1,
+  "cœnaculum": 1,
+  "ory": 1,
+  "consignatio": 1,
+  "Japst": 1,
+  "ExkAnota": 1,
+  "Dobschiitz": 1,
+  "apsi": 1,
+  "Bénédict": 1,
+  "in-orderito": 1,
+  "Drap": 1,
+  "kouijpiov": 1,
+  "Philosoph": 1,
+  "fossores—grave-diggers—have": 1,
+  "locult": 1,
+  "ichtbus": 1,
+  "to-dayin": 1,
+  "Jmsuffation": 1,
+  "ryphone": 1,
+  "theologique": 1,
+  "archeol": 1,
+  "Ethno-graphers": 1,
+  "sth": 1,
+  "aneity": 1,
+  "deycers": 1,
+  "λετανία": 1,
+  "héol": 1,
+  "ana-phoras": 1,
+  "Aapóv": 1,
+  "Gaselce": 1,
+  "Lijeove": 1,
+  "xpía-ros": 1,
+  "vios": 1,
+  "cwrnp": 1,
+  "lapst": 1,
+  "to-day—it": 1,
+  "Jaique": 1,
+  "Etymologicaly": 1,
+  "Aaos": 1,
+  "seemli-ness": 1,
+  "hereriæ": 1,
+  "Cristiani": 1,
+  "tradttio": 1,
+  "commendatiæ": 1,
+  "bydroparastes": 1,
+  "to-day—from": 1,
+  "to-day—the": 1,
+  "popul'aire": 1,
+  "theo-phagia": 1,
+  "Orphisme": 1,
+  "dEleusts": 1,
+  "fésus-Christ": 1,
+  "eth-nologique": 1,
+  "Mithratcisme": 1,
+  "Nôtscher": 1,
+  "Altorientalischer": 1,
+  "alttestam": 1,
+  "Auferstebungs": 1,
+  "Glauben": 1,
+  "Mandaeans": 1,
+  "Betuune-Baxer": 1,
+  "Dosscuutz": 1,
+  "Liturgeiges-chichtl": 1,
+  "Ducuesne": 1,
+  "Grossi-Gonpr": 1,
+  "cristiant": 1,
+  "architt": 1,
+  "Fahrhunderte": 1,
+  "Tiibingen": 1,
+  "Lehre": 1,
+  "abrb": 1,
+  "Alterthiimer": 1,
+  "Denzinger-Bannwart": 1,
+  "ecclesiastice": 1,
+  "Fahrh": 1,
+  "RauscHEN": 1,
+  "Hemmer-Lrjav": 1,
+  "Pétude": 1,
+  "Agonyclites": 1,
+  "Feriz": 1,
+  "sontndil": 1,
+  "Gimp": 1,
+  "eet": 1,
+  "Aig": 1,
+  "pra": 1,
+  "api": 1
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "edition": "ia-rodrootflower00patm",
+ "ia": "rodrootflower00patm",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23348,
+  "unknown": 54,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3350,
+   "tesseract": 91
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 11
+   },
+   "completeness": {
+    "ocr2Words": 23525,
+    "shortLeaves": [],
+    "leavesLostText": [
+     3,
+     4,
+     221,
+     222
+    ],
+    "outputWords": 23348,
+    "ratio": 0.9925,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23348,
+    "unread": 54,
+    "readRate": 0.9977
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23337,
+    "unread": 54,
+    "readByList": 0,
+    "readRate": 0.9977
+   },
+   "fr": {
+    "name": "French",
+    "words": 7,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   227
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "IPqi": 1,
+  "Ugh": 1,
+  "ugh": 1,
+  "Fuseli": 1,
+  "walk'd": 1,
+  "immeasure-ably": 1,
+  "condense": 1,
+  "dogmata": 1,
+  "naturaliter": 1,
+  "Aiisfotlc": 1,
+  "hfe": 1,
+  "inoculation": 1,
+  "concupiscet": 1,
+  "pi-oportion": 1,
+  "jnigillo": 1,
+  "pugillo": 1,
+  "conjoin": 1,
+  "DeHcise": 1,
+  "Con-dron": 1,
+  "reciprocate": 1,
+  "exultaverunt": 1,
+  "DelicitC": 1,
+  "afifirma-tion": 1,
+  "lifc-afTecting": 1,
+  "unintelligibilities": 1,
+  "skimmed": 1,
+  "subaqueous": 1,
+  "facgons": 1,
+  "Babylonis": 1,
+  "scientiuin": 1,
+  "Alcniena": 1,
+  "Écrasez": 1,
+  "nauseate": 1,
+  "Colei-idge": 1,
+  "Boehme": 1,
+  "chrysalis": 1,
+  "laarabolic": 1,
+  "dualities": 1,
+  "reciprocities": 1,
+  "Balfe": 1,
+  "calyx": 1,
+  "tJiis": 1,
+  "Concupiscet": 1,
+  "educing": 1,
+  "high-ljred": 1,
+  "chrysalid": 1,
+  "cathartic": 1,
+  "chrysalids": 1,
+  "agglutination": 1,
+  "bondmaid": 1,
+  "Jiidgiiicni-Seat": 1,
+  "Meyncll": 1,
+  "Victima": 1,
+  "Unive": 1
+ }
+}

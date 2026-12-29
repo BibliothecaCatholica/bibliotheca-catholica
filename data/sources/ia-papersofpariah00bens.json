@@ -1,0 +1,771 @@
+{
+  "id": "ia-papersofpariah00bens",
+  "kind": "ocr-transcription",
+  "title": "Papers of a Pariah",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "papersofpariah00bens",
+      "url": "https://archive.org/details/papersofpariah00bens",
+      "year": 1907,
+      "publisher": "New York : Longmans, Green",
+      "ocr": "papersofpariah00bens_djvu.xml",
+      "ocrSha256": "bd23dc62a8f2dc0d33fdd0df3fa6266789cc1732d17b6b55e0eb30a62af45e5e",
+      "leaves": [
+        2,
+        231
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5217,
+          "tesseract": 142
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (142 of 5359 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 37357,
+  "unknownWords": 64,
+  "readRate": 0.9983,
+  "flaggedBlocks": 53,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Catho-lie"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Dulnfas"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Reugious",
+        "Reugious"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "dejunctorum,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "patromim",
+        "rogaturus?"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "RecorJare,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "absolvisti,",
+        "latronem",
+        "exaudisti,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "deathliness",
+        "neumes"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "dottel",
+        "x4ksar,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "horseflesh"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "yew-berrics"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "battleaxe;"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "astringent"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Docens;"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Selina"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "pastorate"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "anemic"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "argu-merits"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Stephenson,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "transcendency"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "coarsening."
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "interwrought"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "selpulchre"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "ardente"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "recitative"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "athaiiatos",
+        "eleeson",
+        "imas."
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "fumigatory"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "osculations"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "choragus"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "seemliness,"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "smirch"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "muffles"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "pridie...."
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Fijean,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "truculence;"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Rugeley"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "irre-futably"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "invertebrate",
+        "oscillating",
+        "supralocal,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Illingworth"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Fructiferous"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "mumbled,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "choragus,"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "prickk^"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Doscum;"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "plainsong;"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Adoremus"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Person-ahty,"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "homceopathy"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Mallock,",
+        "credential"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "half-intelHgent"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "iUilliLtllllllUttllillitiUlliiii;"
+      ]
+    }
+  ],
+  "corrections": 81,
+  "correctionList": [
+    {
+      "ocr": "remainirig",
+      "reading": "remaining"
+    },
+    {
+      "ocr": "botliered",
+      "reading": "bothered"
+    },
+    {
+      "ocr": "Jiis",
+      "reading": "Jus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "teUing",
+      "reading": "telling"
+    },
+    {
+      "ocr": "ow^n",
+      "reading": "own"
+    },
+    {
+      "ocr": "produee",
+      "reading": "produce"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "liold",
+      "reading": "hold"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "rhetorie",
+      "reading": "rhetoric"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Througli",
+      "reading": "Through"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "gatliering",
+      "reading": "gathering"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "VilI",
+      "reading": "ViiI"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "iniperil",
+      "reading": "imperil"
+    },
+    {
+      "ocr": "tlierefore",
+      "reading": "therefore"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Cliurch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "denouneed",
+      "reading": "denounced"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ow^n;",
+      "reading": "own;"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "antl",
+      "reading": "anti"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "liour",
+      "reading": "hour"
+    },
+    {
+      "ocr": "w^hole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "w^hisper",
+      "reading": "whisper"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "W^e",
+      "reading": "We"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^orld.",
+      "reading": "world."
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Cliurch's",
+      "reading": "Church's"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "anotlier",
+      "reading": "another"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "witliin",
+      "reading": "within"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "moutli",
+      "reading": "mouth"
+    },
+    {
+      "ocr": "trustwortliiness",
+      "reading": "trustworthiness"
+    },
+    {
+      "ocr": "unfaihng",
+      "reading": "unfailing"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^ent",
+      "reading": "went"
+    },
+    {
+      "ocr": "deatlily",
+      "reading": "deathly"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "subhme",
+      "reading": "sublime"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    }
+  ],
+  "text": "data/texts/ia-papersofpariah00bens.txt",
+  "sha256": "d48678607296b0b9fcb44801b8b29955f265b8af3021c68e72720175218b830b",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 37357,
+    "unknown": 64,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5217,
+      "tesseract": 142
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 9
+      },
+      "completeness": {
+        "ocr2Words": 37343,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 37357,
+        "ratio": 1.0004,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 37357,
+        "unread": 64,
+        "readRate": 0.9983
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 37374,
+        "unread": 64,
+        "readByList": 0,
+        "readRate": 0.9983
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      231
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E084: New York: Longmans, Green, 1907 (catalog record, unchecked); read the title page before using the credit"
+}

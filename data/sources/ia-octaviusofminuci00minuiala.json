@@ -1,0 +1,635 @@
+{
+  "id": "ia-octaviusofminuci00minuiala",
+  "kind": "ocr-transcription",
+  "title": "The Octavius of Minucius Felix",
+  "author": "Minucius Felix, tr. Freese",
+  "rights": "Public domain in the USA. First published 1919; the scanned printing is of 1919.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "octaviusofminuci00minuiala",
+      "url": "https://archive.org/details/octaviusofminuci00minuiala",
+      "year": 1919,
+      "publisher": "London : Society for Promoting Christian Knowledge; New York, Macmillan",
+      "ocr": "octaviusofminuci00minuiala_djvu.xml",
+      "ocrSha256": "150207c1731f80d9815bcbd6e3ea26e4a488b90b30d3558f959e8b0c12d965de",
+      "leaves": [
+        0,
+        115
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3426,
+          "tesseract": 68
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 173 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (68 of 3494 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 28928,
+  "unknownWords": 65,
+  "readRate": 0.9978,
+  "flaggedBlocks": 50,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "HRfSTtAN"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "iMiNucius"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "J-H-FREESE"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Companu.]"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "eleventh-cen-tury",
+        "Octavus",
+        "Sabaeus",
+        "(Wou-wers),",
+        "Bahrens",
+        "Schone",
+        "Jwsée"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Real-cncycloptidie",
+        "althirch-lichen",
+        "romischen",
+        "dc",
+        "rAfrique"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Apolo-geticus"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Verhdlints"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "doubful"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "tianity;"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Csecilius"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Csecilius,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "a-yios,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "<pi\\o<ro(pia,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "yEsculapius,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "admi",
+        "listration",
+        "taxgatht-rers)"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Chaldaeans"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Caca:",
+        "(f-ga"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Carrhse"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Diranim]"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "dwellingplaces"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "ayapai"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Protesilaus,4"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Dt-or."
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "querquero:"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Ceecilius'"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Csecilius"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "gua"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "CEdipus",
+        "broiher"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Titnceus"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "ip»e"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "/Kneid,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "sEneid,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Chimsera"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Cyrenaic"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "wellknown"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Aduiteria"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Harpocration."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Febris4"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Salii,3"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "devoratis,"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Prcep."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "experti"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Thewell-known"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Pfuedo,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "ALneid,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "&neid,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Scsevola,1"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Chaldaeans,",
+        "62(Dictaean),"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Sarapion's"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Czcilius",
+      "reading": "Cæcilius"
+    },
+    {
+      "ocr": "Veii",
+      "reading": "Veil"
+    },
+    {
+      "ocr": "rei^n",
+      "reading": "rein"
+    },
+    {
+      "ocr": "Arnobins",
+      "reading": "Arnobius"
+    },
+    {
+      "ocr": "Czcilius",
+      "reading": "Cæcilius"
+    },
+    {
+      "ocr": "Poutus",
+      "reading": "Pontus"
+    },
+    {
+      "ocr": "Crafer",
+      "reading": "Crater"
+    }
+  ],
+  "text": "data/texts/ia-octaviusofminuci00minuiala.txt",
+  "sha256": "4ecb71d0c48d484f4912fe4324cda07f2451fd914f51afe535f0afe1b6b5cd41",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abdera",
+    "Aeacida",
+    "Aesculapius",
+    "Aio",
+    "Alexamenos",
+    "Allgemeine",
+    "Allia",
+    "Alumna",
+    "Amalthea",
+    "Amasis",
+    "Apocriticus",
+    "Apologeticus",
+    "Aquilius",
+    "Argolis",
+    "Ariston",
+    "Arnobii",
+    "Arval",
+    "Asinarii",
+    "Asklepios",
+    "Atheos",
+    "Augeas",
+    "Balduinus",
+    "Baudouin",
+    "Belge",
+    "Bieringer",
+    "Bindley",
+    "Boenig",
+    "Boissier",
+    "Brodribb",
+    "Catilina",
+    "Ceos",
+    "Chersonese",
+    "Chronologie",
+    "Cirtensis",
+    "Comitialis",
+    "Commonitory",
+    "Convenire",
+    "Corybantes",
+    "Cresswell",
+    "Cruttwell",
+    "Delphian",
+    "Diagoras",
+    "Dicte",
+    "Dindymene",
+    "Dombart",
+    "Drepana",
+    "Ebert",
+    "Eleusis",
+    "Elter",
+    "Epona",
+    "Equester",
+    "Erigone",
+    "Eriphyle",
+    "Etheria",
+    "Eunuchus",
+    "Famulos",
+    "Febris",
+    "Feltoe",
+    "Feretrius",
+    "Flaminius",
+    "Freese",
+    "Genoude",
+    "Gregg",
+    "Halm",
+    "Hammon",
+    "Herzog-Hauck",
+    "Hitchcock",
+    "Hostanes",
+    "Hystaspes",
+    "Icarius",
+    "Idaean",
+    "Isiaci",
+    "Juturna",
+    "Laodamia",
+    "Larentia",
+    "Latiaris",
+    "Libyan",
+    "Lindner",
+    "Litteratur",
+    "Lugdunum",
+    "Manius",
+    "Mantinea",
+    "McClure",
+    "Metcalfe",
+    "Milone",
+    "Minuciana",
+    "Minucianum",
+    "Mithradates",
+    "Neptunus",
+    "Oeta",
+    "Olivitas",
+    "Onokoietes",
+    "Osor-hapi",
+    "Pachynum",
+    "Peloponnesus",
+    "Persaeus",
+    "Pessinus",
+    "Phalaris",
+    "Pharian",
+    "Phtha",
+    "Polynices",
+    "Porsena",
+    "Protesilaus",
+    "Protrepticon",
+    "Pulcher",
+    "Pullus",
+    "Pydna",
+    "Pyriphlegethon",
+    "Radford",
+    "Rheinisches",
+    "Rutilius",
+    "Salii",
+    "Sarapis",
+    "Scaevola",
+    "Schanz",
+    "Schultze",
+    "Sentinum",
+    "Siculus",
+    "Souter",
+    "Srawley",
+    "Stygian",
+    "Tauri",
+    "Taurians",
+    "Tauric",
+    "Teubner",
+    "Teutates",
+    "Thallus",
+    "Theophrastus",
+    "Tortuosis",
+    "Trasimenus",
+    "Uberibus",
+    "Wowerus",
+    "abditur",
+    "aditur",
+    "altchristlichen",
+    "apices",
+    "atomic",
+    "auctiferas",
+    "confluxerit",
+    "devotatis",
+    "dirarum",
+    "dissuasion",
+    "ecclesiasticorum",
+    "eius",
+    "eiusque",
+    "ferire",
+    "fundaverit",
+    "guage",
+    "hirundo",
+    "huntress",
+    "ictorum",
+    "idola",
+    "indicia",
+    "influxerit",
+    "iustior",
+    "jacitur",
+    "jurisconsultorum",
+    "lustravit",
+    "numinibus",
+    "philippiser",
+    "pistorum",
+    "protestantische",
+    "publicani",
+    "religiosior",
+    "shelve",
+    "soldered",
+    "somnio",
+    "thirstily",
+    "triumvir",
+    "tueri",
+    "variorum",
+    "verubus",
+    "woodpecker"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 28928,
+    "unknown": 65,
+    "readRate": 0.9978,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3426,
+      "tesseract": 68
+    },
+    "scripts": {
+      "latin": {
+        "words": 28928,
+        "unread": 65,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 28919,
+        "unread": 65,
+        "readByList": 0,
+        "readRate": 0.9978
+      },
+      "de": {
+        "name": "German",
+        "words": 8,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      115
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 174,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E006: London: Society for Promoting Christian Knowledge, 1919; confirm on the title page"
+}

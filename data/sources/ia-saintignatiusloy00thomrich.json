@@ -1,0 +1,1595 @@
+{
+  "id": "ia-saintignatiusloy00thomrich",
+  "kind": "ocr-transcription",
+  "title": "Saint Ignatius Loyola",
+  "author": "Francis Thompson",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintignatiusloy00thomrich",
+      "url": "https://archive.org/details/saintignatiusloy00thomrich",
+      "year": 1909,
+      "publisher": "London, Burns and Oates",
+      "ocr": "saintignatiusloy00thomrich_djvu.xml",
+      "ocrSha256": "fe452965d8ddcb104e63856879f54f9223eb7abcce78a6798894258414aa424e",
+      "leaves": [
+        0,
+        359
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9917,
+          "tesseract": 304
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 232 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (304 of 10221 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 71984,
+  "unknownWords": 156,
+  "readRate": 0.9978,
+  "flaggedBlocks": 117,
+  "flagged": [
+    {
+      "block": 39,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Camara,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Inio-o"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Ximene^"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "eao-er",
+        "A-ithout"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "kn",
+        "ight"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "tfi"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "urgence"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "»•■,!:.Vl."
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "fv."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "ioy."
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Butw^"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "chil-",
+        "Vlren"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "cnurcn,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "zele."
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Aven-dano,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "L^w"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "still-medisval"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "alms-beg-ging."
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "xS"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "e(ll\\C.\\u^",
+        "L|btV.^'>",
+        "iVY^v^"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "cq"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Ma-jorcan"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "assem-bhng"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Winefride's",
+        "^Mf^wW^^^i^",
+        "Wk"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Renee,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "self-decep-tion."
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "•ni'i\"!'!'!'^'"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "No-tess_sitrrple-"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Obanos,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "PAVLVS'IlI'PONT'OPT-MAX",
+        "l.l^WTT",
+        "■^Hmp?"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "\"iy\"_--^",
+        "^•^■(•\"■wiw"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "all-uncon-scious,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Mon-selice;",
+        "Broet"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Broet"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Renee"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Renee,"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Pe-tronio,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Melan-golo"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Mon-serrato,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Cc^li,",
+        "IVIiguel"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "pHcitly",
+        "cate-"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Acquaviva's"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "con-stituted—it",
+        "Nuncia-ture"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Broet"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Broet"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Broét,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "treasurable"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Mas-carenhas"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "ill-heahh."
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Rodrio-uez"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "judgme-nt,"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "urgence",
+        "lalf-poet,",
+        "[evelation"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Aju",
+        "istic"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Broet",
+        "i8o"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Nuncia-ture"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Broet",
+        "Broet"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Broet,",
+        "Broet"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "self-sanctifica-tion"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "enwrap"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Gon9alez."
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Gonfalez"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "steadilv"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Gon-",
+        "9alez",
+        "Gon-",
+        "9alez."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "iUJi",
+        "'ifrrrBreyrsr"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "8f^iV€><'"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "calIeJ~on~her",
+        "x-\\rch-bishop"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "empow^erment"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Lutheranising"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Tresoriers,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "per-sonaUty"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Broet,"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Car-mehte",
+        "Scverin."
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "selHng"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "Broet",
+        "converg-ling"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Ten-dilla."
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "culmi-"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Lip-pomani,"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "ency-clopaedic,"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "con-spicuous—that"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "many-ridgéd"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Broet",
+        "Broet;"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "(Broet)"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Torancx"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "tt",
+        "Barbaran,",
+        "Cres-cenzi"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "tn"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Zi"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "unfore-f.een,"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Mlihlburg,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "•■■■••,vaf.--."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Onatc.",
+        "Oiiatc"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "iriflammate",
+        "accendke:"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "x^rragonese",
+        "Pi'?**-!"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "churche.,"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "retUi-n"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Philij3",
+        "and'purposed~simplicity"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Polanco's",
+        "w^ritc"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "affectionate-ncss"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "aus-erity,"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "dio-nity"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Avendano,"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Broit,"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "INIainz,"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "\\'illadordis,"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "Lalnez,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Alagdalena,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "loi;"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "jMattia,",
+        "Con-stitions,"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "maladministra-tion,"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "Rathhaus,"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "loi;"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "lould"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "immor-tality.—The"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "iSJu&^^p^",
+        "3CiK,"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "l3Mar'59EC,"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "fliJP2.1",
+        "jtjN"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "21-100m-l,'54(1887sl6)476",
+        "7G-UAM18]"
+      ]
+    }
+  ],
+  "corrections": 115,
+  "correctionList": [
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "accomphshment",
+      "reading": "accomplishment"
+    },
+    {
+      "ocr": "w^ar.",
+      "reading": "war."
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "humihating",
+      "reading": "humiliating"
+    },
+    {
+      "ocr": "w^hile",
+      "reading": "while"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Patmorc",
+      "reading": "Patmore"
+    },
+    {
+      "ocr": "taults",
+      "reading": "faults"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Ehot",
+      "reading": "Eliot"
+    },
+    {
+      "ocr": "w^omen",
+      "reading": "women"
+    },
+    {
+      "ocr": "w^ay",
+      "reading": "way"
+    },
+    {
+      "ocr": "unansw^erable",
+      "reading": "unanswerable"
+    },
+    {
+      "ocr": "answ^er.",
+      "reading": "answer."
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ent",
+      "reading": "went"
+    },
+    {
+      "ocr": "otten",
+      "reading": "often"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "off^ered",
+      "reading": "offered"
+    },
+    {
+      "ocr": "appeahng",
+      "reading": "appealing"
+    },
+    {
+      "ocr": "v^as",
+      "reading": "vas"
+    },
+    {
+      "ocr": "Meanw^hile",
+      "reading": "Meanwhile"
+    },
+    {
+      "ocr": "briet",
+      "reading": "brief"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^averers.",
+      "reading": "waverers."
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "Romew^ard",
+      "reading": "Romeward"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "livehhood",
+      "reading": "livelihood"
+    },
+    {
+      "ocr": "show^n",
+      "reading": "shown"
+    },
+    {
+      "ocr": "behalt",
+      "reading": "behalf"
+    },
+    {
+      "ocr": "w^elcome",
+      "reading": "welcome"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "Romew^ard",
+      "reading": "Romeward"
+    },
+    {
+      "ocr": "v^^ere",
+      "reading": "vere"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "tallen",
+      "reading": "fallen"
+    },
+    {
+      "ocr": "w^ay",
+      "reading": "way"
+    },
+    {
+      "ocr": "tollowing",
+      "reading": "following"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "Retormation",
+      "reading": "Reformation"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "estabhshment",
+      "reading": "establishment"
+    },
+    {
+      "ocr": "w^orks,",
+      "reading": "works,"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "diff^erences",
+      "reading": "differences"
+    },
+    {
+      "ocr": "know^n",
+      "reading": "known"
+    },
+    {
+      "ocr": "heav^en.\"",
+      "reading": "heaven.\""
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "eff^ort",
+      "reading": "effort"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "leav^e",
+      "reading": "leave"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "hstened",
+      "reading": "listened"
+    },
+    {
+      "ocr": "pohtic",
+      "reading": "politic"
+    },
+    {
+      "ocr": "know^n",
+      "reading": "known"
+    },
+    {
+      "ocr": "how^ever,",
+      "reading": "however,"
+    },
+    {
+      "ocr": "V^iterbo",
+      "reading": "Viterbo"
+    },
+    {
+      "ocr": "w^ar",
+      "reading": "war"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "comphed",
+      "reading": "complied"
+    },
+    {
+      "ocr": "turther",
+      "reading": "further"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "w^ent.",
+      "reading": "went."
+    },
+    {
+      "ocr": "Audrea",
+      "reading": "Andrea"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^ashed",
+      "reading": "washed"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "v^ife",
+      "reading": "vife"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "howev^er,",
+      "reading": "however,"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "middlc",
+      "reading": "middle"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "taults",
+      "reading": "faults"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ish",
+      "reading": "wish"
+    },
+    {
+      "ocr": "w^hose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "v^as",
+      "reading": "vas"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "atterward",
+      "reading": "afterward"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "nierely",
+      "reading": "merely"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "otten",
+      "reading": "often"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^alked",
+      "reading": "walked"
+    },
+    {
+      "ocr": "Gregory^s",
+      "reading": "Gregorys"
+    },
+    {
+      "ocr": "Alcaia",
+      "reading": "Alcala"
+    }
+  ],
+  "text": "data/texts/ia-saintignatiusloy00thomrich.txt",
+  "sha256": "a30498de7d0e7b86270a64e5096823c7bda7c4df6b519db5b20a73d9e1c51078",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abora",
+    "Achille",
+    "Acquaviva",
+    "Alack",
+    "Algerine",
+    "Aliguel",
+    "Amador",
+    "Amigant",
+    "Aranzazu",
+    "Arba",
+    "Ardebalo",
+    "Arrovira",
+    "Arteaga",
+    "Ascanio",
+    "Azpeitia",
+    "Azpeitian",
+    "Bagnorea",
+    "Banchi",
+    "Barrera",
+    "Beira",
+    "Bisignano",
+    "Boulay",
+    "Breisgau",
+    "Bruslart",
+    "Butzer",
+    "Caceres",
+    "Calixto",
+    "Calixto's",
+    "Carli",
+    "Carneiro",
+    "Carpi",
+    "Carrasco",
+    "Casalini",
+    "Cassiano",
+    "Christianise",
+    "Christobal",
+    "Codacio",
+    "Coello",
+    "Comuneros",
+    "Conversini",
+    "Crescenzi",
+    "Cueva",
+    "Cuvillon",
+    "Datary",
+    "Delanoy",
+    "Delz",
+    "Domenech",
+    "Duhr",
+    "Eck",
+    "Edmond",
+    "Eguia",
+    "Eguias",
+    "Enico",
+    "Esch",
+    "Esteban",
+    "Estepa",
+    "Fouqueray",
+    "Freux",
+    "Frias",
+    "Garzonio",
+    "Goudanus",
+    "Gouvea",
+    "Gropper",
+    "Guadeloupe",
+    "Guevara",
+    "Guidiccioni",
+    "Guipuzcoa",
+    "Hieronymite",
+    "Hozes",
+    "Iberianisms",
+    "Inigistas",
+    "Innsbruck",
+    "Jacopino",
+    "Jaen",
+    "Joam",
+    "Justo",
+    "Killala",
+    "Kopp",
+    "Leonese",
+    "Leonora",
+    "Lippomani",
+    "Loarte",
+    "Lombay",
+    "Ludolph",
+    "Madama",
+    "Magdelena",
+    "Majorcan",
+    "Manresan",
+    "Margana",
+    "Marot",
+    "Mascarenhas",
+    "Melangolo",
+    "Mercato",
+    "Mercutio",
+    "Mexia",
+    "Millan",
+    "Miona",
+    "Miron",
+    "Monita",
+    "Montefiascone",
+    "Muderra",
+    "Najera",
+    "Najero",
+    "Navarrette",
+    "Navarro",
+    "Navarro's",
+    "Nigusanti",
+    "Novembris",
+    "Ocana",
+    "Ochino",
+    "Onate",
+    "Ori",
+    "Ortiz",
+    "Otelli",
+    "Pamplona",
+    "Pascual",
+    "Peking",
+    "Peralta",
+    "Peterkin",
+    "Petronio",
+    "Piedmontese",
+    "Pistorius",
+    "Pitteri",
+    "Plasencia",
+    "Polanco",
+    "Portundo",
+    "Pujol",
+    "Quirino",
+    "Rainolda",
+    "Regimini",
+    "Rodeles",
+    "Saa",
+    "Schaumberg",
+    "Schorich",
+    "Sega",
+    "Segorbe",
+    "Seguier",
+    "Shadwell",
+    "Signori",
+    "Sommervogel's",
+    "Sousa",
+    "Spainwards",
+    "Storta",
+    "Tacchi-Venturi",
+    "Tarugi",
+    "Tavora",
+    "Teodosio",
+    "Texeda",
+    "Thummim",
+    "Thurston",
+    "Tolentino",
+    "Travel-fordone",
+    "Tyndale",
+    "Urim",
+    "Vanucci",
+    "Veralli",
+    "Villadordis",
+    "Villanueva",
+    "Villaret",
+    "Vincenzio",
+    "Viseu",
+    "Wauchop",
+    "Zahorowski",
+    "Zapata",
+    "Zwichen",
+    "acclivities",
+    "amative",
+    "ambuscade",
+    "ance",
+    "aquilinity",
+    "automatism",
+    "bedward",
+    "bursary",
+    "canchero",
+    "chism",
+    "commonership",
+    "consociate",
+    "cuirassiers",
+    "d'Eguia",
+    "demarcating",
+    "dispiriting",
+    "dyspepsia",
+    "elegibility",
+    "embezzler",
+    "embroilment",
+    "emotionality",
+    "enheartened",
+    "estimably",
+    "evangelise",
+    "expiry",
+    "externalities",
+    "forewritten",
+    "gangrened",
+    "hidalgo",
+    "imprecated",
+    "impressible",
+    "inapt",
+    "indomitably",
+    "inevadable",
+    "innovating",
+    "interlopers",
+    "intermediation",
+    "lachrymals",
+    "lenience",
+    "meron",
+    "mintage",
+    "nantly",
+    "oscillated",
+    "perdurable",
+    "perfervid",
+    "perfervour",
+    "perturb",
+    "poignard",
+    "prelusive",
+    "privacies",
+    "protrusion",
+    "rearguard",
+    "reproche",
+    "sequent",
+    "sidelight",
+    "silted",
+    "sizar",
+    "supplest",
+    "suppressor",
+    "swordsmen",
+    "tation",
+    "timeliness",
+    "undauntable",
+    "unrestrainable",
+    "vagrancy",
+    "wellnigh",
+    "whereso"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 71984,
+    "unknown": 156,
+    "readRate": 0.9978,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9917,
+      "tesseract": 304
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 73
+      },
+      "completeness": {
+        "ocr2Words": 73341,
+        "shortLeaves": [
+          286
+        ],
+        "leavesLostText": [
+          58,
+          88,
+          100,
+          118,
+          126,
+          134,
+          136,
+          144,
+          158,
+          179,
+          184,
+          206,
+          256,
+          260,
+          268,
+          286,
+          296,
+          312,
+          330
+        ],
+        "leavesOutOfOrder": [
+          286,
+          298
+        ],
+        "outputWords": 71984,
+        "ratio": 0.9815,
+        "leavesMissingRuns": [
+          88,
+          286
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 71984,
+        "unread": 156,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 71992,
+        "unread": 156,
+        "readByList": 0,
+        "readRate": 0.9978
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 42,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 26,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      359
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 232,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 14,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D055: London: Burns and Oates, 1909; confirm on the title page"
+}

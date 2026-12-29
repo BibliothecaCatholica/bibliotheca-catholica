@@ -1,0 +1,3 @@
+ia-sacrificeofmass00gaviuoft 869163ce5c26 57616 words, read rate 99.74%, 21 repairs, 78 flagged
+WARNING ia-sacrificeofmass00gaviuoft: the output has 57616 words, OCR-2 read 57415 (100.4%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 238]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-sacrificeofmass00gaviuoft: 3 lines that look like body text were taken out as a running head or page number, on leaves [57, 114, 137] (first: 'Alleluia is added to the V.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

@@ -1,0 +1,1303 @@
+{
+  "id": "ia-saintdominic00guirrich",
+  "kind": "ocr-transcription",
+  "title": "Saint Dominic (The Saints series)",
+  "author": "Jean Guiraud",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintdominic00guirrich",
+      "url": "https://archive.org/details/saintdominic00guirrich",
+      "year": 1909,
+      "publisher": "London, Duckworth",
+      "ocr": "saintdominic00guirrich_djvu.xml",
+      "ocrSha256": "251f99777a42c24a08cc4bdf64ed78dcbb02e704a27d020c423c974387a7f2a1",
+      "leaves": [
+        2,
+        215
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 169,
+          "archive.org": 6171
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 303 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (169 of 6340 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 50318,
+  "unknownWords": 156,
+  "readRate": 0.9969,
+  "flaggedBlocks": 106,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "QuiBif"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Edilion,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Rechac,"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Pre-monstratensians",
+        "Ucles"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "d'Aza,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "d'Aza",
+        "d'Izan,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "vigiiit"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "glossatos.\""
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "florebat",
+        "abstinuit"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Pre-monstratensians"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "d'Azevedo."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "d'Azevedo"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Rechac"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "comparcbut.\""
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "chele",
+        "contree",
+        "semee",
+        "Tennemi.\""
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Rcchac."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Vaisséte"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "haereticoriim,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Limoux,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "lUritiques",
+        "Conili"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "annun-",
+        "cceperunt.",
+        "hceretici^",
+        "caperunt",
+        "adverso",
+        "prædicare."
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Saxrny,"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Esclar-monde"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Jiebant."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Lavaur,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Tibery,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "ccelunit",
+        "vide-bantur"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "argu-"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Hiritiques",
+        "Comti"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "stig-matise"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "TOrte,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "I'Orte,",
+        "I'Orte",
+        "Boul-bonne,2"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Veziade",
+        "catharistic"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Alazais"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Fremiac"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Alazais",
+        "annorum,",
+        "prohatione.*'"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "objurgations"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "wordybma",
+        "Jtiunitio."
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "\"ventus"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Adalais,",
+        "nobiles",
+        "Limoux.-"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Etude",
+        "VEglise"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "compaignons"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "cappellcni",
+        "Fa7iojovis."
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Narbonnais"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Narbonnais;"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Uzero."
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "couragement",
+        "centui-y,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Dizionaj-io",
+        "emdizione",
+        "storico-ecdesiastica,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Genevre",
+        "Theo-diseus;"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "oy"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Uzero,",
+        "Suero"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Llivia",
+        "iMiramont,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Rechac",
+        "difH-culty"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "man^ellous"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Artnellini,",
+        "Rotna,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "d'Orleans."
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Bestournc,",
+        "Severin."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Greye,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "d'Orvieto,"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Coepit",
+        "prcedicationi",
+        "facula"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Masca-rella"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Suero",
+        "Uzero,"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Frassinet."
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Limoux",
+        "Four-vieres"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "re-stiti£don__of.",
+        "the_church",
+        "Limoux"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "ifetienne"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Genevre."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Fratriiiii"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "PapaT"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "iu-lhe"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "secur-"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Premonstra-tensian"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "canouicuni",
+        "auget"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Dia-iy"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "GalHtiani,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "recklant",
+        "a^^autnr"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "houses-of.a"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "d'Apoldia,"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "mentary"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Crenionensis",
+        "giatiose."
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "prcedicationes",
+        "porta-bunt.\".4za/ecta"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Coulpe",
+        "{nmratce,",
+        "incoercerata)"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "proces-verbal"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Suero",
+        "Frassinet.^"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Moneta's"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "dedicatee"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "gloi-y"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Fan-jeaux,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "CiUrone,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "forno",
+        "tombezu",
+        "Cicerotie"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Thad2eus,2"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Thadaeus"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Precheurs",
+        "Dofuinique."
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "D'Orvieto,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Precheurs."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Muno"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Praedicatorum."
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Précheurs"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Rechac,"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Annates",
+        "Pnedicatorum."
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Dotninique"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Précheurs."
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "^tw'i"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Berkel"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "CDOtMQ'IbSS"
+      ]
+    }
+  ],
+  "corrections": 42,
+  "correctionList": [
+    {
+      "ocr": "Aualecta",
+      "reading": "Analecta"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "chiefiy",
+      "reading": "chiefly"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Acfa",
+      "reading": "Acta"
+    },
+    {
+      "ocr": "A^es,",
+      "reading": "Aes,"
+    },
+    {
+      "ocr": "Jordain",
+      "reading": "Jordan"
+    },
+    {
+      "ocr": "v^ere",
+      "reading": "vere"
+    },
+    {
+      "ocr": "Barbaira",
+      "reading": "Barbara"
+    },
+    {
+      "ocr": "pow^erful",
+      "reading": "powerful"
+    },
+    {
+      "ocr": "Rornaine",
+      "reading": "Romaine"
+    },
+    {
+      "ocr": "Acfa",
+      "reading": "Acta"
+    },
+    {
+      "ocr": "thiy",
+      "reading": "thly"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "angiy",
+      "reading": "angry"
+    },
+    {
+      "ocr": "w^eapons",
+      "reading": "weapons"
+    },
+    {
+      "ocr": "diff^erentiated",
+      "reading": "differentiated"
+    },
+    {
+      "ocr": "vait",
+      "reading": "vat"
+    },
+    {
+      "ocr": "fais",
+      "reading": "fas"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "libraiy",
+      "reading": "library"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Thougli",
+      "reading": "Though"
+    },
+    {
+      "ocr": "Bolognesc",
+      "reading": "Bolognese"
+    },
+    {
+      "ocr": "BoUandists",
+      "reading": "Bollandists"
+    },
+    {
+      "ocr": "Placenza",
+      "reading": "Piacenza"
+    },
+    {
+      "ocr": "w^here",
+      "reading": "where"
+    },
+    {
+      "ocr": "w^as,",
+      "reading": "was,"
+    },
+    {
+      "ocr": "BoUandists",
+      "reading": "Bollandists"
+    },
+    {
+      "ocr": "potiiis",
+      "reading": "potius"
+    },
+    {
+      "ocr": "qiiam",
+      "reading": "quam"
+    },
+    {
+      "ocr": "refectoiy",
+      "reading": "refectory"
+    },
+    {
+      "ocr": "vahantly",
+      "reading": "valiantly"
+    },
+    {
+      "ocr": "Placenza",
+      "reading": "Piacenza"
+    },
+    {
+      "ocr": "w^ooden",
+      "reading": "wooden"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "w^orking",
+      "reading": "working"
+    },
+    {
+      "ocr": "Caries",
+      "reading": "Canes"
+    },
+    {
+      "ocr": "Angclo",
+      "reading": "Angelo"
+    },
+    {
+      "ocr": "wherew^ith",
+      "reading": "wherewith"
+    },
+    {
+      "ocr": "recaU",
+      "reading": "recall"
+    }
+  ],
+  "text": "data/texts/ia-saintdominic00guirrich.txt",
+  "sha256": "5b1f59c8568628c48abdb3334837d8a73d9335b16c653691825f5cbe32e34c5f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Agassens",
+    "Agenais",
+    "Agurlita",
+    "Aignan",
+    "Aimery",
+    "Alain",
+    "Alazaicia",
+    "Alzonne",
+    "Amalric",
+    "Amiel",
+    "Amizo",
+    "Apolda",
+    "Apoldia",
+    "Arnalde",
+    "Artaud",
+    "Auch",
+    "Aude",
+    "Audiarda",
+    "Aymeric",
+    "Azas",
+    "Bacche",
+    "Bacque",
+    "Balme",
+    "Barastre",
+    "Bazan",
+    "Beaucaire",
+    "Belleperche",
+    "Belpech",
+    "Berbeguera",
+    "Berkele",
+    "Bernard-Atho",
+    "Bienheureux",
+    "Blau",
+    "Bollandiana",
+    "Bonshommes",
+    "Bonviso",
+    "Borselli",
+    "Boschetti",
+    "Bram",
+    "Breadmaker",
+    "Brunissende",
+    "Brutails",
+    "Bruys",
+    "Burkhardt",
+    "Calaroga",
+    "Calo",
+    "Campragna",
+    "Capocci",
+    "Cardinalium",
+    "Cardon",
+    "Casseneuil",
+    "Castelnaudary",
+    "Castelsarrasin",
+    "Catalonian",
+    "Cencius",
+    "Cerrato",
+    "Choux",
+    "Christophe",
+    "Ciaconius",
+    "Clairac",
+    "Claretta",
+    "Cofa",
+    "Coloma",
+    "Comminges",
+    "Communicato",
+    "Confessoris",
+    "Conserans",
+    "Corbolan",
+    "Cormier",
+    "Covinius",
+    "Cuguro",
+    "Curtolane",
+    "Danzas",
+    "Davia",
+    "Dnieper",
+    "Dolcia",
+    "Dominike",
+    "Dominiks",
+    "Drane",
+    "Duliolum",
+    "Durando",
+    "Durfort",
+    "Ebrarda",
+    "Embrun",
+    "Ermengard",
+    "Esclarmonde",
+    "Eustorgio",
+    "Fabra",
+    "Faidis",
+    "Faniat",
+    "Fanijovis",
+    "Fanjeaux",
+    "Fenouillet",
+    "Ferranda",
+    "Feurs",
+    "Fiamma",
+    "Floria",
+    "Forez",
+    "Fossanova",
+    "Fossanovo",
+    "Fougerio",
+    "Frachet",
+    "Frangipani",
+    "Freybourg",
+    "Friesach",
+    "Gaillarde",
+    "Gaja",
+    "Galvano",
+    "Garrigua",
+    "Garsen",
+    "Gentiana",
+    "Gilbertines",
+    "Grimoard",
+    "Grunio",
+    "Guala",
+    "Guilabert",
+    "Guillelma",
+    "Guiranda",
+    "Guiraud",
+    "Gumiel",
+    "Gérard",
+    "Ingelburg",
+    "Interdixerunt",
+    "Isarn",
+    "Izan",
+    "Jordane",
+    "Kief",
+    "Lagrasse",
+    "Laurac",
+    "Lelaidier",
+    "Livia",
+    "Lizier",
+    "Llorente",
+    "Loavigny",
+    "Lobent",
+    "Lovello",
+    "Lubeck",
+    "Mabilia",
+    "Malvenda",
+    "Manachi",
+    "Manenta",
+    "Mansi",
+    "Mansu",
+    "Marty",
+    "Mascarella",
+    "Mathieu",
+    "Maurina",
+    "Mazeroles",
+    "Merato",
+    "Mielo",
+    "Moderne",
+    "Molesme",
+    "Moneta",
+    "Montalive",
+    "Monthon",
+    "Montor",
+    "Moroni",
+    "Mothe",
+    "Najac",
+    "Nattes",
+    "Navar",
+    "Nazaire",
+    "Nazario",
+    "Nazzario",
+    "Neiges",
+    "Nicola",
+    "Niort",
+    "Noire",
+    "Nomentana",
+    "Noriega",
+    "Oderic",
+    "Odofredo",
+    "Odrowantz",
+    "Otta",
+    "Paduam",
+    "Pagana",
+    "Palenciam",
+    "Palmiri",
+    "Palou",
+    "Pascham",
+    "Passarine",
+    "Pedites",
+    "Percin",
+    "Plockow",
+    "Podesta",
+    "Ponce",
+    "Premonstratensian",
+    "Premonstratensians",
+    "Quercia",
+    "Quétif",
+    "Rabasteins",
+    "Rainier",
+    "Rainiero",
+    "Rampazoli",
+    "Raymonde",
+    "Reichert",
+    "Richarde",
+    "Ricord",
+    "Roboald",
+    "Rocamadour",
+    "Rolandus",
+    "Roncevalles",
+    "Rudolfo",
+    "Saissac",
+    "Salagnac",
+    "Salanhac",
+    "Samatan",
+    "San-Nicola",
+    "Sandomir",
+    "Sarlat",
+    "Sauzens",
+    "Seila",
+    "Seila's",
+    "Sepet",
+    "Serrona",
+    "Setara",
+    "Sicaire",
+    "Sillia",
+    "Simorra",
+    "Simplon",
+    "Solero",
+    "Suzeraine",
+    "Theutonicus",
+    "Thi",
+    "Tolosana",
+    "Tonneins",
+    "Toronet",
+    "Toulousain",
+    "Traini",
+    "Transylvania",
+    "Vacandard",
+    "Verceill",
+    "Verfeil",
+    "Vesprim",
+    "Viard",
+    "Viennese",
+    "Villasavary",
+    "Villefranche",
+    "Villemagne",
+    "Villesiscle",
+    "Viride",
+    "Vistula",
+    "Vittorio",
+    "Volga",
+    "Wallachia",
+    "Wilhelmina",
+    "Zamora",
+    "Zephyrus",
+    "absolutus",
+    "agant",
+    "angustia",
+    "argentum",
+    "bougres",
+    "canonise",
+    "censuum",
+    "centenarian",
+    "convenerunt",
+    "conventus",
+    "conversi",
+    "cunctorum",
+    "d'Aribaldi",
+    "desiccet",
+    "diocesani",
+    "eloquium",
+    "emittebant",
+    "estoient",
+    "evangelise",
+    "exercendum",
+    "folium",
+    "gainest",
+    "guerpi",
+    "heretica",
+    "hereticabus",
+    "hereticam",
+    "honeur",
+    "hostelries",
+    "ignitum",
+    "imminenti",
+    "inflammabat",
+    "insurrexisse",
+    "jurata",
+    "lectura",
+    "legit",
+    "legitimising",
+    "libelli",
+    "matronae",
+    "mugitum",
+    "observantur",
+    "prandium",
+    "saintship",
+    "secularisation",
+    "sequenter",
+    "sermoque",
+    "statuerunt",
+    "substitutus",
+    "tenoit",
+    "tombeau",
+    "translationem",
+    "ululantes",
+    "usodem",
+    "vendidit",
+    "veniens",
+    "voluntaria"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 50318,
+    "unknown": 156,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 169,
+      "archive.org": 6171
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 55
+      },
+      "completeness": {
+        "ocr2Words": 50222,
+        "shortLeaves": [],
+        "leavesLostText": [
+          209,
+          210
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 50318,
+        "ratio": 1.0019,
+        "leavesMissingRuns": [
+          209
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 50318,
+        "unread": 156,
+        "readRate": 0.9969
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 50162,
+        "unread": 146,
+        "readByList": 0,
+        "readRate": 0.9971
+      },
+      "fr": {
+        "name": "French",
+        "words": 126,
+        "unread": 8,
+        "readByList": 5,
+        "readRate": 0.9365
+      },
+      "la": {
+        "name": "Latin",
+        "words": 38,
+        "unread": 2,
+        "readByList": 7,
+        "readRate": 0.9474
+      },
+      "it": {
+        "name": "Italian",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      215
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 303,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E106: London, Duckworth, 1909 (catalog record, unchecked); read the title page before using the credit"
+}

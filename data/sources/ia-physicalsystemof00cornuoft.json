@@ -1,0 +1,789 @@
+{
+  "id": "ia-physicalsystemof00cornuoft",
+  "kind": "ocr-transcription",
+  "title": "The physical system of St. Thomas",
+  "author": "Giovanni Maria Cornoldi",
+  "rights": "Public domain in the USA. First published 1893; the scanned printing is of 1893.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "physicalsystemof00cornuoft",
+      "url": "https://archive.org/details/physicalsystemof00cornuoft",
+      "year": 1893,
+      "publisher": "London : Art and Book Co.",
+      "ocr": "physicalsystemof00cornuoft_djvu.xml",
+      "ocrSha256": "01f96f27d4dc98a6635b3026445c36e8a2454f69359cba49e80c554a78051dac",
+      "leaves": [
+        0,
+        263
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6862,
+          "tesseract": 72
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 244 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (72 of 6934 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49129,
+  "unknownWords": 89,
+  "readRate": 0.9982,
+  "flaggedBlocks": 53,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "PAX*lN*VIRSUg&"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "orrrto,"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Civilta",
+        "confrere,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "disgregation."
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "ialitatem,",
+        "Disputate,",
+        "mutatio",
+        "forme."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "contem-pldbatur",
+        "dejixus,",
+        "oc-cidere,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "anme"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "contradistinctive"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "praebens,",
+        "nomina-bant."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "poteo"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "eccelso",
+        "s'ha,",
+        "sb"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "prescinds"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "rtiinatum."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Civilta"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "cibhorret"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "sensitiva",
+        "sensitiva."
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "drizzb",
+        "simigliante.",
+        "1'orma"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "appe-tibile",
+        "witho-ut,",
+        "appeti-bile"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "transirent"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "actuum);",
+        "posmt,",
+        "prceteribit;"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "fcvo-ucoe"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "astronomic"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "intellex-erunt",
+        "cedificabis"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Rcch."
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "immediatio",
+        "immediatio"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "ivre\\exeLa>"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "deftnitione",
+        "noti-ficare"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Psychiatrians,"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "con-trary—good,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Determinat"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Disputate",
+        "inclina-tionem"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "artificiatce",
+        "artiftcis",
+        "in-cideret,"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "effectuum.",
+        "particulantia"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "libertd"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "compene-tration.\""
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "entitatively;",
+        "compenetra-tion."
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "jit",
+        "mutatione"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "tha-t,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "lumiére",
+        "Huggheus.\""
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "pyramidis,",
+        "oculo",
+        "iinmuta-tion"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "pene-trable,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "divisibile",
+        "divisibile"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "hydro-gen"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "hydro-gen.",
+        "resis-tent,"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "alter-atorum"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "isomorphous:"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Ama-fanius.",
+        "con-tinentur",
+        "ejfectione",
+        "prcebens"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "dietionumt",
+        "litere"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Formce"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "specificates",
+        "speci-ficating",
+        "specificating"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Hseckel,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Civiltb"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "jnere"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "heyond",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "rarify",
+      "reading": "rarity"
+    },
+    {
+      "ocr": "instarice",
+      "reading": "instance"
+    },
+    {
+      "ocr": "exlviii",
+      "reading": "cxlviii"
+    },
+    {
+      "ocr": "minam",
+      "reading": "miriam"
+    },
+    {
+      "ocr": "Hirn",
+      "reading": "Him"
+    },
+    {
+      "ocr": "cceli",
+      "reading": "cccli"
+    },
+    {
+      "ocr": "subsisteut",
+      "reading": "subsistent"
+    }
+  ],
+  "text": "data/texts/ia-physicalsystemof00cornuoft.txt",
+  "sha256": "2bd03b6ba69f56effeb507f7f196aefa6bd048dd5dabad946c8e9b506c0f0614",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amafanius",
+    "Antiqui",
+    "Atherstone",
+    "Auferre",
+    "Baddesley",
+    "Battaglini",
+    "Cabasa",
+    "Coimbrian",
+    "Compenetration",
+    "Conimbrican",
+    "Conimbricant",
+    "Cornoldi",
+    "Courbet",
+    "Democritum",
+    "Distinse",
+    "Epicurum",
+    "Filosofia",
+    "Fisica",
+    "Formar",
+    "Formis",
+    "Individuatio",
+    "Jovis",
+    "Lezioni",
+    "Liberatore's",
+    "Lorenzelli",
+    "Lustremus",
+    "Maplethorpe",
+    "Melloni",
+    "Moleschott",
+    "Mozione",
+    "Ond",
+    "Physicorum",
+    "Pluralitate",
+    "Producant",
+    "Quodlib",
+    "Quumque",
+    "Razionale",
+    "Rosminian",
+    "Rosminianism",
+    "Ruvio",
+    "Scolastica",
+    "Signatum",
+    "Speculi",
+    "Stagirite",
+    "Torricellian",
+    "Universale",
+    "Vedi",
+    "abstulit",
+    "accipiatur",
+    "agentia",
+    "agerent",
+    "agglomerates",
+    "aliunde",
+    "alterant",
+    "antecedens",
+    "appar",
+    "apparens",
+    "appetibile",
+    "appetitiva",
+    "appetitu",
+    "appresso",
+    "artic",
+    "assistens",
+    "atomic",
+    "attractor",
+    "bevelled",
+    "biotic",
+    "caloris",
+    "camellia",
+    "carebant",
+    "causarum",
+    "cetera",
+    "cognoscebant",
+    "compenetrate",
+    "compenetration",
+    "componuntur",
+    "compositum",
+    "composto",
+    "concussione",
+    "condensatio",
+    "consequens",
+    "continente",
+    "contineretur",
+    "contuens",
+    "corpusculorum",
+    "corto",
+    "crystallization",
+    "cujuscumque",
+    "cultellus",
+    "cuniaber",
+    "davanti",
+    "debeatur",
+    "debile",
+    "debitos",
+    "dentro",
+    "deside",
+    "destrues",
+    "determinantia",
+    "determinatam",
+    "diffusivum",
+    "dispositio",
+    "dividatur",
+    "dividerent",
+    "ducantur",
+    "duceret",
+    "easque",
+    "eccesso",
+    "effectio",
+    "effectiva",
+    "effectoria",
+    "efficeret",
+    "efficeretur",
+    "efficiens",
+    "efficientiam",
+    "elementa",
+    "elementarium",
+    "elementorum",
+    "entitative",
+    "equivoce",
+    "esso",
+    "excursio",
+    "existentis",
+    "expressis",
+    "fabricatoria",
+    "fatti",
+    "fingit",
+    "firmamento",
+    "fluere",
+    "formarum",
+    "fortuita",
+    "gigni",
+    "habitudinem",
+    "hydrate",
+    "hydrogen",
+    "ignavo",
+    "ignorato",
+    "ignoratur",
+    "illatio",
+    "immediatione",
+    "impresso",
+    "imprimit",
+    "impropriam",
+    "inanimata",
+    "inclinationem",
+    "incomprehensibly",
+    "indiget",
+    "indivisibilia",
+    "inferiorum",
+    "informitas",
+    "informity",
+    "insidebat",
+    "insit",
+    "intendamus",
+    "interplanetary",
+    "labi",
+    "lapidis",
+    "larghezza",
+    "liquifies",
+    "loiter",
+    "manendo",
+    "manent",
+    "melo-dramatic",
+    "minima",
+    "misura",
+    "mixta",
+    "mixti",
+    "mixto",
+    "mixtum",
+    "molecule",
+    "molecules",
+    "movet",
+    "movetur",
+    "mozione",
+    "muovono",
+    "nominabant",
+    "nominabantur",
+    "norma",
+    "nosti",
+    "notiora",
+    "oscillate",
+    "oscillated",
+    "paradigma",
+    "participant",
+    "particolare",
+    "perfecto",
+    "plenos",
+    "ponebant",
+    "ponebat",
+    "poros",
+    "porti",
+    "poscia",
+    "prescind",
+    "prescinding",
+    "principalis",
+    "probarem",
+    "propriorum",
+    "pulcherrimus",
+    "puta",
+    "qualitas",
+    "qualitates",
+    "quantitatis",
+    "quinci",
+    "quoquomodo",
+    "receptione",
+    "recettacolo",
+    "recipientis",
+    "recipitur",
+    "remplissant",
+    "resolubile",
+    "resolubilia",
+    "resolutionibus",
+    "resolvuntur",
+    "retinet",
+    "sembiante",
+    "sensibilis",
+    "sesqui-oxide",
+    "similique",
+    "similitudine",
+    "soluta",
+    "sorti",
+    "sospiro",
+    "specialissima",
+    "spezza",
+    "subtiliore",
+    "suppositi",
+    "sustuleris",
+    "tangunt",
+    "translocation",
+    "trianguli",
+    "twaddle",
+    "umana",
+    "uncut",
+    "uniente",
+    "vacillate",
+    "vegetativa",
+    "veggion",
+    "vicine",
+    "vicinissima",
+    "videntis",
+    "virtualiter",
+    "viventis",
+    "volendum",
+    "volse",
+    "zoophytes"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 49129,
+    "unknown": 89,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6862,
+      "tesseract": 72
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 27
+      },
+      "completeness": {
+        "ocr2Words": 49230,
+        "shortLeaves": [
+          175
+        ],
+        "leavesLostText": [
+          5,
+          13,
+          19,
+          175
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 49129,
+        "ratio": 0.9979,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 49129,
+        "unread": 89,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48655,
+        "unread": 82,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "la": {
+        "name": "Latin",
+        "words": 330,
+        "unread": 5,
+        "readByList": 36,
+        "readRate": 0.9848
+      },
+      "it": {
+        "name": "Italian",
+        "words": 80,
+        "unread": 1,
+        "readByList": 11,
+        "readRate": 0.9875
+      },
+      "fr": {
+        "name": "French",
+        "words": 61,
+        "unread": 1,
+        "readByList": 5,
+        "readRate": 0.9836
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      263
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 244,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D378: London: Art and Book Co, 1893; confirm on the title page"
+}

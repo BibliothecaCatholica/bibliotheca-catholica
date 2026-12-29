@@ -1,0 +1,342 @@
+{
+  "id": "ia-saintfrancisandp00cuthuoft",
+  "kind": "ocr-transcription",
+  "title": "Saint Francis and poverty",
+  "author": "Cuthbert",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintfrancisandp00cuthuoft",
+      "url": "https://archive.org/details/saintfrancisandp00cuthuoft",
+      "year": 1910,
+      "publisher": "London : R.T. Washbourne ; New York : Benziger",
+      "ocr": "saintfrancisandp00cuthuoft_djvu.xml",
+      "ocrSha256": "f000d52c9ff2f5028eedf2c3816f8f4794fef82710a1aa3408b00c6a21453389",
+      "leaves": [
+        0,
+        109
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2268,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 2278 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 15539,
+  "unknownWords": 44,
+  "readRate": 0.9972,
+  "flaggedBlocks": 32,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "nrnr^fellCD"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Povertate",
+        "volere"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Sassetta;"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Berenson",
+        "Sassetta,",
+        "Beren"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Sassetta,",
+        "legalistic"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "soulful"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Barthol.",
+        "Conformitate"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "cellerars,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "dence"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "dence,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "dence,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "figurement,",
+        "figurement"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Ixvi.;"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Jano,\""
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Ixviii.;"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "argentum",
+        "examinatum.\""
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "y£gidii",
+        "poco"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "ectionis,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "ectionis,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "stanchest"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "stantly"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "monade.",
+        "benevo-"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "lanea"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Verecondo,",
+        "Archivum",
+        "Historicum,\""
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "dencies"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Luchesio,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Luchesio,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "fluous",
+        "sidering"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "eco-express"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "nomic"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "fice,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "(mcsk)"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "stairless",
+      "reading": "starless"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    }
+  ],
+  "text": "data/texts/ia-saintfrancisandp00cuthuoft.txt",
+  "sha256": "87ed8371ea5d84852f36e31457806bc3eaba304bb67499887b322653ed5534f5",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 15539,
+    "unknown": 44,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2268,
+      "tesseract": 10
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 60
+      },
+      "completeness": {
+        "ocr2Words": 19700,
+        "shortLeaves": [
+          12
+        ],
+        "leavesLostText": [
+          8,
+          12
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 15539,
+        "ratio": 0.7888,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 15539,
+        "unread": 44,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 15531,
+        "unread": 44,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      109
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E151: London: R.T. Washbourne; New York: Benziger, 1910; confirm on the title page"
+}

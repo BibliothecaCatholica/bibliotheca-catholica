@@ -1,0 +1,133 @@
+{
+ "edition": "ia-saintdominicorde00ocon",
+ "ia": "saintdominicorde00ocon",
+ "readGate": {
+  "gate": 0.995,
+  "words": 56477,
+  "unknown": 45,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7417,
+   "tesseract": 56
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 20
+   },
+   "completeness": {
+    "ocr2Words": 56369,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 56477,
+    "ratio": 1.0019,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 56477,
+    "unread": 45,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 56473,
+    "unread": 45,
+    "readByList": 0,
+    "readRate": 0.9992
+   },
+   "fr": {
+    "name": "French",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   243
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 220,
+  "foreignWords": {},
+  "droppedBodyLines": 4,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Cantimpre": 4,
+  "newlyarrived": 1,
+  "alltoo-many": 1,
+  "compan": 1,
+  "self-sac-rificing": 1,
+  "au-thoritv": 1,
+  "Vit-torio": 1,
+  "her-esy-lovers": 1,
+  "self-sanc-tification": 1,
+  "Ihe": 1,
+  "suffi": 1,
+  "vegeta": 1,
+  "Mac-chiavelli": 1,
+  "Solem-nia": 1,
+  "one-har-monious": 1,
+  "un-versity": 1,
+  "tiberweg": 1,
+  "Bar-tolome": 1,
+  "confrere": 1,
+  "ium": 1,
+  "nquisitionis": 1,
+  "Dircctorium": 1,
+  "Xloerbeke": 1,
+  "p-rocedit": 1,
+  "Physio-gnomica": 1,
+  "encyclo-pedic": 1,
+  "ency-clopedic": 1,
+  "twen-ty-four-volume": 1,
+  "Ctencia": 1,
+  "osmographicus": 1,
+  "in-cidence": 1,
+  "redigetur": 1,
+  "Wuer-schmidt": 1,
+  "Philippinos": 1,
+  "Her-mosilla": 1,
+  "Gusman": 1,
+  "Sig-nori": 1,
+  "thir": 1,
+  "Pas-savanti": 1,
+  "lan-tern-topped": 1,
+  "Bar-tholomewr": 1,
+  "w-icked": 1
+ }
+}

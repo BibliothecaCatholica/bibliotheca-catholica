@@ -1,0 +1,794 @@
+{
+  "id": "ia-saintanselmsbook00anseuoft",
+  "kind": "ocr-transcription",
+  "title": "St. Anselm's Book of Meditations and Prayers",
+  "author": "Anselm of Canterbury",
+  "rights": "Public domain in the USA. First published 1872; the scanned printing is of 1872.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintanselmsbook00anseuoft",
+      "url": "https://archive.org/details/saintanselmsbook00anseuoft",
+      "year": 1872,
+      "publisher": "London : Burns and Oates",
+      "ocr": "saintanselmsbook00anseuoft_djvu.xml",
+      "ocrSha256": "5905b9a0f72954c4bc7a2eb1ded071ec6efd3518b18d3829eb4a25a3f4e4a970",
+      "leaves": [
+        0,
+        323
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8056,
+          "tesseract": 88
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (88 of 8144 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 69047,
+  "unknownWords": 174,
+  "readRate": 0.9975,
+  "flaggedBlocks": 82,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "anb",
+        "ofasiai."
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Westmon,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "self-examina"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Coenaculum"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "tially"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "inapproachable"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "rationabile"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "volui",
+        "sententi&sparagrapJiis",
+        "distinguere,",
+        "anti-cipando",
+        "longitudinis",
+        "fastidium,",
+        "legendo",
+        "ineidere.'"
+      ],
+      "n": 10
+    },
+    {
+      "block": 120,
+      "words": [
+        "praisest,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "cation?"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "edifies",
+        "unweariable"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "iree,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "aweary"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Benignest,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "irrecoverably",
+        "fbredone"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "parchest"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "unmedicined,",
+        "muffle"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "woebegone"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "controlment,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "convertatur,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "doingwhatThou"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "woulcl-est"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "reasonless"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "securest,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "all-foredone"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "shamefullest."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "remanent",
+        "seductress",
+        "adultress."
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "gindone",
+        "favum'",
+        "stola"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "impleatur",
+        "stola,",
+        "fruantur.'"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "exhaustless",
+        "outgushing",
+        "marginless"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "unsearchably"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "diously"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "perish—immut-able"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Màán.']]"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Meditator"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "reposest",
+        "satisfiest",
+        "superethereal"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "inextinguishably"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "G-odhead,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "vestiture"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "trans-cendest"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "tfulness."
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "adorest,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Panthera.",
+        "Pantherce",
+        "panthera,",
+        "panthera,",
+        "dictus,",
+        "eandem",
+        "reddit....",
+        "minutis"
+      ],
+      "n": 18
+    },
+    {
+      "block": 329,
+      "words": [
+        "JSlian",
+        "Ani-maliwm,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "lackest",
+        "alterest",
+        "enfoldest",
+        "ebbless,",
+        "encirclest",
+        "enfoldest",
+        "fulfillest"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "enfoldest"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "breathest"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "nightless"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Eremeticd."
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Richera;"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Jordon"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Ccenaculum.~]"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "begrudges"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Zebidee"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "manacle"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Zabule.",
+        "Diabole;"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "deject"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "stola:"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "ofjoysJ]"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "liv'st",
+        "reign'st"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "inconquerable",
+        "irreprovable"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "endue"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "deject"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "all-bounti"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "tence;"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "tence;"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "ponents",
+        "conjoin",
+        "happinessj",
+        "repugnancy"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "manacled"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "hensible"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "gliris",
+        "hastulam",
+        "te-nacitate",
+        "infectam",
+        "bastulam,'",
+        "gliris",
+        "hastula",
+        "tenacitate"
+      ],
+      "n": 18
+    },
+    {
+      "block": 445,
+      "words": [
+        "glires",
+        "glires",
+        "Tiastula",
+        "tenacitate"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "hastttla1",
+        "Jwstula.''",
+        "hastula,",
+        "hastula,",
+        "infectam1",
+        "infectam.'"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "enthralment"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "TWENTY-FIEST"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "inhabitest",
+        "inapproachable",
+        "inapproachable",
+        "inapproachable"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "proachable;"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "inapproachable",
+        "inapproachable",
+        "inapproachable"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Quitterie."
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Eustelle",
+        "Harpain",
+        "Eustelle",
+        "Harpain,",
+        "sempstress",
+        "Saint-Pallais.",
+        "Eustelle",
+        "Englishspeaking"
+      ],
+      "n": 10
+    },
+    {
+      "block": 496,
+      "words": [
+        "Pontificii,\""
+      ]
+    }
+  ],
+  "corrections": 24,
+  "correctionList": [
+    {
+      "ocr": "tiil",
+      "reading": "till"
+    },
+    {
+      "ocr": "suhjects",
+      "reading": "subjects"
+    },
+    {
+      "ocr": "dient",
+      "reading": "client"
+    },
+    {
+      "ocr": "Chnst",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "gnilt",
+      "reading": "guilt"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "acldeth",
+      "reading": "addeth"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "comef",
+      "reading": "comet"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Tlianksgiving",
+      "reading": "Thanksgiving"
+    },
+    {
+      "ocr": "Shephercl",
+      "reading": "Shepherd"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "sulted",
+      "reading": "suited"
+    },
+    {
+      "ocr": "Anse^lm,",
+      "reading": "Anselm,"
+    }
+  ],
+  "text": "data/texts/ia-saintanselmsbook00anseuoft.txt",
+  "sha256": "e4f9a1c01670d303288c85dacaf3b8c4fa167efc82a18644dd7a4d8e553e334e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 69047,
+    "unknown": 174,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8056,
+      "tesseract": 88
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 305
+      },
+      "completeness": {
+        "ocr2Words": 68118,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 69047,
+        "ratio": 1.0136,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 69047,
+        "unread": 174,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69017,
+        "unread": 174,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "la": {
+        "name": "Latin",
+        "words": 29,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      323
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D006: London: Burns and Oates, 1872; confirm on the title page"
+}

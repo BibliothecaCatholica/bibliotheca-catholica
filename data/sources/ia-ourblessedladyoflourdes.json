@@ -1,0 +1,459 @@
+{
+  "id": "ia-ourblessedladyoflourdes",
+  "kind": "ocr-transcription",
+  "title": "Our Blessed Lady of Lourdes",
+  "author": "F. C. (Frederick Charles) Husenbeth",
+  "rights": "Public domain in the USA. First published 1870; the scanned printing is of 1870.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "OurBlessedLadyOfLourdes",
+      "url": "https://archive.org/details/OurBlessedLadyOfLourdes",
+      "year": 1870,
+      "publisher": "London : Robert Washbourne",
+      "ocr": "OurBlessedLadyOfLourdes_djvu.xml",
+      "ocrSha256": "953114583a08f6e17baaa76f15e2da4242db61dd3b7956f78b8780e55781c852",
+      "leaves": [
+        0,
+        122
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3786,
+          "tesseract": 24
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 75 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (24 of 3810 lines). The scanner's \"Digitized by Google\" stamp was dropped on 104 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 27586,
+  "unknownWords": 48,
+  "readRate": 0.9983,
+  "flaggedBlocks": 39,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "lermtssu",
+        "£upmorum."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "iresh"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "©tlapter"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Berna-dette;"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Ber-nadette,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Berna-dette’s"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Ber-nadette.\""
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Ber-nadette",
+        "Berna-dette",
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Infantilis"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Berna-dette",
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Berna-dette."
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Oor."
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "amaurosis,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Lacade"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "lC"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Ber-nadette;"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "LacadG,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Ducouts-",
+        "Bouhohorts,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Domenge*",
+        "BordeVas,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Tambour^,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "PailhSs,",
+        "Ma-quens,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Ber-nadette;"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Fabbrism"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Weedall...",
+        "Robt."
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Bt."
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Strongitharm."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Bowdon.",
+        "McDonnell."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "Stitf",
+      "reading": "Stiff"
+    }
+  ],
+  "text": "data/texts/ia-ourblessedladyoflourdes.txt",
+  "sha256": "7a28200e18b54c72633710059e9204d0712eaa2dcfddafbc423ed85ae989fca0",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abadie",
+    "Alix",
+    "Aressy",
+    "Arzacq",
+    "Auch",
+    "Barrere",
+    "Bartres",
+    "Bedingfeld",
+    "Bernadette",
+    "Bernadette's",
+    "Biarritz",
+    "Blaisette",
+    "Borde",
+    "Bouillerie",
+    "Bourriette",
+    "Bruat",
+    "Busquet",
+    "Cazeau",
+    "Chrysoplenium",
+    "Clotilde",
+    "Cossey",
+    "Croisine",
+    "Digitized",
+    "Dorine",
+    "Dozous",
+    "Dufo",
+    "Estrade",
+    "Fabish",
+    "Gouze",
+    "Hanquet",
+    "Jacomet",
+    "Jerningham",
+    "Julos",
+    "Labareille",
+    "Lacassagne",
+    "Lacour",
+    "Lassabe",
+    "Lasserre",
+    "Latapie",
+    "Latapie-Chouat",
+    "Lawlor",
+    "Loubajac",
+    "Mariac",
+    "Massabielle",
+    "Pau",
+    "Peyramale",
+    "Peyret",
+    "Procureur",
+    "Pucheou",
+    "Quinquagesima",
+    "Resseguier",
+    "Rizan",
+    "Rouland",
+    "Salinis",
+    "Sazenay",
+    "Scupenne",
+    "Shyne",
+    "Simacourbe",
+    "Sobirous",
+    "Soubirous",
+    "Tarbes",
+    "Tartas",
+    "Trebons",
+    "Veuillot",
+    "Walstan",
+    "automated",
+    "digitize",
+    "dyspepsy",
+    "glaucoma",
+    "guidelines",
+    "marginalia",
+    "simpicia",
+    "teaspoonful",
+    "veritati",
+    "watermark"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 27586,
+    "unknown": 48,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3786,
+      "tesseract": 24
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 27343,
+        "shortLeaves": [],
+        "leavesLostText": [
+          112
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 27586,
+        "ratio": 1.0089,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 27586,
+        "unread": 48,
+        "readRate": 0.9983
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 27579,
+        "unread": 48,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      122
+    ],
+    "scanStamps": {
+      "linesDropped": 104,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 75,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E159: London: Robert Washbourne, 1870; confirm on the title page"
+}

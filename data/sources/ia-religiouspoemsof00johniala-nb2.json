@@ -1,0 +1,340 @@
+{
+  "id": "ia-religiouspoemsof00johniala-nb2",
+  "kind": "ocr-transcription",
+  "title": "THE RELIGIOUS POEMS OF LIONEL JOHNSON",
+  "author": "Lionel Johnson",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "religiouspoemsof00johniala",
+      "url": "https://archive.org/details/religiouspoemsof00johniala",
+      "year": 1916,
+      "publisher": "London : E. Mathews",
+      "ocr": "religiouspoemsof00johniala_djvu.xml",
+      "ocrSha256": "fd00490cc9c1f852858249e712f93bc3dc18bfdc5339f065eb034b0857c15361",
+      "leaves": [
+        0,
+        99
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2041,
+          "tesseract": 12
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 121 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (12 of 2053 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 11513,
+  "unknownWords": 14,
+  "readRate": 0.9988,
+  "flaggedBlocks": 12,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "immor-talities"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "kerb"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "lesu!"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "ludaei:"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "fiendam"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "lesu",
+        "lesu",
+        "Prodidisti"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "lesu"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "concent"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "proudlier"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "WhoonChaldaean"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "ternam"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "insciam"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "liearts",
+      "reading": "hearts"
+    },
+    {
+      "ocr": "liearts",
+      "reading": "hearts"
+    },
+    {
+      "ocr": "telis",
+      "reading": "tells"
+    },
+    {
+      "ocr": "lona",
+      "reading": "iona"
+    }
+  ],
+  "text": "data/texts/ia-religiouspoemsof00johniala-nb2.txt",
+  "sha256": "c209e39a5573d3fb305d0f93a40924f11cb8dd3b05da4d7c614bcbc30cfba258",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Arx",
+    "Augebitur",
+    "Beleaguerest",
+    "Calvariae",
+    "Canamus",
+    "Castilia",
+    "Chauntry",
+    "Coelicolae",
+    "Collaudabant",
+    "Collotypes",
+    "Dator",
+    "Delectat",
+    "Draconis",
+    "Engelbach",
+    "Etiamnum",
+    "Fratresque",
+    "Frithstan",
+    "Fundite",
+    "Ichini",
+    "Immortalium",
+    "Inveniebat",
+    "Lapsusque",
+    "Libr",
+    "Liminium",
+    "MacDonagh",
+    "Monstrate",
+    "Oblivii",
+    "Saevior",
+    "Sanguinisque",
+    "Silvern",
+    "Sorrowless",
+    "Splendet",
+    "Triumphantem",
+    "Trucibus",
+    "Uranian",
+    "Wiccami",
+    "Wiccamica",
+    "Wiccamici",
+    "Wiccamicis",
+    "Wiccamicos",
+    "adorantes",
+    "amasti",
+    "amatum",
+    "amavimus",
+    "amorum",
+    "aureos",
+    "bewilderest",
+    "blaunch",
+    "caeteras",
+    "cantatur",
+    "carae",
+    "caritatis",
+    "claustra",
+    "collotype",
+    "coluistis",
+    "confundamur",
+    "consonat",
+    "contemplari",
+    "coronatum",
+    "debonair",
+    "diadema",
+    "exoritur",
+    "floreas",
+    "flyleaf",
+    "formasti",
+    "fruimini",
+    "fulgebit",
+    "gaudentibus",
+    "gracilis",
+    "gratissimas",
+    "humilem",
+    "ianuas",
+    "illecebris",
+    "immortalis",
+    "indigno",
+    "infidum",
+    "iuventutis",
+    "labavit",
+    "laborantibus",
+    "largitorem",
+    "laudant",
+    "longinqua",
+    "maioris",
+    "miris",
+    "mortalia",
+    "mutasti",
+    "nesciis",
+    "oakwoods",
+    "ocius",
+    "palmis",
+    "pectora",
+    "penetrable",
+    "perfundunt",
+    "perstrepunt",
+    "petita",
+    "pleadest",
+    "poisonest",
+    "propitii",
+    "protegis",
+    "psalmis",
+    "purpureos",
+    "redemisti",
+    "reficit",
+    "relinquam",
+    "requiescant",
+    "scrutineer",
+    "stans",
+    "stant",
+    "starrier",
+    "strow",
+    "terrestres",
+    "testabatur",
+    "thornless",
+    "tremendam",
+    "tremende",
+    "underflow",
+    "validi",
+    "vivitis",
+    "vocasti",
+    "warmthless",
+    "wellnigh"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 11513,
+    "unknown": 14,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2041,
+      "tesseract": 12
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 11499,
+        "shortLeaves": [],
+        "leavesLostText": [
+          3
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 11513,
+        "ratio": 1.0012,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 11513,
+        "unread": 14,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 11503,
+        "unread": 14,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "la": {
+        "name": "Latin",
+        "words": 10,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      99
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 121,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 2 #3: London: E. Mathews, 1916; confirm title/copyright page before credit"
+}

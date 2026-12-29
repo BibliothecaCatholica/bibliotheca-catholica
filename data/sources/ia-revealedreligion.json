@@ -1,0 +1,947 @@
+{
+  "id": "ia-revealedreligion",
+  "kind": "ocr-transcription",
+  "title": "Revealed Religion",
+  "author": "Franz Hettinger",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "RevealedReligion",
+      "url": "https://archive.org/details/RevealedReligion",
+      "year": 1895,
+      "publisher": "London : Burns & Oates",
+      "ocr": "RevealedReligion_djvu.xml",
+      "ocrSha256": "93f2eaef9cf32ba3da1b5daa673e21367382cd52a65a1ec446a57a34cda35e7d",
+      "leaves": [
+        0,
+        266
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8477,
+          "tesseract": 120
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 169 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (120 of 8597 lines). The scanner's \"Digitized by Google\" stamp was dropped on 273 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 62355,
+  "unknownWords": 98,
+  "readRate": 0.9984,
+  "flaggedBlocks": 78,
+  "flagged": [
+    {
+      "block": 18,
+      "words": [
+        "tty."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Froschammer,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "vemiinftigen",
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "and^West....",
+        "Irenseus,",
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Vorzeit,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "medi-"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "naturef"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Granzen",
+        "Vemunft,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Ardeitung"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Chris-tianity—the"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "appretiativ6"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "con-elusions"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "workmaD."
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "intel-",
+        "Jectual"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Acadcm."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "ErhaUung"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Qrenzen",
+        "aturalismus,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Gesamm."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "flrmitate"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Encyclopadie"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Ajpoloy"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "self-destruc-tive;"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Diogen.,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Dt",
+        "Leorum,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Phád,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "profanura",
+        "d^dain"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Reveillifere",
+        "“Theophilan-thropy,”"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Aristeas,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "(piaeter"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Mohler,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Recherchesphilosophiquessurlesprcuvesdu"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "legerdemain"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Hysise"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Penstei,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "ccxlil]"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Prcefat."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "(ministree),"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Sanhed."
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "bdenchtet,"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "ApotU"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "rh&orique,",
+        "appr£t.”"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Cyropsedia",
+        "Pistis-sophia!"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "(r4pan)",
+        "ποιικίλαις"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Apdtres,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Engelhard"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "hav6"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "hallucin^e"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Penseeg,"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Kedemp-tion"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "never-endmg"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Zerubabel.]"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Apollonium"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Tubingen",
+        "Tubingen",
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "ioo"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Aristeas,"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "Reveilli&re"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Athenaum."
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "hourof"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "‘Apofogie"
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "tne",
+        "arawn"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "Athenceum."
+      ]
+    },
+    {
+      "block": 1076,
+      "words": [
+        "Cseremoniale"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "Spii"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "ablet."
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Jessofft,"
+      ]
+    },
+    {
+      "block": 1176,
+      "words": [
+        "iseminently"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "Gastaldi.....046"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "drawing-rocm,",
+        "bjec"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Jean-Tacques"
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Freeman*s"
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "CEcumenical"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "aliisque"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "iimi",
+        "mu",
+        "mu",
+        "mu",
+        "mu"
+      ]
+    }
+  ],
+  "corrections": 31,
+  "correctionList": [
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Coni",
+      "reading": "Com"
+    },
+    {
+      "ocr": "eompel",
+      "reading": "compel"
+    },
+    {
+      "ocr": "habjt",
+      "reading": "habit"
+    },
+    {
+      "ocr": "Ueber",
+      "reading": "Heber"
+    },
+    {
+      "ocr": "Ueber",
+      "reading": "Heber"
+    },
+    {
+      "ocr": "iiber",
+      "reading": "liber"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "Christiaus",
+      "reading": "Christians"
+    },
+    {
+      "ocr": "bora",
+      "reading": "hora"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "iiber",
+      "reading": "liber"
+    },
+    {
+      "ocr": "Wbat",
+      "reading": "What"
+    },
+    {
+      "ocr": "ixiii",
+      "reading": "lxiii"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Osce",
+      "reading": "Osee"
+    },
+    {
+      "ocr": "Epipb",
+      "reading": "Epiph"
+    },
+    {
+      "ocr": "thonsands",
+      "reading": "thousands"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "sub*sisted",
+      "reading": "subsisted"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Auicetus",
+      "reading": "Anicetus"
+    },
+    {
+      "ocr": "Hilgeufeld",
+      "reading": "Hilgenfeld"
+    },
+    {
+      "ocr": "Geraid",
+      "reading": "Gerald"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "Colendge",
+      "reading": "Coleridge"
+    }
+  ],
+  "text": "data/texts/ia-revealedreligion.txt",
+  "sha256": "b86e6eecb12c3080d8f476ec7442d13612f00f6d70e85a40cdb149ff6c2d231d",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abercius",
+    "Adjectis",
+    "Aggeas",
+    "Amias",
+    "Asiatique",
+    "Assyrio-Babylonian",
+    "Augleterre",
+    "Avancino",
+    "Baur",
+    "Bautain",
+    "Bernadette",
+    "Bonald",
+    "Bonetty",
+    "Bridgett",
+    "Buckram",
+    "Cabrini",
+    "Carvajal",
+    "Caryll",
+    "Castalian",
+    "Catholicise",
+    "Cator",
+    "Cerinthius",
+    "Chalmers",
+    "Ciasca",
+    "Conciliorum",
+    "Cottolengo",
+    "Credebatur",
+    "Cyrill",
+    "Delitzch",
+    "Deutinger",
+    "Diapente",
+    "Diatessaron",
+    "Dollinger",
+    "Drane",
+    "Duplik",
+    "Duponceau",
+    "Ebionitic",
+    "Einbeit",
+    "Einleitung",
+    "Empir",
+    "Engelhardt",
+    "Ethicus",
+    "Gallwey",
+    "Genealogist",
+    "Gildea",
+    "Glaube",
+    "Glaubens",
+    "Glaubenslehre",
+    "Glaucias",
+    "Goldie",
+    "Gratry",
+    "Gunther",
+    "Gutachten",
+    "Haneberg",
+    "Haneburg",
+    "Haydock",
+    "Hedley",
+    "Hegisippus",
+    "Helmholz",
+    "Hettinger",
+    "Hettinger's",
+    "Hogan",
+    "Holzmann",
+    "Illyrium",
+    "Judaiser",
+    "Judaising",
+    "Katholik",
+    "Keim",
+    "Kleutgen",
+    "Lancicius",
+    "Lataste",
+    "Latialis",
+    "Lepeaux",
+    "Livius",
+    "Ludolph",
+    "Mabortha",
+    "Maher",
+    "Mendesian",
+    "Methode",
+    "Moleschot",
+    "Moleschott",
+    "Monothiesm",
+    "Moreno",
+    "Musanus",
+    "Nizam",
+    "Octav",
+    "Odi",
+    "Offenbarung",
+    "Olier",
+    "Onkelos",
+    "Paneas",
+    "Peralta",
+    "Pfleiderer",
+    "Pheudas",
+    "Pinytus",
+    "Pomponatius",
+    "Porphery",
+    "Potr",
+    "Poulet",
+    "Pourtalis",
+    "Protoevangelium",
+    "Provincialum",
+    "Pythia",
+    "Rufinius",
+    "Salford",
+    "Schenkel",
+    "Schlosser",
+    "Schouppe",
+    "Schreiber",
+    "Scorpiac",
+    "Shilo",
+    "Staudenmaier",
+    "Staudenmeier",
+    "Steinhart",
+    "Succat",
+    "Sweeney",
+    "Symbolik",
+    "Teraphim",
+    "Thimelby",
+    "Usiel",
+    "Uziel",
+    "Venturi",
+    "Verm",
+    "Vespas",
+    "Viator",
+    "Viatoris",
+    "Vorlesungen",
+    "Weg",
+    "Werk",
+    "Wichelhaus",
+    "Wicliff",
+    "Willson",
+    "Wort",
+    "Wunder",
+    "academischen",
+    "arceo",
+    "asphaltic",
+    "atrophy",
+    "beleuchtet",
+    "certissima",
+    "cinalis",
+    "clairvoyants",
+    "classifies",
+    "cognisable",
+    "colit",
+    "conspicias",
+    "convenire",
+    "credulitatis",
+    "denarii",
+    "diametrical",
+    "elevans",
+    "ennoblement",
+    "fastidieux",
+    "fellow-Redemptorist",
+    "gossipy",
+    "gottseligen",
+    "innerhalb",
+    "neue",
+    "ongoing",
+    "ontologists",
+    "paiderastia",
+    "parsimony",
+    "paucit",
+    "reinen",
+    "roan",
+    "summonest",
+    "thcu",
+    "versione",
+    "zum"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 62355,
+    "unknown": 98,
+    "readRate": 0.9984,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8477,
+      "tesseract": 120
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 25
+      },
+      "completeness": {
+        "ocr2Words": 58639,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          38,
+          80,
+          129,
+          196,
+          258,
+          263,
+          265
+        ],
+        "leavesOutOfOrder": [
+          105,
+          144,
+          169,
+          183,
+          188,
+          252,
+          254
+        ],
+        "outputWords": 62355,
+        "ratio": 1.0634,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 62352,
+        "unread": 97,
+        "readRate": 0.9984
+      },
+      "grc": {
+        "words": 3,
+        "unread": 1,
+        "unreadForms": {
+          "ποιικίλαις": 1
+        },
+        "readRate": 0.6667
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 62318,
+        "unread": 97,
+        "readByList": 0,
+        "readRate": 0.9984
+      },
+      "fr": {
+        "name": "French",
+        "words": 22,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 8,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      266
+    ],
+    "scanStamps": {
+      "linesDropped": 273,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 169,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 3,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D130: London: Burns & Oates, 1895 (catalog record, unchecked); read the title page before using the credit"
+}

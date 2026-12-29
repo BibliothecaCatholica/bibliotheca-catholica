@@ -1,0 +1,253 @@
+{
+  "id": "ia-promisesofourlor00unknuoft",
+  "kind": "ocr-transcription",
+  "title": "The Promises of Our Lord to St. Margaret Mary : a textual, theological and pastoral study",
+  "author": "Marguerite Marie Alacoque",
+  "rights": "Public domain in the USA. First published 1920; the scanned printing is of 1920.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "promisesofourlor00unknuoft",
+      "url": "https://archive.org/details/promisesofourlor00unknuoft",
+      "year": 1920,
+      "publisher": "Tamil Nadu, India : Apostleship of Prayer (India)",
+      "ocr": "promisesofourlor00unknuoft_djvu.xml",
+      "ocrSha256": "8aaf55bf8794c5887500b8af83f764352004e724f4efe09420f2190787dfd457",
+      "leaves": [
+        0,
+        93
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2303,
+          "tesseract": 12
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 61 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (12 of 2315 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 19815,
+  "unknownWords": 12,
+  "readRate": 0.9994,
+  "flaggedBlocks": 12,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "ioruin"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "publiee"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Oeuves"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Praver..."
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "several'places"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "praesertim"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "(whe"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "self-iriterestedness"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "well-regu"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "d'adoration"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "Moriial,"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Authen-tique'"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "niake",
+      "reading": "make"
+    },
+    {
+      "ocr": "siri",
+      "reading": "sin"
+    }
+  ],
+  "text": "data/texts/ia-promisesofourlor00unknuoft.txt",
+  "sha256": "cfdd24e69aa14c3d8c9c6672e8a2475a841779569efc578041dce0039df6207f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Bernadette",
+    "Bienfaits",
+    "Confirma",
+    "Contemporaines",
+    "Croiset",
+    "Dindigul-624",
+    "Dubuysson",
+    "Escures",
+    "Froment",
+    "Gallifet",
+    "Gauthey",
+    "Greyfie",
+    "Haurietis",
+    "Horarum",
+    "Jn",
+    "Ladame",
+    "Liturgia",
+    "Marchessou",
+    "Marguerye",
+    "Memoire",
+    "Miserentissimus",
+    "Montagnac",
+    "Nadu",
+    "Particuliers",
+    "Perraud",
+    "Priere",
+    "Promesses",
+    "Ramiere",
+    "Redemptor",
+    "Rolin",
+    "Ruffet",
+    "Sacre-Coeur",
+    "Saumaise",
+    "Soudeilles",
+    "Tabular",
+    "Tamil",
+    "Texte",
+    "Tiruchirapalli",
+    "Vendredis",
+    "Wenisch",
+    "actualize",
+    "authentique",
+    "bicentenary",
+    "chaque",
+    "charismatic",
+    "couchy",
+    "editeur",
+    "egit",
+    "etre",
+    "exercice",
+    "focusses",
+    "graphy",
+    "inducendum",
+    "meaningful",
+    "mourront",
+    "permissu",
+    "perpetuelle",
+    "photocopies",
+    "recevoir",
+    "salvific",
+    "tabular"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 19815,
+    "unknown": 12,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2303,
+      "tesseract": 12
+    },
+    "scripts": {
+      "latin": {
+        "words": 19815,
+        "unread": 12,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 19771,
+        "unread": 12,
+        "readByList": 0,
+        "readRate": 0.9994
+      },
+      "fr": {
+        "name": "French",
+        "words": 44,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      93
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 61,
+    "foreignWords": {},
+    "droppedBodyLines": 5,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E148: Tamil Nadu, India: Apostleship of Prayer (India), 1920; confirm on the title page"
+}

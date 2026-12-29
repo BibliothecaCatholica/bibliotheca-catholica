@@ -1,0 +1,1106 @@
+{
+  "id": "ia-questionsofsoul00heck",
+  "kind": "ocr-transcription",
+  "title": "Questions of the Soul",
+  "author": "Isaac Hecker",
+  "rights": "Public domain in the USA. First published 1855; the scanned printing is of 1855.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "questionsofsoul00heck",
+      "url": "https://archive.org/details/questionsofsoul00heck",
+      "year": 1855,
+      "publisher": "New York : D. Appleton & Co.",
+      "ocr": "questionsofsoul00heck_djvu.xml",
+      "ocrSha256": "588a40cef0bad5dfa7d80bd64665c422943c96e557c08ab3543877bfebd70bd5",
+      "leaves": [
+        0,
+        325
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7455,
+          "tesseract": 131
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (131 of 7586 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 55623,
+  "unknownWords": 209,
+  "readRate": 0.9962,
+  "flaggedBlocks": 133,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Baneroft"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "will'st"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "daintier"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "compeer,",
+        "Posa."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "fruitfuller,",
+        "manfuller,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Corypheus"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "helmless"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "soothfast.\""
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Cflttthuotifltt"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "beati-tude,—to"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Grascia,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Meta-pontum"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Essenians,",
+        "Essenians",
+        "Essenians,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Therapeutas,",
+        "Essenians,",
+        "Thera-peutaa"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Thera-peutse",
+        "Gabet"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "iSrfffllt"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "fruitfuller,",
+        "manfuller,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Koxbury,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Channing."
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Eschol"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "(pha-lansteries",
+        "improva-bility"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "belabored",
+        "cloddish.",
+        "sturdiest",
+        "in-tegrity—are"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "associative"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Fourierism,",
+        "a-fleld."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Fruitlands,",
+        "Fruitlanders"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "lust-in-creasing",
+        "associa-tive"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Fruitlands."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Fruitlands,",
+        "bypath",
+        "Monadnoc."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "self-grati-fications—"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Fruitlands",
+        "Fruitlands"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Fruitlands",
+        "Consociate"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Fruitlands"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Nashota,",
+        "Wisconsin,",
+        "Fruitlands,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "t\\txt"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "herbless",
+        "guideless"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "insufficiencies?"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "oi3posi-tion,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Ixxxvii."
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "sigh'd;",
+        "mourn'd,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "flf",
+        "t|t"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "o'erwhelm"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "loveful"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "famish,"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "unannealed;"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "distrest"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "rov'd,",
+        "prov'd;",
+        "mov'd:"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "af-"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "fection"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Kome?"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Kome,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "CjjH&JjflffJr."
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "artium"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Kome!"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "\"Wash'd"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "criminalities"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "JuMetta*"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Julietta."
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "tf*trtmt",
+        "Ihutifln."
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "consider'd"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "griesley"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "(SstunsI",
+        "ftstiwottg."
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "afear'd"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "father-con-fessor,"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "gilmu"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "depravest",
+        "ioveful"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "stitj."
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "'s'ke"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "gain'd.",
+        "reach'd,"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "Fourierism"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "centralizes"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "cleans'd"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Eelume",
+        "extinguish'd",
+        "Darley."
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "Exhaleth"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "Fruitlands,"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "jotnns,",
+        "Oboctaws",
+        "borse-bair,"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "hol-lo"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Fourierites,"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "self-cul-ture",
+        "corrosion,"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "Cochin"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "First-Beauti-ful;"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "ft",
+        "tt."
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "Apos."
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "Osgood"
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "Osgood"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "riro"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "SewelPs"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Sewell",
+        "exhaustless,"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "cts;",
+        "cts."
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Faculte",
+        "l'Ecole",
+        "Normale,"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "Haas."
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "Eso."
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "\"Typee",
+        "Omoo,\"",
+        "Parkyns",
+        "Buckhardt;",
+        "Waterton;",
+        "brimfull",
+        "Parkyns",
+        "Parkyns1"
+      ],
+      "n": 10
+    },
+    {
+      "block": 959,
+      "words": [
+        "Kaintuck,'"
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "Farrninirdale",
+        "Farmingdale,'",
+        "Farmingdale,'"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Coufin,"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "ithor",
+        "Siiakspeare's",
+        "CoMPum"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Savannah"
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Cowden"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Cowden"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "Roanoke;"
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "Custine."
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "Jr.,"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "Canot;"
+      ]
+    },
+    {
+      "block": 1022,
+      "words": [
+        "Ennnanuel-Philibert;"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Ginerircan"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "Atherton,",
+        "wardship"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "Quotem,",
+        "per-formance.\"—Churchman."
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "Hartfovd",
+        "Cowrant,"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "dv."
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "d*my-octavo"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "Chalmers",
+        "An-derson—and",
+        "Aldina"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "cts."
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "clo."
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "cts.;"
+      ]
+    },
+    {
+      "block": 1083,
+      "words": [
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "cts.,",
+        "cts."
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1091,
+      "words": [
+        "clo.,"
+      ]
+    },
+    {
+      "block": 1093,
+      "words": [
+        "cts.;"
+      ]
+    },
+    {
+      "block": 1094,
+      "words": [
+        "cts."
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "clo.,"
+      ]
+    },
+    {
+      "block": 1097,
+      "words": [
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "clo.,",
+        "cts;",
+        "cte."
+      ]
+    },
+    {
+      "block": 1099,
+      "words": [
+        "cts."
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "cts.;",
+        "cts.!»."
+      ]
+    },
+    {
+      "block": 1103,
+      "words": [
+        "cts.;",
+        "cts",
+        "cts.",
+        "cts."
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "cts",
+        "cts.;",
+        "cts",
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "cts.;",
+        "cts."
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "ots."
+      ]
+    },
+    {
+      "block": 1112,
+      "words": [
+        "Kavanagh's"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "Kavanagh",
+        "Nathalie.'"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "Kavanagh",
+        "Kavantgh,"
+      ]
+    }
+  ],
+  "corrections": 27,
+  "correctionList": [
+    {
+      "ocr": "Groethe",
+      "reading": "Goethe"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "Eaise",
+      "reading": "Ease"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "heside",
+      "reading": "beside"
+    },
+    {
+      "ocr": "tiying",
+      "reading": "trying"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "sceth",
+      "reading": "seeth"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "hrought",
+      "reading": "brought"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "ohey",
+      "reading": "obey"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "heautiful",
+      "reading": "beautiful"
+    },
+    {
+      "ocr": "Titbes",
+      "reading": "Tithes"
+    },
+    {
+      "ocr": "Borie",
+      "reading": "Bone"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "rescrve",
+      "reading": "reserve"
+    },
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Girluood",
+      "reading": "Girlhood"
+    },
+    {
+      "ocr": "nieely",
+      "reading": "nicely"
+    },
+    {
+      "ocr": "eame",
+      "reading": "came"
+    },
+    {
+      "ocr": "Ttmes",
+      "reading": "Tunes"
+    },
+    {
+      "ocr": "nnder",
+      "reading": "under"
+    }
+  ],
+  "text": "data/texts/ia-questionsofsoul00heck.txt",
+  "sha256": "432a0536f13ba16d11b617b91b5dadf2b8d172009b3d7a192b196ca8407e0233",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 55623,
+    "unknown": 209,
+    "readRate": 0.9962,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7455,
+      "tesseract": 131
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 68
+      },
+      "completeness": {
+        "ocr2Words": 55654,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          93,
+          170,
+          313
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 55623,
+        "ratio": 0.9994,
+        "leavesMissingRuns": [
+          313
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 55623,
+        "unread": 209,
+        "readRate": 0.9962
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55623,
+        "unread": 209,
+        "readByList": 0,
+        "readRate": 0.9962
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      325
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 8,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D045: New York: D. Appleton, 1855; confirm on the title page"
+}

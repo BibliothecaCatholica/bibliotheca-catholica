@@ -1,0 +1,795 @@
+{
+  "id": "ia-onnothingkindred00belluoft",
+  "kind": "ocr-transcription",
+  "title": "On Nothing and Kindred Subjects",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onnothingkindred00belluoft",
+      "url": "https://archive.org/details/onnothingkindred00belluoft",
+      "year": 1913,
+      "publisher": "London : Methuen",
+      "ocr": "onnothingkindred00belluoft_djvu.xml",
+      "ocrSha256": "542922da70301a7a0a0427de99fb549fbafb9d2796cd275c4c538963f691d58a",
+      "leaves": [
+        0,
+        291
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7293,
+          "tesseract": 86
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 244 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (86 of 7379 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 56417,
+  "unknownWords": 83,
+  "readRate": 0.9985,
+  "flaggedBlocks": 49,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Wiadermere's",
+        "Nevill",
+        "Ransome",
+        "Chitra!",
+        "Moresby",
+        "Davey"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "iqio"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Haroun-al-Ras-chid"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "middkage"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "ez-cepting"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Mewanthropos,",
+        "Pleioan-thropos,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "^Ethelstan),"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "boggier"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "AvdyKr)"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "avdyKrj,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "T'aedium"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Parallelepiped,,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Srnoking-room"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "neologistic"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "rvT^"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "ovpQ",
+        "€cnjv€",
+        "ovara",
+        "KafifiaXev",
+        "a/x<£co,",
+        "aa-crov",
+        "eTretra",
+        "Svvrjo-aro"
+      ],
+      "n": 9
+    },
+    {
+      "block": 224,
+      "words": [
+        "Sacri-fiee"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "encloistered"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Buggin's"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Lyming-ton"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "d'Oysaii",
+        "Aubus-son-in-the-hole,"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Graritham."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "wres."
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Whirtle,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Whirtle's",
+        "Inducto-",
+        "Whirtle"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "n6w"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "nominalivus"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Whirtle)"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "piffling"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Diysalter,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "quuerendo?"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "dis-putandum)"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "woundily"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Featherihorpe\"),",
+        "Howie,",
+        "Gam"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "je-ne-scais-quoy"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "re-coverable"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "3P»Q"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "chrum,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Fawcett's"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "bom-bazine,"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "-V\\f>",
+        "lar»o."
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "For-tinbras"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "upoi^"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Oncques",
+        "lon-lon-laire,",
+        "lon-lon-la"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Thurston",
+        "Hutten",
+        "Lowndes",
+        "Townshend",
+        "Lavilettes",
+        "Marchmont",
+        "Inca's",
+        "Glanville"
+      ],
+      "n": 11
+    },
+    {
+      "block": 785,
+      "words": [
+        "Chesbrton"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Cavar"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "Bu'ut",
+        "Milliard",
+        "laire,"
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "refiections",
+      "reading": "reflections"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "uill",
+      "reading": "hill"
+    },
+    {
+      "ocr": "drudgeiy",
+      "reading": "drudgery"
+    },
+    {
+      "ocr": "reet",
+      "reading": "reef"
+    },
+    {
+      "ocr": "necessaiy",
+      "reading": "necessary"
+    },
+    {
+      "ocr": "Harmswortli",
+      "reading": "Harmsworth"
+    },
+    {
+      "ocr": "iast",
+      "reading": "last"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Gloiy",
+      "reading": "Glory"
+    },
+    {
+      "ocr": "sliare",
+      "reading": "share"
+    },
+    {
+      "ocr": "palni",
+      "reading": "palm"
+    },
+    {
+      "ocr": "fjne",
+      "reading": "fine"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "Irito",
+      "reading": "Into"
+    }
+  ],
+  "text": "data/texts/ia-onnothingkindred00belluoft.txt",
+  "sha256": "2f496235f4fcf10c3e0bfa0b068e91c01c6c774425d6807fd66e4654f94c2773",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Akbar",
+    "Albanesi",
+    "Almanack",
+    "Ananti",
+    "Andorrans",
+    "Annerley",
+    "Atteridge",
+    "Bablock",
+    "Balgowrie",
+    "Barlton",
+    "Bascourt",
+    "Bastiat's",
+    "Bayney",
+    "Bedfordshire",
+    "Beerage",
+    "Bermondsey",
+    "Betham-Edwards",
+    "Biddlecup",
+    "Bieken",
+    "Binyon's",
+    "Bollard",
+    "Bourgoyne",
+    "Boutonne",
+    "Bowdon",
+    "Boxgrove",
+    "Bramimonde",
+    "Britton",
+    "Brixham",
+    "Brodrick",
+    "Bukleton",
+    "Bynton",
+    "Cerdagne",
+    "Chalmers",
+    "Charente",
+    "Charmides",
+    "Chatterley",
+    "Chiffonier",
+    "Chinon",
+    "Cie",
+    "Claversgill",
+    "Clere",
+    "Climacteric",
+    "Cocky",
+    "Coenasque",
+    "Cohen",
+    "Coldwatham",
+    "Condor",
+    "Cotswold",
+    "Courthorpe",
+    "Crewe",
+    "Cupidinesque",
+    "Cutcliffe-Hyne",
+    "Darlington",
+    "Derrick",
+    "Dieman's",
+    "Domi",
+    "Duggleton",
+    "Duggletons",
+    "Ebbsmith",
+    "Egdean",
+    "Engadine",
+    "Eoanthropos",
+    "Eynsham",
+    "Feverthorpe",
+    "Ficks",
+    "Filbury",
+    "Findon",
+    "Fircombe",
+    "Foreland",
+    "Forfarshire",
+    "Fortinbras",
+    "Giblet",
+    "Grierson",
+    "Gumber",
+    "Gutt",
+    "Haschisch",
+    "Hazlemere",
+    "Hesketh",
+    "Hoadley's",
+    "Imaginaries",
+    "Jedburgh",
+    "Jurassic",
+    "Kaliph",
+    "Lanchester",
+    "Landseer",
+    "Larochelle",
+    "Ledbury",
+    "Liddell",
+    "Longnose",
+    "Lorimer",
+    "Ludlow",
+    "Lugete",
+    "Lumpkins",
+    "Machion",
+    "Mackle",
+    "Maharajah",
+    "Malvern",
+    "Manchurian",
+    "Mansle",
+    "Massac",
+    "Massinissa",
+    "Mauler",
+    "Maxon",
+    "Melisende",
+    "Midleton",
+    "Mirandole",
+    "Miranella",
+    "Morwenstow",
+    "Mowle",
+    "Mugga",
+    "Muntzer",
+    "Neoanthropos",
+    "Nerra",
+    "Niccolini",
+    "Nishan",
+    "Nog",
+    "Oceanic",
+    "Paleoanthropos",
+    "Paradigmatic",
+    "Parloir",
+    "Pennefather",
+    "Pic",
+    "Picanthropos",
+    "Picardian",
+    "Pilbury",
+    "Pilkington",
+    "Pleistoanthropos",
+    "Polymnia",
+    "Pont-Gibaud",
+    "Quintillian",
+    "Quintillianarian",
+    "Reinach",
+    "Resorto",
+    "Reveillon",
+    "Rhayader",
+    "Rimmel",
+    "Roncesvalles",
+    "Saldeu",
+    "Seeber",
+    "Severins",
+    "Shmaeil",
+    "Sidgwick",
+    "Skipton",
+    "Sousseyou",
+    "Terneuzen",
+    "Terpsichore",
+    "Teutonico-Latin",
+    "Thalassic",
+    "Theleme",
+    "Thersites",
+    "Thirsk",
+    "Tickner",
+    "Tourdenoise",
+    "Trimegistus",
+    "Tunisian",
+    "Ugh",
+    "Ullmo",
+    "Urquhart",
+    "Urscher",
+    "Usuria",
+    "Veneres",
+    "Verneyson",
+    "Vigo",
+    "Wa-Kikuyu",
+    "Warra",
+    "Warramugga",
+    "Wayland's",
+    "Wenchthorpe",
+    "Wisborough",
+    "Zounds",
+    "abeam",
+    "aegrotat",
+    "aft",
+    "anacoluthon",
+    "arrier-ban",
+    "bankruptcies",
+    "befingered",
+    "catchpenny",
+    "chrm",
+    "clapt",
+    "clockmaker",
+    "coalfields",
+    "coastwise",
+    "cocoanut",
+    "compagne",
+    "compositive",
+    "compost",
+    "curvetting",
+    "directorate",
+    "disbursement",
+    "dullard",
+    "elegies",
+    "elenchi",
+    "farmwork",
+    "farradiddles",
+    "forewarp",
+    "gagne",
+    "gibbered",
+    "glum",
+    "grouse",
+    "gustibus",
+    "haga",
+    "hoick",
+    "intempestive",
+    "iridescence",
+    "jabbing",
+    "jetties",
+    "jib",
+    "junketing",
+    "laundress",
+    "linoleum",
+    "liven",
+    "logisings",
+    "makeweight",
+    "mastodons",
+    "meaty",
+    "merum",
+    "miratus",
+    "muddier",
+    "mumblers",
+    "mummify",
+    "nib",
+    "niggler",
+    "oiliness",
+    "plaguey",
+    "pock-marked",
+    "pullulation",
+    "quintessential",
+    "ratting",
+    "reatumst",
+    "regalian",
+    "schamboks",
+    "snobinibus",
+    "somnolence",
+    "spondee",
+    "stomachi",
+    "swelly",
+    "tatterdemalion",
+    "tendis",
+    "trollies",
+    "venustiorum",
+    "wizened",
+    "yaps",
+    "zebraical"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 56417,
+    "unknown": 83,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7293,
+      "tesseract": 86
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 46
+      },
+      "completeness": {
+        "ocr2Words": 57015,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          285
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 56417,
+        "ratio": 0.9895,
+        "leavesMissingRuns": [
+          284
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 56417,
+        "unread": 83,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 56401,
+        "unread": 82,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8571
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      291
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 245,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D114: London: Methuen, 1913 (catalog record, unchecked); read the title page before using the credit"
+}

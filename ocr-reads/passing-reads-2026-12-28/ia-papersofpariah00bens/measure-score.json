@@ -1,0 +1,146 @@
+{
+ "edition": "ia-papersofpariah00bens",
+ "ia": "papersofpariah00bens",
+ "readGate": {
+  "gate": 0.995,
+  "words": 37380,
+  "unknown": 64,
+  "readRate": 0.9983,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5225,
+   "tesseract": 134
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 9
+   },
+   "completeness": {
+    "ocr2Words": 37343,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 37380,
+    "ratio": 1.001,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 37380,
+    "unread": 64,
+    "readRate": 0.9983
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 37380,
+    "unread": 64,
+    "readByList": 0,
+    "readRate": 0.9983
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   231
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Reugious": 2,
+  "choragus": 2,
+  "Catho-lie": 1,
+  "Dulnfas": 1,
+  "dejunctorum": 1,
+  "patromim": 1,
+  "rogaturus": 1,
+  "RecorJare": 1,
+  "absolvisti": 1,
+  "latronem": 1,
+  "exaudisti": 1,
+  "deathliness": 1,
+  "neumes": 1,
+  "dottel": 1,
+  "x4ksar": 1,
+  "horseflesh": 1,
+  "yew-berrics": 1,
+  "battleaxe": 1,
+  "astringent": 1,
+  "Docens": 1,
+  "Selina": 1,
+  "pastorate": 1,
+  "anemic": 1,
+  "argu-merits": 1,
+  "Stephenson": 1,
+  "transcendency": 1,
+  "coarsening": 1,
+  "interwrought": 1,
+  "selpulchre": 1,
+  "ardente": 1,
+  "crucifies": 1,
+  "recitative": 1,
+  "athaiiatos": 1,
+  "eleeson": 1,
+  "imas": 1,
+  "fumigatory": 1,
+  "Edwardine": 1,
+  "osculations": 1,
+  "seemliness": 1,
+  "smirch": 1,
+  "muffles": 1,
+  "pridie": 1,
+  "Fijean": 1,
+  "truculence": 1,
+  "Rugeley": 1,
+  "irre-futably": 1,
+  "invertebrate": 1,
+  "oscillating": 1,
+  "supralocal": 1,
+  "Illingworth": 1,
+  "Fructiferous": 1,
+  "mumbled": 1,
+  "prickk": 1,
+  "Doscum": 1,
+  "plainsong": 1,
+  "Adoremus": 1,
+  "Person-ahty": 1,
+  "homceopathy": 1,
+  "Mallock": 1,
+  "credential": 1,
+  "half-intelHgent": 1,
+  "iUilliLtllllllUttllillitiUlliiii": 1
+ }
+}

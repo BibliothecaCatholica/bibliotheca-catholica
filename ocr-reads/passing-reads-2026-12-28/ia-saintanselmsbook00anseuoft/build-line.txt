@@ -1,0 +1,3 @@
+ia-saintanselmsbook00anseuoft e4f9a1c01670 69047 words, read rate 99.75%, 24 repairs, 82 flagged
+WARNING ia-saintanselmsbook00anseuoft: the output has 69047 words, OCR-2 read 68118 (101.4%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-saintanselmsbook00anseuoft: 1 lines that look like body text were taken out as a running head or page number, on leaves [315] (first: ', 382 the game Author and Translator.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

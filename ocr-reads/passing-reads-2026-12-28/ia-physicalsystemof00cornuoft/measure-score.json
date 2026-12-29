@@ -1,0 +1,201 @@
+{
+ "edition": "ia-physicalsystemof00cornuoft",
+ "ia": "physicalsystemof00cornuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 49133,
+  "unknown": 88,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6864,
+   "tesseract": 70
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 27
+   },
+   "completeness": {
+    "ocr2Words": 49230,
+    "shortLeaves": [
+     175
+    ],
+    "leavesLostText": [
+     5,
+     13,
+     19,
+     175
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 49133,
+    "ratio": 0.998,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 49133,
+    "unread": 88,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 48659,
+    "unread": 81,
+    "readByList": 0,
+    "readRate": 0.9983
+   },
+   "la": {
+    "name": "Latin",
+    "words": 330,
+    "unread": 5,
+    "readByList": 36,
+    "readRate": 0.9848
+   },
+   "it": {
+    "name": "Italian",
+    "words": 80,
+    "unread": 1,
+    "readByList": 11,
+    "readRate": 0.9875
+   },
+   "fr": {
+    "name": "French",
+    "words": 61,
+    "unread": 1,
+    "readByList": 5,
+    "readRate": 0.9836
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   263
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 244,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Civilta": 2,
+  "Disputate": 2,
+  "sensitiva": 2,
+  "immediatio": 2,
+  "divisibile": 2,
+  "hydro-gen": 2,
+  "PAX*lN*VIRSUg": 1,
+  "orrrto": 1,
+  "confrere": 1,
+  "disgregation": 1,
+  "ialitatem": 1,
+  "mutatio": 1,
+  "forme": 1,
+  "contem-pldbatur": 1,
+  "dejixus": 1,
+  "oc-cidere": 1,
+  "anme": 1,
+  "contradistinctive": 1,
+  "praebens": 1,
+  "nomina-bant": 1,
+  "poteo": 1,
+  "eccelso": 1,
+  "s'ha": 1,
+  "sb": 1,
+  "prescinds": 1,
+  "rtiinatum": 1,
+  "cibhorret": 1,
+  "drizzb": 1,
+  "simigliante": 1,
+  "1'orma": 1,
+  "appe-tibile": 1,
+  "witho-ut": 1,
+  "appeti-bile": 1,
+  "transirent": 1,
+  "actuum": 1,
+  "posmt": 1,
+  "prceteribit": 1,
+  "fcvo-ucoe": 1,
+  "astronomic": 1,
+  "intellex-erunt": 1,
+  "cedificabis": 1,
+  "Rcch": 1,
+  "deftnitione": 1,
+  "noti-ficare": 1,
+  "Psychiatrians": 1,
+  "con-trary—good": 1,
+  "Determinat": 1,
+  "inclina-tionem": 1,
+  "artificiatce": 1,
+  "artiftcis": 1,
+  "in-cideret": 1,
+  "effectuum": 1,
+  "particulantia": 1,
+  "libertd": 1,
+  "compene-tration": 1,
+  "entitatively": 1,
+  "compenetra-tion": 1,
+  "jit": 1,
+  "mutatione": 1,
+  "tha-t": 1,
+  "lumiére": 1,
+  "Huggheus": 1,
+  "pyramidis": 1,
+  "oculo": 1,
+  "iinmuta-tion": 1,
+  "pene-trable": 1,
+  "resis-tent": 1,
+  "alter-atorum": 1,
+  "isomorphous": 1,
+  "Ama-fanius": 1,
+  "con-tinentur": 1,
+  "ejfectione": 1,
+  "prcebens": 1,
+  "dietionumt": 1,
+  "litere": 1,
+  "Formce": 1,
+  "specificates": 1,
+  "speci-ficating": 1,
+  "specificating": 1,
+  "Hseckel": 1,
+  "Civiltb": 1,
+  "jnere": 1
+ }
+}

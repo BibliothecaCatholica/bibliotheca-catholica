@@ -1,0 +1,123 @@
+{
+ "edition": "ia-ourblessedladyoflourdes",
+ "ia": "OurBlessedLadyOfLourdes",
+ "readGate": {
+  "gate": 0.995,
+  "words": 27588,
+  "unknown": 49,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3786,
+   "tesseract": 24
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 12
+   },
+   "completeness": {
+    "ocr2Words": 27343,
+    "shortLeaves": [],
+    "leavesLostText": [
+     112
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 27588,
+    "ratio": 1.009,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 27588,
+    "unread": 49,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 27581,
+    "unread": 49,
+    "readByList": 0,
+    "readRate": 0.9982
+   },
+   "la": {
+    "name": "Latin",
+    "words": 7,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   122
+  ],
+  "scanStamps": {
+   "linesDropped": 104,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 75,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Berna-dette": 11,
+  "Ber-nadette": 10,
+  "qooqle": 1,
+  "lermtssu": 1,
+  "upmorum": 1,
+  "iresh": 1,
+  "tlapter": 1,
+  "Berna-dette’s": 1,
+  "not-b«lieve": 1,
+  "Infantilis": 1,
+  "Oor": 1,
+  "amaurosis": 1,
+  "Lacade": 1,
+  "lC": 1,
+  "LacadG": 1,
+  "Ducouts": 1,
+  "Bouhohorts": 1,
+  "Domenge": 1,
+  "BordeVas": 1,
+  "Tambour": 1,
+  "PailhSs": 1,
+  "Ma-quens": 1,
+  "Fabbrism": 1,
+  "Sedgley": 1,
+  "Weedall": 1,
+  "Robt": 1,
+  "Bt": 1,
+  "Strongitharm": 1,
+  "Bowdon": 1,
+  "McDonnell": 1
+ }
+}

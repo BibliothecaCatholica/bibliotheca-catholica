@@ -1,0 +1,98 @@
+{
+ "edition": "ia-saint-athanasius-the-father-of-orthodoxy",
+ "ia": "saint-athanasius-the-father-of-orthodoxy",
+ "readGate": {
+  "gate": 0.995,
+  "words": 20508,
+  "unknown": 32,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2150,
+   "tesseract": 5
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 0
+   },
+   "completeness": {
+    "ocr2Words": 20580,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     1
+    ],
+    "outputWords": 20508,
+    "ratio": 0.9965,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 20508,
+    "unread": 32,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 20508,
+    "unread": 32,
+    "readByList": 0,
+    "readRate": 0.9984
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   76
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Ischyras": 6,
+  "Palemon": 5,
+  "AEdesius": 4,
+  "Syrianus": 4,
+  "Siderius": 3,
+  "Baukalis": 2,
+  "amphitheater": 1,
+  "Lykopolis": 1,
+  "Spyridion": 1,
+  "homecoming": 1,
+  "Mareotis": 1,
+  "Nicoli": 1,
+  "Dall'Orto": 1,
+  "Wikimedia": 1
+ }
+}

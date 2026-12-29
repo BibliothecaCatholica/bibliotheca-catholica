@@ -1,0 +1,744 @@
+{
+  "id": "ia-prayersandmedita00thomuoft",
+  "kind": "ocr-transcription",
+  "title": "Thomas à Kempis: Prayers and Meditations on the Life of Christ",
+  "author": "Thomas à Kempis, tr. Duthoit",
+  "rights": "Public domain in the USA. First published 1904; the scanned printing is of 1904.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "prayersandmedita00thomuoft",
+      "url": "https://archive.org/details/prayersandmedita00thomuoft",
+      "year": 1904,
+      "publisher": "London : Kegan Paul",
+      "ocr": "prayersandmedita00thomuoft_djvu.xml",
+      "ocrSha256": "4fc46100b575154519cb12ac450276f4fe656756a27e55458d9d74db7ec4e98e",
+      "leaves": [
+        0,
+        375
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12474,
+          "tesseract": 45
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (45 of 12519 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 100203,
+  "unknownWords": 148,
+  "readRate": 0.9985,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 40,
+      "words": [
+        "theNameof"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Aprayerconcerning"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Verie",
+        "deare",
+        "Abesse",
+        "Carre",
+        "libertie",
+        "addresse",
+        "processe",
+        "againe"
+      ],
+      "n": 9
+    },
+    {
+      "block": 57,
+      "words": [
+        "Pohl,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Haemerken.1"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "verschollenes",
+        "Werk",
+        "Druckerei)."
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Haemerken",
+        "Haemerken,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Groot,",
+        "Groot",
+        "Radewyn",
+        "Windesheim,",
+        "Zwolle",
+        "Windesheim;",
+        "Windesheim",
+        "munity"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Windes-heim.",
+        "nomous",
+        "Agnetenberg",
+        "Windesheim",
+        "Zevenaar"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Boeme,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Radewyn"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Agnetenberg,3"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Schoenhoven,\""
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Agnetenberg",
+        "Zwolle."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Agnetenberg"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Zwolle.]"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Agnetenberg"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Agnetenberg",
+        "Lunenkerk",
+        "Agneten"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Haemerken,1",
+        "Agnetenberg."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Hemerken"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "sub-priorate",
+        "Agnetenberg,\""
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Darmstadt.",
+        "Kettlewell's",
+        "Imitatio"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Sommalius"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Pinkney,1",
+        "Carre.\"",
+        "Carre's"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Castalio",
+        "Stanhope",
+        "Pinkney",
+        "Gillow's"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "cumstance",
+        "Stanhope's"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Kettlewell,"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Kettlewell"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Kettlewell"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Kettlewell"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Conforta",
+        "sacratissimae",
+        "uberrimas",
+        "lacrimas",
+        "bea-tissimae",
+        "stando",
+        "amarissime",
+        "flendo"
+      ],
+      "n": 9
+    },
+    {
+      "block": 108,
+      "words": [
+        "Pohl's"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "be-seeching"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "mility",
+        "stupend"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "be-seech"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "tha"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "ren;"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "smitest"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "falsest"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "kt"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Ito"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "re-clining-board;",
+        "breadthwise,"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "wale,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "hangedst",
+        "Wah!"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "undertakest"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Nazarenus,",
+        "Judaeorum.~\\"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "tem",
+        "tem-perate"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "secretarius,",
+        "(tresorier)"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "lifeblood"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "showsthee"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "pleadest"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Fernand",
+        "Cabrol,",
+        "Paleographie",
+        "Musicale,",
+        "Monumentale,\"",
+        "Pothier.]"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "exhaustless"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "hangest",
+        "causedst"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "incontaminatus",
+        "aluit",
+        "verberibus",
+        "acerrime",
+        "percussus,",
+        "dignanter",
+        "osculor]"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "compatienter,",
+        "supplicans",
+        "relaxari,",
+        "quotiens",
+        "ampliorem,",
+        "exigebat,",
+        "impendi."
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "embalmment"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Vezzozi,"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "confected"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "merriest"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Physi"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Agnetenberg"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "flamesof"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "appearedst"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "cushat"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "hangedst"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "hangest"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "Pitier",
+        "providest"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "Refectorian!"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "downsitting,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "weighest",
+        "observest"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "forewarn"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "venge"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "roan"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Roan,"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "buckram."
+      ]
+    }
+  ],
+  "corrections": 19,
+  "correctionList": [
+    {
+      "ocr": "Ueber",
+      "reading": "Heber"
+    },
+    {
+      "ocr": "junc",
+      "reading": "june"
+    },
+    {
+      "ocr": "sbalt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "cian",
+      "reading": "clan"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "believetb",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "cursetb",
+      "reading": "curseth"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "cian",
+      "reading": "clan"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "tbee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "tbee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-prayersandmedita00thomuoft.txt",
+  "sha256": "e1ceca1111a92a7288369213b5d2aaccb30920cdf3cdebec1806676f4eeb7404",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 100203,
+    "unknown": 148,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12474,
+      "tesseract": 45
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 322
+      },
+      "completeness": {
+        "ocr2Words": 100917,
+        "shortLeaves": [
+          368
+        ],
+        "leavesLostText": [
+          9,
+          368
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 100203,
+        "ratio": 0.9929,
+        "leavesMissingRuns": [
+          368
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 100203,
+        "unread": 148,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 100203,
+        "unread": 148,
+        "readByList": 0,
+        "readRate": 0.9985
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      375
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 87,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D058: London: Kegan Paul, Trench, Trübner, 1904; confirm on the title page"
+}

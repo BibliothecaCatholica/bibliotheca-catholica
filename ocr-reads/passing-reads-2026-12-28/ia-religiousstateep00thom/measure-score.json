@@ -1,0 +1,164 @@
+{
+ "edition": "ia-religiousstateep00thom",
+ "ia": "religiousstateep00thom",
+ "readGate": {
+  "gate": 0.995,
+  "words": 37045,
+  "unknown": 70,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4667,
+   "tesseract": 49
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 4
+   },
+   "completeness": {
+    "ocr2Words": 36896,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [
+     10,
+     11
+    ],
+    "outputWords": 37045,
+    "ratio": 1.004,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 37045,
+    "unread": 70,
+    "readRate": 0.9981
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 37030,
+    "unread": 67,
+    "readByList": 0,
+    "readRate": 0.9982
+   },
+   "fr": {
+    "name": "French",
+    "words": 13,
+    "unread": 3,
+    "readByList": 0,
+    "readRate": 0.7692
+   },
+   "la": {
+    "name": "Latin",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   183
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "archidiaconate": 4,
+  "pastorate": 3,
+  "Causae": 2,
+  "quaestion": 2,
+  "quaestione": 2,
+  "distinctione": 2,
+  "Westmonasteriensis": 1,
+  "HILUs": 1,
+  "Impugnantes": 1,
+  "stulti": 1,
+  "faciet": 1,
+  "iniquitatem": 1,
+  "perficicit": 1,
+  "simulationem": 1,
+  "Comprehensoribus": 1,
+  "viator": 1,
+  "Quaestionibus": 1,
+  "Octaginta": 1,
+  "Editoi": 1,
+  "Soliloquiorum": 1,
+  "Michseas": 1,
+  "cogitationum": 1,
+  "vestrarum": 1,
+  "cogitatis": 1,
+  "caenobites": 1,
+  "Astulplus": 1,
+  "quaestiones": 1,
+  "Retractationum": 1,
+  "contempla-tiva": 1,
+  "dissuasion": 1,
+  "Enchirid": 1,
+  "pliciter": 1,
+  "monaJcos": 1,
+  "Coziest": 1,
+  "punctione": 1,
+  "Quaestionum": 1,
+  "Ecclesiast": 1,
+  "amodo": 1,
+  "oblitus": 1,
+  "stando": 1,
+  "Titum": 1,
+  "concessione": 1,
+  "renuntiat": 1,
+  "conjugatorum": 1,
+  "TJxoratus": 1,
+  "cle": 1,
+  "Amovet": 1,
+  "excessu": 1,
+  "plantar": 1,
+  "dicetur": 1,
+  "Hieronymum": 1,
+  "archidiaco-nate": 1,
+  "tern-poral": 1,
+  "archidiaconates": 1,
+  "archidiacon-ates": 1,
+  "regularibus": 1,
+  "Admonet": 1,
+  "privileg": 1,
+  "plantare": 1,
+  "ansAvered": 1,
+  "Secularisation": 1
+ }
+}

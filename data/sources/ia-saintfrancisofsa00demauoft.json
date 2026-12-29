@@ -1,0 +1,902 @@
+{
+  "id": "ia-saintfrancisofsa00demauoft",
+  "kind": "ocr-transcription",
+  "title": "Saint Francis of Sales (The Saints series)",
+  "author": "Amédée de Margerie",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintfrancisofsa00demauoft",
+      "url": "https://archive.org/details/saintfrancisofsa00demauoft",
+      "year": 1900,
+      "publisher": "London : Duckworth ; New York : Benziger",
+      "ocr": "saintfrancisofsa00demauoft_djvu.xml",
+      "ocrSha256": "9a46fa33aaaf73cf3669dc702864c4ac5cadf60256aa72e14ae45a1164340454",
+      "leaves": [
+        0,
+        233
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6966,
+          "tesseract": 46
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (46 of 7012 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 58405,
+  "unknownWords": 162,
+  "readRate": 0.9972,
+  "flaggedBlocks": 113,
+  "flagged": [
+    {
+      "block": 25,
+      "words": [
+        "penetrable",
+        "permeable"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "sanuni",
+        "pagandom"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Marquemont”"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Sionnaz,",
+        "Deree,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "kilometres",
+        "magistrature"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Frangaise,"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Etienne-des-Gres,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Geneve.]"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Doctorate,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Villaroget"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "illuminatory"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "stingily,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Gingolph"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Nyon,"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "laxabo",
+        "rete.\""
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Monsigneur,\""
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Gallois."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Chaugy."
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Voirons"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "expatriation,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Genevan"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Self-devo"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Nyon,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Chisse,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Genevan"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Genevan",
+        "Geneve,\""
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "in-cttmbrance",
+        "1'Epee's"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Nescitis",
+        "petatis"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Florimontane"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Savoie"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Thorens,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Genevan"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "expectavi",
+        "intendit",
+        "exaudivit",
+        "eduxit",
+        "lacu"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Advesperascit",
+        "inclinata"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "studentship,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Dep.,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Traitc"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Amyot,",
+        "Amyot"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "trammelled,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "gaulois,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "mordant",
+        "causticity,",
+        "Sevigne's"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "voirement",
+        "avette"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Controverses"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "(avettes),"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "fusty"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "permanency,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Dieti."
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Traitt"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Traitt"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Traitt"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Traitt"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Traitt"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "enarrant"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Traiti"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Traitg"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Bceotia"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "advienne"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Traiti"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Traiti"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Michelet"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "incompatibly"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "mumble"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "d'Annecy."
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Freymot,",
+        "calamo",
+        "rente,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "VEloquence,"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Coenacu-lum"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "alloqui"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Claud,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Mathon",
+        "Sarlit,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "infirmatur",
+        "infirmor;"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Thorens'"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Presidente"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Thorens"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Leloup",
+        "Montfant",
+        "Comtesse",
+        "Dalet.",
+        "Montfant",
+        "loggerheads"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "Dccclxvi."
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Leloup",
+        "Montfant"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Montfant",
+        "Dalet",
+        "Dalet"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "cccclxxviii.",
+        "Chastel,"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "cccclxxviii.",
+        "Chastel,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "cccclxxix.",
+        "Comtesse",
+        "Dalet,"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "cccclxxxii.",
+        "Comtesse",
+        "Dalet,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Entretiens",
+        "spirituels,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "utely"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Crepy",
+        "Crepy",
+        "Puits",
+        "d'Orbe."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Dccxxxv.,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Dccxxxix.,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "bation"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Ixxxix.,"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Dccxxxv."
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Ixii.,"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "coadjutrix"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Maubuisson,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Maubuisson,",
+        "self-renun",
+        "ciation,",
+        "Maubuisson,"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "ccccx.,"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "cccxci.,"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "cccx.",
+        "ccccxiii.,"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "ccccxiii.,",
+        "ccccxv.,"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "ccccxxii.,",
+        "ccccliii.,"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Botigaud,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Fremyot;"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Fremyot",
+        "Monthelon,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Monthelon"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "perpetuum,"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "d'Anlezy,"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Monthelon,",
+        "Bourbilly,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "donjon,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Chan-tal—for"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "Thorens,",
+        "Fremyot,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Entretiens"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Marquemont,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Marqttemont",
+        "self-renuncia"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Marquemont"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "\"\"T^O",
+      "reading": "\"\"TO"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "tiat",
+      "reading": "fiat"
+    },
+    {
+      "ocr": "Fais",
+      "reading": "Fas"
+    },
+    {
+      "ocr": "hearcth",
+      "reading": "heareth"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "hurnbly",
+      "reading": "humbly"
+    }
+  ],
+  "text": "data/texts/ia-saintfrancisofsa00demauoft.txt",
+  "sha256": "ebbfb66cbfdb199fc1cc830d0d25acc36f5eaea5d220b08b49bd13165002eb08",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 58405,
+    "unknown": 162,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6966,
+      "tesseract": 46
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 269
+      },
+      "completeness": {
+        "ocr2Words": 58050,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 58405,
+        "ratio": 1.0061,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 58405,
+        "unread": 162,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 58327,
+        "unread": 158,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "fr": {
+        "name": "French",
+        "words": 79,
+        "unread": 4,
+        "readByList": 2,
+        "readRate": 0.9494
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      233
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E110: London: Duckworth; New York: Benziger, 1900 (catalog record, unchecked); read the title page before using the credit"
+}

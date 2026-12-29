@@ -1,0 +1,3 @@
+ia-onanything00belluoft e9bd6154cca9 67586 words, read rate 99.88%, 14 repairs, 47 flagged
+WARNING ia-onanything00belluoft: the output has 67586 words, OCR-2 read 68172 (99.1%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-onanything00belluoft: 4 lines that look like body text were taken out as a running head or page number, on leaves [90, 92, 96, 98] (first: 'On the Air of the Dordogne'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

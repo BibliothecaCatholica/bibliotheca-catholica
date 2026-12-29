@@ -1,0 +1,715 @@
+{
+  "id": "ia-partysystem00bellrich",
+  "kind": "ocr-transcription",
+  "title": "The Party System",
+  "author": "Hilaire Belloc and Cecil Chesterton",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "partysystem00bellrich",
+      "url": "https://archive.org/details/partysystem00bellrich",
+      "year": 1911,
+      "publisher": "London : S. Swift",
+      "ocr": "partysystem00bellrich_djvu.xml",
+      "ocrSha256": "56ae88af33aaa4b3ea60d31bb3b80bd15458cf3019402f1a23bad190fe6a2add",
+      "leaves": [
+        2,
+        245
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6202,
+          "tesseract": 86
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (86 of 6288 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 48304,
+  "unknownWords": 122,
+  "readRate": 0.9975,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        ">.j^ri",
+        "l^oz^n"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "unbridgable"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Bethnal",
+        "Bethnal"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "pubhc-spirited."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Mortlake"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "AduUamites."
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "pohti-cians"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Hobhouse,",
+        "Aldwyn"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Lyttelton;",
+        "thill;"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Mercutio",
+        "Tybalt"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Swaythling,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "placemen",
+        "placemen-expectant,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Placeman"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Placeman",
+        "Placeman),",
+        "Placeman"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Buckmaster,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "judgeship",
+        "Hem-merde.",
+        "judgeship."
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "placemen"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "placeman"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "unaudited,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Campbell-Bannerman,",
+        "henchman,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "repatriation"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "fulminations",
+        "fulmina-tions"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Governorships,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "closure"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "closure"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "hench-men",
+        "Buckmaster,",
+        "ticklish"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "reprisal",
+        "Buckmaster"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "placeman,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "nullified."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Wedgwood"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "baronetcies,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "ifs"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Seychelles"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "baronetcies,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Bannerman"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "hereinafter",
+        "hereinafter"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "hereinafter"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "closured,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "baronetcies"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "baronetcies,"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Blackburn,"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "Kearley,",
+        "Weetman"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Ilkeston)"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Paymaster"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Rotherham)"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Kearley"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Willingdon)",
+        "Brassey."
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Weetman"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Ivor",
+        "Wimborne",
+        "Ivor",
+        "Wimborne,",
+        "Ivor",
+        "Asby",
+        "Weetman"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Schnad-horst,",
+        "Schnadhorst",
+        "Schnadhorst,",
+        "Schnadhorst"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "nullifies"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Nigeria"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "dis-cision;"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "embroilments"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "stalemate,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "artizan,"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Judaeus,"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "nastiness"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "panicky",
+        "negligiblj^"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "causative"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "export",
+        "export",
+        "export"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "blackleg"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Advisors"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "bam-boozlement"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "poli-ticians.i"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "depletion"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "Campbell-Bannerman"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "outvoted"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "placemen,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "primaries",
+        "primaries"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "democrat-isation",
+        "Referendum.",
+        "Referendum,\"",
+        "Referendum",
+        "Referendum"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "unbridgable"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "referendum.",
+        "referendum",
+        "referendum"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "referendum"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Muggs",
+        "Muggs,",
+        "swop",
+        "Muggs",
+        "Muggs,"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "managerial"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "Mossborough.",
+        "Ottiiie",
+        "Arkcole,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Bldg."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "0;ooo"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "supphed",
+      "reading": "supplied"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Pohticians",
+      "reading": "Politicians"
+    },
+    {
+      "ocr": "pohte",
+      "reading": "polite"
+    },
+    {
+      "ocr": "hkes",
+      "reading": "likes"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "w^eek",
+      "reading": "week"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Maj^er.",
+      "reading": "Majer."
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "dema^nd",
+      "reading": "demand"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "pohtician",
+      "reading": "politician"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "confliet",
+      "reading": "conflict"
+    },
+    {
+      "ocr": "l^d.]",
+      "reading": "ld.]"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "fuUy",
+      "reading": "fully"
+    },
+    {
+      "ocr": "Calitornia",
+      "reading": "California"
+    },
+    {
+      "ocr": "Calitornia",
+      "reading": "California"
+    }
+  ],
+  "text": "data/texts/ia-partysystem00bellrich.txt",
+  "sha256": "9d78948b9fa1f368abaf202501d6a878b902d5b8d106896b0988bc27ede18684",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 48304,
+    "unknown": 122,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6202,
+      "tesseract": 86
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 8
+      },
+      "completeness": {
+        "ocr2Words": 48251,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 48304,
+        "ratio": 1.0011,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 48304,
+        "unread": 122,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48308,
+        "unread": 122,
+        "readByList": 0,
+        "readRate": 0.9975
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      245
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E085: London: S. Swift, 1911 (catalog record, unchecked); read the title page before using the credit"
+}

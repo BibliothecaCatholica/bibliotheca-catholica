@@ -1,0 +1,168 @@
+{
+ "edition": "ia-personalitychri00voniuoft",
+ "ia": "personalitychri00voniuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 60395,
+  "unknown": 94,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7584,
+   "tesseract": 19
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 159
+   },
+   "completeness": {
+    "ocr2Words": 60181,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     2,
+     6,
+     110
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 60395,
+    "ratio": 1.0036,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 60395,
+    "unread": 94,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 60390,
+    "unread": 94,
+    "readByList": 0,
+    "readRate": 0.9984
+   },
+   "la": {
+    "name": "Latin",
+    "words": 5,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   295
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "pleroma": 7,
+  "vitalities": 6,
+  "compenetration": 4,
+  "saintship": 3,
+  "outflow": 2,
+  "Kenosis": 2,
+  "redundantia": 2,
+  "popularities": 2,
+  "spacial": 2,
+  "non-spacial": 2,
+  "Urartu": 1,
+  "Rmo": 1,
+  "Anschario": 1,
+  "Vonier": 1,
+  "anglico": 1,
+  "exaratum": 1,
+  "Rmus": 1,
+  "Bergh": 1,
+  "recognoverit": 1,
+  "edi": 1,
+  "probaverit": 1,
+  "facultatem": 1,
+  "typis": 1,
+  "mandetur": 1,
+  "Sublaci": 1,
+  "Protocoenobio": 1,
+  "Scholasticae": 1,
+  "Vic": 1,
+  "illimitability": 1,
+  "billposter": 1,
+  "inaccessibility": 1,
+  "multiplicities": 1,
+  "characterless": 1,
+  "suppositorum": 1,
+  "entitatively": 1,
+  "separability": 1,
+  "separabilities": 1,
+  "root-separabilities": 1,
+  "Illimitability": 1,
+  "convertibility": 1,
+  "millionfold": 1,
+  "assumant": 1,
+  "efficientiae": 1,
+  "clarities": 1,
+  "avoirdupois": 1,
+  "pan-christic": 1,
+  "interact": 1,
+  "compre-henson": 1,
+  "unforgiveable": 1,
+  "fireproof": 1,
+  "dispensative": 1,
+  "nonplussed": 1,
+  "interlocking": 1,
+  "causalities": 1,
+  "aude": 1,
+  "sufficis": 1,
+  "ent": 1,
+  "nefas": 1,
+  "impanation": 1,
+  "viatores": 1,
+  "entitative": 1,
+  "Rabbinic": 1,
+  "ance": 1,
+  "regardfulness": 1,
+  "berosaried": 1,
+  "dormancy": 1,
+  "intermittence": 1,
+  "milliards": 1,
+  "depravities": 1,
+  "cognisable": 1,
+  "involvement": 1,
+  "astronomies": 1
+ }
+}

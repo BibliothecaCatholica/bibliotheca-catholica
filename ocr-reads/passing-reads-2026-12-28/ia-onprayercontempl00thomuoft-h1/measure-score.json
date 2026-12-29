@@ -1,0 +1,133 @@
+{
+ "edition": "ia-onprayercontempl00thomuoft-h1",
+ "ia": "onprayercontempl00thomuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 71125,
+  "unknown": 53,
+  "readRate": 0.9993,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 10068,
+   "tesseract": 189
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 35
+   },
+   "completeness": {
+    "ocr2Words": 71748,
+    "shortLeaves": [],
+    "leavesLostText": [
+     1,
+     163,
+     194,
+     248,
+     253,
+     254,
+     287,
+     288
+    ],
+    "outputWords": 71125,
+    "ratio": 0.9913,
+    "leavesMissingRuns": [
+     287,
+     288,
+     289
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 71125,
+    "unread": 53,
+    "readRate": 0.9993
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 71071,
+    "unread": 52,
+    "readByList": 0,
+    "readRate": 0.9993
+   },
+   "la": {
+    "name": "Latin",
+    "words": 44,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.9773
+   },
+   "fr": {
+    "name": "French",
+    "words": 10,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   0,
+   297
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-17"
+ },
+ "unreadForms": {
+  "Secundce": 5,
+  "templative": 3,
+  "Ildae": 2,
+  "Postillce": 2,
+  "Ixxvi": 2,
+  "Ixv": 2,
+  "Ixxxiii": 2,
+  "Ixxix": 2,
+  "Igi4": 1,
+  "Aihil": 1,
+  "imjjvtmutuv": 1,
+  "jgg": 1,
+  "quserebat": 1,
+  "coepisset": 1,
+  "pyQi_": 1,
+  "Ildse": 1,
+  "IIldz": 1,
+  "Summuni": 1,
+  "quently": 1,
+  "tt": 1,
+  "ixx": 1,
+  "Malthcstim": 1,
+  "Ivii": 1,
+  "vlvus": 1,
+  "Prsesta": 1,
+  "Ixxxv": 1,
+  "Augusiine": 1,
+  "Perseverantice": 1,
+  "jga": 1,
+  "fg": 1,
+  "pijji": 1,
+  "incor": 1,
+  "ruptibility": 1,
+  "contem": 1,
+  "ficient": 1,
+  "CatilincB": 1,
+  "Mattheum": 1,
+  "PosiillcB": 1,
+  "Iviii": 1,
+  "Ixiii": 1,
+  "Ixiv": 1
+ }
+}

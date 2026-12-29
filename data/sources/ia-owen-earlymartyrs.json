@@ -1,0 +1,1361 @@
+{
+  "id": "ia-owen-earlymartyrs",
+  "kind": "ocr-transcription",
+  "title": "Some Authentic Acts of the Early Martyrs",
+  "author": "E. C. E. Owen",
+  "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "owen-earlymartyrs",
+      "url": "https://archive.org/details/owen-earlymartyrs",
+      "year": 1927,
+      "publisher": null,
+      "ocr": "owen-earlymartyrs_djvu.xml",
+      "ocrSha256": "d27c1c65f08d635ef19d46c603cc59b25cfa7be585046a1e599d082615ef988b",
+      "leaves": [
+        0,
+        183
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7388,
+          "tesseract": 79
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 323 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (79 of 7467 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 58053,
+  "unknownWords": 188,
+  "readRate": 0.9968,
+  "flaggedBlocks": 123,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Legons",
+        "Etude"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Ausgewahlte",
+        "Martyrerakten,",
+        "Romische"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Aga-thonica",
+        "fivcrrrjpiov",
+        "fivcrrrjpiov"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "histori-",
+        "ct"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "{LesActes"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "thentic",
+        "wa",
+        "tQ",
+        "estro"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "ex-ceptor"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "howtrueis",
+        "-petua"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "andOedipodean"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Persecu¬"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Legons,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "amongother",
+        "thatoftheP^j^w",
+        "numberssuffered.",
+        "dealsonly"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "ἄθρων",
+        "legons,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "e<vi-",
+        "Pensles,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "gelical"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "etaedificationem",
+        "repraesentatione",
+        "honoretur"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Pertinax,",
+        "secution."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "legons"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "romischen"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "firj",
+        "anobiSovres...",
+        "ypovQov",
+        "γρόνθου"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "andundid"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "offrankincenseorsome"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Chrit."
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "(dpdoSoijoTdrrjv),"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "trates"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "(Aub£,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "hallu-cinatory"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "sogloriousa"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "fishponds."
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "tinguished"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "στρεφάνων"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "(KqpvKCK"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Alpe,"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "npoMovTas",
+        "iavrovs."
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "KacXrjpapevos"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "kolvcovos.",
+        "Koiv&via"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "commaunded",
+        "sweare",
+        "milde",
+        "honoure",
+        "honoure",
+        "contrarie"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Bithyniarchae,"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Kvvrjyeaia"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "TroXirevopcu"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "(opyavd)"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "apiarepa,",
+        "nrvpaKa"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "tto",
+        "/iov",
+        "ovofm,"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "παραότης"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Bacaia",
+        "uXainjcrav-ros),"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "o-ropyr)"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "diroTreipdo-as*"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "c%€i",
+        "yap",
+        "rrjs",
+        "d7ro</>do-ea>j",
+        "rrjv",
+        "adiKiap,",
+        "cldipai:",
+        "dnofyaa-is"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "vnaruce,"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Agatho-nica"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "irpovo-qr^s,",
+        "mdpeut,",
+        "mdpet",
+        "fiicfipaivov",
+        "irdpti."
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "-fectus"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "fiaOrjTcav,",
+        "fia",
+        "rjfia,Ta>v"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "x^P^fMa",
+        "o^uma,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "7T€Tr'Krjpo(f>6pr]fiaL"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "iudicis"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "(dicKpivovro)"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "(emrpa><rKa>)"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "ohteioTrjs"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "dietrpiovro,"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "orvhov"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "avvtanaaixivov,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Tlodeivos"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "xAnpos,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "dvcptTpovpTo"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Tvpnavov",
+        "diroTvpnaviCoa",
+        "TVfA",
+        "ravLfa)»"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Searpifav"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "avaa-Tpocftrj,"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "$\\aa<f)r)pe(a."
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "(rrjyaviiopcva)"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "yvpyados"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "fxvar^piov"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "persuasio"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "extremior"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "παρατηρων",
+        "παρατηρων-μ-pevcop,"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "aedi-ficaverat);"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "adRenatum,"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "erasion"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "eppeev",
+        "vdcop;"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "multiplices,",
+        "TroiKiXa,"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "fipafitvrrjs),"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "(libitina)."
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "(ayios),"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "venationes"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "Archeol.,"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "eTrifqrqowa",
+        "fieXovrjv."
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "cclxxx.4),"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "lava,*"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "iranas."
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "Spiculatores",
+        "thfe"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "Maximilianiy"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "con-spirators—Vixerunt,"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "nvo-Trjpiov,"
+      ]
+    },
+    {
+      "block": 894,
+      "words": [
+        "vera<verit)"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "eculeo"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "dispositas",
+        "cumulus"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Kvvofxvia,",
+        "‘dogfly’,",
+        "muscarum",
+        "Koivofivia."
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "baltheum"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "Auricu-lanus."
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "reve"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "ovk",
+        "ayabdv",
+        "todvkotpavin®",
+        "Kolpavos",
+        "tora",
+        "els",
+        "fiao-ikevs"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Afa,"
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "vaarpexp'f),"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "‘AvefjLijrpovvTOy"
+      ]
+    },
+    {
+      "block": 996,
+      "words": [
+        "Bithyniarchae,"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "Confector,"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "AiiirpiovTO,"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "Discincta,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "''EtCTpooiia,"
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "TvpyaOSs,"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "KKrjpos,"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "Kvvrjyiaia,"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "iK€i",
+        "rrjs,'"
+      ]
+    },
+    {
+      "block": 1138,
+      "words": [
+        "JJappTjaia,"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Il€Tr\\r]po(p"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "n.o\\iT€vo/jiat,"
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "Spiculatores"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Statio,"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "©earpt£"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "Tvfjnravov,"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "Cas6U6,"
+      ]
+    },
+    {
+      "block": 1477,
+      "words": [
+        "Pertinax,"
+      ]
+    },
+    {
+      "block": 1522,
+      "words": [
+        "Scillium,"
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "Franee",
+      "reading": "France"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Polyearp",
+      "reading": "Polycarp"
+    },
+    {
+      "ocr": "Laetantius",
+      "reading": "Lactantius"
+    },
+    {
+      "ocr": "prodaiming",
+      "reading": "proclaiming"
+    },
+    {
+      "ocr": "tori",
+      "reading": "ton"
+    },
+    {
+      "ocr": "fiber",
+      "reading": "tiber"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Laetantius",
+      "reading": "Lactantius"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Laetantius",
+      "reading": "Lactantius"
+    },
+    {
+      "ocr": "Patemus",
+      "reading": "Paternus"
+    }
+  ],
+  "text": "data/texts/ia-owen-earlymartyrs.txt",
+  "sha256": "a0c34bee0a7d9939a31a8f1bc00b6d556b0d13c21dc305c2f18e2b65a6efc974",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abercius",
+    "Acilii",
+    "Acilius",
+    "Actium",
+    "Advocatus",
+    "Aelius",
+    "Afr",
+    "Agathonica",
+    "Agricolan",
+    "Allard",
+    "Andronica",
+    "Astasianis",
+    "Auriculanus",
+    "Avidius",
+    "Baetica",
+    "Barlaam",
+    "Bethshan",
+    "Bezae",
+    "Biblias",
+    "Bindley",
+    "Blant",
+    "Byrrus",
+    "Caecilio",
+    "Caesariani",
+    "Caesaris",
+    "Candidianus",
+    "Capetown",
+    "Capitolina",
+    "Casinensis",
+    "Cataractarii",
+    "Charisma",
+    "Chariton",
+    "Chrisom",
+    "Cingulum",
+    "Claud",
+    "Compend",
+    "Concussura",
+    "Consummo",
+    "Creverunt",
+    "Cynomia",
+    "Cyp",
+    "Daesius",
+    "Delatores",
+    "Delattre",
+    "Delehaye",
+    "Desius",
+    "Didache",
+    "Diogmitae",
+    "Dirce",
+    "Dix",
+    "Edmond",
+    "Eleusis",
+    "Epigr",
+    "Euarestus",
+    "Euelpistus",
+    "Evangelistarium",
+    "Exegeseos",
+    "Festucius",
+    "Foakes",
+    "Foakes-Jackson",
+    "Forcellini",
+    "Franchi",
+    "Fructuosum",
+    "Fustuarium",
+    "Gallonius",
+    "Gaule",
+    "Gebhardt",
+    "Gebotes",
+    "Gerundae",
+    "Glabrio",
+    "Glabro",
+    "Graecina",
+    "Graphium",
+    "Gymnasiarchus",
+    "Haphe",
+    "Hartel",
+    "Hastati",
+    "Hastatus",
+    "Holsten",
+    "Italicus",
+    "Joasaph",
+    "Kirch",
+    "Kirchengeschichte",
+    "Knopf",
+    "Lacerna",
+    "Lambesa",
+    "Liberalia",
+    "Libitinensis",
+    "Liddell",
+    "Literatur",
+    "Lobeck",
+    "Lugdunum",
+    "Lyciarchae",
+    "Macrianus",
+    "Macrinus",
+    "Maiestatis",
+    "Maiorum",
+    "Mappalian",
+    "Medit",
+    "Mensarius",
+    "Mensurius",
+    "Muguae",
+    "Mygdonius",
+    "Nablous",
+    "Narbonensis",
+    "Nartzalus",
+    "Nika",
+    "Nobilissimus",
+    "Oecumenius",
+    "Oedipodean",
+    "Optio",
+    "Oxonienses",
+    "Paed",
+    "Panarion",
+    "Papylus",
+    "Passionaries",
+    "Pedibulum",
+    "Peristeph",
+    "Perp",
+    "Philomena",
+    "Phocaea",
+    "Phryn",
+    "Piercie",
+    "Pilani",
+    "Pitman",
+    "Policarpus",
+    "Pollentius",
+    "Polyc",
+    "Polyeucte",
+    "Pomponia",
+    "Portorium",
+    "Praescr",
+    "Prax",
+    "Prefecti",
+    "Primipilus",
+    "Proconsularis",
+    "Prosequente",
+    "Purim",
+    "Quartalschrift",
+    "Recht",
+    "Religionsfrevel",
+    "Rendall",
+    "Ruf",
+    "Saloutio",
+    "Salutaria",
+    "Sauciolo",
+    "Sauciolum",
+    "Scandalizo",
+    "Schol",
+    "Scolax",
+    "Secutiolo",
+    "Shafton",
+    "Shanghai",
+    "Shechem",
+    "Sigus",
+    "Silius",
+    "Solea",
+    "Spanien",
+    "Spoliarium",
+    "Stationarius",
+    "Stilus",
+    "Stratonis",
+    "Strator",
+    "Suet",
+    "Suicer",
+    "Tarachi",
+    "Tarachus",
+    "Tarsicius",
+    "Tertulla",
+    "Texte",
+    "Theodotian",
+    "Thrasea",
+    "Thyestes",
+    "Tingis",
+    "Tingitana",
+    "Tuscus",
+    "Unt",
+    "Venatio",
+    "Vestia",
+    "Vexare",
+    "Vitellius",
+    "Wadham",
+    "acervaret",
+    "acu",
+    "addiximus",
+    "aegre",
+    "afa",
+    "agminum",
+    "altkirchlichen",
+    "antiquus",
+    "appellatus",
+    "artus",
+    "athanatos",
+    "aureos",
+    "balteus",
+    "bathman",
+    "benumb",
+    "birro",
+    "byrro",
+    "byrrus",
+    "cadebant",
+    "candentes",
+    "canebant",
+    "cataractarii",
+    "cataractariorum",
+    "causae",
+    "certaminis",
+    "chiefe",
+    "chrisom",
+    "cingulum",
+    "codicem",
+    "coercitio",
+    "colore",
+    "concussura",
+    "conditi",
+    "confector",
+    "conquirendi",
+    "constante",
+    "consummans",
+    "convenientia",
+    "cowhide",
+    "cruciatibus",
+    "cruorem",
+    "cynomiae",
+    "defensionem",
+    "deicere",
+    "delete",
+    "delicata",
+    "denarii",
+    "digerantur",
+    "digesta",
+    "diogmitae",
+    "dirigebat",
+    "discincta",
+    "divinae",
+    "elogio",
+    "esp",
+    "exceptor",
+    "exceptores",
+    "exclamans",
+    "extremissimus",
+    "frag",
+    "fustibus",
+    "fustuarium",
+    "gangrene",
+    "gemina",
+    "graphium",
+    "gymn",
+    "gymnasiarchus",
+    "haphe",
+    "illude",
+    "imas",
+    "immaculato",
+    "immutato",
+    "inclusa",
+    "ireful",
+    "lacerna",
+    "lagged",
+    "legionis",
+    "licita",
+    "longior",
+    "longitudinal",
+    "lotum",
+    "mansuetudinis",
+    "marg",
+    "mauling",
+    "molesta",
+    "moste",
+    "murices",
+    "nervum",
+    "niveo",
+    "nobilissimus",
+    "officialia",
+    "operantia",
+    "optio",
+    "orderlies",
+    "pedibulum",
+    "permixti",
+    "persevereth",
+    "plur",
+    "portorium",
+    "praelium",
+    "praesidi",
+    "presbyterate",
+    "prickles",
+    "prob",
+    "proconsulship",
+    "prosequente",
+    "refrigerare",
+    "requisita",
+    "residens",
+    "reticulo",
+    "ruinae",
+    "saeculi",
+    "saieth",
+    "scapegoat",
+    "scolacibus",
+    "spoliarium",
+    "statio",
+    "stationarius",
+    "stationem",
+    "sternit",
+    "stilus",
+    "stode",
+    "str",
+    "stragem",
+    "strator",
+    "superpositio",
+    "superpositione",
+    "suscipiebant",
+    "tardier",
+    "testificantia",
+    "titre",
+    "traiecit",
+    "tribunus",
+    "urbi",
+    "venatio",
+    "venenorum",
+    "vexavit",
+    "videar",
+    "violatum",
+    "viridarium",
+    "wholeheartedly"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 58053,
+    "unknown": 188,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7388,
+      "tesseract": 79
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 61
+      },
+      "completeness": {
+        "ocr2Words": 60983,
+        "shortLeaves": [
+          169
+        ],
+        "leavesLostText": [
+          2,
+          3,
+          58,
+          60,
+          82,
+          86,
+          96,
+          102,
+          106,
+          169
+        ],
+        "leavesOutOfOrder": [
+          41
+        ],
+        "outputWords": 58053,
+        "ratio": 0.952,
+        "leavesMissingRuns": [
+          169
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 58002,
+        "unread": 183,
+        "readRate": 0.9968
+      },
+      "grc": {
+        "words": 51,
+        "unread": 5,
+        "unreadForms": {
+          "ἄθρων": 1,
+          "γρόνθου": 1,
+          "στρεφάνων": 1,
+          "παραότης": 1,
+          "παρατηρων": 1
+        },
+        "readRate": 0.902
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 57982,
+        "unread": 182,
+        "readByList": 0,
+        "readRate": 0.9969
+      },
+      "la": {
+        "name": "Latin",
+        "words": 12,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 8,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.875
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      183
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 323,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "user upload on archive.org, confirm title page and completeness"
+}

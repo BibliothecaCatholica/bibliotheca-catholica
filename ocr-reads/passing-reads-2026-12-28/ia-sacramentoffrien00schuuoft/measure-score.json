@@ -1,0 +1,108 @@
+{
+ "edition": "ia-sacramentoffrien00schuuoft",
+ "ia": "sacramentoffrien00schuuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 34045,
+  "unknown": 17,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5240,
+   "tesseract": 43
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 4
+   },
+   "completeness": {
+    "ocr2Words": 34738,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 34045,
+    "ratio": 0.9801,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 34045,
+    "unread": 17,
+    "readRate": 0.9995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 34026,
+    "unread": 17,
+    "readByList": 0,
+    "readRate": 0.9995
+   },
+   "la": {
+    "name": "Latin",
+    "words": 19,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   249
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 1,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Schuyler": 2,
+  "Cenacle": 2,
+  "LtlMRV": 1,
+  "lUflifpr": 1,
+  "XHMMi": 1,
+  "Archbp": 1,
+  "Philadelphiensis": 1,
+  "Theophanies": 1,
+  "splender": 1,
+  "Prot-estant—and": 1,
+  "oppor-trinities": 1,
+  "utilize": 1,
+  "all-suffi-cient": 1,
+  "perdures": 1,
+  "awsk": 1
+ }
+}

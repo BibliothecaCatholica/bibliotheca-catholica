@@ -1,0 +1,382 @@
+{
+  "id": "ia-a620530200chapuoft",
+  "kind": "ocr-transcription",
+  "title": "The condemnation of Pope Honorius",
+  "author": "John Chapman",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a620530200chapuoft",
+      "url": "https://archive.org/details/a620530200chapuoft",
+      "year": 1907,
+      "publisher": "London : Catholic Truth Society",
+      "ocr": "a620530200chapuoft_djvu.xml",
+      "ocrSha256": "fc5e0486b455fbaf8950f2c621e673796afbdd9e8d05960d5d7113007fb289da",
+      "leaves": [
+        0,
+        127
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3512,
+          "tesseract": 85
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 30 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 3597 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23697,
+  "unknownWords": 42,
+  "readRate": 0.9982,
+  "flaggedBlocks": 34,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "L<oi-"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "ivfpytta,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "communione,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "dcfinit."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "en-thronization"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Coryphcviis,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Coryphaeus"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Sophro-nitis"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "vaw",
+        "^araiov."
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "edhesis."
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "hct"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "apo-crisiarii"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "provectionem."
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Se'rgius"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Coryphaeus"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "wellknown"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Apos-tolic"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "unine"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Prankish"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "uWe"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "typiis"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "fortythree"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "ie",
+        "cessor,"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "ob-tinate"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "\\6yoQ"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "mpecBurarne",
+        "PvprjG",
+        "caroffroXucijs",
+        "ap\\iepu-ra-wraroe",
+        "Tipoecpoc."
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "TrpwraTTooroXoc,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "menUonsTlie",
+        "contradicier"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "coryphaeus"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "oiKovpeviky",
+        "apxtirotpivty,"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "znApocrisiarhis"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "soremote"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "CEcu-menical"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "diimius,"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "uAnd",
+      "reading": "hAnd"
+    },
+    {
+      "ocr": "Chalceclon",
+      "reading": "Chalcedon"
+    },
+    {
+      "ocr": "Hononus",
+      "reading": "Honorius"
+    },
+    {
+      "ocr": "prion",
+      "reading": "priori"
+    },
+    {
+      "ocr": "Nic^ea.'...",
+      "reading": "Nicea.'..."
+    },
+    {
+      "ocr": "Pontitf",
+      "reading": "Pontiff"
+    }
+  ],
+  "text": "data/texts/ia-a620530200chapuoft.txt",
+  "sha256": "d3c9fb715a9426f49e30f2247f2efde06aa30ec9628934f15b333ab968828ce5",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Apergius",
+    "Byzia",
+    "Calliopas",
+    "Chersonese",
+    "Erwig",
+    "Gallandi",
+    "Inkerman",
+    "Lazoe",
+    "Mansi",
+    "Marcarius",
+    "Naxos",
+    "Neustrian",
+    "Pennacchi",
+    "Pontificalis",
+    "Salembria",
+    "Scutari",
+    "Symponus",
+    "Themistians",
+    "Typus",
+    "Vicarship",
+    "Vigilus",
+    "almificus",
+    "apocrisiarii",
+    "ceeded",
+    "doctoris",
+    "fungens",
+    "gehenna",
+    "narthex",
+    "typus",
+    "validate"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 23697,
+    "unknown": 42,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3512,
+      "tesseract": 85
+    },
+    "scripts": {
+      "latin": {
+        "words": 23697,
+        "unread": 42,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23693,
+        "unread": 42,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      127
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 30,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E133: London: Catholic Truth Society, 1907; confirm on the title page"
+}

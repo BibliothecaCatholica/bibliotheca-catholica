@@ -1,0 +1,540 @@
+{
+  "id": "ia-amirrorformonks",
+  "kind": "ocr-transcription",
+  "title": "A Mirror for Monks",
+  "author": "Ludovicus Blosius",
+  "rights": "Public domain in the USA. First published 1872; the scanned printing is of 1872.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "AMirrorForMonks",
+      "url": "https://archive.org/details/AMirrorForMonks",
+      "year": 1872,
+      "publisher": "London : C.J. Stewart",
+      "ocr": "AMirrorForMonks_djvu.xml",
+      "ocrSha256": "b7a18901d351043496436b9ae9690630a466960ae9c954761e9165fe7f0d8081",
+      "leaves": [
+        0,
+        128
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3126,
+          "tesseract": 50
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 78 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 3176 lines). The scanner's \"Digitized by Google\" stamp was dropped on 117 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 25199,
+  "unknownWords": 77,
+  "readRate": 0.9969,
+  "flaggedBlocks": 42,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Parbard"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Barban^on.",
+        "Gipius,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "interqally,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "secre-aries"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "embracenients"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "h«irt,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "'doudeth"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "pne"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "wqpld"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "contri",
+        "ution",
+        "quisitions,",
+        "fathomable,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Miflale",
+        "ufum",
+        "Ecclefiae"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Liturgicce."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Eccles-iology."
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Chriftianae"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Romanvs"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Qarrucci,",
+        "resumtf",
+        "Criftiana",
+        "scriptiones",
+        "Christianee"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Criftiana,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Pontiflcia."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Psscriptiones",
+        "Christiane",
+        "carious",
+        "tt",
+        "j>ower",
+        "mero"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Seledfoe",
+        "Deiparae",
+        "depi&ae.",
+        "onD4"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Euchologion."
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Horologion."
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Menaia."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "*Octoechos."
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Psalterion."
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Triodion."
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Syntagma",
+        "Kanonum"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "orthodoxon"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Con8tantig^p|^yQl3^^jeEpistolai,"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Hiftory"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "BeRJEAU."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Ato,",
+        "(Jr."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Spencerianat"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Beijeau.”"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Eromise",
+        "timo"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Beijeau"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "medimval"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "d6tach6es,",
+        "s6pare.",
+        "hypothese",
+        "R6unir",
+        "xylographie,",
+        "biblioth6caire",
+        "distinguer",
+        "reconnattre"
+      ],
+      "n": 12
+    },
+    {
+      "block": 281,
+      "words": [
+        "Berjeau"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "lien",
+        "rpm",
+        "flj"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "rM",
+        "wWKHt"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "Toumay",
+      "reading": "Tournay"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "He^ath",
+      "reading": "Heath"
+    },
+    {
+      "ocr": "adversaiy",
+      "reading": "adversary"
+    },
+    {
+      "ocr": "cliief",
+      "reading": "chief"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "abaudonment",
+      "reading": "abandonment"
+    },
+    {
+      "ocr": "centuiy",
+      "reading": "century"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "aibly",
+      "reading": "ably"
+    },
+    {
+      "ocr": "CoUege",
+      "reading": "College"
+    },
+    {
+      "ocr": "hank",
+      "reading": "bank"
+    }
+  ],
+  "text": "data/texts/ia-amirrorformonks.txt",
+  "sha256": "a1c32580d0a6ba403a2a9ff0f69f3f34feb1e4ffda58c7fab9cd02564ab9e0b2",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Althorp",
+    "Apostolikes",
+    "Archeologia",
+    "Bibliographique",
+    "Blant",
+    "Brunet",
+    "Buckland",
+    "Bulletino",
+    "Cav",
+    "Christianon",
+    "Chromo-lithographic",
+    "Costerian",
+    "Crofs",
+    "Cromo-litografia",
+    "Dacryanus",
+    "Dibdin",
+    "Doustienne",
+    "Firenze",
+    "Guicciardini",
+    "Inedite",
+    "Ingoldstadt",
+    "Juvigni",
+    "Lamennais",
+    "Liessies",
+    "Lowndes",
+    "Nauze",
+    "Orthodoxon",
+    "Osmund",
+    "Pubblicata",
+    "Schinkel",
+    "Scognamiglio",
+    "Sotterranea",
+    "Synodon",
+    "Valletta",
+    "Winghe",
+    "abbreviate",
+    "appartiennent",
+    "attaineth",
+    "aucun",
+    "bewray",
+    "bibliographer",
+    "bibliographique",
+    "bruiseth",
+    "chromo-lithograph",
+    "chromo-lithographs",
+    "coemeteriis",
+    "complet",
+    "comprend",
+    "conceivest",
+    "connus",
+    "conturbation",
+    "deject",
+    "doz",
+    "ekklesias",
+    "ekklesiastike",
+    "enterprize",
+    "exerciseth",
+    "feuillets",
+    "immissions",
+    "inapt",
+    "incircumscriptible",
+    "incomprehensibly",
+    "iterate",
+    "katholikes",
+    "ongoing",
+    "overdue",
+    "participateth",
+    "persistest",
+    "produceth",
+    "psalmodies",
+    "repelleth",
+    "secondaire",
+    "stewardess",
+    "subterraneis",
+    "typography",
+    "unapt",
+    "xylographies",
+    "xylographiques"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 25199,
+    "unknown": 77,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3126,
+      "tesseract": 50
+    },
+    "scripts": {
+      "latin": {
+        "words": 25199,
+        "unread": 77,
+        "readRate": 0.9969
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 25010,
+        "unread": 68,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "fr": {
+        "name": "French",
+        "words": 185,
+        "unread": 8,
+        "readByList": 19,
+        "readRate": 0.9568
+      },
+      "it": {
+        "name": "Italian",
+        "words": 3,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.6667
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      128
+    ],
+    "scanStamps": {
+      "linesDropped": 117,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 79,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E009: London: C. J. Stewart, 1872; confirm on the title page"
+}

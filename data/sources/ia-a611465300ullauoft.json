@@ -1,0 +1,814 @@
+{
+  "id": "ia-a611465300ullauoft",
+  "kind": "ocr-transcription",
+  "title": "The Autobiography of Archbishop Ullathorne",
+  "author": "William Bernard Ullathorne",
+  "rights": "Public domain in the USA. First published 1892; the scanned printing is of 1892.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a611465300ullauoft",
+      "url": "https://archive.org/details/a611465300ullauoft",
+      "year": 1892,
+      "publisher": "London : Burns & Oates ; New York : Benziger",
+      "ocr": "a611465300ullauoft_djvu.xml",
+      "ocrSha256": "4c9df56694745d33d0bd463e301486538137c8255d0c2f0708fb192073765572",
+      "leaves": [
+        0,
+        295
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9750,
+          "tesseract": 135
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 333 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (135 of 9885 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 92706,
+  "unknownWords": 52,
+  "readRate": 0.9994,
+  "flaggedBlocks": 49,
+  "flagged": [
+    {
+      "block": 26,
+      "words": [
+        "ccmbs."
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "many'ajoke"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "bil-berries"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Cray-thorne,",
+        "Gobinet's"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Gobinet's"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Quinctilian"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "confrere"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Theo-logique\"",
+        "Her-mogenem."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "confrere,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "inconveniencies,"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "bushman,"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Stcyn-ing,",
+        "3Cth,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "fTH"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "inter-luminated"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Maquar-rie."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Hieroccesarea,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Chalons-sur-Saóne"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Pes-chiatelli."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "patrimonies,"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "Parra-matta,"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Parra-matta;"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Bourke's"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "founda-tion-stone,"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "sus-vended"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Pom-pallier,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "RSjouissas-voust"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Gaffiney"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Corfu."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Hospicium"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "diquesla"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Moerl,"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Gon-saraga,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Lavallete"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Am-herst,"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Stan-brook,"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Alhvorthy"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "mom"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Sobriere"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "quelquc"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "vivandieres,"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "EthlCUS;"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "jC®"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "thenaum."
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Faa"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "rch."
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Gillpw,"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Quarter-Deck—Alexis"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "j£o"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Willson......026"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "Berri",
+      "reading": "Bern"
+    },
+    {
+      "ocr": "essc",
+      "reading": "esse"
+    },
+    {
+      "ocr": "Reni",
+      "reading": "Rem"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "Maori",
+      "reading": "Maon"
+    },
+    {
+      "ocr": "Maori",
+      "reading": "Maon"
+    },
+    {
+      "ocr": "Paillet",
+      "reading": "Pallet"
+    },
+    {
+      "ocr": "usetul",
+      "reading": "useful"
+    }
+  ],
+  "text": "data/texts/ia-a611465300ullauoft.txt",
+  "sha256": "837e29ca6d1b4da43c38dc8d169116b5eb14dc0ae27caf1ca5dafc86fbfde80f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Achbp",
+    "Adolorata",
+    "Aikenhead",
+    "Algerine",
+    "Algerines",
+    "Amherst",
+    "Amias",
+    "Ampleforth",
+    "Angra",
+    "Apostolicum",
+    "Aranca",
+    "Arr-a-oo-yah",
+    "Atherstone",
+    "Australasia",
+    "Avancino",
+    "Backhouse",
+    "Baddesly",
+    "Baggs",
+    "Barnabo",
+    "Bataillon",
+    "Batallion",
+    "Bathurst",
+    "Beattie",
+    "Bellinsona",
+    "Benizi",
+    "Berletti",
+    "Berthe",
+    "Blackrock",
+    "Bodenham",
+    "Bornholm",
+    "Bourke",
+    "Brady",
+    "Brampton",
+    "Bramston",
+    "Brandis",
+    "Bridgett",
+    "Bridgett's",
+    "Brisbane",
+    "Brumdi",
+    "Bulnoz",
+    "Burnby",
+    "Bushranging",
+    "Calisto",
+    "Camoys",
+    "Carlow",
+    "Carousel",
+    "Carvajal",
+    "Castrocani",
+    "Catalonian",
+    "Chalmers",
+    "Chanel",
+    "Cheadle",
+    "Cheiromonia",
+    "Cinque",
+    "Clancey",
+    "Clarkson",
+    "Clifton",
+    "Clonmel",
+    "Cockshoot",
+    "Coffey",
+    "Coghlan",
+    "Collingridge",
+    "Connoll",
+    "Cottram",
+    "Coyne",
+    "Coyne's",
+    "Craythorne",
+    "Crolly",
+    "Cronstadt",
+    "Curr",
+    "Dictionnaire",
+    "Dieman's",
+    "Donoughmore",
+    "Dowling",
+    "Drago",
+    "Drs",
+    "Ducot",
+    "Dullard",
+    "Easingwold",
+    "Ecuador",
+    "Edgworth",
+    "Egton",
+    "Emancipist",
+    "Emancipists",
+    "Ercillas",
+    "Estcourt",
+    "Fidele",
+    "Fiji",
+    "Flynn",
+    "Fogarty",
+    "Forbin-Janson",
+    "Franzoni",
+    "Futuna",
+    "Gaffney",
+    "Gallwey",
+    "Gawler",
+    "Genealogist",
+    "Gentili",
+    "Geoghehan",
+    "Gillis",
+    "Gioberti",
+    "Gipps",
+    "Gleig",
+    "Glenelg",
+    "Goldie",
+    "Gonsaraga",
+    "Griffiths",
+    "Guissano",
+    "Hawkesbury",
+    "Hawksbury",
+    "Haydock",
+    "Hedley",
+    "Hendren",
+    "Heptonstall",
+    "Hetalona",
+    "Hettinger",
+    "Hinckley",
+    "Hobart",
+    "Hogue",
+    "Hoke",
+    "Holyhead",
+    "Hornsey",
+    "Hornyhold",
+    "Howden",
+    "Illawara",
+    "Illawarra",
+    "Katholik",
+    "Keera",
+    "Kendal",
+    "Kenny",
+    "Killarney",
+    "Kilnwick",
+    "Kinshela",
+    "Knaresborough",
+    "Korarika",
+    "Lancicius",
+    "Leamington",
+    "Leghorn",
+    "Leyne",
+    "Liturgiques",
+    "Livius",
+    "Londra",
+    "Loughborough",
+    "Ludolph",
+    "Macquarrie",
+    "Maguire",
+    "Malays",
+    "Marsden",
+    "McEncroe",
+    "McGuire",
+    "Mellerai",
+    "Memel",
+    "Menochius",
+    "Mezzofanti",
+    "Mimeroo",
+    "Ministerium",
+    "Moorfields",
+    "Moreno",
+    "Moreton",
+    "Nagle",
+    "Neva",
+    "Northcote",
+    "Oceanica",
+    "Olier",
+    "Oscotian",
+    "Painswick",
+    "Pampas",
+    "Parfitt",
+    "Parramatta",
+    "Paynton",
+    "Perouse",
+    "Perth",
+    "Peschiatelli",
+    "Pexton",
+    "Piaghe",
+    "Picopo",
+    "Pocklington",
+    "Poetica",
+    "Polding",
+    "Pompallier",
+    "Poulet",
+    "Pultney",
+    "Rankin",
+    "Redwood",
+    "Riddell",
+    "Salette",
+    "Salford",
+    "Sanscrit",
+    "Sansovina",
+    "Sardinian",
+    "Savona",
+    "Scozzia",
+    "Sheepshead",
+    "Shetlander",
+    "Shiel",
+    "Sinnot",
+    "Sixtine",
+    "Spaight",
+    "Staten",
+    "Sturt",
+    "Succat",
+    "Sweeney",
+    "Talcuhana",
+    "Tenez",
+    "Therry",
+    "Tintern",
+    "Trenchard",
+    "Trinidad",
+    "Venturi",
+    "Viatoris",
+    "Wallis",
+    "Walmesley",
+    "Waterton",
+    "Weedall",
+    "Willson",
+    "Wollongong",
+    "Woodchester",
+    "Woodcock",
+    "Woolomooloo",
+    "Woolpack",
+    "Wrougham",
+    "albatrosses",
+    "approachable",
+    "arrowroot",
+    "baggy",
+    "bail",
+    "banco",
+    "bestrewed",
+    "bivouacked",
+    "blackies",
+    "blobbing",
+    "bottery",
+    "bushranger",
+    "cantique",
+    "cantiques",
+    "capstan",
+    "catalepsy",
+    "comestibles",
+    "consignees",
+    "contraband",
+    "creamy",
+    "deposita",
+    "dronk",
+    "ear-wigging",
+    "edifies",
+    "enucleations",
+    "etter",
+    "existentias",
+    "eyeshot",
+    "feriola",
+    "fio",
+    "flageolet",
+    "forecastle",
+    "foreyard",
+    "freestone",
+    "fumigated",
+    "gangrene",
+    "giovane",
+    "grampus",
+    "grapery",
+    "guava",
+    "handspike",
+    "handspikes",
+    "houselein",
+    "hulm",
+    "illegitimised",
+    "impolicy",
+    "interfolded",
+    "jackscrews",
+    "jarke",
+    "jib",
+    "jib-boom",
+    "knittles",
+    "laboro",
+    "laincies",
+    "landlocked",
+    "leettle",
+    "lieutenancies",
+    "ligne",
+    "liquidated",
+    "mackerel",
+    "maintop",
+    "maintop-gallant",
+    "manchineel",
+    "mickoners",
+    "mozzetta",
+    "nonplussed",
+    "ologies",
+    "opossums",
+    "palmetto",
+    "palpiti",
+    "parclosed",
+    "parroquets",
+    "picopo",
+    "picopos",
+    "politica",
+    "poroyaxono",
+    "protocol",
+    "purchaseable",
+    "ragazza",
+    "repondez",
+    "reveille",
+    "revivification",
+    "rigged",
+    "rubbishy",
+    "scapegoat",
+    "sextants",
+    "shillalah",
+    "shillalahs",
+    "shipload",
+    "shipment",
+    "skillet",
+    "skipper",
+    "softy",
+    "sperm",
+    "spinyard",
+    "squally",
+    "stickle-backs",
+    "talera",
+    "tapioca",
+    "tarring",
+    "tenez",
+    "tideway",
+    "tiffin",
+    "topsail",
+    "topsails",
+    "triptich",
+    "ultramontane",
+    "unfix",
+    "wherry",
+    "wherry-men",
+    "whetting",
+    "yah"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 92706,
+    "unknown": 52,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9750,
+      "tesseract": 135
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 30
+      },
+      "completeness": {
+        "ocr2Words": 94944,
+        "shortLeaves": [
+          8
+        ],
+        "leavesLostText": [
+          6,
+          8,
+          190,
+          274,
+          290
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 92706,
+        "ratio": 0.9764,
+        "leavesMissingRuns": [
+          8,
+          190
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 92706,
+        "unread": 52,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 92698,
+        "unread": 52,
+        "readByList": 0,
+        "readRate": 0.9994
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      295
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 333,
+    "foreignWords": {},
+    "droppedBodyLines": 36,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D238: London: Burns & Oates; New York: Benziger, 1892 (catalog record, unchecked); read the title page before using the credit"
+}

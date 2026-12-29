@@ -1,0 +1,2105 @@
+{
+  "id": "ia-bethlehem1860",
+  "kind": "ocr-transcription",
+  "title": "Bethlehem",
+  "author": "Frederick William Faber",
+  "rights": "Public domain in the USA. First published 1860; the scanned printing is of 1860.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "Bethlehem1860",
+      "url": "https://archive.org/details/Bethlehem1860",
+      "year": 1860,
+      "publisher": "London : Burns & Oates ; New York : Catholic Publication Society",
+      "ocr": "Bethlehem1860_djvu.xml",
+      "ocrSha256": "c83a38f105f9e9ceca3955881f66b73b90d38d07db326e6b81c9f3be2f332dff",
+      "leaves": [
+        0,
+        560
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 20408,
+          "tesseract": 299
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 20707 lines). The scanner's \"Digitized by Google\" stamp was dropped on 663 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 174504,
+  "unknownWords": 509,
+  "readRate": 0.9971,
+  "flaggedBlocks": 266,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized",
+        "ongoing"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "annorum",
+        "inaatimabilis.—"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Ardencaple."
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "localizing"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Frep."
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Rigoleuc"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Rigoleuc."
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "mutably"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "bearind."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "uncut"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "bora."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "creatureless",
+        "selfsufficient,",
+        "creatureless"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "inimitably"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "tranquillest,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "creatureless",
+        "creatureless",
+        "creatureless."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "uneonfusedly"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "creatureless"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Gol."
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "triplicem",
+        "filiationem,",
+        "dirinae,",
+        "entitate",
+        "Hurtado",
+        "Siuri.",
+        "filiatio",
+        "adoptivam."
+      ],
+      "n": 11
+    },
+    {
+      "block": 102,
+      "words": [
+        "Ilimself"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Agreda"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "extatic"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "suffocate",
+        "lava-streams"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "crea-tureless,",
+        "creatureless"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "thd"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "uncreatured",
+        "selfsufficing,",
+        "extatic"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "ndb",
+        "misletoe.",
+        "shipmasts",
+        "Cheviots,"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Arun"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "selfsufficiency.",
+        "selfsuffi-cient.",
+        "outflow."
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "whe"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "selfabasing"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "milleniums"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "creatureless"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "modem",
+        "hiU-tqp,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "indis-tinguishably"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "byeword"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Nicquetus,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "venturous",
+        "creatureless",
+        "uncompanioned"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "intermittence,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "variegating",
+        "irreformable"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "innerchamber"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "especia^y"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Siuri.",
+        "Agreda"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "scintillation"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "theif",
+        "unlan-guaged"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "intensities"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "npgrown"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "creatureless"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "distinguishably"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "dn"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "duskily"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "bora."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "bora"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "bora,",
+        "cumbering"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "soporific,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Macchabee"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Azof,",
+        "hollies"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Enfance"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "extatic"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "floes",
+        "lava"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "extasy,"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "exoite.",
+        "extasy"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "etherial",
+        "and^bordering"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "wildflowers,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "extasy,"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "extasy",
+        "redoublement",
+        "extasy,",
+        "extasy,"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "fullgrown"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "inexpugnable"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Vigerins,",
+        "Theophilu3",
+        "Raynaudus,",
+        "Esselius,",
+        "Vasques,",
+        "Capisucchius,",
+        "Serry,",
+        "Sandinus,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 236,
+      "words": [
+        "Magnalium",
+        "Divi",
+        "Glorie",
+        "Loxada",
+        "Becerra,",
+        "ef",
+        "Pergola,"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "forthshadowed",
+        "bom",
+        "bora"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "bora.",
+        "zr",
+        "af",
+        "Jost",
+        "ior",
+        "Chol",
+        "tenzmee",
+        "T^rhiS^zir"
+      ],
+      "n": 20
+    },
+    {
+      "block": 241,
+      "words": [
+        "subserviencies",
+        "modem",
+        "modem"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "extatic",
+        "audacities"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "behdld"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "congenialities"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Parisot,",
+        "Cissey,",
+        "Enfance,",
+        "Patrignani",
+        "Enfauce",
+        "Seguin"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "spin-tual"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "selflove",
+        "grac^which"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "overballasted",
+        "holdfasts"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Beth-lehera",
+        "unselfing",
+        "venturous"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "oveT"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "gravelled"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "w^re",
+        "extasy",
+        "songlike",
+        "mutest"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "unearthliness,",
+        "extasies"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "unstanched"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "assort",
+        "partiaj;"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "selfconsciousness",
+        "selfconscious"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Hew*beautifully"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "unrepiningly,",
+        "sheepflooks"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "prophecied"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "shyest"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "shepherdless",
+        "sunstricken,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "reyeal",
+        "undermost;"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "lapwing",
+        "•umningled.",
+        "bora"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "tranquillest"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "recitative,",
+        "improvisatore,",
+        "barrenest"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Gojos",
+        "Condren",
+        "Lancisius",
+        "dif-",
+        "ferent"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "rea*",
+        "Lezana*",
+        "TracL"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "distingui",
+        "respectu",
+        "Amu",
+        "cus,",
+        "inflnita,",
+        "comprahensa.",
+        "Izquierdo."
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "neon",
+        "Zin.",
+        "falsest",
+        "loiter",
+        "Polo"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "over-topping",
+        "steppe,",
+        "gestureless",
+        "shipless",
+        "ironbound",
+        "cordillera",
+        "creatureless",
+        "trilling"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "superessential",
+        "driftwood"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Ilis"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "mutabili-ties."
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "unbeginningly",
+        "horizonless,"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "extasy",
+        "starrily"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "creaturelike"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "engulphed"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "uniformities"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "medusae",
+        "subaqueous"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "chil-dren,—what"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "outnumber"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "ethnography,"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "un-revealable"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "self-con-sciousness."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "swaddlingclothes",
+        "undulate,",
+        "uncut",
+        "weightless",
+        "phospheric"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "worldless",
+        "puling",
+        "creatureless"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "nebular"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Ilis",
+        "surcharge"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "df",
+        "T^ta-ment,"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "controul,",
+        "beautifies"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "intensities,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "cl#se"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "creatureless"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "ineffaceably"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "moun-tain-top"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "handsbreadth"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "superfacility,",
+        "arrowy"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "replication,",
+        "afaV",
+        "dbwh"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Penaflel,",
+        "Hurtado,",
+        "Cardenas",
+        "Deiparae,",
+        "Meratius,",
+        "Prezzo"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "onb"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "gauzelike"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "expe-",
+        "Dc"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "rience,",
+        "backen"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "cognizably"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "EterT"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "thetfe,",
+        "minable"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "glofy."
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "ipys-tery"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "nowhither,",
+        "attaint"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "outnumber"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "sassafras",
+        "beautifies"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Tierra"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "calentures"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "wassail.",
+        "steppe,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "light-checquered"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "purefaced",
+        "shadowily"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "tremour"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "extasy,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "first-bom."
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Agreda",
+        "tv."
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "controuls",
+        "waveless"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "manipulate"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "allholy"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "lightninglike",
+        "tidewave"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "fathomable",
+        "Quarentana.",
+        "olivetrees",
+        "Quaren-tana.",
+        "triduo",
+        "triduo"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Agreda,",
+        "MUtica"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "limning",
+        "ef",
+        "ef"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "extatic",
+        "sunniest"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Agreda",
+        "Jlistica"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "triduo",
+        "triduo,",
+        "triduo;",
+        "triduo"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "wHi*",
+        "o'urrii*",
+        "px&pA",
+        "rcyal",
+        "frva.",
+        "fcr",
+        "stretebed",
+        "smi"
+      ],
+      "n": 12
+    },
+    {
+      "block": 495,
+      "words": [
+        "Uis",
+        "Hloodshedding",
+        "pennneo",
+        "lnwelf,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "austerest"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "self-procreating"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "it-unrols"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "spouselike"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "situdes,",
+        "wearyful"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "miodit",
+        "Ilim"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "Ilis",
+        "Beth-lehera"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "undermost,"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "dw'ell"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Bself"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Viator"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "undermost."
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "checquered"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "founr",
+        "hfo"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "crea."
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Resurection"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "defi1*",
+        "nitions",
+        "logy,"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "controul.",
+        "outflow"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "magnific"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "fiake-like"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "extasy",
+        "extasies"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Agreda",
+        "Mistica"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Pelion",
+        "superla-lives"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "particoloured"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Ilis",
+        "Ilis"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "chiselling",
+        "Mistica"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "clansman"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "tx."
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "outflow",
+        "unearthliness,"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "earthliest"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "admoni-tress"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "unearthliness."
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "many-mausioned",
+        "jjlace"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Grignon",
+        "Agreda"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "extasy",
+        "orphanhood"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Bnt"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "giren."
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "iwwiTnffl",
+        "spcken",
+        "wondas",
+        "regpsEdzssg’",
+        "openlv",
+        "Fati",
+        "Ilkelv",
+        "giiwt"
+      ],
+      "n": 13
+    },
+    {
+      "block": 608,
+      "words": [
+        "Hia"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "uncomminglingly"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "nitride"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "sensitivo”",
+        "ternura,”"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Condren,",
+        "Mechtildis",
+        "Lutgarde",
+        "Nouet,",
+        "Monroy",
+        "diligamus",
+        "modem"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "checquered"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "poverties",
+        "fatherlike!"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "abbreviating",
+        "complacut."
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "Cardenas,"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "lehem,"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "dif-"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "unchec-quered"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "Gojos,"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Hurtado,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Izquierdo,"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "Lancisius,"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Lezana,"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "imi"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "placency,",
+        "creatureless,"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "Lutgarde,"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Agreda,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "ef"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "Mechtildis,"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "Meratius,"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Monroy,"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "Nicquetus,"
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "Nouet,"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Orphanhood,"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "Osmund,"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "posibilities"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Penafiel,"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "undevo-tionaJ,"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Polo,"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "Quarentana,"
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "Rigoleuc,"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Siuri,"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "Ifcarna-tion,"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Tierra"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "votion,"
+      ]
+    },
+    {
+      "block": 992,
+      "words": [
+        "ance"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "Viator,"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "ef"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "Osmund."
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "phosphoric,",
+        "phosphoric."
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Gratby,"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "Cochin",
+        "Oceanica."
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "Dalgaims,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "Zibes"
+      ]
+    },
+    {
+      "block": 1065,
+      "words": [
+        "Falconieri,",
+        "Valfre,",
+        "Matteucci,",
+        "Apparizio,",
+        "Odescalchi,",
+        "Alvera",
+        "innun",
+        "dt,"
+      ],
+      "n": 19
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Azevedo,"
+      ]
+    }
+  ],
+  "corrections": 46,
+  "correctionList": [
+    {
+      "ocr": "fying",
+      "reading": "tying"
+    },
+    {
+      "ocr": "coetemal",
+      "reading": "coeternal"
+    },
+    {
+      "ocr": "ereated",
+      "reading": "created"
+    },
+    {
+      "ocr": "Incam",
+      "reading": "Incarn"
+    },
+    {
+      "ocr": "Incam",
+      "reading": "Incarn"
+    },
+    {
+      "ocr": "thait",
+      "reading": "that"
+    },
+    {
+      "ocr": "beautitul",
+      "reading": "beautiful"
+    },
+    {
+      "ocr": "legendaiy",
+      "reading": "legendary"
+    },
+    {
+      "ocr": "graee",
+      "reading": "grace"
+    },
+    {
+      "ocr": "deerees",
+      "reading": "decrees"
+    },
+    {
+      "ocr": "ehild",
+      "reading": "child"
+    },
+    {
+      "ocr": "irresisti*ble",
+      "reading": "irresistible"
+    },
+    {
+      "ocr": "orily",
+      "reading": "only"
+    },
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "com*passed",
+      "reading": "compassed"
+    },
+    {
+      "ocr": "worid",
+      "reading": "world"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Soiil",
+      "reading": "Soul"
+    },
+    {
+      "ocr": "onee",
+      "reading": "once"
+    },
+    {
+      "ocr": "Preclous",
+      "reading": "Precious"
+    },
+    {
+      "ocr": "mystieal",
+      "reading": "mystical"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Eveiy",
+      "reading": "Every"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "Incar*nation",
+      "reading": "Incarnation"
+    },
+    {
+      "ocr": "oceupy",
+      "reading": "occupy"
+    },
+    {
+      "ocr": "mysteiy",
+      "reading": "mystery"
+    },
+    {
+      "ocr": "necessaiy",
+      "reading": "necessary"
+    },
+    {
+      "ocr": "Henee",
+      "reading": "Hence"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "awfiil",
+      "reading": "awful"
+    },
+    {
+      "ocr": "faithfiil",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "Calvaiy",
+      "reading": "Calvary"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "sanctuaiy",
+      "reading": "sanctuary"
+    },
+    {
+      "ocr": "coetemal",
+      "reading": "coeternal"
+    },
+    {
+      "ocr": "beeause",
+      "reading": "because"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "in*cense",
+      "reading": "incense"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Innascibillty",
+      "reading": "Innascibility"
+    },
+    {
+      "ocr": "hnman",
+      "reading": "human"
+    },
+    {
+      "ocr": "faithfnl",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "Saered",
+      "reading": "Sacred"
+    }
+  ],
+  "text": "data/texts/ia-bethlehem1860.txt",
+  "sha256": "bbc500a82b8e7c40cee9437acdc0ddf1a238e379aea6757bac3f951c44fb9fb8",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 174504,
+    "unknown": 509,
+    "readRate": 0.9971,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 20408,
+      "tesseract": 299
+    },
+    "scripts": {
+      "latin": {
+        "words": 174504,
+        "unread": 509,
+        "readRate": 0.9971
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 174436,
+        "unread": 509,
+        "readByList": 0,
+        "readRate": 0.9971
+      },
+      "la": {
+        "name": "Latin",
+        "words": 56,
+        "unread": 0,
+        "readByList": 6,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 17,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      560
+    ],
+    "scanStamps": {
+      "linesDropped": 663,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 33,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D089: London: Thomas Richardson and Son, 1860; confirm on the title page"
+}

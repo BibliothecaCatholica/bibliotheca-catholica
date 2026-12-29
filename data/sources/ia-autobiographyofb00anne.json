@@ -1,0 +1,932 @@
+{
+  "id": "ia-autobiographyofb00anne",
+  "kind": "ocr-transcription",
+  "title": "Autobiography of the Blessed Mother Anne of Saint Bartholomew, inseparable companion of Saint Teresa, and foundress of the Carmels of Pontoise, Tours and Antwerp",
+  "author": "Mother Anne of St. Bartholomew",
+  "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "autobiographyofb00anne",
+      "url": "https://archive.org/details/autobiographyofb00anne",
+      "year": 1917,
+      "publisher": "[St. Louis, H. S. Collins printing co.]",
+      "ocr": "autobiographyofb00anne_djvu.xml",
+      "ocrSha256": "9354f1db254f747f94b5322640dde27faf021d1a32cccd59b0489fc3c3dee66c",
+      "leaves": [
+        0,
+        171
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6520,
+          "tesseract": 53
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (53 of 6573 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 68569,
+  "unknownWords": 203,
+  "readRate": 0.997,
+  "flaggedBlocks": 113,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Glass.'P>><V^\"7D^"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Ltidovici."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Teresian",
+        "transverberated",
+        "sepulcher"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Teresian"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "reasonless"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Praepositus"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Praepositus"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Reverendo",
+        "Postluatore",
+        "Scalsi,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "pulsate"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "hyperemia",
+        "meningitis,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Coadjutrix",
+        "zelabis"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Pucheul;"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Teresians"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Quatrebarbes"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Amable:",
+        "Issoudem,",
+        "Dubouchet,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Marimont,",
+        "Eugenie,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Dompre,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Bournonville,",
+        "Anne-Eugenie",
+        "Bour-nonville,",
+        "Anne-Eugenie",
+        "Bournonville",
+        "Anne-Eugenie"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Bournonville,",
+        "Bournonville,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Chailant."
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Eugenie,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Labradorcilla,",
+        "heroicity"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Almendral,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Faille,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "coadjutrix"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Eugenie,"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Chamboran,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Grelle."
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Almendral,",
+        "Remy.",
+        "Almendral,",
+        "immortalize,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Mancanas."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Mancanas.",
+        "Almendral",
+        "Mancanas"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Almendral,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Almen-dral"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "defenseless;"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Almendral,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Almendral."
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Alavara",
+        "Mancanas,",
+        "Almendral.",
+        "Tnaravedis;"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Mancanas,",
+        "Almendral,",
+        "Tricuela,",
+        "Arcoalo,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Isabelle"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "rosebush"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "disinfectants."
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Bar-tholomew—Apparition"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Journeys—Extraor-dinary"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Villanueva"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Vallodolid,",
+        "Vallodolid"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "sepulcher;"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Ocagna,"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Bretigny."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Bretigny",
+        "Bretigny,"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Bretigny"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Bretigny,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Andree",
+        "Levoix."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Longjumeau."
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "d'Estouteville",
+        "Breaute,",
+        "Acarie*",
+        "Acarie"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Fonteines-Marans",
+        "Bretigny"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Acarie,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Bretigny"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Acarie",
+        "Acarie",
+        "Fonteines-Marans",
+        "Andreé",
+        "Levoix,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "d’Han-nivel;",
+        "Jourdan;",
+        "Acarie,",
+        "Andree",
+        "Levoix.",
+        "d'Hannivel",
+        "d'Hannivel,",
+        "Andree"
+      ],
+      "n": 16
+    },
+    {
+      "block": 343,
+      "words": [
+        "Fonteines-Marans",
+        "Deschamps;",
+        "Aimee",
+        "Coudray;",
+        "d'Hannivel",
+        "Breaute,"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Coton,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Coton"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Acarie,"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Acarie,",
+        "Breaute",
+        "Gallemant,",
+        "Acarie,"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Breauté"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Acarie",
+        "Gallemant,",
+        "Bretigny",
+        "d'Estouteville"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Maubuisson,"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Maubuisson",
+        "Acarie"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Maubuisson,",
+        "Acarie"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Gallemant's",
+        "Acarie)"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Bretigny",
+        "Acarie",
+        "Acarie"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Acarie"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "cocoon.",
+        "cocoon"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Angelique",
+        "Brissac."
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Angelique,",
+        "Brissac."
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Angelique"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "boun-"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "sne"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Fonteines-Marans,",
+        "Acarie,"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Fonteines-Marans,"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Teresians,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "Frontevrault",
+        "Gratien",
+        "Casilda",
+        "Padilla,",
+        "Adelantando"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Frontevrault,"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Frontevrault"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Gratien"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Casilda",
+        "Padilla,",
+        "adelan-tando",
+        "Casilda",
+        "Casilda"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Dompre"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Vertain,",
+        "Vertain,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "incompre-hensibly"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Barreda,"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Tresiguen"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Frontevrault,",
+        "Eleonore"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "Casilda",
+        "Padilla,",
+        "Adelan-tando"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Gratien,",
+        "Dompre,"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "madamoiselle,\""
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Leonora"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Erneste",
+        "Ligne,",
+        "Erneste",
+        "Ligne"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "Dorisee"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Chailant."
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Marimont"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Zesnena,"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Liberatrix"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Harlem,"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Wilebroed,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Presbos,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Berchem,",
+        "counterscarp"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Malderus,"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "deathblow"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Villacastin,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "exaled"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Madamoiselle"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Deslandes."
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Andree;"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "today^s",
+      "reading": "todays"
+    },
+    {
+      "ocr": "rnonastery",
+      "reading": "monastery"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "affiicted",
+      "reading": "afflicted"
+    },
+    {
+      "ocr": "w^ords:",
+      "reading": "words:"
+    },
+    {
+      "ocr": "v^ill",
+      "reading": "vill"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "v^^as",
+      "reading": "vas"
+    },
+    {
+      "ocr": "m^en,",
+      "reading": "men,"
+    },
+    {
+      "ocr": "Perey",
+      "reading": "Percy"
+    },
+    {
+      "ocr": "onee",
+      "reading": "once"
+    }
+  ],
+  "text": "data/texts/ia-autobiographyofb00anne.txt",
+  "sha256": "944a289b50ad857c5b2922e79d4f6ea486367f6b925efad230c709c413dbf6f8",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 68569,
+    "unknown": 203,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6520,
+      "tesseract": 53
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 69189,
+        "shortLeaves": [],
+        "leavesLostText": [
+          7
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 68569,
+        "ratio": 0.991,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 68569,
+        "unread": 203,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 68571,
+        "unread": 203,
+        "readByList": 0,
+        "readRate": 0.997
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      171
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 19,
+    "droppedHeadings": 44,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E175: St. Louis, H. S. Collins printing co, 1917; confirm on the title page"
+}

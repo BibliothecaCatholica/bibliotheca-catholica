@@ -1,0 +1,1189 @@
+{
+  "id": "ia-angelinhousetoge00patmuoft",
+  "kind": "ocr-transcription",
+  "title": "The Angel in the House",
+  "author": "Coventry Patmore",
+  "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "angelinhousetoge00patmuoft",
+      "url": "https://archive.org/details/angelinhousetoge00patmuoft",
+      "year": 1905,
+      "publisher": "London : G. Routledge",
+      "ocr": "angelinhousetoge00patmuoft_djvu.xml",
+      "ocrSha256": "f6bc85f71180120829cf343ccc69a194d7613805e7cb73f6883fec8911559fdb",
+      "leaves": [
+        0,
+        363
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9150,
+          "tesseract": 174
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 290 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (174 of 9324 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 55593,
+  "unknownWords": 142,
+  "readRate": 0.9974,
+  "flaggedBlocks": 119,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "ft*"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "been—notwithstand-ing"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Procters",
+        "assistant-librarianship"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "o'ershot,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "colde"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Cheer'd"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "undiscover'd"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "travell'd"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "dead'ning"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "warn'd."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "array'd.."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "remember'd"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "pardon'd"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "nurst!"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "display'd,",
+        "blossom'd"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "cheapen'd"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "increas'd.",
+        "reliev'd,",
+        "Shriek'd",
+        "receiv'd"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "deck'd"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "sign'd",
+        "Thank'd"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "ITioIets"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "express'd"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "wager'd"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "geatt"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Wish'd",
+        "pray'r",
+        "Appear'd"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Eai-th"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "depress'd,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "o'erwhelms"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "form'd"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Pluck'd",
+        "quaff'd"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "dawn'd"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Cross'd",
+        "usurp'd"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "sicken'd"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Heav'n"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Cheep'd,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "pray'rs"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "lack'd"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "finish'd"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "lantern'd"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "conceal'd"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "worshipp'd"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "fail'd.",
+        "possess'd,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "quarrell'd!"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "loosen'd",
+        "open'd"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "first-loyes"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "express'd,"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "discern'd"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "storm'd"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "%obz",
+        "IMettm"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "grasp'd"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "Flush'd"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "unmatch'd,",
+        "match'd"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "disallow'd."
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Blossom'd"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "express'd;"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "unfurl'd"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "o'erprize"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "surpass'd"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "droop'd,"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "Wh*",
+        "%ob-i-noox"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Myst'ries"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "t'ward"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "unnervM"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "deservM"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "mb"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "unattain'd"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "unconceiv'd,"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "fail'd"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "Fashion'd"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Pass'd"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "express'd;"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "carefullest"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "o'erblest,"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "miss'd",
+        "roar'd"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "scann'd,"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "guess'd?"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "finish'd"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "sunn'd"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "lopp'd"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "calm'st"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "belov'd,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "claim'd,"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "But'strengthen'd"
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "T'ward"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "say'st"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "Flow'rs,"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "sobb'd,"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "guess'd"
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "unguess'd"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "Enjoy'd"
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "Appear'd,",
+        "pray'r",
+        "uncontain'd,"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Refresh'd",
+        "impress'd,"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "begg'd"
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "Help'd",
+        "wond'rous"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "Pillow'd"
+      ]
+    },
+    {
+      "block": 1074,
+      "words": [
+        "outrie"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "Bail-Room,"
+      ]
+    },
+    {
+      "block": 1104,
+      "words": [
+        "discern'd,"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "stepp'd,",
+        "honey'd"
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "famish'd"
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "foil'd"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "doom'd,"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "Sever'd"
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "T'wards"
+      ]
+    },
+    {
+      "block": 1173,
+      "words": [
+        "Kiss'd",
+        "deem'd"
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "coxcombry,"
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "Howe'er"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "T'wards"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "finish'd;",
+        "mak'st"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "redeem'd"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "design'd,"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "mystere"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "o'erstrain'd"
+      ]
+    },
+    {
+      "block": 1240,
+      "words": [
+        "o'erpass,"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "curl'd"
+      ]
+    },
+    {
+      "block": 1263,
+      "words": [
+        "wing'd,"
+      ]
+    },
+    {
+      "block": 1269,
+      "words": [
+        "ascertain'd"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "Heaveri",
+      "reading": "Heaven"
+    },
+    {
+      "ocr": "Sabara",
+      "reading": "Sahara"
+    },
+    {
+      "ocr": "therice",
+      "reading": "thence"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "heme",
+      "reading": "herne"
+    }
+  ],
+  "text": "data/texts/ia-angelinhousetoge00patmuoft.txt",
+  "sha256": "04fb2ecdcd7b96e22536fc6183e1c5ebcdab51243112b0ff78dd45692d10913d",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abandon'd",
+    "Abury",
+    "Adorn'd",
+    "Alack",
+    "Allow'd",
+    "Anacreon",
+    "Anacreon's",
+    "Anaurus",
+    "Antijacobin",
+    "Ashdod",
+    "Belov'd",
+    "Bepraising",
+    "Bewilder'd",
+    "Blush'd",
+    "Byles",
+    "Camoens",
+    "Cathay",
+    "Clasp'd",
+    "Cochin-China",
+    "Cocoon'd",
+    "Contemn'd",
+    "Courtholm",
+    "Dobell",
+    "Dockyard",
+    "Edgecumb",
+    "Ekron",
+    "Endow'd",
+    "Enter'd",
+    "Eshcol",
+    "Fann'd",
+    "Genlis",
+    "Helvetius",
+    "Hymen",
+    "Isondes",
+    "Keateses",
+    "Knatchley",
+    "Kriemhild",
+    "Kriemhilds",
+    "Microsoft",
+    "Mutter'd",
+    "Noteless",
+    "O'erarching",
+    "O'erwhelming",
+    "Oppress'd",
+    "Outbragging",
+    "Pick'd",
+    "Pierian",
+    "Possess'd",
+    "Pour'd",
+    "Preserv'd",
+    "Prevail'd",
+    "Procter",
+    "Quito",
+    "Rebekah",
+    "Robson",
+    "Succour'd",
+    "Talk'd",
+    "Tamar",
+    "Unglobed",
+    "Vanquish'd",
+    "Whirl'd",
+    "Worsley",
+    "Wouvermans",
+    "actualise",
+    "advertencies",
+    "allegiant",
+    "allow'd",
+    "alter'd",
+    "ambergris",
+    "answer'd",
+    "antedated",
+    "appear'd",
+    "approach'd",
+    "arch'd",
+    "ashlar",
+    "ask'd",
+    "banish'd",
+    "bark'd",
+    "bask'd",
+    "bestow'd",
+    "betray'd",
+    "blabb'd",
+    "blazon'd",
+    "bless'd",
+    "blurr",
+    "bow'd",
+    "brush'd",
+    "burden'd",
+    "burn'd",
+    "burthen'd",
+    "byway",
+    "call'd",
+    "caress'd",
+    "chancewise",
+    "charm'd",
+    "chastest",
+    "check'd",
+    "cheer'd",
+    "clapp'd",
+    "clasp'd",
+    "climb'd",
+    "codlings",
+    "coinstantaneous",
+    "colour'd",
+    "comb'd",
+    "compass'd",
+    "compell'd",
+    "conferr'd",
+    "confess'd",
+    "conform'd",
+    "conn'd",
+    "courtliest",
+    "cushat",
+    "cyder",
+    "cygnet-soft",
+    "daintier",
+    "deject",
+    "dejects",
+    "deliver'd",
+    "deranger",
+    "deteriorate",
+    "dimm'd",
+    "disburthen'd",
+    "dismay'd",
+    "disrupted",
+    "doltish",
+    "dragg'd",
+    "dress'd",
+    "drowse",
+    "earthliness",
+    "encroach'd",
+    "engross'd",
+    "enjoy'd",
+    "enter'd",
+    "exhilarate",
+    "eye-gladding",
+    "fagg'd",
+    "fann'd",
+    "fashion'd",
+    "fecundated",
+    "feign'd",
+    "feverous",
+    "fib",
+    "filbert-shaded",
+    "fill'd",
+    "fix'd",
+    "flash'd",
+    "flatter'd",
+    "fledge",
+    "flush'd",
+    "flutter'd",
+    "focal",
+    "follow'd",
+    "footfall",
+    "forewarn",
+    "forewarn'd",
+    "foxglove",
+    "gain'd",
+    "giddiest",
+    "gladder",
+    "gleam'd",
+    "groan'd",
+    "hail'd",
+    "haughtiest",
+    "heav'nward",
+    "help'd",
+    "hugg'd",
+    "hurl'd",
+    "hush'd",
+    "indomitably",
+    "intentest",
+    "kiss'd",
+    "lagg'd",
+    "languishment",
+    "laps'd",
+    "learn'd",
+    "linger'd",
+    "link'd",
+    "lock'd",
+    "loiter",
+    "loiter'd",
+    "long'd",
+    "louring",
+    "lowlihead",
+    "lychnis",
+    "maggot",
+    "magnipotence",
+    "mark'd",
+    "marr'd",
+    "mimick'd",
+    "mope",
+    "mow",
+    "numb'd",
+    "nurs'd",
+    "o'ercast",
+    "o'erflow",
+    "oaten-cake",
+    "obey'd",
+    "octosyllabic",
+    "omniloquent",
+    "ostent",
+    "own'd",
+    "pangful",
+    "pass'd",
+    "penn'd",
+    "perceiv'd",
+    "perfectest",
+    "permute",
+    "perseverant",
+    "perturb",
+    "pitch'd",
+    "plann'd",
+    "posies",
+    "pour'd",
+    "praiseful",
+    "pray'd",
+    "preserv'd",
+    "press'd",
+    "prude",
+    "push'd",
+    "quatrain",
+    "reach'd",
+    "regality",
+    "rehears'd",
+    "renown'd",
+    "return'd",
+    "ribb'd",
+    "rush'd",
+    "sail'd",
+    "scowl'd",
+    "scream'd",
+    "self-convolved",
+    "shock'd",
+    "sigh'd",
+    "smirch",
+    "smirch'd",
+    "soar'd",
+    "somnolence",
+    "sooth'd",
+    "spill'd",
+    "spoil'd",
+    "stammer'd",
+    "stepless",
+    "stiffen'd",
+    "stitch'd",
+    "stoop'd",
+    "stopp'd",
+    "stormland",
+    "strain'd",
+    "suffocates",
+    "summ'd",
+    "sway'd",
+    "symbol'd",
+    "talk'd",
+    "task'd",
+    "tax'd",
+    "tearfullest",
+    "thencefrom",
+    "thrill'd",
+    "throbb'd",
+    "toss'd",
+    "train'd",
+    "unaccustom'd",
+    "unalter'd",
+    "unbid",
+    "unbraceleted",
+    "unclaim'd",
+    "unconquer'd",
+    "undrest",
+    "unfathom'd",
+    "unfeign'd",
+    "unfinish'd",
+    "unnumber'd",
+    "unquell'd",
+    "unsanction'd",
+    "untortur'd",
+    "uxoriousness",
+    "vanquish'd",
+    "vex'd",
+    "vow'd",
+    "walk'd",
+    "wardship",
+    "weet",
+    "wish'd",
+    "wonder'd",
+    "woo'd",
+    "wop",
+    "wrapp'd",
+    "yearn'd",
+    "yester-eve"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 55593,
+    "unknown": 142,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9150,
+      "tesseract": 174
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 55399,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          7,
+          12
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 55593,
+        "ratio": 1.0035,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 55593,
+        "unread": 142,
+        "readRate": 0.9974
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55583,
+        "unread": 142,
+        "readByList": 0,
+        "readRate": 0.9974
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      363
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 290,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D057: London: George Routledge, 1905; confirm on the title page"
+}

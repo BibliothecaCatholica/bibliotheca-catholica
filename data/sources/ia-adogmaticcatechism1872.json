@@ -1,0 +1,427 @@
+{
+  "id": "ia-adogmaticcatechism1872",
+  "kind": "ocr-transcription",
+  "title": "A dogmatic catechism : from the Italian of Frassinetti",
+  "author": "Giuseppe Frassinetti",
+  "rights": "Public domain in the USA. First published 1874; the scanned printing is of 1874.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ADogmaticCatechism1872",
+      "url": "https://archive.org/details/ADogmaticCatechism1872",
+      "year": 1874,
+      "publisher": "London : R. Washbourne",
+      "ocr": "ADogmaticCatechism1872_djvu.xml",
+      "ocrSha256": "1dbe06d486397716959d2b120667f74c4099b7f879da0859ec9aea455f1dde91",
+      "leaves": [
+        0,
+        276
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8110,
+          "tesseract": 55
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (55 of 8165 lines). The scanner's \"Digitized by Google\" stamp was dropped on 274 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 61043,
+  "unknownWords": 69,
+  "readRate": 0.9989,
+  "flaggedBlocks": 43,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ongoing"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "CALlFORKfW"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Catechismus",
+        "Paro-chos",
+        "Docens"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Cate",
+        "-chisme",
+        "traditio"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Frassinetti"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Giambattista",
+        "Frassinetti",
+        "Viale,."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Fransonians,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Frassinetti",
+        "Poggi."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Ballerini,",
+        "Frassinetti."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Paola,",
+        "Frassinetti"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "palpi-]"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "wellconstituted"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Monitum"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Martini,",
+        "protestantising"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Martini,"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "theyconstantlyaspired"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Zuinglian"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "irreformable."
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "surfaceless,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Au-torem"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "theyall",
+        "astateof"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Ineffabilis"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "tibus."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "praefixum",
+        "futurorum",
+        "Antichristi",
+        "praedicare,",
+        "asserere",
+        "pre-sumat.”"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "idiomatum,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "exaudiior."
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "vincla",
+        "ccecisi",
+        "impeiratcs"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "interna"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Jeesus"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "advertently"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "tofeel"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "pocket-handker-chief"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "eretic."
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "Probet"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "concomi",
+        "-tance"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "Latreutic,"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "nability,"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "preme,"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "Ostiarius,"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "Castro-palao,",
+        "Bonacina,",
+        "Conninch,",
+        "Salmanticenses",
+        "Aquisgrana,",
+        "Magonza,",
+        "Castropalao"
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "Victorine",
+        "Gallard,"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "LlDi"
+      ]
+    },
+    {
+      "block": 1316,
+      "words": [
+        "Frassinetti,"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "efernal",
+      "reading": "eternal"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    }
+  ],
+  "text": "data/texts/ia-adogmaticcatechism1872.txt",
+  "sha256": "f7c8bfe88fcefb844dc8efe1e76eb807dab32c59f4c5e54037f62ab52e2cea6f",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 61043,
+    "unknown": 69,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8110,
+      "tesseract": 55
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 22
+      },
+      "completeness": {
+        "ocr2Words": 60970,
+        "shortLeaves": [],
+        "leavesLostText": [
+          274
+        ],
+        "leavesOutOfOrder": [
+          11,
+          12,
+          13
+        ],
+        "outputWords": 61043,
+        "ratio": 1.0012,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 61043,
+        "unread": 69,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 61035,
+        "unread": 69,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "la": {
+        "name": "Latin",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      276
+    ],
+    "scanStamps": {
+      "linesDropped": 274,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 30,
+    "droppedHeadings": 5,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D389: London: R. Washbourne, 1874; confirm on the title page"
+}

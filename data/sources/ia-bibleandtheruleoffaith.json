@@ -1,0 +1,1416 @@
+{
+  "id": "ia-bibleandtheruleoffaith",
+  "kind": "ocr-transcription",
+  "title": "Bible And The Rule Of Faith",
+  "author": "Louis-Nazaire Bégin",
+  "rights": "Public domain in the USA. First published 1875; the scanned printing is of 1875.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "BibleAndTheRuleOfFaith",
+      "url": "https://archive.org/details/BibleAndTheRuleOfFaith",
+      "year": 1875,
+      "publisher": "London : Burns and Oates; Québec : J. Barrow",
+      "ocr": "BibleAndTheRuleOfFaith_djvu.xml",
+      "ocrSha256": "892f85652327aabf4e50ffdc2ef4a25acf2f74c6a09926a7c05a311f2150b3cc",
+      "leaves": [
+        0,
+        272
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8374,
+          "tesseract": 175
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (175 of 8549 lines). The scanner's \"Digitized by Google\" stamp was dropped on 275 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 71892,
+  "unknownWords": 336,
+  "readRate": 0.9953,
+  "flaggedBlocks": 177,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "“watermark”"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "atjhttp:",
+        "qooqle."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Quebeci,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Seminarii",
+        "Quebecensis",
+        "præscripto",
+        "Bégin",
+        "typis",
+        "mandetur."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Quebeci,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Gorham"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "colportage"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Bégin"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Moorfields,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Malou,4",
+        "Smarius,*"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Protestantisme*"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Vulgaire.]"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Shuttleworth,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Goode,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Schurft"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Grenada,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Franzelin,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Fratizelin,",
+        "Traditione",
+        "Scripturâ,"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Protocanonical"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Deuterocanonical",
+        "Pro-tocanonical,",
+        "Deuterocanonical.",
+        "Protocanoni-cal"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Protocanonical"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Protocanonical;",
+        "ews"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Protocanonical"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Protocanonical,",
+        "Epimenides"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Doudiet,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Regola",
+        "Fede,",
+        "ocanonical"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Protocanonical"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Spinosa"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Péreyre",
+        "Evanson",
+        "Sleimacher",
+        "Eichorn,",
+        "Breitschneider,",
+        "Balten,",
+        "Cludius,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Infaill."
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Protocanonical;"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Scherer,",
+        "Genevan"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "ProtestantUmo"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "damnati.]"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Audin,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Algas"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Apollinorus,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Çommonitorium,"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "hermeneutic"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Doudiet,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "hermeneutic"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Hippone",
+        "Meignan,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "ho\\y"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Doney,",
+        "Montauban,"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Oceanica"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Pedobaptists,",
+        "Anti-pedo-baptists,",
+        "Campbellites,",
+        "Doudiet"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Magnin",
+        "Bost",
+        "Bost"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Magnin,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Berseaux,"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Eck"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Montauban,"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "aliunde",
+        "intelliguntur",
+        "Andin,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Chorvay"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Gorham"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Infaillibilité"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Mounot,",
+        "Mennonites,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Munzer,",
+        "Rattman,",
+        "Knipperdolling,",
+        "Rauschen-busch,28",
+        "Nachte",
+        "Barmen,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Gorham"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Deuterocanonical",
+        "Nicæan,"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Gorham",
+        "Philpotts,",
+        "Gorham,",
+        "Gorham"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Gorham;",
+        "Gorham"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Iegola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "colportage"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Merle"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Appel",
+        "Catholiques",
+        "Magnin,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Risum",
+        "teneatis,"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Deuterocanonical"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "colportage"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "colporter"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "jubeo,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Réforme,"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Allioli,",
+        "Martini,",
+        "Martini,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Pralectiones"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Fust",
+        "Koburg"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Malerini",
+        "Bruccioli,",
+        "Marmochini,"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Menaud",
+        "Guiars",
+        "Feare",
+        "Tyndal",
+        "Wickliffe.",
+        "Byble",
+        "wel-lerned"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Wickliffe,"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "au-thority—Apostles"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Oceanica;"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Institut."
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Froseisen,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Planck,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Lehman;"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Réception",
+        "Doctorat:"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Homélie",
+        "Réforme,"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Réforme",
+        "Catholique",
+        "Protestantisme,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "L'Idée,",
+        "Trimestrielle,"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Doudiet19"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "enthrall"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Girod",
+        "Liberté"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "testant",
+        "secularisation"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "impre-scriptible",
+        "Kirchenzeitung,"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Kirchenzeitung,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Druey,"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Eglises."
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Compte-rendu",
+        "Débats",
+        "Conseil-en"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Rugen",
+        "Pommern,"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "teentli",
+        "vilified"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Scherir"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "actuel",
+        "Réformée"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Hevne,",
+        "Wegscheider,",
+        "Eichorn"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "laundresses"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Audin,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Deuterocanonical"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Eutychæans,"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Franzelin,",
+        "Diviná",
+        "Traditione"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "Schultens",
+        "Cappel,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "nitude"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "sullies"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Cacil.;"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Yi."
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "tradi",
+        "Franzelin,",
+        "Diviná",
+        "Traditione"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "tradidi"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "crede",
+        "traditum"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Prœlcript."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Com-monitorium"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Heninghaus,",
+        "Réforme",
+        "Réforme,",
+        "Nampon,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "inferi",
+        "prævalebunt"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Franzelin,",
+        "Diviná",
+        "Traditione",
+        "Franzelin,",
+        "citât,"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Sotterranea",
+        "Cristiana,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Wittenberg,"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "colporteurs"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Tlerpa."
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Traditione",
+        "Scripturâ,"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Subjectum",
+        "infallibilitatis",
+        "authentice",
+        "docendi"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "docens,",
+        "Doctorum",
+        "subordinatione",
+        "Ecclesiœ:",
+        "universali",
+        "consentiente",
+        "doctrinæ",
+        "solemnibus"
+      ],
+      "n": 20
+    },
+    {
+      "block": 591,
+      "words": [
+        "Franzelin,",
+        "Traditione"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Christianities,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Balmés,"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "xxyiii.;"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Anchora;",
+        "Cyp.",
+        "Serna,"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "colportage"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Matthœum,"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Unitate",
+        "Casil.]"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Mileve]"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Enarratio"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Agathon,’"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Magnin:"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "popesses"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "jeremiads"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "Ecclésiastique",
+        "(Lildke).",
+        "(Planck).",
+        "(Exoald)."
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "gangrene,"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Helvetic"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Nampon,",
+        "Etude",
+        "Catholique,"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "agglomerate",
+        "spe-cies—in"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Caussette,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Wittemberg,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Tischreden",
+        "Zuin-glius",
+        "Zuinglius",
+        "satanised,",
+        "insatanised,",
+        "supersatanised.61"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Zuinglius",
+        "initia",
+        "porci",
+        "rumpantl",
+        "Zuinglius,"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Zwingle,"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Andin,"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "Freudenfeld,"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Carlostadt,",
+        "canonise"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Zuinglius:"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Caussette"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Christianities",
+        "Zuinglius,"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "Rua,",
+        "Franzelin,",
+        "Traditione"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "Gorham"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Regola",
+        "Fede,"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "Tonkin,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Oceanica;"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Protestantisme",
+        "dévoilé,"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Caussette72"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Promesses.]"
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "imprescriptible",
+        "Stolberg"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Schônburg;",
+        "Mecklenburg-Schwerin,",
+        "Frederica;",
+        "Darm-stadt;",
+        "Anhalt-Coethen;",
+        "Sohns-Bareuth;",
+        "Stolberg;",
+        "Goerres;"
+      ],
+      "n": 10
+    },
+    {
+      "block": 727,
+      "words": [
+        "Freppel"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "yultis",
+        "inseremini",
+        "precisos",
+        "successit",
+        "audient,"
+      ]
+    }
+  ],
+  "corrections": 17,
+  "correctionList": [
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "miraeles",
+      "reading": "miracles"
+    },
+    {
+      "ocr": "Glaire",
+      "reading": "Glare"
+    },
+    {
+      "ocr": "Wich",
+      "reading": "Which"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Jubaia",
+      "reading": "Jubala"
+    },
+    {
+      "ocr": "legious",
+      "reading": "legions"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "minis*ters",
+      "reading": "ministers"
+    },
+    {
+      "ocr": "Ecelesiam",
+      "reading": "Ecclesiam"
+    },
+    {
+      "ocr": "Ecelesia",
+      "reading": "Ecclesia"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    }
+  ],
+  "text": "data/texts/ia-bibleandtheruleoffaith.txt",
+  "sha256": "72fe5256d3e406786f56cb0b5ad722c612c05102358e108bd1b3e5b90db439d3",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 71892,
+    "unknown": 336,
+    "readRate": 0.9953,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8374,
+      "tesseract": 175
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 26
+      },
+      "completeness": {
+        "ocr2Words": 71601,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 71892,
+        "ratio": 1.0041,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 71892,
+        "unread": 336,
+        "readRate": 0.9953
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 71689,
+        "unread": 329,
+        "readByList": 0,
+        "readRate": 0.9954
+      },
+      "fr": {
+        "name": "French",
+        "words": 144,
+        "unread": 5,
+        "readByList": 19,
+        "readRate": 0.9653
+      },
+      "la": {
+        "name": "Latin",
+        "words": 48,
+        "unread": 0,
+        "readByList": 10,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 12,
+        "unread": 2,
+        "readByList": 4,
+        "readRate": 0.8333
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      272
+    ],
+    "scanStamps": {
+      "linesDropped": 275,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 21,
+    "droppedHeadings": 14,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D387: London: Burns and Oates; Québec: J. Barrow, 1875; confirm on the title page"
+}

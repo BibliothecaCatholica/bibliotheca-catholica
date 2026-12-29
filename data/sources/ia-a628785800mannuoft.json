@@ -1,0 +1,712 @@
+{
+  "id": "ia-a628785800mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Vatican Decrees in Their Bearing on Civil Allegiance",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1875; the scanned printing is of 1875.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a628785800mannuoft",
+      "url": "https://archive.org/details/a628785800mannuoft",
+      "year": 1875,
+      "publisher": "London : Longmans, Green",
+      "ocr": "a628785800mannuoft_djvu.xml",
+      "ocrSha256": "ec027ae01011c28e3c2c3ee0fbf4f29e47c6323a34f48a0c51c53854b92b99ab",
+      "leaves": [
+        0,
+        213
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5688,
+          "tesseract": 188
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 150 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (188 of 5876 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 48352,
+  "unknownWords": 79,
+  "readRate": 0.9984,
+  "flaggedBlocks": 46,
+  "flagged": [
+    {
+      "block": 42,
+      "words": [
+        "Sovemher"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "discipli-nam",
+        "diffusa?"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "sceleratorum,",
+        "Praeside"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "regencli",
+        "guber-nandi"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "obligate"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "sa3cularis"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Bcllann."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Arrets"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Infalli-bility—it"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "cedijicationem"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Dollinger's"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Alniain,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Potesta"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "thirtyfive"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Tarquini's"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Potesta,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Pvbh"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "(proccres)"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "ig"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "OiviUa"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Anti-CEcumenical"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Mena-brea,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "postulatum"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Friedberg's",
+        "Ultramon-tane"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Friedberg's"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "fountain—illumi-nated"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "tern-poral",
+        "Lesdsla-tion,"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "(residenza),"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "sym-pathies"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "one-hundreth"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "defin-"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "irre-formable,"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "Cathedram",
+        "Pharissei"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "suborte"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "aedificationem"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Nicsea?",
+        "prserogativa"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "fellow-coun-trymen,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "defeudo,",
+        "eniin",
+        "humanse",
+        "sanse",
+        "correctio-nem",
+        "districtionem",
+        "coer-cere."
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Apo-stolicam",
+        "preefigurans,",
+        "consummata,4"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "unicee",
+        "pastoiem.'4",
+        "vaginam.’⁶",
+        "quse"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "tes-tante,",
+        "Hieremia3:",
+        "csetera",
+        "ligaveris,'3",
+        "ordinataa",
+        "Manicheeus",
+        "haareticum",
+        "pronunciamus"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "praedecessoris",
+        "regnicole",
+        "prelibati",
+        "ex-istebant.",
+        "prsefatam,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Clere,"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "Mariasteiii",
+        "Schcemienwerth."
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "hausen,"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "tm",
+        "f'WB",
+        "wll'W",
+        "vHLA'"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "imlooked",
+      "reading": "unlooked"
+    },
+    {
+      "ocr": "seil",
+      "reading": "sell"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "teacli",
+      "reading": "teach"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "Provideuce",
+      "reading": "Providence"
+    },
+    {
+      "ocr": "Snarez",
+      "reading": "Suarez"
+    },
+    {
+      "ocr": "Fidci",
+      "reading": "Fidei"
+    },
+    {
+      "ocr": "Unarn",
+      "reading": "Unam"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Ecdes",
+      "reading": "Eccles"
+    },
+    {
+      "ocr": "Chnrch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Potcstate",
+      "reading": "Potestate"
+    },
+    {
+      "ocr": "Chnrch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    },
+    {
+      "ocr": "Tliomas",
+      "reading": "Thomas"
+    },
+    {
+      "ocr": "Catholie",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Protestaut",
+      "reading": "Protestant"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "acconnt",
+      "reading": "account"
+    },
+    {
+      "ocr": "dcgli",
+      "reading": "degli"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "cnjus",
+      "reading": "cujus"
+    },
+    {
+      "ocr": "offieium",
+      "reading": "officium"
+    },
+    {
+      "ocr": "Ecclesiz",
+      "reading": "Ecclesiæ"
+    },
+    {
+      "ocr": "liabet",
+      "reading": "habet"
+    },
+    {
+      "ocr": "Episeopus",
+      "reading": "Episcopus"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    }
+  ],
+  "text": "data/texts/ia-a628785800mannuoft.txt",
+  "sha256": "43a143d562746c601f07be3b06663c6d2d8dde09ecc6f66e866d4bbfa0c2cb45",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alliacus",
+    "Argovie",
+    "Arnim",
+    "Barclaium",
+    "Basle-Campagne",
+    "Beust",
+    "Bryce",
+    "Calistus",
+    "Canticis",
+    "Centuria",
+    "Clifton",
+    "Controversia",
+    "Daru",
+    "Diluvii",
+    "Dionysium",
+    "Donoso",
+    "Dotibus",
+    "Erue",
+    "Exequaturs",
+    "Extravag",
+    "Flotte",
+    "Friedberg",
+    "Gangrene",
+    "Gioberti",
+    "Guelf",
+    "Gustavus",
+    "Hohenlohe",
+    "Holzendorff",
+    "Italiani",
+    "Joann",
+    "Ketteler",
+    "Kulmann",
+    "Legato",
+    "Lugduni",
+    "Majoritate",
+    "Maximi",
+    "Mentana",
+    "Nosque",
+    "Olinda",
+    "Olozaga",
+    "Petrique",
+    "Primato",
+    "Priv",
+    "Quodcunque",
+    "Reinkens",
+    "Salford",
+    "Schema",
+    "Schemata",
+    "Siccardi",
+    "Summi",
+    "Tarquini",
+    "Territorium",
+    "Thurgovie",
+    "Universalem",
+    "acceptio",
+    "adhibe",
+    "agendum",
+    "anism",
+    "attendit",
+    "audierit",
+    "charisma",
+    "commissos",
+    "confessus",
+    "contempserit",
+    "contrariant",
+    "correctione",
+    "corripere",
+    "cubito",
+    "declaramus",
+    "declarationem",
+    "deque",
+    "detractum",
+    "deviat",
+    "dicente",
+    "dicentibus",
+    "disponente",
+    "dogmata",
+    "duorum",
+    "ecclesiasticam",
+    "equities",
+    "exercendus",
+    "existente",
+    "exlex",
+    "fabricators",
+    "fateantur",
+    "federative",
+    "fida",
+    "framea",
+    "futurorum",
+    "gravamen",
+    "gubernatione",
+    "gubernatorem",
+    "illustris",
+    "imminentium",
+    "improprie",
+    "incidence",
+    "instruimur",
+    "integritas",
+    "interdicta",
+    "interdictione",
+    "intuemur",
+    "ipsarum",
+    "irreformable",
+    "judicabis",
+    "judicari",
+    "kalendis",
+    "loquens",
+    "lucratus",
+    "materialis",
+    "nominatos",
+    "nominavit",
+    "novimus",
+    "oever",
+    "ostendere",
+    "pascendi",
+    "perturbare",
+    "placito",
+    "processit",
+    "proclamante",
+    "profecit",
+    "proferentis",
+    "progenitorum",
+    "promulgata",
+    "quemlibet",
+    "rectorem",
+    "reduceretur",
+    "regnicolarum",
+    "resistit",
+    "schema",
+    "sederunt",
+    "sibique",
+    "sinceritas",
+    "spectat",
+    "spectet",
+    "subesse",
+    "subsistentia",
+    "suisque",
+    "superiori",
+    "superna",
+    "temporalem",
+    "terrenam",
+    "testante",
+    "testium",
+    "traditam",
+    "unitatem",
+    "urgente",
+    "vaticinium",
+    "veneramur",
+    "verificatur",
+    "volumus"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 48352,
+    "unknown": 79,
+    "readRate": 0.9984,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5688,
+      "tesseract": 188
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 59
+      },
+      "completeness": {
+        "ocr2Words": 48137,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 48352,
+        "ratio": 1.0045,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 48352,
+        "unread": 79,
+        "readRate": 0.9984
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 47959,
+        "unread": 70,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "la": {
+        "name": "Latin",
+        "words": 364,
+        "unread": 9,
+        "readByList": 40,
+        "readRate": 0.9753
+      },
+      "de": {
+        "name": "German",
+        "words": 24,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      213
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 150,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E104: London: Longmans, Green, 1875 (catalog record, unchecked); read the title page before using the credit"
+}

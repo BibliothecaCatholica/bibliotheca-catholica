@@ -1,0 +1,103 @@
+{
+ "edition": "ia-a622063600gasquoft",
+ "ia": "a622063600gasquoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 11117,
+  "unknown": 6,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1423,
+   "tesseract": 65
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 12
+   },
+   "completeness": {
+    "ocr2Words": 11265,
+    "shortLeaves": [
+     42
+    ],
+    "leavesLostText": [
+     42
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 11117,
+    "ratio": 0.9869,
+    "leavesMissingRuns": [
+     42
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 11117,
+    "unread": 6,
+    "readRate": 0.9995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 11098,
+    "unread": 5,
+    "readByList": 0,
+    "readRate": 0.9995
+   },
+   "fr": {
+    "name": "French",
+    "words": 19,
+    "unread": 1,
+    "readByList": 4,
+    "readRate": 0.9474
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   75
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 37,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "ON-THE-HlLL": 1,
+  "BnSchard": 1,
+  "com-nunicationi": 1,
+  "regie": 1,
+  "rb": 1,
+  "U-timately": 1
+ }
+}

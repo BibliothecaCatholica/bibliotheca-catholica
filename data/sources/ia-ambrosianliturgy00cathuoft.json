@@ -1,0 +1,791 @@
+{
+  "id": "ia-ambrosianliturgy00cathuoft",
+  "kind": "ocr-transcription",
+  "title": "The Ambrosian liturgy",
+  "author": "Catholic Church. Archdiocese of Milan (Italy)",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ambrosianliturgy00cathuoft",
+      "url": "https://archive.org/details/ambrosianliturgy00cathuoft",
+      "year": 1909,
+      "publisher": "London : Cope and Fenwick",
+      "ocr": "ambrosianliturgy00cathuoft_djvu.xml",
+      "ocrSha256": "330d5f964c57d1199c326c4370c188ea1f1da40cadfc4c82f96d60cd289374b3",
+      "leaves": [
+        0,
+        123
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3474,
+          "tesseract": 202
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 78 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (202 of 3676 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23042,
+  "unknownWords": 95,
+  "readRate": 0.9959,
+  "flaggedBlocks": 68,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "a'nd",
+        "fenwick",
+        "CliiFord's"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "x\\mbro-sian"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Ingi^essae,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "i\\\\QChristeeleison,wh\\c\\'\\"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Evbricae"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "halle-luyah"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "(Ritbricae",
+        "<kc.]"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Martene"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Martene,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "CherouMkon"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "igittir."
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Dissei-tatio",
+        "hturgicis",
+        "Ixxiv,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "feriae"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Stephan's"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "offertorivm"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "ieiunii:"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "T'raditio"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "jjost-sanctus"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "ingi^essae,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "2ndi",
+        "ifter",
+        "=lst",
+        "=:lst"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "transitoina"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "taferer-collets"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "censercollet,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Ixxi"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Ixxi"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "purifica-tory,"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "cleansincr:"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "fWhom"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "TWhom"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "tWhom"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "I^eter"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "bles>J<sed,",
+        "blo»i<od"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "blo>J«od"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "onlybegotten"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "►l^him,"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Sove»J<reignty,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "rj?",
+        "rpisile",
+        "aJtar,",
+        "drie^",
+        "rlicc,",
+        "coftnuu",
+        "reil:",
+        "SxicrtSiy"
+      ],
+      "n": 10
+    },
+    {
+      "block": 501,
+      "words": [
+        "Ml..."
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Ixii,",
+        "Ixiii,"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Stophan"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "rUOPHETIC"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Ixi,"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Septuagesiuia"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Ivii,",
+        "Iviii,"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "(iOSPEL."
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Rora."
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Ml"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "follo'x",
+        "slix."
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "sxviii."
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "WhiieQnd&y"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Acte"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Ml"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Mo6t"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Ixvi,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Ml"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Ixv,"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "l-ROPHETIC"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "^tli",
+        "Ixiii,",
+        "Ixvi."
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "sxiv,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Jcr."
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Ixi,",
+        "10-Ixii."
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Itia.",
+        "Ivii,",
+        "Iviii,"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "Olliccs"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Archio-piscopal"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "conta-n"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Svo."
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "L'niate",
+        "rc-union"
+      ]
+    }
+  ],
+  "corrections": 40,
+  "correctionList": [
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "corcla",
+      "reading": "corda"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Galhcan",
+      "reading": "Gallican"
+    },
+    {
+      "ocr": "w^eeping",
+      "reading": "weeping"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "suhdeacon",
+      "reading": "subdeacon"
+    },
+    {
+      "ocr": "inelining",
+      "reading": "inclining"
+    },
+    {
+      "ocr": "celehrant",
+      "reading": "celebrant"
+    },
+    {
+      "ocr": "w^onders",
+      "reading": "wonders"
+    },
+    {
+      "ocr": "suhdeacon",
+      "reading": "subdeacon"
+    },
+    {
+      "ocr": "suhdeacon",
+      "reading": "subdeacon"
+    },
+    {
+      "ocr": "suhdeacon",
+      "reading": "subdeacon"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "w^orld",
+      "reading": "world"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^hich,",
+      "reading": "which,"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^hole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "ne^vly",
+      "reading": "nevly"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "val^id,",
+      "reading": "valid,"
+    },
+    {
+      "ocr": "bles^sed",
+      "reading": "blessed"
+    },
+    {
+      "ocr": "flngers",
+      "reading": "fingers"
+    },
+    {
+      "ocr": "w^ill",
+      "reading": "will"
+    },
+    {
+      "ocr": "earries",
+      "reading": "carries"
+    },
+    {
+      "ocr": "trith",
+      "reading": "frith"
+    },
+    {
+      "ocr": "Sixtli",
+      "reading": "Sixth"
+    },
+    {
+      "ocr": "Jolin",
+      "reading": "John"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "Ripou",
+      "reading": "Ripon"
+    },
+    {
+      "ocr": "liuman",
+      "reading": "human"
+    }
+  ],
+  "text": "data/texts/ia-ambrosianliturgy00cathuoft.txt",
+  "sha256": "d763a6e15f30d80b6724d18d96b8c37da3d3414975ab204ecf52a93846c74b02",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aius",
+    "Anaphora",
+    "Atchley",
+    "Bahai",
+    "Bernried",
+    "Beroldus",
+    "Caecilia",
+    "Calimerius",
+    "Childermas",
+    "Childermass",
+    "Christophory",
+    "Clifton",
+    "Confitemini",
+    "Confractorium",
+    "Contestatio",
+    "Conventualibus",
+    "Counc",
+    "Dioecesanis",
+    "Ecclesiological",
+    "Ectene",
+    "Epiph'y",
+    "Exsultet",
+    "Gebhard",
+    "Gemma",
+    "Habaccuc",
+    "Halleluyah",
+    "Illatio",
+    "Immolatio",
+    "Ingressae",
+    "Kermanshah",
+    "Landulphi",
+    "Mandans",
+    "Offerenda",
+    "Offertorium",
+    "Palmsunday",
+    "Pascall",
+    "Plainsong",
+    "Procedamus",
+    "Protase",
+    "Psalmellus",
+    "Pss",
+    "Quinquagesima",
+    "Redditio",
+    "Sanctorale",
+    "Stanningley",
+    "Strack",
+    "Traditio",
+    "Transitorium",
+    "Trisagion",
+    "aliturgici",
+    "anaphora",
+    "burse",
+    "cantarium",
+    "censes",
+    "censing",
+    "confecta",
+    "confractoria",
+    "diaconal",
+    "divinorum",
+    "exceptato",
+    "fanon",
+    "halleluyah",
+    "liturgiology",
+    "mediolanensis",
+    "offertoria",
+    "pascall",
+    "praelegendum",
+    "preconisation",
+    "pridie",
+    "psalmelli",
+    "psalmellus",
+    "puerorum",
+    "purificatory",
+    "senatorium",
+    "senioris",
+    "sq",
+    "traditione",
+    "wk"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 23042,
+    "unknown": 95,
+    "readRate": 0.9959,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3474,
+      "tesseract": 202
+    },
+    "scripts": {
+      "latin": {
+        "words": 23042,
+        "unread": 95,
+        "readRate": 0.9959
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23035,
+        "unread": 95,
+        "readByList": 0,
+        "readRate": 0.9959
+      },
+      "la": {
+        "name": "Latin",
+        "words": 22,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      123
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 78,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E127: London: Cope and Fenwick, 1909; confirm on the title page"
+}

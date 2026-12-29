@@ -1,0 +1,121 @@
+{
+ "edition": "ia-bishopdoyle00macduoft",
+ "ia": "bishopdoyle00macduoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 53281,
+  "unknown": 53,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6480,
+   "tesseract": 61
+  },
+  "scripts": {
+   "latin": {
+    "words": 53281,
+    "unread": 53,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 53274,
+    "unread": 53,
+    "readByList": 0,
+    "readRate": 0.999
+   },
+   "fr": {
+    "name": "French",
+    "words": 7,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   251
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 147,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "O'Keeffe": 3,
+  "Graga": 2,
+  "Licerary": 1,
+  "Societ3": 1,
+  "Bioorapbfcal": 1,
+  "Ibfstorical": 1,
+  "IBubltn": 1,
+  "O'Hagan": 1,
+  "i4th": 1,
+  "underlease": 1,
+  "indivisable": 1,
+  "D'Alembert": 1,
+  "May'st": 1,
+  "Govenment": 1,
+  "ey2s": 1,
+  "exten-or": 1,
+  "therefreo": 1,
+  "elusions": 1,
+  "3oth": 1,
+  "tause": 1,
+  "venemous": 1,
+  "Sweeny": 1,
+  "dis-franchisement": 1,
+  "Audeon's": 1,
+  "disfran-chisement": 1,
+  "preceeding": 1,
+  "Bu": 1,
+  "degredation": 1,
+  "establis-ment": 1,
+  "extention": 1,
+  "counten": 1,
+  "establisment": 1,
+  "Anlgesey": 1,
+  "chatties": 1,
+  "ft": 1,
+  "Carrigtwo-hill": 1,
+  "Governmen-to": 1,
+  "2oth": 1,
+  "dwellinghouse": 1,
+  "busi-uess": 1,
+  "Parliamentry": 1,
+  "mee-t": 1,
+  "isth": 1,
+  "dustians": 1,
+  "O'Flynn": 1,
+  "MacDermott": 1,
+  "O'Donnell": 1,
+  "discom": 1,
+  "I2mo": 1,
+  "Tel": 1
+ }
+}

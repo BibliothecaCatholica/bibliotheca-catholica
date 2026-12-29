@@ -1,0 +1,144 @@
+{
+ "edition": "ia-anexplanationoft00kinkuoft",
+ "ia": "anexplanationoft00kinkuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 132246,
+  "unknown": 66,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 13906,
+   "tesseract": 233
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 532
+   },
+   "completeness": {
+    "ocr2Words": 131227,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 132246,
+    "ratio": 1.0078,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 132246,
+    "unread": 66,
+    "readRate": 0.9995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 132246,
+    "unread": 66,
+    "readByList": 0,
+    "readRate": 0.9995
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   413
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 25,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "tles": 3,
+  "Lateau": 2,
+  "rist": 2,
+  "humeral": 2,
+  "Molech": 2,
+  "begrudge": 2,
+  "thievery": 2,
+  "Txristimx": 1,
+  "McCLOSKEY": 1,
+  "McGOLRICK": 1,
+  "McDONNELL": 1,
+  "Command-raept": 1,
+  "tbe": 1,
+  "Walloween": 1,
+  "cation": 1,
+  "bir": 1,
+  "all-powermi": 1,
+  "ence": 1,
+  "yourse-lves": 1,
+  "lehem": 1,
+  "caravansaries": 1,
+  "Chris-tiaii": 1,
+  "emind": 1,
+  "intermarried": 1,
+  "ais": 1,
+  "infan": 1,
+  "sylvania": 1,
+  "G-odfathers": 1,
+  "Mazie": 1,
+  "Miz": 1,
+  "shou1": 1,
+  "Ke-demptorists": 1,
+  "purificator": 1,
+  "berretta": 1,
+  "patL-ntly": 1,
+  "Ex-reme": 1,
+  "tablespoon": 1,
+  "Cantata": 1,
+  "s-iid": 1,
+  "storekeeper": 1,
+  "clairvoyants": 1,
+  "cient": 1,
+  "Fredet's": 1,
+  "THIKTY-FIFTH": 1,
+  "li-ttle": 1,
+  "ishment": 1,
+  "puriticator": 1,
+  "Berretta": 1,
+  "Caravansary": 1,
+  "Humeral": 1,
+  "titlt": 1,
+  "ereutism": 1,
+  "TJte": 1,
+  "ie": 1,
+  "Ostensorium": 1,
+  "Pnrificator": 1,
+  "jjjj": 1,
+  "pei-sons": 1
+ }
+}

@@ -1,0 +1,719 @@
+{
+  "id": "ia-a601077300nortuoft",
+  "kind": "ocr-transcription",
+  "title": "A Visit to the Roman Catacombs",
+  "author": "J. Spencer Northcote",
+  "rights": "Public domain in the USA. First published 1877; the scanned printing is of 1877.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a601077300nortuoft",
+      "url": "https://archive.org/details/a601077300nortuoft",
+      "year": 1877,
+      "publisher": "London : Burns and Oates",
+      "ocr": "a601077300nortuoft_djvu.xml",
+      "ocrSha256": "a757f8bf9ceb94d30681b1ae246d43f6b56a018b087e38427350dafa331b265c",
+      "leaves": [
+        0,
+        195
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4865,
+          "tesseract": 56
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (56 of 4921 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 40348,
+  "unknownWords": 168,
+  "readRate": 0.9958,
+  "flaggedBlocks": 82,
+  "flagged": [
+    {
+      "block": 23,
+      "words": [
+        "Commendatore"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Merode"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "foims",
+        "Tharsicius"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Filocalus"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "centuries—Resem-blance",
+        "cotemporary"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "absidal"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Nomentana,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "sandpits"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "overlie",
+        "Nomentana,",
+        "sandpit.",
+        "quarryman",
+        "sandpits",
+        "sandpit",
+        "sandpit",
+        "metamorphose"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Ardeatina,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Nicomedes,",
+        "freedwomen;",
+        "Restutus"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "(collegia)"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "collegium,",
+        "(erani,",
+        "thiasi\\",
+        "illicita"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "inalienability"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Ostrianum,",
+        "Nomentana,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "scholce"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "friability",
+        "bisomus],"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "sandpits"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "copiata,",
+        "Jossarii."
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "arenarium",
+        "sandpit,",
+        "sandpit",
+        "sandpit,",
+        "sandpit",
+        "arenarium",
+        "arcnaritim",
+        "sandpit."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Tharsicius,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "encasing",
+        "Parian",
+        "Filocalus,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "aboveground,"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Parian",
+        "Filocalus;"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Cyriaca,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "divum",
+        "cucumeris)."
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "pozzolana",
+        "cotemporary",
+        "Sotterranear"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Ugonio"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "archi-tecture—was"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Nasones,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Constantinian"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "impar-",
+        "‘tial"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "'eminded"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "in-telligible,—with"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "jf",
+        "Elpizusa;"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "assus,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Nineve,",
+        "cotemporary,",
+        "cotemporary"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Nomentana."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Nomentana"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "ideographic"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Pao-an",
+        "Callisto."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Lapidarian"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "lapidarian",
+        "lapidaria"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "epigraphy",
+        "clarissima",
+        "epigraphy"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Ostrianum",
+        "Claudii,",
+        "Flavii,",
+        "Ulpii,",
+        "Aurelii,",
+        "dulcissimo,",
+        "conjugi",
+        "dulassimo,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 189,
+      "words": [
+        "Ostrianum,",
+        "epigraphy"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "PPA^ANTOC."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "EPflTA",
+        "HMfiN."
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Hygeia,",
+        "Stercorius,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Bolosa,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Amerimnus..."
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Kalemere,",
+        "Hilare."
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Lucifera..."
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Felicissima"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Celsinianus."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Matronata"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Gentianus,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Leontia",
+        "Syrica."
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "epigraphy,",
+        "Translatus",
+        "arcessitus",
+        "decessit",
+        "patisat,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "ulld",
+        "quereld^",
+        "Iczsione",
+        "epigraphy,",
+        "innocentice."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "epigraphy",
+        "epigraphy",
+        "epigraphy"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "©econlx"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Ardeatina."
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Callixti.\"",
+        "apsidal",
+        "Callixt-us."
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Tychis,",
+        "Elpidephorus,",
+        "Poly-neicus,",
+        "Nikasius,",
+        "Lupo,",
+        "Ethelrid,",
+        "Bonizo,",
+        "Presb.,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 275,
+      "words": [
+        "Suc-"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Successus",
+        "Repentinus."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Pontificalis",
+        "platoniam",
+        "Ccemeterio",
+        "Callixti."
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "epigraphy"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "acervis},",
+        "polyandrium,"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "arenarium"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "cotemporary",
+        "Astulfus,"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Bois-Ratier,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Hildebrandus,",
+        "Lupo,",
+        "scriniarius,",
+        "cursive"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Filocalus,",
+        "Vigilus"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "L^ETUS"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "quietain)."
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Damasine",
+        "Damasine"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "cotemporary,"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Pontificalis,",
+        "cantabo"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Kiprianus"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Ardeatina;",
+        "Ostrianum",
+        "Nomentana.",
+        "Sotterranea."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "RUFIN^E....",
+      "reading": "RUFINE...."
+    },
+    {
+      "ocr": "bon^s",
+      "reading": "bons"
+    }
+  ],
+  "text": "data/texts/ia-a601077300nortuoft.txt",
+  "sha256": "b13dcc8ad886209cc91586bd85d12a41afaba1914b4c22a9d15d08ea63fabc06",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 40348,
+    "unknown": 168,
+    "readRate": 0.9958,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4865,
+      "tesseract": 56
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 20
+      },
+      "completeness": {
+        "ocr2Words": 40472,
+        "shortLeaves": [
+          98
+        ],
+        "leavesLostText": [
+          98
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 40348,
+        "ratio": 0.9969,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 40348,
+        "unread": 168,
+        "readRate": 0.9958
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40343,
+        "unread": 168,
+        "readByList": 0,
+        "readRate": 0.9958
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      195
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 8,
+    "droppedHeadings": 12,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E101: London: Burns and Oates, 1877 (catalog record, unchecked); read the title page before using the credit"
+}

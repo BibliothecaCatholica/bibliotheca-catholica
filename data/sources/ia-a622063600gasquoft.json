@@ -1,0 +1,217 @@
+{
+  "id": "ia-a622063600gasquoft",
+  "kind": "ocr-transcription",
+  "title": "The Order of the Visitation : its spirit and its growth in England",
+  "author": "Francis Aidan Gasquet",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a622063600gasquoft",
+      "url": "https://archive.org/details/a622063600gasquoft",
+      "year": 1910,
+      "publisher": "London : Burns & Oates ; New York : Benziger Brothers",
+      "ocr": "a622063600gasquoft_djvu.xml",
+      "ocrSha256": "9ea997bb4c818f08938cfeb6e3e4bf7836064dae396675870c7e906083290b5b",
+      "leaves": [
+        0,
+        75
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1422,
+          "tesseract": 66
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 37 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (66 of 1488 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 11112,
+  "unknownWords": 6,
+  "readRate": 0.9995,
+  "flaggedBlocks": 5,
+  "flagged": [
+    {
+      "block": 21,
+      "words": [
+        "ON-THE-HlLL."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "BnSchard,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "com-nunicationi"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "regie,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "rb",
+        "U-timately,"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "illustnous",
+      "reading": "illustrious"
+    },
+    {
+      "ocr": "Li^e>",
+      "reading": "Lie>"
+    },
+    {
+      "ocr": "Supenor",
+      "reading": "Superior"
+    },
+    {
+      "ocr": "herselt",
+      "reading": "herself"
+    }
+  ],
+  "text": "data/texts/ia-a622063600gasquoft.txt",
+  "sha256": "1e40b325d8d405a81ac4a4dde9dca48bdf587fa26a26079fd9fd2e069c2ad91d",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Archconfraternity",
+    "Blandford",
+    "Bodenham",
+    "Bourbilly",
+    "Chaillot",
+    "Chantel",
+    "Clastre",
+    "Clenby",
+    "Collingridge",
+    "Coombes",
+    "Croxdale",
+    "Fremyot",
+    "Galerie",
+    "Garnham",
+    "Gillow",
+    "Grandin",
+    "Grou",
+    "Heugue",
+    "Hurard",
+    "Lulworth",
+    "Mansigny",
+    "Marquemont",
+    "Oporto",
+    "Picardie",
+    "Salvin",
+    "Sharrock",
+    "Shepton",
+    "Spetisbury",
+    "Stourton",
+    "Tunstall",
+    "Tunstall's",
+    "Vigo",
+    "Voiron",
+    "Walmer",
+    "Westbury-on-Trym",
+    "mortificaton",
+    "neice"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 11112,
+    "unknown": 6,
+    "readRate": 0.9995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1422,
+      "tesseract": 66
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 11265,
+        "shortLeaves": [
+          42
+        ],
+        "leavesLostText": [
+          42
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 11112,
+        "ratio": 0.9864,
+        "leavesMissingRuns": [
+          42
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 11112,
+        "unread": 6,
+        "readRate": 0.9995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 11094,
+        "unread": 5,
+        "readByList": 0,
+        "readRate": 0.9995
+      },
+      "fr": {
+        "name": "French",
+        "words": 19,
+        "unread": 1,
+        "readByList": 4,
+        "readRate": 0.9474
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      75
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 37,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E141: London: Burns & Oates; New York: Benziger Brothers, 1910; confirm on the title page"
+}

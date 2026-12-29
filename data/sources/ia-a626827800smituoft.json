@@ -1,0 +1,203 @@
+{
+  "id": "ia-a626827800smituoft",
+  "kind": "ocr-transcription",
+  "title": "Newman's Relation to Modernism",
+  "author": "Sydney F. Smith",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a626827800smituoft",
+      "url": "https://archive.org/details/a626827800smituoft",
+      "year": 1912,
+      "publisher": "[London : s.n.",
+      "ocr": "a626827800smituoft_djvu.xml",
+      "ocrSha256": "4c166a4b5b6f91d1734d9920dc581f7f9928239b56e3b770cea1e0fb98e70bf6",
+      "leaves": [
+        0,
+        25
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 673,
+          "tesseract": 9
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (9 of 682 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 6620,
+  "unknownWords": 15,
+  "readRate": 0.9977,
+  "flaggedBlocks": 12,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "pinning"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Pascendi,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Edouard",
+        "dogme"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "pragmatic",
+        "pragmatic"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Creatrice\""
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "(Lockian)",
+        "Lockian"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "solipsism,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Toohey,1"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "pragmatic"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Pascendi,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Pfleiderer."
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "\"Pascendi.'1"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "w*hen",
+      "reading": "when"
+    }
+  ],
+  "text": "data/texts/ia-a626827800smituoft.txt",
+  "sha256": "b3d74d11f9fc705917cc17a1854e0552ebad8e1da1c7de02bb578d95acdaabe5",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 6620,
+    "unknown": 15,
+    "readRate": 0.9977,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 673,
+      "tesseract": 9
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 6621,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 6620,
+        "ratio": 0.9998,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 6619,
+        "unread": 15,
+        "readRate": 0.9977
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6620,
+        "unread": 15,
+        "readByList": 0,
+        "readRate": 0.9977
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      25
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E209: printing to be read from the title page (catalog year 1912); confirm on the title page"
+}

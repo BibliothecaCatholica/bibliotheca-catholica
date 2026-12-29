@@ -1,0 +1,632 @@
+{
+  "id": "ia-alittletreatiseo00robeuoft",
+  "kind": "ocr-transcription",
+  "title": "A little treatise on the little virtues : written originally in Italian",
+  "author": "Giovanni Battista Roberti",
+  "rights": "Public domain in the USA. First published 1860; the scanned printing is of 1860.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "alittletreatiseo00robeuoft",
+      "url": "https://archive.org/details/alittletreatiseo00robeuoft",
+      "year": 1860,
+      "publisher": "New York : Catholic Publication Society",
+      "ocr": "alittletreatiseo00robeuoft_djvu.xml",
+      "ocrSha256": "56997d2e009d0783b9001aa7569754ae71ae0c7d15b2fb8bd9f478b5e362c6e9",
+      "leaves": [
+        0,
+        199
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4161,
+          "tesseract": 85
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 4246 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 24546,
+  "unknownWords": 69,
+  "readRate": 0.9972,
+  "flaggedBlocks": 52,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Ico"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Cdjjmiu"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Yallois:"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Pla-cenza,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "solici",
+        "forsees"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "ill-tem"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "affix",
+        "supportantes"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "}ier"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "condense"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "iirst"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "weighest"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "we-eping;"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Gaudere",
+        "gaudentibus,",
+        "flentibus."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "peregrinu3",
+        "niatria",
+        "Ixviii.]"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "fraterni-"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "fraternitatis,)"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "gentem",
+        "syn-ayoyam",
+        "cedijicavit",
+        "Chananean"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "benefcceritis",
+        "bencfaciunt,",
+        "facumt."
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "indis",
+        "indis-pensably"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Jife-"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "14th..Hi-commend"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "kncnvn"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Marg."
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "cct"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Marg."
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Marg."
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "be-tweon",
+        "ence"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "BU-sscd"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "plore,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "wL"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "plore,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Marg."
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "d'c."
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "occ."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "ecstacies"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "adorest"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Sexigesima,",
+        "Quinquagesima",
+        "gence"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "gence"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "gence"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "gence"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "gence"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "tlic-se"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "tae"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "tached"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "mer-cles,"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "palpitated,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Mechtilda"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "tft",
+        "Etcrq",
+        "r«j"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "gq"
+      ]
+    }
+  ],
+  "corrections": 40,
+  "correctionList": [
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "disagreeahle",
+      "reading": "disagreeable"
+    },
+    {
+      "ocr": "ohliging",
+      "reading": "obliging"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "soundesf",
+      "reading": "soundest"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hent",
+      "reading": "bent"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "diseiple",
+      "reading": "disciple"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "aftability",
+      "reading": "affability"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "tbis",
+      "reading": "this"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "ohtain",
+      "reading": "obtain"
+    },
+    {
+      "ocr": "wisli",
+      "reading": "wish"
+    },
+    {
+      "ocr": "hlessed",
+      "reading": "blessed"
+    },
+    {
+      "ocr": "ohtain",
+      "reading": "obtain"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Communieate",
+      "reading": "Communicate"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "iudignities",
+      "reading": "indignities"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "wonldst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "amiahle",
+      "reading": "amiable"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "uare",
+      "reading": "hare"
+    },
+    {
+      "ocr": "Arnen",
+      "reading": "Amen"
+    }
+  ],
+  "text": "data/texts/ia-alittletreatiseo00robeuoft.txt",
+  "sha256": "74913ee32d06de867e93eddd9132dab6b4f0fe362653cf43043e6cb3b7eab1c8",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 24546,
+    "unknown": 69,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4161,
+      "tesseract": 85
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 276
+      },
+      "completeness": {
+        "ocr2Words": 24537,
+        "shortLeaves": [
+          187,
+          188
+        ],
+        "leavesLostText": [
+          187,
+          188
+        ],
+        "leavesOutOfOrder": [
+          188
+        ],
+        "outputWords": 24546,
+        "ratio": 1.0004,
+        "leavesMissingRuns": [
+          187,
+          188
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 24546,
+        "unread": 69,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24527,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9
+      },
+      "la": {
+        "name": "Latin",
+        "words": 9,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8889
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      199
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E187: New York: Catholic Publication Society, 1860; confirm on the title page"
+}

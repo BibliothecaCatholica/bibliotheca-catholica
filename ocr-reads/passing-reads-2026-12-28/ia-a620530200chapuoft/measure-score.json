@@ -1,0 +1,113 @@
+{
+ "edition": "ia-a620530200chapuoft",
+ "ia": "a620530200chapuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23705,
+  "unknown": 43,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3517,
+   "tesseract": 80
+  },
+  "scripts": {
+   "latin": {
+    "words": 23705,
+    "unread": 43,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23700,
+    "unread": 43,
+    "readByList": 0,
+    "readRate": 0.9982
+   },
+   "la": {
+    "name": "Latin",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   127
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 30,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Coryphaeus": 2,
+  "ivfpytta": 1,
+  "communione": 1,
+  "dcfinit": 1,
+  "en-thronization": 1,
+  "Coryphcviis": 1,
+  "Sophro-nitis": 1,
+  "vaw": 1,
+  "araiov": 1,
+  "edhesis": 1,
+  "hct": 1,
+  "apo-crisiarii": 1,
+  "provectionem": 1,
+  "Se'rgius": 1,
+  "wellknown": 1,
+  "Apos-tolic": 1,
+  "expres": 1,
+  "unine": 1,
+  "Prankish": 1,
+  "uWe": 1,
+  "typiis": 1,
+  "fortythree": 1,
+  "them-sen>erf": 1,
+  "ie": 1,
+  "cessor": 1,
+  "ob-tinate": 1,
+  "6yoQ": 1,
+  "irpEafivrdrvQ": 1,
+  "PvprjG": 1,
+  "caroffroXucijs": 1,
+  "ap\\iepu-ra-wraroe": 1,
+  "Tipoecpoc": 1,
+  "TrpwraTTooroXoc": 1,
+  "menUonsTlie": 1,
+  "contradicier": 1,
+  "coryphaeus": 1,
+  "oiKovpeviky": 1,
+  "apxtirotpivty": 1,
+  "znApocrisiarhis": 1,
+  "soremote": 1,
+  "CEcu-menical": 1,
+  "diimius": 1
+ }
+}

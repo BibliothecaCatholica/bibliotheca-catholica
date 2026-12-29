@@ -1,0 +1,1033 @@
+{
+  "id": "ia-a611511500ullauoft",
+  "kind": "ocr-transcription",
+  "title": "The Immaculate Conception of the Mother of God",
+  "author": "William Bernard Ullathorne",
+  "rights": "Public domain in the USA. First published 1855; the scanned printing is of 1855.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a611511500ullauoft",
+      "url": "https://archive.org/details/a611511500ullauoft",
+      "year": 1855,
+      "publisher": "London : Richardson and Son",
+      "ocr": "a611511500ullauoft_djvu.xml",
+      "ocrSha256": "e656788c36d244eb7a608b9bc8dd44b7b107bd88ed1e382b99e14a6975d60894",
+      "leaves": [
+        0,
+        251
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7693,
+          "tesseract": 112
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (112 of 7805 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 59771,
+  "unknownWords": 226,
+  "readRate": 0.9962,
+  "flaggedBlocks": 123,
+  "flagged": [
+    {
+      "block": 33,
+      "words": [
+        "Smyrn.]"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Collyridians"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Gyp."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Selucia,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Cellier."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Conceptu"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "sinnner,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Mordechai"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "extatic"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "exem-",
+        "39—41-plified"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "ordi-mary"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "daugh-",
+        "Nativit."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "matronage"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "predesti-"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "carnate,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Smyrneans"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "tery"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Tryp.",
+        "Cyp.",
+        "Livore",
+        "Klee.",
+        "Cyp-",
+        "Billuart,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Naclantius,",
+        "Scriboas"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "apostacies"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Immac."
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Richardus,",
+        "Primasius,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "mis-chjef"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "commingle"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "debilities,",
+        "beforetimes"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "accumu-lation.of"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "lythe"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Annunciat."
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Eucolog.",
+        "Menolog."
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Interdictione",
+        "Arboris.]"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Enarrat."
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Collyridians"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Cosoparis,",
+        "Sobe,",
+        "Sobe"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Capponi",
+        "Divinit."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Divinit."
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Mansi",
+        "Mazzola,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Martene,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Seriu."
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "disobe-diencc"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Deiparce",
+        "Conceptu",
+        "Gueranger.]"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Gallandi,",
+        "Morcelli,",
+        "VVoog,",
+        "Gallandi"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Firmicus,**"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Samosat."
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Diolog.",
+        "Tryphone."
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Finnic.",
+        "prophan."
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "putridity"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Jerusal."
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "pascit",
+        "Gallandi,"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Imperfec."
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Annunciat."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Gallandi,"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Marracci",
+        "Mariali.]"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Dormitione"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Conceptu"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "assertors"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Conceptu"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Imran.",
+        "Imran,",
+        "Imran,",
+        "Imran"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Marracci,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Gelali"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Gelali,",
+        "Gelaleddin",
+        "Mahalli,",
+        "Hossein",
+        "Cotada"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Mahommetans"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Marraccl,",
+        "Alcorani",
+        "Refutatio,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "D'Herbelot,",
+        "Marracci.",
+        "D'Herbelot,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "D'Herbelot,",
+        "Lethaif,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Ishac,",
+        "Ayesha,",
+        "Ishac",
+        "Ayesha,"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Lutheri",
+        "Postillæ.",
+        "Argentoratl",
+        "Gcorgium",
+        "Ulricum",
+        "Adlanum,"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "unmis-tak"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "immiscuit,",
+        "admittit"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Sfondrato,",
+        "Vindicata.]"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Premonstratenses"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Bromyard,"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "assertors"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Domi-me"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Spondanus",
+        "Sfrondato"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Lanuza,",
+        "Grenada,",
+        "Nieremberg"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "7nnocentia"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Aldine",
+        "Gigli",
+        "Bandello",
+        "Castelnovo."
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Vindicata.",
+        "Nieremberg.",
+        "Gigli"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Deiparse",
+        "Conceptu,",
+        "Dogmatica",
+        "Deflnitione,",
+        "sertim",
+        "Scholam",
+        "Thomisticam",
+        "Institutum"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Superstitiosa",
+        "Timiditate",
+        "Vitauda,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Typic",
+        "Typic"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Typic"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Gueranger,",
+        "Morinus",
+        "imprecated",
+        "Thd"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Memoire",
+        "Immaculd",
+        "Bibliothec.",
+        "ordinat."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Collec."
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Completus"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Sfronduto,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Helsinus,",
+        "Helsinus"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "cer-"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Helsinus,",
+        "Helsinus",
+        "Helsinus"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Mepham,",
+        "superadd"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "Lyndwood.",
+        "Provinciate.]"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Gorham,"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Vincartius"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Helsi-nus's",
+        "Abbatum."
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Chappe,",
+        "Lernercier,"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Fundamenti,"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Consulanum.]"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Ratisbonne.",
+        "Ratisbonne"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Spondanus",
+        "Harduin."
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Pallavicini,",
+        "Harduin."
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Sy-nod.\"f"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Bandello",
+        "Castelnovo"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Nogarolis,",
+        "Helsinus,",
+        "Nogarolis."
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Nogarolis,",
+        "Quignonez,",
+        "Gaguini,",
+        "Helsinus,]"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Sanctissimi",
+        "argumento",
+        "immaculato",
+        "Conceptu."
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "scru-me",
+        "Fornari."
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Macchi,"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Commonitorium"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "assertor"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "immortalize",
+        "embroilment"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "inconsisten-."
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "culate",
+        "gelical"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Pro-testantism—it"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Lerin.",
+        "Commonitorium."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Helsinus"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "il-liam",
+        "Helsinus",
+        "Helsinus",
+        "Egelsinus.",
+        "Stigand",
+        "Stigand",
+        "Egelsinus"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Egelsinus,",
+        "Egelsinus",
+        "Egelsinus"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Pilgrimu-e"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Salette"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Heigham."
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Farleigh,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Crowther,",
+        "Eremite"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "soiil",
+      "reading": "soul"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "eause",
+      "reading": "cause"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "Donai",
+      "reading": "Dona"
+    },
+    {
+      "ocr": "hetween",
+      "reading": "between"
+    },
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "Epiphanins",
+      "reading": "Epiphanius"
+    },
+    {
+      "ocr": "Gerrnanus",
+      "reading": "Germanus"
+    },
+    {
+      "ocr": "beautitul",
+      "reading": "beautiful"
+    },
+    {
+      "ocr": "hoth",
+      "reading": "both"
+    },
+    {
+      "ocr": "cles",
+      "reading": "des"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    }
+  ],
+  "text": "data/texts/ia-a611511500ullauoft.txt",
+  "sha256": "de8616fb801826e910df37ca238f1f25b812f9045a897a44724c0b0439ff335e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 59771,
+    "unknown": 226,
+    "readRate": 0.9962,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7693,
+      "tesseract": 112
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 17
+      },
+      "completeness": {
+        "ocr2Words": 59801,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 59771,
+        "ratio": 0.9995,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 59771,
+        "unread": 226,
+        "readRate": 0.9962
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 59753,
+        "unread": 226,
+        "readByList": 0,
+        "readRate": 0.9962
+      },
+      "la": {
+        "name": "Latin",
+        "words": 13,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      251
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E125: London: Richardson and Son, 1855 (catalog record, unchecked); read the title page before using the credit"
+}

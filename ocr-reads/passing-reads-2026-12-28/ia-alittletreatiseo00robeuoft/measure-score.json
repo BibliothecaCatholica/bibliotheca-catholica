@@ -1,0 +1,167 @@
+{
+ "edition": "ia-alittletreatiseo00robeuoft",
+ "ia": "alittletreatiseo00robeuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 24554,
+  "unknown": 68,
+  "readRate": 0.9972,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4169,
+   "tesseract": 77
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 277
+   },
+   "completeness": {
+    "ocr2Words": 24537,
+    "shortLeaves": [
+     187,
+     188
+    ],
+    "leavesLostText": [
+     187,
+     188
+    ],
+    "leavesOutOfOrder": [
+     188
+    ],
+    "outputWords": 24554,
+    "ratio": 1.0007,
+    "leavesMissingRuns": [
+     187,
+     188
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 24554,
+    "unread": 68,
+    "readRate": 0.9972
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 24535,
+    "unread": 66,
+    "readByList": 0,
+    "readRate": 0.9973
+   },
+   "fr": {
+    "name": "French",
+    "words": 10,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.9
+   },
+   "la": {
+    "name": "Latin",
+    "words": 9,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8889
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   199
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "gence": 5,
+  "Marg": 4,
+  "ble": 3,
+  "plore": 2,
+  "Ico": 1,
+  "Cdjjmiu": 1,
+  "Yallois": 1,
+  "Pla-cenza": 1,
+  "solici": 1,
+  "forsees": 1,
+  "ill-tem": 1,
+  "affix": 1,
+  "supportantes": 1,
+  "ier": 1,
+  "condense": 1,
+  "iirst": 1,
+  "weighest": 1,
+  "we-eping": 1,
+  "Gaudere": 1,
+  "gaudentibus": 1,
+  "flentibus": 1,
+  "peregrinu3": 1,
+  "niatria": 1,
+  "Ixviii": 1,
+  "fraterni": 1,
+  "fraternitatis": 1,
+  "gentem": 1,
+  "syn-ayoyam": 1,
+  "cedijicavit": 1,
+  "Chananean": 1,
+  "benefcceritis": 1,
+  "bencfaciunt": 1,
+  "facumt": 1,
+  "indis": 1,
+  "indis-pensably": 1,
+  "Jife": 1,
+  "14th..Hi-commend": 1,
+  "kncnvn": 1,
+  "cct": 1,
+  "be-tweon": 1,
+  "ence": 1,
+  "BU-sscd": 1,
+  "wL": 1,
+  "d'c": 1,
+  "occ": 1,
+  "ecstacies": 1,
+  "adorest": 1,
+  "Sexigesima": 1,
+  "Quinquagesima": 1,
+  "tlic-se": 1,
+  "tae": 1,
+  "tached": 1,
+  "mer-cles": 1,
+  "palpitated": 1,
+  "Mechtilda": 1,
+  "tft": 1,
+  "Etcrq": 1,
+  "gq": 1
+ }
+}

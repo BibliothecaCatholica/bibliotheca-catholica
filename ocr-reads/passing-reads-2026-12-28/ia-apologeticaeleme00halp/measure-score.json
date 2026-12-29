@@ -1,0 +1,146 @@
+{
+ "edition": "ia-apologeticaeleme00halp",
+ "ia": "apologeticaeleme00halp",
+ "readGate": {
+  "gate": 0.995,
+  "words": 35773,
+  "unknown": 66,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3351,
+   "tesseract": 82
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 20
+   },
+   "completeness": {
+    "ocr2Words": 35699,
+    "shortLeaves": [],
+    "leavesLostText": [
+     1,
+     151
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 35773,
+    "ratio": 1.0021,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 35773,
+    "unread": 66,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 35773,
+    "unread": 66,
+    "readByList": 0,
+    "readRate": 0.9982
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   153
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 13,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "modem": 4,
+  "impotency": 2,
+  "philosophists": 2,
+  "averments": 2,
+  "Devivier": 2,
+  "Sopyngiii": 1,
+  "tntry": 1,
+  "KXa": 1,
+  "Apologetica": 1,
+  "hereinafter": 1,
+  "reinlessly": 1,
+  "maximized": 1,
+  "dastard-liness": 1,
+  "Zbcve": 1,
+  "averment": 1,
+  "prescind": 1,
+  "scarified": 1,
+  "antedates": 1,
+  "simulacra": 1,
+  "Jehova": 1,
+  "irrefutably": 1,
+  "irrefutability": 1,
+  "Deleg": 1,
+  "incomprehensibilities": 1,
+  "illumineth": 1,
+  "Fausset": 1,
+  "feelingless": 1,
+  "securest": 1,
+  "antagonizes": 1,
+  "Salvific": 1,
+  "teachership": 1,
+  "sub-stantiality": 1,
+  "Buchner": 1,
+  "Moleschott": 1,
+  "Loewenthal": 1,
+  "provable": 1,
+  "Cate-chism—that": 1,
+  "forceps": 1,
+  "interstellar": 1,
+  "triturated": 1,
+  "disrupts": 1,
+  "slavering": 1,
+  "obli-gating": 1,
+  "nullified": 1,
+  "demurrers": 1,
+  "foundationless": 1,
+  "credentialed": 1,
+  "an-tagonizes": 1,
+  "igfno-minious": 1,
+  "rebuttal": 1,
+  "sciolists": 1,
+  "affix": 1,
+  "praeterea": 1,
+  "Phaedrus": 1,
+  "Hettinger": 1,
+  "Deacidified": 1,
+  "Oxide": 1,
+  "PreservationTechnologies": 1,
+  "Cranberry": 1
+ }
+}

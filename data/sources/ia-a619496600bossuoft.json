@@ -1,0 +1,243 @@
+{
+  "id": "ia-a619496600bossuoft",
+  "kind": "ocr-transcription",
+  "title": "An Exposition of the Doctrine of the Catholic Church",
+  "author": "Jacques-Bénigne Bossuet",
+  "rights": "Public domain in the USA. First published 1845; the scanned printing is of 1845.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a619496600bossuoft",
+      "url": "https://archive.org/details/a619496600bossuoft",
+      "year": 1845,
+      "publisher": "[London : J. Darling",
+      "ocr": "a619496600bossuoft_djvu.xml",
+      "ocrSha256": "b10d32533afa73de7384405834caedfb123c255192037c6f20b91732a70a3bf3",
+      "leaves": [
+        0,
+        49
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1730,
+          "tesseract": 19
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (19 of 1749 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 20145,
+  "unknownWords": 27,
+  "readRate": 0.9987,
+  "flaggedBlocks": 18,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Dangeau,"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Condom,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Bausset",
+        "Justificatives.\""
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Monglat,",
+        "Charenton,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "orandus"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "manducation,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "manducation"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Peace-Oifering,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "incontestibly,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "innovate"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "manducation."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "manducation,",
+        "manducation,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "chapte-r",
+        "Vertueil",
+        "Vertueil",
+        "Vertueil,",
+        "Vertueil,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "innovating"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Charenton,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "extravagancies,",
+        "Charenton",
+        "extravagancies,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Charenton"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Vitre"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "Catholie",
+      "reading": "Catholic"
+    }
+  ],
+  "text": "data/texts/ia-a619496600bossuoft.txt",
+  "sha256": "f1139985f9b772a4be1e804259ef9c3dfb0a3dbcc4dd2282a5e4a27ecbf4567e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 20145,
+    "unknown": 27,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1730,
+      "tesseract": 19
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 8
+      },
+      "completeness": {
+        "ocr2Words": 20108,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 20145,
+        "ratio": 1.0018,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 20145,
+        "unread": 27,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20145,
+        "unread": 27,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      49
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E120: London: J. Darling, 1845 (catalog record, unchecked); read the title page before using the credit"
+}

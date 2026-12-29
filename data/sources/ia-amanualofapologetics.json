@@ -1,0 +1,890 @@
+{
+  "id": "ia-amanualofapologetics",
+  "kind": "ocr-transcription",
+  "title": "A manual of apologetics",
+  "author": "Franz Xavier Jos., b. Koch",
+  "rights": "Public domain in the USA. First published 1915; the scanned printing is of 1915.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "AManualOfApologetics",
+      "url": "https://archive.org/details/AManualOfApologetics",
+      "year": 1915,
+      "publisher": "New York, J. F. Wagner",
+      "ocr": "AManualOfApologetics_djvu.xml",
+      "ocrSha256": "56f5d8a999c78a1258f7cc49d8cc09c9fb3d2371ea88dbae6a4fee1b2f766710",
+      "leaves": [
+        0,
+        232
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8857,
+          "tesseract": 52
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 311 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 8909 lines). The scanner's \"Digitized by Google\" stamp was dropped on 254 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 75326,
+  "unknownWords": 72,
+  "readRate": 0.999,
+  "flaggedBlocks": 55,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "atjhttp:",
+        "qooqle."
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "visualiz-ing"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Seisenherger,",
+        "Gviliza-tion;"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "ZeOy",
+        "iranjp,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "(Zev*,",
+        "noipa,",
+        "warhip,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "(Prolegomenes"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "fejticio,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "cohsciousness",
+        "thatit"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "meteorites"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Bruy",
+        "(Peschs",
+        "Leb"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "M'ddler,",
+        "Helmholte,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "BdeaaBcu,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "teur^a*,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Δεύς"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "barä,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "fi6vo"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Dubois-Reytnond"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Buchner's"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "palaentol-ogy"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "caenozoic",
+        "Quater-nary"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "zoölogique"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Butnuller,"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Inns-bruck"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "craniologi-cal"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "self-con-sciousness"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "self-con-sciousness"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Hamito-Semitic"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Prestwick,"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "ßiß\\la,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Paralipo-mena),"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Wriviaral."
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Carlsruhe,"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "leiderer,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Bphraemi"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Ulfilas,"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Patiss,",
+        "asscribe"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Pfleiderer"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Grotthuss.)"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "0eo<f>6posf",
+        "(xpurrot6ko",
+        "(OcotSkos)."
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "(0€otoko$),"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "iirlffKOTrot",
+        "ivlcKoxoi",
+        "vpeaßÜTcpoi."
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "ἐπλακοντος"
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "KXfjpoj,"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "Jodi.)"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Samo"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "gos-]"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "Lir.,"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "Het-tinger,"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Jarcke,"
+      ]
+    },
+    {
+      "block": 1172,
+      "words": [
+        "Euty"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "repu-]"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "rwv",
+        "Moca",
+        "diro<rr6\\(ov"
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "knowl-]"
+      ]
+    },
+    {
+      "block": 1272,
+      "words": [
+        "hr"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "Inquigi-tion."
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "expeet",
+      "reading": "expect"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Otten",
+      "reading": "Often"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Mana",
+      "reading": "Maria"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Pali",
+      "reading": "Pall"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Harari",
+      "reading": "Haran"
+    },
+    {
+      "ocr": "Beli",
+      "reading": "Bell"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "Hamack",
+      "reading": "Harnack"
+    },
+    {
+      "ocr": "fhat",
+      "reading": "that"
+    },
+    {
+      "ocr": "God*s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "cr^ed",
+      "reading": "cred"
+    }
+  ],
+  "text": "data/texts/ia-amanualofapologetics.txt",
+  "sha256": "07a1d3da57930202372c35b1a30a2228bd309dc3d686b7b20cfab717e29a1a79",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accadians",
+    "Adapa",
+    "Aeol",
+    "Ahura",
+    "Akkadians",
+    "Alloho",
+    "Alluvium",
+    "Amarna",
+    "Angro-Mainzus",
+    "Apologetica",
+    "Argenteus",
+    "Assyriologists",
+    "Aveling",
+    "Baer",
+    "Bagshawe",
+    "Barnabae",
+    "Baur",
+    "Becquerel",
+    "Bezae",
+    "Biblia",
+    "Biolog",
+    "Bougaud",
+    "Bousset",
+    "Branko",
+    "Braun",
+    "Burdach",
+    "Büchner",
+    "Cantabrigensis",
+    "Carolingians",
+    "Catechismus",
+    "Chrestus",
+    "Christianae",
+    "Chrysostum",
+    "Chwolson",
+    "Claramontanus",
+    "Cobbet",
+    "Colot",
+    "Congregatio",
+    "Cro-Magnon",
+    "Cyrill",
+    "Czech",
+    "Daumer",
+    "Delbrück",
+    "Demonstr",
+    "Devivier-Messmer",
+    "Dianus",
+    "Diupiter",
+    "Diuturnum",
+    "Divpater",
+    "Dreyer",
+    "Driesch",
+    "Driscoll",
+    "Dyaus-Pitar",
+    "Dyaus-pitar",
+    "Dyu",
+    "Düsseldorf",
+    "Eckermann",
+    "Edrisi",
+    "Egyptologists",
+    "Einleitung",
+    "Erinyes",
+    "Euler",
+    "Eulog",
+    "Fairbanks",
+    "Febronianism",
+    "Finno-Hungarian",
+    "Flamare",
+    "Fordyce",
+    "Fouard",
+    "Fraas",
+    "Freiheit",
+    "Freyr",
+    "Galle",
+    "Gedalia",
+    "Geike",
+    "Gespr",
+    "Gigot",
+    "Gilgamesh",
+    "Gott",
+    "Grisar",
+    "Günther",
+    "Halpin",
+    "Harpe",
+    "Hasert",
+    "Heis",
+    "Hellenes",
+    "Herakles",
+    "Herschel",
+    "Hexahemeron",
+    "Hindustani",
+    "Hommel",
+    "Igdrasil",
+    "Iluh",
+    "Immortale",
+    "Indology",
+    "Indra",
+    "Iubmel",
+    "Iumal",
+    "Iumalu",
+    "Jach",
+    "Janduno",
+    "Jouin",
+    "Julianum",
+    "Jurassic",
+    "Jörnungandr",
+    "Kalkhoff",
+    "Kane",
+    "Kannstatt",
+    "Kaulen",
+    "Kessler",
+    "Khoda",
+    "Khut",
+    "Kiel",
+    "Klaatsch",
+    "Klug",
+    "Knowability",
+    "Kollmann",
+    "Kossuth",
+    "Krapina",
+    "Kritisch",
+    "Kronos",
+    "Krüger",
+    "Kurdish",
+    "Lanslots",
+    "Lernaean",
+    "Libyan",
+    "Lyell",
+    "Machabaeus",
+    "Manx",
+    "Marheineke",
+    "Martindale",
+    "Mashiach",
+    "Masorah",
+    "Masoretes",
+    "Mauer",
+    "Maurenbrecher",
+    "Mausbach",
+    "Mazdao",
+    "McGloin",
+    "Memorab",
+    "Metaphys",
+    "Moigno",
+    "Moleschott",
+    "Moustier",
+    "Muckermann",
+    "Muhammed",
+    "Murri",
+    "Naturgeschichte",
+    "Naulette",
+    "Neandertal",
+    "Nicaeno-Constantinopolitanum",
+    "Nomistic",
+    "Novosiolka",
+    "Oed",
+    "Offenbarung",
+    "Optimus",
+    "Ornith",
+    "Oscan",
+    "Palaeontological",
+    "Palaeontologists",
+    "Parerga",
+    "Pascendi",
+    "Peshitto",
+    "Peyzeck",
+    "Praescr",
+    "Prakrit",
+    "Prax",
+    "Protoevangelium",
+    "Quaternary",
+    "Rahu",
+    "Ranke",
+    "Raupert",
+    "Reimarus",
+    "Reinke",
+    "Rietschel",
+    "Ruhr",
+    "Ruville",
+    "Rütemeyer",
+    "Schanz",
+    "Schenkel",
+    "Scherr",
+    "Serbo-Croatian",
+    "Shaddai",
+    "Siebeck",
+    "Siemens",
+    "Sindi",
+    "Sipka",
+    "Slavonian",
+    "Sozomenus",
+    "Spalding",
+    "Splendeurs",
+    "Steck",
+    "Steudel",
+    "Tetrapla",
+    "Thein",
+    "Theorie",
+    "Thora",
+    "Thurston",
+    "Tigre",
+    "Tiw",
+    "Triassic",
+    "Trinil",
+    "Tungusic",
+    "Turanian",
+    "Tye",
+    "Ugrian-Finnish",
+    "Ural-Altaic",
+    "Usteri",
+    "Varuna",
+    "Vespas",
+    "Vogt",
+    "Warenfels",
+    "Weinel",
+    "Welträtsel",
+    "Westöstlicher",
+    "Wiesner",
+    "Wissenschaft",
+    "Wolfdietrich",
+    "Wuotan",
+    "Zahm",
+    "Zentralblatt",
+    "Ziegler",
+    "Zittel",
+    "Zoönomia",
+    "accredit",
+    "aeternitatis",
+    "als",
+    "amiseramus",
+    "amphibia",
+    "apostolicam",
+    "aseity",
+    "automated",
+    "azoic",
+    "biogenetic",
+    "brachiopods",
+    "brevia",
+    "bullae",
+    "centimetres",
+    "centralize",
+    "cervical",
+    "charismatic",
+    "classifies",
+    "clerico",
+    "cranial",
+    "crystallization",
+    "deuterocanonical",
+    "deva",
+    "devas",
+    "dievas",
+    "diewas",
+    "diews",
+    "digitize",
+    "diluvial",
+    "dyu",
+    "eligentes",
+    "entropy",
+    "ethnography",
+    "facticius",
+    "fulminates",
+    "grapevine",
+    "guda",
+    "guidelines",
+    "heteronomous",
+    "heteronomy",
+    "humus",
+    "hyle",
+    "hylozoism",
+    "incomprehensibilis",
+    "ineffabilis",
+    "marginalia",
+    "mesozoic",
+    "monophyletic",
+    "mow",
+    "munerum",
+    "nabhal",
+    "nebulae",
+    "nomistic",
+    "orang-utang",
+    "palaeozoic",
+    "palimpsest",
+    "papyri",
+    "pedagogics",
+    "phie",
+    "praescr",
+    "prehensile",
+    "proanthropos",
+    "prohibitorum",
+    "prosimiae",
+    "protocanonical",
+    "quadata",
+    "qualitative",
+    "rectorial",
+    "reeligentes",
+    "relegendo",
+    "religati",
+    "religerent",
+    "rescriptus",
+    "retractarent",
+    "sata",
+    "sist",
+    "tation",
+    "thermodynamics",
+    "tivar",
+    "undulatory",
+    "versio",
+    "vertebra",
+    "vertebrate",
+    "vulgata",
+    "watchmaker",
+    "watermark",
+    "wifman"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 75326,
+    "unknown": 72,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8857,
+      "tesseract": 52
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 24
+      },
+      "completeness": {
+        "ocr2Words": 75058,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          34,
+          39,
+          41,
+          50,
+          93,
+          108,
+          136,
+          153,
+          179
+        ],
+        "outputWords": 75326,
+        "ratio": 1.0036,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 75320,
+        "unread": 70,
+        "readRate": 0.9991
+      },
+      "grc": {
+        "words": 6,
+        "unread": 2,
+        "unreadForms": {
+          "Δεύς": 1,
+          "ἐπλακοντος": 1
+        },
+        "readRate": 0.6667
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 75249,
+        "unread": 70,
+        "readByList": 0,
+        "readRate": 0.9991
+      },
+      "de": {
+        "name": "German",
+        "words": 39,
+        "unread": 0,
+        "readByList": 6,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 20,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 14,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      232
+    ],
+    "scanStamps": {
+      "linesDropped": 254,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 311,
+    "foreignWords": {},
+    "droppedBodyLines": 22,
+    "droppedHeadings": 2,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E198: New York, J. F. Wagner, 1915; confirm on the title page"
+}

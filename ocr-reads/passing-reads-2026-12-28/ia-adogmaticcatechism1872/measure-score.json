@@ -1,0 +1,160 @@
+{
+ "edition": "ia-adogmaticcatechism1872",
+ "ia": "ADogmaticCatechism1872",
+ "readGate": {
+  "gate": 0.995,
+  "words": 61044,
+  "unknown": 69,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8112,
+   "tesseract": 53
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 21
+   },
+   "completeness": {
+    "ocr2Words": 60970,
+    "shortLeaves": [],
+    "leavesLostText": [
+     274
+    ],
+    "leavesOutOfOrder": [
+     11,
+     12,
+     13
+    ],
+    "outputWords": 61044,
+    "ratio": 1.0012,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 61044,
+    "unread": 69,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 61036,
+    "unread": 69,
+    "readByList": 0,
+    "readRate": 0.9989
+   },
+   "la": {
+    "name": "Latin",
+    "words": 8,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   276
+  ],
+  "scanStamps": {
+   "linesDropped": 274,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 30,
+  "droppedHeadings": 5,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Frassinetti": 6,
+  "Martini": 2,
+  "ongoing": 1,
+  "CALlFORKfW": 1,
+  "Catechismus": 1,
+  "Paro-chos": 1,
+  "Docens": 1,
+  "Cate": 1,
+  "chisme": 1,
+  "traditio": 1,
+  "Giambattista": 1,
+  "Viale": 1,
+  "Fransonians": 1,
+  "Poggi": 1,
+  "Ballerini": 1,
+  "Paola": 1,
+  "palpi": 1,
+  "wellconstituted": 1,
+  "Monitum": 1,
+  "protestantising": 1,
+  "theyconstantlyaspired": 1,
+  "Zuinglian": 1,
+  "irreformable": 1,
+  "surfaceless": 1,
+  "Au-torem": 1,
+  "theyall": 1,
+  "astateof": 1,
+  "Ineffabilis": 1,
+  "tibus": 1,
+  "praefixum": 1,
+  "futurorum": 1,
+  "Antichristi": 1,
+  "praedicare": 1,
+  "asserere": 1,
+  "pre-sumat": 1,
+  "idiomatum": 1,
+  "exaudiior": 1,
+  "vincla": 1,
+  "ccecisi": 1,
+  "impeiratcs": 1,
+  "interna": 1,
+  "Jeesus": 1,
+  "advertently": 1,
+  "tofeel": 1,
+  "pocket-handker-chief": 1,
+  "eretic": 1,
+  "Probet": 1,
+  "concomi": 1,
+  "tance": 1,
+  "Latreutic": 1,
+  "nability": 1,
+  "preme": 1,
+  "Ostiarius": 1,
+  "Castro-palao": 1,
+  "Bonacina": 1,
+  "Conninch": 1,
+  "Salmanticenses": 1,
+  "Aquisgrana": 1,
+  "Magonza": 1,
+  "Castropalao": 1,
+  "Victorine": 1,
+  "Gallard": 1,
+  "LlDi": 1
+ }
+}

@@ -1,0 +1,365 @@
+{
+  "id": "ia-a625025000odwyuoft",
+  "kind": "ocr-transcription",
+  "title": "Cardinal Newman and the Encyclical Pascendi Dominici Gregis: An Essay",
+  "author": "Edward Thomas, Bishop of Limerick O'Dwyer",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a625025000odwyuoft",
+      "url": "https://archive.org/details/a625025000odwyuoft",
+      "year": 1908,
+      "publisher": "London ; New York : Longmans, Green",
+      "ocr": "a625025000odwyuoft_djvu.xml",
+      "ocrSha256": "10041155df34c9c099b6b82d601c1fe7eb6afbc3a77256cad0e9cb2fc3a7dcc1",
+      "leaves": [
+        0,
+        63
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1761,
+          "tesseract": 29
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (29 of 1790 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 14890,
+  "unknownWords": 56,
+  "readRate": 0.9962,
+  "flaggedBlocks": 33,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "leesa^"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "{^aaos"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Pascendi",
+        "Gregis."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Pascendi",
+        "Gregis,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Perfedionidus",
+        "Moribusque"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "concreto,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "simious"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "conlectum",
+        "here-seon,",
+        "creditum"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Pas-cendi",
+        "Gregis"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "ruinam"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "angularis"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "eviscerate"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "preterhuman"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Pascendi"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "decretorial"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Pascendi:"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Pascendi"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "venerabile",
+        "conlectum",
+        "hereseon,",
+        "Pascendi",
+        "Gregis,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "auctoris,",
+        "Pascendi"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Pascendi,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "capacitatem",
+        "apolo-getae",
+        "adhibitis",
+        "temperationibus",
+        "demonstrarunt",
+        "germanam",
+        "verique",
+        "exigentiam.\""
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "decretorial,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "convenientia."
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "salutaHter,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "convenientia",
+        "convenientia"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Dowie"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Pascendi"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "[sensum];"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "praevertente"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "irrationalities,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "actories?",
+        "Modicae",
+        "dubitasti?"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "defensoribus",
+        "eget."
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Pascendi",
+        "gregis."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "eadeni",
+      "reading": "eadem"
+    },
+    {
+      "ocr": "Arlus",
+      "reading": "Arius"
+    },
+    {
+      "ocr": "Athanaslus",
+      "reading": "Athanasius"
+    }
+  ],
+  "text": "data/texts/ia-a625025000odwyuoft.txt",
+  "sha256": "361f320336a3fafac1ac135546665be25989a533f337de6c3ca01807358f1d65",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 14890,
+    "unknown": 56,
+    "readRate": 0.9962,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1761,
+      "tesseract": 29
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 12
+      },
+      "completeness": {
+        "ocr2Words": 14883,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 14890,
+        "ratio": 1.0005,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 14890,
+        "unread": 56,
+        "readRate": 0.9962
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 14871,
+        "unread": 56,
+        "readByList": 0,
+        "readRate": 0.9962
+      },
+      "la": {
+        "name": "Latin",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      63
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E210: London; New York: Longmans, Green, 1908; confirm on the title page"
+}

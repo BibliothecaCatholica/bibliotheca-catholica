@@ -1,0 +1,164 @@
+{
+ "edition": "ia-a611465300ullauoft",
+ "ia": "a611465300ullauoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 92708,
+  "unknown": 51,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9753,
+   "tesseract": 132
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 29
+   },
+   "completeness": {
+    "ocr2Words": 94944,
+    "shortLeaves": [
+     8
+    ],
+    "leavesLostText": [
+     6,
+     8,
+     190,
+     274,
+     290
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 92708,
+    "ratio": 0.9764,
+    "leavesMissingRuns": [
+     8,
+     190
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 92708,
+    "unread": 51,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 92700,
+    "unread": 51,
+    "readByList": 0,
+    "readRate": 0.9994
+   },
+   "it": {
+    "name": "Italian",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "de": {
+    "name": "German",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   295
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 333,
+  "foreignWords": {},
+  "droppedBodyLines": 36,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Gobinet's": 2,
+  "confrere": 2,
+  "Parra-matta": 2,
+  "ccmbs": 1,
+  "many'ajoke": 1,
+  "bil-berries": 1,
+  "Cray-thorne": 1,
+  "Quinctilian": 1,
+  "Theo-logique": 1,
+  "Her-mogenem": 1,
+  "inconveniencies": 1,
+  "bushman": 1,
+  "Stcyn-ing": 1,
+  "3Cth": 1,
+  "fTH": 1,
+  "inter-luminated": 1,
+  "Maquar-rie": 1,
+  "Hieroccesarea": 1,
+  "Chalons-sur-Saóne": 1,
+  "Pes-chiatelli": 1,
+  "patrimonies": 1,
+  "Bourke's": 1,
+  "founda-tion-stone": 1,
+  "sus-vended": 1,
+  "Pom-pallier": 1,
+  "RSjouissas-voust": 1,
+  "Gaffiney": 1,
+  "Corfu": 1,
+  "Hospicium": 1,
+  "diquesla": 1,
+  "Moerl": 1,
+  "Gon-saraga": 1,
+  "Lavallete": 1,
+  "Am-herst": 1,
+  "Stan-brook": 1,
+  "Alhvorthy": 1,
+  "mom": 1,
+  "Sobriere": 1,
+  "quelquc": 1,
+  "vivandieres": 1,
+  "EthlCUS": 1,
+  "jC": 1,
+  "thenaum": 1,
+  "Faa": 1,
+  "rch": 1,
+  "Gillpw": 1,
+  "Quarter-Deck—Alexis": 1,
+  "Willson......026": 1
+ }
+}

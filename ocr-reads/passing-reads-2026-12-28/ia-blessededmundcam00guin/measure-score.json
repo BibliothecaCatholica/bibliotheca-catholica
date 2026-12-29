@@ -1,0 +1,101 @@
+{
+ "edition": "ia-blessededmundcam00guin",
+ "ia": "blessededmundcam00guin",
+ "readGate": {
+  "gate": 0.995,
+  "words": 32396,
+  "unknown": 43,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4917,
+   "tesseract": 61
+  },
+  "scripts": {
+   "latin": {
+    "words": 32396,
+    "unread": 43,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 32396,
+    "unread": 43,
+    "readByList": 0,
+    "readRate": 0.9987
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   2,
+   215
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 118,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Decern": 4,
+  "Camm": 3,
+  "Wicholas": 2,
+  "mhii": 1,
+  "Jmprtmatur": 1,
+  "Artndelensts": 1,
+  "Canipiani": 1,
+  "Anglue": 1,
+  "tojacep": 1,
+  "Chey-ney's": 1,
+  "Proc-torate": 1,
+  "eiglit-years-old": 1,
+  "Stanihurst's": 1,
+  "Holinshed's": 1,
+  "Cheyney's": 1,
+  "prophetique": 1,
+  "com-mander-in-chief": 1,
+  "Mer-curianus": 1,
+  "Cam-panus": 1,
+  "Briinn": 1,
+  "praemunire": 1,
+  "Cam-pianus": 1,
+  "Innsbriick": 1,
+  "Avella-nedo": 1,
+  "affec": 1,
+  "Sherwin's": 1,
+  "roleSy": 1,
+  "Propositce": 1,
+  "Hcvresi": 1,
+  "Worth-ingtons": 1,
+  "Walsinghamand": 1,
+  "Alen9on": 1,
+  "Crownas": 1,
+  "afifec-tion": 1,
+  "Martindale": 1,
+  "Stix": 1,
+  "BRimiDONOl": 1
+ }
+}

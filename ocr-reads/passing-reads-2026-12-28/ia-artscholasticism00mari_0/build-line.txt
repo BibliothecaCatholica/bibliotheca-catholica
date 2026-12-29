@@ -1,0 +1,3 @@
+ia-artscholasticism00mari_0 3ef4de71449c 67894 words, read rate 99.56%, 8 repairs, 110 flagged
+WARNING ia-artscholasticism00mari_0: the output has 67894 words, OCR-2 read 74793 (90.8%); leaves with much less text than OCR-2: [9]; leaves with 20 or more words of OCR-2's text missing from the output: [9]; leaves where OCR-2 read a run of words that the chosen lines do not have: [9, 12, 21, 191, 193]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-artscholasticism00mari_0: 2 lines that look like body text were taken out as a running head or page number, on leaves [81, 158] (first: 'Dedvywuev 6n yidny é¢ mateida.. .'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

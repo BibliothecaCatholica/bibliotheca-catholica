@@ -1,0 +1,182 @@
+{
+ "edition": "ia-amanualofapologetics",
+ "ia": "AManualOfApologetics",
+ "readGate": {
+  "gate": 0.995,
+  "words": 75336,
+  "unknown": 68,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8863,
+   "tesseract": 46
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 19
+   },
+   "completeness": {
+    "ocr2Words": 75058,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [
+     34,
+     39,
+     41,
+     50,
+     93,
+     108,
+     136,
+     153,
+     179
+    ],
+    "outputWords": 75336,
+    "ratio": 1.0037,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 75336,
+    "unread": 68,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 75264,
+    "unread": 68,
+    "readByList": 0,
+    "readRate": 0.9991
+   },
+   "de": {
+    "name": "German",
+    "words": 39,
+    "unread": 0,
+    "readByList": 6,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 20,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 14,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   232
+  ],
+  "scanStamps": {
+   "linesDropped": 254,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 311,
+  "foreignWords": {},
+  "droppedBodyLines": 22,
+  "droppedHeadings": 2,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "self-con-sciousness": 2,
+  "atjhttp": 1,
+  "qooqle": 1,
+  "visualiz-ing": 1,
+  "Seisenherger": 1,
+  "Gviliza-tion": 1,
+  "ZeOy": 1,
+  "iranjp": 1,
+  "Zev": 1,
+  "noipa": 1,
+  "warhip": 1,
+  "Prolegomenes": 1,
+  "fejticio": 1,
+  "cohsciousness": 1,
+  "thatit": 1,
+  "meteorites": 1,
+  "Bruy": 1,
+  "Peschs": 1,
+  "Leb": 1,
+  "M'ddler": 1,
+  "Helmholte": 1,
+  "BdeaaBcu": 1,
+  "AetJ": 1,
+  "barä": 1,
+  "fi6vo": 1,
+  "Dubois-Reytnond": 1,
+  "Buchner's": 1,
+  "palaentol-ogy": 1,
+  "caenozoic": 1,
+  "Quater-nary": 1,
+  "zoölogique": 1,
+  "Butnuller": 1,
+  "Inns-bruck": 1,
+  "craniologi-cal": 1,
+  "Hamito-Semitic": 1,
+  "Prestwick": 1,
+  "Paralipo-mena": 1,
+  "Wriviaral": 1,
+  "Carlsruhe": 1,
+  "leiderer": 1,
+  "Bphraemi": 1,
+  "Ulfilas": 1,
+  "Patiss": 1,
+  "asscribe": 1,
+  "Pfleiderer": 1,
+  "Grotthuss": 1,
+  "xpurrot6ko": 1,
+  "OcotSkos": 1,
+  "0€otoko": 1,
+  "iirlffKOTrot": 1,
+  "ivlcKoxoi": 1,
+  "vpeaßÜTcpoi": 1,
+  "Tpevßvrepoi": 1,
+  "KXfjpoj": 1,
+  "Jodi": 1,
+  "Samo": 1,
+  "gos": 1,
+  "Lir": 1,
+  "Het-tinger": 1,
+  "Jarcke": 1,
+  "Euty": 1,
+  "repu": 1,
+  "rwv": 1,
+  "Moca": 1,
+  "knowl": 1,
+  "hr": 1,
+  "Inquigi-tion": 1
+ }
+}

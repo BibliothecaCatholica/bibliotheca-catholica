@@ -18082,6 +18082,49 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Jaime Balmes, Letters to a Sceptic on Religious Matters, translated by William M'Donald (Dublin: William B. Kelly; London: Simpkin, Marshall, & Co., 1875)"
         }
       ]
+    },
+    {
+      "id": "manual-of-catholic-theology-vol-1",
+      "title": "A Manual of Catholic Theology, Volume I",
+      "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+      "authorId": "matthias-joseph-scheeben",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "The English adaptation of Scheeben's Dogmatik by Wilhelm and Scannell, volume one: the sources of theological knowledge, God one and three, creation and the supernatural order.",
+      "reviewStatus": "source-checked",
+      "date": "1909 (first edition 1890)",
+      "added": "2026-12-29",
+      "editions": [
+        {
+          "id": "ia-manualofcatholic01scheiala",
+          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner; New York: Benziger Bros., 1909)",
+          "source": "https://archive.org/details/manualofcatholic01scheiala",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "Joseph Wilhelm",
+              "role": "author"
+            },
+            {
+              "name": "Thomas B. Scannell",
+              "role": "author"
+            },
+            {
+              "name": "Henry Edward Manning",
+              "role": "preface"
+            }
+          ],
+          "checked": "2026-12-29",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "A manual of Catholic theology; based on Scheeben's \"Dogmatik,\" vol. 1",
+          "text": "data/texts/ia-manualofcatholic01scheiala.txt",
+          "sha256": "539b272eae0475d4f8ea3aecdc1b99a9c8dfcece06c8656f7c5aeff192fbff33",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the fourth, revised edition (1909). Every page was read twice (Tesseract on the page images and the Internet Archive's own OCR) and the two readings were compared across the whole book; about 3,300 differences were settled by looking at whole lines of the page images, and 32 blurred pages were read again from the full-size image. The short notes printed in the margin beside the text are not part of this text (a few may remain), and some small OCR slips remain. 193,612 words, 99.90% of them recognised by the automatic word check after names, Latin and Greek forms were checked against the page images. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A Manual of Catholic Theology, Based on Scheeben's “Dogmatik,” by Joseph Wilhelm and Thomas B. Scannell, with a preface by Cardinal Manning, Vol. I: The Sources of Theological Knowledge, God, Creation and the Supernatural Order, fourth edition, revised (London: Kegan Paul, Trench, Trübner & Co.; New York, Cincinnati, Chicago: Benziger Bros., 1909)"
+        }
+      ]
     }
   ],
   "series": [

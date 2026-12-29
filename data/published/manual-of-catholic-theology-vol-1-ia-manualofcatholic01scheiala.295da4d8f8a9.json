@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-manualofcatholic01scheiala",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manual-of-catholic-theology-vol-1-ia-manualofcatholic01scheiala.295da4d8f8a9.epub"
+  },
+  "fringe": false,
+  "slug": "manual-of-catholic-theology-vol-1-ia-manualofcatholic01scheiala.295da4d8f8a9",
+  "title": "A Manual of Catholic Theology, Volume I",
+  "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-manualofcatholic01scheiala (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manual-of-catholic-theology-vol-1",
+  "editionId": "ia-manualofcatholic01scheiala",
+  "hostedEditionId": "ia-manualofcatholic01scheiala",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manual-of-catholic-theology-vol-1-ia-manualofcatholic01scheiala.295da4d8f8a9.epub",
+    "bytes": 1274017,
+    "sha256": "295da4d8f8a9c78268c8dedc98d03d93d9cd513dfb6726d12e373eda4a3e083f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manual-of-catholic-theology-vol-1-ia-manualofcatholic01scheiala.295da4d8f8a9.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manual-of-catholic-theology-vol-1-ia-manualofcatholic01scheiala.295da4d8f8a9.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 1274017,
+     "sha256": "295da4d8f8a9c78268c8dedc98d03d93d9cd513dfb6726d12e373eda4a3e083f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 784,
+  "batch": "batch-1"
+ },
+ "seq": 831
+}

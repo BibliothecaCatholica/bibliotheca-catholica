@@ -21,8 +21,8 @@
   ],
   "method": "Two readings of every page: Tesseract on the Internet Archive page images (positional; 32 blurred pages re-read from the full-size image) and the archive.org plain-text OCR, merged by word alignment; about 3,300 differences between two real words were settled by AI readers looking at whole-line crops of the page image (ledger in docs/research/scheeben-manual-1-2026-12-29/). Margin notes (short labels printed beside the text), running heads and page numbers were removed by their position on the page; the margin notes are kept in a separate list. Then tools/transcribe_scan.py: paragraphs from the scan, words rejoined across line breaks, unique known-word OCR repairs recorded. Title page read from the image; dotted leaders in the printed contents cleaned by rule. 1088 unread names, Latin and Greek forms were checked against the page images and are listed in verifiedWords; 277 garbled forms were corrected from the page image (pageCorrections).",
   "words": 193612,
-  "unknownWords": 191,
-  "readRate": 0.999,
+  "unknownWords": 208,
+  "readRate": 0.9989,
   "flaggedBlocks": 128,
   "flagged": [
     {
@@ -924,20 +924,20 @@
     }
   ],
   "text": "data/texts/ia-manualofcatholic01scheiala.txt",
-  "sha256": "539b272eae0475d4f8ea3aecdc1b99a9c8dfcece06c8656f7c5aeff192fbff33",
+  "sha256": "725ddd41e7bda1cda8d855c79dc89e01bd2d216663be17133cab61b3cc872630",
   "checked": "2026-12-29",
   "readGate": {
     "gate": 0.995,
     "words": 193612,
-    "unknown": 191,
-    "readRate": 0.999,
+    "unknown": 208,
+    "readRate": 0.9989,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "Tesseract on archive.org page images, merged with archive.org plain-text OCR",
     "scripts": {
       "latin": {
         "words": 193127,
-        "unread": 187,
-        "readRate": 0.999
+        "unread": 204,
+        "readRate": 0.9989
       },
       "grc": {
         "words": 473,
@@ -4055,6 +4055,13 @@
       "old": "BaLLantynr",
       "new": "BALLANTYNE",
       "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": "whole book",
+      "page": "dashes and doubled semicolons",
+      "old": "dash printed between two words read as a space (409 places); \";;\" (8 places)",
+      "new": "em dash restored where the archive.org reading shows one and the words around it match once in our text; \";;\" made \";\" (ledger: docs/research/scheeben-manual-1-2026-12-29/dash-restorations.json)",
+      "reader": "rule (script), archive.org reading"
     }
   ]
 }

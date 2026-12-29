@@ -532,7 +532,7 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
-QUOTE_FINDER_V='20261222-qf1'  # bump when scripts/quote-finder.js changes
+QUOTE_FINDER_V='20261228-qf3'  # bump when scripts/quote-finder.js changes
 TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
@@ -1351,9 +1351,12 @@ def main():
         +'<textarea id="qf-q" name="q" rows="3" maxlength="500" spellcheck="false"></textarea><p><button class="btn" type="submit">Find this line</button></p></form>'
         +'<noscript><p class="callout">The quote finder needs JavaScript. Without it, try '+a('/search-texts/','Search inside the texts')+' and put the line in quotation marks.</p></noscript>'
         +'<p class="result-meta" id="qf-meta" role="status" aria-live="polite"></p><ol class="ts-list qf-list" id="qf-out"></ol>'
+        +'<section id="qf-mag" class="qf-mag" aria-labelledby="qf-mag-h" hidden><h2 id="qf-mag-h" class="qf-mag-h"><a href="https://www.magisterium.com/" target="_blank" rel="noopener">Powered by Magisterium AI</a></h2>'
+        +'<p class="small">Not in the books we host? These passages come from Magisterium AI’s search of Church documents and other Catholic sources, shown here as it returned them. They are not from our editions, and we have not checked them against a book: compare each with the source it names.</p><ol class="ts-list qf-list" id="qf-mag-out"></ol></section>'
+        +'<p class="small" id="qf-priv-note" hidden>If nothing in our books matches your line, even closely, the line (and nothing else) is sent to Magisterium AI’s search to look for other sources. Magisterium AI is a separate service; Bibliotheca Catholica is independent and is not endorsed by it.</p>'
         +'<p class="qf-sharebar"><button class="btn ghost" type="button" id="qf-share" hidden>Copy link to this search</button><span class="small" id="qf-share-st" role="status" aria-live="polite"></span></p>'
         +'<div id="qf-ask" hidden>'+study_partner.contextual_cta('search_helper')+'</div>'
-        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. Nothing you type leaves your browser.</p>'
+        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. <span id="qf-priv">Nothing you type leaves your browser.</span></p>'
         +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it. See also '+a('/quotes/','Quotations checked')+', well-known sayings checked against the books.</p></details>'
         +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script><script defer src="/scripts/cite.js?v='+hashlib.sha256((ROOT/'scripts/cite.js').read_bytes()).hexdigest()[:10]+'"></script><script defer src="/scripts/quote-finder.js?v='+QUOTE_FINDER_V+'"></script>')
     out['quote-finder']=('Quote finder · Bibliotheca Catholica','Paste a quotation and see if it appears word for word in our hosted texts, with the edition and a link to the paragraph. Close matches are marked as such.',

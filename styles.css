@@ -2891,6 +2891,14 @@ main .page-head.has-art .eyebrow .small{font-size:1em;letter-spacing:.06em}
 @media(min-width:901px){.fp-left,.fp-right{display:grid;grid-template-columns:minmax(0,640px) minmax(240px,1fr);gap:48px;align-items:center}.fp-right{grid-template-columns:minmax(240px,1fr) minmax(0,640px)}.fp-right img{grid-column:2;grid-row:1}.fp-right figcaption{grid-column:1;grid-row:1;text-align:right}.fp-left figcaption,.fp-right figcaption{margin-top:0}.fp-left img,.fp-right img{max-height:88vh;width:auto;max-width:100%;margin:0 auto}}
 @media(max-width:900px){.fp-list{gap:56px;margin-top:36px}.fp-row-pair{grid-template-columns:1fr;gap:56px}.fp-item img{max-height:none}}
 .fp-foot{max-width:720px;margin:56px auto 0;padding:0 var(--pad)}
+/* Quote finder: the "Powered by Magisterium AI" section stands apart from our own results (their wording, their labelling). */
+.qf-mag{margin:2rem 0 0;padding:1.2rem 0 0;border-top:1px solid var(--line)}
+.qf-mag-h{margin:0 0 .5rem;font:500 .85rem/1.3 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.1em;color:var(--muted)}
+.qf-mag-h a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.qf-mag-h a:hover,.qf-mag-h a:focus-visible{color:var(--ink)}
+.qf-mag .qf-passage{border-inline-start-color:var(--line)}
+.qf-mag-hit{padding:.5rem 0 .7rem}
+.qf-mag .qf-where{margin:0;font-weight:400;font-style:italic}
 
 /* Links that sit beside text in a panel list are underlined, so colour alone never marks them (WCAG 1.4.1). */
 main .panel li>a:not(.btn){text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}

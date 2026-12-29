@@ -148507,6 +148507,257 @@
     "front": [],
     "em": []
    }
+  },
+  "cornaeus-ens-rationis": {
+   "partD": {
+    "about": "Melchior Cornaeus, S.J., writes a dialogue in which Aristotle, risen from the dead, answers the Lutheran Nicodemus and argues that the Lutheran and Calvinist teachings are 'beings of reason', things that exist only in the mind: that man is not free in doing good, that the Bible is clear to every reader, and others. The Latin of 1659 is read from the Munich scan and corrected against the page images; the English beside it is a machine-assisted draft that no person has reviewed. A few misreadings may remain, and some printed accents are not kept.",
+    "words": 13028,
+    "minutes": 57
+   },
+   "edition": "mdz-bsb11207929-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "b17f6bc4c6cd4bc29741bbcd45abbd4462c5147bdea1f905e93b19a0fc9505c9",
+   "blocks": 194,
+   "items": [
+    {
+     "slug": "01-title-and-dedication",
+     "num": "Dedication",
+     "title": "Title page and dedication",
+     "heading": 6,
+     "start": 9,
+     "end": 22,
+     "section": 0,
+     "words": 672,
+     "firstWords": "ADMODVM REVERENDO ET RELIGIOSISSIMO DOMINO",
+     "titleBlocks": [
+      7,
+      8
+     ]
+    },
+    {
+     "slug": "02-caput-i",
+     "num": "I",
+     "title": "Caput I",
+     "heading": 23,
+     "start": 24,
+     "end": 43,
+     "section": 0,
+     "words": 2230,
+     "firstWords": "Articuli fidei divinæ supra rationem humanam quandoque esse possunt, contra esse non"
+    },
+    {
+     "slug": "03-caput-ii",
+     "num": "II",
+     "title": "Caput II: faith contrary to natural reason is false",
+     "heading": 44,
+     "start": 46,
+     "end": 48,
+     "section": 1,
+     "words": 227,
+     "firstWords": "Tantum ergo abest, ut fides nostra christiana rationi naturali repugnet, ut vel",
+     "titleBlocks": [
+      45
+     ]
+    },
+    {
+     "slug": "04-caput-iii-section-i",
+     "num": "III. 1",
+     "title": "Caput III, section I: man not free in doing good",
+     "heading": 49,
+     "start": 51,
+     "end": 80,
+     "section": 1,
+     "words": 1650,
+     "firstWords": "Fides ea ac religio, quæ lumini naturali ac rationis discrimini est adversa,",
+     "titleBlocks": [
+      50
+     ]
+    },
+    {
+     "slug": "05-section-ii",
+     "num": "III. 2",
+     "title": "Section II",
+     "heading": 81,
+     "start": 82,
+     "end": 115,
+     "section": 2,
+     "words": 2624,
+     "firstWords": "Alterum Ens rationis Luthero-Calvinicum: Fides sola salvifica."
+    },
+    {
+     "slug": "06-section-iii",
+     "num": "III. 3",
+     "title": "Section III",
+     "heading": 116,
+     "start": 117,
+     "end": 129,
+     "section": 3,
+     "words": 1136,
+     "firstWords": "Tertium Ens rationis Luthero-Calvinicum Omnia opera nostra, etiam bona, esse peccata mortalia."
+    },
+    {
+     "slug": "07-section-iv",
+     "num": "III. 4",
+     "title": "Section IV",
+     "heading": 130,
+     "start": 131,
+     "end": 134,
+     "section": 3,
+     "words": 361,
+     "firstWords": "Quartum Ens rationis Luthero-Calvinicum: Omnia peccata esse mortalia natura sua."
+    },
+    {
+     "slug": "08-section-v",
+     "num": "III. 5",
+     "title": "Section V",
+     "heading": 135,
+     "start": 136,
+     "end": 151,
+     "section": 3,
+     "words": 1174,
+     "firstWords": "Quintum Ens rationis Luthero-Calvinicum, Præcepta Dei non posse à nobis impleri &"
+    },
+    {
+     "slug": "09-section-vi",
+     "num": "III. 6",
+     "title": "Section VI: the Bible is the pure word of God",
+     "heading": 152,
+     "start": 155,
+     "end": 176,
+     "section": 4,
+     "words": 1616,
+     "firstWords": "ARIST. Nondum tamen satis habes. Ad Biblia veniamus, si placet. Nunquid tui",
+     "titleBlocks": [
+      153,
+      154
+     ]
+    },
+    {
+     "slug": "10-section-vii",
+     "num": "III. 7",
+     "title": "Section VII: the Bible is clear and perspicuous",
+     "heading": 177,
+     "start": 180,
+     "end": 184,
+     "section": 5,
+     "words": 638,
+     "firstWords": "ARIST. Nimirum vulgare vestrorum est effatum: Biblia esse clara & perspicua. Non",
+     "titleBlocks": [
+      178,
+      179
+     ]
+    },
+    {
+     "slug": "11-section-viii",
+     "num": "III. 8",
+     "title": "Section VIII: calumny against Catholics and Jesuits",
+     "heading": 185,
+     "start": 188,
+     "end": 192,
+     "section": 5,
+     "words": 700,
+     "firstWords": "ARIST. Quid verò de ijsdem tuis censes, quando tam perfricta fronte calumnias",
+     "titleBlocks": [
+      186,
+      187
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "b17f6bc4c6cd4bc29741bbcd45abbd4462c5147bdea1f905e93b19a0fc9505c9",
+    "source": "data/structured/cornaeus-ens-rationis-mdz-bsb11207929-ne.json",
+    "roles": [
+     [
+      6,
+      "chapter"
+     ],
+     [
+      7,
+      "heading"
+     ],
+     [
+      8,
+      "heading"
+     ],
+     [
+      23,
+      "chapter"
+     ],
+     [
+      44,
+      "chapter"
+     ],
+     [
+      45,
+      "heading"
+     ],
+     [
+      49,
+      "chapter"
+     ],
+     [
+      50,
+      "heading"
+     ],
+     [
+      81,
+      "chapter"
+     ],
+     [
+      116,
+      "chapter"
+     ],
+     [
+      130,
+      "chapter"
+     ],
+     [
+      135,
+      "chapter"
+     ],
+     [
+      152,
+      "chapter"
+     ],
+     [
+      153,
+      "heading"
+     ],
+     [
+      154,
+      "heading"
+     ],
+     [
+      177,
+      "chapter"
+     ],
+     [
+      178,
+      "heading"
+     ],
+     [
+      179,
+      "heading"
+     ],
+     [
+      185,
+      "chapter"
+     ],
+     [
+      186,
+      "heading"
+     ],
+     [
+      187,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

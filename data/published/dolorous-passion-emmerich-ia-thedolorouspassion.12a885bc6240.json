@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thedolorouspassion",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dolorous-passion-emmerich-ia-thedolorouspassion.12a885bc6240.epub"
+  },
+  "fringe": false,
+  "slug": "dolorous-passion-emmerich-ia-thedolorouspassion.12a885bc6240",
+  "title": "The Dolorous Passion of Our Lord Jesus Christ",
+  "author": "Anne Catherine Emmerich",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thedolorouspassion (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dolorous-passion-emmerich",
+  "editionId": "ia-thedolorouspassion",
+  "hostedEditionId": "ia-thedolorouspassion",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dolorous-passion-emmerich-ia-thedolorouspassion.12a885bc6240.epub",
+    "bytes": 814572,
+    "sha256": "12a885bc6240abd42fda3456a7c02e721770c8e859e8147401dd872509e73d76",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dolorous-passion-emmerich-ia-thedolorouspassion.12a885bc6240.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dolorous-passion-emmerich-ia-thedolorouspassion.12a885bc6240.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 787,
+  "batch": "batch-1"
+ },
+ "seq": 836
+}

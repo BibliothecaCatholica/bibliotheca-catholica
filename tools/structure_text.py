@@ -293,6 +293,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('manual-for-interior-souls', 'ia-manualforinterio00grouiala'),
                   # auto_map draft (December 29, 2026): The Art of Dying Well (ia-theartofdyingwel00belluoft), 16 parts.
                   ('art-of-dying-well', 'ia-theartofdyingwel00belluoft'),
+                  # auto_map draft (December 29, 2026): The Dolorous Passion of Our Lord Jesus Christ (ia-thedolorouspassion), 70 parts.
+                  ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

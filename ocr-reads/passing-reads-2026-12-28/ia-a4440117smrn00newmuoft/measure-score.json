@@ -1,0 +1,177 @@
+{
+ "edition": "ia-a4440117smrn00newmuoft",
+ "ia": "a4440117smrn00newmuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 98688,
+  "unknown": 90,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 168,
+   "archive.org": 11232
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 67
+   },
+   "completeness": {
+    "ocr2Words": 98348,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2,
+     365
+    ],
+    "outputWords": 98688,
+    "ratio": 1.0035,
+    "leavesMissingRuns": [
+     6
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 98682,
+    "unread": 88,
+    "readRate": 0.9991
+   },
+   "grc": {
+    "words": 6,
+    "unread": 2,
+    "unreadForms": {
+     "ζηλούμεν": 1,
+     "άφρον": 1
+    },
+    "readRate": 0.6667
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 98682,
+    "unread": 88,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   387
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "methodize": 3,
+  "approvable": 2,
+  "Urijah": 2,
+  "Msar": 1,
+  "SJmberSitg": 1,
+  "semina": 1,
+  "tnntn": 1,
+  "cesset": 1,
+  "ntscis": 1,
+  "oriatiir": 1,
+  "utritmqus": 1,
+  "prava": 1,
+  "jubentium": 1,
+  "lm": 1,
+  "mamje-sttd": 1,
+  "ffon": 1,
+  "xb": 1,
+  "l*b": 1,
+  "Audland": 1,
+  "BIG-OTRY": 1,
+  "Christie": 1,
+  "cursorice": 1,
+  "Vesperice": 1,
+  "diffe": 1,
+  "appe-c": 1,
+  "discordancy": 1,
+  "cerneretur": 1,
+  "excitaret": 1,
+  "Biogr": 1,
+  "tran": 1,
+  "scendant": 1,
+  "ele": 1,
+  "transforma": 1,
+  "recoverable": 1,
+  "laavres": 1,
+  "ζηλούμεν": 1,
+  "άφρον": 1,
+  "avSpacrt": 1,
+  "OvrjcrKova-L": 1,
+  "Kapr": 1,
+  "rjvOa": 1,
+  "relj-gious": 1,
+  "outbalancing": 1,
+  "cumbering": 1,
+  "Chris-tians,—unseen": 1,
+  "experimentalize": 1,
+  "Theophilanthropism": 1,
+  "venturous": 1,
+  "theophilan-thropist": 1,
+  "super-stitious,—is": 1,
+  "Ashtoreth": 1,
+  "flo": 1,
+  "pe": 1,
+  "mu": 1,
+  "lindness": 1,
+  "assertor": 1,
+  "perious": 1,
+  "all-im-portant": 1,
+  "self-decep-tion": 1,
+  "Jabesh": 1,
+  "self-con-fidence": 1,
+  "Abihu's": 1,
+  "Tiglath-pileser": 1,
+  "ploys": 1,
+  "fcuro": 1,
+  "con-sistent,—the": 1,
+  "loiter": 1,
+  "stition": 1,
+  "whok": 1,
+  "Prepar": 1,
+  "quently": 1,
+  "contro-versy;—that": 1,
+  "Scrip-ture,—one": 1,
+  "iudgeth": 1,
+  "philosophists": 1,
+  "stamina": 1,
+  "evi-rlences": 1,
+  "mar-riage-feast": 1,
+  "self-balacoed": 1,
+  "tigate": 1,
+  "Holv_": 1,
+  "jmd": 1,
+  "aivvyfiari": 1,
+  "Menenius": 1,
+  "confuso": 1,
+  "cenigmateJ": 1
+ }
+}

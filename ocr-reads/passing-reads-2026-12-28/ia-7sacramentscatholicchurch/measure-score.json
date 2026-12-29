@@ -1,0 +1,163 @@
+{
+ "edition": "ia-7sacramentscatholicchurch",
+ "ia": "7SacramentsCatholicChurch",
+ "readGate": {
+  "gate": 0.995,
+  "words": 21469,
+  "unknown": 58,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2644,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 21930,
+    "shortLeaves": [
+     21,
+     38,
+     60,
+     76,
+     119,
+     124
+    ],
+    "leavesLostText": [
+     21,
+     28,
+     38,
+     51,
+     60,
+     76,
+     90,
+     119,
+     124
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 21469,
+    "ratio": 0.979,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 21469,
+    "unread": 58,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 21445,
+    "unread": 58,
+    "readByList": 0,
+    "readRate": 0.9973
+   },
+   "la": {
+    "name": "Latin",
+    "words": 24,
+    "unread": 0,
+    "readByList": 5,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   136
+  ],
+  "scanStamps": {
+   "linesDropped": 118,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "automated": 3,
+  "Balak": 2,
+  "marginalia": 1,
+  "guidelines": 1,
+  "digitize": 1,
+  "watermark": 1,
+  "qooqle": 1,
+  "olp": 1,
+  "Seben": 1,
+  "trt": 1,
+  "Jwtfltis": 1,
+  "Typeof": 1,
+  "perfectingpower": 1,
+  "rv": 1,
+  "conscia": 1,
+  "Prremetuens": 1,
+  "adhibet": 1,
+  "torretque": 1,
+  "flagellis": 1,
+  "metuit": 1,
+  "hsec": 1,
+  "Lucret": 1,
+  "rtf": 1,
+  "wt7": 1,
+  "benumb": 1,
+  "Seben-Branche": 1,
+  "gazing-stoch": 1,
+  "foretels": 1,
+  "manducat": 1,
+  "natum": 1,
+  "passum": 1,
+  "immolatum": 1,
+  "condescen": 1,
+  "tinual": 1,
+  "mensft": 1,
+  "terminat": 1,
+  "cavilled": 1,
+  "Vetustatem": 1,
+  "novitas": 1,
+  "eliminat": 1,
+  "crucifies": 1,
+  "Sareptha": 1,
+  "ykp": 1,
+  "rov": 1,
+  "petov": 1,
+  "oIkov": 1,
+  "txrlrov": 1,
+  "yhp": 1,
+  "yuvh": 1,
+  "l-yca": 1,
+  "Bvauevécaaiw": 1,
+  "xdppara": 1,
+  "ev/xeverrja-iy": 1,
+  "Nausicae": 1,
+  "vation": 1
+ }
+}

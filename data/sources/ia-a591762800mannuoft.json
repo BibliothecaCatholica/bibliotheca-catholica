@@ -1,0 +1,150 @@
+{
+  "id": "ia-a591762800mannuoft",
+  "kind": "ocr-transcription",
+  "title": "Christ And Antichrist: A Sermon At The Mass Of Requiem",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1867; the scanned printing is of 1867.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591762800mannuoft",
+      "url": "https://archive.org/details/a591762800mannuoft",
+      "year": 1867,
+      "publisher": "London : Longmans, Green",
+      "ocr": "a591762800mannuoft_djvu.xml",
+      "ocrSha256": "ca8e70ca29bbbd093ec32e58d5615412f34a1395f5a5c3ad943d108c57b0c73c",
+      "leaves": [
+        0,
+        27
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 547,
+          "tesseract": 3
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (3 of 550 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 4666,
+  "unknownWords": 4,
+  "readRate": 0.9991,
+  "flaggedBlocks": 4,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "XEYT-STBEET"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "mandatory"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "falsest"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "justest"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "gloorn",
+      "reading": "gloom"
+    }
+  ],
+  "text": "data/texts/ia-a591762800mannuoft.txt",
+  "sha256": "20943c7196af98d19ea6c0d84a59cb275c75f96b339aefb4fc8bd827ae4a6834",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 4666,
+    "unknown": 4,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 547,
+      "tesseract": 3
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 10654,
+        "shortLeaves": [
+          21
+        ],
+        "leavesLostText": [
+          21
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 4666,
+        "ratio": 0.438,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 4666,
+        "unread": 4,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 4666,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      27
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I009: London: Longmans, Green and Co., 1867; title page read"
+}

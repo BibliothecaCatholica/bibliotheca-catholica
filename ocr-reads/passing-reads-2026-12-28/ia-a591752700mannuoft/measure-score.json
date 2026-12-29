@@ -1,0 +1,95 @@
+{
+ "edition": "ia-a591752700mannuoft",
+ "ia": "a591752700mannuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6110,
+  "unknown": 15,
+  "readRate": 0.9975,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 653,
+   "tesseract": 28
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 2
+   },
+   "completeness": {
+    "ocr2Words": 10337,
+    "shortLeaves": [
+     3,
+     5
+    ],
+    "leavesLostText": [
+     3,
+     5
+    ],
+    "outputWords": 6110,
+    "ratio": 0.5911,
+    "leavesMissingRuns": [
+     3,
+     5
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 6110,
+    "unread": 15,
+    "readRate": 0.9975
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 6110,
+    "unread": 15,
+    "readByList": 0,
+    "readRate": 0.9975
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   33
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "patrimonies": 5,
+  "Astolphus": 3,
+  "iT*CCO": 1,
+  "i*v": 1,
+  "rj": 1,
+  "rnt-TJ": 1,
+  "restituit": 1,
+  "disfranchisement": 1,
+  "instabilities": 1
+ }
+}

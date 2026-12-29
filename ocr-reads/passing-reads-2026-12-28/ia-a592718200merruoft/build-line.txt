@@ -1,0 +1,3 @@
+ia-a592718200merruoft 1dc1ff910ef2 37560 words, read rate 99.65%, 12 repairs, 59 flagged
+WARNING ia-a592718200merruoft: the output has 37560 words, OCR-2 read 37459 (100.3%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 2, 170]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-a592718200merruoft: 1 lines that look like body text were taken out as a running head or page number, on leaves [65] (first: 'Page 40. 2 Appendix.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

@@ -1,0 +1,130 @@
+{
+ "edition": "ia-a591692200mannuoft",
+ "ia": "a591692200mannuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 24879,
+  "unknown": 55,
+  "readRate": 0.9978,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3365,
+   "tesseract": 95
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 24884,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     26
+    ],
+    "outputWords": 24879,
+    "ratio": 0.9998,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 24879,
+    "unread": 55,
+    "readRate": 0.9978
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 24879,
+    "unread": 55,
+    "readByList": 0,
+    "readRate": 0.9978
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   147
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Mechtildis": 2,
+  "Harpain": 2,
+  "roan": 2,
+  "Roan": 2,
+  "Baptismus": 1,
+  "laboriosus": 1,
+  "tardier": 1,
+  "dimittit": 1,
+  "Sordet": 1,
+  "fulget": 1,
+  "opeantis": 1,
+  "Selectz": 1,
+  "devo": 1,
+  "coeno": 1,
+  "Capistrano": 1,
+  "delicata": 1,
+  "undulates": 1,
+  "facinations": 1,
+  "Contritionem": 1,
+  "pracedit": 1,
+  "Cochin": 1,
+  "jection": 1,
+  "Taigi": 1,
+  "Lataste": 1,
+  "Lateau": 1,
+  "pompe": 1,
+  "Emmerich": 1,
+  "Fander": 1,
+  "Redemptorist": 1,
+  "Mechtilde": 1,
+  "Quaranf": 1,
+  "Liturgica": 1,
+  "Raccolta": 1,
+  "Eii": 1,
+  "Wylteliam": 1,
+  "Olier": 1,
+  "Swetehine": 1,
+  "Rosalie": 1,
+  "Mdlle": 1,
+  "Darras": 1,
+  "Quito": 1,
+  "Soyecourt": 1,
+  "Abulchar": 1,
+  "Bisciarah": 1,
+  "Seton": 1,
+  "d'Andreis": 1,
+  "Philomena": 1,
+  "Flaget": 1,
+  "Maginn": 1,
+  "Corean": 1,
+  "MonseigneurBerneuM": 1
+ }
+}

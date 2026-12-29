@@ -1,0 +1,445 @@
+{
+  "id": "ia-a589448500lacouoft",
+  "kind": "ocr-transcription",
+  "title": "Life: Conferences Delivered at Toulouse",
+  "author": "Henri-Dominique Lacordaire",
+  "rights": "Public domain in the USA. First published 1875; the scanned printing is of 1875.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a589448500lacouoft",
+      "url": "https://archive.org/details/a589448500lacouoft",
+      "year": 1875,
+      "publisher": "New York : P. O'Shea",
+      "ocr": "a589448500lacouoft_djvu.xml",
+      "ocrSha256": "1c295b6602c5c4c333fc47bc19ab4bcd602f2014bce1d180c8666f8660427b7d",
+      "leaves": [
+        0,
+        271
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6152,
+          "tesseract": 64
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (64 of 6216 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 51345,
+  "unknownWords": 55,
+  "readRate": 0.9989,
+  "flaggedBlocks": 43,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "Precheurs."
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Monsigneur",
+        "Mioland,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "facul"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "herefrom"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "ophized"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Camoens"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Thrasea,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "greatei"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "prudency."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "resplendence"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "palpitations"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Whetjg^|j^to"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Plataea,",
+        "Mycale,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Digeste,\""
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "pediment"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "van-quished"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "obstinancy",
+        "L'Hopital"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Philopæmen.",
+        "Theodoricus"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Taurida,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "dejects"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Clitus,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "parsimony"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "deifical,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "be-tween"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Rivarol."
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "s-eparate",
+        "ity"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Whatsoveryou"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Yauvenargues,",
+        "palpitate."
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "immortalizes"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "and.direc-tions"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "wheresover"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "decadency,"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Sicambre",
+        "ramee"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "patriciate"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "aggrandize",
+        "tocles:"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Conservez"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Vlionneur."
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Duguesclin;"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Granicus"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Grenada",
+        "Grenada",
+        "Lepanta"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Vasco",
+        "Gama"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Olimpia"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "sub-r':nnce",
+        "decadency"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "coii",
+      "reading": "coil"
+    },
+    {
+      "ocr": "eole",
+      "reading": "cole"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "dave",
+      "reading": "clave"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "theretrom",
+      "reading": "therefrom"
+    }
+  ],
+  "text": "data/texts/ia-a589448500lacouoft.txt",
+  "sha256": "538ab38ebdc70ef6f91aab809035166c30ba4f97d1bb098b0f043436de78e410",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 51345,
+    "unknown": 55,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6152,
+      "tesseract": 64
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 314
+      },
+      "completeness": {
+        "ocr2Words": 54892,
+        "shortLeaves": [
+          1
+        ],
+        "leavesLostText": [
+          1
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 51345,
+        "ratio": 0.9354,
+        "leavesMissingRuns": [
+          1
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 51345,
+        "unread": 55,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 51333,
+        "unread": 55,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "fr": {
+        "name": "French",
+        "words": 15,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      271
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D132: New York: P. O'Shea, 1875 (catalog record, unchecked); read the title page before using the credit"
+}

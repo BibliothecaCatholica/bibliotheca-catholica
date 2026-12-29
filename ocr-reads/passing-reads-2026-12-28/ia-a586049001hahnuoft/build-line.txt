@@ -1,0 +1,2 @@
+ia-a586049001hahnuoft 06a2f404f436 90006 words, read rate 99.65%, 53 repairs, 131 flagged
+WARNING ia-a586049001hahnuoft: the output has 90006 words, OCR-2 read 90412 (99.6%); leaves with much less text than OCR-2: [282]; leaves with 20 or more words of OCR-2's text missing from the output: [282]; leaves where OCR-2 read a run of words that the chosen lines do not have: [96, 282]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

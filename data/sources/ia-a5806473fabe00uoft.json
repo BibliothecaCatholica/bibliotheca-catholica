@@ -1,0 +1,498 @@
+{
+  "id": "ia-a5806473fabe00uoft",
+  "kind": "ocr-transcription",
+  "title": "Hymns",
+  "author": "Frederick William Faber",
+  "rights": "Public domain in the USA. First published 1894; the scanned printing is of 1894.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a5806473fabe00uoft",
+      "url": "https://archive.org/details/a5806473fabe00uoft",
+      "year": 1894,
+      "publisher": "New York : Thomas Y. Crowell",
+      "ocr": "a5806473fabe00uoft_djvu.xml",
+      "ocrSha256": "0a2dc0ef44009a2bd9d0b789345ebc895a11a7a54e25cb064f339c069f010bfd",
+      "leaves": [
+        0,
+        287
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6516,
+          "tesseract": 31
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (31 of 6547 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 37356,
+  "unknownWords": 67,
+  "readRate": 0.9982,
+  "flaggedBlocks": 56,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "/.J\\Lr",
+        "ft"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "ano",
+        "RYfons",
+        "igL",
+        "yjPfL",
+        "neine"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Hn."
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Barrington,\"",
+        "Ganlesse,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Kirkby"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Longley,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "pratty"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Newdigate",
+        "Sheldonian"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Ellerton"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Ambleside,",
+        "Wordsworthian."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Ambleside,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Ambleside,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Ambleside"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Elton,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Elton,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Elton,"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Elton."
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Elton,",
+        "harborage"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "motherlike"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "gladdest"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "outflows"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "grewest"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "broadenest"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "limitest"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "outbreathed"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "wakest"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Balthazzar,"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "sickenest"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "tives,"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "outstreamed;"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "undersong,"
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "wistfullest"
+      ]
+    },
+    {
+      "block": 1123,
+      "words": [
+        "mightst"
+      ]
+    },
+    {
+      "block": 1291,
+      "words": [
+        "livedst;"
+      ]
+    },
+    {
+      "block": 1349,
+      "words": [
+        "swage?"
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "venturous"
+      ]
+    },
+    {
+      "block": 1448,
+      "words": [
+        "selfseen,"
+      ]
+    },
+    {
+      "block": 1453,
+      "words": [
+        "thankfullest"
+      ]
+    },
+    {
+      "block": 1498,
+      "words": [
+        "chidden;"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 1557,
+      "words": [
+        "duskiest"
+      ]
+    },
+    {
+      "block": 1589,
+      "words": [
+        "chemic",
+        "vison"
+      ]
+    },
+    {
+      "block": 1713,
+      "words": [
+        "slumberous"
+      ]
+    },
+    {
+      "block": 1765,
+      "words": [
+        "tt^^X"
+      ]
+    },
+    {
+      "block": 1778,
+      "words": [
+        "seemliest"
+      ]
+    },
+    {
+      "block": 1780,
+      "words": [
+        "monthlike",
+        "yearlike"
+      ]
+    },
+    {
+      "block": 1805,
+      "words": [
+        "cruelest"
+      ]
+    },
+    {
+      "block": 1861,
+      "words": [
+        "gracefulest"
+      ]
+    },
+    {
+      "block": 1894,
+      "words": [
+        "touchest"
+      ]
+    },
+    {
+      "block": 1940,
+      "words": [
+        "fadest"
+      ]
+    },
+    {
+      "block": 1994,
+      "words": [
+        "outnumbering"
+      ]
+    },
+    {
+      "block": 1997,
+      "words": [
+        "outbidden"
+      ]
+    },
+    {
+      "block": 1998,
+      "words": [
+        "weariful"
+      ]
+    },
+    {
+      "block": 2007,
+      "words": [
+        "haii!"
+      ]
+    },
+    {
+      "block": 2028,
+      "words": [
+        "touchest"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "rious",
+      "reading": "nous"
+    },
+    {
+      "ocr": "haclst",
+      "reading": "hadst"
+    },
+    {
+      "ocr": "corisubstantial",
+      "reading": "consubstantial"
+    },
+    {
+      "ocr": "savv",
+      "reading": "saw"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "rnind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "ahhors",
+      "reading": "abhors"
+    }
+  ],
+  "text": "data/texts/ia-a5806473fabe00uoft.txt",
+  "sha256": "e8a8d9a81c2af007851601cbc7587e4e22e5705607034f9f49a98a38764529bf",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 37356,
+    "unknown": 67,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6516,
+      "tesseract": 31
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 21
+      },
+      "completeness": {
+        "ocr2Words": 36918,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2
+        ],
+        "leavesOutOfOrder": [
+          3,
+          36
+        ],
+        "outputWords": 37356,
+        "ratio": 1.0119,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 37356,
+        "unread": 67,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 37356,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9982
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      287
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D235: New York: Thomas Y. Crowell, 1894 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,2 @@
+ia-a591662800mannuoft 1f7a692deb52 64592 words, read rate 99.80%, 74 repairs, 90 flagged
+WARNING ia-a591662800mannuoft: the output has 64592 words, OCR-2 read 67796 (95.3%); leaves with much less text than OCR-2: [4]; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [4, 6, 8, 86, 296, 298]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

@@ -1,0 +1,145 @@
+{
+ "edition": "ia-a5806473fabe00uoft",
+ "ia": "a5806473fabe00uoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 37361,
+  "unknown": 65,
+  "readRate": 0.9983,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6520,
+   "tesseract": 27
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 21
+   },
+   "completeness": {
+    "ocr2Words": 36918,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2
+    ],
+    "leavesOutOfOrder": [
+     3,
+     36
+    ],
+    "outputWords": 37361,
+    "ratio": 1.012,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 37361,
+    "unread": 65,
+    "readRate": 0.9983
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 37361,
+    "unread": 65,
+    "readByList": 0,
+    "readRate": 0.9983
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   287
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Elton": 5,
+  "Ambleside": 4,
+  "outflow": 2,
+  "touchest": 2,
+  "ft": 1,
+  "ano": 1,
+  "RYfons": 1,
+  "igL": 1,
+  "yjPfL": 1,
+  "neine": 1,
+  "Hn": 1,
+  "Barrington": 1,
+  "Ganlesse": 1,
+  "Kirkby": 1,
+  "Longley": 1,
+  "pratty": 1,
+  "Newdigate": 1,
+  "Sheldonian": 1,
+  "Ellerton": 1,
+  "Wordsworthian": 1,
+  "harborage": 1,
+  "motherlike": 1,
+  "gladdest": 1,
+  "outflows": 1,
+  "grewest": 1,
+  "broadenest": 1,
+  "limitest": 1,
+  "outbreathed": 1,
+  "wakest": 1,
+  "Balthazzar": 1,
+  "sickenest": 1,
+  "tives": 1,
+  "outstreamed": 1,
+  "undersong": 1,
+  "wistfullest": 1,
+  "mightst": 1,
+  "livedst": 1,
+  "swage": 1,
+  "venturous": 1,
+  "selfseen": 1,
+  "thankfullest": 1,
+  "chidden": 1,
+  "duskiest": 1,
+  "chemic": 1,
+  "vison": 1,
+  "slumberous": 1,
+  "seemliest": 1,
+  "monthlike": 1,
+  "yearlike": 1,
+  "cruelest": 1,
+  "gracefulest": 1,
+  "fadest": 1,
+  "outnumbering": 1,
+  "outbidden": 1,
+  "weariful": 1,
+  "haii": 1
+ }
+}

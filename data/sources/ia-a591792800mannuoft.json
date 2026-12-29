@@ -1,0 +1,622 @@
+{
+  "id": "ia-a591792800mannuoft",
+  "kind": "ocr-transcription",
+  "title": "National Education",
+  "author": "Card. Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1890; the scanned printing is of 1890.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591792800mannuoft",
+      "url": "https://archive.org/details/a591792800mannuoft",
+      "year": 1890,
+      "publisher": "London : Burns & Oates",
+      "ocr": "a591792800mannuoft_djvu.xml",
+      "ocrSha256": "8ab3b91f153c47e49d4ed3f55a7430c02cd33d96a9fb3e1d80c3cf3d04e695d1",
+      "leaves": [
+        0,
+        197
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5157,
+          "tesseract": 59
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 5216 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 42993,
+  "unknownWords": 100,
+  "readRate": 0.9977,
+  "flaggedBlocks": 67,
+  "flagged": [
+    {
+      "block": 45,
+      "words": [
+        "laches,",
+        "maladministration."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "ethnographical,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Lingen,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "localisation"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "mani"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "volun-taries,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Blackford,",
+        "Blackford,",
+        "Blackford."
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "schoolless",
+        "schoolless"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "statutable,",
+        "extem-poraneous,",
+        "Hewley's"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "parsimony"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "secularisation"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "denominationalists"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "automatous,"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Dcnominationalists"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Connecticut"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "corporators"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "vagrancy"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "farthermost"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "com-munistic"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "d'eglise",
+        "laique,\"",
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Asseniblee",
+        "Constituante",
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "prefets.",
+        "Communards"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Challe-mel-Lacour"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Challemel-Lacour"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Laicisation",
+        "Neutre.",
+        "Laicisation",
+        "laicise",
+        "Eglise",
+        "laique,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "citi-zenesses"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Prefets."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Conseil",
+        "Kobinet",
+        "Conseil,",
+        "Conseil",
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "clericalisme.",
+        "biffa"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "communistic"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "schoolless"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "s}7stemati-cally"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Gambettist",
+        "Mundella"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "lycees,",
+        "Communistic",
+        "Challemel-Lacour",
+        "Liberte,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Libertt,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "vagrancy"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "lialf-a-century"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "com-munistic"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "inalienably"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Connecticut,",
+        "Delaware,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "anaconda,\""
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Illinois"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Biennial"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "chastities,"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "expelles",
+        "furca",
+        "recurret.\""
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Fugisti",
+        "tacuisti."
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "featherheads,",
+        "Chris-lian"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "schoolless"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "distraint,"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "statutable"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "-lation"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Chris-ianity"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "subsidy."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "injuria."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "lagged",
+        "parsimony"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Liberte"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Connecticut,"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Delaware,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "anaconda,\""
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "Illinois"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Biennial",
+        "instruc-"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "decentralised,"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Lin-gen,",
+        "localisation,"
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "heyond",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "hegins",
+      "reading": "begins"
+    },
+    {
+      "ocr": "rohs",
+      "reading": "robs"
+    },
+    {
+      "ocr": "Republie",
+      "reading": "Republic"
+    },
+    {
+      "ocr": "Platonie",
+      "reading": "Platonic"
+    },
+    {
+      "ocr": "hrief",
+      "reading": "brief"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "Chamherlain",
+      "reading": "Chamberlain"
+    },
+    {
+      "ocr": "hoth",
+      "reading": "both"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "eonfusion",
+      "reading": "confusion"
+    },
+    {
+      "ocr": "hecome",
+      "reading": "become"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    }
+  ],
+  "text": "data/texts/ia-a591792800mannuoft.txt",
+  "sha256": "31f95626ac2f463ee9df5a281721ee1fa45f54e45023ed06aefb4745fa6b2094",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 42993,
+    "unknown": 100,
+    "readRate": 0.9977,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5157,
+      "tesseract": 59
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 9
+      },
+      "completeness": {
+        "ocr2Words": 43130,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 42993,
+        "ratio": 0.9968,
+        "leavesMissingRuns": [
+          26,
+          48,
+          72,
+          104
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 42993,
+        "unread": 100,
+        "readRate": 0.9977
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 42993,
+        "unread": 100,
+        "readByList": 0,
+        "readRate": 0.9977
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      197
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E227: London: Burns & Oates, 1890; confirm on the title page"
+}

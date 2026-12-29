@@ -1,0 +1,3 @@
+ia-a591752700mannuoft eb0cba1a5a4e 6110 words, read rate 99.74%, 0 repairs, 6 flagged
+WARNING ia-a591752700mannuoft: the output has 6110 words, OCR-2 read 10337 (59.1%); leaves with much less text than OCR-2: [3, 5]; leaves with 20 or more words of OCR-2's text missing from the output: [3, 5]; leaves where OCR-2 read a run of words that the chosen lines do not have: [3, 5]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-a591752700mannuoft: 1 lines that look like body text were taken out as a running head or page number, on leaves [11] (first: 'its origin, in its formation, and in its claims upon its'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

@@ -1,0 +1,866 @@
+{
+  "id": "ia-a567211900dalguoft",
+  "kind": "ocr-transcription",
+  "title": "The Devotion to the Heart of Jesus",
+  "author": "John Dobree Dalgairns",
+  "rights": "Public domain in the USA. First published 1853; the scanned printing is of 1853.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a567211900dalguoft",
+      "url": "https://archive.org/details/a567211900dalguoft",
+      "year": 1853,
+      "publisher": "London : T. Richardson and Son",
+      "ocr": "a567211900dalguoft_djvu.xml",
+      "ocrSha256": "fd5968594b34282f54e0677f0691f49740f0f42d5381e3378ee31d6c9436e0c5",
+      "leaves": [
+        0,
+        263
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8066,
+          "tesseract": 208
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (208 of 8274 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 62460,
+  "unknownWords": 150,
+  "readRate": 0.9976,
+  "flaggedBlocks": 82,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Mf/$."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Ribbonmen,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Cnlte",
+        "Fumel,",
+        "Lodbvc."
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Moorfields."
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "nized"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Sevigne,",
+        "Gallicus"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "all-suf-ficiency"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Caulet"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "i&gt;"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Judaeorum."
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Olier",
+        "dinary",
+        "Singlin",
+        "Nicholas-du-Chardonnet;",
+        "Desmares."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Maubuisson"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "musqueteers"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Necrologe",
+        "Luynes,",
+        "Sevigne,",
+        "tween",
+        "Guemene,",
+        "oscillated",
+        "Tuilleries",
+        "Fouquet,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 53,
+      "words": [
+        "Cy"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Roj-al,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Predestinarian"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "COU&E"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "^enuousness",
+        "Pro-vincialcs"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Provinciate."
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Zamet,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Angelique",
+        "Angelique"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "pre-tentions",
+        "Scuderi,",
+        "Clelie.",
+        "Guemene",
+        "recidivc",
+        "Rohan."
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "lem,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Angelique,",
+        "Cas"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "ponne,",
+        "Annonciades."
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Cordicoles"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Bausset."
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Belzunce,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Belzunce"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Pistoja",
+        "Pistoja,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Bilhere,",
+        "Bérault",
+        "Bercastel."
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Catho-lies"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Pistoja"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "tt"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "ruddier"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Kaisar,"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "dev&lt;&gt;-",
+        "Derouville's"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "so-journ",
+        "utns",
+        "Candidianus,",
+        "partizan"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Olier"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "ori&lt;nnat-ing",
+        "wcak-n"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Berault-Bercastel,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Maryvale."
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "tt"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Moorfields,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Cordicolae"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "tf",
+        "rious,",
+        "victirnain",
+        "adorcmus,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "nu&gt;;ilU-",
+        "oli;",
+        "o-si-i-s;:i&gt;i",
+        "urhut,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "adoretur",
+        "prescinded",
+        "redupliaitire.",
+        "speeificativus:"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Conclusio"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "holi-"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "absoluta",
+        "uniri",
+        "substantialiter",
+        "Vt-rbo",
+        "sanctiik-ari;",
+        "contradictionom,",
+        "onnaliter"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "antao-onism"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "naturis",
+        "adorari",
+        "introduemitur)",
+        "incarnatum"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "vtTtli.",
+        "lrss",
+        "siu-ivd"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Pistoja."
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "amcris,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "adoremus,\"",
+        "invitatory"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "jf"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "suppositorura."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "char/ic-teristic",
+        "mio-ht"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "teaze"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "tl"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Phari-sec."
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "nc.",
+        "Xo\\v",
+        "pi-cad"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "palpitated"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "classifies"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "o-iven"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "sane-tity"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Dicendum",
+        "animatum",
+        "actionis",
+        "habitualem."
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "quedam"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "throuo-h"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "skimmed"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Oratorium"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "vassalage,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "tf",
+        "surcharged"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "impressible"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "enterprizes.",
+        "controul."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "con-fidcnce"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "confortandam,",
+        "confirmandam",
+        "Ecclenilitanfis",
+        "solemnitatem",
+        "mnndopericlitantl",
+        "pntetucere",
+        "estinaret.\""
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "bedabbled"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "intensione",
+        "cujuscunque"
+      ]
+    }
+  ],
+  "corrections": 43,
+  "correctionList": [
+    {
+      "ocr": "unsoundncss",
+      "reading": "unsoundness"
+    },
+    {
+      "ocr": "Fronde",
+      "reading": "Froude"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "detence",
+      "reading": "defence"
+    },
+    {
+      "ocr": "coun",
+      "reading": "conn"
+    },
+    {
+      "ocr": "Fronde",
+      "reading": "Froude"
+    },
+    {
+      "ocr": "unchangeablcness",
+      "reading": "unchangeableness"
+    },
+    {
+      "ocr": "gusli",
+      "reading": "gush"
+    },
+    {
+      "ocr": "harons",
+      "reading": "barons"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "imworthiness",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "archiepiscopai",
+      "reading": "archiepiscopal"
+    },
+    {
+      "ocr": "arhitrary",
+      "reading": "arbitrary"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "unconsumcd",
+      "reading": "unconsumed"
+    },
+    {
+      "ocr": "gusli",
+      "reading": "gush"
+    },
+    {
+      "ocr": "oiit",
+      "reading": "out"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "moutU",
+      "reading": "moutH"
+    },
+    {
+      "ocr": "forejgn",
+      "reading": "foreign"
+    },
+    {
+      "ocr": "ohject",
+      "reading": "object"
+    },
+    {
+      "ocr": "Nicodcmus",
+      "reading": "Nicodemus"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "cnred",
+      "reading": "cured"
+    },
+    {
+      "ocr": "rusli",
+      "reading": "rush"
+    },
+    {
+      "ocr": "tendcrest",
+      "reading": "tenderest"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "riew",
+      "reading": "new"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "ea*sy",
+      "reading": "easy"
+    },
+    {
+      "ocr": "mcum",
+      "reading": "meum"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    }
+  ],
+  "text": "data/texts/ia-a567211900dalguoft.txt",
+  "sha256": "a75755333cdf752cf435d15ed09f1b9795e386d4fdce97002fd8604864df5dc9",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 62460,
+    "unknown": 150,
+    "readRate": 0.9976,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8066,
+      "tesseract": 208
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 483
+      },
+      "completeness": {
+        "ocr2Words": 61735,
+        "shortLeaves": [],
+        "leavesLostText": [
+          112
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 62460,
+        "ratio": 1.0117,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 62460,
+        "unread": 150,
+        "readRate": 0.9976
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 62387,
+        "unread": 147,
+        "readByList": 0,
+        "readRate": 0.9976
+      },
+      "la": {
+        "name": "Latin",
+        "words": 71,
+        "unread": 3,
+        "readByList": 6,
+        "readRate": 0.9577
+      },
+      "fr": {
+        "name": "French",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      263
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D230: London: T. Richardson and Son, 1853 (catalog record, unchecked); read the title page before using the credit"
+}

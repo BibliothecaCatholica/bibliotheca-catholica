@@ -1,0 +1,149 @@
+{
+ "edition": "ia-a589448500lacouoft",
+ "ia": "a589448500lacouoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 51348,
+  "unknown": 54,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6152,
+   "tesseract": 64
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 313
+   },
+   "completeness": {
+    "ocr2Words": 54892,
+    "shortLeaves": [
+     1
+    ],
+    "leavesLostText": [
+     1
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 51348,
+    "ratio": 0.9354,
+    "leavesMissingRuns": [
+     1
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 51348,
+    "unread": 54,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 51333,
+    "unread": 54,
+    "readByList": 0,
+    "readRate": 0.9989
+   },
+   "fr": {
+    "name": "French",
+    "words": 15,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   271
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "decadency": 2,
+  "Grenada": 2,
+  "Precheurs": 1,
+  "Monsigneur": 1,
+  "Mioland": 1,
+  "facul": 1,
+  "herefrom": 1,
+  "ophized": 1,
+  "Camoens": 1,
+  "Thrasea": 1,
+  "greatei": 1,
+  "prudency": 1,
+  "resplendence": 1,
+  "palpitations": 1,
+  "Plataea": 1,
+  "Mycale": 1,
+  "Digeste": 1,
+  "pediment": 1,
+  "van-quished": 1,
+  "obstinancy": 1,
+  "L'Hopital": 1,
+  "Philopæmen": 1,
+  "Theodoricus": 1,
+  "Taurida": 1,
+  "dejects": 1,
+  "Clitus": 1,
+  "parsimony": 1,
+  "deifical": 1,
+  "be-tween": 1,
+  "Rivarol": 1,
+  "s-eparate": 1,
+  "ity": 1,
+  "Whatsoveryou": 1,
+  "Yauvenargues": 1,
+  "palpitate": 1,
+  "immortalizes": 1,
+  "and.direc-tions": 1,
+  "wheresover": 1,
+  "Sicambre": 1,
+  "ramee": 1,
+  "patriciate": 1,
+  "aggrandize": 1,
+  "tocles": 1,
+  "Conservez": 1,
+  "Vlionneur": 1,
+  "Duguesclin": 1,
+  "Granicus": 1,
+  "Lepanta": 1,
+  "Vasco": 1,
+  "Gama": 1,
+  "Olimpia": 1,
+  "sub-r':nnce": 1
+ }
+}

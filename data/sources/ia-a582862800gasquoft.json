@@ -1,0 +1,748 @@
+{
+  "id": "ia-a582862800gasquoft",
+  "kind": "ocr-transcription",
+  "title": "A short history of the Catholic Church in England",
+  "author": "Francis Aidan Gasquet",
+  "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a582862800gasquoft",
+      "url": "https://archive.org/details/a582862800gasquoft",
+      "year": 1903,
+      "publisher": "London : Catholic Truth Society",
+      "ocr": "a582862800gasquoft_djvu.xml",
+      "ocrSha256": "aa6045b93382717c879ffba09bc02d1315b772d56afb1b545feb23260ed2a2a9",
+      "leaves": [
+        0,
+        139
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4258,
+          "tesseract": 77
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (77 of 4335 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 45657,
+  "unknownWords": 136,
+  "readRate": 0.997,
+  "flaggedBlocks": 94,
+  "flagged": [
+    {
+      "block": 55,
+      "words": [
+        "mam)"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Caledonia,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Haribert,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Saberect"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Cheviots"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "evangelise"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "evangelise",
+        "Cheviots",
+        "Cheviots,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Beretgils,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Frithona,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "(Scotic",
+        "lona",
+        "lona.",
+        "Caledonia"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "(devincti)"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "lona",
+        "lona"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Scotic",
+        "lona,"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Scotic"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Cynigils,",
+        "Scotic",
+        "Cynigils",
+        "Scotic"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "lona,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Benet"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Benet"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Higbert,",
+        "Kenulph",
+        "Kenulph",
+        "prelateship"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Cloveshoe"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Cadwalla",
+        "Benet"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Benet"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Stigand,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Stigand,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Stigand"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Berengar"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "prelacies"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Cuv"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Albericus,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Gualo."
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Prcemunire",
+        "Prsemunire,\"",
+        "Praernunire,",
+        "Tottington"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "depletion",
+        "teries"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Berengar"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Lutter-worth,"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Lollardry"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "pre-Beforination",
+        "Wycliffite"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Chicheley,",
+        "Chicheley."
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "prcemunirc"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Tunstall,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Annates,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Osiander,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Crumwell",
+        "pramunire,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Cmmwell",
+        "Crumwell",
+        "friaries"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Crumwell,",
+        "Holgate,",
+        "Crumwell,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Crumwell,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Crumwell,",
+        "Hilsey,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Crumwell,",
+        "Anealing,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Tyndale,",
+        "Coverdale"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Crumwell,"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Wriothesley,",
+        "Gardiner,",
+        "Sudeley,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Gardiner",
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Consultatio"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Thirlby,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Osiander,"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Alasco,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Sampford",
+        "Gardiner,"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Goodrich,"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Gardiner,",
+        "Tunstall,",
+        "Gardiner",
+        "Ponet,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Edwardian"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Tunstall",
+        "Gardiner,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Gardiner,",
+        "Gardiner",
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "attainders"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "attainder"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Foxe)"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Feckenham,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "prcemunire"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Oglethorpe,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "prepense."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Feckenham,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "euphemistically"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "siderably"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Sca-venger's-daughter,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Eawson",
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Panzani,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Plunket,",
+        "Huddleston."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "gagging"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "To-inorrow"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Succisa"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "shrinkage"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Standon,",
+        "(Baddesley",
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "familiarise"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Griffiths"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Succisa"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "t^e",
+      "reading": "te"
+    },
+    {
+      "ocr": "Ofta",
+      "reading": "Offa"
+    },
+    {
+      "ocr": "Cranrner",
+      "reading": "Cranmer"
+    },
+    {
+      "ocr": "Fagius",
+      "reading": "Fagins"
+    },
+    {
+      "ocr": "rnet",
+      "reading": "met"
+    }
+  ],
+  "text": "data/texts/ia-a582862800gasquoft.txt",
+  "sha256": "a2c934c8e21c3d14b242d5960ad826f4adff143341135afee53720b1917373d7",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 45657,
+    "unknown": 136,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4258,
+      "tesseract": 77
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 6
+      },
+      "completeness": {
+        "ocr2Words": 45752,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          133,
+          134
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 45657,
+        "ratio": 0.9979,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45657,
+        "unread": 136,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45658,
+        "unread": 136,
+        "readByList": 0,
+        "readRate": 0.997
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      139
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E134: London: Catholic Truth Society, 1903; confirm on the title page"
+}

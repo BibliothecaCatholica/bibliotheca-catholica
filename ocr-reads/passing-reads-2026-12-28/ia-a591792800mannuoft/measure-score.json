@@ -1,0 +1,160 @@
+{
+ "edition": "ia-a591792800mannuoft",
+ "ia": "a591792800mannuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 42996,
+  "unknown": 100,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5161,
+   "tesseract": 55
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 9
+   },
+   "completeness": {
+    "ocr2Words": 43130,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 42996,
+    "ratio": 0.9969,
+    "leavesMissingRuns": [
+     26,
+     48,
+     72,
+     104
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 42996,
+    "unread": 100,
+    "readRate": 0.9977
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 42996,
+    "unread": 100,
+    "readByList": 0,
+    "readRate": 0.9977
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   197
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Liberte": 9,
+  "schoolless": 4,
+  "Blackford": 3,
+  "Connecticut": 3,
+  "Conseil": 3,
+  "localisation": 2,
+  "statutable": 2,
+  "parsimony": 2,
+  "vagrancy": 2,
+  "com-munistic": 2,
+  "laique": 2,
+  "Challemel-Lacour": 2,
+  "Laicisation": 2,
+  "Delaware": 2,
+  "anaconda": 2,
+  "Illinois": 2,
+  "Biennial": 2,
+  "laches": 1,
+  "maladministration": 1,
+  "ethnographical": 1,
+  "Lingen": 1,
+  "mani": 1,
+  "volun-taries": 1,
+  "extem-poraneous": 1,
+  "Hewley's": 1,
+  "secularisation": 1,
+  "denominationalists": 1,
+  "automatous": 1,
+  "Dcnominationalists": 1,
+  "corporators": 1,
+  "farthermost": 1,
+  "d'eglise": 1,
+  "Asseniblee": 1,
+  "Constituante": 1,
+  "prefets": 1,
+  "Communards": 1,
+  "Challe-mel-Lacour": 1,
+  "Neutre": 1,
+  "laicise": 1,
+  "Eglise": 1,
+  "citi-zenesses": 1,
+  "Prefets": 1,
+  "Kobinet": 1,
+  "clericalisme": 1,
+  "biffa": 1,
+  "communistic": 1,
+  "s}7stemati-cally": 1,
+  "Gambettist": 1,
+  "Mundella": 1,
+  "lycees": 1,
+  "Communistic": 1,
+  "Libertt": 1,
+  "lialf-a-century": 1,
+  "inalienably": 1,
+  "chastities": 1,
+  "expelles": 1,
+  "furca": 1,
+  "recurret": 1,
+  "Fugisti": 1,
+  "tacuisti": 1,
+  "featherheads": 1,
+  "Chris-lian": 1,
+  "distraint": 1,
+  "lation": 1,
+  "Chris-ianity": 1,
+  "subsidy": 1,
+  "injuria": 1,
+  "lagged": 1,
+  "instruc": 1,
+  "decentralised": 1,
+  "Lin-gen": 1
+ }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "ia-a591752700mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Temporal Power Of The Pope In Its Political Aspect",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1866; the scanned printing is of 1866.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591752700mannuoft",
+      "url": "https://archive.org/details/a591752700mannuoft",
+      "year": 1866,
+      "publisher": "London : Longmans, Green : Burns, Lambert, and Oates",
+      "ocr": "a591752700mannuoft_djvu.xml",
+      "ocrSha256": "45d36ffd4cd6d6d0884919a01b0c3ffd3a3d5f8bc7637e9da1d340a2e00116e8",
+      "leaves": [
+        0,
+        33
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 653,
+          "tesseract": 28
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (28 of 681 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 6110,
+  "unknownWords": 16,
+  "readRate": 0.9974,
+  "flaggedBlocks": 6,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "iT*CCO",
+        "i*v\\",
+        "i*T^incT",
+        "rj",
+        "rnt-TJ"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Astolphus"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "patrimonies"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "restituit,",
+        "Astolphus,",
+        "patrimonies",
+        "patrimonies",
+        "patrimonies,",
+        "patrimonies"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Astolphus,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "disfranchisement",
+        "instabilities"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-a591752700mannuoft.txt",
+  "sha256": "eb0cba1a5a4e9f82b5f8c2386b15201300c9455f4b6011783848b87890b1db8b",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 6110,
+    "unknown": 16,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 653,
+      "tesseract": 28
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 10337,
+        "shortLeaves": [
+          3,
+          5
+        ],
+        "leavesLostText": [
+          3,
+          5
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 6110,
+        "ratio": 0.5911,
+        "leavesMissingRuns": [
+          3,
+          5
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 6110,
+        "unread": 16,
+        "readRate": 0.9974
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6110,
+        "unread": 16,
+        "readByList": 0,
+        "readRate": 0.9974
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      33
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I008: London: Longmans, Green and Co.; Burns, Lambert and Oates, 1866; title page read"
+}

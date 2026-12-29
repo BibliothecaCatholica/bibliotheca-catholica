@@ -1,0 +1,115 @@
+{
+ "edition": "ia-a591995600mannuoft",
+ "ia": "a591995600mannuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 59356,
+  "unknown": 33,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6889,
+   "tesseract": 70
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 4
+   },
+   "completeness": {
+    "ocr2Words": 59439,
+    "shortLeaves": [
+     273
+    ],
+    "leavesLostText": [
+     4,
+     273
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 59356,
+    "ratio": 0.9986,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 59356,
+    "unread": 33,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 59356,
+    "unread": 33,
+    "readByList": 0,
+    "readRate": 0.9994
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   281
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "subtil": 5,
+  "guiltiest": 3,
+  "timepiece": 2,
+  "parsimony": 1,
+  "pcrfec-tion": 1,
+  "interlard": 1,
+  "se-pulchres—fair": 1,
+  "self-con-trol": 1,
+  "faultily": 1,
+  "soul—ignor-ance": 1,
+  "earthliness": 1,
+  "influ": 1,
+  "ence": 1,
+  "familiarise": 1,
+  "toGod": 1,
+  "sin—remem-ber": 1,
+  "sv": 1,
+  "tation": 1,
+  "undulate": 1,
+  "gewgaws": 1,
+  "imprecated": 1,
+  "insta-bilities": 1,
+  "crucifies": 1,
+  "Ke-surrection": 1,
+  "sus-pended—if": 1,
+  "suhtil": 1
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "edition": "ia-a591664700mannuoft",
+ "ia": "a591664700mannuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29664,
+  "unknown": 33,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3649,
+   "tesseract": 20
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 29682,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 29664,
+    "ratio": 0.9994,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 29664,
+    "unread": 33,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29664,
+    "unread": 33,
+    "readByList": 0,
+    "readRate": 0.9989
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   163
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Christianities": 2,
+  "Kmw": 1,
+  "i'lwli": 1,
+  "fli-if": 1,
+  "llll": 1,
+  "mmwm": 1,
+  "fiwHSpi": 1,
+  "intelli": 1,
+  "self-con-stituted": 1,
+  "understate": 1,
+  "miner-alogy": 1,
+  "mineralogy": 1,
+  "self-indulg-ent": 1,
+  "vate": 1,
+  "self-indul-gent": 1,
+  "Propp": 1,
+  "patrimonies": 1,
+  "fe-derated": 1,
+  "Mef": 1,
+  "diametrical": 1,
+  "ascendent": 1,
+  "as-cendent": 1,
+  "ex-Bene-dictine": 1,
+  "self-accu-sation": 1,
+  "self-in-dulgeice": 1,
+  "Antich": 1,
+  "stiaii": 1,
+  "Antichis-tian": 1,
+  "phe-nomenon—generation": 1,
+  "trammelled": 1,
+  "jB4": 1,
+  "yiHM'iw-WiT": 1
+ }
+}

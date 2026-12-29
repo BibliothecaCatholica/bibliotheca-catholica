@@ -1,0 +1,925 @@
+{
+  "id": "ia-a2400930smrn00newmuoft",
+  "kind": "ocr-transcription",
+  "title": "Sermons Preached on Various Occasions",
+  "author": "John Henry Newman",
+  "rights": "Public domain in the USA. First published 1894; the scanned printing is of 1894.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a2400930smrn00newmuoft",
+      "url": "https://archive.org/details/a2400930smrn00newmuoft",
+      "year": 1894,
+      "publisher": "London : Longmans, Green",
+      "ocr": "a2400930smrn00newmuoft_djvu.xml",
+      "ocrSha256": "5c075055e7f4f475a444e22b67146bcf48b00a6a2b88c876c3990ea7e2595c45",
+      "leaves": [
+        0,
+        371
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11123,
+          "tesseract": 162
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (162 of 11285 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 106101,
+  "unknownWords": 204,
+  "readRate": 0.9981,
+  "flaggedBlocks": 100,
+  "flagged": [
+    {
+      "block": 58,
+      "words": [
+        "Wecdall,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "appropinquaret",
+        "defunctus",
+        "effere-batur",
+        "unicus"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Mcerentium",
+        "sperantium"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "laetitiae,”"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "expectare",
+        "suscitavit",
+        "exmortuis,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "canticum,",
+        "mirificum,",
+        "ccelicum.\""
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "OVI-M",
+        "placeas",
+        "fias.\""
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Parate",
+        "prava",
+        "aspera"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "cumu-late"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Bereans,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "manacle"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "tradi",
+        "nocentiurn,\""
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "gloriabor",
+        "inhabitet"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "cousolationis."
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "lution"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "remein-bereth"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Eome.\"",
+        "instrue,",
+        "pectora",
+        "ccelum"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Navicula",
+        "con-trarius",
+        "clamaverunt."
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Eeli-gion"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "clamaverunt."
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "fer-vency"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "appellate"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "apparue-runt"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Nineve,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Osmund"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "cumber",
+        "shovelled"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "commu-nity;—but",
+        "detritus"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "lucifuga,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Salvete"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "prsedicare",
+        "tuleritis",
+        "habeatis.",
+        "intraveritis,",
+        "manete,",
+        "exeatis."
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "dissen-tionis"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "irascatur"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "dividens",
+        "Ordinarius"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "arbitrantes,\"",
+        "vobismet",
+        "querelam.\""
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "novissimus",
+        "evigilavi,",
+        "vinde-miatores.",
+        "vindemiat,",
+        "Respicite",
+        "exquirentibus"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Pico"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Bandello."
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "exhor-"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "tations",
+        "perfumery,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Marcellian,"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Con-solini,",
+        "Consoliiii"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Consolini:"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "warehousemen,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "plantatum",
+        "qusecunque",
+        "faciet",
+        "prosperabuntur."
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "litera-ture,—each"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Weedall,",
+        "Sedgley",
+        "Macdonnell,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Husenbeth,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Weedall,"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Macdonnell,",
+        "Weedall",
+        "fellowstudents,"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Macdonnell,",
+        "Simkiss,",
+        "Weedall"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Macdonnell."
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Weedall"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Leamington,",
+        "Handsworth."
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "certamen",
+        "certavi,",
+        "cursum",
+        "consummavi,"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Macdonnell,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Sedgley"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Maryvale,"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "handselling"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Shiel;",
+        "Galashiels,"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "superexaltetur,",
+        "ama-bilissima"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "sedificabo",
+        "portae",
+        "prsevalebunt"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Allwise,"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "inveteracy"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Gloster:"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "parcelling"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "parcelling"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Musley"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Peckham"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Bradninch."
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Weedall",
+        "Husenbeth's",
+        "Weedall's"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Husenbeth,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Weedall",
+        "Weedall"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "nidificatis"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Ariopolis"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Weedall"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Weedall",
+        "Weedall,",
+        "Weedall",
+        "Weedall,",
+        "Weedall"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Weedall"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Gandolfo,",
+        "Weedall",
+        "Weedall!",
+        "Weedall."
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Gandolfo,",
+        "Weedall....",
+        "WeedalVs",
+        "ngland",
+        "Weedall,",
+        "Foley,",
+        "Weedall,",
+        "Weedall"
+      ],
+      "n": 10
+    },
+    {
+      "block": 644,
+      "words": [
+        "Weedall,",
+        "Weedall",
+        "Weedall",
+        "Sedgley",
+        "Weedall"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Weedall"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "Husenbeth",
+        "Weedall,"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Husenbeth"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Cselestini",
+        "invalescere",
+        "istiusmodi",
+        "rebellio",
+        "Pontificem,",
+        "eodemque",
+        "Politicorum,",
+        "Arnaldistarum."
+      ],
+      "n": 23
+    },
+    {
+      "block": 656,
+      "words": [
+        "Sardinian"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Apol-louius."
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "undermentioned"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "NxurxcEMKXTs,"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "Incar-nation-—Martyrdom—Love",
+        "iu"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Chris-tians—Christ"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "Unitv"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Quinquagesima:",
+        "lhe"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Dissertatiuncula:."
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Hippolyte",
+        "Flandrin."
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Besson,"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Olier."
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Perreyve.",
+        "Professeur",
+        "Evangelique"
+      ]
+    }
+  ],
+  "corrections": 23,
+  "correctionList": [
+    {
+      "ocr": "Oscoft",
+      "reading": "Oscott"
+    },
+    {
+      "ocr": "rnind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "kuowest",
+      "reading": "knowest"
+    },
+    {
+      "ocr": "rnelt",
+      "reading": "melt"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "rnercy",
+      "reading": "mercy"
+    },
+    {
+      "ocr": "deigried",
+      "reading": "deigned"
+    },
+    {
+      "ocr": "fourtli",
+      "reading": "fourth"
+    },
+    {
+      "ocr": "niarvellousness",
+      "reading": "marvellousness"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "Catholies",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "venerahle",
+      "reading": "venerable"
+    },
+    {
+      "ocr": "aquarurn",
+      "reading": "aquarum"
+    },
+    {
+      "ocr": "beeu",
+      "reading": "been"
+    },
+    {
+      "ocr": "saiutliness",
+      "reading": "saintliness"
+    },
+    {
+      "ocr": "liugered",
+      "reading": "lingered"
+    },
+    {
+      "ocr": "Mysteriousuess",
+      "reading": "Mysteriousness"
+    },
+    {
+      "ocr": "Saintliuess",
+      "reading": "Saintliness"
+    }
+  ],
+  "text": "data/texts/ia-a2400930smrn00newmuoft.txt",
+  "sha256": "c4118616883f0397a8491e022b3a3f7cb984b09f4b41b2f02169865d54a24468",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 106101,
+    "unknown": 204,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11123,
+      "tesseract": 162
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 44
+      },
+      "completeness": {
+        "ocr2Words": 105921,
+        "shortLeaves": [],
+        "leavesLostText": [
+          14,
+          364
+        ],
+        "leavesOutOfOrder": [
+          356
+        ],
+        "outputWords": 106101,
+        "ratio": 1.0017,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 106101,
+        "unread": 204,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 105926,
+        "unread": 193,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "la": {
+        "name": "Latin",
+        "words": 147,
+        "unread": 6,
+        "readByList": 20,
+        "readRate": 0.9592
+      },
+      "fr": {
+        "name": "French",
+        "words": 22,
+        "unread": 5,
+        "readByList": 1,
+        "readRate": 0.7727
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      371
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 48,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D120: London: Longmans, Green, 1894 (catalog record, unchecked); read the title page before using the credit"
+}

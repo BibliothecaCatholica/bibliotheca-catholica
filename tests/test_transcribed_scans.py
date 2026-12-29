@@ -677,7 +677,7 @@ class Scripts(unittest.TestCase):
         rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0}, n_words, unknown, info)
         self.assertEqual({k: (v['words'], v['unread'], v['readRate']) for k, v in rg['scripts'].items()},
                          {'latin': (2, 0, 1.0), 'grc': (1, 0, 1.0)})
-        self.assertEqual((rg['scriptGate'], rg['readRate']), ('each', 1.0))
+        self.assertEqual((rg['scriptGate'], rg['readRate'], rg['tooFewWords']), ('each', 0.0, True))  # three words are no text to score (December 28, 2026)
 
     def test_foreign_words_accept_greek_and_hebrew_script_as_languages(self):
         for lang, forms in (('grc', ['λόγος%d' % i for i in range(40)]), ('heb', ['דבר%d' % i for i in range(40)])):

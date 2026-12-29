@@ -112,6 +112,8 @@ SCRIPT_RUN = re.compile(r'[\u0370-\u03FF\u1F00-\u1FFF]{2}|[\u05D0-\u05EA\uFB1D-\
 SCRIPT_GATE = 'each'  # 'each': every script must reach the gate on its own as well as the whole text; 'overall': the whole text only
 SCRIPT_NAMES = {'latin': 'Latin alphabet', 'grc': 'Greek', 'heb': 'Hebrew'}
 HYPHENS = ('-', '\u00ac')  # some OCR reads the line-end hyphen as a not-sign
+# a mark between two letters of one token: not an apostrophe, hyphen, dash, slash, digit, footnote star or sentence punctuation
+INNER_MARK = re.compile(f"[{LETTERS}][^{LETTERS}0-9\\s'\u2019*.,;:!?()\\[\\]\"\u201c\u201d\u2018\u2014\u2013/-]+[{LETTERS}]")
 SUFFIXES = ('s', 'es', 'ed', 'd', 'ing', 'ly', 'er', 'ers', 'ness', 'ism', 'ist', 'ists', 'al', 'ally', 'ation', 'ations')
 PREFIXES = ('un', 're', 'in', 'non', 'over', 'pre', 'mis', 'dis', 'counter')
 
@@ -440,7 +442,16 @@ def repair(tok, V, langs=None):
     or every f as s ("fome" is "some", "effe" is "esse"); a word that is already known is never touched ("fame" stays)."""
     m = re.match(f"^([^{LETTERS}]*)([{LETTERS}][{LETTERS}0-9'*]*?)([^{LETTERS}]*)$", tok)
     if not m:
-        return tok, None
+        # A mark between two letters ("w^as", "tho>e", "affe&ion"; December 28, 2026). Such a token fits no word pattern and was
+        # passed over as read: 3,806 of them stood in 129 hosted editions. A caret is noise archive.org's OCR sets inside a word:
+        # without its carets the token is repaired when that leaves a known word; any other mark inside a word leaves it unread.
+        if not INNER_MARK.search(tok) or re.match(r'https?:|www\.', tok):
+            return tok, None
+        bare = tok.replace('^', '')
+        mb = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}']*?)[^{LETTERS}]*$", bare)
+        if bare != tok and mb and len(mb.group(1)) > 1 and known(mb.group(1), V):
+            return bare, (tok, bare)
+        return tok, 'unknown'
     pre, core, post = m.groups()
     if known(core, V) or not re.search(r'[a-z]', core):
         return tok, None
@@ -1766,6 +1777,15 @@ def language_rates(langs):
     return out
 
 
+MIN_SCORED_WORDS = 200  # fewer words than this is no text to score: a title page at most, or an empty OCR file
+
+
+def read_rate(words, unknown):
+    """The share of words read. A text with almost no words has no rate to speak of and scores 0, never 1: on December 27, 2026 two
+    reads whose archive text was empty at that moment scored 0 unread of 0 words, "100%", and were listed as passing."""
+    return 0.0 if words < MIN_SCORED_WORDS else round(1 - unknown / max(1, words), 4)
+
+
 def gate_passes(readRate, scripts, gate=0.995, mode=None):
     """The read gate (rule 1): the whole text reaches the gate and, in 'each' mode, so does every script in it (a Greek word
     wrong in a hundred must not hide in a 100,000-word book). Returns (passes, why-not list)."""
@@ -1779,7 +1799,8 @@ def gate_passes(readRate, scripts, gate=0.995, mode=None):
 def read_gate_record(e, words, unknown, info):
     """How the score was made, printed and saved with it so it can be reproduced (owner, November 22, 2026)."""
     so = info.get('secondOcr')
-    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': round(1 - unknown / max(1, words), 4),
+    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': read_rate(words, unknown),
+            **({'tooFewWords': True} if words < MIN_SCORED_WORDS else {}),
             'scorer': 'tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)',
             'engine': ('archive.org djvu.xml OCR' + (f", with {so['engine']} ({so['langs']}, image scale {so['scale']}) chosen per "
                        f"line where it reads more words" if so else '')),
@@ -1864,7 +1885,7 @@ def rescore_record(rec, V, text=None):
     words = latin_words + extra_words
     unknown = rec['unknownWords'] - removed + sum(accent.values()) + extra_unread
     scripts = script_rates({**rep, 'latin': {'words': latin_words}}, unknown - extra_unread)
-    rate = round(1 - unknown / max(1, words), 4)
+    rate = round(1 - unknown / max(1, words), 4) if words else 0.0  # a hosted text that is there; an empty one never passes
     ok, failing = gate_passes(rate, scripts)
     return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts,
             'disclosedWords': dict(disc),
@@ -1966,7 +1987,7 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
                          'tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, '
                          'paragraphs from the scan, words rejoined across line breaks, the space the printer set before '
                          'punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed.'),
-               'words': words, 'unknownWords': unknown, 'readRate': round(1 - unknown / max(1, words), 4),
+               'words': words, 'unknownWords': unknown, 'readRate': read_rate(words, unknown),
                'flaggedBlocks': len(flagged), 'flagged': flagged, 'corrections': len(corrections),
                'correctionList': corrections, 'text': f"data/texts/{e['edition']}.txt", 'sha256': sha,
                'checked': time.strftime('%Y-%m-%d')}

@@ -542,6 +542,16 @@ def cite_attrs(w,e,d,x):
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(e.get('editionCredit') or e['label']).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
+VERSE_P=re.compile(r'<p id="reading-p-(\d+)">(\d{1,3}) ([^\s<]*)')
+def verse_run(html):
+    """Calm reader (December 28, 2026): in a part whose paragraphs are almost all one numbered verse each, the leading number is
+    wrapped in <span class="vn"> and the paragraph gets class reading-vs, so CSS runs the verses on as one paragraph. Display
+    only: every character, id and order is kept (the same rule as verseNumbers() in scripts/reader.js)."""
+    ps=re.findall(r'<p [^>]*>',html)
+    plain=[m for m in ps if 'reading-chapter' not in m and 'reading-title' not in m and 'reading-heading' not in m]
+    hit=VERSE_P.findall(html)
+    if len(plain)<6 or len(hit)<len(plain)*0.8: return html
+    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn">'+m.group(2)+'</span> '+m.group(3)+'</span>',html)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -554,7 +564,9 @@ def part_pages(out,lib,by_html,author_ld):
             pd=d.get('partD')
             if pd:  # Part D chapter opener (Orthodoxy pilot): it replaces the page head and buttons above the text
                 numeral=bool(re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']))  # a frame story's label ("Opening frame story") is not a numeral
-                head_html=('<header class="ch-opener"><p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else '')+'<h1>'+E(x['title'])+'</h1>'
+                # a chapter with no title of its own ("Chapter 1") is said once: the heading, not label and numeral as well
+                said=numeral and x['title'].strip().lower()==(d['noun']+' '+x['num']).lower()
+                head_html=('<header class="ch-opener">'+('' if said else '<p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else ''))+'<h1>'+E(x['title'])+'</h1>'
                            +'<p class="ch-orn" aria-hidden="true">❦</p></header>')
             else:
                 head_html=(''+'<div class="page-head has-art plain-band"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
@@ -566,9 +578,15 @@ def part_pages(out,lib,by_html,author_ld):
                 cont=('<a class="ch-next" rel="next" href="/'+part_path(wid,d,nxt)+'/"><span class="ch-next-k">Continue reading</span>'
                       '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
-            body=(crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
+            # calm reader (December 28, 2026): the same slim oxblood bar the reading room has, above the text
+            bar=('<div class="ch-bar" role="navigation" aria-label="This '+E(d['noun'].lower() if d.get('noun') else 'section')+'">'+a('/work/'+wid+'/','\u2039').replace('<a ','<a class="ch-bar-back" aria-label="About '+E(w['title'])+'" ',1)
+                 +'<span class="ch-bar-t">'+E(w['title'])+' <i>\u00b7 '+E(part_label(d,x))+'</i></span>'
+                 +(a('/'+part_path(wid,d,prev)+'/','Previous').replace('<a ','<a class="ch-bar-a" rel="prev" ',1) if prev else '')
+                 +(a('/'+part_path(wid,d,nxt)+'/','Next').replace('<a ','<a class="ch-bar-a" rel="next" ',1) if nxt else '')
+                 +'<a class="ch-bar-a ch-bar-read" href="'+E(reader)+'">Reading room</a></div>')
+            body=(bar+crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
-              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
+              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+verse_run(''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1)))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
                  +'<p class="ch-reader"><a href="'+E(reader)+'">Continue in the reading room</a></p></div>'
@@ -604,6 +622,21 @@ def summa_para(p,flag=None):
     pages=', '.join(str(n) for n in flag['pages'])
     return ('<p class="ocr-flag">'+h+' <span class="small ocr-note">[OCR uncertain: '+E(', '.join(w for w in flag['words'] if w!='article title') or 'heading')
             +'. '+a(flag['scan'],'Check the scan',True)+', image '+E(pages)+'.]</span></p>')
+# Well-known articles and the Summa answer guides, linked from /summa/ so the deep pages are reached by a short path.
+SUMMA_START=((('1','q2','a3'),),(('1','q13','a11'),),(('1','q3','a1'),),(('1','q75','a6'),),(('1-2','q1','a1'),),(('1-2','q2','a8'),),(('1-2','q5','a5'),),(('1-2','q18','a4'),),(('1-2','q49','a1'),),(('1-2','q52','a3'),),(('1-2','q71','a1'),),(('1-2','q91','a2'),),(('1-2','q94','a2'),),(('1-2','q109','a1'),),(('1-2','q114','a1'),),(('2-2','q1','a1'),),(('2-2','q64','a7'),),(('2-2','q40','a1'),),(('2-2','q78','a1'),),(('2-2','q110','a3'),),(('3','q1','a1'),),(('3','q75','a1'),))
+def summa_start_html(S):
+    from answers import summa as _sa
+    idx={P['slug']:P for P in S['parts']};li=[]
+    for ((ps,qs,as_),) in SUMMA_START:
+        P=idx.get(ps)
+        if not P:continue
+        q=next((q for q in P['questions'] if 'q'+str(q['n'])==qs),None)
+        x=next((x for x in q['articles'] if 'a'+str(x['n'])==as_),None) if q else None
+        if x:li.append('<li>'+a('/summa/'+ps+'/'+qs+'/'+as_+'/',x['title'])+' <span class="small">('+P['token']+', q. '+str(q['n'])+', a. '+str(x['n'])+')</span></li>')
+    gl=''.join('<li>'+a('/guides/'+g['slug']+'/',g['question'])+'</li>' for g in _sa.PAGES_LIST)
+    return ('<h2>Well-known articles</h2><ul class="text-parts">'+''.join(li)+'</ul>'
+            +'<h2>Questions answered in Aquinas’s own words</h2><ul class="text-parts">'+gl+'</ul>')
+
 def summa_pages(out,lib):
     S=json.loads((ROOT/'data/summa.json').read_text());w=next(x for x in lib['works'] if x['id']==S['work']);eds={e['id']:e for e in w['editions']}
     by=a('/author/thomas-aquinas/','Thomas Aquinas')
@@ -659,6 +692,7 @@ def summa_pages(out,lib):
           +'<h2>The four parts and the Supplement</h2>'+parts_ul
           +'<p class="small">Aquinas left the Third Part unfinished at question 90, where the Gutenberg files end. The '+a('/summa/supp/','Supplement')+', compiled from his earlier writings after his death, completes it here in '+str(len(SUPP['questions']))+' questions, transcribed from the 1917, 1921, and 1922 printings of the same translation.</p>'
           +'<p class="small">About this text: the English Dominican translation, first printed 1911 to 1925. A sample check on November 9, 2026, compared it with printings from before 1931 at the Internet Archive. The article text matched, and it has no 1947 introduction, synopsis, or index. Where a Gutenberg title says “From the Complete American Edition”, that only records which printing the file came from.</p>'
+          +summa_start_html(S)
           +'<p class="dl-row"><a class="btn" href="/work/'+w['id']+'/">Work page and editions</a> '+a('/editions/summa/','Edition guide')+'</p>'
           +study_partner.panel('summa')  # the landing page only, never question or article pages (rule 7)
           +pg_notice+edition_details(edline(S['parts'][0]),other,tr_notice)+'<p>'+a('/author/thomas-aquinas/','Thomas Aquinas')+' · '+a('/library/','The reading room')+'</p>')

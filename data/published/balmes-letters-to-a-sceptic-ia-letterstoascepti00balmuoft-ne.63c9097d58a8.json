@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-letterstoascepti00balmuoft-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/balmes-letters-to-a-sceptic-ia-letterstoascepti00balmuoft-ne.63c9097d58a8.epub"
+  },
+  "fringe": false,
+  "slug": "balmes-letters-to-a-sceptic-ia-letterstoascepti00balmuoft-ne.63c9097d58a8",
+  "title": "Letters to a Sceptic on Religious Matters",
+  "author": "Jaime Balmes",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-letterstoascepti00balmuoft-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "balmes-letters-to-a-sceptic",
+  "editionId": "ia-letterstoascepti00balmuoft-ne",
+  "hostedEditionId": "ia-letterstoascepti00balmuoft-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/balmes-letters-to-a-sceptic-ia-letterstoascepti00balmuoft-ne.63c9097d58a8.epub",
+    "bytes": 598232,
+    "sha256": "63c9097d58a8eafe0e03e4606e8cf1027269f54728a1d65b2b2821c58b20ecfa",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/balmes-letters-to-a-sceptic-ia-letterstoascepti00balmuoft-ne.63c9097d58a8.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/balmes-letters-to-a-sceptic-ia-letterstoascepti00balmuoft-ne.63c9097d58a8.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 598232,
+     "sha256": "63c9097d58a8eafe0e03e4606e8cf1027269f54728a1d65b2b2821c58b20ecfa",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 782,
+  "batch": "batch-1"
+ },
+ "seq": 828
+}

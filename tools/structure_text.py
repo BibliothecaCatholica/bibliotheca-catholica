@@ -168,7 +168,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r3'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r3'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r4'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r3'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
@@ -278,6 +278,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('vie-de-saint-raymond-de-pennafort', 'ia-viedesaintraymon0000cons-ne'),
                   # Hand-made map (December 24, 2026): Le bienheureux Raymond de Capoue (ia-lebienheureuxray00corm-ne), 12 parts.
                   ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
+                  # auto_map draft (December 28, 2026): Letters to a Sceptic on Religious Matters (ia-letterstoascepti00balmuoft-ne), 25 parts.
+                  ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
+                  # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
+                  ('glories-of-divine-grace', 'ia-gloriesdivinegra00scheuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

@@ -1,0 +1,95 @@
+{
+ "edition": "ia-shortconferences00brinuoft",
+ "ia": "shortconferences00brinuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 39106,
+  "unknown": 31,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4810,
+   "tesseract": 30
+  },
+  "scripts": {
+   "latin": {
+    "words": 39106,
+    "unread": 31,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 39103,
+    "unread": 31,
+    "readByList": 0,
+    "readRate": 0.9992
+   },
+   "la": {
+    "name": "Latin",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   205
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 139,
+  "foreignWords": {},
+  "droppedBodyLines": 10,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "satispassion": 7,
+  "Tesniere": 2,
+  "Ycrk": 1,
+  "Sudh": 1,
+  "ize": 1,
+  "satispas-sion": 1,
+  "self-suffi": 1,
+  "ciency": 1,
+  "Fak": 1,
+  "Je\"sus-Agonisant": 1,
+  "Coube": 1,
+  "ntt": 1,
+  "Lasaace": 1,
+  "i6mo": 1,
+  "i2mo": 1,
+  "t12mo": 1,
+  "Garesche": 1,
+  "Vende'e": 1,
+  "Conor": 1,
+  "HisTORIOGRAPHIA": 1,
+  "Ayme": 1,
+  "EdiditP": 1,
+  "Wapel-borst": 1,
+  "Rituah": 1
+ }
+}

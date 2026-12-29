@@ -1,0 +1,479 @@
+{
+  "id": "ia-sevenecumenicalc00perc-constantinople-iii",
+  "kind": "ocr-transcription",
+  "title": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sevenecumenicalc00perc",
+      "url": "https://archive.org/details/sevenecumenicalc00perc",
+      "year": 1900,
+      "publisher": "New York :, Oxford : Scribners, Parker",
+      "ocr": "sevenecumenicalc00perc_djvu.xml",
+      "ocrSha256": "2628eaae96b458541a1d5f5d498bf6cc04033a8256593f814bd2c3855a6b029d",
+      "leaves": [
+        366,
+        395
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2357,
+          "tesseract": 103
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (103 of 2460 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 17893,
+  "unknownWords": 95,
+  "readRate": 0.9947,
+  "flaggedBlocks": 38,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "Elenclms."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Prosphoueticus"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Ilonorius."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "(év",
+        "cexpérw",
+        "Jeiov",
+        "ovra",
+        "'ToóvAXo)."
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Prosphoneticus"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "(ava<f>op&s,",
+        "fortysix"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Dcfcnsio",
+        "Avould",
+        "Bishdirected",
+        "uncerset",
+        "throughgreat",
+        "examexpressions,",
+        "succesproper"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "mility"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "stantme,",
+        "ble"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Apos-the",
+        "olic",
+        "praved",
+        "Gaianitse"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "icar'",
+        "SiaSea-u-."
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "folloivs",
+        "viith."
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Bapv@vucas)",
+        "xápw."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Euphrsemius",
+        "Theop-olis,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "(d7r/Doo-K07ros)"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "succes-thereto",
+        "ScSelrte^KS",
+        "arro",
+        "gance,",
+        "wl",
+        "\"n1haenToa?",
+        "\\01;?i°icei",
+        "a^ther?fS!"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "nng",
+        "a»\\libe^d",
+        "wfth",
+        "all'yt^lht",
+        "doffaltTl"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "clox"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Prmee",
+        "whto^%^",
+        "ha^twreCt^de",
+        "°^odox",
+        "ApoS"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "nt°r??fberetics>",
+        "ers",
+        "fi°°tstepS",
+        "Fath-eis.",
+        "onv",
+        "SS^^SntiS",
+        "0/,hlstlwhat^er,",
+        "tne"
+      ],
+      "n": 9
+    },
+    {
+      "block": 59,
+      "words": [
+        "re-dintegration"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "ivhich"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "sub-sistency"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "folloios:"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "cTovyodor",
+        "Svvapet)"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "(opa>"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "(iiopfyrj)"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "avrov",
+        "oiKovofiKrj'i",
+        "ava<TTpo<f>r}<;),"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Cossarfc,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "(irpoehpov)",
+        "(SeoXoybas)."
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "(deiov,"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "prsesul"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Gra",
+        "Rohr-bacher’s"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "1Pennacchi."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "xviijth"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Roziére.",
+        "immacula-",
+        "uncti"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Chnst-loyiug"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "(rbv",
+        "Kara",
+        "Jv.",
+        "Guvaipérny",
+        "oUrdpopov",
+        "Kat",
+        "BeBawrjv",
+        "rys"
+      ],
+      "n": 9
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tolie",
+      "reading": "tolle"
+    },
+    {
+      "ocr": "aftectu",
+      "reading": "affectu"
+    },
+    {
+      "ocr": "e^v",
+      "reading": "ev"
+    },
+    {
+      "ocr": "uniou",
+      "reading": "union"
+    },
+    {
+      "ocr": "qiiotations",
+      "reading": "quotations"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "holclen",
+      "reading": "holden"
+    },
+    {
+      "ocr": "beiug",
+      "reading": "being"
+    },
+    {
+      "ocr": "teacli",
+      "reading": "teach"
+    },
+    {
+      "ocr": "Xxvj",
+      "reading": "Xxvi"
+    }
+  ],
+  "text": "data/texts/ia-sevenecumenicalc00perc-constantinople-iii.txt",
+  "sha256": "5450ed26eeddba25c88be27bf66b618e769684d8a352bf62294fb6548d8368ba",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Apergius",
+    "Diurnus",
+    "Donus",
+    "Mansi's",
+    "Metilene",
+    "Pennacchi",
+    "Pharon",
+    "Themestius",
+    "Theophanus",
+    "apostolicam",
+    "coessential",
+    "corruptors",
+    "depravities",
+    "dogmatico",
+    "fastidium",
+    "humanated",
+    "humanati",
+    "inconvertibly",
+    "irreformable",
+    "jussio",
+    "lustravit",
+    "malignancy",
+    "naturaliter",
+    "perscriptas",
+    "profana",
+    "subvertere",
+    "suggestione",
+    "sunsetting",
+    "suppressors",
+    "traditionis",
+    "vij",
+    "wi"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 17893,
+    "unknown": 95,
+    "readRate": 0.9947,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2357,
+      "tesseract": 103
+    },
+    "scripts": {
+      "latin": {
+        "words": 17893,
+        "unread": 95,
+        "readRate": 0.9947
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 17887,
+        "unread": 95,
+        "readByList": 0,
+        "readRate": 0.9947
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      366,
+      395
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 32,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  }
+}

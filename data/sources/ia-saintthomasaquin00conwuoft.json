@@ -1,0 +1,511 @@
+{
+  "id": "ia-saintthomasaquin00conwuoft",
+  "kind": "ocr-transcription",
+  "title": "Saint Thomas Aquinas",
+  "author": "Placid Conway",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintthomasaquin00conwuoft",
+      "url": "https://archive.org/details/saintthomasaquin00conwuoft",
+      "year": 1911,
+      "publisher": "London : Longmans, Green",
+      "ocr": "saintthomasaquin00conwuoft_djvu.xml",
+      "ocrSha256": "d6036281df6845b8801b87535e5edca0573bb0e7bca77890fdcd2fe8253e3ddc",
+      "leaves": [
+        0,
+        151
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3880,
+          "tesseract": 46
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 130 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (46 of 3926 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 30391,
+  "unknownWords": 56,
+  "readRate": 0.9982,
+  "flaggedBlocks": 41,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Osmund,",
+        "Jarrett,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Hogan,",
+        "Jarrbtt,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Carrol,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "expressit",
+        "AngtHco,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "chasse"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "rhjp",
+        "rhilrl",
+        "fcth^rnf^thr*"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "did'st"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "-caparisoned"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "stu-",
+        "Cantimpre\\"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Can-timpre:"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "iwith"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Hoch-staden,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "calrry"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "OnThought,\""
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "th^JV-"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Disputatae\""
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Prceco,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Jt",
+        "Averroe's^thecultured",
+        "jjhysi-"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "worj-d"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "So-capacloige"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Pa-tricio",
+        "masteiyq^homas"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "xxn."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "xn.",
+        "sayingLfiyer"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "•fwefl"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "reeoriciled"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Herme-neutics,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "J^eeve^.",
+        "revepeTvThen",
+        "rmenT*rVt"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Jieard,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Siciliae;",
+        "Caenobii"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Alhiari."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "ALTAk-PiECE"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "cxxxvm,"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "de-claring;that"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "d'Arnaud,"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "sEterni"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Praedicatorum",
+        "cselestia"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "CEuvres.\""
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Hihil"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Apap,",
+        "Bracey,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Procter,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "fühil"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "ro^d;",
+      "reading": "rod;"
+    },
+    {
+      "ocr": "Tlieology",
+      "reading": "Theology"
+    }
+  ],
+  "text": "data/texts/ia-saintthomasaquin00conwuoft.txt",
+  "sha256": "700ee5d546973d101d535e28331d12d90fc2786c61de6e952fde18fb9b7a09cb",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Acerra",
+    "Alinari",
+    "Angelici",
+    "Apologetica",
+    "Aquinatis",
+    "Archivii",
+    "Averroists",
+    "Ayr",
+    "Benedictini",
+    "Benedictino",
+    "Bequin",
+    "Billuart",
+    "Bollstadt",
+    "Brito",
+    "Bromeyard",
+    "Buono",
+    "Buonomo",
+    "Capistran",
+    "Capponi",
+    "Carraciola",
+    "Castigatorium",
+    "Cavalerius",
+    "Chieri",
+    "Chiesa",
+    "Cornoldi",
+    "Desprez",
+    "Divi",
+    "Doctoris",
+    "Duperron",
+    "Dyle",
+    "Eichof",
+    "Engelbrecht",
+    "Eustorgio",
+    "Fabula",
+    "Ferentino",
+    "Foley",
+    "Frachet",
+    "Freauville",
+    "Godieu",
+    "Groot",
+    "Gual",
+    "Guillot",
+    "Hervey",
+    "Het",
+    "Jordon",
+    "Julienne",
+    "Lodevi",
+    "Mandonnet",
+    "Marietta",
+    "Mariology",
+    "Marsiliaco",
+    "Martini",
+    "Maturi",
+    "Melloni",
+    "Messanus",
+    "Molara",
+    "Montefiascone",
+    "Morgott",
+    "Narenta",
+    "Navarrensis",
+    "Neapolitani",
+    "Nieremberg",
+    "Norma",
+    "Pagina",
+    "Paleologus",
+    "Palmieri",
+    "Pandulf",
+    "Porrecta",
+    "Progressus",
+    "Provincialis",
+    "Ptol",
+    "Ptolomeo",
+    "Rayner",
+    "Reichart",
+    "Revisores",
+    "Rosminian",
+    "Salmanticenses",
+    "Salvatorem",
+    "Sanpayo",
+    "Schuler",
+    "Segobia",
+    "Sennebald",
+    "Sfondrato",
+    "Spada",
+    "Stagyrite",
+    "Stolkgasse",
+    "Subprior",
+    "Sylveira",
+    "Theologi",
+    "Vialmo",
+    "Vielmus",
+    "Vindicata",
+    "Westmonasteriensis",
+    "Wildeshausen",
+    "agibilia",
+    "antedated",
+    "armis",
+    "beautifies",
+    "brochure",
+    "cappa",
+    "casti",
+    "causalities",
+    "coign",
+    "corruptorem",
+    "creel",
+    "d'Annibaldi",
+    "defension",
+    "defensione",
+    "depuratio",
+    "doctorate",
+    "dullard",
+    "dynamism",
+    "excise",
+    "expiry",
+    "fideique",
+    "hexagon",
+    "interplanetary",
+    "jogged",
+    "knop",
+    "minchins",
+    "monachatu",
+    "monachatus",
+    "outpaced",
+    "prayerless",
+    "pugil",
+    "pupitre",
+    "saintship",
+    "salutions",
+    "schaloupe",
+    "substantialities"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 30391,
+    "unknown": 56,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3880,
+      "tesseract": 46
+    },
+    "scripts": {
+      "latin": {
+        "words": 30391,
+        "unread": 56,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 30388,
+        "unread": 56,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      151
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 131,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E098: London: Longmans, Green, 1911 (catalog record, unchecked); read the title page before using the credit"
+}

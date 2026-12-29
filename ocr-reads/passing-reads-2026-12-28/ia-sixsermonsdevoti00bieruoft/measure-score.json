@@ -1,0 +1,107 @@
+{
+ "edition": "ia-sixsermonsdevoti00bieruoft",
+ "ia": "sixsermonsdevoti00bieruoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 20854,
+  "unknown": 22,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2843,
+   "tesseract": 24
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 199
+   },
+   "completeness": {
+    "ocr2Words": 20611,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 20854,
+    "ratio": 1.0118,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 20854,
+    "unread": 22,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 20854,
+    "unread": 22,
+    "readByList": 0,
+    "readRate": 0.9989
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   121
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 4,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Columbiere": 2,
+  "Ermland": 1,
+  "Mechtilde": 1,
+  "Armilla": 1,
+  "Eleazer": 1,
+  "rilege": 1,
+  "phantly": 1,
+  "ren": 1,
+  "tring": 1,
+  "tvill": 1,
+  "ises": 1,
+  "stacles": 1,
+  "yOL": 1,
+  "continuest": 1,
+  "Vicari": 1,
+  "dle": 1,
+  "sible": 1,
+  "rancorous": 1,
+  "Bierbaum": 1,
+  "Ewald": 1,
+  "awih": 1
+ }
+}

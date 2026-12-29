@@ -1,0 +1,459 @@
+{
+  "id": "ia-the-life-of-blessed-henry-suso-by-himself",
+  "kind": "ocr-transcription",
+  "title": "The Life of Blessed Henry Suso by Himself",
+  "author": "Henry Suso",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "the-life-of-blessed-henry-suso-by-himself",
+      "url": "https://archive.org/details/the-life-of-blessed-henry-suso-by-himself",
+      "year": 1913,
+      "publisher": null,
+      "ocr": "the-life-of-blessed-henry-suso-by-himself_djvu.xml",
+      "ocrSha256": "2256a13f080275b1ebc1000a82f6f9ac0f5a1c59f514cb2e8e7abc148d01bb6a",
+      "leaves": [
+        0,
+        233
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6715,
+          "tesseract": 12
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (12 of 6727 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 69376,
+  "unknownWords": 78,
+  "readRate": 0.9989,
+  "flaggedBlocks": 51,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Ueberlingen,",
+        "Seuss,",
+        "Luzern"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "Diepenbrock,"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "Nente",
+        "Nente's"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Diepenbrock"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Diepenbrock"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "electuary"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "houseful"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "uncut",
+        "\"Praebe,"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "processit",
+        "kissest"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "greetest",
+        "illuminare,"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "dulci"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Fucrer",
+        "modeless"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "uncut."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "credidit",
+        "auditui"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "domne,",
+        "benedicere\""
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "cupped."
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Quinquagesima"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "mediana,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "fanciest"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "defenseless"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "escae"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "forgavest"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Tosse.",
+        "Staglin,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "salvam"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "bestrewed"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Ipericius."
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Pior."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Ipericius."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Agathon."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "culmen"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "vernalis",
+        "rosula,",
+        "vernalis",
+        "rosula.\""
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "\"Multae"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Terminerer"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "vocaberis",
+        "derelicta,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Blasphemiae\""
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "\"Lectulus",
+        "floridus,"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "“sponsiren,\""
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "(sponsiren)."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "(Speculiren)."
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "meltest"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "outflow",
+        "outflowing"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "(intellectio),",
+        "outflowing"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "outflow,",
+        "modeless"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "outflowing",
+        "summitless",
+        "outflowing",
+        "outflowing",
+        "outflow",
+        "modeless",
+        "modeless"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "modeless"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "modeless",
+        "modeless"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Enrique",
+        "Sus6n'",
+        "Wikimedia"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "hank",
+      "reading": "bank"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    }
+  ],
+  "text": "data/texts/ia-the-life-of-blessed-henry-suso-by-himself.txt",
+  "sha256": "c5bb2a3b0a18a8329c3aae3b07e47f5fccdc6a0487e9362ec1cc2186066141bb",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 69376,
+    "unknown": 78,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6715,
+      "tesseract": 12
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "completeness": {
+        "ocr2Words": 70131,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 69376,
+        "ratio": 0.9892,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 69376,
+        "unread": 78,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69376,
+        "unread": 78,
+        "readByList": 0,
+        "readRate": 0.9989
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      233
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 41,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E123: printing to be read from the title page (catalog year 1913) (catalog record, unchecked); read the title page before using the credit"
+}

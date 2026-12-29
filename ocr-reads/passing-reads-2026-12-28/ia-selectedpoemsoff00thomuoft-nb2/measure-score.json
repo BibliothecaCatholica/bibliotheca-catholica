@@ -1,0 +1,167 @@
+{
+ "edition": "ia-selectedpoemsoff00thomuoft-nb2",
+ "ia": "selectedpoemsoff00thomuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29994,
+  "unknown": 81,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4788,
+   "tesseract": 101
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 21
+   },
+   "completeness": {
+    "ocr2Words": 30518,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     11,
+     34
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 29994,
+    "ratio": 0.9828,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 29994,
+    "unread": 81,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29993,
+    "unread": 81,
+    "readByList": 0,
+    "readRate": 0.9973
+   },
+   "it": {
+    "name": "Italian",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   177
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 291,
+  "foreignWords": {},
+  "droppedBodyLines": 7,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "instancy": 3,
+  "dar'st": 3,
+  "exprest": 3,
+  "coerule": 3,
+  "femineity": 2,
+  "wvo": 1,
+  "vij": 1,
+  "ToaSnowflake": 1,
+  "Stor-rington": 1,
+  "ten-uity": 1,
+  "justindictment": 1,
+  "scrapbook": 1,
+  "Eliza-xvij": 1,
+  "swinked": 1,
+  "memo-y": 1,
+  "shroudage": 1,
+  "Sanclitude": 1,
+  "enridged": 1,
+  "interstrown": 1,
+  "fortilice": 1,
+  "immevv": 1,
+  "beseenj": 1,
+  "antre": 1,
+  "Natheless": 1,
+  "blosmy-tinclured": 1,
+  "eyas-heart": 1,
+  "wear'st": 1,
+  "entrailed": 1,
+  "Keep'st": 1,
+  "Sanctitude": 1,
+  "restrainless": 1,
+  "indue": 1,
+  "stiK": 1,
+  "lustihead": 1,
+  "perturbatc": 1,
+  "moultings": 1,
+  "destinate": 1,
+  "anchoretic": 1,
+  "Bacchante's": 1,
+  "may'st": 1,
+  "traitrese-play": 1,
+  "grafted'st": 1,
+  "enwoofed": 1,
+  "flavorous": 1,
+  "sway'st": 1,
+  "Andean": 1,
+  "could'st": 1,
+  "sandtuaried": 1,
+  "join'st": 1,
+  "Maenad": 1,
+  "Jubilate": 1,
+  "surcharged": 1,
+  "should'st": 1,
+  "Athanatonl": 1,
+  "Athanatonr": 1,
+  "cast'st": 1,
+  "foist'st": 1,
+  "villeinage": 1,
+  "giv'st": 1,
+  "teem'st": 1,
+  "Disglutt'st": 1,
+  "Arsacidae": 1,
+  "Hecatompyloi": 1,
+  "mend'st": 1,
+  "deeply-policied": 1,
+  "Relume": 1,
+  "conjoint": 1,
+  "predileftedly": 1,
+  "Lucide": 1,
+  "Epipsychidion": 1,
+  "Epipsycbidion": 1,
+  "TYNAN-HINKSON": 1
+ }
+}

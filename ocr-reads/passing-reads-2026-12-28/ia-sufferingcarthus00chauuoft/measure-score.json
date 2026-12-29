@@ -1,0 +1,139 @@
+{
+ "edition": "ia-sufferingcarthus00chauuoft",
+ "ia": "sufferingcarthus00chauuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 24542,
+  "unknown": 58,
+  "readRate": 0.9976,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2520,
+   "tesseract": 17
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 50
+   },
+   "completeness": {
+    "ocr2Words": 24191,
+    "shortLeaves": [
+     4
+    ],
+    "leavesLostText": [
+     4
+    ],
+    "leavesOutOfOrder": [
+     12
+    ],
+    "outputWords": 24542,
+    "ratio": 1.0145,
+    "leavesMissingRuns": [
+     4
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 24542,
+    "unread": 58,
+    "readRate": 0.9976
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 24539,
+    "unread": 57,
+    "readByList": 0,
+    "readRate": 0.9977
+   },
+   "la": {
+    "name": "Latin",
+    "words": 3,
+    "unread": 1,
+    "readByList": 2,
+    "readRate": 0.6667
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   111
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Chauncey": 7,
+  "Bridgett": 4,
+  "priorate": 4,
+  "Exmew": 4,
+  "Beauvale": 2,
+  "Tynbygh": 2,
+  "Darley": 2,
+  "cervd": 1,
+  "tegitur": 1,
+  "tectus": 1,
+  "sestuat": 1,
+  "caminius": 1,
+  "extollit": 1,
+  "oneris": 1,
+  "Priorate": 1,
+  "Beauvalet": 1,
+  "Batmanson": 1,
+  "Humilem": 1,
+  "Cartusiae": 1,
+  "self-estima": 1,
+  "Dextera": 1,
+  "scabby": 1,
+  "Prepositors": 1,
+  "Haggarenes": 1,
+  "Rawlins": 1,
+  "licitum": 1,
+  "supplicie": 1,
+  "contristari": 1,
+  "Barin": 1,
+  "Middlemore": 1,
+  "Newdigate": 1,
+  "Con-fessor,t": 1,
+  "Bere": 1,
+  "Scryven": 1,
+  "Pierson": 1,
+  "Redyng": 1,
+  "Walworth": 1,
+  "Raby": 1,
+  "Perdon": 1,
+  "Chauncy": 1
+ }
+}

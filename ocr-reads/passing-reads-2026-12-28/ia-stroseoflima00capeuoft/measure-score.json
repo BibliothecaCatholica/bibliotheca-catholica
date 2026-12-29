@@ -1,0 +1,161 @@
+{
+ "edition": "ia-stroseoflima00capeuoft",
+ "ia": "stroseoflima00capeuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 41198,
+  "unknown": 70,
+  "readRate": 0.9983,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5122,
+   "tesseract": 32
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 136
+   },
+   "completeness": {
+    "ocr2Words": 41061,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     198
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 41198,
+    "ratio": 1.0033,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 41198,
+    "unread": 70,
+    "readRate": 0.9983
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 41162,
+    "unread": 67,
+    "readByList": 0,
+    "readRate": 0.9984
+   },
+   "fr": {
+    "name": "French",
+    "words": 28,
+    "unread": 3,
+    "readByList": 0,
+    "readRate": 0.8929
+   },
+   "la": {
+    "name": "Latin",
+    "words": 7,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   203
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Lorenzana": 5,
+  "Herera": 4,
+  "Daga": 4,
+  "Bussierre": 3,
+  "Jandel": 2,
+  "pimento": 2,
+  "embroidresses": 2,
+  "Mexia": 2,
+  "Villalobos": 2,
+  "flDbstat": 1,
+  "Mem'ry": 1,
+  "cappa": 1,
+  "Delates": 1,
+  "Ber-trand—called": 1,
+  "geniture": 1,
+  "gurgite": 1,
+  "vasto.'1": 1,
+  "old-worldish": 1,
+  "old-fnshioned": 1,
+  "Feuillet": 1,
+  "Pcrou": 1,
+  "Vte": 1,
+  "communitie": 1,
+  "Précheurs": 1,
+  "Pousvielgue": 1,
+  "Hercra": 1,
+  "Perez": 1,
+  "Zumeta": 1,
+  "gentlewomen": 1,
+  "motherliness": 1,
+  "Cante": 1,
+  "benumb": 1,
+  "unadvoidably": 1,
+  "self-indul": 1,
+  "lyj*5": 1,
+  "Usetaqui": 1,
+  "Isabelle": 1,
+  "Poreias": 1,
+  "Philippa": 1,
+  "Montoya": 1,
+  "Bustamente": 1,
+  "Mesta": 1,
+  "Angellini": 1,
+  "proclivities": 1,
+  "Solan": 1,
+  "Bussierre's": 1,
+  "chiselling": 1,
+  "Quarant": 1,
+  "pneparavit": 1,
+  "ijIGHT": 1,
+  "Aloysia": 1,
+  "Serrano": 1,
+  "strength-in-swectness": 1
+ }
+}

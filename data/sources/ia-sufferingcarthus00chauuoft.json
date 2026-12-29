@@ -1,0 +1,375 @@
+{
+  "id": "ia-sufferingcarthus00chauuoft",
+  "kind": "ocr-transcription",
+  "title": "The history of the sufferings of eighteen Carthusians in England",
+  "author": "Maurice, ca. Chauncy",
+  "rights": "Public domain in the USA. First published 1890; the scanned printing is of 1890.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sufferingcarthus00chauuoft",
+      "url": "https://archive.org/details/sufferingcarthus00chauuoft",
+      "year": 1890,
+      "publisher": "London : Burns and Oates ; New York : Catholic Publication Society",
+      "ocr": "sufferingcarthus00chauuoft_djvu.xml",
+      "ocrSha256": "afbc35965bf6dc67a83544a4db96b84cdd86b6d8078b20c3d7cbecd19fea5061",
+      "leaves": [
+        0,
+        111
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2519,
+          "tesseract": 18
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (18 of 2537 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 24542,
+  "unknownWords": 58,
+  "readRate": 0.9976,
+  "flaggedBlocks": 36,
+  "flagged": [
+    {
+      "block": 37,
+      "words": [
+        "Chauncey,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Chauncey",
+        "Bridgett"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Chauncey,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "cervd"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "tegitur,",
+        "tectus",
+        "sestuat",
+        "caminius",
+        "extollit"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "oneris,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Priorate",
+        "Beauvalet",
+        "Batmanson,",
+        "priorate,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Beauvale",
+        "\"Humilem",
+        "Cartusiae",
+        "Tynbygh,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "priorate"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "self-estima"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Dextera"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Exmew,",
+        "priorate,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Chauncey"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "scabby"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Prepositors"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Tynbygh,",
+        "Haggarenes,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Exmew,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Rawlins,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Darley,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "priorate",
+        "licitum"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Beauvale,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "supplicie,",
+        "contristari,"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Bridgett,",
+        "Exmew,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Barin,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Middlemore,",
+        "Exmew,",
+        "Newdigate,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Bridgett,",
+        "Con-fessor,t"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Chauncey"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Bere,",
+        "Scryven,",
+        "Pierson,",
+        "Redyng,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Chauncey"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Walworth,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Bridgett,"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Raby,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Perdon,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Darley"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Chauncey,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Chauncy,"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "fleret",
+      "reading": "fieret"
+    }
+  ],
+  "text": "data/texts/ia-sufferingcarthus00chauuoft.txt",
+  "sha256": "589ad6df9f54d7574ec21c7dfdff2d03bfcc5ac16273aa4c6aef00985f3bc5f9",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 24542,
+    "unknown": 58,
+    "readRate": 0.9976,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2519,
+      "tesseract": 18
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 50
+      },
+      "completeness": {
+        "ocr2Words": 24191,
+        "shortLeaves": [
+          4
+        ],
+        "leavesLostText": [
+          4
+        ],
+        "leavesOutOfOrder": [
+          12
+        ],
+        "outputWords": 24542,
+        "ratio": 1.0145,
+        "leavesMissingRuns": [
+          4
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 24542,
+        "unread": 58,
+        "readRate": 0.9976
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24539,
+        "unread": 57,
+        "readByList": 0,
+        "readRate": 0.9977
+      },
+      "la": {
+        "name": "Latin",
+        "words": 3,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.6667
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      111
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E153: London: Burns and Oates; New York: Catholic Publication Society, 1890; confirm on the title page"
+}

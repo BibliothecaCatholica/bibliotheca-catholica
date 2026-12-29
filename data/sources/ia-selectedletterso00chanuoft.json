@@ -1,0 +1,1499 @@
+{
+  "id": "ia-selectedletterso00chanuoft",
+  "kind": "ocr-transcription",
+  "title": "Selected Letters of Saint Jane Frances de Chantal",
+  "author": "Jane Frances de Chantal",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "selectedletterso00chanuoft",
+      "url": "https://archive.org/details/selectedletterso00chanuoft",
+      "year": 1918,
+      "publisher": "London : R. & J. Washbourne",
+      "ocr": "selectedletterso00chanuoft_djvu.xml",
+      "ocrSha256": "367d5b1929875ce32702da6b9f52ec891410e91e1af45c35e71f2360088d9b83",
+      "leaves": [
+        0,
+        285
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7734,
+          "tesseract": 114
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (114 of 7848 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 64889,
+  "unknownWords": 328,
+  "readRate": 0.9949,
+  "flaggedBlocks": 198,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Droste"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Rihil"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "NovwtMs,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Frémyot",
+        "Garanciere"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Thorens,\""
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Legros"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Legros"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "d'Auxerre*"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Marquemont,"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Brechard,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "(Milletot)",
+        "Mousy)"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Chdtel"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Raime",
+        "Voullart"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Blonay"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Marquemont."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Saint-Nizier,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Saint-Nizier,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Chaugy.)]"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Riom."
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Chatelard"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Austrain,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Renee",
+        "(Trunel)",
+        "Feuillants,",
+        "Voullart.",
+        "Voullart"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "co-adjutrice."
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Brechard",
+        "Chaugy.",
+        "Brechard,",
+        "Blonay",
+        "Sautereau.]"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Chátel"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "coadjutrix;"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "Chevrieres"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Thorens"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Chevriéres"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Blonay."
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Mdlle."
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "selflove"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Blonay",
+        "Cadette*",
+        "Blonay."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Gouffier."
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Gouffter,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Goumer,",
+        "erretted",
+        "Goumer",
+        "Goumer"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Gouffier"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Srs.",
+        "Blonay."
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Blonay,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Blonay",
+        "Cadette,\""
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Blonay"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "dence"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Pre'sidente"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Raton,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Austrain,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Blonay.",
+        "Christine",
+        "Austrain),",
+        "Austrain",
+        "Marquemont.]"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Brechard,",
+        "Thorens*"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Thorens."
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Thorens:"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Neucheze,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Nantua."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Thorens.",
+        "Neuchdze",
+        "Celse"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Fr6myot"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Thorens,"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Barnabites."
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Quoex,",
+        "Flechdre:",
+        "Flechere",
+        "Rumilly,",
+        "Flechere",
+        "Flechere",
+        "Flechdre.]"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Monthoux,*"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Monthoux",
+        "Annemasse",
+        "Chaugy,"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Adrienne",
+        "(Fichet),",
+        "(Favrot)."
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Rosset,"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Valbonne,"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Monthoux,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Celse"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Brechard,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Brechard",
+        "Morville",
+        "Tertre).",
+        "Tertre",
+        "Brechard",
+        "Tertre,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Chdtel,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Rousselet"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "lation,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Marie-Avoye"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Marquemont,"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Chdtel,*"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Toulonjon's"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Monthe-lon,",
+        "Toulonjon."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Coulon",
+        "Foretz.",
+        "Coulon"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Brechard,"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Poivriere.",
+        "Dautesy.",
+        "d'Effran"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Lefevre"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "dence,",
+        "(Bonsidat)",
+        "Nessy,",
+        "Chastellux)",
+        "Nessy"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Toulonjon",
+        "Toulonjon"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Legros,"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "coadjutrix,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Tertre."
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Palierne,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Tertre.",
+        "Tertre",
+        "Tertre,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Tertre",
+        "teston*"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Tertre"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Tertre"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Tertre,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "tember,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Fremyot",
+        "Ferridres,",
+        "Breteuil,",
+        "Nogent-le-Rotrou."
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Toulonjon,"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Toulonjon"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "Fran9on."
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "Montferrand."
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Dalet",
+        "Montferrand",
+        "Nessy.*"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Zamet,"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "Cadette"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Dapantor*",
+        "Pariset"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Parise",
+        "Rosset"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Montferrand",
+        "Compain."
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Vilette"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Neuchdze,"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Gariot",
+        "Berbisey.",
+        "Vigney,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Helene-Angelique"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "pastilles"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Chastellux,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Morville)"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "ancienne,",
+        "Brechard)",
+        "Alack!",
+        "(Chariel),"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Geney,"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "Milletot"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Fran^oise"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "self-tortur-ings"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Frangoise-Gasparde",
+        "Seyssel"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "Rosset,"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Feuillants."
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Jeanne-Frangoise",
+        "Frémyot"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "ecstacies,"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Toulonjon."
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Toulonjon"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Sautereau,"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "bypaths,"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Sautereau"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "Adrienne."
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "reciprocate"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "Adrienne",
+        "Ritmilly."
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Garbillon"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "Flechere,"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "Directories,",
+        "Directories,"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "Lage"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "Sevigne."
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Coulanges,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Toulonjon."
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "(Gabriellef)"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "Toulonjon",
+        "Gabrielle",
+        "Toulonjon",
+        "Bussy"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Gabrielle."
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "Monzon.]"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "Adrienne"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Héléne",
+        "Angelique"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "orebearance."
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "Toitas"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Gérard,",
+        "Embrun."
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Frangoise-Angelique",
+        "Fesigney,",
+        "Riom.*"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Nessy,"
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "Toulonjon."
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "Coulon,",
+        "Coulanges,",
+        "Bussy",
+        "Coulanges",
+        "Coulon",
+        "Coulanges"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "forstall"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "Cremaux,"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "Condrieu",
+        "Condrieu,"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "Poiton,*",
+        "Chambery."
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Chambery)",
+        "Ravoir,",
+        "Fichet,",
+        "Chambery,"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "Chappuis,"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "mander-in-Chief"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Baldain."
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Galice,",
+        "Barnabite",
+        "Montargis."
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "Montargis:*"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Montargis."
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "Denise",
+        "Goubert,"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "Galice,",
+        "Barnabite",
+        "Montargis."
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Condren",
+        "Suffren"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Morville,"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Bigny),"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Chaugy,",
+        "Cofoundress",
+        "Gouffier."
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "Coysia,"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Toulonjon,",
+        "Pignerol."
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "Fremyot,"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "Coulanges,"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Nantua"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Sevigne."
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Tequi,"
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "Haraucourt"
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "Haraucourt,",
+        "Pont-a-Mousson,"
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "fledgeling,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "Favrot",
+        "Favrot",
+        "Pont-a-Mousson."
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "Monthoux,"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "opprobium,"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "Gervain"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "cowardliness.",
+        "fatherliness"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Mansard),",
+        "Frémoit",
+        "Tournei",
+        "Casterman,"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "Toulonjon,",
+        "Alonne."
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "Toulonjon."
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "Toulonjon"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Lamoignon"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "Draguignan,",
+        "Grasse,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "Lanier"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "despoliation"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "prophecied"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "sible"
+      ]
+    },
+    {
+      "block": 1083,
+      "words": [
+        "Rosset."
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "openheartedness",
+        "Escarts,",
+        "dence."
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "-Marie-Franfoise",
+        "Cmance*"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "Berghen,",
+        "Champlitte,",
+        "Belvoir.",
+        "Champlitte,",
+        "Champlitte",
+        "Fran9oise"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "Gojos,*"
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "Gojos",
+        "fession"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Lowise-Angélique",
+        "Fayette,*"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "Fayette"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "Caussin,",
+        "Fayette?",
+        "Chaillot,",
+        "Fayette,",
+        "Louise-Angelique,",
+        "L'huillier."
+      ]
+    },
+    {
+      "block": 1127,
+      "words": [
+        "D'Aumale,",
+        "Hollandine,",
+        "Fayette.",
+        "Chaillot,",
+        "Caussin,",
+        "Fayette,",
+        "Motteville,",
+        "Fayette;"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Peretti",
+        "Heariette."
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "LXXXl",
+      "reading": "LXXXi"
+    },
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "Pe*ronne",
+      "reading": "Peronne"
+    },
+    {
+      "ocr": "yourselt",
+      "reading": "yourself"
+    },
+    {
+      "ocr": "i^th,",
+      "reading": "ith,"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "SlSTERS",
+      "reading": "SiSTERS"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    },
+    {
+      "ocr": "Harau",
+      "reading": "Haran"
+    }
+  ],
+  "text": "data/texts/ia-selectedletterso00chanuoft.txt",
+  "sha256": "d58281f82bef2d91f78cf695878d0a290c6965af9b56e61f83510e72a209ab3a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 64889,
+    "unknown": 328,
+    "readRate": 0.9949,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7734,
+      "tesseract": 114
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 174
+      },
+      "completeness": {
+        "ocr2Words": 64100,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 64889,
+        "ratio": 1.0123,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 64889,
+        "unread": 328,
+        "readRate": 0.9949
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 64810,
+        "unread": 320,
+        "readByList": 0,
+        "readRate": 0.9951
+      },
+      "fr": {
+        "name": "French",
+        "words": 78,
+        "unread": 8,
+        "readByList": 0,
+        "readRate": 0.8974
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      285
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D112: London: R. & J. Washbourne, 1918 (catalog record, unchecked); read the title page before using the credit"
+}

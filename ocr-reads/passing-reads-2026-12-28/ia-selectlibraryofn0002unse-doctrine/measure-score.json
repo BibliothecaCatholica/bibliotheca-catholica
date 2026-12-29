@@ -1,0 +1,1445 @@
+{
+ "edition": "ia-selectlibraryofn0002unse-doctrine",
+ "hosted": "ccel-npnf102-doctrine",
+ "readGate": {
+  "gate": 0.995,
+  "words": 71187,
+  "unknown": 136,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9164,
+   "tesseract": 122
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 111
+   }
+  },
+  "leavesScored": [
+   532,
+   616
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 71187,
+ "unknownWords": 136,
+ "hostedWords": 84145,
+ "scanWords": 72155,
+ "matched": 66664,
+ "agreementOfHosted": 79.23,
+ "agreementOfScan": 92.39,
+ "flagged": [
+  {
+   "block": 6,
+   "words": [
+    "ORs",
+    "iat",
+    "ie",
+    "riage,",
+    "pe,"
+   ]
+  },
+  {
+   "block": 10,
+   "words": [
+    "compend"
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "ns",
+    "alee",
+    "pom",
+    "pawelie",
+    "ie",
+    "eal",
+    "eaeeten",
+    "Sto"
+   ],
+   "n": 14
+  },
+  {
+   "block": 15,
+   "words": [
+    "kg",
+    "Ft?",
+    "abl",
+    "AAe",
+    "ee",
+    "Gevixts",
+    "gt",
+    "upate,"
+   ],
+   "n": 23
+  },
+  {
+   "block": 19,
+   "words": [
+    "Sv",
+    "Blok"
+   ]
+  },
+  {
+   "block": 22,
+   "words": [
+    "\"vun",
+    "ga"
+   ]
+  },
+  {
+   "block": 26,
+   "words": [
+    "goodexampletoall,.."
+   ]
+  },
+  {
+   "block": 36,
+   "words": [
+    "‘derstand"
+   ]
+  },
+  {
+   "block": 39,
+   "words": [
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 43,
+   "words": [
+    "xil,"
+   ]
+  },
+  {
+   "block": 47,
+   "words": [
+    "xvill,"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "diffi."
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "sg"
+   ]
+  },
+  {
+   "block": 94,
+   "words": [
+    "Forawise"
+   ]
+  },
+  {
+   "block": 110,
+   "words": [
+    "aaa"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 139,
+   "words": [
+    "Htes"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 218,
+   "words": [
+    "eee",
+    "ee"
+   ]
+  },
+  {
+   "block": 258,
+   "words": [
+    "ence"
+   ]
+  },
+  {
+   "block": 260,
+   "words": [
+    "misericordie."
+   ]
+  },
+  {
+   "block": 264,
+   "words": [
+    "mae",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 267,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 284,
+   "words": [
+    "aor]"
+   ]
+  },
+  {
+   "block": 292,
+   "words": [
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "Adulterine"
+   ]
+  },
+  {
+   "block": 295,
+   "words": [
+    "uponit.",
+    "Fornot",
+    "sucha"
+   ]
+  },
+  {
+   "block": 324,
+   "words": [
+    "mec"
+   ]
+  },
+  {
+   "block": 331,
+   "words": [
+    "ical"
+   ]
+  },
+  {
+   "block": 334,
+   "words": [
+    "genethiiaci,"
+   ]
+  },
+  {
+   "block": 361,
+   "words": [
+    "Notariz,]"
+   ]
+  },
+  {
+   "block": 364,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 380,
+   "words": [
+    "genethiiac’,"
+   ]
+  },
+  {
+   "block": 414,
+   "words": [
+    "toldaboutthem."
+   ]
+  },
+  {
+   "block": 465,
+   "words": [
+    "coinguinatione",
+    "coinguinatione"
+   ]
+  },
+  {
+   "block": 470,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 476,
+   "words": [
+    "prædicavi,"
+   ]
+  },
+  {
+   "block": 478,
+   "words": [
+    "ean",
+    "ee",
+    "ee",
+    "juro"
+   ]
+  },
+  {
+   "block": 487,
+   "words": [
+    "ee",
+    "ee",
+    "eg"
+   ]
+  },
+  {
+   "block": 501,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 509,
+   "words": [
+    "Mlagitium."
+   ]
+  },
+  {
+   "block": 516,
+   "words": [
+    "SoJereteroe]"
+   ]
+  },
+  {
+   "block": 531,
+   "words": [
+    "doa"
+   ]
+  },
+  {
+   "block": 547,
+   "words": [
+    "[Boox"
+   ]
+  },
+  {
+   "block": 578,
+   "words": [
+    "inagreat"
+   ]
+  },
+  {
+   "block": 593,
+   "words": [
+    "soURevertvit"
+   ]
+  },
+  {
+   "block": 613,
+   "words": [
+    "[Boox"
+   ]
+  },
+  {
+   "block": 624,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 626,
+   "words": [
+    "eee"
+   ]
+  },
+  {
+   "block": 632,
+   "words": [
+    "xo;"
+   ]
+  },
+  {
+   "block": 641,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 689,
+   "words": [
+    "ee",
+    "ie",
+    "enmeea",
+    "gs"
+   ]
+  },
+  {
+   "block": 698,
+   "words": [
+    "xoupara"
+   ]
+  },
+  {
+   "block": 699,
+   "words": [
+    "soamlI.",
+    "soaml."
+   ]
+  },
+  {
+   "block": 700,
+   "words": [
+    "ee."
+   ]
+  },
+  {
+   "block": 701,
+   "words": [
+    "*caesum*"
+   ]
+  },
+  {
+   "block": 707,
+   "words": [
+    "eee",
+    "ee"
+   ]
+  },
+  {
+   "block": 727,
+   "words": [
+    "fgere"
+   ]
+  },
+  {
+   "block": 738,
+   "words": [
+    "probet,"
+   ]
+  },
+  {
+   "block": 750,
+   "words": [
+    "ayer",
+    "wwe"
+   ]
+  },
+  {
+   "block": 766,
+   "words": [
+    "tle:"
+   ]
+  },
+  {
+   "block": 767,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 769,
+   "words": [
+    "bisa"
+   ]
+  },
+  {
+   "block": 784,
+   "words": [
+    "sm",
+    "Ee"
+   ]
+  },
+  {
+   "block": 792,
+   "words": [
+    "[Boox"
+   ]
+  },
+  {
+   "block": 796,
+   "words": [
+    "“xe"
+   ]
+  },
+  {
+   "block": 829,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 830,
+   "words": [
+    "soas",
+    "toincur"
+   ]
+  },
+  {
+   "block": 840,
+   "words": [
+    "tic"
+   ]
+  },
+  {
+   "block": 874,
+   "words": [
+    "LBRARy]"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 1767,
+   "hostedAt": 0,
+   "hosted": "",
+   "scan": "on christian doctrine in four books translated by ry tag fessor jt shaw of londonderry a rs ors a lea as fe iat es a ps te e ie riage"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 35,
+   "hostedAt": 1834,
+   "hosted": "",
+   "scan": "i matt xxv 26 27 note 3 acts x 4 cor iii 17 note 5 acts viii 26 ex xvill 13 2 john xiv 6 2x cor iv 7 for"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 42,
+   "scanWords": 2,
+   "hostedAt": 2038,
+   "hosted": "1708 2 cor xii 2 4 1709 acts ix 3 1710 acts x 1711 1 cor iii 17 1712 acts viii 26 1713 ex xviii 13 1714 matt xxv 26",
+   "scan": "doo a"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 342,
+   "hostedAt": 2091,
+   "hosted": "chapter 1",
+   "scan": "the author divides his work into two parts one relating to the discovery the other to the expression of the true sense of scripture he shows that to discover the"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 1,
+   "hostedAt": 2449,
+   "hosted": "1717 matt xiii 12 1718 matt xiv 17 etc xx 34 etc chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 21,
+   "hostedAt": 2732,
+   "hosted": "1719",
+   "scan": "2 matt xiv 17 etc xx 34 etc 4 gen xxviii 11 5 gen xxii 13 1 matt xiii x2 3"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 17,
+   "scanWords": 1,
+   "hostedAt": 7115,
+   "hosted": "1732 jer xvii 5 1733 matt xxii 37 39 compare lev xix 18 deut vi 5 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 7297,
+   "hosted": "",
+   "scan": "t matt xxii 37 39 compare lev xix 18 deut vi s"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 14,
+   "scanWords": 1,
+   "hostedAt": 8164,
+   "hosted": "1737 1735 eph v 29 1736 gal v 17 1737 eph v 29 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 12,
+   "hostedAt": 8720,
+   "hosted": "1738",
+   "scan": "note i gal v 17 2 eph v 29 34 note 3"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 18,
+   "hostedAt": 10188,
+   "hosted": "",
+   "scan": "t luke x 29 foll 2 matt v 44 3 rom xiii 9 10 4 ps xxxv t4"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 20,
+   "scanWords": 2,
+   "hostedAt": 10253,
+   "hosted": "1739 luke x 29 foll 1740 matt v 44 1741 rom xiii 9 10 1742 ps xxxv 14 chapter 31",
+   "scan": "chap 3i1"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 19,
+   "hostedAt": 11162,
+   "hosted": "complete",
+   "scan": "com t1 cor i 13 1 2 1 cor iii 7 3 rev xix ro 4 philem 20 plete"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 18,
+   "scanWords": 1,
+   "hostedAt": 11197,
+   "hosted": "1745 1 cor i 13 1746 1 cor iii 7 1747 rev xix 10 1748 philem 20 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 23,
+   "scanWords": 2,
+   "hostedAt": 11594,
+   "hosted": "1749 2 cor v 16 1750 a v possessed 1751 prov viii 22 1752 comp phil iii 13 1753 john xiv 6 chapter",
+   "scan": "note chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 28,
+   "hostedAt": 11641,
+   "hosted": "",
+   "scan": "note 5 2 cor v 16 note 6 a v possessed note 8 comp phil iii 13 hal note 9 john xiv 6 note 7 prov viii 22"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 86,
+   "hostedAt": 13191,
+   "hosted": "",
+   "scan": "poo having completed his exposition of things the author now proceeds to discuss the subject of signs he first defines what a sign is and shows that there are two"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 3,
+   "scanWords": 165,
+   "hostedAt": 13192,
+   "hosted": "ii chapter 1",
+   "scan": "deals only with un known signs the ambiguities of language being reserved for treatment in the next book the difficulty arising from ignorance of signs is to be removed by"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 1,
+   "hostedAt": 14154,
+   "hosted": "1759 john xii 3 7 mark xiv 8 1760 matt ix 20 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 19,
+   "hostedAt": 14425,
+   "hosted": "chapter",
+   "scan": "note t john xii 3 7 mark xiv 8 1 2 matt ix 20 note 3 gen xi chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 12,
+   "hostedAt": 15323,
+   "hosted": "reference",
+   "scan": "refer that holy man will be so single and so pure ence"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 10,
+   "scanWords": 29,
+   "hostedAt": 15794,
+   "hosted": "that holy man will be so single and so pure",
+   "scan": "t comp matt xxii 37 40 3 fortitudo 5 matt v 8 2 see book 1 c 22 4 consilium misericordie 1 cor xiii r2 32 cor v 7"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 35,
+   "scanWords": 1,
+   "hostedAt": 15885,
+   "hosted": "1763 comp matt xxii 37 40 1764 see book 1 c 22 1765 fortitudo 1766 consilium misericordiae 1767 matt v 8 1768 1 cor xiii 12 2 cor v 7",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 39,
+   "scanWords": 1,
+   "hostedAt": 16666,
+   "hosted": "1770 that is ezra and nehemiah 1771 augustin in his retractations withdrew this opinion so far as regards the book of wisdom 1772 this application of the phrase old testament",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 43,
+   "hostedAt": 16731,
+   "hosted": "",
+   "scan": "he ee i that is ezra and nehemiah ys 2 augustin in his retractations withdrew this opinion so far as regards the book of wisdom ad 3 this application of"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 12,
+   "scanWords": 3,
+   "hostedAt": 17110,
+   "hosted": "1773 1773 bovem triturantem non infrenabis 1 cor ix 9 chapter 11",
+   "scan": "4 chap ii"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 31,
+   "hostedAt": 17570,
+   "hosted": "understand",
+   "scan": "under 1 isa lviii 7 and that thou hide not thyself from thine own flesh a v 2 et domesticos seminis tui ne despexeris 3 et carnem tuam ne despexeris"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 30,
+   "scanWords": 2,
+   "hostedAt": 18146,
+   "hosted": "1774 isa lviii 7 and that thou hide not thyself from thine own flesh a v 1775 et domesticos seminis tui ne despexeris 1776 et carnem tuam ne despexeris 1777",
+   "scan": "note 4"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 15,
+   "scanWords": 2,
+   "hostedAt": 18215,
+   "hosted": "1783 wisd iv 3 1784 adulterinae plantationes non dabunt radices altas 1785 vitulamina chapter 13",
+   "scan": "chap i13"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 18531,
+   "hosted": "",
+   "scan": "fe ee ee t wisd iv 3 2 adulterine plantationes non dabunt radices altas 3 vitulamina"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 33,
+   "hostedAt": 21259,
+   "hosted": "",
+   "scan": "note 4 matt vii 13 5 gen vill rr note 3 eph iv 22 a 5 note 7 ex xxiv 18 1 kings xix 8 matt iv 2 note 6"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 48,
+   "scanWords": 1,
+   "hostedAt": 21479,
+   "hosted": "1793 john ix 7 1794 matt x 16 1795 eph iv 22 1796 matt vii 13 1797 gen viii 11 1798 ps li 7 1799 ex xxiv 18 1 kings",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 21857,
+   "hosted": "",
+   "scan": "mec a a sore fo el 5 ah oe ae 3 john ii 20"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 52,
+   "hostedAt": 24076,
+   "hosted": "",
+   "scan": "1 comp deut xiii 1 3 21 sam xxviii comp ecclus xlvi 20 a on 3 ventriloqua femina the woman with a familiar spirit to whom saul resorted in his"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 54,
+   "scanWords": 1,
+   "hostedAt": 24219,
+   "hosted": "1806 comp deut xiii 1 3 1807 1 sam xxviii comp ecclus xlvi 20 1808 ventriloqua femina the woman with a familiar spirit to whom saul resorted in his extremity",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 5,
+   "scanWords": 17,
+   "hostedAt": 25432,
+   "hosted": "1813 notae 1814 notarii chapter",
+   "scan": "note 3 note 4 notariz chap xxix on christian doctrine 549 se ss a a ee chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 25770,
+   "hosted": "",
+   "scan": "this cannot be referred to our lords age it may be referred to the"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 25851,
+   "hosted": "",
+   "scan": "i john ii 19 2 luke iii 23 3 see above chap xvi"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 15,
+   "hostedAt": 27235,
+   "hosted": "",
+   "scan": "1 qui sophistice loquitur odibilis est ecclus xxxvii 20 chap xxxiii on christian doctrine 55"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 16,
+   "scanWords": 1,
+   "hostedAt": 27511,
+   "hosted": "1819 qui sophistice loquitur odibilis est ecclus xxxvii 20 1820 1 cor xv 13 14 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 15,
+   "hostedAt": 29947,
+   "hosted": "1822",
+   "scan": "note 1 intelligibles numeri note 2 ne quid nimiis terence andria act i scene i"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 30859,
+   "hosted": "",
+   "scan": "1 ex iii 21 22 xii 35 36 2 acts vii 22"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 14,
+   "scanWords": 2,
+   "hostedAt": 30894,
+   "hosted": "1823 ex iii 21 22 xii 35 36 1824 acts vii 22 chapter 41",
+   "scan": "chap 4i1"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 31287,
+   "hosted": "",
+   "scan": "21 cor v 7 3 matt xi 28 30 5 eph iit 17 18 i cor viii 1 4 ex xii 22"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 38,
+   "scanWords": 1,
+   "hostedAt": 31430,
+   "hosted": "1825 1 cor viii 1 1826 1 cor v 7 1827 matt xi 28 30 1828 ex xii 22 1829 eph iii 17 18 1830 eph iii 19 1831 ps",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 31712,
+   "hosted": "",
+   "scan": "6 eph iii 19 7 ps li 7 8 8 ossa humiliata vulgate"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 222,
+   "hostedAt": 31714,
+   "hosted": "chapter 1",
+   "scan": "the author having discussed in the preceding book the method of dealing with un known signs goes on in this third book to treat of ambiguous signs may be either"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 61,
+   "hostedAt": 32452,
+   "hosted": "",
+   "scan": "i john i 1 2 2 in the beginning was the word and the word was with god and god was 3 this word was in the beginning with god"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 72,
+   "scanWords": 1,
+   "hostedAt": 32753,
+   "hosted": "1834 john i 1 2 1835 in the beginning was the word and the word was with god and god was 1836 this word was in the beginning with god",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 60,
+   "hostedAt": 33379,
+   "hosted": "",
+   "scan": "re la mi ee t rom viii 33 3 2 percontatio 3 interrogatio 4the english language has no two words expressing the shades of meaning assigned by augustin to percontatio"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 70,
+   "scanWords": 1,
+   "hostedAt": 33631,
+   "hosted": "1843 rom viii 33 34 1844 percontatio 1845 interrogatio 1846 the english language has no two words expressing the shades of meaning assigned by augustin to percontatio and interrogatio respectively",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 15,
+   "hostedAt": 33982,
+   "hosted": "1852 1",
+   "scan": "note 8 my bone was not hid from thee note 9 gal v 21 toy"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 34348,
+   "hosted": "",
+   "scan": "ee ee eg te 1 x cor xv 31 22 cor iii 6"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 26,
+   "scanWords": 1,
+   "hostedAt": 34656,
+   "hosted": "1855 gal iii 24 the word paidagogos means strictly not a schoolmaster but a servant who takes children to school 1856 acts iv 34 35 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 28,
+   "hostedAt": 34826,
+   "hosted": "",
+   "scan": "note 3 gal iii 24 the word means strictly not a schoolmaster but a servant who takes children to school note 4 acts iv 34 35 5 claudian"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 13,
+   "hostedAt": 35249,
+   "hosted": "object",
+   "scan": "ob ee ee 1 luke xv 16 on christian doctrine book iii ject"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 15,
+   "scanWords": 3,
+   "hostedAt": 36535,
+   "hosted": "1861 rom ii 5 9 1862 gal v 24 1863 jer i 10 chapter 12",
+   "scan": "note chap 1i2"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 36606,
+   "hosted": "",
+   "scan": "note 3 rom il 5 9 4gal v 24 sojereteroe book iii"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 37955,
+   "hosted": "",
+   "scan": "1 matt vii 12 comp tobit iv r5 2 john vi 53 3 rom xii 20 prov xxv 21 22 and this"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 29,
+   "scanWords": 1,
+   "hostedAt": 38184,
+   "hosted": "1867 john vi 53 1868 rom xii 20 prov xxv 21 22 1869 john xii 25 comp matt x 39 1870 ecclus xii 4 comp tobit iv 17 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 12,
+   "hostedAt": 38417,
+   "hosted": "1871",
+   "scan": "note 4 john xii 25 note 5 ecclus xii 4 note 6"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 38892,
+   "hosted": "",
+   "scan": "1 1 cor vii 1 2 9 2 eccles iii s on christian doctrine boox iii"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 18,
+   "scanWords": 2,
+   "hostedAt": 38904,
+   "hosted": "1874 1872 1 cor vii 1 2 9 1873 eccles iii 5 1874 tobit viii 5 7 chapter",
+   "scan": "3 chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 39333,
+   "hosted": "",
+   "scan": "pete es suite te se a 3 tobit viii 5 7 pp"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 35,
+   "scanWords": 2,
+   "hostedAt": 39925,
+   "hosted": "1878 1875 comp 2 sam xvi 22 xviii 5 xix 1 1876 2 sam xii 19 23 1877 2 sam xii 1 6 1878 2 chron i 10 12 1",
+   "scan": "4 chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 34,
+   "hostedAt": 40257,
+   "hosted": "",
+   "scan": "comp 2 sam xvi 22 xviii 5 xix 1 note 22 sam xii 19 23 32 sam xii 1 6 note 42 chron i 10 12 1 kings xi 1"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 50,
+   "scanWords": 1,
+   "hostedAt": 40963,
+   "hosted": "1881 matt xvi 6 luke xii 1 1882 luke xiii 21 1883 rev v 5 1884 1 pet v 8 1885 matt x 16 1886 2 cor xi 3 1887",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 47,
+   "hostedAt": 41212,
+   "hosted": "1895 1892",
+   "scan": "t matt xvi 6 luke xii 1 note 41 pet v 8 note 7 john vi 51 note 2 luke xiii 21 note 5 matt x 16 note 8 prov"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 14,
+   "hostedAt": 41217,
+   "hosted": "1893",
+   "scan": "note 15 r thess v 8 sourevertvit ass i john vii 38 note 13"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 18,
+   "scanWords": 1,
+   "hostedAt": 43974,
+   "hosted": "1905 eph vi 23 1906 1 cor xi 19 1907 rom xii 3 1908 phil i 29 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 15,
+   "hostedAt": 44318,
+   "hosted": "1909",
+   "scan": "note cor xi xo 3 epps ve d sube x note 8 rom xii 3"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 31,
+   "hostedAt": 45048,
+   "hosted": "",
+   "scan": "note 3 1 cor x 18 note 5 ezek xxxvi 23 29 note 72 cor iii 2 3 note 4 ezek xxxvi 23 isa x 22 note 8 ezek xxxviii"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 12,
+   "scanWords": 4,
+   "hostedAt": 45486,
+   "hosted": "1909 2 sam vii 14 16 1910 ezek xxxvi 17 19 1911",
+   "scan": "ore gid ss ee"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 27,
+   "scanWords": 0,
+   "hostedAt": 45499,
+   "hosted": "cor x 18 1912 ezek xxxvi 23 1913 ezek xxxvi 23 29 1914 isa x 22 1915 2 cor iii 2 3 1916 ezek xxxviii 26 1917",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 15,
+   "hostedAt": 46475,
+   "hosted": "recapitulation",
+   "scan": "recapitula t rey vii 4 2 gen ii 8 9 3 gen ii 15 tion"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 28,
+   "hostedAt": 47393,
+   "hosted": "",
+   "scan": "1 john ii 18 2 comp rom ii 5 3 isa xiv 12 lxx how art thou fallen from heaven o lucifer son of the morning a v"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 20,
+   "scanWords": 1,
+   "hostedAt": 47808,
+   "hosted": "12 lxx how art thou fallen from heaven o lucifer son of the morning a v 1933 isa xiv 12",
+   "scan": "r2"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 4,
+   "scanWords": 315,
+   "hostedAt": 47848,
+   "hosted": "book iv chapter 1",
+   "scan": "books y passing to the second part of his work that which treats of expression the author premises that it is no part of his intention to write a treatise"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 48989,
+   "hosted": "",
+   "scan": "1 cicero de oratore iii 31 quinctil inst orat i 1 2"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 1,
+   "hostedAt": 49155,
+   "hosted": "1936 cicero de oratore iii 31 quinctil inst orat i 1 2 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 12,
+   "scanWords": 1,
+   "hostedAt": 50078,
+   "hosted": "1937 cicero de inventione rhetorica i 1 1938 wisd vi 24 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 15,
+   "scanWords": 1,
+   "hostedAt": 50657,
+   "hosted": "1939 1939 cf cicero orator 21 sed est eloquentiae sicut reliquarum rerum fundamentum sapientia chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 51040,
+   "hosted": "",
+   "scan": "note 2 cf cicero orator 21 sed est eloquentiae sicut reliquarum rum rerum fundamentum sapientia note 3 rom v 3 5"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 40,
+   "hostedAt": 51226,
+   "hosted": "reproach",
+   "scan": "re m mmam cf cicero orator 62 que nescio cur cum greci xoupara et kgaa nominent nos non recte incisa et membra dicamus 2cf cicero de claris oratoribus 44 comprehensio"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 27,
+   "hostedAt": 52135,
+   "hosted": "",
+   "scan": "the only apparent difference between membrum and caesum is that the former is the longer of the two it is impossible to express the difference in english"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 18,
+   "hostedAt": 52594,
+   "hosted": "",
+   "scan": "2 2 cor xi 6 3 2 cor x 10 4 amos i 1 vii 14 book iv"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 31,
+   "hostedAt": 53019,
+   "hosted": "",
+   "scan": "eee eas os ee x amos vi 1 6 the version given above which isa literal translation of jeromes latin as quoted by augustin differs slightly from the english authorized"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 122,
+   "scanWords": 1,
+   "hostedAt": 53975,
+   "hosted": "1940 rom v 3 5 1941 cf cicero orator 62 quae nescio cur cum graeci khommata et kola nominent nos non recte incisa et membra dicamus 1942 cf cicero de",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 31,
+   "hostedAt": 54963,
+   "hosted": "",
+   "scan": "chap 1 cicero orator 23 quaedam etiam negligentia est diligens 2 t shall not assemble their assemblies of blood ps xvi fgere their drink offerings of blood will i not"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 35,
+   "scanWords": 2,
+   "hostedAt": 55449,
+   "hosted": "1949 cicero orator 23 quaedam etiam negligentia est diligens 1950 i shall not assemble their assemblies of blood ps xvi 4 vulgate their drink offerings of blood will i not",
+   "scan": "chap i1i"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 29,
+   "hostedAt": 55913,
+   "hosted": "",
+   "scan": "1 cicero orator 21 est igitur eloquens qui ita dicet ut probet ut delectet ut flectat not quoted accurately by augustin 2 probare necessitatis est delectare suavitatis flectere victoria"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 30,
+   "scanWords": 1,
+   "hostedAt": 56353,
+   "hosted": "1951 cicero orator 21 est igitur eloquens qui ita dicet ut probei ut delectet ut flectat not quoted accurately by augustin 1952 probare necessitatis est delectare suavitatis flectere victoriae chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 20,
+   "hostedAt": 56886,
+   "hosted": "",
+   "scan": "1 and the priests bear rule by their means ayer wwe a5 ot c1 kok 3 jer xxiii 29 4"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 33,
+   "scanWords": 2,
+   "hostedAt": 57265,
+   "hosted": "1953 and the priests bear rule by their means a v 1954 jer v 30 31 lxx 1955 jer xxiii 29 1956 ps xxxv 18 1957 cyprian ad donat ep",
+   "scan": "chap i5"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 57355,
+   "hosted": "",
+   "scan": "ant ree ge 4 ps xxxv 18 5 cyprian ad donat ep i"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 22,
+   "hostedAt": 57820,
+   "hosted": "epistle",
+   "scan": "epis ss sse 2 matt vi 8 i matt x 19 20 t 4x tim v 1 31 tim iv 11 tle"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 15,
+   "hostedAt": 57839,
+   "hosted": "",
+   "scan": "there told study to show thyself approved unto god a workman that needeth not to"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 18,
+   "scanWords": 1,
+   "hostedAt": 58521,
+   "hosted": "1971 cicero orator 29 is igitur erit eloquens qui poterit parva summisse modica temperate magna granditer dicere chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 58746,
+   "hosted": "",
+   "scan": "1 cicero orator 29 is igitur erit eloquens qui poterit parva summisse modica temperate magna granditer dicere"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 15,
+   "scanWords": 1,
+   "hostedAt": 59496,
+   "hosted": "1972 luke xvi 10 1973 1 cor vi 1 9 1974 matt x 42 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 19,
+   "hostedAt": 60624,
+   "hosted": "",
+   "scan": "i gal iii 19 22 27 tim v x 2 3 rom xii 1 on christian doctrine boox iv"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 31,
+   "hostedAt": 61343,
+   "hosted": "",
+   "scan": "note 4 rom xii 6 16 5 rom xiii 7 6 rom xiii 12 14 note 7 instead of xe feceritis in concupiscentiis which is the translation as quoted by"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 24,
+   "hostedAt": 61527,
+   "hosted": "",
+   "scan": "x in his preface to job see y x 2 an allusion to virgils aeneid vii 508 quod cuique repertum rimanti telum ira fecit"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 92,
+   "scanWords": 1,
+   "hostedAt": 62381,
+   "hosted": "1975 gal iv 21 26 1976 gal iii 15 18 1977 gal iii 19 22 1978 1 tim v 1 2 1979 rom xii 1 1980 rom xii 6 16",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 28,
+   "hostedAt": 63372,
+   "hosted": "1998",
+   "scan": "note 3 john xv x note 4 gen ix 20 24 5 gen xiv 18 19 cherie i s 264 note 7 ad caecilium ep 63 1 2"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 47,
+   "hostedAt": 64153,
+   "hosted": "",
+   "scan": "note 21 cor x 4 3 num xi 4 t judge vi 14 21 t 1g 5 de spiritu sancto lib i prol note 4 luke xii 49 note 6"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 24,
+   "scanWords": 1,
+   "hostedAt": 64902,
+   "hosted": "1989 john xv 1 1990 gen ix 20 24 1991 gen xiv 18 19 1992 ps cx 4 1993 ad caecilium ep 63 1",
+   "scan": "note"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 42,
+   "scanWords": 0,
+   "hostedAt": 64936,
+   "hosted": "4 1996 num xi 4 1997 luke xii 49 1998 de spiritu sancto lib i prol 1999 de habitu virginum chap vii 2000 1 cor xv 49 2001 de habitu",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 67700,
+   "hosted": "",
+   "scan": "note 3 phil i 18 note 2 ecclus xxxvii 19 be note 5 matt xxiii 2 note 4 matt xxiii 3"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 23,
+   "scanWords": 1,
+   "hostedAt": 67720,
+   "hosted": "2013 2009 ecclus xxxvii 19 2010 phil i 18 2011 matt xxiii 3 2012 matt xxiii 2 2013 1 tim iv 12 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 25,
+   "hostedAt": 68051,
+   "hosted": "",
+   "scan": "11 tim iv 12 i 2 2 cor viii 21 42 tim ii 14 st cor t sit i 6 on christian doctrine book iv"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 29,
+   "scanWords": 1,
+   "hostedAt": 68181,
+   "hosted": "2014 2 cor viii 21 2015 1 cor ii 17 2016 2 tim ii 14 2017 tit i 9 2018 1 tim i 5 and rom xiii 10 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 1,
+   "hostedAt": 68813,
+   "hosted": "2020 tit i 16 2021 matt xxiii 3 2022 matt xii 34 chapter",
+   "scan": "chap"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 48,
+   "scanWords": 1,
+   "hostedAt": 69169,
+   "hosted": "the city of god index of subjects abel the relation of to christ 1 299 see cain abraham the era in the life of from which a new succession begins",
+   "scan": "note"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 14,
+   "scanWords": 4,
+   "hostedAt": 69218,
+   "hosted": "320 etc the three great kingdoms existing at the time of the birth of",
+   "scan": "esth iv 16 lxx"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 101,
+   "scanWords": 2,
+   "hostedAt": 69233,
+   "hosted": "321 the repeated promises of the land of canaan made to and to his seed 6 321 his denial of his wife in egypt 7 322 the parting of lot",
+   "scan": "wisd vii"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 14810,
+   "scanWords": 5,
+   "hostedAt": 69335,
+   "hosted": "326 change of the name of 17 327 visit of three angels to 18 327 his denial of his wife in gerar 19 328 birth of his son isaac 20",
+   "scan": "coral gables public lic lbrary"
+  }
+ ]
+}

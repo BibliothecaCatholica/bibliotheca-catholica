@@ -1,0 +1,105 @@
+{
+ "edition": "ia-sermonsofstberna00bernuoft",
+ "ia": "sermonsofstberna00bernuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 43347,
+  "unknown": 28,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5146,
+   "tesseract": 22
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 96
+   },
+   "completeness": {
+    "ocr2Words": 43222,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "outputWords": 43347,
+    "ratio": 1.0029,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 43347,
+    "unread": 28,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 43347,
+    "unread": 28,
+    "readByList": 0,
+    "readRate": 0.9994
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   185
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "fuyez": 2,
+  "Ixxii": 2,
+  "Cibus": 1,
+  "fulgur": 1,
+  "egrediens": 1,
+  "superbiam": 1,
+  "quseso": 1,
+  "Deu": 1,
+  "Friere": 1,
+  "orgoil": 1,
+  "attempering": 1,
+  "wellnigh": 1,
+  "trampleth": 1,
+  "Ixxxiv": 1,
+  "ised": 1,
+  "handma": 1,
+  "tellectual": 1,
+  "pestuous": 1,
+  "Ixxxiii": 1,
+  "Ixxix": 1,
+  "abbreviate": 1,
+  "Ixxx": 1,
+  "cir": 1,
+  "shareholder": 1,
+  "electuary": 1,
+  "foretaught": 1
+ }
+}

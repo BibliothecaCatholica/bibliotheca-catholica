@@ -1,0 +1,151 @@
+{
+ "edition": "ia-secretofmaryunve00grig",
+ "ia": "secretofmaryunve00grig",
+ "readGate": {
+  "gate": 0.995,
+  "words": 15649,
+  "unknown": 50,
+  "readRate": 0.9968,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2102,
+   "tesseract": 182
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 20
+   },
+   "completeness": {
+    "ocr2Words": 15642,
+    "shortLeaves": [
+     91
+    ],
+    "leavesLostText": [
+     91
+    ],
+    "outputWords": 15649,
+    "ratio": 1.0004,
+    "leavesMissingRuns": [
+     91
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 15649,
+    "unread": 50,
+    "readRate": 0.9968
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 15621,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.9968
+   },
+   "la": {
+    "name": "Latin",
+    "words": 24,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "it": {
+    "name": "Italian",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   93
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Grignon": 3,
+  "Mebour": 1,
+  "Arindelensis": 1,
+  "Kosary": 1,
+  "Admi": 1,
+  "rable": 1,
+  "Chrch": 1,
+  "hoppy": 1,
+  "alveo": 1,
+  "largitorem": 1,
+  "gratice": 1,
+  "redeat": 1,
+  "fluxit": 1,
+  "credidi": 1,
+  "diaholum": 1,
+  "noceat": 1,
+  "effluant": 1,
+  "Langeac": 1,
+  "magnificet": 1,
+  "credideris": 1,
+  "parturio": 1,
+  "formetur": 1,
+  "Benzonius": 1,
+  "brachio": 1,
+  "dispersit": 1,
+  "swperbos": 1,
+  "seminat": 1,
+  "metet": 1,
+  "tation": 1,
+  "forme": 1,
+  "Accipio": 1,
+  "prebe": 1,
+  "Tenui": 1,
+  "dimittam": 1,
+  "introducam": 1,
+  "Geneticis": 1,
+  "enthrone": 1,
+  "adoremus": 1,
+  "respicias": 1,
+  "videant": 1,
+  "cequitates": 1,
+  "iniquo": 1,
+  "doloso": 1,
+  "erue": 1,
+  "minui": 1,
+  "Crescite": 1,
+  "multiplicamini": 1,
+  "Eteranl": 1
+ }
+}

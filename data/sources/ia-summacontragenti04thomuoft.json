@@ -1,0 +1,558 @@
+{
+  "id": "ia-summacontragenti04thomuoft",
+  "kind": "ocr-transcription",
+  "title": "The Summa contra Gentiles (4 vols.) (part 4)",
+  "author": "Thomas Aquinas, tr. English Dominican Fathers",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summacontragenti04thomuoft",
+      "url": "https://archive.org/details/summacontragenti04thomuoft",
+      "year": 1929,
+      "publisher": "New York : Benziger",
+      "ocr": "summacontragenti04thomuoft_djvu.xml",
+      "ocrSha256": "12fce92f6e8a424487e9714b7217e288387bf1432dc167c06d359f2e4b8e048d",
+      "leaves": [
+        0,
+        347
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12266,
+          "tesseract": 35
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 12301 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 116326,
+  "unknownWords": 91,
+  "readRate": 0.9992,
+  "flaggedBlocks": 69,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "Coyle,"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Jarrett,"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "Georgius"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "fubliihea"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "scrip-iure,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Tpb",
+        "irdvrcov",
+        "Powa>v",
+        "ytwa"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "hatedst"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Patripassionists,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "supposit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "supposit.",
+        "supposit"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "supposit:"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "individualize",
+        "supposit."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "sequently"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "nvevpaTi",
+        "Xarpevovns."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "inMpwoev,]"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "tellectual"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "spiratione",
+        "aspiratione",
+        "existente:"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Lk."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "(Svmbol."
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "affirma-"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Ixxxiv."
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "supposit:"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "kenosis",
+        "kenosis,"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "supposit."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "accom<"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "sup-posit,"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "^poo-un-ov,"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "supposit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "supposit."
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "supposit",
+        "supposit",
+        "supposit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "supposit,",
+        "supposit,",
+        "supposit,",
+        "supposit,",
+        "supposit,"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "supposit"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "sup-posit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Aoyo?"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "attributes—acci-dents,"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "supposit",
+        "supposit"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "Ixxxvi."
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "Praedicab."
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "sequently"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "obtainment",
+        "Thai"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "teenth"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Helonites,"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "handiest"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "com-mander-in-chief"
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "Ixiv."
+      ]
+    },
+    {
+      "block": 1186,
+      "words": [
+        "Hymenceus"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "x£^tao\"TCU>"
+      ]
+    },
+    {
+      "block": 1278,
+      "words": [
+        "transformable"
+      ]
+    },
+    {
+      "block": 1302,
+      "words": [
+        "orderliness"
+      ]
+    },
+    {
+      "block": 1342,
+      "words": [
+        "Ivii."
+      ]
+    },
+    {
+      "block": 1353,
+      "words": [
+        "Consequenty,"
+      ]
+    },
+    {
+      "block": 1366,
+      "words": [
+        "Hx,"
+      ]
+    },
+    {
+      "block": 1401,
+      "words": [
+        "incor-"
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "ruptible,"
+      ]
+    },
+    {
+      "block": 1405,
+      "words": [
+        "destruc-",
+        "Ixxxvii."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-summacontragenti04thomuoft.txt",
+  "sha256": "fabf55d74b5b5224f4c801eddd4a40ea8c3ac1975b21196b9b7de82a24124a5e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 116326,
+    "unknown": 91,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12266,
+      "tesseract": 35
+    },
+    "scripts": {
+      "latin": {
+        "words": 116326,
+        "unread": 91,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 116325,
+        "unread": 91,
+        "readByList": 0,
+        "readRate": 0.9992
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      347
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 6,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L007-v04: London: Burns Oates & Washbourne, 1923 to 1929 (4 vols.) (catalog record, unchecked); read the title page before using the credit"
+}

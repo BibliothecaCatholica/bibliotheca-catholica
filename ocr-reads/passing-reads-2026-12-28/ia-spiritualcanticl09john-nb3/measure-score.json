@@ -1,0 +1,175 @@
+{
+ "edition": "ia-spiritualcanticl09john-nb3",
+ "ia": "spiritualcanticl09john",
+ "readGate": {
+  "gate": 0.995,
+  "words": 76203,
+  "unknown": 76,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9177,
+   "tesseract": 80
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 17
+   },
+   "completeness": {
+    "ocr2Words": 76273,
+    "shortLeaves": [
+     344
+    ],
+    "leavesLostText": [
+     13,
+     343,
+     344
+    ],
+    "outputWords": 76203,
+    "ratio": 0.9991,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 76203,
+    "unread": 76,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 76169,
+    "unread": 75,
+    "readByList": 0,
+    "readRate": 0.999
+   },
+   "la": {
+    "name": "Latin",
+    "words": 17,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 12,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 5,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   363
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "awakenest": 3,
+  "Jaen": 2,
+  "Stan": 2,
+  "photocopied": 1,
+  "Digitized": 1,
+  "Consortium": 1,
+  "unremittant": 1,
+  "Yanguas": 1,
+  "nombres": 1,
+  "Isabelle": 1,
+  "Serrano": 1,
+  "Apuntos": 1,
+  "Biblioteca": 1,
+  "Escritores": 1,
+  "espaholes": 1,
+  "coelesti": 1,
+  "rcfertos": 1,
+  "Eulogio": 1,
+  "tic": 1,
+  "Doclorado": 1,
+  "dc": 1,
+  "requesteth": 1,
+  "perscverest": 1,
+  "loiter": 1,
+  "Js": 1,
+  "hiddenThyself": 1,
+  "magnifiest": 1,
+  "Delila": 1,
+  "commendationis": 1,
+  "perseverest": 1,
+  "verest": 1,
+  "remem": 1,
+  "brance": 1,
+  "betrothe": 1,
+  "Moradas": 1,
+  "aimest": 1,
+  "rpòs": 1,
+  "vmepoóstov": 1,
+  "Belov": 1,
+  "ckórovs": 1,
+  "aKTiva": 1,
+  "de'ay": 1,
+  "awakeneth": 1,
+  "gladdeneth": 1,
+  "burdeneth": 1,
+  "p'edges": 1,
+  "ight": 1,
+  "ffuse": 1,
+  "scatterest": 1,
+  "timoratus": 1,
+  "beautifies": 1,
+  "retireth": 1,
+  "mingleth": 1,
+  "Oseas": 1,
+  "Tha": 1,
+  "Beatitudine": 1,
+  "iut": 1,
+  "Lcr": 1,
+  "erf": 1,
+  "isdom": 1,
+  "zlb": 1,
+  "goH": 1,
+  "viL": 1,
+  "sisl": 1,
+  "nee": 1,
+  "iy": 1,
+  "kce": 1,
+  "ns": 1,
+  "remembei": 1,
+  "Bridgeport": 1,
+  "Bindery": 1,
+  "zuui": 1
+ }
+}

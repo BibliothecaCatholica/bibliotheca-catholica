@@ -1,0 +1,132 @@
+{
+ "edition": "ia-the-life-of-dominic-savio-by-saint-john-bosco",
+ "ia": "the-life-of-dominic-savio-by-saint-john-bosco",
+ "readGate": {
+  "gate": 0.995,
+  "words": 27738,
+  "unknown": 74,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2804,
+   "tesseract": 6
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 3
+   },
+   "completeness": {
+    "ocr2Words": 27964,
+    "shortLeaves": [
+     106
+    ],
+    "leavesLostText": [
+     0,
+     1,
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 27738,
+    "ratio": 0.9919,
+    "leavesMissingRuns": [
+     106
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 27738,
+    "unread": 74,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 27738,
+    "unread": 74,
+    "readByList": 0,
+    "readRate": 0.9973
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   106
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 21,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Murialdo": 9,
+  "Mondonio": 9,
+  "Massiglia": 8,
+  "Gavio": 4,
+  "Picco": 3,
+  "Casartelli": 2,
+  "Salford": 2,
+  "Rua": 2,
+  "Chieri": 2,
+  "d'Asti": 2,
+  "Cugliero": 2,
+  "Riese": 1,
+  "Fascio": 1,
+  "forsee": 1,
+  "caetera": 1,
+  "Bonzanino": 1,
+  "suprise": 1,
+  "prayerbooks": 1,
+  "Massaglia": 1,
+  "Vafre": 1,
+  "ecatacies": 1,
+  "morgent": 1,
+  "Vallauri": 1,
+  "seminaverit": 1,
+  "metet": 1,
+  "bbut": 1,
+  "Comollo": 1,
+  "Frola": 1,
+  "Mazzenile": 1,
+  "Sperim": 1,
+  "Fissore": 1,
+  "Paganini": 1,
+  "Saluggla": 1,
+  "Caramangna": 1,
+  "Aosta": 1,
+  "Bechio": 1,
+  "Carmagnola": 1,
+  "Parocchi": 1,
+  "Salesian": 1,
+  "Amigo": 1
+ }
+}

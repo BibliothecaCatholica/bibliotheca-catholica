@@ -1,0 +1,113 @@
+{
+ "edition": "ia-scholasticism00rickrich",
+ "ia": "scholasticism00rickrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 25183,
+  "unknown": 36,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3455,
+   "tesseract": 39
+  },
+  "scripts": {
+   "latin": {
+    "words": 25183,
+    "unread": 36,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 25137,
+    "unread": 35,
+    "readByList": 0,
+    "readRate": 0.9986
+   },
+   "la": {
+    "name": "Latin",
+    "words": 23,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 23,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.9565
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   147
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 114,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "ittisdl": 2,
+  "M'Gill": 1,
+  "Lo0ic": 1,
+  "vn": 1,
+  "f6ditvale": 1,
+  "Moerbeke.1": 1,
+  "Cyclopaedia": 1,
+  "neurone": 1,
+  "identifiable,1": 1,
+  "TT-TI": 1,
+  "commentating": 1,
+  "Koschd": 1,
+  "tha": 1,
+  "pauciora),1": 1,
+  "colliga-tions": 1,
+  "exposi": 1,
+  "Maher's": 1,
+  "commentcary": 1,
+  "hair'sbreadth": 1,
+  "helio-centric": 1,
+  "xm": 1,
+  "hylo-morphism": 1,
+  "unex-extended": 1,
+  "More-over/our": 1,
+  "deori": 1,
+  "Qiiodenimprincipiplacuitlegishabetvigorem": 1,
+  "Eistoire": 1,
+  "Medievale": 1,
+  "xieme": 1,
+  "Coney": 1,
+  "djapres": 1,
+  "endue": 1,
+  "Gaurue": 1,
+  "iuu": 1,
+  "Ml": 1
+ }
+}

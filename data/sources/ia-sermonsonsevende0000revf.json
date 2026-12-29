@@ -1,0 +1,890 @@
+{
+  "id": "ia-sermonsonsevende0000revf",
+  "kind": "ocr-transcription",
+  "title": "Sermons On The Seven Deadly Sins",
+  "author": "Francis Hunolt",
+  "rights": "Public domain in the USA. First published 1740; the scanned printing is of 1901.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sermonsonsevende0000revf",
+      "url": "https://archive.org/details/sermonsonsevende0000revf",
+      "year": 1901,
+      "publisher": null,
+      "ocr": "sermonsonsevende0000revf_djvu.xml",
+      "ocrSha256": "6c4f5c06a14078ce76caceac269fbfe0f668371e61daaf4e068015f801909375",
+      "leaves": [
+        0,
+        393
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12903,
+          "tesseract": 153
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (153 of 13056 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 137347,
+  "unknownWords": 210,
+  "readRate": 0.9985,
+  "flaggedBlocks": 104,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Bereta",
+        "Pe"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "sah"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "ata",
+        "yiee:"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "eee",
+        "eee"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "F3t",
+        "asesai"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "ry",
+        "\"esas",
+        "ttn",
+        "Yatay",
+        "dh"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "ee",
+        "Vee",
+        "eae",
+        "‘ee",
+        "eeetste",
+        "sheie"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Sb",
+        "erate",
+        "Sescotocpasce",
+        "atete",
+        "ee"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "nb"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "xtc",
+        "palaaats",
+        "Bayh",
+        "tae",
+        "sii",
+        "eee",
+        "Sptst",
+        "Deptie"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "ih",
+        "Lah",
+        "ak",
+        "Seestenepecries",
+        "Besceescetscoresee",
+        "ao",
+        "rtece"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "ue",
+        "ote"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "ees",
+        "als"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Bre)"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Nabuchedonosor",
+        "digestion—imagin-ary"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "clairvoy-ants."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Galcazo,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "clairvoyant"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "himagain."
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "-EVIL-EFFEGTS"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "cumber"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "villify"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "bespatter"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "bespatters"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "toanend."
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "mee",
+        "Aci"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "pru-"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "brutalizes"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "surcharged"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Lacedaemonians"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Frrru",
+        "Sunpay"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "drub-bing,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "dacing"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "hea-"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Turrp",
+        "Sunpay"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "parsimony"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "ro"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "RhHESMALIGEVORSGURSING:"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Sunpay."
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "al-lows.that,"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Perhapsafineofa"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "loathesome"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "recetveth"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "snappish"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "sls"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Firrxu",
+        "Sunpay",
+        "Arrer"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "loathesome"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "use-ful.and"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "hand-grenades"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "NiwrH",
+        "Sunpay",
+        "Arrer"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "hea-od",
+        "ey!"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "penace"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "storekeepers"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "itis",
+        "allofnouse.",
+        "Ifyou"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "canIruinthem?"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "storekeeper"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "excep-"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "necessi-ties—what,"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "blas-phemer—that"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "asinisit?"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "dishonorest"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "in-flict-on"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "understand-ng."
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "immeshed"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "Lacedaemonians,",
+        "Lacedaemonians"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "Vedius"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "long-con-tinued"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "fieldfares,"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Architas"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "Sunpay",
+        "Arrer",
+        "ity,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "TweEnty-sEconp",
+        "Sunpay",
+        "Arrer"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "TweEnty-sEconp",
+        "Sunpay"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "TWENTy-FourRTH"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "Santabarenus",
+        "Santabarenus",
+        "councilors"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Hippias,",
+        "councilors;"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "“Epheta:"
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "UTUiGofa-"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "pupersiuon"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "PueneUO",
+        "eects",
+        "SCAlidal.",
+        "caccaic"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Sk"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Pcie",
+        "eneerele",
+        "tietnhermmiel",
+        "ees",
+        "md",
+        "siare"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Mie",
+        "cee",
+        "ceed"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "m@oloth",
+        "gervice",
+        "eek",
+        "ees"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "EeePC",
+        "ees",
+        "bina",
+        "revo",
+        "bbe"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "Shrovetidedio.",
+        "emioe",
+        "ctse",
+        "eae"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "areito"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "PlutiOnye",
+        "oa",
+        "eee"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "Crinikin",
+        "gcse",
+        "aih",
+        "ust",
+        "ee",
+        "eee"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "eisai",
+        "hasne",
+        "eee",
+        "eae"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "seeneens",
+        "eee",
+        "epeeee"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "deprmiy",
+        "cürsng:"
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "SoS"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "ee",
+        "etek",
+        "okt"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "emnnant",
+        "tise",
+        "ooo.",
+        "eee"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "ee",
+        "tele",
+        "onic",
+        "toa",
+        "eae"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "laborot",
+        "ees"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "ns",
+        "Js",
+        "Wn",
+        "Paes",
+        "ee"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "eruere",
+        "ele"
+      ]
+    },
+    {
+      "block": 1049,
+      "words": [
+        "cele",
+        "ceca",
+        "cee",
+        "eee"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "iby,",
+        "iu"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "Spee",
+      "reading": "Spec"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "diimb",
+      "reading": "dumb"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "uourish",
+      "reading": "nourish"
+    },
+    {
+      "ocr": "Joncs",
+      "reading": "Jones"
+    }
+  ],
+  "text": "data/texts/ia-sermonsonsevende0000revf.txt",
+  "sha256": "14c8b30816c0916f7a3ddffcfa9b38cfb63570be2de64eca6db4f9e477a8b45d",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 137347,
+    "unknown": 210,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12903,
+      "tesseract": 153
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 123
+      },
+      "completeness": {
+        "ocr2Words": 136803,
+        "shortLeaves": [],
+        "leavesLostText": [
+          4
+        ],
+        "leavesOutOfOrder": [
+          264
+        ],
+        "outputWords": 137347,
+        "ratio": 1.004,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 137347,
+        "unread": 210,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 137344,
+        "unread": 210,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "de": {
+        "name": "German",
+        "words": 2,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      393
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 167,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I006: New York, Cincinnati, Chicago: Benziger Brothers; adapted by Augustine Wirth, O.S.B.; copyright 1896 (Wirth) and 1901 (Benziger); the title-page year was not read, so the year here is the later copyright"
+}

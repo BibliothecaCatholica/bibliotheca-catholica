@@ -1,0 +1,1132 @@
+{
+  "id": "ia-spiritualletters00fnel",
+  "kind": "ocr-transcription",
+  "title": "Spiritual Letters to Men",
+  "author": "François Fénelon",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "spiritualletters00fnel",
+      "url": "https://archive.org/details/spiritualletters00fnel",
+      "year": 1907,
+      "publisher": "London ; New York : Longmans, Green",
+      "ocr": "spiritualletters00fnel_djvu.xml",
+      "ocrSha256": "41c387a5b07e6c6adbe22359d3f20952a902de175a76f43a6e7064dfb1804af7",
+      "leaves": [
+        0,
+        329
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10295,
+          "tesseract": 125
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (125 of 10420 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 84004,
+  "unknownWords": 195,
+  "readRate": 0.9977,
+  "flaggedBlocks": 143,
+  "flagged": [
+    {
+      "block": 18,
+      "words": [
+        "Gira"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Blain-"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Self-indul-gence",
+        "Pére",
+        "ofa"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "wes"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Pebiber",
+        "sss."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "mebbe"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Chevreuse."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Chevreuse."
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Seignelai,",
+        "Chevreuse",
+        "Vidame"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Chevreuse."
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Vidame",
+        "Welldoing",
+        "Chaulnes."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Harlai",
+        "Crévecceur"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "astothe"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "read_a-short.time"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "wma"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "ios:"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "clusion"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "God,-but—is-asyet_",
+        "sperennrntitse"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "seemliness"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "is_not-—less:"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Armaud",
+        "Blainville,",
+        "Peauvilliers.]"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Wahitual"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Self-confivence."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "bik"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "makeweight."
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "giad-Htewould"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Beauvilliers",
+        "Chevreuse.]"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "exgouement,’",
+        "engouement"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "personnage)."
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Engouement"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Do_not.omit—any_of"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Prive."
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "soriousness,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Iamvery"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "itwhen",
+        "Hepleases."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Entretiens,"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "(Covy,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Itis"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Eugénie",
+        "ennuie,",
+        "ennuie.’"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Provexied."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Entretiens."
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "self-love—God"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Seueauls",
+        "stilsscc"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Dripess"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Weepe"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "CXXxXVanr."
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "self-con-ceit,"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Corsaxe:7."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Mey"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Iamavery"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "ofselfand"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "self-abnega-tion."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Mearkening"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Self-renunctattorw,"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "putrifies."
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "hecares"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Emperament."
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Itis",
+        "ofa"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Chebreuse."
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Busp"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "preconise"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "sobrietatem\""
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "manysided,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "ro,",
+        "Vocaberis"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "lvitisers:]"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "Heph-zibah;”"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "pedissequa.”"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "HcclussiverT,."
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Chebrewse."
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "PsseXXKV2"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Chevreuse"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "fixit",
+        "permaneret.”"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "lxcviness"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Seignelai,’"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Beauvilliers,",
+        "Mortemart."
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "ns"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "bestrew"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "oftone."
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Chevreuse]",
+        "Jwzta-tion"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "ive"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "(Goi"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "armholes,”"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "eiCorsi."
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "yery",
+        "zo,"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "toalltherest."
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Chebdreusge."
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Vidame",
+        "Vidame",
+        "Chevreuse,",
+        "Chaulnes."
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Beauvilliers."
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Beauvilliers."
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "Ciname",
+        "vn’"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "aude,”",
+        "dimidium",
+        "Milord"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Vidame,"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "oneintoanother."
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Psvlxxxvs"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Chevrense."
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Pe"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Midame"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Vidame!"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "Vidame."
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "LKiclding"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Chaulnes?"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Chaulnes.?"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "suit-ie"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "Vidame",
+        "Chaulnes"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "self-renunci-ation."
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "Emm,"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "selfconceit.",
+        "relinquatur"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "dcenséances"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "isgoodin..."
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "HSensitiveness"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "thatisnot"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "Anbice"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Marlai",
+        "Crevecoeur,"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "canonise"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "pzs-aller,"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Oumilityp,"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "Cormxinere]"
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "dis-tio"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "socxivance"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "tawdriness!"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "andits",
+        "Heopens"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "andself-pleas-ing"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "quicksighted"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "all-im-portant"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "IXth"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "Xth"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "signest"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "diligentia"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Weask..."
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "graviore",
+        "delicto”)."
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "comeamongstus."
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "EeolCorexi:"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "so,accord-ing"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "(pungente"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "ccxxvil."
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "declarat,",
+        "conscius",
+        "contritur",
+        "przemissa",
+        "sacramentali",
+        "confessione",
+        "Eucharistiam"
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "conscius"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "isnot",
+        "gangrene,",
+        "ro.?"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "aoe:",
+        "aaa",
+        "Sg:"
+      ]
+    },
+    {
+      "block": 1000,
+      "words": [
+        "Pos",
+        "ee.",
+        "oa",
+        "Pivoe",
+        "af",
+        "Ls",
+        "nF",
+        "iaotias"
+      ],
+      "n": 9
+    }
+  ],
+  "corrections": 19,
+  "correctionList": [
+    {
+      "ocr": "seni",
+      "reading": "sem"
+    },
+    {
+      "ocr": "subtie",
+      "reading": "subtle"
+    },
+    {
+      "ocr": "nourlshment",
+      "reading": "nourishment"
+    },
+    {
+      "ocr": "inus",
+      "reading": "inns"
+    },
+    {
+      "ocr": "fone",
+      "reading": "tone"
+    },
+    {
+      "ocr": "Bibi",
+      "reading": "Bibl"
+    },
+    {
+      "ocr": "Ahsolute",
+      "reading": "Absolute"
+    },
+    {
+      "ocr": "miracies",
+      "reading": "miracles"
+    },
+    {
+      "ocr": "Iutellectual",
+      "reading": "Intellectual"
+    },
+    {
+      "ocr": "xxxil",
+      "reading": "xxxii"
+    },
+    {
+      "ocr": "seck",
+      "reading": "seek"
+    },
+    {
+      "ocr": "heip",
+      "reading": "help"
+    },
+    {
+      "ocr": "Mame",
+      "reading": "Marne"
+    },
+    {
+      "ocr": "Iufirmities",
+      "reading": "Infirmities"
+    },
+    {
+      "ocr": "CXIil",
+      "reading": "CXIii"
+    },
+    {
+      "ocr": "frorn",
+      "reading": "from"
+    },
+    {
+      "ocr": "tastest",
+      "reading": "fastest"
+    },
+    {
+      "ocr": "xili",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "inus",
+      "reading": "inns"
+    }
+  ],
+  "text": "data/texts/ia-spiritualletters00fnel.txt",
+  "sha256": "4ec0617f91c87b80a279fb94a9157bf5bee6f2844bec8f1346a1bb949a35ba4e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 84004,
+    "unknown": 195,
+    "readRate": 0.9977,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10295,
+      "tesseract": 125
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 173
+      },
+      "completeness": {
+        "ocr2Words": 82876,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          14,
+          178,
+          327
+        ],
+        "leavesOutOfOrder": [
+          27
+        ],
+        "outputWords": 84004,
+        "ratio": 1.0136,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 84004,
+        "unread": 195,
+        "readRate": 0.9977
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 83970,
+        "unread": 195,
+        "readByList": 0,
+        "readRate": 0.9977
+      },
+      "fr": {
+        "name": "French",
+        "words": 27,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      329
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D008: London and New York: Longmans, Green, 1907; confirm on the title page"
+}

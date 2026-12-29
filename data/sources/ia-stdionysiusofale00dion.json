@@ -1,0 +1,878 @@
+{
+  "id": "ia-stdionysiusofale00dion",
+  "kind": "ocr-transcription",
+  "title": "St. Dionysius of Alexandria : letters and treatises",
+  "author": "of Alexandria Dionysius",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stdionysiusofale00dion",
+      "url": "https://archive.org/details/stdionysiusofale00dion",
+      "year": 1918,
+      "publisher": "London : Society for promoting Christian knowledge ; New York : The Macmillan company",
+      "ocr": "stdionysiusofale00dion_djvu.xml",
+      "ocrSha256": "610e43984907fee03f086f62a3aaaf6dd33f77ba16c1aecd21919c42098b076b",
+      "leaves": [
+        0,
+        121
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3842,
+          "tesseract": 95
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 99 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (95 of 3937 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 31371,
+  "unknownWords": 153,
+  "readRate": 0.9951,
+  "flaggedBlocks": 86,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "■ji\\jl",
+        "wIjT."
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "LETTFELTOEwh",
+        "ffimpUl"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "NewYork]"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "igi8."
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "{KavoviKos)."
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "PrcBparatio"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Sabsean",
+        "Sabseans"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "rept",
+        "@vcews",
+        "TratSc?",
+        "garQon."
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Trcpt",
+        "^va-ew^;,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "[frumen-tarius,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "iEmilianus"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "iEmiUanus"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "6/xooi;o-tos"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "(\"EAcy;^©?",
+        "Kttt",
+        "'ATToXoyia),"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "6/xooi^crtos",
+        "(bfxo<f>vrj),",
+        "(ovo-ta)"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "ttouIv",
+        "ycvmv"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Csesarea"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "(Trepl",
+        "'ETrayyeXt^v),"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "(Trcpl"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "(amoA-oyta),"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "ó$gews"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "iEmilianus"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "{Trepl",
+        "^^Vew?)",
+        "{irepl",
+        "'ETrayycXtwv)),"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "{ircpl",
+        "'ETrayyeAtwv),",
+        "fEXeyxos",
+        "'AA.Xr;yopto-Twi/),"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Solesni.,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Pantaenus,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "[ReliquicB",
+        "batrum,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "cVio-toXtJ",
+        "StaKoviK^",
+        "'IttttoAvtov",
+        "[haKoviK-rj)"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Dit-trich,",
+        "uher"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Prcefar."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "AUard,",
+        "I'Etat"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "atten-"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Epi-machus"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "(o-/raj'5a\\t(rot)",
+        "airoirKavuv)."
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "ungulcB,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Ischyrion"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Chaeremon"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "iEmilian",
+        "Chaeremon.",
+        "iEmilian",
+        "Charemon",
+        "^milian"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "KarSpdcafxa"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "[jxaKipios),",
+        "jxaKapiws",
+        "aveiravcraro"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "JElvd,^"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "ixvar^piov,",
+        "/jLvariipiov"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "x^^porovla"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Trdiras",
+        "TcaT-np"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Paraetonium.*"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Chaeremon,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "EvenGallus^"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "^milian,",
+        "iollow"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "apxKTvvdycoyos),"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "(KaOoXov)",
+        "(euAoyov)",
+        "(KaOoXiKov)",
+        "KaOoXov)",
+        "(KaOoXLKTj^)"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "ém",
+        "Twj/"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "fiaKpds"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Ixvi.",
+        "captivitytill"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "mepíjnua,",
+        "{ir€pl\\l/7]/xa).\"",
+        "{ir^pi-^-nfia).\""
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Ixxvii."
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Rupefiicald.,"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "{vnepriBefai,"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "{\"EKeyxos",
+        "AW-qy",
+        "opKrrui/)"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "{ayioi)"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "PrcBp."
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "<ppd<r€cos)"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "hght-giving"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "(Xoyta):",
+        "combina-"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "(airoiKla)",
+        "{avvoiKia).",
+        "{oIki<ttt]s),"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "refiveiv"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "(uiro0fj«oi)",
+        "vtrofxy-n/xara",
+        "rfBiKa."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "that^this",
+        "(0éev)",
+        "Oetvat"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "eUrvxXi",
+        "$póvmoiuw,",
+        "euppovertatny",
+        "toxnv."
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "{arapa^ia),"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "{Zurripas",
+        "iiwv)"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "PrcBp."
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "deeiv",
+        "dtivai"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "(yevqrd)",
+        "(TrotT^ra),"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "(6fjLo<l)ves)"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "eVSta^eros",
+        "npotpopiKSs",
+        "Proces-]"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "^^6yos",
+        "\\6yos."
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Koyov",
+        "a06v,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "{iyKVK\\e7v)",
+        "éykóxA-ua,"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "iEmilianus,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "Chaeremon,"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Prcepar."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "ft\".",
+        "Ischyrion,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Paraetonium,",
+        "Judaeus,",
+        "loi",
+        "loi"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "wt"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "-P^lfe"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "IHt"
+      ]
+    }
+  ],
+  "corrections": 21,
+  "correctionList": [
+    {
+      "ocr": "Kriiger",
+      "reading": "Kruger"
+    },
+    {
+      "ocr": "ApoUonia",
+      "reading": "Apollonia"
+    },
+    {
+      "ocr": "Lnke",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "pubhcly",
+      "reading": "publicly"
+    },
+    {
+      "ocr": "cailed",
+      "reading": "called"
+    },
+    {
+      "ocr": "xhii",
+      "reading": "xliii"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "taUies",
+      "reading": "tallies"
+    },
+    {
+      "ocr": "disciphne",
+      "reading": "discipline"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "unintelhgible",
+      "reading": "unintelligible"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "inteUigence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "abohshing",
+      "reading": "abolishing"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Ihid",
+      "reading": "Ibid"
+    },
+    {
+      "ocr": "ApoUonia",
+      "reading": "Apollonia"
+    },
+    {
+      "ocr": "Ceriuthus",
+      "reading": "Cerinthus"
+    },
+    {
+      "ocr": "Sabelhus",
+      "reading": "Sabellius"
+    }
+  ],
+  "text": "data/texts/ia-stdionysiusofale00dion.txt",
+  "sha256": "1dd4225f7073fd47ed199f699a6f92738266616c5934c2ac13869c3a0f0cb5da",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alogi",
+    "Altchrist",
+    "Altkirch",
+    "Ammonarion",
+    "Arsenoe",
+    "Aureolus",
+    "Berolini",
+    "Bindley",
+    "Bodl",
+    "Catechete",
+    "Cephro",
+    "Cerinthian",
+    "Cohn",
+    "Colluthion",
+    "Commonitory",
+    "Coracion",
+    "Cratyl",
+    "Cresswell",
+    "Cronion",
+    "Cyrenaica",
+    "Demetrian",
+    "Demetrianus",
+    "Epimachus",
+    "Etheria",
+    "Euch",
+    "Eunous",
+    "Euphranor",
+    "Euporus",
+    "Evangelum",
+    "Feltoe",
+    "Firmilianus",
+    "Folge",
+    "Freese",
+    "Frumentarius",
+    "Gallandius",
+    "Grosse",
+    "Heraclas",
+    "Heracles",
+    "Hermammon",
+    "Hitchcock",
+    "Holl",
+    "Libyan",
+    "Libyan-like",
+    "Lugdunum",
+    "MacLean",
+    "Macrian's",
+    "Macriani",
+    "Macrianus",
+    "Mareotis",
+    "Mauar",
+    "Mazabbanes",
+    "McClure",
+    "Mercuria",
+    "Metcalfe",
+    "Mosis",
+    "Nemesion",
+    "Nilopolis",
+    "Osroene",
+    "Parallela",
+    "Peile",
+    "Proconsularis",
+    "Quietus",
+    "Quirinius",
+    "Radford",
+    "Sabaita",
+    "Salonina",
+    "Sanday",
+    "Sarapion",
+    "Sarapion's",
+    "Scudamore",
+    "Spic",
+    "Srawley",
+    "Synnada",
+    "Taposiris",
+    "Texte",
+    "Thelymidrus",
+    "Thucyd",
+    "Untersuchungen",
+    "Zenon",
+    "barebacked",
+    "byway",
+    "doctrin",
+    "entendre",
+    "frumentarius",
+    "hasteneth",
+    "intertwinings",
+    "irrefutably",
+    "ministeriis",
+    "moot",
+    "neue",
+    "peacably",
+    "presbyterate",
+    "sententiis",
+    "sideward",
+    "superponere",
+    "uncuttable",
+    "vett",
+    "vicinities",
+    "waveless"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 31371,
+    "unknown": 153,
+    "readRate": 0.9951,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3842,
+      "tesseract": 95
+    },
+    "scripts": {
+      "latin": {
+        "words": 31371,
+        "unread": 153,
+        "readRate": 0.9951
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 31364,
+        "unread": 152,
+        "readByList": 0,
+        "readRate": 0.9952
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8889
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      121
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 99,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E157: London: Society for promoting Christian knowledge; New York: The Macmillan company, 1918; confirm on the title page"
+}

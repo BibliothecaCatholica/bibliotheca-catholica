@@ -1,0 +1,257 @@
+{
+  "id": "ia-sixsermonsdevoti00bieruoft",
+  "kind": "ocr-transcription",
+  "title": "Six sermons on devotion to the sacred heart",
+  "author": "Ewald Bierbaum",
+  "rights": "Public domain in the USA. First published 1888; the scanned printing is of 1888.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sixsermonsdevoti00bieruoft",
+      "url": "https://archive.org/details/sixsermonsdevoti00bieruoft",
+      "year": 1888,
+      "publisher": "New York : Benziger",
+      "ocr": "sixsermonsdevoti00bieruoft_djvu.xml",
+      "ocrSha256": "310860d8900d9e7d258ed4ee8474998a6bb5b8a3cdb544495770634f1bb72c0a",
+      "leaves": [
+        0,
+        121
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2842,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 2867 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 20853,
+  "unknownWords": 22,
+  "readRate": 0.9989,
+  "flaggedBlocks": 19,
+  "flagged": [
+    {
+      "block": 62,
+      "words": [
+        "Ermland,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Mechtilde,",
+        "Armilla,",
+        "Eleazer"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "rilege,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Columbiere"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "phantly"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "ren!\""
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "tring"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "tvill"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "ises"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Columbiere,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "stacles;"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "yOL"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "continuest"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Vicari"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "dle"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "sible"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "rancorous"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Bierbaum,",
+        "Ewald."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "(awih)"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "fidel",
+      "reading": "fidei"
+    },
+    {
+      "ocr": "exliortation",
+      "reading": "exhortation"
+    },
+    {
+      "ocr": "Pistoja",
+      "reading": "Pistoia"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "iove",
+      "reading": "love"
+    }
+  ],
+  "text": "data/texts/ia-sixsermonsdevoti00bieruoft.txt",
+  "sha256": "b0f39f14a617af4aced844d609db93719e70954f2c8ff992233081d515343449",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 20853,
+    "unknown": 22,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2842,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 199
+      },
+      "completeness": {
+        "ocr2Words": 20611,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 20853,
+        "ratio": 1.0117,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 20853,
+        "unread": 22,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20853,
+        "unread": 22,
+        "readByList": 0,
+        "readRate": 0.9989
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      121
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E158: New York: Benziger, 1888; confirm on the title page"
+}

@@ -1,0 +1,402 @@
+{
+  "id": "ia-shortconferences00brinuoft",
+  "kind": "ocr-transcription",
+  "title": "Short conferences on the Sacred Heart : (the lover of souls)",
+  "author": "Henry Brinkmeyer",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "shortconferences00brinuoft",
+      "url": "https://archive.org/details/shortconferences00brinuoft",
+      "year": 1913,
+      "publisher": "New York : Benziger",
+      "ocr": "shortconferences00brinuoft_djvu.xml",
+      "ocrSha256": "b4e2de418e48fe3cb126af4dd6168bf5e7d6989bd70c805444493c3ae6aed879",
+      "leaves": [
+        0,
+        205
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4809,
+          "tesseract": 31
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 139 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (31 of 4840 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 39106,
+  "unknownWords": 32,
+  "readRate": 0.9992,
+  "flaggedBlocks": 24,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "Ycrk."
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Sudh"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "ize"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "satispas-sion."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "satispassion,",
+        "satispassion,",
+        "satispassion."
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "satispassion,",
+        "satispassion",
+        "satispassion,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "satispassion,"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "self-suffi",
+        "ciency,"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Tesniere."
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Fak"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Tesniere."
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Je\"sus-Agonisant."
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Coube\","
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "ntt,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Lasaace."
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "i6mo,"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "i2mo,",
+        "t12mo."
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Garesche',"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Chausse~e"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Vende'e."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Conor.",
+        "HisTORIOGRAPHIA"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Ayme\","
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "EdiditP.",
+        "Wapel-borst."
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Rituah"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-shortconferences00brinuoft.txt",
+  "sha256": "8538dad4d0984f9aaecf0e7e0d097f5f61d4c1944f0cb3985cb4f50e51e70396",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accommodavit",
+    "Administrandi",
+    "Arnoudt",
+    "Bayma",
+    "Belmont",
+    "Bernad",
+    "Bierbaum",
+    "Bonesteel",
+    "Bougaud",
+    "Brackel",
+    "Brady",
+    "Brann",
+    "Brinkmeyer",
+    "Brueck",
+    "Brunowe",
+    "Bugg",
+    "Businger",
+    "Callerio",
+    "Cathrein",
+    "Celebrandae",
+    "Chaignon",
+    "Cochem",
+    "Coelenbier",
+    "Copus",
+    "Crowley",
+    "Debussi",
+    "Deliciae",
+    "Demore",
+    "Devivier",
+    "Digitus",
+    "Diocesanae",
+    "Donnelly",
+    "Dorsey",
+    "Driscoll",
+    "Edhor",
+    "Emmy",
+    "Fairbanks",
+    "Feeney",
+    "Finn-Thiele",
+    "Frassinetti-Lings",
+    "Giehrl",
+    "Gigot",
+    "Girardey",
+    "Giraud",
+    "Grou",
+    "Guil",
+    "Hardin",
+    "Herchenbach",
+    "Heuser",
+    "Hinkson",
+    "Holaind",
+    "Hunolt",
+    "Ilg-Clarke",
+    "Keller",
+    "Keon",
+    "Kinkead",
+    "Klauder",
+    "Konings",
+    "Krebs",
+    "Lamothe",
+    "Lanslots",
+    "Lasance",
+    "Lehen",
+    "Lilian",
+    "Loraine",
+    "Lutz",
+    "Mack",
+    "Mannix",
+    "McCallen",
+    "Melandri",
+    "Messmer",
+    "Mulholland",
+    "Mullaney",
+    "Navantibus",
+    "Navery",
+    "Noldin",
+    "O'Brien",
+    "O'Malley",
+    "Operam",
+    "Peragendi",
+    "Perraud",
+    "Pottgeisser",
+    "Provincialis",
+    "Raccolta",
+    "Redemptorist",
+    "Rivard",
+    "Rivaux",
+    "Roan",
+    "Rockland",
+    "Roeggl",
+    "Rohner",
+    "Ronayne",
+    "Sallie",
+    "Sandeau",
+    "Scheeben",
+    "Scheurer-Lasance",
+    "Schmid",
+    "Schmitt",
+    "Schneider",
+    "Schouppe",
+    "Shahan",
+    "Smetana",
+    "Solidamque",
+    "Spalding",
+    "Spirago",
+    "Spirago-Clarke",
+    "Spirituels",
+    "Stang",
+    "Synodi",
+    "Tabb",
+    "Taggart",
+    "Tanquerey",
+    "Thein",
+    "Thurston",
+    "Tissot",
+    "Vercruysse",
+    "Verheyen",
+    "Vigo",
+    "Vincentian",
+    "Vte",
+    "Waggaman",
+    "Wegener",
+    "Winifride",
+    "Wirth",
+    "Wray",
+    "Yorke",
+    "Zollner",
+    "abhorruisti",
+    "ance",
+    "causative",
+    "d'Antin",
+    "desumptas",
+    "lambskin",
+    "novissime",
+    "palpitates",
+    "quaedam",
+    "seriam",
+    "terious",
+    "tices"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 39106,
+    "unknown": 32,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4809,
+      "tesseract": 31
+    },
+    "scripts": {
+      "latin": {
+        "words": 39106,
+        "unread": 32,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 39103,
+        "unread": 32,
+        "readByList": 0,
+        "readRate": 0.9992
+      },
+      "la": {
+        "name": "Latin",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      205
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 139,
+    "foreignWords": {},
+    "droppedBodyLines": 10,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E189: New York: Benziger, 1913; confirm on the title page"
+}

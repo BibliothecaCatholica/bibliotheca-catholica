@@ -1,0 +1,2 @@
+ia-spiritualletters00fnel 4ec0617f91c8 84004 words, read rate 99.77%, 19 repairs, 143 flagged
+WARNING ia-spiritualletters00fnel: the output has 84004 words, OCR-2 read 82876 (101.4%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [1, 14, 178, 327]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

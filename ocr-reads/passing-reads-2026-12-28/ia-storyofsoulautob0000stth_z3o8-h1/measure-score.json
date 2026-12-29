@@ -1,0 +1,146 @@
+{
+ "edition": "ia-storyofsoulautob0000stth_z3o8-h1",
+ "ia": "storyofsoulautob0000stth_z3o8",
+ "readGate": {
+  "gate": 0.995,
+  "words": 104756,
+  "unknown": 250,
+  "readRate": 0.9976,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6795,
+   "tesseract": 42
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 37
+   },
+   "completeness": {
+    "ocr2Words": 104231,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "outputWords": 104756,
+    "ratio": 1.005,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 104756,
+    "unread": 250,
+    "readRate": 0.9976
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 104739,
+    "unread": 250,
+    "readByList": 0,
+    "readRate": 0.9976
+   },
+   "it": {
+    "name": "Italian",
+    "words": 11,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 6,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   0,
+   139
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-17"
+ },
+ "unreadForms": {
+  "Therese": 158,
+  "ee": 14,
+  "eee": 11,
+  "Hanoi": 3,
+  "Ee": 2,
+  "acclimatized": 2,
+  "willful": 2,
+  "packensack": 1,
+  "Vveanasaage": 1,
+  "Digitized": 1,
+  "pao": 1,
+  "Eeo": 1,
+  "aeee": 1,
+  "eoa": 1,
+  "eE": 1,
+  "teraccteccyec1sessrsetesstessseessedsuacudsevanseruneraen": 1,
+  "kreere": 1,
+  "aenean": 1,
+  "aaea": 1,
+  "senescent": 1,
+  "SEyisese": 1,
+  "cas": 1,
+  "eree": 1,
+  "Torrene": 1,
+  "erriari": 1,
+  "moree": 1,
+  "cacugeseees": 1,
+  "cocci": 1,
+  "aks": 1,
+  "ements": 1,
+  "Sete": 1,
+  "cccae": 1,
+  "Cherese": 1,
+  "Payor": 1,
+  "ferese": 1,
+  "Lisisuxs": 1,
+  "rea": 1,
+  "toryof": 1,
+  "Sepulcher": 1,
+  "Lherese": 1,
+  "mmm": 1,
+  "oa": 1,
+  "cd": 1,
+  "Saigon": 1,
+  "therese": 1,
+  "œn": 1,
+  "PNEPeSe": 1,
+  "Lnerese": 1,
+  "Lasieux": 1,
+  "ooa": 1,
+  "Flory": 1,
+  "ofl": 1,
+  "fz": 1,
+  "anemia": 1,
+  "hemorrhage": 1,
+  "DDerese": 1,
+  "LDGres": 1,
+  "Eeee": 1,
+  "Srbicelise": 1,
+  "defenseless": 1,
+  "Zsa": 1,
+  "Hilsa": 1,
+  "nerese": 1,
+  "nn": 1,
+  "eanne": 1
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "edition": "ia-saintthomasaquin00conwuoft",
+ "ia": "saintthomasaquin00conwuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 30391,
+  "unknown": 50,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3883,
+   "tesseract": 43
+  },
+  "scripts": {
+   "latin": {
+    "words": 30391,
+    "unread": 50,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 30387,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.9984
+   },
+   "fr": {
+    "name": "French",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   151
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 131,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Osmund": 1,
+  "Jarrett": 1,
+  "Hogan": 1,
+  "Jarrbtt": 1,
+  "Carrol": 1,
+  "expressit": 1,
+  "AngtHco": 1,
+  "chasse": 1,
+  "rhjp": 1,
+  "rhilrl": 1,
+  "did'st": 1,
+  "caparisoned": 1,
+  "stu": 1,
+  "Cantimpre": 1,
+  "Can-timpre": 1,
+  "iwith": 1,
+  "Hoch-staden": 1,
+  "calrry": 1,
+  "OnThought": 1,
+  "Disputatae": 1,
+  "Prceco": 1,
+  "Jt": 1,
+  "jjhysi": 1,
+  "worj-d": 1,
+  "Pa-tricio": 1,
+  "xxn": 1,
+  "xn": 1,
+  "sayingLfiyer": 1,
+  "fwefl": 1,
+  "reeoriciled": 1,
+  "Herme-neutics": 1,
+  "revepeTvThen": 1,
+  "rmenT*rVt": 1,
+  "Jieard": 1,
+  "Siciliae": 1,
+  "Caenobii": 1,
+  "Alhiari": 1,
+  "ALTAk-PiECE": 1,
+  "cxxxvm": 1,
+  "de-claring;that": 1,
+  "d'Arnaud": 1,
+  "sEterni": 1,
+  "Praedicatorum": 1,
+  "cselestia": 1,
+  "CEuvres": 1,
+  "Hihil": 1,
+  "Apap": 1,
+  "Bracey": 1,
+  "Procter": 1,
+  "fühil": 1
+ }
+}

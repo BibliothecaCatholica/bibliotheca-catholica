@@ -1,0 +1,480 @@
+{
+  "id": "ia-the-life-of-dominic-savio-by-saint-john-bosco",
+  "kind": "ocr-transcription",
+  "title": "Life of Dominic Savio",
+  "author": "Saint John Bosco",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "the-life-of-dominic-savio-by-saint-john-bosco",
+      "url": "https://archive.org/details/the-life-of-dominic-savio-by-saint-john-bosco",
+      "year": 1914,
+      "publisher": null,
+      "ocr": "the-life-of-dominic-savio-by-saint-john-bosco_djvu.xml",
+      "ocrSha256": "181fef2a8906db3e0114d32544af9eef4ed92fae1ff4156c0ddef30f5fb36986",
+      "leaves": [
+        0,
+        106
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2804,
+          "tesseract": 6
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (6 of 2810 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 27738,
+  "unknownWords": 74,
+  "readRate": 0.9973,
+  "flaggedBlocks": 52,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Riese"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Casartelli",
+        "Salford,"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Fascio,",
+        "Rua,",
+        "Gavio,",
+        "Massiglia"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Chieri,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Murialdo,"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "forsee"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Murialdo."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Murialdo"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Murialdo,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Murialdo,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "d'Asti."
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "d'Asti"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Mondonio,",
+        "Mondonio,",
+        "Murialdo."
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Cugliero,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Murialdo.",
+        "Murialdo,",
+        "Mondonio"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Murialdo,",
+        "Cugliero",
+        "Mondonio.\""
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "caetera"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Mondonio",
+        "Bonzanino,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Picco,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "suprise;"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Mondonio,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "prayerbooks;"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Gavio,",
+        "Massaglia."
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Gavio;"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Mondonio,",
+        "Massiglia."
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Massiglia"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Massiglia"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Massiglia"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Massiglia,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Massiglia,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Vafre,",
+        "Mondonio,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "\"Massiglia",
+        "Gavio"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "ecatacies"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "morgent"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Vallauri,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Mondonio?"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "seminaverit",
+        "metet."
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Picco,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Picco"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "bbut"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Comollo,"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Frola,"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Mazzenile."
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Sperim,",
+        "Fissore",
+        "Paganini,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Saluggla."
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Caramangna"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "(Aosta)."
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Rua,"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Chieri.",
+        "Bechio,"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "(Carmagnola,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Parocchi,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Casartelli,",
+        "Salford,",
+        "Salesian",
+        "Amigo,"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Eariy",
+      "reading": "Early"
+    },
+    {
+      "ocr": "Schooi",
+      "reading": "School"
+    },
+    {
+      "ocr": "Difficuities",
+      "reading": "Difficulties"
+    },
+    {
+      "ocr": "condusive",
+      "reading": "conclusive"
+    },
+    {
+      "ocr": "Domiriic",
+      "reading": "Dominic"
+    }
+  ],
+  "text": "data/texts/ia-the-life-of-dominic-savio-by-saint-john-bosco.txt",
+  "sha256": "dabf14b70b749cdddc69b103fa4d099fbe5aeb219f6be22ce305e01df037d2c0",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 27738,
+    "unknown": 74,
+    "readRate": 0.9973,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2804,
+      "tesseract": 6
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 27964,
+        "shortLeaves": [
+          106
+        ],
+        "leavesLostText": [
+          0,
+          1,
+          106
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 27738,
+        "ratio": 0.9919,
+        "leavesMissingRuns": [
+          106
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 27738,
+        "unread": 74,
+        "readRate": 0.9973
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 27738,
+        "unread": 74,
+        "readByList": 0,
+        "readRate": 0.9973
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      106
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 21,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E150: printing to be read from the title page (catalog year 1914); confirm on the title page"
+}

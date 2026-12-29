@@ -1,0 +1,139 @@
+{
+ "edition": "ia-the-life-of-blessed-henry-suso-by-himself",
+ "ia": "the-life-of-blessed-henry-suso-by-himself",
+ "readGate": {
+  "gate": 0.995,
+  "words": 69376,
+  "unknown": 78,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6715,
+   "tesseract": 12
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 11
+   },
+   "completeness": {
+    "ocr2Words": 70131,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 69376,
+    "ratio": 0.9892,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 69376,
+    "unread": 78,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 69376,
+    "unread": 78,
+    "readByList": 0,
+    "readRate": 0.9989
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   233
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 41,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "modeless": 7,
+  "outflowing": 7,
+  "outflow": 5,
+  "Diepenbrock": 3,
+  "uncut": 2,
+  "Ipericius": 2,
+  "vernalis": 2,
+  "rosula": 2,
+  "sponsiren": 2,
+  "Ueberlingen": 1,
+  "Seuss": 1,
+  "Luzern": 1,
+  "Nente": 1,
+  "Nente's": 1,
+  "electuary": 1,
+  "houseful": 1,
+  "Praebe": 1,
+  "processit": 1,
+  "kissest": 1,
+  "greetest": 1,
+  "illuminare": 1,
+  "dulci": 1,
+  "Fucrer": 1,
+  "credidit": 1,
+  "auditui": 1,
+  "domne": 1,
+  "benedicere": 1,
+  "cupped": 1,
+  "Quinquagesima": 1,
+  "mediana": 1,
+  "fanciest": 1,
+  "defenseless": 1,
+  "escae": 1,
+  "forgavest": 1,
+  "Tosse": 1,
+  "Staglin": 1,
+  "salvam": 1,
+  "bestrewed": 1,
+  "Pior": 1,
+  "Agathon": 1,
+  "culmen": 1,
+  "Multae": 1,
+  "Terminerer": 1,
+  "vocaberis": 1,
+  "derelicta": 1,
+  "Blasphemiae": 1,
+  "Lectulus": 1,
+  "floridus": 1,
+  "Speculiren": 1,
+  "meltest": 1,
+  "intellectio": 1,
+  "summitless": 1,
+  "Enrique": 1,
+  "Sus6n": 1,
+  "Wikimedia": 1
+ }
+}

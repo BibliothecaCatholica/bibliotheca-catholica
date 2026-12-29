@@ -1,0 +1,126 @@
+{
+ "edition": "ia-summacontragenti04thomuoft",
+ "ia": "summacontragenti04thomuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 116327,
+  "unknown": 89,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 12269,
+   "tesseract": 32
+  },
+  "scripts": {
+   "latin": {
+    "words": 116327,
+    "unread": 89,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 116326,
+    "unread": 89,
+    "readByList": 0,
+    "readRate": 0.9992
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   347
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 6,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "supposit": 29,
+  "Lk": 9,
+  "sequently": 2,
+  "kenosis": 2,
+  "sup-posit": 2,
+  "Coyle": 1,
+  "Jarrett": 1,
+  "Georgius": 1,
+  "fubliihea": 1,
+  "scrip-iure": 1,
+  "Tpb": 1,
+  "irdvrcov": 1,
+  "ytwa": 1,
+  "hatedst": 1,
+  "Patripassionists": 1,
+  "individualize": 1,
+  "nvevpaTi": 1,
+  "Xarpevovns": 1,
+  "inMpwoev": 1,
+  "tellectual": 1,
+  "spiratione": 1,
+  "aspiratione": 1,
+  "existente": 1,
+  "Svmbol": 1,
+  "affirma": 1,
+  "Ixxxiv": 1,
+  "accom": 1,
+  "poo-un-ov": 1,
+  "Aoyo": 1,
+  "attributes—acci-dents": 1,
+  "Ixxxvi": 1,
+  "Praedicab": 1,
+  "obtainment": 1,
+  "Thai": 1,
+  "teenth": 1,
+  "outflow": 1,
+  "Helonites": 1,
+  "handiest": 1,
+  "com-mander-in-chief": 1,
+  "Ixiv": 1,
+  "Hymenceus": 1,
+  "transformable": 1,
+  "orderliness": 1,
+  "Ivii": 1,
+  "Consequenty": 1,
+  "Hx": 1,
+  "incor": 1,
+  "ruptible": 1,
+  "destruc": 1,
+  "Ixxxvii": 1
+ }
+}

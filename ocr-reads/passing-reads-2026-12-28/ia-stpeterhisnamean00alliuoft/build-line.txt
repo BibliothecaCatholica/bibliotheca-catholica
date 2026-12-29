@@ -1,0 +1,3 @@
+ia-stpeterhisnamean00alliuoft 0bd2f148d28d 91782 words, read rate 99.75%, 13 repairs, 149 flagged
+WARNING ia-stpeterhisnamean00alliuoft: the output has 91782 words, OCR-2 read 90212 (101.7%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 2, 19]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-stpeterhisnamean00alliuoft: 1 lines that look like body text were taken out as a running head or page number, on leaves [179] (first: 'stances of each narration'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

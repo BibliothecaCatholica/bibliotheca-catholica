@@ -1,0 +1,512 @@
+{
+  "id": "ia-survivalsnewarri0000bell",
+  "kind": "ocr-transcription",
+  "title": "Survivals and New Arrivals",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "survivalsnewarri0000bell",
+      "url": "https://archive.org/details/survivalsnewarri0000bell",
+      "year": 1929,
+      "publisher": "New York : The Macmillan company",
+      "ocr": "survivalsnewarri0000bell_djvu.xml",
+      "ocrSha256": "0a0d330f74f816758e50340c6d63048fd4c10ceb566f38928eb0004ac724c627",
+      "leaves": [
+        0,
+        233
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7165,
+          "tesseract": 15
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (15 of 7180 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 61336,
+  "unknownWords": 74,
+  "readRate": 0.9988,
+  "flaggedBlocks": 62,
+  "flagged": [
+    {
+      "block": 56,
+      "words": [
+        "stabit,",
+        "manebit:"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Catho-lie"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "manoeuver,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Souday",
+        "“fumisterie”",
+        "blague"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Jugo-Slavia"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Uniate"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Australasia"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Jugo-Slavia"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "anti-Catho-lic."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Australasia,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "boundries"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "belauding"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Bibliolater"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Jom"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "fellow-coun-trymen"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "towit,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Carnac)"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "innoculating"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "genuflexion"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Conjessio."
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Coulton."
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Hyperbola",
+        "“Hydrogen.”"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "metric"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Ptole-mists"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "course—iden-tical"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "imaginaries"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "metric"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "national-ity—it",
+        "meander"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Gardiner,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "anti-Cath-olic"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "spokesmanship"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Ruhr"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "centrality."
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "perquisites"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "unconcealable",
+        "bawl"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "mortuary",
+        "incidence,"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "contraception"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "monarchic"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "vitamines",
+        "electron",
+        "vitamine"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "auctoris"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "all-im-portant"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "ever-increas-ing"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "preciate"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Estremadura"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "cente-naries,"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Anti-Cler-icalism,"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "underestimate"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "meliora,",
+        "proboque:",
+        "sequor."
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "selj-conscious"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "nastiness."
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "fraternisation"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "accelerator"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "Czardom"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "controllable",
+        "verifiable"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Zwindle"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "crystallise"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "inertiae"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "panicky."
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "prag-matic"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "permeation"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "g0ne",
+      "reading": "gone"
+    }
+  ],
+  "text": "data/texts/ia-survivalsnewarri0000bell.txt",
+  "sha256": "feb5f2813e8a9adf0344ad7d6adb8ba12394301b865b4cfcd12ef54264022950",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 61336,
+    "unknown": 74,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7165,
+      "tesseract": 15
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "completeness": {
+        "ocr2Words": 61259,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 61336,
+        "ratio": 1.0013,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 61336,
+        "unread": 74,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 61337,
+        "unread": 74,
+        "readByList": 0,
+        "readRate": 0.9988
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      233
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E042: New York: Macmillan, 1929; confirm on the title page"
+}

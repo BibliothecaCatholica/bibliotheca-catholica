@@ -1,0 +1,156 @@
+{
+ "edition": "ia-survivalsnewarri0000bell",
+ "ia": "survivalsnewarri0000bell",
+ "readGate": {
+  "gate": 0.995,
+  "words": 61336,
+  "unknown": 74,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7165,
+   "tesseract": 15
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 11
+   },
+   "completeness": {
+    "ocr2Words": 61259,
+    "shortLeaves": [],
+    "leavesLostText": [
+     9
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 61336,
+    "ratio": 1.0013,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 61336,
+    "unread": 74,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 61337,
+    "unread": 74,
+    "readByList": 0,
+    "readRate": 0.9988
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   233
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Jugo-Slavia": 2,
+  "Australasia": 2,
+  "metric": 2,
+  "Gardiner": 2,
+  "stabit": 1,
+  "manebit": 1,
+  "Catho-lie": 1,
+  "manoeuver": 1,
+  "Souday": 1,
+  "fumisterie": 1,
+  "blague": 1,
+  "Uniate": 1,
+  "anti-Catho-lic": 1,
+  "boundries": 1,
+  "belauding": 1,
+  "Bibliolater": 1,
+  "Jom": 1,
+  "fellow-coun-trymen": 1,
+  "towit": 1,
+  "Carnac": 1,
+  "innoculating": 1,
+  "genuflexion": 1,
+  "Conjessio": 1,
+  "Coulton": 1,
+  "Hyperbola": 1,
+  "Hydrogen": 1,
+  "Ptole-mists": 1,
+  "course—iden-tical": 1,
+  "imaginaries": 1,
+  "national-ity—it": 1,
+  "meander": 1,
+  "anti-Cath-olic": 1,
+  "spokesmanship": 1,
+  "Ruhr": 1,
+  "centrality": 1,
+  "perquisites": 1,
+  "unconcealable": 1,
+  "bawl": 1,
+  "mortuary": 1,
+  "incidence": 1,
+  "contraception": 1,
+  "monarchic": 1,
+  "vitamines": 1,
+  "electron": 1,
+  "vitamine": 1,
+  "auctoris": 1,
+  "all-im-portant": 1,
+  "ever-increas-ing": 1,
+  "preciate": 1,
+  "Estremadura": 1,
+  "subsidy": 1,
+  "cente-naries": 1,
+  "Anti-Cler-icalism": 1,
+  "underestimate": 1,
+  "meliora": 1,
+  "proboque": 1,
+  "sequor": 1,
+  "selj-conscious": 1,
+  "nastiness": 1,
+  "fraternisation": 1,
+  "accelerator": 1,
+  "Czardom": 1,
+  "controllable": 1,
+  "verifiable": 1,
+  "Zwindle": 1,
+  "crystallise": 1,
+  "inertiae": 1,
+  "panicky": 1,
+  "prag-matic": 1,
+  "permeation": 1
+ }
+}

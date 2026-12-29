@@ -1,0 +1,1740 @@
+{
+  "id": "ia-sentimentalists0000rhbe",
+  "kind": "ocr-transcription",
+  "title": "The Sentimentalists",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sentimentalists0000rhbe",
+      "url": "https://archive.org/details/sentimentalists0000rhbe",
+      "year": 1927,
+      "publisher": "Burns, Oates and Washbourne",
+      "ocr": "sentimentalists0000rhbe_djvu.xml",
+      "ocrSha256": "d4abf7962344406dddab63636e166bef769bf39726f09b9b618cf277b4b1ddb5",
+      "leaves": [
+        2,
+        319
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10004,
+          "tesseract": 524
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 91 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (524 of 10528 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 82189,
+  "unknownWords": 300,
+  "readRate": 0.9963,
+  "flaggedBlocks": 186,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "3cth"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "ue:",
+        "proptey"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Pe"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "garden-chatrs."
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Pn"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "“Jubedomnebenedicereevangelicalectiositnobissaluset-prot-",
+        "yevelabitur,”’"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Divinumauxiliummaneat-sempernobiscumamen"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "ig",
+        "iy",
+        "toa",
+        "eee",
+        "rae",
+        "yj",
+        "ee"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Patani"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "stting-room,."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Rs",
+        "ee",
+        "ect"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "wtp"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "ig"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "-meburnit!"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "forw;"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "prisqheee"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "eferaihate"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "rflow",
+        "evithr"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "ro"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "benea"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "ee:"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Rene",
+        "auaTR",
+        "oer",
+        "eee",
+        "Pe",
+        "eee"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "noking-room"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Pe"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "mee"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "ked"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "apolo-a"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Howie”;"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "to-morrow—that"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Friday—diamond-paned"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "NAOb"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "hauks"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "mee"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Lanedy.",
+        "mue"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "litis"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "emberlikein",
+        "pi",
+        "attitud"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "ndial,"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "RRs"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "nhe"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "simpa-",
+        "ficissimo,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "hair-chain—which",
+        "hair-shirt—almost"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "acd"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "eee"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "stifi-vestmented,",
+        "ee"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "elemen-",
+        "Renais-"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "dimity-",
+        "prie-dieu—well-content"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "e-tice"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "combina-ion"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Prepige",
+        "bes"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "repre-"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "died—thirty-five"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "pectace."
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Saat"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "ane",
+        "cee"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "parallel—dumb-bells,"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "ng",
+        "tf"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "nottobea"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "ctly",
+        "casei",
+        "Ee"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "woul"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Hovae,"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "shite"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "ry",
+        "aan",
+        "recog-",
+        "Cre",
+        "eee",
+        "ee"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "af"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Roestane"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "{iie!"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "ak",
+        "yt"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Beetien",
+        "Manipulating"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "pre-pepitous"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "to-nigk"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "rning-room,"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "\"yar"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "ition,",
+        "Bs"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "“hg"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "right—particularl-y"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "cer-"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Fynito.””"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Obalas"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "heisasuperb"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "«ig"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "omeleey"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "‘Cle"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "Admiralio?"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Ny",
+        "ie",
+        "ee"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "downdtal"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Pj"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "Gical"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "\\Wes"
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "under-ood—the"
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "oa",
+        "iin",
+        "Hee"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "elt"
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "pearete",
+        "ki"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "ees",
+        "cd"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "Vp"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "nCe."
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "eee",
+        "gc"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Scrym-geour."
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "posi-",
+        "ted-umn,"
+      ]
+    },
+    {
+      "block": 1043,
+      "words": [
+        "‘eal,"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Ppa."
+      ]
+    },
+    {
+      "block": 1099,
+      "words": [
+        "ee",
+        "hak"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "Rol",
+        "lls",
+        "Brernptied",
+        "eet"
+      ]
+    },
+    {
+      "block": 1120,
+      "words": [
+        "ry",
+        "ee",
+        "“fi"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "noth-"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "frizzlin"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "looking-glass—on"
+      ]
+    },
+    {
+      "block": 1166,
+      "words": [
+        "epppoced",
+        "Keay"
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "ake",
+        "ie"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "tibt",
+        "Avealk"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "Jates>.",
+        "MUNUte.",
+        "Jefse",
+        "tissime..."
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "tueve..."
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "pebick",
+        "ity."
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Seite",
+        "Dickits-s,."
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "ie",
+        "Seanad",
+        "gi:",
+        "pus"
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "Xe"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "ee",
+        "tt",
+        "ee",
+        "ee",
+        "dressing-case—each"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "ee",
+        "hs",
+        "lagi",
+        "wice",
+        "somethi"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "“ee"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "pe"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "fneeas"
+      ]
+    },
+    {
+      "block": 1288,
+      "words": [
+        "Saale"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "ie",
+        "ote"
+      ]
+    },
+    {
+      "block": 1306,
+      "words": [
+        "T-X0u"
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "aeenond",
+        "Iask"
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "Sf"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "maa"
+      ]
+    },
+    {
+      "block": 1337,
+      "words": [
+        "Sb"
+      ]
+    },
+    {
+      "block": 1356,
+      "words": [
+        "ied"
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "rs;"
+      ]
+    },
+    {
+      "block": 1376,
+      "words": [
+        "ould"
+      ]
+    },
+    {
+      "block": 1379,
+      "words": [
+        "enj",
+        "oying"
+      ]
+    },
+    {
+      "block": 1381,
+      "words": [
+        "pnpes",
+        "bie"
+      ]
+    },
+    {
+      "block": 1398,
+      "words": [
+        "ie",
+        "eee,"
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "rae"
+      ]
+    },
+    {
+      "block": 1411,
+      "words": [
+        "yuawlahrss",
+        "auos"
+      ]
+    },
+    {
+      "block": 1422,
+      "words": [
+        "hae"
+      ]
+    },
+    {
+      "block": 1427,
+      "words": [
+        "most-awiully"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "Wh"
+      ]
+    },
+    {
+      "block": 1447,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1486,
+      "words": [
+        "ieee"
+      ]
+    },
+    {
+      "block": 1496,
+      "words": [
+        "gail’"
+      ]
+    },
+    {
+      "block": 1497,
+      "words": [
+        "andh",
+        "witl",
+        "ef",
+        "Fs"
+      ]
+    },
+    {
+      "block": 1524,
+      "words": [
+        "Renee",
+        "“ie"
+      ]
+    },
+    {
+      "block": 1538,
+      "words": [
+        "fod"
+      ]
+    },
+    {
+      "block": 1546,
+      "words": [
+        "Rou"
+      ]
+    },
+    {
+      "block": 1574,
+      "words": [
+        "ik"
+      ]
+    },
+    {
+      "block": 1588,
+      "words": [
+        "“Tt"
+      ]
+    },
+    {
+      "block": 1609,
+      "words": [
+        "eee"
+      ]
+    },
+    {
+      "block": 1622,
+      "words": [
+        "Woice"
+      ]
+    },
+    {
+      "block": 1630,
+      "words": [
+        "ki",
+        "ew,",
+        "estab"
+      ]
+    },
+    {
+      "block": 1640,
+      "words": [
+        "Pe",
+        "vee",
+        "ee:"
+      ]
+    },
+    {
+      "block": 1644,
+      "words": [
+        "Jiatenbly."
+      ]
+    },
+    {
+      "block": 1652,
+      "words": [
+        "eee",
+        "av"
+      ]
+    },
+    {
+      "block": 1660,
+      "words": [
+        "gh;"
+      ]
+    },
+    {
+      "block": 1662,
+      "words": [
+        "ewvell:",
+        "othe"
+      ]
+    },
+    {
+      "block": 1676,
+      "words": [
+        "aaa,"
+      ]
+    },
+    {
+      "block": 1680,
+      "words": [
+        "yesheihoa"
+      ]
+    },
+    {
+      "block": 1702,
+      "words": [
+        "Popdtd-a"
+      ]
+    },
+    {
+      "block": 1720,
+      "words": [
+        "Oa",
+        "ee",
+        "bs",
+        "ey"
+      ]
+    },
+    {
+      "block": 1731,
+      "words": [
+        "ccomty"
+      ]
+    },
+    {
+      "block": 1756,
+      "words": [
+        "kr",
+        "wledge",
+        "uae",
+        "Belone"
+      ]
+    },
+    {
+      "block": 1760,
+      "words": [
+        "pe",
+        "ee",
+        "rcening"
+      ]
+    },
+    {
+      "block": 1774,
+      "words": [
+        "to-night—we"
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "zy"
+      ]
+    },
+    {
+      "block": 1800,
+      "words": [
+        "silt"
+      ]
+    },
+    {
+      "block": 1806,
+      "words": [
+        "noisclee="
+      ]
+    },
+    {
+      "block": 1812,
+      "words": [
+        "ie",
+        "ee",
+        "Pos"
+      ]
+    },
+    {
+      "block": 1832,
+      "words": [
+        "soe"
+      ]
+    },
+    {
+      "block": 1851,
+      "words": [
+        "ede"
+      ]
+    },
+    {
+      "block": 1874,
+      "words": [
+        "Boek."
+      ]
+    },
+    {
+      "block": 1876,
+      "words": [
+        "elke"
+      ]
+    },
+    {
+      "block": 1895,
+      "words": [
+        "-tchen"
+      ]
+    },
+    {
+      "block": 1909,
+      "words": [
+        "zy",
+        "oxton;"
+      ]
+    },
+    {
+      "block": 1931,
+      "words": [
+        "Cas"
+      ]
+    },
+    {
+      "block": 1936,
+      "words": [
+        "MeV"
+      ]
+    },
+    {
+      "block": 1937,
+      "words": [
+        "alooiness.-."
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "Bes",
+        "lnow"
+      ]
+    },
+    {
+      "block": 1947,
+      "words": [
+        "garden-party.—And"
+      ]
+    },
+    {
+      "block": 1949,
+      "words": [
+        "Seikinty:"
+      ]
+    },
+    {
+      "block": 1966,
+      "words": [
+        "ee",
+        "ak"
+      ]
+    },
+    {
+      "block": 1987,
+      "words": [
+        "“eee",
+        "fet",
+        "etd",
+        "ee",
+        "eee",
+        "tae",
+        "eet",
+        "ee"
+      ],
+      "n": 16
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "buil",
+      "reading": "bull"
+    },
+    {
+      "ocr": "Stenlity",
+      "reading": "Sterility"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "bailift",
+      "reading": "bailiff"
+    },
+    {
+      "ocr": "throug",
+      "reading": "throng"
+    },
+    {
+      "ocr": "Wincl",
+      "reading": "Wind"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "huff",
+      "reading": "buff"
+    },
+    {
+      "ocr": "rier",
+      "reading": "ner"
+    },
+    {
+      "ocr": "niet",
+      "reading": "met"
+    },
+    {
+      "ocr": "sance",
+      "reading": "sauce"
+    },
+    {
+      "ocr": "Soni",
+      "reading": "Soui"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Curis",
+      "reading": "Curls"
+    },
+    {
+      "ocr": "pret",
+      "reading": "pref"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hquid",
+      "reading": "liquid"
+    },
+    {
+      "ocr": "fone",
+      "reading": "tone"
+    },
+    {
+      "ocr": "candies",
+      "reading": "candles"
+    },
+    {
+      "ocr": "bacl",
+      "reading": "bad"
+    },
+    {
+      "ocr": "nder",
+      "reading": "rider"
+    },
+    {
+      "ocr": "curi",
+      "reading": "curl"
+    },
+    {
+      "ocr": "poob",
+      "reading": "pooh"
+    },
+    {
+      "ocr": "niet",
+      "reading": "met"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "clea",
+      "reading": "dea"
+    },
+    {
+      "ocr": "laim",
+      "reading": "lam"
+    },
+    {
+      "ocr": "Hotei",
+      "reading": "Hotel"
+    }
+  ],
+  "text": "data/texts/ia-sentimentalists0000rhbe.txt",
+  "sha256": "4f3382cc64a9dadb30fc8314e8e72eaf7f5ec5e547ad037da2a47aab428272c1",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amplefield",
+    "Avan-ti-i",
+    "Baynton",
+    "Beeston",
+    "Brandiston",
+    "Brasenose",
+    "Brasteds",
+    "Brendon",
+    "Esher",
+    "Ffoulkes",
+    "Foxhurst",
+    "Foxton",
+    "Hinton",
+    "Khelim",
+    "Louys",
+    "Marlesdon",
+    "Oddsfish",
+    "Papistry",
+    "Rampe",
+    "Raynal",
+    "Summerfield",
+    "Yolland",
+    "admiratio",
+    "alpaca",
+    "ance",
+    "antipatico",
+    "appetent",
+    "bagging",
+    "berately",
+    "bevelled",
+    "blue-chinned",
+    "casuistic",
+    "consolately",
+    "creaseless",
+    "crumby",
+    "emotionless",
+    "endwise",
+    "fallowbucks",
+    "finito",
+    "fou",
+    "freckle",
+    "frizzed",
+    "gise",
+    "gourmand",
+    "gravelled",
+    "grouse",
+    "hindleg",
+    "housebacks",
+    "immovability",
+    "impassivity",
+    "initialled",
+    "inoculation",
+    "jawbags",
+    "jective",
+    "jogged",
+    "lieve",
+    "linoleum",
+    "logue",
+    "monised",
+    "nightshirt",
+    "nouncements",
+    "omnipotenti",
+    "parqueted",
+    "piquet",
+    "pitchpine",
+    "prickled",
+    "rallentando",
+    "recitative",
+    "revulsive",
+    "risqué",
+    "roué",
+    "salmi",
+    "sheerest",
+    "silver-initialled",
+    "simpaticissimo",
+    "slop-pail",
+    "sponsible",
+    "sputtering",
+    "stantly",
+    "strop",
+    "tary",
+    "tawdrily",
+    "tawnier",
+    "temptuous",
+    "troduce",
+    "underclothing",
+    "valance",
+    "velope",
+    "warmish",
+    "whitey-brown",
+    "zimmara"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 82189,
+    "unknown": 300,
+    "readRate": 0.9963,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10004,
+      "tesseract": 524
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 348
+      },
+      "completeness": {
+        "ocr2Words": 82356,
+        "shortLeaves": [
+          11,
+          26,
+          27,
+          28,
+          124,
+          180,
+          218,
+          227,
+          296,
+          316
+        ],
+        "leavesLostText": [
+          8,
+          9,
+          11,
+          15,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32,
+          41,
+          43,
+          44,
+          48,
+          51,
+          56,
+          60,
+          62,
+          66,
+          70,
+          72,
+          76,
+          78,
+          81,
+          86,
+          95,
+          99,
+          100,
+          102,
+          103,
+          104,
+          112,
+          114,
+          115,
+          116,
+          118,
+          120,
+          121,
+          123,
+          124,
+          127,
+          134,
+          140,
+          142,
+          143,
+          144,
+          148,
+          153,
+          154,
+          156,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          167,
+          172,
+          178,
+          180,
+          183,
+          184,
+          190,
+          192,
+          193,
+          194,
+          196,
+          200,
+          203,
+          205,
+          210,
+          212,
+          217,
+          218,
+          220,
+          223,
+          224,
+          227,
+          237,
+          240,
+          243,
+          245,
+          248,
+          254,
+          256,
+          259,
+          260,
+          263,
+          266,
+          268,
+          270,
+          271,
+          272,
+          274,
+          276,
+          280,
+          283,
+          284,
+          285,
+          287,
+          288,
+          290,
+          291,
+          294,
+          295,
+          296,
+          297,
+          299,
+          300,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          309,
+          310,
+          314,
+          315,
+          316
+        ],
+        "leavesOutOfOrder": [
+          17,
+          49,
+          60,
+          63,
+          74,
+          86,
+          100,
+          126,
+          141,
+          163,
+          175,
+          189,
+          219,
+          236,
+          242,
+          248,
+          252,
+          268,
+          269,
+          281,
+          284
+        ],
+        "outputWords": 82189,
+        "ratio": 0.998,
+        "leavesMissingRuns": [
+          8,
+          28,
+          99,
+          124,
+          218,
+          294,
+          309,
+          316
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 82189,
+        "unread": 300,
+        "readRate": 0.9963
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 82172,
+        "unread": 298,
+        "readByList": 0,
+        "readRate": 0.9964
+      },
+      "la": {
+        "name": "Latin",
+        "words": 9,
+        "unread": 2,
+        "readByList": 1,
+        "readRate": 0.7778
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      319
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 91,
+    "foreignWords": {},
+    "droppedBodyLines": 24,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D146: Burns, Oates and Washbourne, 1927 (catalog record, unchecked); read the title page before using the credit"
+}

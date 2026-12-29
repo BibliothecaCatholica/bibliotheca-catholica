@@ -1,0 +1,127 @@
+{
+ "edition": "ia-summacontragenti0000unse_l9e4",
+ "ia": "summacontragenti0000unse_l9e4",
+ "readGate": {
+  "gate": 0.995,
+  "words": 79618,
+  "unknown": 52,
+  "readRate": 0.9993,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8574,
+   "tesseract": 33
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 78722,
+    "shortLeaves": [],
+    "leavesLostText": [
+     11,
+     234
+    ],
+    "leavesOutOfOrder": [
+     188
+    ],
+    "outputWords": 79618,
+    "ratio": 1.0114,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 79618,
+    "unread": 52,
+    "readRate": 0.9993
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 79618,
+    "unread": 52,
+    "readByList": 0,
+    "readRate": 0.9993
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   235
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 53,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "wilier": 7,
+  "Ixxvii": 3,
+  "Centiloq": 2,
+  "Introductorium": 2,
+  "Quadrip": 2,
+  "Lk": 2,
+  "tibia": 2,
+  "procreating": 2,
+  "ioi": 1,
+  "Qf": 1,
+  "Albumasar": 1,
+  "Albumasar3": 1,
+  "SeeCh": 1,
+  "Ixxviii": 1,
+  "excogitated": 1,
+  "Ixiv": 1,
+  "Arith": 1,
+  "Perp": 1,
+  "Ixxxviii": 1,
+  "sen-sorial": 1,
+  "Anebontes.1": 1,
+  "Anebontes,2": 1,
+  "Ixx": 1,
+  "sensorial": 1,
+  "Ixxxii": 1,
+  "tellectual": 1,
+  "Adimantum": 1,
+  "perversive": 1,
+  "nullified": 1,
+  "singularize": 1,
+  "sq": 1,
+  "cir": 1,
+  "cumstances": 1,
+  "Ixvii": 1,
+  "compul": 1,
+  "cxiix": 1,
+  "posited": 1,
+  "Ixxix": 1
+ }
+}

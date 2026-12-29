@@ -1,0 +1,787 @@
+{
+  "id": "ia-stambroseonmyste00ambr",
+  "kind": "ocr-transcription",
+  "title": "On the Mysteries and On the Sacraments",
+  "author": "tr. T. Thompson",
+  "rights": "Public domain in the USA. First published 1919; the scanned printing is of 1919.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stambroseonmyste00ambr",
+      "url": "https://archive.org/details/stambroseonmyste00ambr",
+      "year": 1919,
+      "publisher": "London, Society for promoting Christian Knowledge; New York, The Macmillan company",
+      "ocr": "stambroseonmyste00ambr_djvu.xml",
+      "ocrSha256": "1c1bf06842ad75a1b3924a2e5f02abb6d32c05360636d0a43fadc6f3dce9ae85",
+      "leaves": [
+        0,
+        159
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5092,
+          "tesseract": 89
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 171 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (89 of 5181 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 43668,
+  "unknownWords": 88,
+  "readRate": 0.998,
+  "flaggedBlocks": 64,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "*tt",
+        "<&^firj",
+        "mmjr."
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "ntdm&tift'"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "nEDn]"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "cate-chumenorum,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "xatnxety"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Jonrn."
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Confirma-tione,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Reahncyklopddie;",
+        "Dcgmengcsch.,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "(transfignrantur)",
+        "transfigurare"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "post-bap-tismal"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "be'ne'd."
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Magistretti's"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "decursus"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "iiird"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "afe"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "catechumen-orum"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "numerari"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "BatirTol",
+        "(Fucharistie,",
+        "Fe'rotin,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "lASTaaroix^wa-s",
+        "<paivo-"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "transfigurare"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "(iiUgentibus)."
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "ieriorum)."
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "contingebanl),"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Episcopius"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "4I4f-)-",
+        "renuntiantlo"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "praesentiam"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "eJSos,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "columobae.]"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "attraxerwil"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Pc."
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "conftcimus"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "favum"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "adaperire,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "redo"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "altkirchl."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "dippest"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "archeologie",
+        "chrtt."
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "turibidnm."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "enumeratione"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "newlybaptized"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "CJu-isti."
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "sulfered,"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "that4s,"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "be'n."
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "latidis,"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Tn."
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "servicebooks.]"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "praesumtio."
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "eVtovVioy,4",
+        "l-rnova-Lov.",
+        "rrjv",
+        "Ittlovo-olv"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "versaitir?"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "ἐπισύσιος",
+        "snpersubstantialis"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "ἐπισύσαν"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "accepistis",
+        "accepistis"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "ministeriorum."
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "sublexere,",
+        "Sublexere"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "perfunctorium.]"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "orationcm."
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "Beth-esda,"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "xhif.,"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "avrirvirov,",
+        "disciblini",
+        "eJBos,",
+        "iiriovaios,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "xlf.,",
+        "xlf.,",
+        "xxivf.,",
+        "substantiahs,",
+        "figicrare,"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "onfM"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "cUUl"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "SSAfi",
+        "thp",
+        "^04tf"
+      ]
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "quani",
+      "reading": "quam"
+    },
+    {
+      "ocr": "iame",
+      "reading": "lame"
+    },
+    {
+      "ocr": "etiani",
+      "reading": "etiam"
+    },
+    {
+      "ocr": "expoimds",
+      "reading": "expounds"
+    },
+    {
+      "ocr": "priesfs",
+      "reading": "priests"
+    },
+    {
+      "ocr": "summns",
+      "reading": "summus"
+    },
+    {
+      "ocr": "Serap",
+      "reading": "Scrap"
+    },
+    {
+      "ocr": "baptismai",
+      "reading": "baptismal"
+    },
+    {
+      "ocr": "crcaturam",
+      "reading": "creaturam"
+    },
+    {
+      "ocr": "in^their",
+      "reading": "intheir"
+    },
+    {
+      "ocr": "Sacrani",
+      "reading": "Sacram"
+    },
+    {
+      "ocr": "XXxiil",
+      "reading": "XXxiii"
+    },
+    {
+      "ocr": "crcatura",
+      "reading": "creatura"
+    },
+    {
+      "ocr": "Crafer",
+      "reading": "Crater"
+    }
+  ],
+  "text": "data/texts/ia-stambroseonmyste00ambr.txt",
+  "sha256": "a7663483b37485d7610340c789133a2f3146b47152b6f84963897cf8909ed069",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abendmahl",
+    "Alger",
+    "Ambrosianum",
+    "Ambrosien",
+    "Amerbach",
+    "Anamnesis",
+    "Apocriticus",
+    "Aversa",
+    "Ballerini",
+    "Batiffol",
+    "Berengar",
+    "Beroldus",
+    "Bethesda",
+    "Biasca",
+    "Bindley",
+    "Bullinger",
+    "Cabrol",
+    "Ceriani",
+    "Colson",
+    "Commonitory",
+    "Costerius",
+    "Effeta",
+    "Etheria",
+    "Feltoe",
+    "Flooa",
+    "Freese",
+    "Frische",
+    "Gallicanum",
+    "Gel",
+    "Gesch",
+    "Gillot",
+    "Gothicum",
+    "Gregg",
+    "Hauck-Hertzog",
+    "Hitchcock",
+    "Jahrh",
+    "Jerubbaal",
+    "Jn",
+    "Jonae",
+    "Lapsu",
+    "Leitfaden",
+    "Lk",
+    "Loofs",
+    "Lugdunum",
+    "Magistretti",
+    "Marah",
+    "McClure",
+    "Melchizedekians",
+    "Metcalfe",
+    "Pantaenus",
+    "Peretti",
+    "Perronne",
+    "Pontificalis",
+    "Prax",
+    "Probst",
+    "Puniet",
+    "Quartalschrift",
+    "Radford",
+    "Ratramn",
+    "Rolt",
+    "Romestin",
+    "Sarapion's",
+    "Schermann",
+    "Souter",
+    "Srawley",
+    "Witmund",
+    "admirest",
+    "albae",
+    "allegare",
+    "altario",
+    "aperiatur",
+    "audistis",
+    "axehead",
+    "baptismatis",
+    "baptizatis",
+    "catechumenate",
+    "catechumenorum",
+    "catechumenum",
+    "cellarium",
+    "coen",
+    "commutentur",
+    "conficitur",
+    "conflation",
+    "congelavit",
+    "consignaris",
+    "convertere",
+    "crastina",
+    "credite",
+    "creditis",
+    "dealbata",
+    "descendisset",
+    "diesque",
+    "distillant",
+    "distinguere",
+    "docebis",
+    "dubitavit",
+    "edd",
+    "elementorum",
+    "exemplis",
+    "exinanitum",
+    "favus",
+    "fortitudinis",
+    "fructuosi",
+    "generalia",
+    "generationis",
+    "gravior",
+    "iam",
+    "instituta",
+    "jubeas",
+    "lackest",
+    "languore",
+    "latinorum",
+    "laverat",
+    "lavit",
+    "lengthier",
+    "leverat",
+    "levior",
+    "levita",
+    "liniverat",
+    "murorum",
+    "mutare",
+    "mutet",
+    "myron",
+    "mysteriorum",
+    "natatoria",
+    "natatorium",
+    "nominatur",
+    "oblationem",
+    "observest",
+    "obtainest",
+    "operationem",
+    "osculetur",
+    "pagano",
+    "partakest",
+    "pascit",
+    "pateretur",
+    "patiaris",
+    "peregrinari",
+    "peregrinaris",
+    "postulatio",
+    "preferrest",
+    "pridie",
+    "proleptic",
+    "proxima",
+    "putares",
+    "putaris",
+    "quotidianum",
+    "receivedst",
+    "regit",
+    "renuntiandum",
+    "repraesentare",
+    "rit",
+    "sequentia",
+    "spectat",
+    "sputares",
+    "sputaris",
+    "sq",
+    "sublimi",
+    "supersubstantialem",
+    "supplicatio",
+    "suppliest",
+    "tenditis",
+    "thymiaterium",
+    "tollite",
+    "traditio",
+    "transivit",
+    "utamur",
+    "venerabiles",
+    "victima",
+    "viert",
+    "wrestlest"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 43668,
+    "unknown": 88,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5092,
+      "tesseract": 89
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 50
+      },
+      "completeness": {
+        "ocr2Words": 43296,
+        "shortLeaves": [
+          43
+        ],
+        "leavesLostText": [
+          0,
+          7,
+          43,
+          44,
+          52,
+          62
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 43668,
+        "ratio": 1.0086,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 43651,
+        "unread": 86,
+        "readRate": 0.998
+      },
+      "grc": {
+        "words": 17,
+        "unread": 2,
+        "unreadForms": {
+          "ἐπισύσιος": 1,
+          "ἐπισύσαν": 1
+        },
+        "readRate": 0.8824
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 43591,
+        "unread": 84,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "la": {
+        "name": "Latin",
+        "words": 40,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.975
+      },
+      "fr": {
+        "name": "French",
+        "words": 21,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9524
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      159
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 171,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 39,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E058: London, Society for promoting Christian Knowledge; New York, The Macmillan company, 1919 (catalog record, unchecked); read the title page before using the credit"
+}

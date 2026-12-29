@@ -1,0 +1,417 @@
+{
+  "id": "ia-the-story-of-saint-elizabeth-of-hungary-by-willian-canton",
+  "kind": "ocr-transcription",
+  "title": "The Story of Saint Elizabeth of Hungary",
+  "author": "William Canton",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "the-story-of-saint-elizabeth-of-hungary-by-willian-canton",
+      "url": "https://archive.org/details/the-story-of-saint-elizabeth-of-hungary-by-willian-canton",
+      "year": 1910,
+      "publisher": null,
+      "ocr": "the-story-of-saint-elizabeth-of-hungary-by-willian-canton_djvu.xml",
+      "ocrSha256": "3147ece718658c07699e080d353c3ff5ecae95e7c7f5a524c990611aa4848655",
+      "leaves": [
+        0,
+        119
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3560,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 142 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 3570 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 34212,
+  "unknownWords": 24,
+  "readRate": 0.9993,
+  "flaggedBlocks": 22,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "r^V"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "QUIyTiijpH"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Provengal"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "sangersaalgrew"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Saizungen,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "merchantmen"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "ofThuringen-land,",
+        "Ruhia"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Muhiberg,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Amoneburg,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "sheerest"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "migrants"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "pity*and"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Muhiberg,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "frolicked"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Miihiberg,"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "protectorship,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Andechs,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "gladdest."
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "colewort,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "{lectulum",
+        "fJoridum,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "EUsabethaem"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Kefernberg,"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "Graf",
+      "reading": "Grat"
+    }
+  ],
+  "text": "data/texts/ia-the-story-of-saint-elizabeth-of-hungary-by-willian-canton.txt",
+  "sha256": "45133e8a315f03d01fb1975910ade865da0357bbc5f150570762cd3eb3ae4a48",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aldenberg",
+    "Almain",
+    "Altenberg",
+    "Ammersee",
+    "Apolda",
+    "Arpad",
+    "Berlstette",
+    "Eckembert",
+    "Eckembert's",
+    "Eichsfeld",
+    "Eisenach",
+    "Emeric",
+    "Engelhard",
+    "Erfa",
+    "Eschenbach",
+    "Eya",
+    "Fortescue-Brickdale",
+    "Fritzlar",
+    "Glasmalerei",
+    "Grosswardein",
+    "Gunther",
+    "Hartmund",
+    "Hedwige",
+    "Heiligenstadt",
+    "Hildegund",
+    "Hongrie",
+    "Horsel",
+    "Horselgau",
+    "Inselberg",
+    "Irmengarde",
+    "Isentrude",
+    "Isentrude's",
+    "Kefernburg",
+    "Killian",
+    "Klingsohr",
+    "Kreuzburg",
+    "Lahn",
+    "Landgrave",
+    "Landgrave's",
+    "Landgraves",
+    "Landgravine",
+    "Landgravine's",
+    "Leobgitha",
+    "Leofgitha",
+    "Lesko",
+    "Liebenstein",
+    "Lubitz",
+    "Lutolf",
+    "Maytime",
+    "Meinhard",
+    "Minnesinger",
+    "Minnesingers",
+    "Minnesong",
+    "Minnesongs",
+    "Misnian",
+    "Nesse",
+    "Neuenburg",
+    "Ochsenfurt",
+    "Octob",
+    "Oidtmann",
+    "Osterland",
+    "Panian",
+    "Plangam",
+    "Pottenstein",
+    "Presburg",
+    "Raspe",
+    "Reinhardhauke",
+    "Reinharts-well",
+    "Reinhartsbrunn",
+    "Rodeger",
+    "Romersdorf",
+    "Saale",
+    "Saros-Patak",
+    "Saym",
+    "Schmalkalden",
+    "Schrock",
+    "Schwarzburg",
+    "Sebeche",
+    "Shulamite",
+    "Stolberg",
+    "Theckla",
+    "Thuringen-land",
+    "Thuringiana",
+    "Titurel",
+    "Transylvania",
+    "Ululu",
+    "Varila",
+    "Vernia",
+    "Vogelweide",
+    "Walburgis",
+    "Waldheim",
+    "Walther",
+    "Wartburg",
+    "Wechere",
+    "Wehrda",
+    "Werra",
+    "Wetzlar",
+    "Wikimedia",
+    "Wimborne",
+    "Wolfram",
+    "Wormersdorf",
+    "Yolande",
+    "adjudgment",
+    "amplexari",
+    "beguilement",
+    "bufferings",
+    "burgeoned",
+    "centenarian",
+    "chapmen",
+    "damaskeened",
+    "doit",
+    "e'e",
+    "einen",
+    "eisern",
+    "enrollment",
+    "exigently",
+    "flaccid",
+    "forgathered",
+    "fortem",
+    "gleg",
+    "iwis",
+    "jackdaw",
+    "kurass",
+    "lin-lan-lone",
+    "lyribliring",
+    "malarious",
+    "nth",
+    "pleated",
+    "purfling",
+    "shrift",
+    "shrubby",
+    "snatchest",
+    "tight-pleated",
+    "toothsome",
+    "tussle",
+    "tw",
+    "unco",
+    "viilnemri",
+    "vou",
+    "whilere",
+    "whipt",
+    "willful"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 34212,
+    "unknown": 24,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3560,
+      "tesseract": 10
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 34324,
+        "shortLeaves": [
+          44
+        ],
+        "leavesLostText": [
+          0,
+          1,
+          44
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 34212,
+        "ratio": 0.9967,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 34212,
+        "unread": 24,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 34211,
+        "unread": 24,
+        "readByList": 0,
+        "readRate": 0.9993
+      },
+      "de": {
+        "name": "German",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      119
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 142,
+    "foreignWords": {},
+    "droppedBodyLines": 10,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E155: printing to be read from the title page (catalog year 1910); confirm on the title page"
+}

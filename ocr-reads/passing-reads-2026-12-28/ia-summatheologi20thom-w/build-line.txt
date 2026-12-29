@@ -1,0 +1,3 @@
+ia-summatheologi20thom-w 7f66035ece28 93170 words, read rate 99.93%, 162 repairs, 46 flagged
+WARNING ia-summatheologi20thom-w: the output has 93170 words, OCR-2 read 93273 (99.9%); leaves with much less text than OCR-2: [78, 94]; leaves with 20 or more words of OCR-2's text missing from the output: [78, 94]; leaves where OCR-2 read a run of words that the chosen lines do not have: [7, 78, 94]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-summatheologi20thom-w: 1 lines that look like body text were taken out as a running head or page number, on leaves [274] (first: 'The "Summa Theologica" of'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

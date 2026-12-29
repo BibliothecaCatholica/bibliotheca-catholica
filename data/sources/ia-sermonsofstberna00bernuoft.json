@@ -1,0 +1,288 @@
+{
+  "id": "ia-sermonsofstberna00bernuoft",
+  "kind": "ocr-transcription",
+  "title": "Sermons Of St. Bernard On Advent And Christmas",
+  "author": "Bernard of Clairvaux",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sermonsofstberna00bernuoft",
+      "url": "https://archive.org/details/sermonsofstberna00bernuoft",
+      "year": 1909,
+      "publisher": "London : R & T. Washbourne ; New York : Benziger Bros",
+      "ocr": "sermonsofstberna00bernuoft_djvu.xml",
+      "ocrSha256": "ac1bc42bc66ce044ef463259c9a8a3ef6ee6aeff58669cae0658a89f265910ee",
+      "leaves": [
+        0,
+        185
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5146,
+          "tesseract": 22
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (22 of 5168 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 43325,
+  "unknownWords": 30,
+  "readRate": 0.9993,
+  "flaggedBlocks": 22,
+  "flagged": [
+    {
+      "block": 57,
+      "words": [
+        "Cibus,",
+        "fulgur",
+        "egrediens"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "superbiam,",
+        "quseso,",
+        "Deu,",
+        "Friere,",
+        "fuyez",
+        "orgoil,",
+        "fuyez.\""
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Ixxii."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "attempering"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "trampleth"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Ixxxiv."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "ised"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "nishing"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "handma:"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "tellectual"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "pestuous"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Ixxii."
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Ixxix."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "abbreviate"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Ixxxix."
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Ixxx."
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "St.jLuke^ii."
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "shareholder"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "electuary,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "foretaught"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "forment",
+      "reading": "torment"
+    },
+    {
+      "ocr": "Larnb",
+      "reading": "Lamb"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "info",
+      "reading": "into"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-sermonsofstberna00bernuoft.txt",
+  "sha256": "fa74e72ceb36aa1e91741658ec16a5f1b0e5df5beb12e6ae8c6b0cecec4039f5",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 43325,
+    "unknown": 30,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5146,
+      "tesseract": 22
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 99
+      },
+      "completeness": {
+        "ocr2Words": 43222,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 43325,
+        "ratio": 1.0024,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 43325,
+        "unread": 30,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 43325,
+        "unread": 30,
+        "readByList": 0,
+        "readRate": 0.9993
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      185
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E223: London: R. & T. Washbourne; New York: Benziger Bros, 1909 (from the coordinator's next-40 list; title page to be checked)"
+}

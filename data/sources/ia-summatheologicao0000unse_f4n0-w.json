@@ -1,0 +1,715 @@
+{
+  "id": "ia-summatheologicao0000unse_f4n0-w",
+  "kind": "ocr-transcription",
+  "title": "The Summa Theologica of St. Thomas Aquinas Third Part (Supplement) ",
+  "author": "various",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summatheologicao0000unse_f4n0",
+      "url": "https://archive.org/details/summatheologicao0000unse_f4n0",
+      "year": 1922,
+      "publisher": "Benziger Brothers",
+      "ocr": "summatheologicao0000unse_f4n0_djvu.xml",
+      "ocrSha256": "3fc7794549a89cdc3c8e02ca7e15d1b4c659a1ef692b07893a4630bdc17f087d",
+      "leaves": [
+        0,
+        255
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8861,
+          "tesseract": 88
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (88 of 8949 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 82588,
+  "unknownWords": 100,
+  "readRate": 0.9988,
+  "flaggedBlocks": 74,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Guhil"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Gihil"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Lonp1n1,"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "mye",
+        "pe",
+        "ane",
+        "ee)",
+        "atl",
+        "ony"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "ifs",
+        "iY",
+        "lta"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "wa"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "IIr"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Vy",
+        "yy"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "judic."
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Nineve"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Hesych."
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "septuaginta)."
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "inthe"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Nineve",
+        "assessorially"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "judic."
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "CViL"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Dez,"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Hed"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "beoverhim."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "founda-"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "exception,—inas-much"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "lls"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Alcherus,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "TL-IL"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "alterant"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "vd",
+        "ee]"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "stivreth"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "oftheelements."
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "awaiteth"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "errantiwm"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "ofany",
+        "individualcreature.",
+        "Butif"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Cio-Gen,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Doroth.)"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Alfarabius",
+        "perfectedin",
+        "Nowsince"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Alfarabius"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "fect"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Tt,"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "(collocatio)"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Chol)",
+        "Mie",
+        "taae,",
+        "ef"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "rit.",
+        "dos"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "viedas",
+        "cOprvarAes"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Tyconius,"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "Boéthius"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "aureo-lam),"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "(frui)"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "abacus’"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "aureolam)"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "anaureole",
+        "toallmartyrs."
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "isnotabout"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Titi"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "Butangels",
+        "incorporealspirits."
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "ihe"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Aymo,"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Judic.,"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "unquenchably;"
+      ]
+    },
+    {
+      "block": 1049,
+      "words": [
+        "T°Gt"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "Pe."
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "Ata)"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "satietatem"
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "Nineve"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "QoExTV"
+      ]
+    },
+    {
+      "block": 1187,
+      "words": [
+        "Nineve",
+        "Nineve"
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "(Markxvi."
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "IVs,"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "L-Tly",
+        "QuEXXXRIKa,"
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "ExxX"
+      ]
+    },
+    {
+      "block": 1288,
+      "words": [
+        "cautery"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "agera-vates",
+        "habitualintention.",
+        "Nowit"
+      ]
+    },
+    {
+      "block": 1310,
+      "words": [
+        "penit."
+      ]
+    },
+    {
+      "block": 1346,
+      "words": [
+        "dormiunt."
+      ]
+    },
+    {
+      "block": 1364,
+      "words": [
+        "ja:"
+      ]
+    },
+    {
+      "block": 1365,
+      "words": [
+        "[toate"
+      ]
+    },
+    {
+      "block": 1369,
+      "words": [
+        "Hasteten",
+        "zs"
+      ]
+    }
+  ],
+  "corrections": 30,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "advarice",
+      "reading": "advance"
+    },
+    {
+      "ocr": "Fourtu",
+      "reading": "Fourth"
+    },
+    {
+      "ocr": "xxxili",
+      "reading": "xxxiii"
+    },
+    {
+      "ocr": "XVil",
+      "reading": "XVii"
+    },
+    {
+      "ocr": "mght",
+      "reading": "night"
+    },
+    {
+      "ocr": "tume",
+      "reading": "fume"
+    },
+    {
+      "ocr": "Uence",
+      "reading": "Hence"
+    },
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    },
+    {
+      "ocr": "cxlvil",
+      "reading": "cxlvii"
+    },
+    {
+      "ocr": "bearn",
+      "reading": "beam"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "fiesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "xlil",
+      "reading": "xlii"
+    },
+    {
+      "ocr": "virgimty",
+      "reading": "virginity"
+    },
+    {
+      "ocr": "virgimty",
+      "reading": "virginity"
+    },
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "opimon",
+      "reading": "opinion"
+    },
+    {
+      "ocr": "Spint",
+      "reading": "Spirit"
+    },
+    {
+      "ocr": "infimte",
+      "reading": "infinite"
+    },
+    {
+      "ocr": "pumshment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "pumshment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "Firtu",
+      "reading": "Firth"
+    },
+    {
+      "ocr": "evcrlasting",
+      "reading": "everlasting"
+    },
+    {
+      "ocr": "shali",
+      "reading": "shall"
+    },
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "formcators",
+      "reading": "fornicators"
+    },
+    {
+      "ocr": "pumshment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-summatheologicao0000unse_f4n0-w.txt",
+  "sha256": "82c7e846817b791b7746c9d94f2d5482cd8badd7c9db7b250de4f73db9de3f5d",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 82588,
+    "unknown": 100,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8861,
+      "tesseract": 88
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 169
+      },
+      "completeness": {
+        "ocr2Words": 82291,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 82588,
+        "ratio": 1.0036,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 82588,
+        "unread": 100,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 82587,
+        "unread": 100,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      255
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "OCR-2 re-read of the whole scan"
+}

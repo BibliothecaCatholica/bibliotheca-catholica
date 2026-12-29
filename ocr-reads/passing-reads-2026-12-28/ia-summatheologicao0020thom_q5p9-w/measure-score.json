@@ -1,0 +1,153 @@
+{
+ "edition": "ia-summatheologicao0020thom_q5p9-w",
+ "ia": "summatheologicao0020thom_q5p9",
+ "readGate": {
+  "gate": 0.995,
+  "words": 93319,
+  "unknown": 82,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9840,
+   "tesseract": 91
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 192
+   },
+   "completeness": {
+    "ocr2Words": 93275,
+    "shortLeaves": [],
+    "leavesLostText": [
+     7,
+     8
+    ],
+    "outputWords": 93319,
+    "ratio": 1.0005,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 93319,
+    "unread": 82,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 93319,
+    "unread": 82,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   281
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "outflow": 4,
+  "ee": 2,
+  "af": 2,
+  "Kihil": 2,
+  "dormierunt": 2,
+  "inthe": 2,
+  "Sacencne": 1,
+  "chk": 1,
+  "Misi": 1,
+  "sn": 1,
+  "Kev": 1,
+  "MLEasT": 1,
+  "FAGIrIiC": 1,
+  "Pha": 1,
+  "Cee": 1,
+  "eee": 1,
+  "sensitizes": 1,
+  "conducetohis": 1,
+  "asseen": 1,
+  "evildoings": 1,
+  "diein": 1,
+  "Itis": 1,
+  "areinhell": 1,
+  "itis": 1,
+  "Vesperas": 1,
+  "Prévostin": 1,
+  "Porrée": 1,
+  "Ds": 1,
+  "amnqdp": 1,
+  "Gite": 1,
+  "monens": 1,
+  "ClPAiW": 1,
+  "ofasaint": 1,
+  "theiy": 1,
+  "brethven": 1,
+  "Dt": 1,
+  "Opuscul": 1,
+  "Hesych": 1,
+  "ht": 1,
+  "ete": 1,
+  "focussing": 1,
+  "Philosop": 1,
+  "Unic": 1,
+  "bodyas": 1,
+  "tomatter": 1,
+  "isclear": 1,
+  "natureisthe": 1,
+  "ft": 1,
+  "iaevery": 1,
+  "Whetherashesare": 1,
+  "ordust": 1,
+  "propor": 1,
+  "jection": 1,
+  "humidities": 1,
+  "Humidities": 1,
+  "cambium": 1,
+  "gluten": 1,
+  "Consentius": 1,
+  "gnify": 1,
+  "rationalsoul": 1,
+  "Nowit": 1,
+  "partsofman": 1,
+  "Animalem": 1,
+  "animale": 1,
+  "Thesameapplies": 1,
+  "eer": 1,
+  "ofitssubstance": 1,
+  "densified": 1,
+  "permeation": 1,
+  "bodysince": 1,
+  "ance": 1,
+  "resplendence": 1,
+  "purblindness": 1,
+  "simp": 1
+ }
+}

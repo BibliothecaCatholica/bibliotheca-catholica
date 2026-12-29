@@ -1,0 +1,423 @@
+{
+  "id": "ia-summacontragenti0000unse_l9e4",
+  "kind": "ocr-transcription",
+  "title": "The Summa contra Gentiles (4 vols.) (part 3)",
+  "author": "Thomas Aquinas, tr. English Dominican Fathers",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summacontragenti0000unse_l9e4",
+      "url": "https://archive.org/details/summacontragenti0000unse_l9e4",
+      "year": 1929,
+      "publisher": "London: Burns Oates & Washbourne",
+      "ocr": "summacontragenti0000unse_l9e4_djvu.xml",
+      "ocrSha256": "b9e59c15f643fa52a2536749b75cbecda8c5346afd59b1ab414580d48cd1f577",
+      "leaves": [
+        2,
+        235
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8572,
+          "tesseract": 35
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 8607 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 79616,
+  "unknownWords": 52,
+  "readRate": 0.9993,
+  "flaggedBlocks": 44,
+  "flagged": [
+    {
+      "block": 89,
+      "words": [
+        "ioi"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Centiloq."
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Centiloq."
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Qf."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Albumasar",
+        "Introductorium."
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Quadrip."
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Albumasar3",
+        "Introductorium."
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Quadrip.",
+        "SeeCh."
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Ixxviii.,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Ixxvii."
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "excogitated,"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Ixiv."
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Arith."
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Perp."
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Ixxxviii."
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "sen-sorial"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Anebontes.1"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Anebontes,2"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Ixx."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "sensorial"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "tibia"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "wilier,",
+        "wilier",
+        "wilier"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Ixxxii."
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "wilier,",
+        "wilier"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "wilier",
+        "wilier"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "tellectual"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "Adimantum,"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "perversive"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "nullified"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "singularize"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "sq.)\\"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "procreating;"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "procreating."
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "cir-"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "cumstances."
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "Ixvii.",
+        "Ixxvii."
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "compul-"
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "cxiix."
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "Ixxvii.]"
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "Ixxix."
+      ]
+    },
+    {
+      "block": 1347,
+      "words": [
+        "tibia,"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Tuomas",
+      "reading": "Thomas"
+    },
+    {
+      "ocr": "ixxv",
+      "reading": "lxxv"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "cxivii",
+      "reading": "cxlvii"
+    },
+    {
+      "ocr": "cxivii",
+      "reading": "cxlvii"
+    },
+    {
+      "ocr": "ixxxiii",
+      "reading": "lxxxiii"
+    }
+  ],
+  "text": "data/texts/ia-summacontragenti0000unse_l9e4.txt",
+  "sha256": "36eaf807f148a5041eb89a43c0076410ac2b8e8ca9a6df5827867c0ff2c5cd1b",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 79616,
+    "unknown": 52,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8572,
+      "tesseract": 35
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 78722,
+        "shortLeaves": [],
+        "leavesLostText": [
+          11,
+          234
+        ],
+        "leavesOutOfOrder": [
+          188
+        ],
+        "outputWords": 79616,
+        "ratio": 1.0114,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 79616,
+        "unread": 52,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 79616,
+        "unread": 52,
+        "readByList": 0,
+        "readRate": 0.9993
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      235
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 53,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L007-v03: London: Burns Oates & Washbourne, 1923 to 1929 (4 vols.) (catalog record, unchecked); read the title page before using the credit"
+}

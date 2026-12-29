@@ -1,0 +1,119 @@
+{
+ "edition": "ia-spiritualexercis00ignauoft",
+ "ia": "spiritualexercis00ignauoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 32213,
+  "unknown": 41,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4967,
+   "tesseract": 56
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 32064,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     3,
+     46
+    ],
+    "outputWords": 32213,
+    "ratio": 1.0046,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 32213,
+    "unread": 41,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 32213,
+    "unread": 41,
+    "readByList": 0,
+    "readRate": 0.9987
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   235
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Cruzadas": 3,
+  "utilities": 2,
+  "Facultatem": 1,
+  "concedimus": 1,
+  "Mullan": 1,
+  "typis": 1,
+  "edatur": 1,
+  "spectat": 1,
+  "Praepositus": 1,
+  "Lafort": 1,
+  "Neo-Eboracensis": 1,
+  "Neo-Eboraci": 1,
+  "Lepidi": 1,
+  "Ceppetelli": 1,
+  "Patriarcha": 1,
+  "Vicesgerens": 1,
+  "Saluciae": 1,
+  "Aegid-ius": 1,
+  "Foscararius": 1,
+  "Rodeles": 1,
+  "Wernz": 1,
+  "phototyped": 1,
+  "elegancies": 1,
+  "Venturi": 1,
+  "Jennesseaux": 1,
+  "Abad": 1,
+  "Gerste": 1,
+  "Mariano": 1,
+  "Lecina": 1,
+  "Ignatiana": 1,
+  "Cusick": 1,
+  "Noonan": 1,
+  "Frumveller": 1,
+  "templated": 1,
+  "Ehz-abeth": 1,
+  "perfector": 1,
+  "Loy": 1,
+  "awsk": 1
+ }
+}

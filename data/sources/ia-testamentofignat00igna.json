@@ -1,0 +1,721 @@
+{
+  "id": "ia-testamentofignat00igna",
+  "kind": "ocr-transcription",
+  "title": "The Testament of Ignatius Loyola (Autobiography)",
+  "author": "Ignatius of Loyola, tr. E. M. Rix",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "testamentofignat00igna",
+      "url": "https://archive.org/details/testamentofignat00igna",
+      "year": 1900,
+      "publisher": "St. Louis : B. Herder",
+      "ocr": "testamentofignat00igna_djvu.xml",
+      "ocrSha256": "aeb0edaf86c8c90257d65fb680402b299b8fdebb3b77068082e3e6a97db49846",
+      "leaves": [
+        0,
+        253
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5941,
+          "tesseract": 50
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 203 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 5991 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 44297,
+  "unknownWords": 90,
+  "readRate": 0.998,
+  "flaggedBlocks": 48,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "yt",
+        "ehh",
+        "fh)",
+        "Zz"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "ds"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Pidces"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "ee",
+        "ng",
+        "onstitutions",
+        ">ncerni",
+        "ppendt."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "iographica"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Wes"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "pharmacopole",
+        "zgrotantium"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "amanu-enses"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "ml",
+        "qn"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Ls:",
+        "há",
+        "qe,.",
+        "qa",
+        "ry"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Morces"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "celum"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Ogna,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "bordon,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Literavumque",
+        "pevitiam."
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Mixte,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "quatrinz,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Nugnés,",
+        "tothisend"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "con-fessour"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Moryson's"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Fulius."
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "sammule”"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Michzlem"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Summulee"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Hetevodoxos",
+        "alumbvados,"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Jaén",
+        "vostvo,",
+        "Jaén",
+        "Jaén"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Secunde"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "com-mendatove;"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "‘‘Ignigiste’’",
+        "alumbrados"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Przszpe"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "tg]"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Mixte,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "bracinginfluence.",
+        "wasthe",
+        "sup-ponendum"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Mixte,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Gon-zalvez",
+        "Quedam,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "ninetysix",
+        "pressmark:",
+        "quedam",
+        "refectis"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Fesu",
+        "Hispanice,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Initius.",
+        "Selecte",
+        "Indiavum",
+        "Fesu,"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Fesu,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Fesu.",
+        "Fesu,",
+        "Mixte"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Germanicum",
+        "Civilta"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Schroder,",
+        "Manveze,",
+        "Mabille;",
+        "Antigtiedades",
+        "Rhemische",
+        "Fesuitenordens,",
+        "Rómische"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "bre"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "ry",
+        "Aig!"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "thie"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "vee",
+        "nm",
+        "af!"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "concelve",
+      "reading": "conceive"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    },
+    {
+      "ocr": "glant",
+      "reading": "giant"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "Biessed",
+      "reading": "Blessed"
+    },
+    {
+      "ocr": "waies",
+      "reading": "wales"
+    },
+    {
+      "ocr": "seene",
+      "reading": "scene"
+    },
+    {
+      "ocr": "llluminate",
+      "reading": "illuminate"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    }
+  ],
+  "text": "data/texts/ia-testamentofignat00igna.txt",
+  "sha256": "d2e69859b47a6ebd4ae9a0ef43294aa9f5ab702d7f37e2ade8c6f13375d5cbd3",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abitate",
+    "Academia",
+    "Akten",
+    "Alberdingk",
+    "Amador",
+    "Antezana",
+    "Antiguedades",
+    "Apartado",
+    "Arancuz",
+    "Ardebalo",
+    "Arteaga",
+    "Arteago",
+    "Arévalo",
+    "Averiguaciones",
+    "Barrera",
+    "Bearbeitung",
+    "Bertinoro",
+    "Boletin",
+    "Bollandiana",
+    "Braunsberger",
+    "Calisto",
+    "Camara",
+    "Cantabria",
+    "Cantabrian",
+    "Cardeni",
+    "Carneiro",
+    "Cirvello",
+    "Codretto",
+    "Cogordan",
+    "Collectane",
+    "Collegium",
+    "Compluti",
+    "Contador",
+    "Conversino",
+    "Coudray",
+    "Coudreto",
+    "Coudretus",
+    "Cueva",
+    "Cáceres",
+    "Darley",
+    "Delplace",
+    "Desclée",
+    "Deza",
+    "Didaco",
+    "Dotis",
+    "Duhr",
+    "Duquesa",
+    "Dutchesse",
+    "Eguia",
+    "Eguias",
+    "Estevan",
+    "Faria",
+    "Ferara",
+    "Fiorenza",
+    "Fita",
+    "Folch",
+    "Fragus",
+    "Frias",
+    "Garvais",
+    "Garzoni",
+    "Gasparo",
+    "Gebied",
+    "Gerezim",
+    "Germanici",
+    "Gianvincenzo",
+    "Giennii",
+    "Grenada",
+    "Guia",
+    "Guya",
+    "Hansen",
+    "Hozez",
+    "Ignacio",
+    "Ignatiana",
+    "Ignazio",
+    "Iñigo",
+    "Jaen",
+    "Kolb",
+    "Legatus",
+    "Leonora",
+    "Loarte",
+    "Loiola",
+    "Ludovici",
+    "Manare",
+    "Manderra",
+    "Marchetum",
+    "Mascarenhas",
+    "Menendez",
+    "Montaign",
+    "Moryson",
+    "Mtro",
+    "Najera",
+    "Nonell",
+    "Nájera",
+    "Ori",
+    "Ortiz",
+    "Ory",
+    "Pedroche",
+    "Pelayo's",
+    "Peralta",
+    "Perez",
+    "Polanco",
+    "Polanco's",
+    "Ponce",
+    "Portundo",
+    "Prioste",
+    "Progressu",
+    "Quadrimestres",
+    "Quartalshrift",
+    "Quirino",
+    "Rdi",
+    "Regnault",
+    "Reinalde",
+    "Rembry",
+    "Rica",
+    "Robeles",
+    "Rosciam",
+    "Rozez",
+    "Sagati",
+    "Sanseverino",
+    "Siervo",
+    "Siguenza",
+    "Soliman",
+    "Steinhuber",
+    "Tacchi",
+    "Thijm",
+    "Thurston",
+    "Vazquez",
+    "Venturi",
+    "Verallo",
+    "Wien",
+    "Xaveriana",
+    "Ximenez",
+    "abitate",
+    "amanuenses",
+    "aphoristic",
+    "astern",
+    "attigerat",
+    "baccalaureat",
+    "baccalaureatship",
+    "backe",
+    "brochure",
+    "bueno",
+    "bursaries",
+    "bursary",
+    "caritatis",
+    "cartilages",
+    "confecta",
+    "conspicio",
+    "cristiana",
+    "cumbering",
+    "dejados",
+    "dilaceration",
+    "ensayalados",
+    "epitomizes",
+    "etter",
+    "exaltating",
+    "excipiens",
+    "extasies",
+    "extravasated",
+    "fascinati",
+    "fidelities",
+    "friers",
+    "fundare",
+    "gentlewomen",
+    "godsdienstig",
+    "guese",
+    "habitos",
+    "idibus",
+    "incantati",
+    "institutoris",
+    "instructa",
+    "intensities",
+    "interprete",
+    "knewe",
+    "marchetto",
+    "muchacho",
+    "narrabo",
+    "nn",
+    "nonullis",
+    "notado",
+    "ossified",
+    "pagandom",
+    "parsimony",
+    "penitencias",
+    "pennance",
+    "plectrum",
+    "primarii",
+    "professa",
+    "qualitie",
+    "ro",
+    "sandstorm",
+    "seedling",
+    "solarium",
+    "sordescit",
+    "steadiest",
+    "stolne",
+    "stonie",
+    "subsidy",
+    "successionis",
+    "tio",
+    "uniformities",
+    "utilize",
+    "vuestro"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 44297,
+    "unknown": 90,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5941,
+      "tesseract": 50
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 45
+      },
+      "completeness": {
+        "ocr2Words": 44187,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          11
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 44297,
+        "ratio": 1.0025,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 44297,
+        "unread": 90,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 44192,
+        "unread": 86,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 51,
+        "unread": 3,
+        "readByList": 3,
+        "readRate": 0.9412
+      },
+      "fr": {
+        "name": "French",
+        "words": 38,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9737
+      },
+      "la": {
+        "name": "Latin",
+        "words": 16,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      253
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 203,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 11,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E030: St. Louis: B. Herder; London: Sands, 1900; confirm on the title page"
+}

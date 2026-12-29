@@ -1,0 +1,464 @@
+{
+  "id": "ia-stroseoflima00capeuoft",
+  "kind": "ocr-transcription",
+  "title": "St. Rose of Lima : the flower of the new world",
+  "author": "Capes, Florence Mary, 1845-1932; Procter, John, 1849-1911",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stroseoflima00capeuoft",
+      "url": "https://archive.org/details/stroseoflima00capeuoft",
+      "year": 1913,
+      "publisher": "London : Washbourne ; New York : Benziger Brothers",
+      "ocr": "stroseoflima00capeuoft_djvu.xml",
+      "ocrSha256": "5c9acc0e1740d19f0a50a21e6969e9e0ec968cf81175b04ccc896deeb2a9f33a",
+      "leaves": [
+        0,
+        203
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5120,
+          "tesseract": 34
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (34 of 5154 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 41196,
+  "unknownWords": 69,
+  "readRate": 0.9983,
+  "flaggedBlocks": 39,
+  "flagged": [
+    {
+      "block": 18,
+      "words": [
+        "flDbstat."
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Mem'ry,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Delates,",
+        "Ber-trand—called"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "geniture",
+        "gurgite",
+        "vasto.'1"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "old-worldish",
+        "old-fnshioned"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Feuillet."
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Pcrou",
+        "Vte.",
+        "Bussierre,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "communitie",
+        "Jandel"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Jandel,",
+        "Précheurs.’",
+        "Pousvielgue"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Hercra,"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Perez",
+        "Zumeta;"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Herera,",
+        "gentlewomen,",
+        "Herera"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "motherliness"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Cante,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "benumb",
+        "pimento,",
+        "pimento."
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "unadvoidably"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "embroidresses",
+        "embroidresses"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "self-indul"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "lyj*5",
+        "Usetaqui,",
+        "Isabelle",
+        "Mexia,",
+        "Poreias,",
+        "Philippa,",
+        "Montoya;",
+        "Bustamente;"
+      ],
+      "n": 11
+    },
+    {
+      "block": 196,
+      "words": [
+        "proclivities,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Lorenzana),",
+        "Lorenzana"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Lorenzana,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Lorenzana"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Mexia"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Daga,"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Daga",
+        "Bussierre"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Solan,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Villalobos",
+        "Villalobos"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Bussierre's"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Bussierre"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "chiselling"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Quarant'"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "pneparavit"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "ijIGHT"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Lorenzana"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Aloysia",
+        "Serrano,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Daga,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Herera,",
+        "Herera"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "strength-in-swectness;"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "cappa",
+      "reading": "eappa"
+    },
+    {
+      "ocr": "Rari",
+      "reading": "Ran"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Florcs",
+      "reading": "Flores"
+    },
+    {
+      "ocr": "Florcs",
+      "reading": "Flores"
+    },
+    {
+      "ocr": "Florcs",
+      "reading": "Flores"
+    },
+    {
+      "ocr": "ycars",
+      "reading": "years"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "Tertiarics",
+      "reading": "Tertiaries"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "Dorninic",
+      "reading": "Dominic"
+    },
+    {
+      "ocr": "sinfulncss",
+      "reading": "sinfulness"
+    },
+    {
+      "ocr": "Ricliard",
+      "reading": "Richard"
+    }
+  ],
+  "text": "data/texts/ia-stroseoflima00capeuoft.txt",
+  "sha256": "0c5a803a53de8c6d6cd508ebe3eafdd8e89d9d54f4f75f89e1737ae08268bd06",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 41196,
+    "unknown": 69,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5120,
+      "tesseract": 34
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 136
+      },
+      "completeness": {
+        "ocr2Words": 41061,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          198
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 41196,
+        "ratio": 1.0033,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 41196,
+        "unread": 69,
+        "readRate": 0.9983
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 41160,
+        "unread": 66,
+        "readByList": 0,
+        "readRate": 0.9984
+      },
+      "fr": {
+        "name": "French",
+        "words": 28,
+        "unread": 3,
+        "readByList": 0,
+        "readRate": 0.8929
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      203
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Worldwide Catholic Library Wave 1 (LatAm_Peru_Andes_Paraguay). Verified pre-1929 open PD scan on Archive.org: stroseoflima00capeuoft. Trim leaves before hosting."
+}

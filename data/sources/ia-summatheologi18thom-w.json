@@ -1,0 +1,779 @@
+{
+  "id": "ia-summatheologi18thom-w",
+  "kind": "ocr-transcription",
+  "title": "The \"Summa theologica\" of St. Thomas Aquinas",
+  "author": "Thomas, Aquinas, Saint, 1225?-1274",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summatheologi18thom",
+      "url": "https://archive.org/details/summatheologi18thom",
+      "year": 1912,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "summatheologi18thom_djvu.xml",
+      "ocrSha256": "8ce2f2da60bca9efe139fcceb025bf3f214238fa47f925476efd4a29c2f8e2ce",
+      "leaves": [
+        0,
+        389
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12708,
+          "tesseract": 564
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (564 of 13272 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 119169,
+  "unknownWords": 54,
+  "readRate": 0.9995,
+  "flaggedBlocks": 48,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "i^i^^iiiii^t^&^^Si^Sii^S^:"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Impximtcinx."
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "^ihil"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Imjjrimatttr."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "gg"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "igo"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "sacf-ament"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Ohj."
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "supphca-tions:"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Pceni-tentia.•*"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Penit."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "tention,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "LXXXVl."
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Pcenitentia,"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Rainaldo"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Pcenitens,",
+        "Pcenam",
+        "tenens."
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "Contritione"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Ligand:",
+        "Solvendt,"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "Pcenit."
+      ]
+    },
+    {
+      "block": 992,
+      "words": [
+        "Pcenit.",
+        "dila-tione)"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "con-tiary"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "(confessio)"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "orgetf",
+        "ulness"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "Prcecep."
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "(pcEuam"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "Massiliensis,",
+        "hv.)"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "Lucilium)"
+      ]
+    },
+    {
+      "block": 1303,
+      "words": [
+        "(Eccle."
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "equiva-lence"
+      ]
+    },
+    {
+      "block": 1313,
+      "words": [
+        "equivalence:"
+      ]
+    },
+    {
+      "block": 1333,
+      "words": [
+        "equivalence"
+      ]
+    },
+    {
+      "block": 1518,
+      "words": [
+        "peni-ni."
+      ]
+    },
+    {
+      "block": 1524,
+      "words": [
+        "Pcenit.,"
+      ]
+    },
+    {
+      "block": 1620,
+      "words": [
+        "PcBnit.)^'^"
+      ]
+    },
+    {
+      "block": 1626,
+      "words": [
+        "wko"
+      ]
+    },
+    {
+      "block": 1627,
+      "words": [
+        "ferior"
+      ]
+    },
+    {
+      "block": 1631,
+      "words": [
+        "turpi"
+      ]
+    },
+    {
+      "block": 1691,
+      "words": [
+        "excommunicator,"
+      ]
+    },
+    {
+      "block": 1778,
+      "words": [
+        "metuve,"
+      ]
+    },
+    {
+      "block": 1781,
+      "words": [
+        "Prcecipue,"
+      ]
+    },
+    {
+      "block": 1842,
+      "words": [
+        "grantor,"
+      ]
+    },
+    {
+      "block": 1926,
+      "words": [
+        "grantor."
+      ]
+    },
+    {
+      "block": 1932,
+      "words": [
+        "grantor."
+      ]
+    },
+    {
+      "block": 1947,
+      "words": [
+        "Hypognost."
+      ]
+    },
+    {
+      "block": 1958,
+      "words": [
+        "►recluded"
+      ]
+    },
+    {
+      "block": 1999,
+      "words": [
+        "Eurharist,"
+      ]
+    },
+    {
+      "block": 2191,
+      "words": [
+        "sensory"
+      ]
+    },
+    {
+      "block": 2223,
+      "words": [
+        ".y«?»x»f:3"
+      ]
+    }
+  ],
+  "corrections": 91,
+  "correctionList": [
+    {
+      "ocr": "ahsolve",
+      "reading": "absolve"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "ahsolve",
+      "reading": "absolve"
+    },
+    {
+      "ocr": "ahsolve",
+      "reading": "absolve"
+    },
+    {
+      "ocr": "ahsolution",
+      "reading": "absolution"
+    },
+    {
+      "ocr": "cxvili",
+      "reading": "cxviii"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "aw^ay",
+      "reading": "away"
+    },
+    {
+      "ocr": "xvil",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "Mattli",
+      "reading": "Matth"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "imphed",
+      "reading": "implied"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "remenibrance",
+      "reading": "remembrance"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ehciting",
+      "reading": "eliciting"
+    },
+    {
+      "ocr": "w^ay",
+      "reading": "way"
+    },
+    {
+      "ocr": "Wlierefore",
+      "reading": "Wherefore"
+    },
+    {
+      "ocr": "Hahet",
+      "reading": "Habet"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "scandahzed",
+      "reading": "scandalized"
+    },
+    {
+      "ocr": "dehvers",
+      "reading": "delivers"
+    },
+    {
+      "ocr": "dehvers",
+      "reading": "delivers"
+    },
+    {
+      "ocr": "faihng",
+      "reading": "failing"
+    },
+    {
+      "ocr": "mihtate",
+      "reading": "militate"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "possibihty",
+      "reading": "possibility"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "estabhshes",
+      "reading": "establishes"
+    },
+    {
+      "ocr": "equahty",
+      "reading": "equality"
+    },
+    {
+      "ocr": "inequahty",
+      "reading": "inequality"
+    },
+    {
+      "ocr": "ehcited",
+      "reading": "elicited"
+    },
+    {
+      "ocr": "Dogni",
+      "reading": "Dogm"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "Lihanus",
+      "reading": "Libanus"
+    },
+    {
+      "ocr": "hurnt",
+      "reading": "burnt"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "hfeless",
+      "reading": "lifeless"
+    },
+    {
+      "ocr": "suchhke",
+      "reading": "suchlike"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "Trihulation",
+      "reading": "Tribulation"
+    },
+    {
+      "ocr": "body^s",
+      "reading": "bodys"
+    },
+    {
+      "ocr": "imphes",
+      "reading": "implies"
+    },
+    {
+      "ocr": "inchnation",
+      "reading": "inclination"
+    },
+    {
+      "ocr": "inchnes",
+      "reading": "inclines"
+    },
+    {
+      "ocr": "opcneth",
+      "reading": "openeth"
+    },
+    {
+      "ocr": "mahce",
+      "reading": "malice"
+    },
+    {
+      "ocr": "coimted",
+      "reading": "counted"
+    },
+    {
+      "ocr": "accomphshment",
+      "reading": "accomplishment"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "reahze",
+      "reading": "realize"
+    },
+    {
+      "ocr": "Mihtant",
+      "reading": "Militant"
+    },
+    {
+      "ocr": "hkeness",
+      "reading": "likeness"
+    },
+    {
+      "ocr": "hkeness",
+      "reading": "likeness"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "priesfs",
+      "reading": "priests"
+    },
+    {
+      "ocr": "Mihtant",
+      "reading": "Militant"
+    },
+    {
+      "ocr": "wilhng",
+      "reading": "willing"
+    },
+    {
+      "ocr": "punisliment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "Tlierefore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "indehble",
+      "reading": "indelible"
+    },
+    {
+      "ocr": "him^self,",
+      "reading": "himself,"
+    },
+    {
+      "ocr": "excom^munication",
+      "reading": "excommunication"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tiim",
+      "reading": "tum"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "pubhcity",
+      "reading": "publicity"
+    },
+    {
+      "ocr": "exphcitly",
+      "reading": "explicitly"
+    },
+    {
+      "ocr": "heahng",
+      "reading": "healing"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "supphcation",
+      "reading": "supplication"
+    },
+    {
+      "ocr": "heahng",
+      "reading": "healing"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "heahng",
+      "reading": "healing"
+    }
+  ],
+  "text": "data/texts/ia-summatheologi18thom-w.txt",
+  "sha256": "a971935a05edc483b145e0ad5855972f99dcc3686456eae269eda64bfa1276ea",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 119169,
+    "unknown": 54,
+    "readRate": 0.9995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12708,
+      "tesseract": 564
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 33
+      },
+      "completeness": {
+        "ocr2Words": 118693,
+        "shortLeaves": [],
+        "leavesLostText": [
+          7,
+          386
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 119169,
+        "ratio": 1.004,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 119169,
+        "unread": 54,
+        "readRate": 0.9995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 119178,
+        "unread": 54,
+        "readByList": 0,
+        "readRate": 0.9995
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      389
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "OCR-2 re-read of the whole scan"
+}

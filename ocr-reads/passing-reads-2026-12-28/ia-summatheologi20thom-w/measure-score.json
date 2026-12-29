@@ -1,0 +1,138 @@
+{
+ "edition": "ia-summatheologi20thom-w",
+ "ia": "summatheologi20thom",
+ "readGate": {
+  "gate": 0.995,
+  "words": 93215,
+  "unknown": 49,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9278,
+   "tesseract": 558
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 134
+   },
+   "completeness": {
+    "ocr2Words": 93273,
+    "shortLeaves": [
+     78,
+     94
+    ],
+    "leavesLostText": [
+     7,
+     78,
+     94
+    ],
+    "outputWords": 93215,
+    "ratio": 0.9994,
+    "leavesMissingRuns": [
+     78,
+     94
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 93215,
+    "unread": 49,
+    "readRate": 0.9995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 93212,
+    "unread": 49,
+    "readByList": 0,
+    "readRate": 0.9995
+   },
+   "fr": {
+    "name": "French",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   281
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "outflow": 4,
+  "Thopheth": 2,
+  "Rihil": 1,
+  "ImprimntaT": 1,
+  "Hihil": 1,
+  "3tSA": 1,
+  "sensitizes": 1,
+  "evildoings": 1,
+  "Ccsl": 1,
+  "Praepositivusf": 1,
+  "Antissiodorensis": 1,
+  "Vesperas": 1,
+  "appHes": 1,
+  "monens": 1,
+  "tMsTaral": 1,
+  "a'corrce": 1,
+  "wfth": 1,
+  "rin": 1,
+  "wodd": 1,
+  "unnecess.,7": 1,
+  "thev": 1,
+  "isZadylt": 1,
+  "irst": 1,
+  "Opuscul": 1,
+  "Hesych": 1,
+  "focussing": 1,
+  "Unic": 1,
+  "jection": 1,
+  "humidities": 1,
+  "Humidities": 1,
+  "cambium": 1,
+  "gluten": 1,
+  "Consentius": 1,
+  "gnify": 1,
+  "Aniymilem": 1,
+  "animale": 1,
+  "densified": 1,
+  "permeation": 1,
+  "2,adi": 1,
+  "hke": 1,
+  "resplendence": 1,
+  "purbhndness": 1,
+  "simp": 1,
+  "edO": 1,
+  "Mariology": 1
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "edition": "ia-the-story-of-saint-elizabeth-of-hungary-by-willian-canton",
+ "ia": "the-story-of-saint-elizabeth-of-hungary-by-willian-canton",
+ "readGate": {
+  "gate": 0.995,
+  "words": 34212,
+  "unknown": 23,
+  "readRate": 0.9993,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3560,
+   "tesseract": 10
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 2
+   },
+   "completeness": {
+    "ocr2Words": 34324,
+    "shortLeaves": [
+     44
+    ],
+    "leavesLostText": [
+     0,
+     1,
+     44
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 34212,
+    "ratio": 0.9967,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 34212,
+    "unread": 23,
+    "readRate": 0.9993
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 34211,
+    "unread": 23,
+    "readByList": 0,
+    "readRate": 0.9993
+   },
+   "de": {
+    "name": "German",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   119
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 142,
+  "foreignWords": {},
+  "droppedBodyLines": 10,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Muhiberg": 2,
+  "QUIyTiijpH": 1,
+  "Provengal": 1,
+  "sangersaalgrew": 1,
+  "Saizungen": 1,
+  "merchantmen": 1,
+  "ofThuringen-land": 1,
+  "Ruhia": 1,
+  "Amoneburg": 1,
+  "sheerest": 1,
+  "migrants": 1,
+  "pity*and": 1,
+  "frolicked": 1,
+  "Miihiberg": 1,
+  "protectorship": 1,
+  "Andechs": 1,
+  "gladdest": 1,
+  "colewort": 1,
+  "lectulum": 1,
+  "fJoridum": 1,
+  "EUsabethaem": 1,
+  "Kefernberg": 1
+ }
+}

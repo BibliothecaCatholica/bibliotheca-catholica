@@ -1,0 +1,118 @@
+{
+ "edition": "ia-summatheologi18thom-w",
+ "ia": "summatheologi18thom",
+ "readGate": {
+  "gate": 0.995,
+  "words": 119183,
+  "unknown": 44,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 12704,
+   "tesseract": 563
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 31
+   },
+   "completeness": {
+    "ocr2Words": 118693,
+    "shortLeaves": [],
+    "leavesLostText": [
+     7,
+     386
+    ],
+    "outputWords": 119183,
+    "ratio": 1.0041,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 119183,
+    "unread": 44,
+    "readRate": 0.9996
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 119183,
+    "unread": 44,
+    "readByList": 0,
+    "readRate": 0.9996
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   389
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Pcenit": 3,
+  "grantor": 3,
+  "equivalence": 2,
+  "Impximtcinx": 1,
+  "ihil": 1,
+  "Imjjrimatttr": 1,
+  "gg": 1,
+  "igo": 1,
+  "Ohj": 1,
+  "Penit": 1,
+  "tention": 1,
+  "Pcenitentia": 1,
+  "Rainaldo": 1,
+  "Pcenitens": 1,
+  "Pcenam": 1,
+  "tenens": 1,
+  "Contritione": 1,
+  "Ligand": 1,
+  "Solvendt": 1,
+  "confessio": 1,
+  "orgetf": 1,
+  "ulness": 1,
+  "Prcecep": 1,
+  "pcEuam": 1,
+  "Massiliensis": 1,
+  "hv": 1,
+  "Lucilium": 1,
+  "Eccle": 1,
+  "PcBnit": 1,
+  "wko": 1,
+  "ferior": 1,
+  "turpi": 1,
+  "excommunicator": 1,
+  "metuve": 1,
+  "Prcecipue": 1,
+  "Hypognost": 1,
+  "recluded": 1,
+  "Eurharist": 1,
+  "sensory": 1
+ }
+}

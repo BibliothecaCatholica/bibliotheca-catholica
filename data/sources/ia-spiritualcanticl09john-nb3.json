@@ -1,0 +1,581 @@
+{
+  "id": "ia-spiritualcanticl09john-nb3",
+  "kind": "ocr-transcription",
+  "title": "A SPIRITUAL CANTICLE OF THE SOUL AND THE BRIDEGROOM CHRIST",
+  "author": "John of the Cross, tr. David Lewis",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "spiritualcanticl09john",
+      "url": "https://archive.org/details/spiritualcanticl09john",
+      "year": 1909,
+      "publisher": "London : Thomas Baker",
+      "ocr": "spiritualcanticl09john_djvu.xml",
+      "ocrSha256": "bf543660a495ce22d963dec1bdc919159644438b5c27b1796c12eaa171762a16",
+      "leaves": [
+        0,
+        363
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9170,
+          "tesseract": 84
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (84 of 9254 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 76180,
+  "unknownWords": 82,
+  "readRate": 0.9989,
+  "flaggedBlocks": 59,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "photocopied",
+        "Consortium"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "unremittant"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Yanguas,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "nombres"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "mti-mately"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Jaen"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Isabelle",
+        "Jaen,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Serrano",
+        "Apuntos",
+        "Biblioteca",
+        "Escritores",
+        "espaholes."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "(coelesti",
+        "rcfertos)."
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Eulogio",
+        "tic",
+        "Doclorado",
+        "dc"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "involun-tary—are"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "requesteth"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "perscverest,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "awakenest"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "loiter"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Js."
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "hiddenThyself?",
+        "magnifiest"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Delila"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "commendationis"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "perseverest,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "verest,"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Stan."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "remem-"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "brance"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "betrothe"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Moradas,'"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "aimest"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "observ-able—the"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "rpòs",
+        "vmepoóstov",
+        "Belov",
+        "ckórovs",
+        "aKTiva,."
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "de'ay"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Stan."
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "awakenest"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "awakenest",
+        "awakeneth"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "gladdeneth,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "burdeneth"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "p'edges,"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "mai.y-coloured"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "ight"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "ffuse"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "scatterest.'"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "timoratus."
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "beautifies,"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "retireth",
+        "mingleth"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "Oseas,"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "Tha"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "Beatitudine,’"
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "iut::~",
+        "Lcr:"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "erf"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "-isdom"
+      ]
+    },
+    {
+      "block": 1000,
+      "words": [
+        "zlb.",
+        "goH"
+      ]
+    },
+    {
+      "block": 1008,
+      "words": [
+        "scor:"
+      ]
+    },
+    {
+      "block": 1022,
+      "words": [
+        "kne-A",
+        "-viL"
+      ]
+    },
+    {
+      "block": 1024,
+      "words": [
+        "sisl:>=;"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "nee",
+        "iy"
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "kce.",
+        "ns]"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "remembei"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "scolas-tic,"
+      ]
+    },
+    {
+      "block": 1043,
+      "words": [
+        "Bridgeport",
+        "Bindery,"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "zuui"
+      ]
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "wcrt",
+      "reading": "wert"
+    },
+    {
+      "ocr": "wcrt",
+      "reading": "wert"
+    },
+    {
+      "ocr": "xjii",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "Ezcch",
+      "reading": "Ezech"
+    },
+    {
+      "ocr": "Themanitc",
+      "reading": "Themanite"
+    },
+    {
+      "ocr": "fuiy",
+      "reading": "fury"
+    },
+    {
+      "ocr": "weaiy",
+      "reading": "weary"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "wcrt",
+      "reading": "wert"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "leams",
+      "reading": "learns"
+    },
+    {
+      "ocr": "exxxviii",
+      "reading": "cxxxviii"
+    },
+    {
+      "ocr": "icles",
+      "reading": "ides"
+    }
+  ],
+  "text": "data/texts/ia-spiritualcanticl09john-nb3.txt",
+  "sha256": "49002088214b4554cdd2945bc531216ad3f38d374326b3e2104a450847cb5950",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 76180,
+    "unknown": 82,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9170,
+      "tesseract": 84
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 76271,
+        "shortLeaves": [
+          344
+        ],
+        "leavesLostText": [
+          3,
+          13,
+          343,
+          344
+        ],
+        "leavesOutOfOrder": [
+          16
+        ],
+        "outputWords": 76180,
+        "ratio": 0.9988,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 76180,
+        "unread": 82,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 76146,
+        "unread": 81,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "la": {
+        "name": "Latin",
+        "words": 17,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 12,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 5,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      363
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #14: London: Thomas Baker, 1909; confirm title page"
+}

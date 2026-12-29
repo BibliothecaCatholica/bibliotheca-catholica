@@ -1,0 +1,115 @@
+{
+ "edition": "ia-spiritualletters00bensuoft",
+ "ia": "spiritualletters00bensuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 33805,
+  "unknown": 50,
+  "readRate": 0.9985,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4385,
+   "tesseract": 9
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 125
+   },
+   "completeness": {
+    "ocr2Words": 33865,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "outputWords": 33805,
+    "ratio": 0.9982,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 33805,
+    "unread": 50,
+    "readRate": 0.9985
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 33805,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.9985
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   179
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Blosian": 6,
+  "Mirfield": 4,
+  "Grou": 2,
+  "Woodchester": 2,
+  "Littledale": 2,
+  "Eirenikon": 2,
+  "Evvivd": 2,
+  "oscillate": 2,
+  "Pre-fatory": 1,
+  "frankest": 1,
+  "be-lieve—he": 1,
+  "tary": 1,
+  "pos": 1,
+  "ulti": 1,
+  "Quletists": 1,
+  "Cotswold": 1,
+  "prac": 1,
+  "amentum": 1,
+  "Mallock": 1,
+  "Mallock's": 1,
+  "faultily": 1,
+  "apos-tacies": 1,
+  "Organis": 1,
+  "Cantantibus": 1,
+  "Uniat": 1,
+  "Pallottini": 1,
+  "spiritualise": 1,
+  "japonica": 1,
+  "pic": 1,
+  "busiest": 1,
+  "Oddsfish": 1,
+  "focusses": 1,
+  "intel": 1,
+  "tantalisations": 1,
+  "Tremans": 1,
+  "accidie": 1
+ }
+}

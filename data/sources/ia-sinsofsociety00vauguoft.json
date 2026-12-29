@@ -1,0 +1,729 @@
+{
+  "id": "ia-sinsofsociety00vauguoft",
+  "kind": "ocr-transcription",
+  "title": "The sins of society",
+  "author": "Bernard Vaughan",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sinsofsociety00vauguoft",
+      "url": "https://archive.org/details/sinsofsociety00vauguoft",
+      "year": 1907,
+      "publisher": "London : T. Fisher Unwin",
+      "ocr": "sinsofsociety00vauguoft_djvu.xml",
+      "ocrSha256": "92ed4c89a31fc0cb59be6b020761e14ebc48d1a76f0b9efa5d7f5443f83eb033",
+      "leaves": [
+        0,
+        311
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8815,
+          "tesseract": 33
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (33 of 8848 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 55429,
+  "unknownWords": 118,
+  "readRate": 0.9979,
+  "flaggedBlocks": 89,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "SpAg"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Arvon"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Eady,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Noggs,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Pentreath."
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Baii.lie-Saunders."
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Cracksman."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Aleraere's"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Manse."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Lagden's"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Dix."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Lucie"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "foodstuff"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "swinelike."
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "mammonite"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "gew-gaws"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "rosebud"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "miasmic"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "polo"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "stamina"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Soreg"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Soreg"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "cumber"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "busiest."
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "prodest?"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "busiest,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "edgeless"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "ccelum",
+        "ingreditur.\""
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "triumphe",
+        "triumphe"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "man-milliner,"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "demoralise",
+        "morphiomaniac"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "aping"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "unus'd."
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "princeling."
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Tetrarchy."
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "brokeries,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "tetrarchy"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "epergnes"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "lithesome,"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Sychar,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Sychar."
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Sychar",
+        "Pappus,",
+        "Pandera,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "half-con-cealed"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "euphemistic"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "milliner",
+        "Fiji"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "aspic.",
+        "guzzle"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "fiancJ"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "chloral"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "brouti"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "gi^eT^c^edh"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "standVe|Z?Undaym0rnin^"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "modish"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "underacts",
+        "Savauhganrola.",
+        "bestialities"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "callosity"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "callosity"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "suprasensible"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "guiltiest"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "jennets"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Salford,"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "sewerage"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "ascribable"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "frivols"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "unminced"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "philippic."
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Vaughanity"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Perthshire",
+        "whirligig"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "fulmination"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "ex-traodinary",
+        "purlieus"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Viatoris.",
+        "Confessio",
+        "Viatoris."
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "Maher,",
+        "Didon.",
+        "Olle",
+        "Laprune.",
+        "Driscoll."
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Thein.",
+        "Buchner's"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "Hettin-ger's"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Hettinger's",
+        "Antitheism."
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "Aveling,",
+        "Christentums."
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Schobel",
+        "Clancey.",
+        "Pustet.)",
+        "Apologdtique.",
+        "Lapparent."
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "scientifique"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Biologic",
+        "Entwicklungs-theorie.",
+        "Wassmann."
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "Broglie."
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Sertillanges."
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Cathrein."
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "111-ingworth."
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "Transcendance"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Fouard."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "Messie",
+        "Letouzey,"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Goyau."
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Methode"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "surnatur",
+        "Bainvel.",
+        "Beanchesusne,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Illingworth."
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "quani",
+      "reading": "quam"
+    },
+    {
+      "ocr": "shali",
+      "reading": "shall"
+    },
+    {
+      "ocr": "waytarer",
+      "reading": "wayfarer"
+    },
+    {
+      "ocr": "vvoman",
+      "reading": "woman"
+    },
+    {
+      "ocr": "suppositious",
+      "reading": "suppositions"
+    }
+  ],
+  "text": "data/texts/ia-sinsofsociety00vauguoft.txt",
+  "sha256": "2604a00dfa67d503ad367b6eaf582e23d0941e6dd53ba6687520e7b26c5d73e7",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 55429,
+    "unknown": 118,
+    "readRate": 0.9979,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8815,
+      "tesseract": 33
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 36
+      },
+      "completeness": {
+        "ocr2Words": 55557,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2,
+          7,
+          233
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 55429,
+        "ratio": 0.9977,
+        "leavesMissingRuns": [
+          233
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 55429,
+        "unread": 118,
+        "readRate": 0.9979
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55411,
+        "unread": 117,
+        "readByList": 0,
+        "readRate": 0.9979
+      },
+      "fr": {
+        "name": "French",
+        "words": 12,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 5,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      311
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D401: London: T. Fisher Unwin, 1907; confirm on the title page"
+}

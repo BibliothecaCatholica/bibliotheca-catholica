@@ -1,0 +1,1012 @@
+{
+  "id": "ia-seeofstpeterrock00alliuoft",
+  "kind": "ocr-transcription",
+  "title": "The See of St. Peter",
+  "author": "Thomas William Allies",
+  "rights": "Public domain in the USA. First published 1896; the scanned printing is of 1896.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "seeofstpeterrock00alliuoft",
+      "url": "https://archive.org/details/seeofstpeterrock00alliuoft",
+      "year": 1896,
+      "publisher": "London : Catholic truth society",
+      "ocr": "seeofstpeterrock00alliuoft_djvu.xml",
+      "ocrSha256": "8c6e3107af4d6a86930d771292d85dbddd5f1b798844f9e00adb40c52d123c90",
+      "leaves": [
+        0,
+        215
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6092,
+          "tesseract": 166
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (166 of 6258 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49192,
+  "unknownWords": 157,
+  "readRate": 0.9968,
+  "flaggedBlocks": 115,
+  "flagged": [
+    {
+      "block": 11,
+      "words": [
+        "successit"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "superba"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Gorham"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Farleigh."
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Ultramontane",
+        "incoherencies"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "macy.......155"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Wickliffe;",
+        "episcopalis"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "jiad"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "muchdebated"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Slavonian"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "emergent"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "armis"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "rvty"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Ascensionis,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "whatsoeverthou"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "{36crKe",
+        "apvia",
+        "fiov)."
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "TTpopard",
+        "fiov)."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "nrpo^ard",
+        "jxov)."
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "(roOro"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "pastorship"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "condescendence"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "annexment,"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "chiefship",
+        "chiefship;'^",
+        "chiefship"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Irenasus,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Cyp.,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "VUnitS.]"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "chiefship",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "BosS^eg",
+        "^^rmon"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "re-pentance—to"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Mansi,",
+        "Milevi.]"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Luthero-"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "us,—docu-ments"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Eugubium,",
+        "Tanae,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "co-Epis-copate"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "agonise"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "beuiired"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "coac-tive"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Statihus",
+        "Ligandi",
+        "Solvendi.",
+        "Ballerini.]"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Canonum",
+        "Ballerini.]"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "le9on."
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "fellow-minzster,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Mansi,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Paschasinus",
+        "Lucentius,",
+        "fesus"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Paschasinus,",
+        "Lucentius,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Paschasinus,",
+        "Lucentius,"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "the.Monothe-lite"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "impartest",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "emergent"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Mansii"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Mansi,",
+        "loi.",
+        "i6o."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Mansi,",
+        "ili."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Ih'uL,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "nl"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Senarius,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Silverius,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Mansi,",
+        "'\"^Gallandi,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "pastorship,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "upbearing"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Pastorship,",
+        "Unitate"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "condescendence.\""
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Fatientice."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Opt.,",
+        "Senipronian,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Mansij",
+        "Ballerini,",
+        "Primatiis,"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "pastorship."
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Fathei-s:"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Utilit."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Donatistas,"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "ccxcv."
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Castlgat.,"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "chiefship"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Flavita,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "contexture"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Larissa,"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Mansi,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "coorders,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "foimtaiii-kead"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "congruent"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Eutychean"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Calendion,"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "^Mansi,",
+        "ggi,"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "(summari",
+        "Asclepas"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "iCoustant.,"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Dardania,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "Mansi,",
+        "^Qallandi,"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "sus-"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Melchizedec,",
+        "fellow-dis-ciples"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "parcelling"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Appellate"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Virgi-"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Archiepiscopate,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Kenulph,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "insti-tilting",
+        "intermediacy"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "Hoadley"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Gaspe",
+        "heretofor-e",
+        "Fulford,"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Selwyn",
+        "Selwyn"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "conati"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Christianities"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "never-ending,^spiritual"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "rundlet",
+        "ventricle.\""
+      ]
+    }
+  ],
+  "corrections": 35,
+  "correctionList": [
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "thcm",
+      "reading": "them"
+    },
+    {
+      "ocr": "Anghcan",
+      "reading": "Anglican"
+    },
+    {
+      "ocr": "Scrm",
+      "reading": "Serm"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "fiow",
+      "reading": "flow"
+    },
+    {
+      "ocr": "reginien",
+      "reading": "regimen"
+    },
+    {
+      "ocr": "turri",
+      "reading": "turn"
+    },
+    {
+      "ocr": "Scrm",
+      "reading": "Serm"
+    },
+    {
+      "ocr": "forw^ard",
+      "reading": "forward"
+    },
+    {
+      "ocr": "tbem",
+      "reading": "them"
+    },
+    {
+      "ocr": "synodicai",
+      "reading": "synodical"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "Ihid",
+      "reading": "Ibid"
+    },
+    {
+      "ocr": "w^orld,",
+      "reading": "world,"
+    },
+    {
+      "ocr": "Prcf",
+      "reading": "Pref"
+    },
+    {
+      "ocr": "Faiistus",
+      "reading": "Faustus"
+    },
+    {
+      "ocr": "w^ent",
+      "reading": "went"
+    },
+    {
+      "ocr": "Diaconiis",
+      "reading": "Diaconus"
+    },
+    {
+      "ocr": "ai^e",
+      "reading": "aie"
+    },
+    {
+      "ocr": "orcler",
+      "reading": "order"
+    },
+    {
+      "ocr": "therice",
+      "reading": "thence"
+    },
+    {
+      "ocr": "Rationc",
+      "reading": "Ratione"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "b^en",
+      "reading": "ben"
+    },
+    {
+      "ocr": "upou",
+      "reading": "upon"
+    },
+    {
+      "ocr": "Roni",
+      "reading": "Rom"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "Sumnia",
+      "reading": "Summa"
+    },
+    {
+      "ocr": "riile",
+      "reading": "rule"
+    },
+    {
+      "ocr": "vi^as",
+      "reading": "vias"
+    },
+    {
+      "ocr": "Catliolic",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "lius",
+      "reading": "hus"
+    }
+  ],
+  "text": "data/texts/ia-seeofstpeterrock00alliuoft.txt",
+  "sha256": "8ba2aa98614a3ca14ae8f80d0b48e3735ca0b4597b82a28fc2f8e7b998df1df5",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 49192,
+    "unknown": 157,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6092,
+      "tesseract": 166
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 39
+      },
+      "completeness": {
+        "ocr2Words": 49228,
+        "shortLeaves": [
+          37
+        ],
+        "leavesLostText": [
+          0,
+          9,
+          37
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 49192,
+        "ratio": 0.9993,
+        "leavesMissingRuns": [
+          37,
+          136
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 49189,
+        "unread": 157,
+        "readRate": 0.9968
+      },
+      "grc": {
+        "words": 3,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 49181,
+        "unread": 157,
+        "readByList": 0,
+        "readRate": 0.9968
+      },
+      "la": {
+        "name": "Latin",
+        "words": 14,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      215
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E107: London: Catholic truth society, 1896 (catalog record, unchecked); read the title page before using the credit"
+}

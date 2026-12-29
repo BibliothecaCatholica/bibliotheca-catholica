@@ -1,0 +1,1385 @@
+{
+  "id": "ia-summatheologi19thom-w",
+  "kind": "ocr-transcription",
+  "title": "The \"Summa theologica\" of St. Thomas Aquinas",
+  "author": "Thomas, Aquinas, Saint, 1225?-1274",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summatheologi19thom",
+      "url": "https://archive.org/details/summatheologi19thom",
+      "year": 1912,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "summatheologi19thom_djvu.xml",
+      "ocrSha256": "10c699d2be122b5f87eca15ca5f4ecf88837d2b599608c882a32e0d931e6f4d4",
+      "leaves": [
+        0,
+        393
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13059,
+          "tesseract": 762
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (762 of 13821 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 123539,
+  "unknownWords": 173,
+  "readRate": 0.9986,
+  "flaggedBlocks": 127,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "l^^^^^-jiii^i"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "^^MWBftftn*rtMy^n"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Mariology)."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "qs."
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Slihil"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "WeSTMON"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Hihil"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "ThUNSTiTUTECF",
+        "xcji'z"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Presbyt.",
+        "Veniens)."
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "clerico",
+        "prom.)."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Mantili.",
+        "urceolus",
+        "aquamanili",
+        "manutergio,",
+        "Encycl.",
+        "Manuterge.]"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Diaconissam,",
+        "(presbytera)"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "prom."
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Miror;",
+        "Continebatur,",
+        "homic."
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Anacleto;"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Chalc,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Tahernac."
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "succinctory,"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "succinctory",
+        "talart,"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "FabioL)."
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "talaric"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Juri",
+        "Operam,"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "Theophrastus"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Friiitionem,"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Viduit."
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "(spondet)"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "guarantors."
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "(spondet)",
+        "[sponsione)"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "conhrmcd"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Prceterea,"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "nubo,^",
+        "nuho"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "muniens,",
+        "monens,"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "uxorial"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "(maritum)."
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "Qualitate)"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "consei-t"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "(sponsionem)",
+        "(sponsalia)."
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Tenore.,",
+        "cognat."
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "inhibitio,",
+        "clandest.",
+        "despons.)."
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "Bulg.",
+        "clandest.",
+        "despons.)."
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "matrim.,"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "metusve)"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "sponsal.",
+        "matrim.):"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "equiparant"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "despon.",
+        "impub.)."
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Viduit."
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "matrimonii,"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "elicitive"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "sacramentality,"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "Errorem,",
+        "jurisdic.",
+        "judic):"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "bondswoman,",
+        "bondswoman."
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "imreason-able"
+      ]
+    },
+    {
+      "block": 1173,
+      "words": [
+        "bondswoman;"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 1221,
+      "words": [
+        "Consuluit,",
+        "vovent.)"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "Viduit."
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "vovent.)"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "in-dissolubihty"
+      ]
+    },
+    {
+      "block": 1277,
+      "words": [
+        "impedient"
+      ]
+    },
+    {
+      "block": 1282,
+      "words": [
+        "{co7isanguinitas)."
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "[consanguinei)."
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "ParentelcB,"
+      ]
+    },
+    {
+      "block": 1348,
+      "words": [
+        "debarring",
+        "debarring"
+      ]
+    },
+    {
+      "block": 1376,
+      "words": [
+        "Extraordinaria,"
+      ]
+    },
+    {
+      "block": 1386,
+      "words": [
+        "hymen"
+      ]
+    },
+    {
+      "block": 1388,
+      "words": [
+        "audiendam,",
+        "matrim.)"
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "hymen"
+      ]
+    },
+    {
+      "block": 1394,
+      "words": [
+        "duorum)"
+      ]
+    },
+    {
+      "block": 1400,
+      "words": [
+        "affine"
+      ]
+    },
+    {
+      "block": 1401,
+      "words": [
+        "duorum,"
+      ]
+    },
+    {
+      "block": 1407,
+      "words": [
+        "affine",
+        "affine",
+        "affine",
+        "affine",
+        "affine"
+      ]
+    },
+    {
+      "block": 1410,
+      "words": [
+        "affine"
+      ]
+    },
+    {
+      "block": 1411,
+      "words": [
+        "affine."
+      ]
+    },
+    {
+      "block": 1412,
+      "words": [
+        "affine"
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "affine,"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "afiine",
+        "afiine."
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "afhne",
+        "affine"
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "consang.",
+        "affinit.),",
+        "legitimize"
+      ]
+    },
+    {
+      "block": 1452,
+      "words": [
+        "matrim."
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "juram."
+      ]
+    },
+    {
+      "block": 1504,
+      "words": [
+        "avdhoxo^;"
+      ]
+    },
+    {
+      "block": 1523,
+      "words": [
+        "coparents"
+      ]
+    },
+    {
+      "block": 1547,
+      "words": [
+        "arrogatio,"
+      ]
+    },
+    {
+      "block": 1550,
+      "words": [
+        "conse-quentty"
+      ]
+    },
+    {
+      "block": 1585,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 1590,
+      "words": [
+        "Calidity"
+      ]
+    },
+    {
+      "block": 1592,
+      "words": [
+        "Malefic,"
+      ]
+    },
+    {
+      "block": 1597,
+      "words": [
+        "procreate,"
+      ]
+    },
+    {
+      "block": 1600,
+      "words": [
+        "hymeneal"
+      ]
+    },
+    {
+      "block": 1601,
+      "words": [
+        "caHdity"
+      ]
+    },
+    {
+      "block": 1645,
+      "words": [
+        "malefic.)"
+      ]
+    },
+    {
+      "block": 1647,
+      "words": [
+        "impub.)"
+      ]
+    },
+    {
+      "block": 1682,
+      "words": [
+        "un-behevers."
+      ]
+    },
+    {
+      "block": 1693,
+      "words": [
+        "Judcei)."
+      ]
+    },
+    {
+      "block": 1701,
+      "words": [
+        "Wliere-fore"
+      ]
+    },
+    {
+      "block": 1718,
+      "words": [
+        "bondswoman."
+      ]
+    },
+    {
+      "block": 1723,
+      "words": [
+        "in-dissolubihty"
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "Inter-fectores)"
+      ]
+    },
+    {
+      "block": 1804,
+      "words": [
+        "InstituUim,"
+      ]
+    },
+    {
+      "block": 1810,
+      "words": [
+        "expiry"
+      ]
+    },
+    {
+      "block": 1863,
+      "words": [
+        "nuda."
+      ]
+    },
+    {
+      "block": 1869,
+      "words": [
+        "(vepudium)",
+        "repudium"
+      ]
+    },
+    {
+      "block": 1893,
+      "words": [
+        "supervenient"
+      ]
+    },
+    {
+      "block": 1900,
+      "words": [
+        "faciend.):"
+      ]
+    },
+    {
+      "block": 1987,
+      "words": [
+        "menstruum,"
+      ]
+    },
+    {
+      "block": 2012,
+      "words": [
+        "equiparence,"
+      ]
+    },
+    {
+      "block": 2098,
+      "words": [
+        "impregnation."
+      ]
+    },
+    {
+      "block": 2099,
+      "words": [
+        "impregnation"
+      ]
+    },
+    {
+      "block": 2114,
+      "words": [
+        "divortiis,",
+        "Gaudemus)"
+      ]
+    },
+    {
+      "block": 2124,
+      "words": [
+        "bondswoman"
+      ]
+    },
+    {
+      "block": 2134,
+      "words": [
+        "bondswoman"
+      ]
+    },
+    {
+      "block": 2151,
+      "words": [
+        "bondswoman"
+      ]
+    },
+    {
+      "block": 2167,
+      "words": [
+        "bigamia)."
+      ]
+    },
+    {
+      "block": 2204,
+      "words": [
+        "riage,"
+      ]
+    },
+    {
+      "block": 2212,
+      "words": [
+        "bigamis,"
+      ]
+    },
+    {
+      "block": 2220,
+      "words": [
+        "Bracarensis:"
+      ]
+    },
+    {
+      "block": 2261,
+      "words": [
+        "Nowit"
+      ]
+    },
+    {
+      "block": 2271,
+      "words": [
+        "indissolu-bihty"
+      ]
+    },
+    {
+      "block": 2282,
+      "words": [
+        "(morigeratus)"
+      ]
+    },
+    {
+      "block": 2320,
+      "words": [
+        "legitimized?"
+      ]
+    },
+    {
+      "block": 2339,
+      "words": [
+        "legitimized."
+      ]
+    },
+    {
+      "block": 2341,
+      "words": [
+        "illegitimacy",
+        "legitimized"
+      ]
+    },
+    {
+      "block": 2342,
+      "words": [
+        "legitimized,",
+        "legi-timized",
+        "legitimized,",
+        "Conquestus"
+      ]
+    },
+    {
+      "block": 2344,
+      "words": [
+        "damnified",
+        "legitimized"
+      ]
+    },
+    {
+      "block": 2345,
+      "words": [
+        "legitimized."
+      ]
+    },
+    {
+      "block": 2346,
+      "words": [
+        "IHt",
+        "^iij\\M^;^l;:il:"
+      ]
+    }
+  ],
+  "corrections": 109,
+  "correctionList": [
+    {
+      "ocr": "\"T^E",
+      "reading": "\"TE"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "mihtant",
+      "reading": "militant"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "potentiahty",
+      "reading": "potentiality"
+    },
+    {
+      "ocr": "invahd",
+      "reading": "invalid"
+    },
+    {
+      "ocr": "Laiin",
+      "reading": "Lain"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "holiiy",
+      "reading": "holily"
+    },
+    {
+      "ocr": "symhols",
+      "reading": "symbols"
+    },
+    {
+      "ocr": "hurden",
+      "reading": "burden"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "enhghtening",
+      "reading": "enlightening"
+    },
+    {
+      "ocr": "imphcitly",
+      "reading": "implicitly"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "homihes",
+      "reading": "homilies"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "temporahties",
+      "reading": "temporalities"
+    },
+    {
+      "ocr": "Xviil",
+      "reading": "Xviii"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "W^o",
+      "reading": "Wo"
+    },
+    {
+      "ocr": "futiire",
+      "reading": "future"
+    },
+    {
+      "ocr": "hetrothed",
+      "reading": "betrothed"
+    },
+    {
+      "ocr": "ma^i",
+      "reading": "mai"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "Pliilosopher",
+      "reading": "Philosopher"
+    },
+    {
+      "ocr": "suchhke",
+      "reading": "suchlike"
+    },
+    {
+      "ocr": "liinder",
+      "reading": "hinder"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "accoimt",
+      "reading": "account"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "quahties",
+      "reading": "qualities"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "pimishment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "faihng",
+      "reading": "failing"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "proliibition",
+      "reading": "prohibition"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Pliilosopher",
+      "reading": "Philosopher"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "minghng",
+      "reading": "mingling"
+    },
+    {
+      "ocr": "afflnity",
+      "reading": "affinity"
+    },
+    {
+      "ocr": "affi^nity",
+      "reading": "affinity"
+    },
+    {
+      "ocr": "hoher",
+      "reading": "holier"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "unbehevers",
+      "reading": "unbelievers"
+    },
+    {
+      "ocr": "unbehef",
+      "reading": "unbelief"
+    },
+    {
+      "ocr": "scqq",
+      "reading": "seqq"
+    },
+    {
+      "ocr": "behever",
+      "reading": "believer"
+    },
+    {
+      "ocr": "beheves",
+      "reading": "believes"
+    },
+    {
+      "ocr": "unbeheving",
+      "reading": "unbelieving"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "behever",
+      "reading": "believer"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "nght",
+      "reading": "right"
+    },
+    {
+      "ocr": "liinder",
+      "reading": "hinder"
+    },
+    {
+      "ocr": "ohserveth",
+      "reading": "observeth"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "hushand",
+      "reading": "husband"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "prononnced",
+      "reading": "pronounced"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "trihute",
+      "reading": "tribute"
+    },
+    {
+      "ocr": "imfit",
+      "reading": "unfit"
+    },
+    {
+      "ocr": "ow^n",
+      "reading": "own"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "imphes",
+      "reading": "implies"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "Tlierefore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "behevers",
+      "reading": "believers"
+    },
+    {
+      "ocr": "TuUy",
+      "reading": "Tully"
+    },
+    {
+      "ocr": "plurahty",
+      "reading": "plurality"
+    },
+    {
+      "ocr": "multiphcation",
+      "reading": "multiplication"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "mihtant",
+      "reading": "militant"
+    },
+    {
+      "ocr": "wiie",
+      "reading": "wile"
+    },
+    {
+      "ocr": "wilhng",
+      "reading": "willing"
+    },
+    {
+      "ocr": "Hiisbands",
+      "reading": "Husbands"
+    },
+    {
+      "ocr": "modems",
+      "reading": "moderns"
+    },
+    {
+      "ocr": "althougb",
+      "reading": "although"
+    },
+    {
+      "ocr": "eitlier",
+      "reading": "either"
+    },
+    {
+      "ocr": "Ohjection",
+      "reading": "Objection"
+    },
+    {
+      "ocr": "vahdity",
+      "reading": "validity"
+    },
+    {
+      "ocr": "imlawful",
+      "reading": "unlawful"
+    },
+    {
+      "ocr": "accoimt",
+      "reading": "account"
+    }
+  ],
+  "text": "data/texts/ia-summatheologi19thom-w.txt",
+  "sha256": "fecbb7cbb2b88646bffa24f9f630a3418ff78e2099f614c47388df7507421152",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 123539,
+    "unknown": 173,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13059,
+      "tesseract": 762
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 41
+      },
+      "completeness": {
+        "ocr2Words": 123091,
+        "shortLeaves": [],
+        "leavesLostText": [
+          4,
+          9
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 123539,
+        "ratio": 1.0036,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 123538,
+        "unread": 173,
+        "readRate": 0.9986
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 123523,
+        "unread": 172,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "la": {
+        "name": "Latin",
+        "words": 15,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8333
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      393
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "OCR-2 re-read of the whole scan"
+}

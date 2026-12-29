@@ -1,0 +1,3191 @@
+{
+  "id": "ia-kingsachievement00bensuoft",
+  "kind": "ocr-transcription",
+  "title": "The King's Achievement",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "kingsachievement00bensuoft",
+      "url": "https://archive.org/details/kingsachievement00bensuoft",
+      "year": 1905,
+      "publisher": "London ; Dublin : Burns Oates & Washbourne",
+      "ocr": "kingsachievement00bensuoft_djvu.xml",
+      "ocrSha256": "7288a7297563a0b139f8c8707a0e14bd2eecfd7aa9b9b91edce53bad5314567f",
+      "leaves": [
+        0,
+        363
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14920,
+          "tesseract": 164
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (164 of 15084 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 144004,
+  "unknownWords": 576,
+  "readRate": 0.996,
+  "flaggedBlocks": 474,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "principi",
+        "supplicia",
+        "uam",
+        "medico",
+        "funera."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Camm,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "plateaux"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "brasswork",
+        "Begham,",
+        "Carleton,",
+        "Keynes,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "impassivity"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Begham.\""
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Carleton,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Torridon,",
+        "Carleton"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Begham,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "pargetted",
+        "Edymion,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Carleton,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "shrift,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Carleton",
+        "shrift"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Begham"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Begham"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "impassivity"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Keynes,"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Ashford"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "plateaux"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "mullions"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Torridon",
+        "Carleton,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "accidie"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Torridon",
+        "Carleton,",
+        "crupper,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Carleton",
+        "Torridon"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Cawood,"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Campeggio,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Campeggio;",
+        "Ditchling,"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Ditchling"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Puddingbag"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "halpas"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "turribus",
+        "proximos",
+        "loquebar",
+        "quaesivi"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "clothless"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "sprig"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "familiaris"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Berkely",
+        "profund"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Carle-ton"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Cuckfield"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Hanaper"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Tor-ridon"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Throg-morton"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "woodcocks"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "roundel"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "sceculi"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Keynes.\""
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Hadleigh"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Curwin,",
+        "Elstow,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "cossetted"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "baudkin"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "laught"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "wherry,\"",
+        "wherrymen.",
+        "wherryman.",
+        "&bil/",
+        "Torridon,",
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "caluere"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Pugnavare",
+        "succubuere"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Torridon.",
+        "Attice...",
+        "Attice"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "dovecote"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Tor-ridon,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "maggot.\""
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "cubito",
+        "remanete",
+        "presso.",
+        "Torridon",
+        "tillie-vallie,",
+        "Torridon,",
+        "Torridon,",
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "chatterbox",
+        "Torridon"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "orridon.\""
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Torridons"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "repellance,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Torridoii.\""
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Torridon?"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "prevaricate"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "flimsier"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "attainder"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Torridon:"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "notus"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Torridon;"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Torridon,",
+        "emm"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "attainder,"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Middlemore,"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Torridon,\"",
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "preception"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "dandleth"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "danceth",
+        "quaketh"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "slattern,",
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "misericorde,"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Crowham"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "familiaris,"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "carrel"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "aumbries"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "carrel-door,"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "haematite",
+        "miniver",
+        "prasinum;",
+        "rubrica",
+        "orpiment,",
+        "biacca."
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Foucquet",
+        "aumbry;"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "mordant,",
+        "stilus",
+        "carrel"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "confection"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "mixtum",
+        "agonista",
+        "Pancrati",
+        "memorum"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
+        "stone-pul-pit"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "calefactory;"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "accidie",
+        "finikin,"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "mumbled"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Farlay,"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "palfrey"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Crowham"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "extirp"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "misprision"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Beauvale,",
+        "Axholme"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Beauvale,",
+        "Axholme,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Godbody!"
+      ]
+    },
+    {
+      "block": 996,
+      "words": [
+        "per-secuted—there"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "woodsmoke"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "Bedale,"
+      ]
+    },
+    {
+      "block": 1104,
+      "words": [
+        "Newdegate,"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "lik"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 1138,
+      "words": [
+        "birdge,"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "oozy"
+      ]
+    },
+    {
+      "block": 1151,
+      "words": [
+        "rowlocks"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "pulpy"
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "wherryman"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "tippet,"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "tippet"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "tangibly"
+      ]
+    },
+    {
+      "block": 1207,
+      "words": [
+        "conjundentur.\""
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Torridon",
+        "Cuckfield,"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Carleton's",
+        "crupper,"
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "Torridon",
+        "Torridon",
+        "Carleton"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "Crowham"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 1259,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 1316,
+      "words": [
+        "footfall"
+      ]
+    },
+    {
+      "block": 1318,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 1320,
+      "words": [
+        "Atherton?"
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 1330,
+      "words": [
+        "whimper"
+      ]
+    },
+    {
+      "block": 1332,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1357,
+      "words": [
+        "Layton's"
+      ]
+    },
+    {
+      "block": 1361,
+      "words": [
+        "Layton?\""
+      ]
+    },
+    {
+      "block": 1363,
+      "words": [
+        "rectories,"
+      ]
+    },
+    {
+      "block": 1388,
+      "words": [
+        "Layton",
+        "Legh,"
+      ]
+    },
+    {
+      "block": 1394,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1403,
+      "words": [
+        "Premonstratensian",
+        "Durford,"
+      ]
+    },
+    {
+      "block": 1407,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1412,
+      "words": [
+        "Torridon",
+        "Layton"
+      ]
+    },
+    {
+      "block": 1415,
+      "words": [
+        "Layton?"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "Durford."
+      ]
+    },
+    {
+      "block": 1420,
+      "words": [
+        "Durford"
+      ]
+    },
+    {
+      "block": 1430,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1437,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1448,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1453,
+      "words": [
+        "Layton?"
+      ]
+    },
+    {
+      "block": 1456,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1458,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1459,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1462,
+      "words": [
+        "from.country-people"
+      ]
+    },
+    {
+      "block": 1464,
+      "words": [
+        "Layton,\""
+      ]
+    },
+    {
+      "block": 1476,
+      "words": [
+        "Layton."
+      ]
+    },
+    {
+      "block": 1483,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1484,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1486,
+      "words": [
+        "Durford,\"",
+        "Layton",
+        "Dirtyford.\""
+      ]
+    },
+    {
+      "block": 1489,
+      "words": [
+        "Layton;"
+      ]
+    },
+    {
+      "block": 1507,
+      "words": [
+        "s/tfuth-west."
+      ]
+    },
+    {
+      "block": 1509,
+      "words": [
+        "criss-crossed"
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1523,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1527,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1535,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1543,
+      "words": [
+        "Torridon?"
+      ]
+    },
+    {
+      "block": 1547,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 1551,
+      "words": [
+        "Torridon?"
+      ]
+    },
+    {
+      "block": 1554,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1563,
+      "words": [
+        "Layton's"
+      ]
+    },
+    {
+      "block": 1565,
+      "words": [
+        "Layton's"
+      ]
+    },
+    {
+      "block": 1572,
+      "words": [
+        "Kingsford"
+      ]
+    },
+    {
+      "block": 1574,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1578,
+      "words": [
+        "bawdekin,\""
+      ]
+    },
+    {
+      "block": 1580,
+      "words": [
+        "orphreys"
+      ]
+    },
+    {
+      "block": 1581,
+      "words": [
+        "Torridon?"
+      ]
+    },
+    {
+      "block": 1624,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1632,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1652,
+      "words": [
+        "privet"
+      ]
+    },
+    {
+      "block": 1700,
+      "words": [
+        "plosion",
+        "Keynes"
+      ]
+    },
+    {
+      "block": 1709,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 1731,
+      "words": [
+        "Keynes,"
+      ]
+    },
+    {
+      "block": 1758,
+      "words": [
+        "Atherton?\""
+      ]
+    },
+    {
+      "block": 1759,
+      "words": [
+        "Atherton.",
+        "Keynes"
+      ]
+    },
+    {
+      "block": 1777,
+      "words": [
+        "Saunce"
+      ]
+    },
+    {
+      "block": 1824,
+      "words": [
+        "Cuckfield,"
+      ]
+    },
+    {
+      "block": 1826,
+      "words": [
+        "Garleton"
+      ]
+    },
+    {
+      "block": 1834,
+      "words": [
+        "Durford,",
+        "Layton's",
+        "Durford"
+      ]
+    },
+    {
+      "block": 1835,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 1837,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 1844,
+      "words": [
+        "Torridon's"
+      ]
+    },
+    {
+      "block": 1847,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1851,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 1853,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1856,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1859,
+      "words": [
+        "Layton",
+        "Warenne",
+        "Layton"
+      ]
+    },
+    {
+      "block": 1860,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1868,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1875,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1881,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1882,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1884,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1887,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1888,
+      "words": [
+        "erample"
+      ]
+    },
+    {
+      "block": 1889,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1891,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 1894,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1898,
+      "words": [
+        "Layton,",
+        "Layton;"
+      ]
+    },
+    {
+      "block": 1899,
+      "words": [
+        "Layton,\""
+      ]
+    },
+    {
+      "block": 1900,
+      "words": [
+        "Layton",
+        "Layton,",
+        "Layton,",
+        "Layton,\"",
+        "prelatical"
+      ]
+    },
+    {
+      "block": 1904,
+      "words": [
+        "shaveling"
+      ]
+    },
+    {
+      "block": 1906,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 1909,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1910,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1913,
+      "words": [
+        "Layton,"
+      ]
+    },
+    {
+      "block": 1914,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1921,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1924,
+      "words": [
+        "Maresfield,"
+      ]
+    },
+    {
+      "block": 1937,
+      "words": [
+        "Miggers,"
+      ]
+    },
+    {
+      "block": 1939,
+      "words": [
+        "Miggers;"
+      ]
+    },
+    {
+      "block": 1942,
+      "words": [
+        "Miggers"
+      ]
+    },
+    {
+      "block": 1943,
+      "words": [
+        "hogshead."
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 1947,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 1948,
+      "words": [
+        "Layton'"
+      ]
+    },
+    {
+      "block": 1949,
+      "words": [
+        "conver-sation—all"
+      ]
+    },
+    {
+      "block": 1965,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 1989,
+      "words": [
+        "Layton's"
+      ]
+    },
+    {
+      "block": 2001,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 2004,
+      "words": [
+        "papistry"
+      ]
+    },
+    {
+      "block": 2006,
+      "words": [
+        "carrel"
+      ]
+    },
+    {
+      "block": 2048,
+      "words": [
+        "subbornly"
+      ]
+    },
+    {
+      "block": 2086,
+      "words": [
+        "halpas,"
+      ]
+    },
+    {
+      "block": 2087,
+      "words": [
+        "famulorum",
+        "famularumque"
+      ]
+    },
+    {
+      "block": 2092,
+      "words": [
+        "oblationem....\""
+      ]
+    },
+    {
+      "block": 2108,
+      "words": [
+        "famularumque",
+        "immoretur,",
+        "immoretur/'"
+      ]
+    },
+    {
+      "block": 2114,
+      "words": [
+        "Jervaulx"
+      ]
+    },
+    {
+      "block": 2115,
+      "words": [
+        "Midd-lesborough"
+      ]
+    },
+    {
+      "block": 2128,
+      "words": [
+        "Nevill"
+      ]
+    },
+    {
+      "block": 2131,
+      "words": [
+        "Pomfret"
+      ]
+    },
+    {
+      "block": 2135,
+      "words": [
+        "Bygod"
+      ]
+    },
+    {
+      "block": 2139,
+      "words": [
+        "Torridon,",
+        "Torridon!"
+      ]
+    },
+    {
+      "block": 2162,
+      "words": [
+        "Sawley",
+        "Jervaulx",
+        "Cultram"
+      ]
+    },
+    {
+      "block": 2196,
+      "words": [
+        "Bisham,"
+      ]
+    },
+    {
+      "block": 2215,
+      "words": [
+        "carrel"
+      ]
+    },
+    {
+      "block": 2228,
+      "words": [
+        "Layton"
+      ]
+    },
+    {
+      "block": 2237,
+      "words": [
+        "Bisham"
+      ]
+    },
+    {
+      "block": 2238,
+      "words": [
+        "Layton."
+      ]
+    },
+    {
+      "block": 2239,
+      "words": [
+        "Castleacre."
+      ]
+    },
+    {
+      "block": 2269,
+      "words": [
+        "somatic"
+      ]
+    },
+    {
+      "block": 2312,
+      "words": [
+        "beleagured"
+      ]
+    },
+    {
+      "block": 2318,
+      "words": [
+        "sagitta"
+      ]
+    },
+    {
+      "block": 2321,
+      "words": [
+        "sagitta",
+        "volante"
+      ]
+    },
+    {
+      "block": 2325,
+      "words": [
+        "carrel"
+      ]
+    },
+    {
+      "block": 2338,
+      "words": [
+        "Keynes"
+      ]
+    },
+    {
+      "block": 2356,
+      "words": [
+        "Lanzo",
+        "Crowham,"
+      ]
+    },
+    {
+      "block": 2367,
+      "words": [
+        "Winterbourne."
+      ]
+    },
+    {
+      "block": 2453,
+      "words": [
+        "calefactorium"
+      ]
+    },
+    {
+      "block": 2481,
+      "words": [
+        "Portinari."
+      ]
+    },
+    {
+      "block": 2499,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2502,
+      "words": [
+        "Boxley",
+        "friaries",
+        "attainder."
+      ]
+    },
+    {
+      "block": 2503,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2507,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2550,
+      "words": [
+        "Atherton,\""
+      ]
+    },
+    {
+      "block": 2552,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2556,
+      "words": [
+        "Keynes,"
+      ]
+    },
+    {
+      "block": 2558,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2561,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2563,
+      "words": [
+        "hollies"
+      ]
+    },
+    {
+      "block": 2570,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 2571,
+      "words": [
+        "Atherton."
+      ]
+    },
+    {
+      "block": 2576,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 2580,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2581,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 2582,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2585,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 2586,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2587,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 2591,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2593,
+      "words": [
+        "Torridon",
+        "silkiest"
+      ]
+    },
+    {
+      "block": 2594,
+      "words": [
+        "Atherton,\""
+      ]
+    },
+    {
+      "block": 2596,
+      "words": [
+        "Torridon;"
+      ]
+    },
+    {
+      "block": 2605,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2609,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2611,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 2615,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2618,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2620,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2623,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 2626,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2632,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2635,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 2637,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2641,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2643,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2647,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2648,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2651,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2654,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2657,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2659,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 2663,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2674,
+      "words": [
+        "Torridon",
+        "Atherton."
+      ]
+    },
+    {
+      "block": 2677,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2680,
+      "words": [
+        "Torridonj"
+      ]
+    },
+    {
+      "block": 2681,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 2682,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 2685,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 2686,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2690,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2694,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2705,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2718,
+      "words": [
+        "hairshirt"
+      ]
+    },
+    {
+      "block": 2734,
+      "words": [
+        "Keynes"
+      ]
+    },
+    {
+      "block": 2735,
+      "words": [
+        "Atherton,\""
+      ]
+    },
+    {
+      "block": 2748,
+      "words": [
+        "Torridon",
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2751,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2752,
+      "words": [
+        "Atherton?.",
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2753,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2765,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2766,
+      "words": [
+        "overtax"
+      ]
+    },
+    {
+      "block": 2767,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2769,
+      "words": [
+        "heresay;"
+      ]
+    },
+    {
+      "block": 2779,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2780,
+      "words": [
+        "God'sbody!\""
+      ]
+    },
+    {
+      "block": 2797,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2805,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 2811,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 2819,
+      "words": [
+        "Carleton",
+        "Atherton"
+      ]
+    },
+    {
+      "block": 2821,
+      "words": [
+        "Atherton;"
+      ]
+    },
+    {
+      "block": 2841,
+      "words": [
+        "Torridon,",
+        "ardente;"
+      ]
+    },
+    {
+      "block": 2849,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2853,
+      "words": [
+        "Atherton?\""
+      ]
+    },
+    {
+      "block": 2857,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2867,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2879,
+      "words": [
+        "Carleton"
+      ]
+    },
+    {
+      "block": 2924,
+      "words": [
+        "Gardiner"
+      ]
+    },
+    {
+      "block": 2927,
+      "words": [
+        "Torridon,",
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2928,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2929,
+      "words": [
+        "initialled"
+      ]
+    },
+    {
+      "block": 2933,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 2934,
+      "words": [
+        "imperturable,"
+      ]
+    },
+    {
+      "block": 2942,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 2951,
+      "words": [
+        "Torridon.\""
+      ]
+    },
+    {
+      "block": 2954,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 2963,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 2969,
+      "words": [
+        "docketting"
+      ]
+    },
+    {
+      "block": 3021,
+      "words": [
+        "incandescence."
+      ]
+    },
+    {
+      "block": 3049,
+      "words": [
+        "Atherton.\""
+      ]
+    },
+    {
+      "block": 3056,
+      "words": [
+        "Atherton."
+      ]
+    },
+    {
+      "block": 3058,
+      "words": [
+        "Torridon."
+      ]
+    },
+    {
+      "block": 3063,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 3070,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 3072,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 3106,
+      "words": [
+        "Torridon's"
+      ]
+    },
+    {
+      "block": 3107,
+      "words": [
+        "Keynes"
+      ]
+    },
+    {
+      "block": 3110,
+      "words": [
+        "Keynes,"
+      ]
+    },
+    {
+      "block": 3119,
+      "words": [
+        "Keynes;",
+        "Carleton"
+      ]
+    },
+    {
+      "block": 3124,
+      "words": [
+        "Bearice's"
+      ]
+    },
+    {
+      "block": 3126,
+      "words": [
+        "Atherton,"
+      ]
+    },
+    {
+      "block": 3127,
+      "words": [
+        "Keynes"
+      ]
+    },
+    {
+      "block": 3133,
+      "words": [
+        "Atherton's"
+      ]
+    },
+    {
+      "block": 3141,
+      "words": [
+        "wherry-man"
+      ]
+    },
+    {
+      "block": 3149,
+      "words": [
+        "jhalf-joyful"
+      ]
+    },
+    {
+      "block": 3155,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 3165,
+      "words": [
+        "astringent"
+      ]
+    },
+    {
+      "block": 3172,
+      "words": [
+        "misprision"
+      ]
+    },
+    {
+      "block": 3173,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3175,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3176,
+      "words": [
+        "attainder",
+        "attainder"
+      ]
+    },
+    {
+      "block": 3179,
+      "words": [
+        "Torridon's"
+      ]
+    },
+    {
+      "block": 3198,
+      "words": [
+        "Torridon's"
+      ]
+    },
+    {
+      "block": 3202,
+      "words": [
+        "attainder",
+        "Torridon's",
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3204,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3218,
+      "words": [
+        "wherry,",
+        "wherry"
+      ]
+    },
+    {
+      "block": 3242,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 3258,
+      "words": [
+        "waterway"
+      ]
+    },
+    {
+      "block": 3260,
+      "words": [
+        "rowlocks."
+      ]
+    },
+    {
+      "block": 3266,
+      "words": [
+        "Torridon;"
+      ]
+    },
+    {
+      "block": 3268,
+      "words": [
+        "Wriothesly"
+      ]
+    },
+    {
+      "block": 3272,
+      "words": [
+        "Torridon,",
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3277,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3278,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3285,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3294,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3318,
+      "words": [
+        "musky"
+      ]
+    },
+    {
+      "block": 3334,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 3341,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3343,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3348,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3350,
+      "words": [
+        "Torridon's"
+      ]
+    },
+    {
+      "block": 3352,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 3359,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3365,
+      "words": [
+        "Torridon?\""
+      ]
+    },
+    {
+      "block": 3376,
+      "words": [
+        "\"God'sbody,\""
+      ]
+    },
+    {
+      "block": 3388,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3417,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3433,
+      "words": [
+        "Tofridon,"
+      ]
+    },
+    {
+      "block": 3443,
+      "words": [
+        "Torridon"
+      ]
+    },
+    {
+      "block": 3454,
+      "words": [
+        "wherry,"
+      ]
+    },
+    {
+      "block": 3478,
+      "words": [
+        "oozy"
+      ]
+    },
+    {
+      "block": 3479,
+      "words": [
+        "wherry"
+      ]
+    },
+    {
+      "block": 3484,
+      "words": [
+        "wherry,"
+      ]
+    },
+    {
+      "block": 3490,
+      "words": [
+        "Atherton"
+      ]
+    },
+    {
+      "block": 3526,
+      "words": [
+        "barelegged",
+        "battleaxe",
+        "forefeet"
+      ]
+    },
+    {
+      "block": 3535,
+      "words": [
+        "Torridon,\""
+      ]
+    },
+    {
+      "block": 3538,
+      "words": [
+        "Torridon,"
+      ]
+    },
+    {
+      "block": 3552,
+      "words": [
+        "phrenitis."
+      ]
+    },
+    {
+      "block": 3595,
+      "words": [
+        "censuris"
+      ]
+    },
+    {
+      "block": 3605,
+      "words": [
+        "Usquequo,"
+      ]
+    },
+    {
+      "block": 3607,
+      "words": [
+        "Unctionem\""
+      ]
+    },
+    {
+      "block": 3611,
+      "words": [
+        "Unctionem...\""
+      ]
+    },
+    {
+      "block": 3615,
+      "words": [
+        "Unctionem,",
+        "piissimam",
+        "indulgeat",
+        "peccasti"
+      ]
+    },
+    {
+      "block": 3622,
+      "words": [
+        "(mcsk)"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "iace",
+      "reading": "lace"
+    },
+    {
+      "ocr": "frieth",
+      "reading": "trieth"
+    },
+    {
+      "ocr": "srnelt",
+      "reading": "smelt"
+    },
+    {
+      "ocr": "n*pon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "piace",
+      "reading": "place"
+    },
+    {
+      "ocr": "ontside",
+      "reading": "outside"
+    },
+    {
+      "ocr": "crowcl",
+      "reading": "crowd"
+    },
+    {
+      "ocr": "fhough",
+      "reading": "though"
+    },
+    {
+      "ocr": "besjde",
+      "reading": "beside"
+    },
+    {
+      "ocr": "nobies",
+      "reading": "nobles"
+    },
+    {
+      "ocr": "drea*ry",
+      "reading": "dreary"
+    },
+    {
+      "ocr": "druriken",
+      "reading": "drunken"
+    },
+    {
+      "ocr": "bufcher",
+      "reading": "butcher"
+    },
+    {
+      "ocr": "sfories",
+      "reading": "stories"
+    },
+    {
+      "ocr": "sou's",
+      "reading": "son's"
+    },
+    {
+      "ocr": "Doricaster",
+      "reading": "Doncaster"
+    },
+    {
+      "ocr": "the^n",
+      "reading": "then"
+    },
+    {
+      "ocr": "s^ilently.",
+      "reading": "silently."
+    },
+    {
+      "ocr": "beyorid",
+      "reading": "beyond"
+    },
+    {
+      "ocr": "felf",
+      "reading": "felt"
+    },
+    {
+      "ocr": "Englarid",
+      "reading": "England"
+    },
+    {
+      "ocr": "starid",
+      "reading": "stand"
+    },
+    {
+      "ocr": "fheatrical",
+      "reading": "theatrical"
+    },
+    {
+      "ocr": "toni",
+      "reading": "tom"
+    },
+    {
+      "ocr": "wiridow",
+      "reading": "window"
+    },
+    {
+      "ocr": "terider",
+      "reading": "tender"
+    },
+    {
+      "ocr": "pnests",
+      "reading": "priests"
+    },
+    {
+      "ocr": "sourid",
+      "reading": "sound"
+    }
+  ],
+  "text": "data/texts/ia-kingsachievement00bensuoft.txt",
+  "sha256": "5dd5c427bb08bc28b5fda6b18a4a99859f70cd2a7fb041ed2fe3df2efe4a6dff",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 144004,
+    "unknown": 576,
+    "readRate": 0.996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14920,
+      "tesseract": 164
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 63
+      },
+      "completeness": {
+        "ocr2Words": 144482,
+        "shortLeaves": [
+          142
+        ],
+        "leavesLostText": [
+          0,
+          1,
+          142
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 144004,
+        "ratio": 0.9967,
+        "leavesMissingRuns": [
+          142
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 144004,
+        "unread": 576,
+        "readRate": 0.996
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 143995,
+        "unread": 576,
+        "readByList": 0,
+        "readRate": 0.996
+      },
+      "la": {
+        "name": "Latin",
+        "words": 13,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      363
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 47,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D056: London: Burns Oates & Washbourne (first published 1905); confirm on the title page"
+}

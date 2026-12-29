@@ -1,0 +1,439 @@
+{
+  "id": "ia-johnbaptistfranz00walsuoft",
+  "kind": "ocr-transcription",
+  "title": "John Baptist Franzelin: A Sketch and a Study",
+  "author": "Nicholas, S.J. Walsh",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "johnbaptistfranz00walsuoft",
+      "url": "https://archive.org/details/johnbaptistfranz00walsuoft",
+      "year": 1895,
+      "publisher": "Dublin : Gil",
+      "ocr": "johnbaptistfranz00walsuoft_djvu.xml",
+      "ocrSha256": "fe63dad7d91dec5c203bcb03ada559a038b491b4fe448244a132b9eb45b4ce1b",
+      "leaves": [
+        0,
+        239
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5819,
+          "tesseract": 47
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 110 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (47 of 5866 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 44567,
+  "unknownWords": 39,
+  "readRate": 0.9991,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "VHa;"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "iffi",
+        "ft!",
+        "IflK",
+        "fflK",
+        "fflfc"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Innspriick,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Innsprtick"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "O'Reilly,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "prseluxit"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "gtiardian"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Eegi.\""
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Re-mmtio,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "venialia",
+        "ccepi\"",
+        "nu"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "r1ith",
+        "\"funda"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "ht7ed"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "seternitatem?"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "1'Ignorante\""
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "O'Reilly,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Armellini.\""
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "3Oth"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "withhim"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "considera-tionis"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Hungarico.\""
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "caeca",
+        "daemonium",
+        "haeresum"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "super-naturalise"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "totuin,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "gth"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "thequestion"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "nth"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "ardente,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "consumma-tionem.\"",
+        "Qth,",
+        "nth"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    }
+  ],
+  "text": "data/texts/ia-johnbaptistfranz00walsuoft.txt",
+  "sha256": "516b5e93563ca778a6c26ba5ba95ac262d5787c40b73fb6e083121e2d3f11c5f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aldein",
+    "Alimonda",
+    "Anderledy",
+    "Ballerini",
+    "Beckx",
+    "Bilio",
+    "Bolzano",
+    "Bonavenia",
+    "Bottalla",
+    "Botzen",
+    "Breac",
+    "Canestrelli",
+    "Canevallo",
+    "Capestrano",
+    "Capranica",
+    "Cassinese",
+    "Cattolico",
+    "Cavallo",
+    "Charlat",
+    "Contarelli",
+    "Dipauli",
+    "Dispersio",
+    "Eminenza",
+    "Frangipani",
+    "Franzelin",
+    "Franzelin's",
+    "Frusis",
+    "Fuccioli",
+    "Galician",
+    "Germanico",
+    "Gratz",
+    "Gregoriana",
+    "Gury",
+    "Hippolito",
+    "Jesuita",
+    "Joaquin",
+    "Kaltern",
+    "Kemnitz",
+    "Kleutgen",
+    "Leabhar",
+    "Ledesma",
+    "Lemberg",
+    "Liberatore",
+    "Mandragone",
+    "Massaia",
+    "Mazzella",
+    "Monastero",
+    "Monsignori",
+    "Moroni",
+    "Morthon",
+    "Nullius",
+    "Organum",
+    "Osservatore",
+    "Pallavacini",
+    "Patiss",
+    "Patrizi",
+    "Pelletier",
+    "Pianciani",
+    "Polanco",
+    "Prati",
+    "Primaria",
+    "Psalmi",
+    "Renuntio",
+    "Repetitore",
+    "Rodolf",
+    "Scholasticate",
+    "Schrader",
+    "Scolastica",
+    "Solomani",
+    "Sprenger",
+    "Stocchi",
+    "Tarnapol",
+    "Tarquini",
+    "Terme",
+    "Tolga",
+    "Tongiorgi",
+    "Traditione",
+    "Trenheim",
+    "Trino",
+    "Truschez",
+    "Ugbrook",
+    "Universitas",
+    "Valetta",
+    "Verano",
+    "Vorarlberg",
+    "Wieser",
+    "berrettino",
+    "bronchial",
+    "castigo",
+    "cavenda",
+    "dixi",
+    "edgeless",
+    "ence",
+    "enquirest",
+    "equipping",
+    "errorum",
+    "eulogistic",
+    "indagine",
+    "inutilities",
+    "jactura",
+    "lotteries",
+    "moraliter",
+    "obsta",
+    "perscrutamur",
+    "raro",
+    "saintship",
+    "scaturigo",
+    "scholasticate",
+    "tyrocinio",
+    "unice"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 44567,
+    "unknown": 39,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5819,
+      "tesseract": 47
+    },
+    "scripts": {
+      "latin": {
+        "words": 44567,
+        "unread": 39,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 44557,
+        "unread": 38,
+        "readByList": 0,
+        "readRate": 0.9991
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      239
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 110,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E232: Dublin: Gil, 1895; confirm on the title page"
+}

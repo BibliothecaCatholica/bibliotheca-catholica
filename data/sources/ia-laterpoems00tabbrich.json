@@ -1,0 +1,185 @@
+{
+  "id": "ia-laterpoems00tabbrich",
+  "kind": "ocr-transcription",
+  "title": "Later Poems",
+  "author": "John B. Tabb",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "laterpoems00tabbrich",
+      "url": "https://archive.org/details/laterpoems00tabbrich",
+      "year": 1910,
+      "publisher": "New York, Mitchell Kennerley",
+      "ocr": "laterpoems00tabbrich_djvu.xml",
+      "ocrSha256": "15a7a4664990dc296004bc69bd2868b04bf46e17f8b5d7ae3f06192da2ad0589",
+      "leaves": [
+        0,
+        131
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1227,
+          "tesseract": 17
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (17 of 1244 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 4874,
+  "unknownWords": 16,
+  "readRate": 0.9967,
+  "flaggedBlocks": 10,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "Extremis",
+        "O'ercome",
+        "Sternum"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Wheatfield",
+        "Noche",
+        "Animula"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Mammy"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "AndlasirelessSon."
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "\"Whate'erldo,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "foamless"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "whicker"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "VjFor"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Suffuses"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "overdue",
+        "overdue",
+        "overdue."
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-laterpoems00tabbrich.txt",
+  "sha256": "96547645c091351cc88304e1468210fbb3657d0472507131ebb13c59b76888dc",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 4874,
+    "unknown": 16,
+    "readRate": 0.9967,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1227,
+      "tesseract": 17
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 5103,
+        "shortLeaves": [],
+        "leavesLostText": [
+          125
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 4874,
+        "ratio": 0.9551,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 4874,
+        "unread": 16,
+        "readRate": 0.9967
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 4874,
+        "unread": 16,
+        "readByList": 0,
+        "readRate": 0.9967
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      131
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E095: New York, Mitchell Kennerley, 1910 (catalog record, unchecked); read the title page before using the credit"
+}

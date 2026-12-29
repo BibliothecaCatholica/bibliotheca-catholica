@@ -1,0 +1,995 @@
+{
+  "id": "ia-interiorcastleor00tere-hd",
+  "kind": "ocr-transcription",
+  "title": "The interior castle; or, The mansions",
+  "author": "Teresa of Avila",
+  "rights": "Public domain in the USA. First published 1588; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "interiorcastleor00tere",
+      "url": "https://archive.org/details/interiorcastleor00tere",
+      "year": 1921,
+      "publisher": "Thomas Baker",
+      "ocr": "interiorcastleor00tere_djvu.xml",
+      "ocrSha256": "ace439a4027defc4d1d8b4635e3be8e2aa46e68c0d143be50a0f5a8ec66a652b",
+      "leaves": [
+        6,
+        305
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9255,
+          "tesseract": 530
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 152 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (530 of 9785 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 83917,
+  "unknownWords": 120,
+  "readRate": 0.9986,
+  "flaggedBlocks": 78,
+  "flagged": [
+    {
+      "block": 24,
+      "words": [
+        "\\Sk"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "iri."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Therhe,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "LettersYo\\."
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Per-feBion"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "illumi-"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "con-templativcs,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "iof"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "throug4i-regions"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Bcguiar,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Tnterior"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Litograjia"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Térèse"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "e-xpressed"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "in-telleAs"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "rn",
+        "such_irn",
+        "infin"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Deliciae"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "peccavit,",
+        "csecus"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "custodierit"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Constiiut."
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "shouldJix..Qur_£^£SjaD_.Christ"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "cupiebat",
+        "implere"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "tachment"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "obstrud:",
+        "Ieave~ouE^Feis0ir",
+        "our.fears-in-His-hands,"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "sys-undertakes"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "tem"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Intro-dud:ion,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "despiciat.']"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "recollectionis'",
+        "quietis'",
+        "recollectionis"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "SoUloquia,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "Sfl/)."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "caliJt*drQWsi-ness'"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "half-in-strud:ed",
+        "commu-",
+        "nicate"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "ill-instru(5led"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Peregrinación"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "sub-je(5l?"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "'Introduxit"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "plateas",
+        "quaeram"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "tew"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "‘Introduxit"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "lacrymatus"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "per-fecftly"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "5yjnalTy~^ther...suffiHSg^",
+        "w-hi€-h-J~will"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "gu."
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "spirit-ualized—before"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "schol.;",
+        "schol.",
+        "schol.",
+        "schol."
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "after-effed:s"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "U'lfey"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "camarin",
+        "belongingto",
+        "akingora"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "plateas",
+        "quasram"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "Lasti"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "peteiit"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "estandose",
+        "mudandose",
+        "aca;",
+        "quedandose",
+        "verdadero",
+        "justicia,",
+        "alguna",
+        "salir"
+      ],
+      "n": 10
+    },
+    {
+      "block": 739,
+      "words": [
+        "uncon-"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "trollable"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "superna-"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "possjJbJklorjjj__adlil£-rin",
+        "Jesh;"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "pues"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "the_^gjreat_.gji:a££S-XiaiiLairied"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "muchTime",
+        "and^id"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Ufe^",
+        "Exd,"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "punishmentfor",
+        "maypossibly"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "per-fedlion,"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "Tt"
+      ]
+    },
+    {
+      "block": 881,
+      "words": [
+        "re-flediion,"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "undefstanothis^so"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "everincreasing"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "V6ante"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "V6ante",
+        "mu6rame",
+        "ludgo."
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "entregue"
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "mys-",
+        "teries",
+        "^lory\"\"oMIis~name.",
+        "2ut^np_obstack-iiL"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "such^a."
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "fhaniber.",
+        "I'hls",
+        "ij^he"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "confesdm",
+        "squame,"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "adhaeret"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "andjmp^ossible",
+        "to^et"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "yoiJL^cquire",
+        "tHFlTrtuer^H~2Fa5Eis.e.",
+        "always^Fdwa^rfs;ahdr"
+      ]
+    }
+  ],
+  "corrections": 43,
+  "correctionList": [
+    {
+      "ocr": "Sainfe",
+      "reading": "Sainte"
+    },
+    {
+      "ocr": "Fuentc",
+      "reading": "Fuente"
+    },
+    {
+      "ocr": "Fucnte",
+      "reading": "Fuente"
+    },
+    {
+      "ocr": "iind",
+      "reading": "und"
+    },
+    {
+      "ocr": "contemplativcs",
+      "reading": "contemplatives"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "w^ays.",
+      "reading": "ways."
+    },
+    {
+      "ocr": "ditficult",
+      "reading": "difficult"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "dehvers",
+      "reading": "delivers"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "torgot",
+      "reading": "forgot"
+    },
+    {
+      "ocr": "lierself",
+      "reading": "herself"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xili",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "aftective",
+      "reading": "affective"
+    },
+    {
+      "ocr": "diliglt",
+      "reading": "diligit"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "tloods",
+      "reading": "floods"
+    },
+    {
+      "ocr": "Judai",
+      "reading": "Juda"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "Liff",
+      "reading": "Lift"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "w^ishing",
+      "reading": "wishing"
+    },
+    {
+      "ocr": "xxvili",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "vili",
+      "reading": "viii"
+    },
+    {
+      "ocr": "dlligit",
+      "reading": "diligit"
+    },
+    {
+      "ocr": "M^y",
+      "reading": "My"
+    },
+    {
+      "ocr": "otfend",
+      "reading": "offend"
+    },
+    {
+      "ocr": "prophetie",
+      "reading": "prophetic"
+    },
+    {
+      "ocr": "The^e",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "conteniplatives",
+      "reading": "contemplatives"
+    },
+    {
+      "ocr": "v^ill",
+      "reading": "vill"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "v^^e",
+      "reading": "ve"
+    },
+    {
+      "ocr": "aftected",
+      "reading": "affected"
+    },
+    {
+      "ocr": "xvli",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "W^orks).",
+      "reading": "Works)."
+    },
+    {
+      "ocr": "Antlphon",
+      "reading": "Antiphon"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    }
+  ],
+  "text": "data/texts/ia-interiorcastleor00tere-hd.txt",
+  "sha256": "e2b6f6e4404b14c4ae44b8ce6477e5bcfcf5753a4a12d91bae2f624e44640eff",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Adorans",
+    "Algar",
+    "Ambula",
+    "Anastasio",
+    "Anderlecht",
+    "Areopagitical",
+    "Carillo",
+    "Cereso",
+    "Chriatian",
+    "Christusque",
+    "Cyprien",
+    "Desiderio",
+    "Dilatasti",
+    "Discedite",
+    "Drane",
+    "Eamus",
+    "Ebrietatem",
+    "Excl",
+    "Faciamus",
+    "Goix",
+    "Hollings",
+    "Hurtado",
+    "Illusionary",
+    "Interiour",
+    "Lluch",
+    "Ludolphus",
+    "Magnitudinis",
+    "Maneant",
+    "Moradas",
+    "Moyano",
+    "Muchas",
+    "Nescitis",
+    "Paraclitus",
+    "Pluit",
+    "Potusque",
+    "Pradanos",
+    "Relictis",
+    "Respiciensque",
+    "Resurreccion",
+    "Saulus",
+    "Stanbrook",
+    "Teresiano",
+    "Thorold",
+    "Tireza",
+    "Toscano",
+    "Transverberation",
+    "Tratado",
+    "Venio",
+    "Vitte",
+    "Vivir",
+    "Vuestro",
+    "Yanguas",
+    "abscondita",
+    "activus",
+    "advertently",
+    "afflictione",
+    "afflictus",
+    "antojo",
+    "apertisque",
+    "arcabuz",
+    "arenam",
+    "argumentosa",
+    "aunque",
+    "bibamus",
+    "bibiturus",
+    "bueno",
+    "buscarte",
+    "cellam",
+    "cellaria",
+    "cellulis",
+    "cibus",
+    "clack",
+    "cocoon",
+    "commendaverunt",
+    "condense",
+    "credituri",
+    "crucifigi",
+    "cuando",
+    "debuimus",
+    "decursus",
+    "deservisti",
+    "desideravi",
+    "dilatasti",
+    "discourseth",
+    "escrito",
+    "fecimus",
+    "filbert",
+    "fuera",
+    "fuerza",
+    "grano",
+    "illusionary",
+    "inestimabiles",
+    "intretis",
+    "lambere",
+    "lambuerint",
+    "levanta",
+    "llegan",
+    "luego",
+    "maledicti",
+    "manducabant",
+    "manducare",
+    "meditantes",
+    "misma",
+    "moriamur",
+    "movearis",
+    "movimento",
+    "muestran",
+    "naci",
+    "ninguna",
+    "nombre",
+    "ojos",
+    "otro",
+    "palmito",
+    "papel",
+    "passivus",
+    "pelota",
+    "pensado",
+    "petatis",
+    "pide",
+    "plantatum",
+    "ponen",
+    "porci",
+    "postrer",
+    "predeliction",
+    "puesto",
+    "quaeretur",
+    "rayos",
+    "relampago",
+    "respectione",
+    "retibus",
+    "ruido",
+    "secus",
+    "sensibilis",
+    "separabis",
+    "servabit",
+    "siliquis",
+    "sobriam",
+    "soly",
+    "statuam",
+    "steteruntque",
+    "theriac",
+    "tienen",
+    "timet",
+    "todo",
+    "trueno",
+    "tuba",
+    "tween",
+    "vacillate",
+    "veces",
+    "vinariam",
+    "vivir",
+    "vuelo"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 83917,
+    "unknown": 120,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9255,
+      "tesseract": 530
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 87
+      },
+      "completeness": {
+        "ocr2Words": 83593,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9,
+          275
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 83917,
+        "ratio": 1.0039,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 83917,
+        "unread": 120,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 83681,
+        "unread": 114,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "la": {
+        "name": "Latin",
+        "words": 115,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.9913
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 74,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.9865
+      },
+      "fr": {
+        "name": "French",
+        "words": 58,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.931
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      6,
+      305
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [
+      {
+        "what": "the index",
+        "leaves": [
+          306,
+          312
+        ],
+        "pages": "301-307"
+      }
+    ],
+    "handFixes": 0,
+    "verifiedWords": 152,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 25,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "omitted": [
+    {
+      "what": "the index",
+      "leaves": [
+        306,
+        312
+      ],
+      "pages": "301-307"
+    }
+  ]
+}

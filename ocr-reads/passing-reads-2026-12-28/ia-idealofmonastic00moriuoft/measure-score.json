@@ -1,0 +1,173 @@
+{
+ "edition": "ia-idealofmonastic00moriuoft",
+ "ia": "idealofmonastic00moriuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 44783,
+  "unknown": 67,
+  "readRate": 0.9985,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5926,
+   "tesseract": 87
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 235
+   },
+   "completeness": {
+    "ocr2Words": 44556,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     6
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 44783,
+    "ratio": 1.0051,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 44782,
+    "unread": 67,
+    "readRate": 0.9985
+   },
+   "grc": {
+    "words": 1,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 44635,
+    "unread": 65,
+    "readByList": 0,
+    "readRate": 0.9985
+   },
+   "la": {
+    "name": "Latin",
+    "words": 118,
+    "unread": 2,
+    "readByList": 19,
+    "readRate": 0.9831
+   },
+   "fr": {
+    "name": "French",
+    "words": 29,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   227
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 176,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "obedientice": 2,
+  "L'Ideal": 1,
+  "Carnm": 1,
+  "bstat": 1,
+  "Gueranger": 1,
+  "ceterna": 1,
+  "praedicans": 1,
+  "Ge-hennam": 1,
+  "ceternam": 1,
+  "Tritheme": 1,
+  "lacri-marum": 1,
+  "volui": 1,
+  "ccenobiis": 1,
+  "praeesse": 1,
+  "debeat": 1,
+  "bracldum": 1,
+  "ccenobitarum": 1,
+  "Pcnitentiam": 1,
+  "Mortificate": 1,
+  "Littre": 1,
+  "pec-catorwn": 1,
+  "christiance": 1,
+  "Eom": 1,
+  "illuminammi": 1,
+  "vestrce": 1,
+  "apos-tolicus—was": 1,
+  "mvunt": 1,
+  "Precheurs": 1,
+  "communicatione": 1,
+  "do-minicum": 1,
+  "intermitti": 1,
+  "accepistis": 1,
+  "redact": 1,
+  "credidit": 1,
+  "gaudiis": 1,
+  "frac-tionis": 1,
+  "chorumfundati": 1,
+  "sollemnis": 1,
+  "cantarent.1": 1,
+  "prcedicationem": 1,
+  "Etude": 1,
+  "Canlare": 1,
+  "utpossim": 1,
+  "can-tare": 1,
+  "solli-citus": 1,
+  "unassthetic": 1,
+  "man-ducabis": 1,
+  "divince": 1,
+  "recreare": 1,
+  "debeant": 1,
+  "enseignement": 1,
+  "superieur": 1,
+  "large-mindedness,isto": 1,
+  "sym-pcectce": 1,
+  "IcRtitia": 1,
+  "Icetificat": 1,
+  "Sainte-C£cile": 1,
+  "Sainte-Cecile": 1,
+  "Vinece": 1,
+  "Icetus": 1,
+  "qucerit": 1,
+  "adula-tionis": 1,
+  "con-fessio": 1,
+  "quodvelpossitamittere": 1,
+  "qucerere": 1,
+  "attrectent": 1
+ }
+}

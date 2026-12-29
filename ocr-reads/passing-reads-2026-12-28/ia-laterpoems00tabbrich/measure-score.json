@@ -1,0 +1,100 @@
+{
+ "edition": "ia-laterpoems00tabbrich",
+ "ia": "laterpoems00tabbrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 4876,
+  "unknown": 16,
+  "readRate": 0.9967,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1229,
+   "tesseract": 15
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "completeness": {
+    "ocr2Words": 5103,
+    "shortLeaves": [],
+    "leavesLostText": [
+     125
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 4876,
+    "ratio": 0.9555,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 4876,
+    "unread": 16,
+    "readRate": 0.9967
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 4876,
+    "unread": 16,
+    "readByList": 0,
+    "readRate": 0.9967
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   131
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "overdue": 3,
+  "Extremis": 1,
+  "O'ercome": 1,
+  "Sternum": 1,
+  "Wheatfield": 1,
+  "Noche": 1,
+  "Animula": 1,
+  "Mammy": 1,
+  "AndlasirelessSon": 1,
+  "Whate'erldo": 1,
+  "foamless": 1,
+  "whicker": 1,
+  "VjFor": 1,
+  "Suffuses": 1
+ }
+}

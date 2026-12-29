@@ -1,0 +1,631 @@
+{
+  "id": "ia-jesuschristtheki00lepiuoft",
+  "kind": "ocr-transcription",
+  "title": "Jesus Christ the king of our hearts : elevations on the most Sacred Heart of Jesus",
+  "author": "Alexis Henri Marie Lépicier",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "jesuschristtheki00lepiuoft",
+      "url": "https://archive.org/details/jesuschristtheki00lepiuoft",
+      "year": 1921,
+      "publisher": "New York : Benziger Brothers",
+      "ocr": "jesuschristtheki00lepiuoft_djvu.xml",
+      "ocrSha256": "c9a1fc06b49ed506238ab4dff20c598ba8e147da77eb35c2bda74f935905f68a",
+      "leaves": [
+        0,
+        277
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6336,
+          "tesseract": 129
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (129 of 6465 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 47300,
+  "unknownWords": 104,
+  "readRate": 0.9978,
+  "flaggedBlocks": 71,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "Invitatory,"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "IFmprftnf"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "©bstat."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Centrum"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Paray-le-Monjal,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "co-Redemptress"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "co-Redemp-tress"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Centrum"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "trum"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "epitomizes",
+        "abyssus;",
+        "deliciae"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "flimsiness"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "lesus",
+        "vator"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "bedizenments"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "caparisoned"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "UohnXII,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "derstood"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "sepulcher,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "ex-hort"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "\"Regnavit"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Judceorum\"",
+        "Nazarenus",
+        "Judceorum\""
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Nazarenus",
+        "Judceorum\""
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Abra-i"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "IPs."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "taedet,",
+        "Monitore",
+        "ecclesiast.,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "plebem"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Centrum"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "enchain"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Laziosi,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "urably"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "scien-tiae.”—“Heart"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "consolationis\""
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "fornax",
+        "caritatis.\""
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "cuius"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Convescens",
+        "edulium;"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "mium.\""
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "saturatum",
+        "attritum"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "ffCor",
+        "iustitice",
+        "receptaculum\"",
+        "victima"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "propitiatio"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "sepulcher!3"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "iLuke"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "\"Specio-sus"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "epithalamium"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "sepulcher,",
+        "sepulcher"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "abyssus\"",
+        "dignissimwn,"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Benizi,",
+        "Falconieri,",
+        "Calasanctius,"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "forti"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "misericordiae”;",
+        "qw"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "unhappi-"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "placencies"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "rior-King.",
+        "lApoc.",
+        "aMatth."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "fastuous"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "disheveled"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "sepulcher.",
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "sepulcher.",
+        "sepulcher.",
+        "sepulcher",
+        "sepulcher:"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "ternity",
+        "Benizi."
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Diuturnum",
+        "delectu",
+        "designantur",
+        "conferuntur"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "torically",
+        "témoignage",
+        "relatif"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Centrum"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Balaac,"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "vilifiers"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "inuendoes"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Nepi)"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "suffocate"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Uohn"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Annam",
+        "Ouganda"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "Okey."
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "citato."
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "Lepicier,",
+        "(awsk)"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "XXXIIl",
+      "reading": "XXXIIi"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "J^ord",
+      "reading": "Jord"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "celi",
+      "reading": "cell"
+    },
+    {
+      "ocr": "fiber",
+      "reading": "tiber"
+    },
+    {
+      "ocr": "Confra",
+      "reading": "Contra"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    }
+  ],
+  "text": "data/texts/ia-jesuschristtheki00lepiuoft.txt",
+  "sha256": "843865cc1ef7bef71dd41724737bf99a686ffdbf0b6ef2f61d63463d5e4880e7",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 47300,
+    "unknown": 104,
+    "readRate": 0.9978,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6336,
+      "tesseract": 129
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 412
+      },
+      "completeness": {
+        "ocr2Words": 46947,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 47300,
+        "ratio": 1.0075,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 47300,
+        "unread": 104,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 47301,
+        "unread": 104,
+        "readByList": 0,
+        "readRate": 0.9978
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      277
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D390: New York: Benziger Brothers, 1921; confirm on the title page"
+}

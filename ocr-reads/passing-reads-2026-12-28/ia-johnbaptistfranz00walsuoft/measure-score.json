@@ -1,0 +1,121 @@
+{
+ "edition": "ia-johnbaptistfranz00walsuoft",
+ "ia": "johnbaptistfranz00walsuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 44568,
+  "unknown": 38,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5820,
+   "tesseract": 46
+  },
+  "scripts": {
+   "latin": {
+    "words": 44568,
+    "unread": 38,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 44558,
+    "unread": 37,
+    "readByList": 0,
+    "readRate": 0.9992
+   },
+   "la": {
+    "name": "Latin",
+    "words": 5,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8
+   },
+   "fr": {
+    "name": "French",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   239
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 110,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "O'Reilly": 2,
+  "nth": 2,
+  "VHa": 1,
+  "iffi": 1,
+  "ft": 1,
+  "IflK": 1,
+  "fflK": 1,
+  "fflfc": 1,
+  "Innspriick": 1,
+  "Innsprtick": 1,
+  "prseluxit": 1,
+  "gtiardian": 1,
+  "Eegi": 1,
+  "Re-mmtio": 1,
+  "venialia": 1,
+  "ccepi": 1,
+  "nu": 1,
+  "r1ith": 1,
+  "funda": 1,
+  "ht7ed": 1,
+  "seternitatem": 1,
+  "1'Ignorante": 1,
+  "Armellini": 1,
+  "3Oth": 1,
+  "withhim": 1,
+  "considera-tionis": 1,
+  "Hungarico": 1,
+  "caeca": 1,
+  "daemonium": 1,
+  "haeresum": 1,
+  "super-naturalise": 1,
+  "gth": 1,
+  "thequestion": 1,
+  "ardente": 1,
+  "consumma-tionem": 1,
+  "Qth": 1
+ }
+}

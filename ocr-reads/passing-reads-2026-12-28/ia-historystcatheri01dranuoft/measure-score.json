@@ -1,0 +1,200 @@
+{
+ "edition": "ia-historystcatheri01dranuoft",
+ "ia": "historystcatheri01dranuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 151768,
+  "unknown": 92,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 14050,
+   "tesseract": 135
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 332
+   },
+   "completeness": {
+    "ocr2Words": 151161,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     30
+    ],
+    "leavesOutOfOrder": [
+     30,
+     120
+    ],
+    "outputWords": 151768,
+    "ratio": 1.004,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 151768,
+    "unread": 92,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 151513,
+    "unread": 88,
+    "readByList": 0,
+    "readRate": 0.9994
+   },
+   "it": {
+    "name": "Italian",
+    "words": 182,
+    "unread": 3,
+    "readByList": 32,
+    "readRate": 0.9835
+   },
+   "fr": {
+    "name": "French",
+    "words": 60,
+    "unread": 0,
+    "readByList": 8,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 9,
+    "unread": 1,
+    "readByList": 3,
+    "readRate": 0.8889
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   431
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 441,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 1,
+  "hyphenCheck": true,
+  "measured": "2026-12-26"
+ },
+ "unreadForms": {
+  "Bernabb": 5,
+  "Gigli's": 4,
+  "Burlamacchi's": 3,
+  "Serafmi": 2,
+  "Politi's": 1,
+  "pJ": 1,
+  "intronvable": 1,
+  "Tommaseo": 1,
+  "cPillustrazione": 1,
+  "Fabbri-cotti": 1,
+  "Bibliotcca": 1,
+  "Magm": 1,
+  "passagio": 1,
+  "Biblioteca": 1,
+  "ano": 1,
+  "Ranicro": 1,
+  "Capece-latro": 1,
+  "Jtalicarum": 1,
+  "xin": 1,
+  "delMercafo": 1,
+  "Serrate": 1,
+  "PoTtSL": 1,
+  "torregia": 1,
+  "L'aere": 1,
+  "tiara'd": 1,
+  "Carrocdo": 1,
+  "Nico-luccia": 1,
+  "J'acobi": 1,
+  "Teggkacci": 1,
+  "Atigusti": 1,
+  "qap": 1,
+  "Ixxxiii": 1,
+  "sempremai": 1,
+  "toacommoncentre": 1,
+  "Enghecti,1": 1,
+  "Ghetti's": 1,
+  "redo": 1,
+  "Laz-zarino": 1,
+  "decimasesta": 1,
+  "claustri": 1,
+  "fttnne": 1,
+  "sciipersero": 1,
+  "abile": 1,
+  "notabilities": 1,
+  "Katerincz": 1,
+  "oAo": 1,
+  "Carroctio": 1,
+  "Toface": 1,
+  "Guel-faccio": 1,
+  "Stste": 1,
+  "Incontrio": 1,
+  "Caffarini's": 1,
+  "Zassai": 1,
+  "iriys": 1,
+  "ATagistrato": 1,
+  "Malabrarica": 1,
+  "enforceth": 1,
+  "pazientamente": 1,
+  "introdusse": 1,
+  "Toldo's": 1,
+  "Bernabb's": 1,
+  "Agutus.1": 1,
+  "Bretigni": 1,
+  "contumeliae": 1,
+  "integument.2": 1,
+  "voile": 1,
+  "Graziosa": 1,
+  "paraitre": 1,
+  "forcee": 1,
+  "justifiee": 1,
+  "poe'te": 1,
+  "spatiosum": 1,
+  "piacevole": 1,
+  "Capecelatro's": 1,
+  "d'Elza": 1,
+  "Popo-lana": 1,
+  "Mauleon": 1,
+  "puzzo": 1,
+  "Glandevez": 1,
+  "prego": 1,
+  "Beaufort": 1,
+  "d'Alete": 1
+ }
+}

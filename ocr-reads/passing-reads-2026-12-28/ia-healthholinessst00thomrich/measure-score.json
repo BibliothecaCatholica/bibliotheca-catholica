@@ -1,0 +1,87 @@
+{
+ "edition": "ia-healthholinessst00thomrich",
+ "ia": "healthholinessst00thomrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 9090,
+  "unknown": 16,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1717,
+   "tesseract": 4
+  },
+  "scripts": {
+   "latin": {
+    "words": 9090,
+    "unread": 16,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 9081,
+    "unread": 16,
+    "readByList": 0,
+    "readRate": 0.9982
+   },
+   "fr": {
+    "name": "French",
+    "words": 9,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   89
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 49,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Empritnatur": 1,
+  "prat'st": 1,
+  "un-shakably": 1,
+  "mortifi-ascetic": 1,
+  "un-guardable": 1,
+  "Reli-chief": 1,
+  "tl": 1,
+  "cism": 1,
+  "middle-ener-gises": 1,
+  "self-hypnotisation": 1,
+  "impot": 1,
+  "iental": 1,
+  "treasur-able": 1,
+  "TlBl": 1,
+  "OFl": 1,
+  "UNIVERSil": 1
+ }
+}

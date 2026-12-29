@@ -1,0 +1,3 @@
+ia-holinessoflifebe00bona b051074a9088 23145 words, read rate 99.54%, 4 repairs, 81 flagged
+WARNING ia-holinessoflifebe00bona: the output has 23145 words, OCR-2 read 23006 (100.6%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: [6]; leaves where OCR-2 read a run of words that the chosen lines do not have: [6]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-holinessoflifebe00bona: 2 lines that look like body text were taken out as a running head or page number, on leaves [9, 21] (first: 'ii Holiness of Life'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

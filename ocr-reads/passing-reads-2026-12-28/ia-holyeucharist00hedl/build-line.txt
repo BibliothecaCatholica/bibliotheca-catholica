@@ -1,0 +1,3 @@
+ia-holyeucharist00hedl 992f2be3d723 108262 words, read rate 99.83%, 39 repairs, 120 flagged
+WARNING ia-holyeucharist00hedl: the output has 108262 words, OCR-2 read 107349 (100.8%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 1, 35, 123, 142]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-holyeucharist00hedl: 5 lines that look like body text were taken out as a running head or page number, on leaves [73, 181, 269, 273, 316] (first: '1 Catech. mystagogica V.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

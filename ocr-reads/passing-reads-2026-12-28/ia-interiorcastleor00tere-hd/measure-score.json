@@ -1,0 +1,179 @@
+{
+ "edition": "ia-interiorcastleor00tere-hd",
+ "ia": "interiorcastleor00tere",
+ "readGate": {
+  "gate": 0.995,
+  "words": 83975,
+  "unknown": 88,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9271,
+   "tesseract": 514
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 71
+   },
+   "completeness": {
+    "ocr2Words": 83593,
+    "shortLeaves": [],
+    "leavesLostText": [
+     9,
+     229,
+     275
+    ],
+    "outputWords": 83975,
+    "ratio": 1.0046,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 83975,
+    "unread": 88,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 83728,
+    "unread": 80,
+    "readByList": 0,
+    "readRate": 0.999
+   },
+   "la": {
+    "name": "Latin",
+    "words": 115,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.9913
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 74,
+    "unread": 3,
+    "readByList": 0,
+    "readRate": 0.9595
+   },
+   "fr": {
+    "name": "French",
+    "words": 58,
+    "unread": 4,
+    "readByList": 0,
+    "readRate": 0.931
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   6,
+   305
+  ],
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     306,
+     312
+    ],
+    "pages": "301-307"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 152,
+  "foreignWords": {},
+  "measured": "2026-12-17"
+ },
+ "unreadForms": {
+  "schol": 4,
+  "recollectionis": 2,
+  "Introduxit": 2,
+  "plateas": 2,
+  "sus": 2,
+  "V6ante": 2,
+  "Sk": 1,
+  "iri": 1,
+  "Therhe": 1,
+  "LettersYo": 1,
+  "illumi": 1,
+  "iof": 1,
+  "Bcguiar": 1,
+  "Tnterior": 1,
+  "Litograjia": 1,
+  "Térèse": 1,
+  "rn": 1,
+  "infin": 1,
+  "Deliciae": 1,
+  "peccavit": 1,
+  "csecus": 1,
+  "custodierit": 1,
+  "Constiiut": 1,
+  "cupiebat": 1,
+  "implere": 1,
+  "tachment": 1,
+  "obstrud": 1,
+  "tem": 1,
+  "despiciat": 1,
+  "quietis": 1,
+  "SoUloquia": 1,
+  "Sfl": 1,
+  "commu": 1,
+  "nicate": 1,
+  "nn": 1,
+  "Peregrinación": 1,
+  "quaeram": 1,
+  "tew": 1,
+  "lacrymatus": 1,
+  "gu": 1,
+  "U'lfey": 1,
+  "camarin": 1,
+  "belongingto": 1,
+  "akingora": 1,
+  "quasram": 1,
+  "Lasti": 1,
+  "peteiit": 1,
+  "estandose": 1,
+  "mudandose": 1,
+  "aca": 1,
+  "quedandose": 1,
+  "verdadero": 1,
+  "justicia": 1,
+  "alguna": 1,
+  "salir": 1,
+  "sobre": 1,
+  "presteza": 1,
+  "uncon": 1,
+  "trollable": 1,
+  "superna": 1,
+  "Jesh": 1,
+  "Jio": 1,
+  "pues": 1,
+  "muchTime": 1,
+  "Ufe": 1,
+  "Exd": 1,
+  "punishmentfor": 1,
+  "maypossibly": 1,
+  "Tt": 1,
+  "everincreasing": 1,
+  "mu6rame": 1,
+  "ludgo": 1,
+  "entregue": 1,
+  "mys": 1,
+  "teries": 1,
+  "fhaniber": 1,
+  "I'hls": 1,
+  "confesdm": 1,
+  "squame": 1,
+  "adhaeret": 1
+ }
+}

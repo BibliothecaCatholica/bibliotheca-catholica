@@ -1,0 +1,452 @@
+{
+  "id": "ia-ladypovertyxiiic00giovrich",
+  "kind": "ocr-transcription",
+  "title": "The Lady Poverty (Sacrum Commercium)",
+  "author": "tr. Montgomery Carmichael",
+  "rights": "Public domain in the USA. First published 1901; the scanned printing is of 1901.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ladypovertyxiiic00giovrich",
+      "url": "https://archive.org/details/ladypovertyxiiic00giovrich",
+      "year": 1901,
+      "publisher": "London : J. Murray",
+      "ocr": "ladypovertyxiiic00giovrich_djvu.xml",
+      "ocrSha256": "52a0c8895811110c82f8903bec0703a43cabb6380d789ec330dd8231ebf81809",
+      "leaves": [
+        0,
+        271
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4255,
+          "tesseract": 20
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 82 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (20 of 4275 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 19199,
+  "unknownWords": 50,
+  "readRate": 0.9974,
+  "flaggedBlocks": 40,
+  "flagged": [
+    {
+      "block": 27,
+      "words": [
+        "Keligious"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Keligious"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Self-indul-gence"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "-»/r»i",
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Passerini.\"1"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "conscriptum",
+        "Capuccinorum",
+        "Praeposito.\""
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Poverta"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Poverta"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Vocabolario"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Fourteenth-Cen-tury"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Valli-cellian"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Poverta.",
+        "\"Medi-tazione"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Vin-cenzian"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "\"AnalectaFranciseaiia,\""
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Poverta,\"",
+        "\"Giornale"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Pére"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Vitse"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "d'Alen^on,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Casana-tensis.1"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Concor-dantise"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "lectorhumanissime,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Jwie"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "potria"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "xn."
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Ixxiu."
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "xxm."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "may'st",
+        "IVt"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Ixxxvii."
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "commissuram"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Ixxxii."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "J°4bxxix-of"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "youhave"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "JeTr;xx-and"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "CaTn^vi-came",
+        "Jer'xiiL"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "3*in6gs",
+        "wjtk"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Poverta."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "autorita\"),"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "sustentari,\""
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "JEgidius"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "nonth",
+        "•fcCUJW",
+        "r%|D/-»i"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "rari",
+      "reading": "ran"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    }
+  ],
+  "text": "data/texts/ia-ladypovertyxiiic00giovrich.txt",
+  "sha256": "47a28d85dfa4a263620f6b34ae65b9514c647820fb2c484f202f92071b73926d",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accademici",
+    "Adjuncta",
+    "Albemarle",
+    "Alinconiensi",
+    "Allegoria",
+    "Alvisi",
+    "Bacchi",
+    "Bibliografia",
+    "Bollandiana",
+    "Brunet",
+    "Casanatese",
+    "Cino",
+    "Codicum",
+    "Collezione",
+    "Crusca",
+    "Danteschi",
+    "Dantesco",
+    "Edoardo",
+    "Edouard",
+    "Eduardo",
+    "Enrico",
+    "Fanfani",
+    "Fisherfolk",
+    "Francescane",
+    "Giaccherino",
+    "Giacoma",
+    "Helpmeet",
+    "Kleinbub",
+    "Lega",
+    "Lexicographer",
+    "Meditazione",
+    "Millesimo",
+    "Minocchi",
+    "Mistiche",
+    "Noterelle",
+    "Olschki",
+    "Parmensis",
+    "Povertade",
+    "Razzolini",
+    "Sacrorum",
+    "Scartazzini",
+    "Scrittura",
+    "Secolo",
+    "Shulamite",
+    "Testo",
+    "Ubaldo",
+    "Vallicellianus",
+    "Variorum",
+    "Vincenza",
+    "citati",
+    "composuit",
+    "curante",
+    "dagli",
+    "devotum",
+    "diretta",
+    "ducentesimo",
+    "gia",
+    "idolise",
+    "ignobly",
+    "immittit",
+    "intitulavit",
+    "lezione",
+    "libellum",
+    "liberali",
+    "minuta",
+    "misera",
+    "nobilitade",
+    "obitum",
+    "opprest",
+    "panni",
+    "penuria",
+    "pianse",
+    "priva",
+    "rudis",
+    "salse",
+    "septimo",
+    "strenuus",
+    "tatis",
+    "versi",
+    "versione",
+    "vestimentum",
+    "vigesimo"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 19199,
+    "unknown": 50,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4255,
+      "tesseract": 20
+    },
+    "scripts": {
+      "latin": {
+        "words": 19199,
+        "unread": 50,
+        "readRate": 0.9974
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 19192,
+        "unread": 50,
+        "readByList": 0,
+        "readRate": 0.9974
+      },
+      "it": {
+        "name": "Italian",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      271
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 82,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D030: London: John Murray, 1901; confirm on the title page"
+}

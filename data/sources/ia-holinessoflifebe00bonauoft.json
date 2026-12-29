@@ -1,0 +1,675 @@
+{
+  "id": "ia-holinessoflifebe00bonauoft",
+  "kind": "ocr-transcription",
+  "title": "Holiness of life : being St. Bonaventure's treatise De perfectione vitæ ad sorores",
+  "author": "Bonaventure",
+  "rights": "Public domain in the USA. First published 1928; the scanned printing is of 1928.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "holinessoflifebe00bonauoft",
+      "url": "https://archive.org/details/holinessoflifebe00bonauoft",
+      "year": 1928,
+      "publisher": "St. Louis, Mo. ; London : B. Herder book co",
+      "ocr": "holinessoflifebe00bonauoft_djvu.xml",
+      "ocrSha256": "c6bed26407accc540a8eee7545f40cbbb89c62a11c44fe9aac60155c4c8345b6",
+      "leaves": [
+        0,
+        155
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3385,
+          "tesseract": 37
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (37 of 3422 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23305,
+  "unknownWords": 108,
+  "readRate": 0.9954,
+  "flaggedBlocks": 78,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Romig"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "nido",
+        "mnete-i"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Ludovici,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Hohveck,"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Ludovici,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Glcnnon,",
+        "Ludovici"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Famosissimus."
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Bagnorea",
+        "Haymon"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "exegete"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "voking"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Mollitor,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "delimitated",
+        "Cap-ilular"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Costello,",
+        "Costello"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "\"Solilo-quium,\""
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "tary",
+        "\"Breviloquium\""
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "\"Breviloquium.\""
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Quarrachi"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Quarrachi"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "\"Soliloquium\""
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "inal-Bishop"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "proclivities"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Ixxvi,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "ating"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Soliloquium,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Sq.]"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "pov"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "astery"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Almsg.,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "portance"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "chatterboxes,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Agathon"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Memorab.,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Medit."
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "paean"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "sq.;"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "execu-"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "spentest"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "cfr."
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Lomb."
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "filment"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "tuous"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Prosloq."
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Prosloq."
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Prosloq."
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "sq.",
+        "sq.",
+        "sq.,",
+        "sq.",
+        "sq."
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "sq.,",
+        "sq.,",
+        "sq.,",
+        "Mc-",
+        "sq.,",
+        "sq.;",
+        "sq.;",
+        "sq.;"
+      ],
+      "n": 14
+    },
+    {
+      "block": 406,
+      "words": [
+        "sq.;",
+        "sq.;",
+        "sq.;",
+        "sq.;",
+        "sq."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Costello,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "sq.;"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Parme,"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "sq.;"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "sq.",
+        "sq,"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "sq.,",
+        "sq."
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "sq.;"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "sq.;",
+        "sq."
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "Sern",
+      "reading": "Sem"
+    },
+    {
+      "ocr": "clines",
+      "reading": "dines"
+    },
+    {
+      "ocr": "Ecclesiastieus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "Ecclcsiasticus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "Ecclcsiasticus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "Dcut",
+      "reading": "Deut"
+    },
+    {
+      "ocr": "Ecclcsiasticus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "Threcfold",
+      "reading": "Threefold"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Angclus",
+      "reading": "Angelus"
+    }
+  ],
+  "text": "data/texts/ia-holinessoflifebe00bonauoft.txt",
+  "sha256": "b6fa42a9f28b58c44b126c5bd4c2b355f4f178a8f07466a950bd34f0c8aed4f0",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23305,
+    "unknown": 108,
+    "readRate": 0.9954,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3385,
+      "tesseract": 37
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 189
+      },
+      "completeness": {
+        "ocr2Words": 22993,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [
+          146
+        ],
+        "outputWords": 23305,
+        "ratio": 1.0136,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23305,
+        "unread": 108,
+        "readRate": 0.9954
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23305,
+        "unread": 108,
+        "readByList": 0,
+        "readRate": 0.9954
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      155
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 13,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E135: St. Louis, Mo.; London: B. Herder book co, 1928; confirm on the title page"
+}

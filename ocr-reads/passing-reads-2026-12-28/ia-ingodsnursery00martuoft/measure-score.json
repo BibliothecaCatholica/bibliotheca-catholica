@@ -1,0 +1,200 @@
+{
+ "edition": "ia-ingodsnursery00martuoft",
+ "ia": "ingodsnursery00martuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 48946,
+  "unknown": 99,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 85,
+   "archive.org": 6280
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 188
+   },
+   "completeness": {
+    "ocr2Words": 48703,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     11,
+     254
+    ],
+    "leavesOutOfOrder": [
+     254
+    ],
+    "outputWords": 48946,
+    "ratio": 1.005,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 48945,
+    "unread": 99,
+    "readRate": 0.998
+   },
+   "grc": {
+    "words": 1,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 48934,
+    "unread": 99,
+    "readByList": 0,
+    "readRate": 0.998
+   },
+   "fr": {
+    "name": "French",
+    "words": 8,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 3,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   259
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 220,
+  "foreignWords": {},
+  "droppedBodyLines": 5,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Men-andrion": 5,
+  "Menan-drion": 3,
+  "Mycale": 3,
+  "Achaean": 2,
+  "TwENTY-FlRSTER": 1,
+  "coercendam": 1,
+  "actualization": 1,
+  "0vpa": 1,
+  "ovtcer": 1,
+  "corpselike": 1,
+  "Laelius": 1,
+  "Srj": 1,
+  "oyre": 1,
+  "aeterno": 1,
+  "sacratum": 1,
+  "taph": 1,
+  "habeatis": 1,
+  "aput": 1,
+  "Patro-klos": 1,
+  "Opoeis": 1,
+  "virilizing": 1,
+  "Halexandrarann": 1,
+  "Pm": 1,
+  "ance": 1,
+  "m'lady": 1,
+  "avos": 1,
+  "e'ya": 1,
+  "AXXa": 1,
+  "irif": 1,
+  "Sextiae.1": 1,
+  "rehabili": 1,
+  "piatory": 1,
+  "liantly-stuccoed": 1,
+  "ruddily": 1,
+  "munerative": 1,
+  "diffi": 1,
+  "papier-mack": 1,
+  "pronia": 1,
+  "uelato": 1,
+  "animad-uertendis": 1,
+  "siue": 1,
+  "reuoluuntur": 1,
+  "pomade": 1,
+  "papauera": 1,
+  "olentes.1": 1,
+  "silet": 1,
+  "uidi": 1,
+  "jEneid": 1,
+  "agitat": 1,
+  "tan-gunt": 1,
+  "inscia": 1,
+  "Descendam": 1,
+  "mag-norum": 1,
+  "lesum": 1,
+  "forsan": 1,
+  "pulcherrima": 1,
+  "everthing": 1,
+  "toga'd": 1,
+  "Malgrd": 1,
+  "vancing": 1,
+  "tendebant-que": 1,
+  "Orrels-try": 1,
+  "rudi-mentery": 1,
+  "bounderish": 1,
+  "irrespon-sib": 1,
+  "lus": 1,
+  "sacristanship": 1,
+  "lepov": 1,
+  "tretemps": 1,
+  "Abono-teichus": 1,
+  "Menan-drion’s": 1,
+  "clichd": 1,
+  "untra": 1,
+  "Menan": 1,
+  "drion": 1,
+  "self-bom": 1,
+  "Mithro-beches": 1,
+  "trickster": 1,
+  "mise-en-scdne": 1,
+  "andrion": 1,
+  "Bacchy-lides": 1,
+  "Paph-lagonian": 1,
+  "Mycal6": 1,
+  "Bacchy": 1,
+  "aprte": 1,
+  "montory": 1,
+  "englobed": 1,
+  "Hermoti-mus": 1,
+  "gangrened": 1,
+  "generallie": 1
+ }
+}

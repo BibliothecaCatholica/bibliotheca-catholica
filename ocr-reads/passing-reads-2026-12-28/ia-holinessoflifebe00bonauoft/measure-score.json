@@ -1,0 +1,132 @@
+{
+ "edition": "ia-holinessoflifebe00bonauoft",
+ "ia": "holinessoflifebe00bonauoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23306,
+  "unknown": 107,
+  "readRate": 0.9954,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3388,
+   "tesseract": 34
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 189
+   },
+   "completeness": {
+    "ocr2Words": 22993,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [
+     146
+    ],
+    "outputWords": 23306,
+    "ratio": 1.0136,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23306,
+    "unread": 107,
+    "readRate": 0.9954
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23306,
+    "unread": 107,
+    "readByList": 0,
+    "readRate": 0.9954
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   155
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 13,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "sq": 54,
+  "Ludovici": 3,
+  "Costello": 3,
+  "Breviloquium": 3,
+  "Prosloq": 3,
+  "Quarrachi": 2,
+  "Soliloquium": 2,
+  "Romig": 1,
+  "RiHfr": 1,
+  "Hohveck": 1,
+  "Glcnnon": 1,
+  "Famosissimus": 1,
+  "Lk": 1,
+  "Bagnorea": 1,
+  "Haymon": 1,
+  "exegete": 1,
+  "voking": 1,
+  "Mollitor": 1,
+  "delimitated": 1,
+  "Cap-ilular": 1,
+  "Solilo-quium": 1,
+  "tary": 1,
+  "inal-Bishop": 1,
+  "proclivities": 1,
+  "Ixxvi": 1,
+  "ating": 1,
+  "Sq": 1,
+  "pov": 1,
+  "astery": 1,
+  "Almsg": 1,
+  "portance": 1,
+  "chatterboxes": 1,
+  "Agathon": 1,
+  "Memorab": 1,
+  "Medit": 1,
+  "paean": 1,
+  "execu": 1,
+  "spentest": 1,
+  "cfr": 1,
+  "Lomb": 1,
+  "filment": 1,
+  "tuous": 1,
+  "Mc": 1,
+  "Parme": 1
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "edition": "ia-joanofarc0000bell",
+ "ia": "joanofarc0000bell",
+ "readGate": {
+  "gate": 0.995,
+  "words": 21853,
+  "unknown": 44,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3014,
+   "tesseract": 18
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 4
+   },
+   "completeness": {
+    "ocr2Words": 21960,
+    "shortLeaves": [],
+    "leavesLostText": [
+     134
+    ],
+    "leavesOutOfOrder": [
+     10
+    ],
+    "outputWords": 21853,
+    "ratio": 0.9951,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 21853,
+    "unread": 44,
+    "readRate": 0.998
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 21853,
+    "unread": 44,
+    "readByList": 0,
+    "readRate": 0.998
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   137
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 62,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Seguin": 4,
+  "Yf": 3,
+  "Checy": 3,
+  "Sf": 2,
+  "D'Aulnon": 2,
+  "Yr-v/Y": 1,
+  "YYfY": 1,
+  "IftH-ir": 1,
+  "P44vVi": 1,
+  "Vy": 1,
+  "sXf": 1,
+  "fv": 1,
+  "xft": 1,
+  "ilXr": 1,
+  "f'Vv": 1,
+  "VO'v": 1,
+  "ft": 1,
+  "trickster": 1,
+  "Neufchateau": 1,
+  "Coutes": 1,
+  "provisionment": 1,
+  "caltrop": 1,
+  "bivouacked": 1,
+  "unhelmeted": 1,
+  "outnumbering": 1,
+  "beflagged": 1,
+  "Alencon": 1,
+  "Crepy": 1,
+  "TEchelle": 1,
+  "Valery": 1,
+  "jJV": 1,
+  "frHZ": 1,
+  "tv": 1,
+  "pV": 1,
+  "Vy...1": 1
+ }
+}

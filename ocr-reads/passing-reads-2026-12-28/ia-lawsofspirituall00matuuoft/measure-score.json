@@ -1,0 +1,117 @@
+{
+ "edition": "ia-lawsofspirituall00matuuoft",
+ "ia": "lawsofspirituall00matuuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 57677,
+  "unknown": 50,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6547,
+   "tesseract": 19
+  },
+  "scripts": {
+   "latin": {
+    "words": 57677,
+    "unread": 50,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 57677,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   315
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "characterless": 2,
+  "Fcp": 2,
+  "fDmtTJEht": 1,
+  "buiJLASTICATE": 1,
+  "SCHOLASTICATe": 1,
+  "SCKULASTiCATE": 1,
+  "ihil": 1,
+  "yottzt": 1,
+  "Anndelensis": 1,
+  "gi": 1,
+  "I4g": 1,
+  "suffuses": 1,
+  "roominess": 1,
+  "suf": 1,
+  "exhaustless": 1,
+  "Christianise": 1,
+  "fufilment": 1,
+  "deteriorates": 1,
+  "self-depreciative": 1,
+  "onesided": 1,
+  "anaesthetics": 1,
+  "atrophy": 1,
+  "crystallise": 1,
+  "manipulate": 1,
+  "antivivisection": 1,
+  "ruat": 1,
+  "outreaches": 1,
+  "ougnt": 1,
+  "ised": 1,
+  "ghostlike": 1,
+  "emascu": 1,
+  "partizan": 1,
+  "athrob": 1,
+  "Barabas": 1,
+  "willess": 1,
+  "EdmundV": 1,
+  "Hagiography": 1,
+  "Church-Umty": 1,
+  "Ob-servanceand": 1,
+  "Ophthalmologist": 1,
+  "Polytechnic": 1,
+  "xplanation": 1,
+  "Vincentians": 1,
+  "WYATT-DAVIES": 1,
+  "PARLEZ-VOUS": 1,
+  "Illustrepar": 1,
+  "Sheehan": 1,
+  "Dissertatiunculae": 1
+ }
+}

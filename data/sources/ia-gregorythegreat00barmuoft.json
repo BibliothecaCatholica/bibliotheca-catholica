@@ -1,0 +1,807 @@
+{
+  "id": "ia-gregorythegreat00barmuoft",
+  "kind": "ocr-transcription",
+  "title": "Gregory the Great",
+  "author": "J. (James) Barmby",
+  "rights": "Public domain in the USA. First published 1879; the scanned printing is of 1879.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "gregorythegreat00barmuoft",
+      "url": "https://archive.org/details/gregorythegreat00barmuoft",
+      "year": 1879,
+      "publisher": "London : Society for Promoting Christian Knowledge, published under the direction of the Tract Committee",
+      "ocr": "gregorythegreat00barmuoft_djvu.xml",
+      "ocrSha256": "4d7dd3f6f399507a3333ed3ee3426c451f8a18ff935c081839bbb28eac488f3a",
+      "leaves": [
+        0,
+        225
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6519,
+          "tesseract": 52
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 6571 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 55288,
+  "unknownWords": 180,
+  "readRate": 0.9967,
+  "flaggedBlocks": 91,
+  "flagged": [
+    {
+      "block": 24,
+      "words": [
+        "Istrian"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Iladrianus"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Brunehild"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Mauricius",
+        "Leontia",
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Libertinus"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "aggrandise",
+        "doxy;"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Heru-lian"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Silverius,",
+        "Mopsuesta,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Salian",
+        "Carrarich"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Theodemir",
+        "Reccared,",
+        "Ostrogothic"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "2ndly,",
+        "3rdly,",
+        "Pneneste,",
+        "Albanum;"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Istrian"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Silvia",
+        "Tarsilla",
+        "Silvia"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Tarsilla,",
+        "Gordiana,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "unimpressible",
+        "Gordiana,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "fervency,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "palpability",
+        "abbat",
+        "abbat"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Silvia,",
+        "abbat"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "(Mauricius,",
+        "Septiform"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "j°ys",
+        "Iviii.",
+        "Ixix."
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Istrian",
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "pro-mulged"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Aptunga)",
+        "traditor,\"",
+        "Majorinus,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "abbat"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "abbat",
+        "Libertinus,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Episcopius,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "abbat"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "A^aximinianus,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Maximinianus,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "addiction"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Maurilio,",
+        "Georgius,",
+        "Georgius,",
+        "Maurilio"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Nepte"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Reccared",
+        "Hadrianus—",
+        "viev"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Reccared,",
+        "Visigothic",
+        "Reccared,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "adjudi"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Hadrianus,",
+        "Larissa;",
+        "Justiniana"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "addiction"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "briberies,",
+        "adjudication",
+        "Maximinianus,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "plainants"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Antharis,",
+        "\"Antharis's",
+        "reprisal,",
+        "Arnulph,",
+        "Arnulph,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Alexan"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "satiat-ting"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Brunehild"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Aella,"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "\"Locusta"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Salian",
+        "utilize",
+        "Brunehild",
+        "Brunhaut),",
+        "Dielbert"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "prisonment.",
+        "perturb"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Brunehild,",
+        "Leontia,",
+        "Brunehild,",
+        "Leontia,",
+        "adulating",
+        "Brunehild,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "viridity",
+        "Brunehild",
+        "Brunehild,",
+        "abbat",
+        "Syagrius,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Brunehild's",
+        "Brune-hild",
+        "impojtant",
+        "ranjge_oLhis",
+        "wasThe"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "abbat,",
+        "Brune-hild,"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "abbat"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Antharis,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Leontia"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Mauricius",
+        "Mau-ricius",
+        "Leontia,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Leontia,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Mauricius,",
+        "vilifies"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Leontia.",
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Leontia",
+        "Leontia."
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Mauricius",
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "abbat",
+        "Adaloaldus,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "\"planeta\"",
+        "planeta",
+        "planeta",
+        "Vestiarium"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "phylactery"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Centumcelloc",
+        "Libertinus",
+        "Milman'i,"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Centumcellae"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Luminosa,",
+        "Zemar-chus,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Libertinus,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Achsah,",
+        "Antharis,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Mauricius"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "plectrum,",
+        "abstinent,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Romula,",
+        "Romula."
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "abbreviate",
+        "Ordinarium",
+        "Binterin",
+        "Liturgicus)"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Toleton.,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Sapphic",
+        "tenuatur",
+        "optime;",
+        "Conditor;"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "ccBritnonioruni),",
+        "(Orphanotrophium),",
+        "Martene1)",
+        "Lydian,",
+        "Misco-Lydian,",
+        "\"plagal\"",
+        "Hypo-Lydian,",
+        "Hypo-Misco-Lydian,"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Ambrosii.]"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Martene,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "pur-poj^TheJ^",
+        "aj3cetic_tyj£e^a^"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "plherjiiinds,",
+        "thjeJmportant"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "inscrutability"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "nullified?"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "manumitting"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "oppugnancies,"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Revenna."
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Mauricius."
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Reccared"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Istrian"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Hadrianus"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Mauricius"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "lllyricum",
+      "reading": "illyricum"
+    },
+    {
+      "ocr": "lllyricum",
+      "reading": "illyricum"
+    },
+    {
+      "ocr": "dient",
+      "reading": "client"
+    },
+    {
+      "ocr": "Ccdrenus",
+      "reading": "Cedrenus"
+    },
+    {
+      "ocr": "seerns",
+      "reading": "seems"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "Ecdes",
+      "reading": "Eccles"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-gregorythegreat00barmuoft.txt",
+  "sha256": "3139caf1e47bdb0d50b8d31217c946568f443fb7552c91464fce6a46b5e349bd",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 55288,
+    "unknown": 180,
+    "readRate": 0.9967,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6519,
+      "tesseract": 52
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 333
+      },
+      "completeness": {
+        "ocr2Words": 54965,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 55288,
+        "ratio": 1.0059,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 55288,
+        "unread": 180,
+        "readRate": 0.9967
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55288,
+        "unread": 180,
+        "readByList": 0,
+        "readRate": 0.9967
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      225
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E194: London: Society for Promoting Christian Knowledge, published under the direction of the Tract Committee, 1879; confirm on the title page"
+}

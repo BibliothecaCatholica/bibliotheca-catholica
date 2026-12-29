@@ -1,0 +1,113 @@
+{
+ "edition": "ia-ladypovertyxiiic00giovrich",
+ "ia": "ladypovertyxiiic00giovrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 19203,
+  "unknown": 47,
+  "readRate": 0.9976,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4261,
+   "tesseract": 14
+  },
+  "scripts": {
+   "latin": {
+    "words": 19203,
+    "unread": 47,
+    "readRate": 0.9976
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 19196,
+    "unread": 47,
+    "readByList": 0,
+    "readRate": 0.9976
+   },
+   "it": {
+    "name": "Italian",
+    "words": 7,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   271
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 82,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Poverta": 5,
+  "Keligious": 2,
+  "Self-indul-gence": 1,
+  "Ortroy": 1,
+  "Passerini.\"1": 1,
+  "conscriptum": 1,
+  "Capuccinorum": 1,
+  "Praeposito": 1,
+  "Vocabolario": 1,
+  "Fourteenth-Cen-tury": 1,
+  "Valli-cellian": 1,
+  "Medi-tazione": 1,
+  "Vin-cenzian": 1,
+  "AnalectaFranciseaiia": 1,
+  "Giornale": 1,
+  "Edouard,2": 1,
+  "Vitse": 1,
+  "Casana-tensis.1": 1,
+  "Concor-dantise": 1,
+  "lectorhumanissime": 1,
+  "Jwie": 1,
+  "potria": 1,
+  "x£or-xn": 1,
+  "Ixxiu": 1,
+  "xxm": 1,
+  "may'st": 1,
+  "IVt": 1,
+  "Ixxxvii": 1,
+  "commissuram": 1,
+  "Ixxxii": 1,
+  "J°4bxxix-of": 1,
+  "youhave": 1,
+  "JeTr;xx-and": 1,
+  "CaTn^vi-came": 1,
+  "Jer'xiiL": 1,
+  "3*in6gs": 1,
+  "wjtk": 1,
+  "autorita": 1,
+  "sustentari": 1,
+  "JEgidius": 1,
+  "nonth": 1,
+  "fcCUJW": 1
+ }
+}

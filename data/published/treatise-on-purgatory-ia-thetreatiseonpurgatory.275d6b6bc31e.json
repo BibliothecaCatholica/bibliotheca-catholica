@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thetreatiseonpurgatory",
+   "url": "https://bibliothecacatholica.com/downloads/epub/treatise-on-purgatory-ia-thetreatiseonpurgatory.275d6b6bc31e.epub"
+  },
+  "fringe": false,
+  "slug": "treatise-on-purgatory-ia-thetreatiseonpurgatory.275d6b6bc31e",
+  "title": "Treatise on Purgatory",
+  "author": "Catherine of Genoa",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thetreatiseonpurgatory (data/library.json)",
+  "readGate": "hosted",
+  "workId": "treatise-on-purgatory",
+  "editionId": "ia-thetreatiseonpurgatory",
+  "hostedEditionId": "ia-thetreatiseonpurgatory",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/treatise-on-purgatory-ia-thetreatiseonpurgatory.275d6b6bc31e.epub",
+    "bytes": 99453,
+    "sha256": "275d6b6bc31e3681ccf290c6ab8ced1fdee142d98b693bc08088546836a107f3",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/treatise-on-purgatory-ia-thetreatiseonpurgatory.275d6b6bc31e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/treatise-on-purgatory-ia-thetreatiseonpurgatory.275d6b6bc31e.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 99453,
+     "sha256": "275d6b6bc31e3681ccf290c6ab8ced1fdee142d98b693bc08088546836a107f3",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 784,
+  "batch": "batch-1"
+ },
+ "seq": 831
+}

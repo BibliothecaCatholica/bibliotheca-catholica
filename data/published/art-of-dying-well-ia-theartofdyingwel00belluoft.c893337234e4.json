@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-theartofdyingwel00belluoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/art-of-dying-well-ia-theartofdyingwel00belluoft.c893337234e4.epub"
+  },
+  "fringe": false,
+  "slug": "art-of-dying-well-ia-theartofdyingwel00belluoft.c893337234e4",
+  "title": "The Art of Dying Well",
+  "author": "Robert Bellarmine",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-theartofdyingwel00belluoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "art-of-dying-well",
+  "editionId": "ia-theartofdyingwel00belluoft",
+  "hostedEditionId": "ia-theartofdyingwel00belluoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/art-of-dying-well-ia-theartofdyingwel00belluoft.c893337234e4.epub",
+    "bytes": 245498,
+    "sha256": "c893337234e4a15dfd2500b87f99a148cf04f6ce80d7a366b26a5604b6377dc7",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/art-of-dying-well-ia-theartofdyingwel00belluoft.c893337234e4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/art-of-dying-well-ia-theartofdyingwel00belluoft.c893337234e4.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 245498,
+     "sha256": "c893337234e4a15dfd2500b87f99a148cf04f6ce80d7a366b26a5604b6377dc7",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 785,
+  "batch": "batch-1"
+ },
+ "seq": 832
+}

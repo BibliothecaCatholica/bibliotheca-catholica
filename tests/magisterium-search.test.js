@@ -60,3 +60,12 @@ test('the status check says on only when a key is set, and calls nobody',async()
   assert.strictEqual((await handle(q,{MAGISTERIUM_API_KEY:'k'},d)).status,200);
   assert.strictEqual(calls.length,0);
 });
+test('an unexpected response shape gives no passages, never an error page or a broken list',async()=>{
+  const {handle}=await load(),env={MAGISTERIUM_API_KEY:'k'};
+  for(const body of [null,'text',42,{},{results:'nope'},{results:[null,1,'x',{foo:'bar'}]},{error:{message:'quota'}},[{}]]){
+    const r=await handle(req(LINE),env,{fetch:standIn(body),cache:null});
+    assert.strictEqual(r.status,200);assert.deepStrictEqual((await r.json()).results,[]);
+  }
+  const bad=await handle(req(LINE),env,{fetch:async()=>new Response('<html>oops</html>',{status:200}),cache:null});
+  assert.strictEqual(bad.status,502);
+});

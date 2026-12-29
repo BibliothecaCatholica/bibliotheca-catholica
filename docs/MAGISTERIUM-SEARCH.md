@@ -24,3 +24,10 @@ Free Preview tier: 100 requests a day. Pay as you go: Search $4.00 per 1,000 req
 - Brief caching (one hour) is allowed in writing; nothing is stored about who asked.
 - The label appears on the quote finder only, not site-wide.
 - Deploys: a Pages git build picks up `functions/` at the repository root. A `wrangler pages deploy dist` upload must be run from the repository root so it finds `functions/` too (and the secret must exist on the project).
+
+## Live test once the key is set (after the build is live)
+1. Not in our books: paste `The joys and the hopes, the griefs and the anxieties of the men of this age` (Gaudium et Spes 1) at /quote-finder/. Expect "Not found in the ... editions hosted here", then a "Powered by Magisterium AI" section with passages, and the form note about the line being sent to Magisterium AI.
+2. In our books: paste `Our Father, who art in heaven; Hallowed be Thy name; Thy Kingdom come`. Expect "Found word for word", no Magisterium AI section, nothing sent.
+3. Status check: `/api/magisterium-search?status=1` answers 200 `{"enabled":true}` with the key, 503 without it.
+If the section stays hidden on test 1, the function answered with an error or an unfamiliar shape: look at the response of `/api/magisterium-search?q=<the line>` in the browser's network tab and adjust `normalize()`.
+Docs could not be read from the build sandbox (magisterium.com returns 429 to it), so the field names in `normalize()` are unverified guesses until this test is run.

@@ -35,6 +35,15 @@ function results(body,max){
   if(!Array.isArray(list))return [];
   return list.map(normalize).filter(Boolean).slice(0,max);
 }
+/* The shape of a response with every value removed: keys, types, array lengths, and string lengths only. For checking field names. */
+function skeleton(v,d){
+  d=d||0;
+  if(v===null)return 'null';
+  if(Array.isArray(v))return d>4?'[...]':{array:v.length,first:v.length?skeleton(v[0],d+1):null};
+  if(typeof v==='object'){if(d>4)return '{...}';var o={};Object.keys(v).slice(0,30).forEach(function(k){o[k]=skeleton(v[k],d+1)});return o}
+  if(typeof v==='string')return 'string('+v.length+')';
+  return typeof v;
+}
 function json(status,obj,cache){
   return new Response(JSON.stringify(obj),{status:status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache||'no-store','X-Content-Type-Options':'nosniff'}});
 }
@@ -50,7 +59,8 @@ async function handle(request,env,deps){
   if(q.length<MINQ||q.length>MAXQ)return json(400,{error:'query'});
   if(!env||!env.MAGISTERIUM_API_KEY)return json(503,{error:'not_configured'});
   var key=new Request(url.origin+'/api/magisterium-search?q='+encodeURIComponent(q.toLowerCase()),{method:'GET'});
-  if(cache){var hit=await cache.match(key);if(hit)return hit}
+  var wantShape=url.searchParams.get('shape')==='1';
+  if(cache&&!wantShape){var hit=await cache.match(key);if(hit)return hit}
   var max=Math.min(10,Math.max(1,parseInt(env.MAGISTERIUM_NUM_RESULTS,10)||MAXRESULTS)),base=(env.MAGISTERIUM_API_BASE||BASE).replace(/\/+$/,'');
   var up;
   try{
@@ -60,6 +70,7 @@ async function handle(request,env,deps){
   if(up.status===429)return json(429,{error:'busy'});
   if(!up.ok)return json(502,{error:'upstream'});
   var data;try{data=await up.json()}catch(e){return json(502,{error:'upstream'})}
+  if(url.searchParams.get('shape')==='1')return json(200,{upstreamStatus:up.status,shape:skeleton(data)});
   var res=json(200,{provider:'Magisterium AI',results:results(data,max)},'public, max-age='+TTL);
   if(cache&&deps&&deps.waitUntil)deps.waitUntil(cache.put(key,res.clone()));else if(cache)await cache.put(key,res.clone());
   return res;

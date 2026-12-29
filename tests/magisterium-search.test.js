@@ -69,3 +69,9 @@ test('an unexpected response shape gives no passages, never an error page or a b
   const bad=await handle(req(LINE),env,{fetch:async()=>new Response('<html>oops</html>',{status:200}),cache:null});
   assert.strictEqual(bad.status,502);
 });
+test('?shape=1 returns the response skeleton with no text in it',async()=>{
+  const {handle}=await load();
+  const r=await handle(new Request('https://bibliothecacatholica.com/api/magisterium-search?q='+encodeURIComponent(LINE)+'&shape=1'),{MAGISTERIUM_API_KEY:'k'},{fetch:standIn({data:[{content:'secret words',meta:{title:'T'}}]}),cache:memCache()});
+  const j=await r.json(),s=JSON.stringify(j);
+  assert.strictEqual(r.status,200);assert.ok(!s.includes('secret words'));assert.ok(s.includes('string(12)'));assert.ok(s.includes('"data"'));
+});

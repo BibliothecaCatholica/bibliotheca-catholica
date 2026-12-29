@@ -15,7 +15,7 @@
   "checked": "2026-12-29",
   "translation": {
     "original": "mdz-bsb11207929-ne",
-    "originalSha256": "b17f6bc4c6cd4bc29741bbcd45abbd4462c5147bdea1f905e93b19a0fc9505c9",
+    "originalSha256": "f6966763371fa15d55b9b7b2c725dd5c42653f3012bdd1e60c11f89df30ae73c",
     "originalPrinting": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum ab Aristotele redivivo explicatum (Job Hertz, 1659)",
     "model": "Claude Sonnet 5.5",
     "modelId": "claude-sonnet-5-5",
@@ -47,7 +47,7 @@
       "orci": "hell"
     },
     "edits": [
-      "After assembly all 187 blocks were read against the Latin and six places were corrected (block numbers count from 1): block 24 ('Día Trinitas' read as 'By God' in the draft, now 'the divine Trinity'), block 47 ('Seclus hominis esto Aristoteles' read as 'Let Aristotle be the man's undoing', now 'Be a scoundrel of a man, Aristotle'; the Latin word is doubtful), block 56 ('Well said', now 'Very well'), block 61 (a garbled question), block 113 ('by which we of itself become just') and block 177 ('[unclear]' for the word ipsis, now 'the very')."
+      "After assembly all 187 blocks were read against the Latin and six places were corrected (block numbers count from 1): block 24 ('Día Trinitas' read as 'By God' in the draft, now 'the divine Trinity'), block 47 ('Scelus hominis esto Aristoteles' read as 'Let Aristotle be the man's undoing', now 'Be a scoundrel of a man, Aristotle'), block 56 ('Well said', now 'Very well'), block 61 (a garbled question), block 113 ('by which we of itself become just') and block 177 ('[unclear]' for the word ipsis, now 'the very')."
     ],
     "checks": {
       "tool": "tools/translation_checks.py",
@@ -336,10 +336,6 @@
       {
         "block": 31,
         "reason": "'unitali' is doubtful"
-      },
-      {
-        "block": 47,
-        "reason": "'Seclus hominis esto' is doubtful in the Latin (perhaps 'scelus hominis'); rendered 'Be a scoundrel of a man'"
       },
       {
         "block": 51,

@@ -1,0 +1,170 @@
+{
+ "edition": "ia-confessionsaugus00bakeuoft",
+ "ia": "confessionsaugus00bakeuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 35699,
+  "unknown": 118,
+  "readRate": 0.9967,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4403,
+   "tesseract": 28
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 186
+   },
+   "completeness": {
+    "ocr2Words": 35608,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2,
+     8
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 35699,
+    "ratio": 1.0026,
+    "leavesMissingRuns": [
+     2
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 35699,
+    "unread": 118,
+    "readRate": 0.9967
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 35699,
+    "unread": 118,
+    "readByList": 0,
+    "readRate": 0.9967
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   163
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 17,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "enablement": 8,
+  "Ampleforth": 6,
+  "distractive": 5,
+  "Abergavenny": 4,
+  "alack": 4,
+  "Sweeney": 3,
+  "Dieulouard": 3,
+  "Fursden": 3,
+  "Cassinese": 2,
+  "extroverted": 2,
+  "expressment": 2,
+  "Thaulerus": 2,
+  "Alack": 2,
+  "masterless": 2,
+  "supposeth": 2,
+  "perfectest": 2,
+  "aspirative": 2,
+  "McCann": 1,
+  "WvfsmouRNe": 1,
+  "Stanbrook": 1,
+  "Gillow": 1,
+  "tegrating": 1,
+  "localisation": 1,
+  "Weldon": 1,
+  "Salvin": 1,
+  "Rawlinson": 1,
+  "printe": 1,
+  "sorre": 1,
+  "redactions": 1,
+  "Buckley": 1,
+  "con-tempktive": 1,
+  "extroversion": 1,
+  "Fursdens": 1,
+  "Fursden's": 1,
+  "Brettor": 1,
+  "Bedfordshire": 1,
+  "Mabbs": 1,
+  "Woodhope": 1,
+  "Custodiae": 1,
+  "Lotharingia": 1,
+  "professus": 1,
+  "valetudine": 1,
+  "regulari": 1,
+  "devotissi-misque": 1,
+  "nusquam": 1,
+  "memorandus": 1,
+  "propitietur": 1,
+  "affectuous": 1,
+  "effecteth": 1,
+  "therehence": 1,
+  "comestible": 1,
+  "cation": 1,
+  "breedeth": 1,
+  "produceth": 1,
+  "en-ablement": 1,
+  "inciteth": 1,
+  "perceivably": 1,
+  "conserveth": 1,
+  "gramercy": 1,
+  "forestudied": 1,
+  "forcement": 1,
+  "heaveth": 1,
+  "includeth": 1,
+  "bepainted": 1,
+  "persevereth": 1,
+  "Harphius": 1,
+  "exinanitions": 1,
+  "affirmeth": 1,
+  "expresseth": 1,
+  "aspiratively": 1,
+  "spendeth": 1,
+  "purposeth": 1,
+  "defectuousness": 1,
+  "enabJement": 1,
+  "extro": 1,
+  "affordeth": 1,
+  "Mirandula": 1,
+  "capiunt": 1,
+  "im-parteth": 1,
+  "conceiveth": 1,
+  "nationi": 1
+ }
+}

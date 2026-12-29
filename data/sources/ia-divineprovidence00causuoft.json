@@ -1,0 +1,966 @@
+{
+  "id": "ia-divineprovidence00causuoft",
+  "kind": "ocr-transcription",
+  "title": "Abandonment to Divine Providence",
+  "author": "Jean-Pierre de Caussade",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "divineprovidence00causuoft",
+      "url": "https://archive.org/details/divineprovidence00causuoft",
+      "year": 1921,
+      "publisher": "Exeter : Catholic Records Press",
+      "ocr": "divineprovidence00causuoft_djvu.xml",
+      "ocrSha256": "eee3fc45bc5a8b9e654a6965310b5cd81ec49569cb0ad9823051ea51551fad76",
+      "leaves": [
+        0,
+        411
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 16858,
+          "tesseract": 106
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (106 of 16964 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 177240,
+  "unknownWords": 188,
+  "readRate": 0.9989,
+  "flaggedBlocks": 123,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "tbstat"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Plym."
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Buckfast"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "despoilment,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "recto"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Submittin"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Mirificavit"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "deeperhumiliation."
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "cocoon,"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "humili"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Marie-Therese",
+        "Vomienil,"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "regr-et"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Marie-Therese",
+        "Lesen,"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Vioménil."
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Anne-Therese"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "accom-exe"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Mahuet"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Marie-Therese",
+        "Viomenil"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Lesen"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Marie-Henriette",
+        "Bousmard,"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "supernaturalise"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Marie-Therese",
+        "Viomenil"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Marie-Anne-Therese"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Anne-Therese"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Louise-Frangoise"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "extravagancies"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Boudet",
+        "Belliere"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Louise-Frangoise"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Anne-Therese"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Marie-Anne-Sophie",
+        "Rottembourg"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "Anne-Therese",
+        "Viomenil.",
+        "Lallement"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Marie-Anne-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "Anne-Therese"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "Boudet",
+        "Belliere."
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "insensi-bilily"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Marie-Anne-Sophie",
+        "Rottembourg"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Renti"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "Mahuet"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Antionette",
+        "Mahuet"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Marie-Anne-Therese,"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "Vioménil."
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "self-confi-dence."
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "Therese",
+        "Lesen",
+        "Mihiel",
+        "Bourcier",
+        "Monthureux"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "Lesen."
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Boudet",
+        "Belliere."
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "Marie-Henriette",
+        "Bousmard."
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "Marie-Therese",
+        "Viomenil,"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "Serre"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "Lesen,",
+        "Marie-Anne-Therese",
+        "Mihiel.\""
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Marie-Henriette",
+        "Bousmard."
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Marie-Henriette",
+        "Mahuet."
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "weathervane,"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "Gaury"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "self-con-fidence"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Louise-Fran9oise"
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "Bousmard."
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "earthliness"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "Boudet",
+        "Belliere"
+      ]
+    },
+    {
+      "block": 1049,
+      "words": [
+        "Marie-Therese",
+        "Viomenil"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "nullified"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "sullies"
+      ]
+    },
+    {
+      "block": 1085,
+      "words": [
+        "Lesen"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "fices"
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "Louise-Frangoise"
+      ]
+    },
+    {
+      "block": 1102,
+      "words": [
+        "Marie-Therese",
+        "Viomenil"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "Mdme.",
+        "Ranfaing."
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1198,
+      "words": [
+        "Lesen,"
+      ]
+    },
+    {
+      "block": 1209,
+      "words": [
+        "extravagancies"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Bourcier",
+        "Monthureux"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "Se/f-Love."
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "Marie-Henriette",
+        "Mahuet"
+      ]
+    },
+    {
+      "block": 1233,
+      "words": [
+        "Marie-Therese",
+        "Viome'nil"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Mahuet."
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Mahuet."
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "Marie-Anne-Therese"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1314,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 1318,
+      "words": [
+        "self-com-placency"
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "Guillore;"
+      ]
+    },
+    {
+      "block": 1342,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1359,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 1370,
+      "words": [
+        "Mahuet,"
+      ]
+    },
+    {
+      "block": 1371,
+      "words": [
+        "despoilment!"
+      ]
+    },
+    {
+      "block": 1397,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1405,
+      "words": [
+        "Marie-Therese",
+        "Viomenil."
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "Lesen"
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "Lesen."
+      ]
+    },
+    {
+      "block": 1423,
+      "words": [
+        "Guillore"
+      ]
+    },
+    {
+      "block": 1433,
+      "words": [
+        "Se/f-Love."
+      ]
+    },
+    {
+      "block": 1434,
+      "words": [
+        "Marie-Anne-Therese"
+      ]
+    },
+    {
+      "block": 1441,
+      "words": [
+        "Bourcier",
+        "Monthureux.",
+        "Luneville,"
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "Guillore",
+        "Guillore",
+        "Guillore"
+      ]
+    },
+    {
+      "block": 1449,
+      "words": [
+        "despoilment"
+      ]
+    },
+    {
+      "block": 1461,
+      "words": [
+        "despoilment,"
+      ]
+    },
+    {
+      "block": 1480,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 1487,
+      "words": [
+        "Mahuet."
+      ]
+    },
+    {
+      "block": 1491,
+      "words": [
+        "denuding?",
+        "despoilment,"
+      ]
+    },
+    {
+      "block": 1496,
+      "words": [
+        "Louise-Fran5oise"
+      ]
+    },
+    {
+      "block": 1499,
+      "words": [
+        "Bourcier",
+        "Monthureux."
+      ]
+    },
+    {
+      "block": 1502,
+      "words": [
+        "Marie-Anne-Sophie",
+        "Rottenbourg."
+      ]
+    },
+    {
+      "block": 1509,
+      "words": [
+        "Condran"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "guicle",
+      "reading": "guide"
+    },
+    {
+      "ocr": "tnis",
+      "reading": "tuis"
+    },
+    {
+      "ocr": "taith",
+      "reading": "faith"
+    },
+    {
+      "ocr": "tlle",
+      "reading": "tile"
+    },
+    {
+      "ocr": "wer^e",
+      "reading": "were"
+    },
+    {
+      "ocr": "siate",
+      "reading": "slate"
+    }
+  ],
+  "text": "data/texts/ia-divineprovidence00causuoft.txt",
+  "sha256": "b566dec0180b4536f3f8dc80950034912766a4e91e77685b93d40d57221dc85e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 177240,
+    "unknown": 188,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 16858,
+      "tesseract": 106
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 54
+      },
+      "completeness": {
+        "ocr2Words": 176722,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2,
+          3,
+          406
+        ],
+        "leavesOutOfOrder": [
+          12
+        ],
+        "outputWords": 177240,
+        "ratio": 1.0029,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 177240,
+        "unread": 188,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 177226,
+        "unread": 188,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "fr": {
+        "name": "French",
+        "words": 13,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      411
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D293: Exeter: Catholic Records Press, 1921 (catalog record, unchecked); read the title page before using the credit"
+}

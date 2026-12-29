@@ -1,0 +1,1760 @@
+{
+  "id": "ia-degreesofspiritu01saud",
+  "kind": "ocr-transcription",
+  "title": "The Degrees of the Spiritual Life (2 vols.)",
+  "author": "Auguste Saudreau",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "degreesofspiritu01saud",
+      "url": "https://archive.org/details/degreesofspiritu01saud",
+      "year": 1907,
+      "publisher": null,
+      "ocr": "degreesofspiritu01saud_djvu.xml",
+      "ocrSha256": "e150a1680f427a05cd392297ec7f2b1e2ab73ab9cde8103845741a297cd6d71a",
+      "leaves": [
+        2,
+        359
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12475,
+          "tesseract": 207
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (207 of 12682 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 114912,
+  "unknownWords": 360,
+  "readRate": 0.9969,
+  "flaggedBlocks": 216,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Erdington",
+        "Pwtnisstt",
+        "FAr^y'-^"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "iU,"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Nt^il",
+        "©tstat."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Arindelensis,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Saudreau"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Mathieu"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Yorke"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Stromata",
+        "[Stromata,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "pseudo-Diony-sius,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "d'Issy,",
+        "Tronson,"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "communiter",
+        "contingentibus."
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Suzo"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "dif&culty"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Libermann,",
+        "J^crits",
+        "Spirituels,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "essenti^"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "(Libermann,",
+        "iicrits",
+        "Spirituels,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "quaretur"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "d'Ars"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "prin-ciples—rather"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "commotione"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "h'flt"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "impeditur",
+        "delectabilater",
+        "pre-cipua",
+        "mortifi-candi",
+        "nutriendo",
+        "fovendo",
+        "principale",
+        "recedendum"
+      ],
+      "n": 13
+    },
+    {
+      "block": 170,
+      "words": [
+        "religioso,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Rulmann",
+        "Merswin,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "esurhint",
+        "sitiunt"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "bromissionem"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "istcB?"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "ordinetur",
+        "alicujus",
+        "ordinatus",
+        "vemanebit",
+        "meritorius",
+        "comedere",
+        "servato",
+        "meritovium."
+      ],
+      "n": 9
+    },
+    {
+      "block": 220,
+      "words": [
+        "Grou",
+        "dmes"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "centm-ies"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "prevaricate,"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "$rodest",
+        "lucretur,",
+        "detrimentum"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "cBternitatem?"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "ohsta:",
+        "paratur",
+        "tnvaluere"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "elegi",
+        "fosui",
+        "Segur"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Pdre",
+        "Nouet,",
+        "Rigoleuc,",
+        "Maunoir,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Briday,"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Gaudere",
+        "gaudentibus,",
+        "flentibus.^",
+        "commonendum",
+        "convivendum",
+        "liben-tissime",
+        "gaudeo"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "[gloriatio",
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "afiflic-tions,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Chaumont,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "ef&cacious"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "loi."
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "TvCjOi",
+        "creavrov"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "proficies,"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Beatius"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "supernaturalize"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "feUow-men:"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "nostre,",
+        "sublimitate",
+        "glorie"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "communiter",
+        "contingentihus"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "cibus"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Parochi",
+        "crebro",
+        "adhortar'i",
+        "nutriende",
+        "abjiciant,"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "innumerahilis"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Connaissance"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Exercitium",
+        "(squaliter",
+        "ceque",
+        "orantium,"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "subnixa"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "principaliter",
+        "versata",
+        "inhcBreant"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "optime",
+        "adh^rentis",
+        "familiaris",
+        "quedam",
+        "allocutio,",
+        "unionem",
+        "fruendum"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Letorneau,",
+        "Seminaire"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "orationem"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "(Libermann,",
+        "Ecrits,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Libermann",
+        "[Ecrits"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "manihre"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "petieritis,",
+        "mundare"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "nlay"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "(Libermann,",
+        "Ecrits,"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "con-ceahng"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "wiU"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "jib"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "principalifer",
+        "intendunt",
+        "augmentum",
+        "rohonetus"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "fuU"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Grou,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Primoprimi)"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "contentos"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "cicumstances"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "effervescence"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "imder-stand"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Gustate",
+        "quonian"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Hfe"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "speakng"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "accom-"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "plish"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Brulard,",
+        "mope"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "assuefa",
+        "vilescunt,"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "resolu-"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "camis."
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "(uniuscujusque",
+        "declarahit),"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "vexa-"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "tremely",
+        "demned"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "impres-sionability,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "lymphatic,"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "nothmg"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "lymphatic",
+        "lymphatic"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "nervosity"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "commotione",
+        "quiete",
+        "{Imitatio,"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "muUiloquio",
+        "deerit"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "retrahit"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "effervescence",
+        "for^recol-lection."
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "orderliness"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "crapula",
+        "ebrietate"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "Augmentum",
+        "diminutio",
+        "cupiditatis"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "(Scara-melli,",
+        "Directorium",
+        "Asceticum,"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "effervescence"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "humilihus"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "acceperis?"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "pentients"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "de|Lling",
+        "contemni"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "Olier,",
+        "Intyoduction"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "superhia"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "humiliat,",
+        "exaltahitur."
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Humiliatio"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "Chaumont,"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "elusion",
+        "(Tronson)."
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "Grou,",
+        "dmes",
+        "intMeures:",
+        "simplicitS.]"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "Theotimus,"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Pergmayer,"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "pro-ceeds—the"
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "Puits",
+        "d'Orbe,"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "grosso"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Briday,"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "forewarn"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "espies"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Confessarii,"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "rulse,"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Briday,"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Lihermann,"
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "inconveni-",
+        "Lihermann,"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "Trihulationem",
+        "hahehunt"
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "anyother"
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "admis-"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "sists",
+        "vestre:",
+        "mecBr"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "overlie"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "suhjecta,",
+        "nee"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "to^the"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "cogno-scetis"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "awaiteth"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "Meynard,"
+      ]
+    },
+    {
+      "block": 1048,
+      "words": [
+        "Meynard"
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "racoglimento,",
+        "Quodnam",
+        "opportunius"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "venir"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "contentos",
+        "comienzan",
+        "mismo,",
+        "acaban",
+        "comienzan",
+        "sientelos",
+        "mucho"
+      ]
+    },
+    {
+      "block": 1066,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "Libermann's"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1083,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 1084,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "wiU"
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "denuding"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Briday)."
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "(Libermann,"
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "(Libermann,"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "visitationibus",
+        "distrac-tionihus",
+        "suhjacet."
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "Chapot,"
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "appretiative"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "Billuart,"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "Billuart,"
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "concupiscentice);"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "per-fectce)"
+      ]
+    },
+    {
+      "block": 1151,
+      "words": [
+        "{intensiva"
+      ]
+    },
+    {
+      "block": 1154,
+      "words": [
+        "infimo",
+        "gradu,"
+      ]
+    },
+    {
+      "block": 1157,
+      "words": [
+        "complacentice).",
+        "henevolenticB)",
+        "Suzo"
+      ]
+    },
+    {
+      "block": 1164,
+      "words": [
+        "(Libermann,"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "Valbonne,"
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "Suzo,"
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "Suzo,\""
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "Briday,"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "meliora",
+        "prohoque,",
+        "seqitor"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "hihermann,"
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "Libermann,"
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "Libermann,",
+        "Libermann)."
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "mortifica-"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Grou,"
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "Libermann"
+      ]
+    },
+    {
+      "block": 1244,
+      "words": [
+        "str."
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "assuefieri",
+        "persistendum",
+        "quiete",
+        "donatum",
+        "desupe-",
+        "Mentale,"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "Ludovic",
+        "Pridre,"
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "Rigoleuc,"
+      ]
+    },
+    {
+      "block": 1254,
+      "words": [
+        "efficiamini"
+      ]
+    },
+    {
+      "block": 1261,
+      "words": [
+        "tranquillities",
+        "Entretien,",
+        "Confiance)."
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "dmes",
+        "inUrieures",
+        "Grou)"
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
+        "inveniuntur",
+        "contemplativi",
+        "sciunt",
+        "perituris",
+        "sequestrare.",
+        "impedimentum",
+        "mortificatione"
+      ]
+    },
+    {
+      "block": 1282,
+      "words": [
+        "(Entretien",
+        "Confiance)."
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "I'amour"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "Libermann."
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "denudation,"
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "occideret"
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "man-datorum",
+        "cucurri,",
+        "dilatasti"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Suzo"
+      ]
+    },
+    {
+      "block": 1302,
+      "words": [
+        "Puits"
+      ]
+    },
+    {
+      "block": 1306,
+      "words": [
+        "Maisonfort"
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "VIntime",
+        "Rousset)."
+      ]
+    },
+    {
+      "block": 1313,
+      "words": [
+        "Hcbc"
+      ]
+    },
+    {
+      "block": 1323,
+      "words": [
+        "Vavani:",
+        "Vavani,"
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "sanitas",
+        "runagates"
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "submerge"
+      ]
+    },
+    {
+      "block": 1331,
+      "words": [
+        "fierh?"
+      ]
+    },
+    {
+      "block": 1337,
+      "words": [
+        "r,t\\eThedegreeof",
+        "souisvirtue.",
+        "Saudrea,"
+      ]
+    },
+    {
+      "block": 1338,
+      "words": [
+        "Saudreau,"
+      ]
+    }
+  ],
+  "corrections": 50,
+  "correctionList": [
+    {
+      "ocr": "fuUy",
+      "reading": "fully"
+    },
+    {
+      "ocr": "exliort",
+      "reading": "exhort"
+    },
+    {
+      "ocr": "m0re",
+      "reading": "more"
+    },
+    {
+      "ocr": "gre^t",
+      "reading": "gret"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "imtil",
+      "reading": "until"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tihi",
+      "reading": "tibi"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "supphcations",
+      "reading": "supplications"
+    },
+    {
+      "ocr": "hvely",
+      "reading": "lively"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "recaU",
+      "reading": "recall"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "chmbing",
+      "reading": "climbing"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "carefuUy",
+      "reading": "carefully"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "consohng",
+      "reading": "consoling"
+    },
+    {
+      "ocr": "curis",
+      "reading": "curls"
+    },
+    {
+      "ocr": "dehver",
+      "reading": "deliver"
+    },
+    {
+      "ocr": "tiennes",
+      "reading": "fiennes"
+    },
+    {
+      "ocr": "Qiii",
+      "reading": "Qui"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "faUible",
+      "reading": "fallible"
+    },
+    {
+      "ocr": "foUow",
+      "reading": "follow"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "sohd",
+      "reading": "solid"
+    },
+    {
+      "ocr": "aUow",
+      "reading": "allow"
+    },
+    {
+      "ocr": "teUs",
+      "reading": "tells"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "dehberate",
+      "reading": "deliberate"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "lonehness",
+      "reading": "loneliness"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "sicuf",
+      "reading": "sicut"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    }
+  ],
+  "text": "data/texts/ia-degreesofspiritu01saud.txt",
+  "sha256": "625aff026a486957520103ce3d5b6037118a0abeee56b89f4c94e4371b23a4cb",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 114912,
+    "unknown": 360,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12475,
+      "tesseract": 207
+    },
+    "scripts": {
+      "latin": {
+        "words": 114912,
+        "unread": 360,
+        "readRate": 0.9969
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 114687,
+        "unread": 344,
+        "readByList": 0,
+        "readRate": 0.997
+      },
+      "la": {
+        "name": "Latin",
+        "words": 159,
+        "unread": 9,
+        "readByList": 23,
+        "readRate": 0.9434
+      },
+      "fr": {
+        "name": "French",
+        "words": 51,
+        "unread": 6,
+        "readByList": 2,
+        "readRate": 0.8824
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 17,
+        "unread": 1,
+        "readByList": 3,
+        "readRate": 0.9412
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      359
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 26,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L124: printing to be read from the title page (catalog year 1907) (catalog record, unchecked); read the title page before using the credit"
+}

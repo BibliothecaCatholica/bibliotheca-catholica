@@ -1,0 +1,615 @@
+{
+  "id": "ia-contrast0000bell",
+  "kind": "ocr-transcription",
+  "title": "The Contrast",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1924; the scanned printing is of 1924.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "contrast0000bell",
+      "url": "https://archive.org/details/contrast0000bell",
+      "year": 1924,
+      "publisher": "New York, R.M. McBride & Co.",
+      "ocr": "contrast0000bell_djvu.xml",
+      "ocrSha256": "6a4f38b696326e4da120188743c1c776ac60177d233d4329ca3d6b838efa10ec",
+      "leaves": [
+        0,
+        289
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7997,
+          "tesseract": 32
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (32 of 8029 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 58836,
+  "unknownWords": 103,
+  "readRate": 0.9982,
+  "flaggedBlocks": 72,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "McBRIDE"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Nickerson,"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Kingsland,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "devitalised,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "vl^"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "prac-tieal,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Europ-pean)"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "foison,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "mezzotint."
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "flattish",
+        "flattish"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Rockies",
+        "plateaux",
+        "alkaline"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "“Huerta”"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Pullman",
+        "Seattle",
+        "rentals,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "molecular"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Froust",
+        "Fug."
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Tocqueville,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "radiator."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "outvote"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "wealth-ier—such"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "imaginaries"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "tenuosities:"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "sincerities"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "vibratory,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Pittsburgh."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "appalls"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "mayoralty",
+        "governorship"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "jib"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Lemmi?"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Andorra"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "monarchic,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "monarchial",
+        "Mayoralty",
+        "Herriot,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "monarchial"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "congressional"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Mussolini,"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "monarchial.",
+        "monarchial",
+        "monarchial"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "monarchial",
+        "monarchic"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "foredoom"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "statistic",
+        "statis-tic",
+        "statistic",
+        "statistic",
+        "statistic"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "vasion"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "concensus",
+        "concensus"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "peculates"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Capetian"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "disintegrate"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "outmanoeuvred"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Wavre",
+        "Wavre."
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "polarised,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "mid-nine-teenth"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Ukraine,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Dearborn"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Encyclo-pedists"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "percolate"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "percolate"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Maurras."
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "pretention",
+        "Forain"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "annulment"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Leconte",
+        "Parnassian"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "export",
+        "export"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "“Courtoisie,”"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "liquifying"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "“ehvehk.”",
+        "“ehvehk”",
+        "labial",
+        "“Biskop.”",
+        "“esvesk’",
+        "“ehvehk”",
+        "“Biskop”",
+        "elided"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "“clurk,”",
+        "“aw”:"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "vocabularies"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "vocabularies"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Ameri-"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Greeco-Roman"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "incommeasur-able."
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "“democratise”"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "opportun-ities—then"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Alleghanies",
+        "Adiron-dack^)"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "blurrs"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Alabama",
+        "Venezuelan"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "unsolvable"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "dusf",
+      "reading": "dust"
+    },
+    {
+      "ocr": "Bliicher",
+      "reading": "Blucher"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "tbis",
+      "reading": "this"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "imderstanding",
+      "reading": "understanding"
+    },
+    {
+      "ocr": "eontrast",
+      "reading": "contrast"
+    }
+  ],
+  "text": "data/texts/ia-contrast0000bell.txt",
+  "sha256": "40400f59f8362b1559a7d8440e8d3a58d51acdac67513fee05ea0ce3300d1e66",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 58836,
+    "unknown": 103,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7997,
+      "tesseract": 32
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 58803,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          12
+        ],
+        "outputWords": 58836,
+        "ratio": 1.0006,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 58836,
+        "unread": 103,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 58836,
+        "unread": 103,
+        "readByList": 0,
+        "readRate": 0.9982
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      289
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D135: New York, R.M. McBride & Co, 1924 (catalog record, unchecked); read the title page before using the credit"
+}

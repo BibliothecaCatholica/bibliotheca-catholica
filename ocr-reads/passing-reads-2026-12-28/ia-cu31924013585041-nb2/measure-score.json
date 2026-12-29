@@ -1,0 +1,157 @@
+{
+ "edition": "ia-cu31924013585041-nb2",
+ "ia": "cu31924013585041",
+ "readGate": {
+  "gate": 0.995,
+  "words": 56049,
+  "unknown": 80,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7566,
+   "tesseract": 138
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 8
+   },
+   "completeness": {
+    "ocr2Words": 60479,
+    "shortLeaves": [
+     219
+    ],
+    "leavesLostText": [
+     2,
+     185
+    ],
+    "leavesOutOfOrder": [
+     157
+    ],
+    "outputWords": 56049,
+    "ratio": 0.9268,
+    "leavesMissingRuns": [
+     185
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 56049,
+    "unread": 80,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 56049,
+    "unread": 80,
+    "readByList": 0,
+    "readRate": 0.9986
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   343
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 274,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Grizzle-beard": 15,
+  "blarst": 2,
+  "Wurrer": 2,
+  "fiJ": 1,
+  "wtU": 1,
+  "ial": 1,
+  "TWEXTY-NiyXH": 1,
+  "Geori2e": 1,
+  "Robertsbridije": 1,
+  "ak": 1,
+  "oughly": 1,
+  "orna-mentry": 1,
+  "enamelling": 1,
+  "chppers": 1,
+  "somno-lescence": 1,
+  "poetise": 1,
+  "thh-ty": 1,
+  "nutmegs": 1,
+  "Mw": 1,
+  "narthex": 1,
+  "bibulatium": 1,
+  "Rib-ston": 1,
+  "VtijtIi": 1,
+  "Semt-ckorus": 1,
+  "rowtitow": 1,
+  "tiu-ned": 1,
+  "weU-washed": 1,
+  "CamivorgE": 1,
+  "closure": 1,
+  "Am-berley": 1,
+  "fire-ht": 1,
+  "silfetfeiL": 1,
+  "caterwauling": 1,
+  "snifHers": 1,
+  "humpless": 1,
+  "Ghizzlebem-d": 1,
+  "d'Aran": 1,
+  "foc'sle": 1,
+  "cm-sed": 1,
+  "chm-ch": 1,
+  "exegetie": 1,
+  "hjrpograstic": 1,
+  "de-e-vll": 1,
+  "d'Eart": 1,
+  "noddle": 1,
+  "Stor-rington": 1,
+  "Storring-ton": 1,
+  "thin-nish": 1,
+  "C'r'inly": 1,
+  "there're": 1,
+  "passin": 1,
+  "sidling": 1,
+  "Powler's": 1,
+  "Grizzleheard": 1,
+  "huntin": 1,
+  "noddles": 1,
+  "SnfF": 1,
+  "ateleological": 1,
+  "Baston-nade": 1,
+  "standup-and-turndown": 1,
+  "landaulette": 1,
+  "Mas'r": 1,
+  "zhaU": 1,
+  "Barl'ton": 1
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "edition": "ia-divineprovidence00causuoft",
+ "ia": "divineprovidence00causuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 177244,
+  "unknown": 188,
+  "readRate": 0.9989,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 16862,
+   "tesseract": 102
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 54
+   },
+   "completeness": {
+    "ocr2Words": 176722,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     2,
+     3,
+     406
+    ],
+    "leavesOutOfOrder": [
+     12
+    ],
+    "outputWords": 177244,
+    "ratio": 1.003,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 177244,
+    "unread": 188,
+    "readRate": 0.9989
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 177229,
+    "unread": 188,
+    "readByList": 0,
+    "readRate": 0.9989
+   },
+   "fr": {
+    "name": "French",
+    "words": 13,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   411
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 4,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Marie-Therese": 30,
+  "Viomenil": 29,
+  "Bourcier": 9,
+  "Monthureux": 9,
+  "Lesen": 9,
+  "Mahuet": 9,
+  "Marie-Anne-Therese": 6,
+  "despoilment": 5,
+  "Anne-Therese": 5,
+  "Marie-Henriette": 5,
+  "Guillore": 5,
+  "Bousmard": 4,
+  "Boudet": 4,
+  "Belliere": 4,
+  "Marie-Anne-Sophie": 3,
+  "Vioménil": 2,
+  "extravagancies": 2,
+  "Louise-Frangoise": 2,
+  "Rottembourg": 2,
+  "Mihiel": 2,
+  "Se/f-Love": 2,
+  "tbstat": 1,
+  "Plym": 1,
+  "Buckfast": 1,
+  "outflow": 1,
+  "recto": 1,
+  "Submittin": 1,
+  "Mirificavit": 1,
+  "deeperhumiliation": 1,
+  "cocoon": 1,
+  "humili": 1,
+  "Vomienil": 1,
+  "regr-et": 1,
+  "accom-exe": 1,
+  "supernaturalise": 1,
+  "Louise-Fran$oise": 1,
+  "Lallement": 1,
+  "insensi-bilily": 1,
+  "Renti": 1,
+  "Antionette": 1,
+  "self-confi-dence": 1,
+  "Therese": 1,
+  "Serre": 1,
+  "weathervane": 1,
+  "Gaury": 1,
+  "self-con-fidence": 1,
+  "Louise-Fran9oise": 1,
+  "earthliness": 1,
+  "nullified": 1,
+  "sullies": 1,
+  "fices": 1,
+  "Mdme": 1,
+  "Ranfaing": 1,
+  "Viome'nil": 1,
+  "crucifies": 1,
+  "self-com-placency": 1,
+  "Luneville": 1,
+  "denuding": 1,
+  "Louise-Fran5oise": 1,
+  "Rottenbourg": 1,
+  "Condran": 1
+ }
+}

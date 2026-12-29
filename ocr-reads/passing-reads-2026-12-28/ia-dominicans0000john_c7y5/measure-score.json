@@ -1,0 +1,131 @@
+{
+ "edition": "ia-dominicans0000john_c7y5",
+ "ia": "dominicans0000john_c7y5",
+ "readGate": {
+  "gate": 0.995,
+  "words": 25660,
+  "unknown": 46,
+  "readRate": 0.9982,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3253,
+   "tesseract": 7
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 25764,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 25660,
+    "ratio": 0.996,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 25660,
+    "unread": 46,
+    "readRate": 0.9982
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 25643,
+    "unread": 46,
+    "readByList": 0,
+    "readRate": 0.9982
+   },
+   "la": {
+    "name": "Latin",
+    "words": 17,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   109
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Diffinitors": 4,
+  "ee": 2,
+  "Volga": 2,
+  "Lectorate": 2,
+  "Pes": 1,
+  "Ft": 1,
+  "Bonvhrake": 1,
+  "Bayton": 1,
+  "Goodier": 1,
+  "Knowles": 1,
+  "oa": 1,
+  "ized": 1,
+  "penace": 1,
+  "Matey": 1,
+  "Pales-ee": 1,
+  "equipping": 1,
+  "feudalization": 1,
+  "landowning": 1,
+  "tradesfolk": 1,
+  "signorial": 1,
+  "unremiting": 1,
+  "Calaruega": 1,
+  "Aza": 1,
+  "Dnieper": 1,
+  "tercian": 1,
+  "Praedicatio": 1,
+  "Stavensby": 1,
+  "Christen-dom—a": 1,
+  "Premonstratensian": 1,
+  "perma": 1,
+  "nent": 1,
+  "supervisors": 1,
+  "bloodletting": 1,
+  "Volmar": 1,
+  "Mandonnet": 1,
+  "Wicklif": 1,
+  "causalty": 1,
+  "partizan": 1,
+  "_tinguishes": 1,
+  "zee": 1
+ }
+}

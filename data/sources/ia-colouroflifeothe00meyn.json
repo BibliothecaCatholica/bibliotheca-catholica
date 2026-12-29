@@ -1,0 +1,692 @@
+{
+  "id": "ia-colouroflifeothe00meyn",
+  "kind": "ocr-transcription",
+  "title": "The Colour of Life and Other Essays",
+  "author": "Alice Meynell",
+  "rights": "Public domain in the USA. First published 1896; the scanned printing is of 1896.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "colouroflifeothe00meyn",
+      "url": "https://archive.org/details/colouroflifeothe00meyn",
+      "year": 1896,
+      "publisher": "London : John Lane ; Chicago : Way & Williams",
+      "ocr": "colouroflifeothe00meyn_djvu.xml",
+      "ocrSha256": "b0764c8d6f7c6e5c43914092ca816f825387613da975900a22751eec7526178c",
+      "leaves": [
+        0,
+        143
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3373,
+          "tesseract": 163
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 69 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (163 of 3536 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 24646,
+  "unknownWords": 71,
+  "readRate": 0.9971,
+  "flaggedBlocks": 61,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "BeDlcated"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "fi-bm"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "sen-ied,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "hai-mony,"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "cmmi,",
+        "Divorgons;"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Duse's"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Camelias,",
+        "Dworqons,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "mondfmie"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "chai-acters,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "fo*t."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "out-tan-ied."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Subui-b"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "re-transfonmation,"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "pi-oves"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "wi-itten"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "holp"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "sym-meti^,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "transfcending"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "mousme."
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "sym-metiy",
+        "ci-adle"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "appi-ehension"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "slovenh-ness,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "negligeable."
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "js."
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Athencpunt.",
+        "Revieiv."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "sub^e",
+        "Athetueuni."
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "LETTRESsSlEl^^"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Titlepage",
+        "Kay.",
+        "Crofton."
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Epithalamies.",
+        "Piscatrix."
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Svo."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Luckieboy's"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Ricketts."
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Ofeg's"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "HaNssoN's",
+        "Edgren-Leffler."
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "hl-BRARY—coHtinueci."
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "M^Clurg"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Kay."
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Kay,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Kay."
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Wampum:"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Wolffe"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Machen."
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "vil."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Lowrv."
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Dix."
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "xxn."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "LiIPSETT."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Risley."
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "Putman's"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Echegaray,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Wolffe"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Svo."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "\\SecoJid"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Posies"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Ricketts"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Svo."
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "M<^Clurg"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "M^^Clurg"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "Sni",
+        "PF'iii"
+      ]
+    }
+  ],
+  "corrections": 35,
+  "correctionList": [
+    {
+      "ocr": "Arcliive",
+      "reading": "Archive"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "watcli",
+      "reading": "watch"
+    },
+    {
+      "ocr": "Promontoiy",
+      "reading": "Promontory"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "moriastery",
+      "reading": "monastery"
+    },
+    {
+      "ocr": "an^I",
+      "reading": "anI"
+    },
+    {
+      "ocr": "monasteiy",
+      "reading": "monastery"
+    },
+    {
+      "ocr": "countiy",
+      "reading": "country"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "dignil^y,",
+      "reading": "dignily,"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "ahghted",
+      "reading": "alighted"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "playgroimd",
+      "reading": "playground"
+    },
+    {
+      "ocr": "equihbrium",
+      "reading": "equilibrium"
+    },
+    {
+      "ocr": "symmetiy",
+      "reading": "symmetry"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "eveiywhere",
+      "reading": "everywhere"
+    },
+    {
+      "ocr": "stafion",
+      "reading": "station"
+    },
+    {
+      "ocr": "symmetiy",
+      "reading": "symmetry"
+    },
+    {
+      "ocr": "j^auses,",
+      "reading": "jauses,"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "inteUigently",
+      "reading": "intelligently"
+    },
+    {
+      "ocr": "histoiy",
+      "reading": "history"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "commimication",
+      "reading": "communication"
+    },
+    {
+      "ocr": "hterally",
+      "reading": "literally"
+    },
+    {
+      "ocr": "fieiy",
+      "reading": "fiery"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "tow^ards",
+      "reading": "towards"
+    },
+    {
+      "ocr": "iN^I!",
+      "reading": "iNI!"
+    }
+  ],
+  "text": "data/texts/ia-colouroflifeothe00meyn.txt",
+  "sha256": "2d7bb10c2d62949dae5ecc1e8e197b6fa255f898716563774e760f9cce30e96e",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Altemus",
+    "Amalie",
+    "Bashkersteff",
+    "Benvolio",
+    "Cotman",
+    "Cyprienne",
+    "Dostoievsky",
+    "Duse",
+    "Gouges",
+    "Honolulu",
+    "Killigrew",
+    "Kimball",
+    "Kovalevsky",
+    "Kreuzberg",
+    "Lamson",
+    "Lippincott",
+    "Mercutio",
+    "Merriam",
+    "Naxos",
+    "Olympe",
+    "Parisienne",
+    "Peckham",
+    "Perdita",
+    "Procter",
+    "Puerisque",
+    "Skram",
+    "Sm",
+    "Sonia",
+    "Sq",
+    "Tabley",
+    "Volumnia",
+    "amble",
+    "asphalte",
+    "asymmetry",
+    "buckram",
+    "conifers",
+    "diaper",
+    "eie",
+    "enlaced",
+    "etch",
+    "etches",
+    "fermée",
+    "footfalls",
+    "gasometer",
+    "indeciduous",
+    "interception",
+    "interceptions",
+    "kerb",
+    "magnolia",
+    "malformed",
+    "merum",
+    "modulus",
+    "niggling",
+    "outlag",
+    "outpaused",
+    "paltriness",
+    "perdurable",
+    "phantasies",
+    "prankish",
+    "prankishness",
+    "preceptions",
+    "privacies",
+    "rubricated",
+    "sculpturesque",
+    "stenographic",
+    "traduction",
+    "trammelled",
+    "unlessoned",
+    "vibrile"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 24646,
+    "unknown": 71,
+    "readRate": 0.9971,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3373,
+      "tesseract": 163
+    },
+    "scripts": {
+      "latin": {
+        "words": 24646,
+        "unread": 71,
+        "readRate": 0.9971
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24651,
+        "unread": 71,
+        "readByList": 0,
+        "readRate": 0.9971
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      143
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by tine Internet Arcliive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 69,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E097: London: John Lane; Chicago: Way & Williams, 1896 (catalog record, unchecked); read the title page before using the credit"
+}

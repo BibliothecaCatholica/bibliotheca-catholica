@@ -1,0 +1,310 @@
+{
+  "id": "ia-dreamofgerontius01newmuoft-h1",
+  "kind": "ocr-transcription",
+  "title": "The dream of Gerontius",
+  "author": "Newman, John Henry, 1801-1890",
+  "rights": "Public domain in the USA. First published 1906; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dreamofgerontius01newmuoft",
+      "url": "https://archive.org/details/dreamofgerontius01newmuoft",
+      "year": 1906,
+      "publisher": "London : Longmans, Green",
+      "ocr": "dreamofgerontius01newmuoft_djvu.xml",
+      "ocrSha256": "24ff3eed46bd7109933daf299b2b5589e96b91643fb250a393eab63b908b3408",
+      "leaves": [
+        0,
+        93
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1906,
+          "tesseract": 63
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (63 of 1969 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 13124,
+  "unknownWords": 20,
+  "readRate": 0.9985,
+  "flaggedBlocks": 13,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "JlSlSlSlSlSlglSnglglSlSlETlSlSlSlSIal"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "supph-cation"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "ter-riblc"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "EngUsh"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "ovvoi."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "espe-^",
+        "cially"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "rrlrrrlrrrlr"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "profundus"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Icit-moiij"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        ">-nr"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "rlr",
+        "^hrlr",
+        "rlr",
+        "rlr",
+        "rlr",
+        "rlr"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "iSSq,",
+        "DulT's"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "Hnes",
+      "reading": "Hues"
+    },
+    {
+      "ocr": "tliird",
+      "reading": "third"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "New^man",
+      "reading": "Newman"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "Gcrontius",
+      "reading": "Gerontius"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "simihtude",
+      "reading": "similitude"
+    },
+    {
+      "ocr": "hmbs",
+      "reading": "limbs"
+    },
+    {
+      "ocr": "cliild",
+      "reading": "child"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "twihght",
+      "reading": "twilight"
+    },
+    {
+      "ocr": "humihation",
+      "reading": "humiliation"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "aihng",
+      "reading": "ailing"
+    }
+  ],
+  "text": "data/texts/ia-dreamofgerontius01newmuoft-h1.txt",
+  "sha256": "adedaec37c80132dae1c0507c30d973ce3c9c1916c9faa23058486b210704dbe",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 13124,
+    "unknown": 20,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1906,
+      "tesseract": 63
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 5
+      },
+      "completeness": {
+        "ocr2Words": 13159,
+        "shortLeaves": [
+          72
+        ],
+        "leavesLostText": [
+          22,
+          26,
+          29,
+          63,
+          70,
+          72
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 13124,
+        "ratio": 0.9973,
+        "leavesMissingRuns": [
+          72
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 13124,
+        "unread": 20,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 13112,
+        "unread": 20,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "it": {
+        "name": "Italian",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      93
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by the Internet Archive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "H1 check of pg-48927: OCR-2 read of the closest scan, to score against the Gutenberg text."
+}

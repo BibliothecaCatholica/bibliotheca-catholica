@@ -1,0 +1,3 @@
+ia-clockofpassionof00ligu_0 12f065133ba0 43146 words, read rate 99.72%, 183 repairs, 80 flagged
+WARNING ia-clockofpassionof00ligu_0: the output has 43146 words, OCR-2 read 43511 (99.2%); leaves with much less text than OCR-2: [149]; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [1, 149, 212, 213, 259, 263]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-clockofpassionof00ligu_0: 1 lines that look like body text were taken out as a running head or page number, on leaves [124] (first: 'The Man of the Holy Cross.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

@@ -1,0 +1,40 @@
+[
+ {
+  "ia": "dli.ernet.531861",
+  "title": "THE FOOTSTEPS AT THE LOCK",
+  "sourceTitle": "The Footsteps at the Lock",
+  "author": "Ronald A. Knox",
+  "year": 1928,
+  "firstPublished": "1928",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-dli-ernet-531861-footsteps",
+  "firstLeaf": 1,
+  "lastLeaf": 254,
+  "keepOcr2Only": true,
+  "handFixes": [
+   {
+    "leaf": 51,
+    "page": "45",
+    "ocr": "\u2018\"\u201cxS, yoV\"s^e.'slr. we don't take nruch stock of",
+    "reading": "'Well, you see, sir, we don't take much stock of"
+   },
+   {
+    "leaf": 201,
+    "page": "195",
+    "ocr": "mom-V photographed in the",
+    "reading": "'Oh, the footsteps were photographed in the"
+   },
+   {
+    "leaf": 201,
+    "page": "195",
+    "ocr": "cast a Otherwise the steps would",
+    "reading": "morning right enough. Otherwise the steps would"
+   }
+  ]
+ }
+]

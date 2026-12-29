@@ -1,0 +1,839 @@
+{
+  "id": "ia-cruiseofnonastor00bell",
+  "kind": "ocr-transcription",
+  "title": "The Cruise of the Nona",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1925; the scanned printing is of 1925.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cruiseofnonastor00bell",
+      "url": "https://archive.org/details/cruiseofnonastor00bell",
+      "year": 1925,
+      "publisher": "Boston, New York, Houghton Mifflin Co.",
+      "ocr": "cruiseofnonastor00bell_djvu.xml",
+      "ocrSha256": "767e281ecfb35ccb2dd738857b8757f4c5995c130e0b86e00b198b147a154ecd",
+      "leaves": [
+        0,
+        357
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12520,
+          "tesseract": 41
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 316 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (41 of 12561 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 113278,
+  "unknownWords": 92,
+  "readRate": 0.9992,
+  "flaggedBlocks": 55,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Pe",
+        "yee’",
+        "ee",
+        "Sv"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "tey|",
+        "eee",
+        "ey",
+        "tte",
+        "af",
+        "ect",
+        "fy",
+        "ee"
+      ],
+      "n": 9
+    },
+    {
+      "block": 5,
+      "words": [
+        "Pe",
+        "cee",
+        "Hs"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Céliméne,",
+        "Eals-witha,",
+        "Pasiphaé,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "stap"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "ew",
+        "Leen"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Farth-Shaker,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Dolo-mites"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Cephaloniaalongside,",
+        "Cedwalla,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "“Wiged-ga,",
+        "zigga-pa,",
+        "iggér-ea",
+        "Wuged-a,",
+        "Háüggér-gá....In",
+        "wügga",
+        "ga...d-dügga-g—"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "evenknowstheman"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Tombe-laine,"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "all-impor-tant,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Gavar-nie,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Plinlim-mon"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Dérouléde",
+        "rouléde"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "preéminent",
+        "andnon-Catholic"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Muddi-pool,”"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Candead",
+        "useit?"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "draggle-tail,"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "pernickety,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Shake-speare—a"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Malvern"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "intelli-pre"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "thatitcannotlastis"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "themachance",
+        "reéstablishing"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Encyclopeedists",
+        "Encyclopeedists’"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "ultra-conserva-tive"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "gulf—roughly-chipped"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "theBill"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "certainaconclusion."
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "rm"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "enor-"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "piffling"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "detec-ty"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Labouchére"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "post-ofice"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "reéstablishing"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "Trino-bantes,"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "famil-lar"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "Mus-solini."
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Dérouléde.",
+        "Dérouléde"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "gt",
+        "oom"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "gam-bado."
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "whimsy"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "prac-"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "rac-ing-machines,"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "half-shak-ing"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "Nifia;"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "clino-meter,",
+        "reéstablish"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "Scran-ton,"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "ota",
+        "‘gh",
+        "aw"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "aed",
+        "Taha,",
+        "Rona"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "ee",
+        "ete",
+        "ao"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Zaire",
+      "reading": "Zare"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "hough",
+      "reading": "bough"
+    },
+    {
+      "ocr": "tume",
+      "reading": "fume"
+    }
+  ],
+  "text": "data/texts/ia-cruiseofnonastor00bell.txt",
+  "sha256": "783117c92e997762368c5eb3a88ed1e1f5786642ba0fa6c53363cdaa99d77f9f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Afon",
+    "Agadir",
+    "Aldborough",
+    "Alderney",
+    "Andover",
+    "Anzeiger",
+    "Appledore",
+    "Araxas",
+    "Arun",
+    "Avonmouth",
+    "Badrig",
+    "Barnstaple",
+    "Berengarde",
+    "Bexhill",
+    "Bigberry",
+    "Birdling",
+    "Bitches",
+    "Boulanger",
+    "Brancaster",
+    "Brazenose",
+    "Bridport",
+    "Budapest",
+    "Burguete",
+    "Cahoolin",
+    "Calvados",
+    "Carisbrooke",
+    "Carmarthen",
+    "Carnarvonshire",
+    "Carrig",
+    "Casablanca",
+    "Cavemen",
+    "Chanty",
+    "Charmouth",
+    "Cherbourg",
+    "Chesil",
+    "Clovelly",
+    "Confessio",
+    "Corfu",
+    "Corriere",
+    "Cuchulin",
+    "Cytherea",
+    "Cévennes",
+    "Danzig",
+    "Dartmouth",
+    "Darumdibaba",
+    "Davitt",
+    "Dawes",
+    "Deauville",
+    "Delaware",
+    "Delina",
+    "Dilke",
+    "Dodgson",
+    "Dodman",
+    "Dungeness",
+    "Esmeralda",
+    "Fairlight",
+    "Fareham",
+    "Faustine",
+    "Ferrero",
+    "Fishguard",
+    "Flatholm",
+    "Foreland",
+    "Forelands",
+    "Fowey",
+    "Fristhwith",
+    "Galician",
+    "Galicians",
+    "Gavarnie",
+    "Glaslyn",
+    "Gosport",
+    "Gounor",
+    "Grisnez",
+    "Guilderstern",
+    "Halloa",
+    "Halnacker",
+    "Harlech",
+    "Hartland",
+    "Haulteclaire",
+    "Hclodhovech",
+    "Hebraicus",
+    "Hengestbury",
+    "Herriot",
+    "Highdown",
+    "Hogue",
+    "Holyhead",
+    "Houdon",
+    "Hoy",
+    "Kenwith",
+    "Ker",
+    "Keynes",
+    "Kingsleian",
+    "Kus",
+    "Kymric",
+    "Larache",
+    "Laraiche",
+    "Leominster",
+    "Lilith",
+    "Longships",
+    "Looe",
+    "Loucheur",
+    "Lowestoft",
+    "Lugger",
+    "Lundy",
+    "Lyautey",
+    "Lyme",
+    "Lymington",
+    "Lympne",
+    "Machuska",
+    "Mahommed",
+    "Malfosse",
+    "Malherbe",
+    "Mamua",
+    "Maurras",
+    "McEnery",
+    "McKinley",
+    "Mehitabel",
+    "Meknes",
+    "Mevagissey",
+    "Mewstone",
+    "Mixen",
+    "Mohegan",
+    "Montgolfier",
+    "Moroccan",
+    "Moulouya",
+    "Muddipool",
+    "Mundella",
+    "Mussolini",
+    "Newlyn",
+    "Noirmoutier",
+    "Oona",
+    "Oran",
+    "Oudja",
+    "Owers",
+    "Pambiblicon",
+    "Pamplona",
+    "Parham",
+    "Penkilan",
+    "Plevna",
+    "Polperro",
+    "Portmadoc",
+    "Puycerda",
+    "Pwllheli",
+    "Rabat",
+    "Rame",
+    "Residency-General",
+    "Rimbomba",
+    "Roncesvalles",
+    "Rosalie",
+    "Rosenheim",
+    "Rothenburg",
+    "Ruhala",
+    "Salcombe",
+    "Sarajevo",
+    "Sebu",
+    "Sedgemoor",
+    "Selsea",
+    "Sergi",
+    "Skerries",
+    "Skokholm",
+    "Skomer",
+    "Sonia",
+    "Spithead",
+    "Starn",
+    "Steepholm",
+    "Strumble",
+    "Strumbles",
+    "Stultorum",
+    "Swanage",
+    "Swatchway",
+    "Taranto",
+    "Taza",
+    "Teignmouth",
+    "Tintagel",
+    "Tosca",
+    "Tudwal",
+    "Tupton",
+    "Tydder",
+    "Valery",
+    "Varne",
+    "Vengeur",
+    "Wensum",
+    "Yealm",
+    "Yoicks",
+    "Yreifles",
+    "abeam",
+    "accelerator",
+    "afon",
+    "aft",
+    "aligned",
+    "alongshore",
+    "aléatoire",
+    "argufying",
+    "astern",
+    "atomic",
+    "atrophy",
+    "bagful",
+    "bilingual",
+    "binnacle",
+    "blob",
+    "blobs",
+    "boardlike",
+    "brailed",
+    "brasswork",
+    "brume",
+    "brumous",
+    "camarades",
+    "carman",
+    "charlatanry",
+    "cleat",
+    "clotting",
+    "copra",
+    "crayfish",
+    "crystallisation",
+    "debouched",
+    "decasyllabic",
+    "deckhouse",
+    "dinghy",
+    "dormouse",
+    "dredged",
+    "droite",
+    "electron",
+    "exigent",
+    "explainable",
+    "export",
+    "fishbones",
+    "flopped",
+    "footling",
+    "fore-and-aft",
+    "foresail",
+    "forestay",
+    "forgivable",
+    "freeboard",
+    "gasworks",
+    "gatepost",
+    "gulley",
+    "gybe",
+    "gybed",
+    "halyard",
+    "halyards",
+    "harpstring",
+    "headsail",
+    "hinterland",
+    "hollered",
+    "hugger-mugger",
+    "hydrogen",
+    "imaginaries",
+    "jib",
+    "jibbed",
+    "landfalls",
+    "landlocked",
+    "leeway",
+    "lolloped",
+    "luffing",
+    "mainsheet",
+    "meiosis",
+    "meliora",
+    "mileage",
+    "milliard",
+    "millrace",
+    "monarchic",
+    "monthlies",
+    "mortalities",
+    "murk",
+    "nastiness",
+    "neaps",
+    "northeastward",
+    "northerly",
+    "nowhither",
+    "offshore",
+    "outvote",
+    "paleoliths",
+    "parrel",
+    "peddled",
+    "pigheaded",
+    "popped",
+    "proboque",
+    "rigged",
+    "sailorman",
+    "sailormen",
+    "sandbank",
+    "sandbanks",
+    "seaway",
+    "sequor",
+    "shelve",
+    "shiploads",
+    "shipshape",
+    "shovelled",
+    "showplace",
+    "sidehead",
+    "silt",
+    "silted",
+    "skerries",
+    "slantwise",
+    "slither",
+    "sogging",
+    "speakership",
+    "sprit",
+    "stanchions",
+    "stockless",
+    "subvention",
+    "swag",
+    "ticklish",
+    "tideway",
+    "tonnage",
+    "topsail",
+    "trainload",
+    "trickster",
+    "trisection",
+    "underestimate",
+    "undersea",
+    "vacuous",
+    "volonté",
+    "vulgarians",
+    "waterway",
+    "whitecaps",
+    "yaw"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 113278,
+    "unknown": 92,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12520,
+      "tesseract": 41
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 48
+      },
+      "completeness": {
+        "ocr2Words": 113012,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          256
+        ],
+        "outputWords": 113278,
+        "ratio": 1.0024,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 113278,
+        "unread": 92,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 113253,
+        "unread": 88,
+        "readByList": 0,
+        "readRate": 0.9992
+      },
+      "de": {
+        "name": "German",
+        "words": 14,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.7143
+      },
+      "fr": {
+        "name": "French",
+        "words": 11,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      357
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 316,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D054: Boston and New York: Houghton Mifflin, 1925; confirm on the title page"
+}

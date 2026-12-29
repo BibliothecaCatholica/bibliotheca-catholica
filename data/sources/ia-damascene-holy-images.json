@@ -1,0 +1,944 @@
+{
+  "id": "ia-damascene-holy-images",
+  "kind": "ocr-transcription",
+  "title": "St. John Damascene on Holy Images",
+  "author": "John of Damascus",
+  "rights": "Public domain in the USA. First published 1898; the scanned printing is of 1898.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stjohndamasceneo00john",
+      "url": "https://archive.org/details/stjohndamasceneo00john",
+      "year": 1898,
+      "publisher": "London : T. Baker",
+      "ocr": "stjohndamasceneo00john_djvu.xml",
+      "ocrSha256": "264aa5e66b9e89bcc63bf66d9cbde0d589e067a17775853b1fb3d9cfcbf1c00f",
+      "leaves": [
+        2,
+        249
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6379,
+          "tesseract": 44
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 58 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (44 of 6423 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 46754,
+  "unknownWords": 217,
+  "readRate": 0.9954,
+  "flaggedBlocks": 80,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "tf"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "διαβάλλοντας",
+        "ἄγλας"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "ξίκων"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "θεοτοκη",
+        "παναγία"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "well-caparisoned"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "οττατωΡ"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "ἱππον",
+        "εὐχάλινον",
+        "ἀφετηρίας",
+        "παρώρμησα"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "απερίγραπτοι"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "οστασ"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "ἀλλα",
+        "μην",
+        "βάβδου"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "ιαν",
+        "Θεοτόκον"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "υπόστασιν"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "θεοτοκου",
+        "dnoas",
+        "Tov",
+        "loxupdv."
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "κορυφαίαν",
+        "ἀκροτητα",
+        "ἀπόστολων"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "ΐα"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "tctti£."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "(oiWat)"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "irpos",
+        "Odov",
+        "έκπυρσευθέντα",
+        "Ζρωτα",
+        "aKorj."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "mphilo"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "υνθβτος"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Coimnentary.",
+        "ovk",
+        "βίκονίξεται"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "πάβδου"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Hebrceos."
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "πυρβνθβον"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "(Secnrorai"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "θεοπατωρ"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "υποστάσβσι"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "querat"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "πολιτικὴ",
+        "εὐπραξία",
+        "ἐκκλησιαστικὴ",
+        "κατάστασις",
+        "διδασκαλων",
+        "ληστρικὴ"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "γυμνώσατω",
+        "ἐαυτὸν",
+        "ἐαυτου",
+        "Ἀποθέσθω",
+        "ἀλουργίδα",
+        "διάδημά",
+        "άριστευσάντων",
+        "βασΐλέυσαντων"
+      ],
+      "n": 10
+    },
+    {
+      "block": 143,
+      "words": [
+        "θβοκτονοι"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "άγιων",
+        "άγια"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "παναγίας",
+        "Θεοτόκον"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "nastasius,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "τρεις",
+        "υποστάσεις"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "H£liotes"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Pomt."
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "μίμησ"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Qeoppüjuuv."
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Θεότητι",
+        "ἡνωται",
+        "μεταλαμβανομενῷ",
+        "ἡμων",
+        "ἡνωμεναι",
+        "ἀδιασπάστως",
+        "φύσεων",
+        "Oedrnros,"
+      ],
+      "n": 18
+    },
+    {
+      "block": 203,
+      "words": [
+        "rpaire"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Αδελφοί",
+        "χριστιανὸς"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Isaiasl"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "ntiochus,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "eve^v|^|^,^a^s",
+        "Empe^^y"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "θεωφίλει",
+        "προπάτορι"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "πάβδου",
+        "παναγίας"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "ἀναθήματα",
+        "προσκύνησιν",
+        "δηλοῦσι",
+        "λώβην"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "rinity."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Bostri,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "yap",
+        "χριστιανών",
+        "πιστίς",
+        "έστί",
+        "άψενδης",
+        "ημών",
+        "ivepye"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "θεδτοκε",
+        "δέσποινα"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Oueen",
+        "φιΧάγαθβ",
+        "Sgctivoivol),"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "atari",
+        "παταρων"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Οεοπάτωρ"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "άπερίΎράπτως"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "δέσποινα"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "υπόστασις",
+        "έκάθηρε",
+        "ήγίασβ",
+        "aTrept-ypairrus",
+        "κατώκησας"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "αυτεξούσια",
+        "ὅντως",
+        "ἀπρόσληπτον",
+        "ἀθεράπευτον"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "τχι",
+        "xavayiq.",
+        "θαοτάττ"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "θεόφρονος"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "πανάμωμος"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "καινῶν",
+        "ἀποτελεί",
+        "τψ",
+        "θεψ",
+        "λόγψ",
+        "σκηνώσαντι",
+        "ἀνθρωπεία",
+        "εγκρυφίαν"
+      ],
+      "n": 17
+    },
+    {
+      "block": 358,
+      "words": [
+        "ἀφθαριστιν",
+        "χαρίξεται"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "οΰτω",
+        "ημείς",
+        "χειμωνι",
+        "επών",
+        "άνθη",
+        "βασιλίδι",
+        "γεγηρακότα",
+        "ὁπλίζοντες"
+      ],
+      "n": 25
+    },
+    {
+      "block": 369,
+      "words": [
+        "θεοπάτωρ"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "ὅντως",
+        "παμμακάριστε",
+        "Tls",
+        "προσεννεκται",
+        "ὑπελληπται"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "θείαις",
+        "άκηράτοπ"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "katpós",
+        "THs",
+        "EpOace."
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "παναγία",
+        "τταναγίω"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "πανάγιον"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "qw",
+        "ldetv",
+        "lépGras",
+        "Sdxpva",
+        "xévpaow",
+        "G4aNNOueva."
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "anaemic,",
+        "γεννα",
+        "συνδυασμοῦ",
+        "ἀσώματος",
+        "μιχθήσεται"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "κτησάμενος"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "Booksellmg."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Cumbrae"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "d'oraison,"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "clusion"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "Fen£lon,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "i2mo,"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    }
+  ],
+  "text": "data/texts/ia-damascene-holy-images.txt",
+  "sha256": "bc4cb94a655a79054416278f310ecdeda7e2665cb667e69d94451abac9b2dabd",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amphilochios",
+    "Angaros",
+    "Angarus",
+    "Banchory",
+    "Bardaniskus",
+    "Barlaam",
+    "Batho",
+    "Bostrenus",
+    "Bostris",
+    "Bulletin",
+    "Carminibus",
+    "Chrysostomum",
+    "Creante",
+    "Ecclesiology",
+    "Elisseus",
+    "Elladios",
+    "Emmor",
+    "Eupraxia",
+    "Franzelin",
+    "Gabali",
+    "Garnica",
+    "Glenalmond",
+    "Gordion",
+    "Grenada",
+    "Hagiography",
+    "Jethor",
+    "Jothor",
+    "Littledale",
+    "Malala",
+    "Palmieri",
+    "Paneada",
+    "Preby",
+    "Quarryman",
+    "Sabec",
+    "Salford",
+    "Soames",
+    "Stromata",
+    "Thaumastus",
+    "Theopolis",
+    "Tubingen",
+    "bility",
+    "buckram",
+    "causam",
+    "circumscription",
+    "corybants",
+    "devastator",
+    "efficientem",
+    "fisherwomen",
+    "humeral",
+    "inculpate",
+    "lamina",
+    "localise",
+    "outdid",
+    "putty",
+    "quasidomicile",
+    "selimwood",
+    "stigmatise",
+    "toparcha"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 46754,
+    "unknown": 217,
+    "readRate": 0.9954,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6379,
+      "tesseract": 44
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 42
+      },
+      "completeness": {
+        "ocr2Words": 46561,
+        "shortLeaves": [],
+        "leavesLostText": [
+          185
+        ],
+        "leavesOutOfOrder": [
+          237
+        ],
+        "outputWords": 46754,
+        "ratio": 1.0041,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 46363,
+        "unread": 57,
+        "readRate": 0.9988
+      },
+      "grc": {
+        "words": 391,
+        "unread": 160,
+        "unreadForms": {
+          "παναγία": 2,
+          "Θεοτόκον": 2,
+          "πάβδου": 2,
+          "παναγίας": 2,
+          "δέσποινα": 2,
+          "ὅντως": 2,
+          "διαβάλλοντας": 1,
+          "ἄγλας": 1,
+          "ξίκων": 1,
+          "θεοτοκη": 1,
+          "οττατωΡ": 1,
+          "ἱππον": 1,
+          "εὐχάλινον": 1,
+          "ἀφετηρίας": 1,
+          "παρώρμησα": 1,
+          "απερίγραπτοι": 1,
+          "οστασ": 1,
+          "ἀλλα": 1,
+          "μην": 1,
+          "βάβδου": 1,
+          "ιαν": 1,
+          "υπόστασιν": 1,
+          "θεοτοκου": 1,
+          "κορυφαίαν": 1,
+          "ἀκροτητα": 1,
+          "ἀπόστολων": 1,
+          "ΐα": 1,
+          "έκπυρσευθέντα": 1,
+          "Ζρωτα": 1,
+          "υνθβτος": 1,
+          "βίκονίξεται": 1,
+          "πυρβνθβον": 1,
+          "θεοπατωρ": 1,
+          "υποστάσβσι": 1,
+          "πολιτικὴ": 1,
+          "εὐπραξία": 1,
+          "ἐκκλησιαστικὴ": 1,
+          "κατάστασις": 1,
+          "διδασκαλων": 1,
+          "ληστρικὴ": 1,
+          "γυμνώσατω": 1,
+          "ἐαυτὸν": 1,
+          "ἐαυτου": 1,
+          "Ἀποθέσθω": 1,
+          "ἀλουργίδα": 1,
+          "διάδημά": 1,
+          "άριστευσάντων": 1,
+          "βασΐλέυσαντων": 1,
+          "σέβας": 1,
+          "περιαιρείτω": 1,
+          "θβοκτονοι": 1,
+          "άγιων": 1,
+          "άγια": 1,
+          "τρεις": 1,
+          "υποστάσεις": 1,
+          "μίμησ": 1,
+          "Θεότητι": 1,
+          "ἡνωται": 1,
+          "μεταλαμβανομενῷ": 1,
+          "ἡμων": 1,
+          "ἡνωμεναι": 1,
+          "ἀδιασπάστως": 1,
+          "φύσεων": 1,
+          "ταυτιζόμενοι": 1,
+          "ὑφιστάμεθα": 1,
+          "προτον": 1,
+          "ἐνούμεθα": 1,
+          "συνανάκρασιν": 1,
+          "αίματος": 1,
+          "Αδελφοί": 1,
+          "χριστιανὸς": 1,
+          "θεωφίλει": 1,
+          "προπάτορι": 1,
+          "ἀναθήματα": 1,
+          "προσκύνησιν": 1,
+          "δηλοῦσι": 1,
+          "λώβην": 1,
+          "χριστιανών": 1,
+          "πιστίς": 1,
+          "έστί": 1,
+          "άψενδης": 1,
+          "ημών": 1,
+          "θεδτοκε": 1,
+          "φιΧάγαθβ": 1,
+          "παταρων": 1,
+          "Οεοπάτωρ": 1,
+          "άπερίΎράπτως": 1,
+          "υπόστασις": 1,
+          "έκάθηρε": 1,
+          "ήγίασβ": 1,
+          "κατώκησας": 1,
+          "αυτεξούσια": 1,
+          "ἀπρόσληπτον": 1,
+          "ἀθεράπευτον": 1,
+          "τχι": 1,
+          "θαοτάττ": 1,
+          "θεόφρονος": 1,
+          "πανάμωμος": 1,
+          "καινῶν": 1,
+          "ἀποτελεί": 1,
+          "τψ": 1,
+          "θεψ": 1,
+          "λόγψ": 1,
+          "σκηνώσαντι": 1,
+          "ἀνθρωπεία": 1,
+          "εγκρυφίαν": 1,
+          "ἀπαρχην": 1,
+          "ἀγνῶν": 1,
+          "όπτωμενην": 1,
+          "ά": 1,
+          "ρτ": 1,
+          "οποίον": 1,
+          "ην": 1,
+          "νπο": 1,
+          "ἀφθαριστιν": 1,
+          "χαρίξεται": 1,
+          "οΰτω": 1,
+          "ημείς": 1,
+          "χειμωνι": 1,
+          "επών": 1,
+          "άνθη": 1,
+          "βασιλίδι": 1,
+          "γεγηρακότα": 1,
+          "ὁπλίζοντες": 1,
+          "πόθου": 1,
+          "νιρ": 1,
+          "οία": 1,
+          "σιδηριρ": 1,
+          "προςτρίφαντες": 1,
+          "βόρθρην": 1,
+          "άωρον": 1,
+          "εκθλίφαντες": 1,
+          "μυθοτόκον": 1,
+          "άμυδρόν": 1,
+          "σπινθήρα": 1,
+          "τρούφα": 1,
+          "φιλολόγοις": 1,
+          "φιλακροάμοσι": 1,
+          "νέμοντες": 1,
+          "μαλλον": 1,
+          "άποδειχθείημεν": 1,
+          "θεοπάτωρ": 1,
+          "παμμακάριστε": 1,
+          "προσεννεκται": 1,
+          "ὑπελληπται": 1,
+          "θείαις": 1,
+          "άκηράτοπ": 1,
+          "τταναγίω": 1,
+          "πανάγιον": 1,
+          "γεννα": 1,
+          "συνδυασμοῦ": 1,
+          "ἀσώματος": 1,
+          "μιχθήσεται": 1,
+          "κτησάμενος": 1
+        },
+        "readRate": 0.5908
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 46324,
+        "unread": 57,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "fr": {
+        "name": "French",
+        "words": 23,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 16,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      249
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 58,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Tier 1 Eastern Christian expansion batch (verified pre-1929 US PD on Archive.org: stjohndamasceneo00john). Trim leaves before hosting."
+}

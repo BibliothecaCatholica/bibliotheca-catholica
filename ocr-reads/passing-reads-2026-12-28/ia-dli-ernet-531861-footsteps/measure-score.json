@@ -1,0 +1,1077 @@
+{
+ "edition": "ia-dli-ernet-531861-footsteps",
+ "tool": "fix/keep-ocr2-only-lines 595d368b9fc",
+ "keepOcr2Only": true,
+ "readGate": {
+  "gate": 0.995,
+  "words": 66993,
+  "unknown": 27,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7670,
+   "tesseract": 431
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 10
+   },
+   "keptOnly": {
+    "blocks": 116,
+    "linesReplaced": 643,
+    "wordsAdded": 1747
+   },
+   "completeness": {
+    "ocr2Words": 66426,
+    "shortLeaves": [],
+    "outputWords": 66993,
+    "ratio": 1.0085
+   }
+  },
+  "leavesScored": [
+   1,
+   254
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "unknownWords": 27,
+ "thirdOcr": {},
+ "flagged": [
+  {
+   "block": 7,
+   "words": [
+    "Secwd",
+    "Editiw",
+    "igjJ"
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "F8a3"
+   ]
+  },
+  {
+   "block": 54,
+   "words": [
+    "however'trite;"
+   ]
+  },
+  {
+   "block": 68,
+   "words": [
+    "mudlarking"
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "outdared"
+   ]
+  },
+  {
+   "block": 119,
+   "words": [
+    "©rearedwhether"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "unstaled"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "waterloped"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "languour,"
+   ]
+  },
+  {
+   "block": 182,
+   "words": [
+    "lossie",
+    "sne"
+   ]
+  },
+  {
+   "block": 220,
+   "words": [
+    "waterlogged"
+   ]
+  },
+  {
+   "block": 279,
+   "words": [
+    "saia."
+   ]
+  },
+  {
+   "block": 281,
+   "words": [
+    "wth"
+   ]
+  },
+  {
+   "block": 290,
+   "words": [
+    "BurtcU?"
+   ]
+  },
+  {
+   "block": 432,
+   "words": [
+    "ft"
+   ]
+  },
+  {
+   "block": 448,
+   "words": [
+    "orplianed"
+   ]
+  },
+  {
+   "block": 449,
+   "words": [
+    "grandnephew,"
+   ]
+  },
+  {
+   "block": 472,
+   "words": [
+    "mudlarking"
+   ]
+  },
+  {
+   "block": 497,
+   "words": [
+    "arkable"
+   ]
+  },
+  {
+   "block": 533,
+   "words": [
+    "Nigil"
+   ]
+  },
+  {
+   "block": 574,
+   "words": [
+    "tJ"
+   ]
+  },
+  {
+   "block": 670,
+   "words": [
+    "^\"Bredfn",
+    "wii'ctmpelled"
+   ]
+  },
+  {
+   "block": 704,
+   "words": [
+    "WTong"
+   ]
+  }
+ ],
+ "before": {
+  "words": 64523,
+  "agreeHosted": 94.66,
+  "agreeScan": 97.68,
+  "found": 94.89,
+  "missingPassages": [
+   {
+    "at": 212,
+    "words": 62,
+    "text": "active as early as 1930 however we have been unable to determine taylors life dates which means that we cannot confirm that the frontispiece is in the canadian public domain it has therefore been omitted from this digital edition the"
+   },
+   {
+    "at": 280,
+    "words": 27,
+    "text": "the same author the three taps memories of the future sanctions a frivolity the viaduct murder other eyes than ours a book of acrostics on getting there the footsteps at the lock by ronald a knox methuen co ltd london"
+   },
+   {
+    "at": 334,
+    "words": 51,
+    "text": "this book was first published april 12th 1928 it has been reprinted four times fifth edition 1950 catalogue number 2124 u printed and bound in england by hazell watson and viney ltd aylesbury and london contents chapter page i two"
+   },
+   {
+    "at": 11318,
+    "words": 23,
+    "text": "really intelligent interest in this one what is the husband of the gardener doing the husband of the gardener is looking for footprints on the back lawn all right if he seems difficile i shall ask for cuttings from his"
+   },
+   {
+    "at": 12265,
+    "words": 20,
+    "text": "see not nearer than the windrush and if they done the damage to the boat on the windrush how did they bring her all the way here safe and sound thats what i want to know looked sound enough i"
+   },
+   {
+    "at": 12881,
+    "words": 22,
+    "text": "then im prepared to answer em according to what i know and i cant do more than that can i but its not for me to go out of my way giving information to the police promiscuous and putting ideas"
+   },
+   {
+    "at": 14087,
+    "words": 65,
+    "text": "had a word with spinnaker farm here he was greeted by a vociferous dog fortunately tied to a barrel and an old lady with a shrill kindly voice who needed little diplomacy in the matter of approach indeed her opening"
+   },
+   {
+    "at": 14915,
+    "words": 79,
+    "text": "mottoes carved on them in a word the inn has been recently done up it isnt an inn bredon was complaining to his wife over their evening meal its an old world hostelry and it irritates me i believe they"
+   },
+   {
+    "at": 15451,
+    "words": 21,
+    "text": "police for trying to find the body before you do anything else i should be beginning to wonder what mr nigel burtell has been up to but his alibi is surely pretty sound its too sound thats the trouble it"
+   },
+   {
+    "at": 15503,
+    "words": 25,
+    "text": "he leaves the canoe with just twenty minutes to catch his train he engages the lock keeper in conversation about the exact time so that the lock keeper can swear not only to him but to the precise hour at"
+   },
+   {
+    "at": 16578,
+    "words": 23,
+    "text": "scarcely luncheon time next day when angela returned full of mystery according to a long standing compact they tossed up as to which should make a report first and the lot fell upon bredon well he said ive spent my"
+   },
+   {
+    "at": 17122,
+    "words": 31,
+    "text": "can get negative results which are rather important i tested also of course the rate at which a water logged canoe floats downstream getting no help from the wind and therefore im in a position to say that the accident"
+   },
+   {
+    "at": 17221,
+    "words": 22,
+    "text": "given with that hole in it body or no body in fact whatever else happened at the iron bridge it wasnt there that the boat was scuttled i see youre trying to exculpate mr nigel burtell im not trying to"
+   },
+   {
+    "at": 17499,
+    "words": 28,
+    "text": "steps on each of which a footprint was discernible though only those half way down were sufficiently in focus to be clearly distinguished the camera itself had obviously been held on a tilt as if a very inexpert performer had"
+   },
+   {
+    "at": 17545,
+    "words": 20,
+    "text": "this bredon whistled sharply the sixth was a view of the river taken from a bridge this was sufficiently indicated by the appearance of what looked like an iron girder much out of focus at the bottom of the picture"
+   },
+   {
+    "at": 17584,
+    "words": 24,
+    "text": "picture in the centre fully focused floated a canoe which seemed to be nearly parallel to the bridge nearly broadside on to the flow of the river the water was slightly rippled and a paddle lying across the centre of"
+   },
+   {
+    "at": 18098,
+    "words": 43,
+    "text": "cousin is under the influence of a drug that seems probable enough he leaves his camera on the bridge then goes down a little lower takes off his clothes and puts them there all ready he comes up above the"
+   },
+   {
+    "at": 18153,
+    "words": 24,
+    "text": "he does something horrible stabs his cousin with a hat pin or something he swims to the bridge ahead of the canoe climbs up the framework of the bridge and takes his photograph from there then he runs down the"
+   },
+   {
+    "at": 18600,
+    "words": 28,
+    "text": "why should it have been because if you will look carefully at exhibit four you will see a puddle golly what a man i suppose then that nigel if it was nigel did leave his clothes a little below the"
+   },
+   {
+    "at": 19219,
+    "words": 20,
+    "text": "miles dear thats much more direct than your methods generally are why no on the spool i shall give him numbers five and six will have got fogged somehow sort of thing thats always happening but they arent fogged never"
+   },
+   {
+    "at": 19243,
+    "words": 42,
+    "text": "will have got fogged somehow sort of thing thats always happening but they arent fogged never mind what man has done man can do or woman anyhow your camera takes the same size of film as those doesnt it very"
+   },
+   {
+    "at": 19707,
+    "words": 59,
+    "text": "by the next afternoon the prints were dry and ready for inspection bredon however delayed his visit to oxford until after tea time to be more certain of finding his man in he was punished for his delay a prolonged"
+   },
+   {
+    "at": 20182,
+    "words": 34,
+    "text": "apollos really so irrevocable they record moments and moments are always irrevocable miles repressed a strong tendency to scream but he did not want to hasten over the interview he must if possible get a good look at this young"
+   },
+   {
+    "at": 20748,
+    "words": 21,
+    "text": "at the junction i found the thing lying half hidden in the grass i had read in the papers of course that you took the train at shipcote station after you had left your cousin so naturally it occurred to"
+   },
+   {
+    "at": 20844,
+    "words": 52,
+    "text": "for it is contrary to all ones experience of country trains anyhow i ran and the films must have been jolted out of my pocket it is pathetic to think of them in the hedgerow stretching out their orphaned hands"
+   },
+   {
+    "at": 21330,
+    "words": 34,
+    "text": "perspective but in common room the academic atmosphere is all the more pervasive for being concentrated at such close quarters who is this man next to you to whom you have not been introduced is he a mere guest like"
+   },
+   {
+    "at": 21919,
+    "words": 42,
+    "text": "a genuine accident but of course there are any amount of possibilities loss of memory for example they say he drugged and i should think its possible to bring on loss of memory in that way he may be anywhere"
+   },
+   {
+    "at": 22470,
+    "words": 33,
+    "text": "to find her husband bending over a map on which he seemed to be underlining in pencil various inns or villages along the river and measuring the distances between them with a halfpenny its a good game she said but"
+   },
+   {
+    "at": 22523,
+    "words": 23,
+    "text": "playing shove halfpenny what are you at anyhow it may be news to you that a halfpenny is an inch in diameter thank you dont tell me how many thruppenny bits will go on a half crown or i shall"
+   },
+   {
+    "at": 26168,
+    "words": 24,
+    "text": "knitting can give in the intolerably chaste drawing room of the gudgeon while mr quirk poured out his artless confidences he was it seemed a member of the detective club of america and it was his duty to write up"
+   },
+   {
+    "at": 26196,
+    "words": 24,
+    "text": "detective club of america and it was his duty to write up a detective mystery of some kind before the fall as a condition of his membership he had been vegetating at burford not far off when the newspapers put"
+   },
+   {
+    "at": 26785,
+    "words": 21,
+    "text": "because of the tow path leyland called round the next morning soon before luncheon they sat and talked on the lawn while mr quirk who had returned from a morning ramble watched them with angela from the drawing room window"
+   },
+   {
+    "at": 26829,
+    "words": 38,
+    "text": "examining what looked like photographs how lucky observed mr quirk that your husband should be a photographic expert why how on earth did you know asked angela genuinely surprised i dont pride myself very much on my observation mrs bredon"
+   },
+   {
+    "at": 27331,
+    "words": 23,
+    "text": "alibi a natural one he made no efforts to advertise his presence didnt rush into the bar for a cherry brandy for example exactly at twelve oclock no my feeling is that up to eleven master nigel was very careful"
+   },
+   {
+    "at": 27899,
+    "words": 23,
+    "text": "corpse that derek was simply doing the disappearing trick it would surely have been possible to find a less expensive souvenir to leave lying about a shoe for example and even if he had to jettison a purse one note"
+   },
+   {
+    "at": 32111,
+    "words": 27,
+    "text": "simpler plan to hide it somewhere on land till they could fetch it away they hadnt very long you know the search began about four hours afterwards exactly all the better reason for choosing a place where people wouldnt look"
+   },
+   {
+    "at": 33669,
+    "words": 44,
+    "text": "john burtell grandfather widow of james coolman lancashire business man who left her v well off address brimley house wallingford no will known to exist she was childless so that d and n burtell are nearest relatives has not seen"
+   },
+   {
+    "at": 53098,
+    "words": 21,
+    "text": "it would clearly take him some time to reach the iron bridge at that rate bredon ran to the bridge walked backwards up the steps swam up to the canoe brought it to shore boarded it and paddled at full"
+   },
+   {
+    "at": 58365,
+    "words": 43,
+    "text": "in these matters but i suppose that his claims would be the next to be considered and if nigel had in any way heard of mrs coolmans final dispositions would he stick at committing another crime it was only you"
+   },
+   {
+    "at": 66294,
+    "words": 40,
+    "text": "me i went to bed with an effort and when i got up i found there was a priest buzzing round which made me think for a moment that it was all over but it wasnt derek died about ten"
+   },
+   {
+    "at": 66351,
+    "words": 22,
+    "text": "in me the virtue will jolly well have to be its own reward my step father has raised a job for me out in the states a job which means starting at the bottom in the discouraging modern phrase so"
+   },
+   {
+    "at": 66395,
+    "words": 23,
+    "text": "turn into mr quirk after all the european creases of my mind will all be flattened out in that world of engaging simplicity and if we ever meet again which is improbable you will find me explaining to you that"
+   },
+   {
+    "at": 66519,
+    "words": 41,
+    "text": "context seems to suggest this should be canoe 2 page 72 corrected typo friend to friends in sentence most of its friend and all of its enemies 3 page 94 corrected typo wtih to with in sentence a prearranged rendezvous"
+   }
+  ],
+  "largeDifferences": [
+   {
+    "op": "delete",
+    "hostedWords": 307,
+    "scanWords": 0,
+    "hostedAt": 0,
+    "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 1,
+    "scanWords": 24,
+    "hostedAt": 326,
+    "hosted": "2",
+    "scan": "london first published secwd and cheaper editiw third edition cheap form fourth edition cheap form april 12th 1928 july 19 9 april igjj i9jj"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 35,
+    "scanWords": 0,
+    "hostedAt": 334,
+    "hosted": "this book was first published april 12th 1928 it has been reprinted four times fifth edition 1950 catalogue number 2124 u printed and bound in england by hazell watson and",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 3,
+    "scanWords": 19,
+    "hostedAt": 370,
+    "hosted": "chapter page i",
+    "scan": "chap ii iii iv vi vii viii ix xi xii xiii xiv xv xvi xvii xviii xix xx xxi"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 1,
+    "scanWords": 23,
+    "hostedAt": 480,
+    "hosted": "131",
+    "scan": "vu page 1 23 32 42 54 64 73 83 94 105 115 125 134 144 153 163 172 181 j 93 chap"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 5,
+    "scanWords": 14,
+    "hostedAt": 11300,
+    "hosted": "they generally keep dogs no",
+    "scan": "y gardens ir rr s mans he husband 1 he 6 rden r doing"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 20,
+    "scanWords": 0,
+    "hostedAt": 11306,
+    "hosted": "know gardens they all keep gardens you will have to take a really intelligent interest in this one what is",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 13,
+    "scanWords": 3,
+    "hostedAt": 12270,
+    "hosted": "windrush and if they done the damage to the boat on the windrush",
+    "scan": "damar o mnltrlvindrush"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 12858,
+    "hosted": "answered bredon fervently no offence meant sir but you see how it",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 32,
+    "scanWords": 0,
+    "hostedAt": 12881,
+    "hosted": "then im prepared to answer em according to what i know and i cant do more than that can i but its not for me to go out of my",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 13,
+    "scanWords": 1,
+    "hostedAt": 13483,
+    "hosted": "they were as plain as for anyone to see all the way down",
+    "scan": "dol"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 15,
+    "scanWords": 7,
+    "hostedAt": 13511,
+    "hosted": "pointing i mean did they go up the steps or down and were there any",
+    "scan": "pom mg 0 p f tius cr"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 17,
+    "scanWords": 2,
+    "hostedAt": 14096,
+    "hosted": "greeted by a vociferous dog fortunately tied to a barrel and an old lady with a shrill",
+    "scan": "greete y"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 38,
+    "scanWords": 0,
+    "hostedAt": 14114,
+    "hosted": "voice who needed little diplomacy in the matter of approach indeed her opening question was did you come for the tobacco pouch sir oh have you found it bredon answered",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 20,
+    "scanWords": 6,
+    "hostedAt": 14616,
+    "hosted": "opened im sure the indescribable would find mr burgess a gold mine oh of course burgess is all wrong anybody",
+    "scan": "oi i n ong any w"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 79,
+    "scanWords": 9,
+    "hostedAt": 14915,
+    "hosted": "mottoes carved on them in a word the inn has been recently done up it isnt an inn bredon was complaining to his wife over their evening meal its an",
+    "scan": "mot brefiofi r tirs r l rr b v"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 34,
+    "scanWords": 1,
+    "hostedAt": 15451,
+    "hosted": "police for trying to find the body before you do anything else i should be beginning to wonder what mr nigel burtell has been up to but his alibi is",
+    "scan": "tts"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 37,
+    "scanWords": 0,
+    "hostedAt": 15493,
+    "hosted": "confoundedly like an alibi if you see what i mean he leaves the canoe with just twenty minutes to catch his train he engages the lock keeper in conversation about",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 19,
+    "scanWords": 0,
+    "hostedAt": 16546,
+    "hosted": "little bezique before we retire ourselves i wish youd let me bring the real cards with me so that",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 30,
+    "scanWords": 2,
+    "hostedAt": 16571,
+    "hosted": "it was as a matter of fact scarcely luncheon time next day when angela returned full of mystery according to a long standing compact they tossed up as to which",
+    "scan": "ifirrshb tery"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 13,
+    "scanWords": 0,
+    "hostedAt": 17122,
+    "hosted": "can get negative results which are rather important i tested also of course",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 15,
+    "scanWords": 1,
+    "hostedAt": 17188,
+    "hosted": "time to drift down to the place at which it was found it couldnt conceivably",
+    "scan": "eeivably"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 36,
+    "scanWords": 4,
+    "hostedAt": 17221,
+    "hosted": "given with that hole in it body or no body in fact whatever else happened at the iron bridge it wasnt there that the boat was scuttled i see youre",
+    "scan": "give t pi t"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 64,
+    "scanWords": 5,
+    "hostedAt": 17553,
+    "hosted": "view of the river taken from a bridge this was sufficiently indicated by the appearance of what looked like an iron girder much out of focus at the bottom of",
+    "scan": "immm w slhghtirr pled ant"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 16,
+    "scanWords": 8,
+    "hostedAt": 18058,
+    "hosted": "he waits till mr burgess back is turned which doesnt seem to be a very difficult",
+    "scan": "ftwaits uji s t ed along tl sland"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 3,
+    "hostedAt": 18098,
+    "hosted": "cousin is under the influence of a drug that seems probable enough",
+    "scan": "cons nou h"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 41,
+    "scanWords": 3,
+    "hostedAt": 18112,
+    "hosted": "his camera on the bridge then goes down a little lower takes off his clothes and puts them there all ready he comes up above the bridge again swims out",
+    "scan": "lo 1 rs"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 13,
+    "scanWords": 3,
+    "hostedAt": 18155,
+    "hosted": "something horrible stabs his cousin with a hat pin or something he swims",
+    "scan": "jjg s vims"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 23,
+    "scanWords": 4,
+    "hostedAt": 18177,
+    "hosted": "the framework of the bridge and takes his photograph from there then he runs down the steps all wet and swims out to",
+    "scan": "rr er ts j"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 27,
+    "scanWords": 0,
+    "hostedAt": 18600,
+    "hosted": "why should it have been because if you will look carefully at exhibit four you will see a puddle golly what a man i suppose then that",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 19200,
+    "hosted": "lying about in the fields by the river and ask him for",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 18,
+    "scanWords": 0,
+    "hostedAt": 19230,
+    "hosted": "why no on the spool i shall give him numbers five and six will have got fogged somehow",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 31,
+    "scanWords": 11,
+    "hostedAt": 19266,
+    "hosted": "do or woman anyhow your camera takes the same size of film as those doesnt it very well then you and i are going to take the car over to",
+    "scan": "o 0 s r if r os o s ov lade"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 51,
+    "scanWords": 0,
+    "hostedAt": 19715,
+    "hosted": "and ready for inspection bredon however delayed his visit to oxford until after tea time to be more certain of finding his man in he was punished for his delay",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 64,
+    "scanWords": 0,
+    "hostedAt": 20182,
+    "hosted": "apollos really so irrevocable they record moments and moments are always irrevocable miles repressed a strong tendency to scream but he did not want to hasten over the interview he",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 13,
+    "scanWords": 1,
+    "hostedAt": 20809,
+    "hosted": "at the end of my walk to the station the train was there",
+    "scan": "a"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 14,
+    "scanWords": 0,
+    "hostedAt": 20839,
+    "hosted": "move why i dont know for it is contrary to all ones experience of",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 42,
+    "scanWords": 2,
+    "hostedAt": 20854,
+    "hosted": "trains anyhow i ran and the films must have been jolted out of my pocket it is pathetic to think of them in the hedgerow stretching out their orphaned hands",
+    "scan": "thf m"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 28,
+    "scanWords": 3,
+    "hostedAt": 21336,
+    "hosted": "academic atmosphere is all the more pervasive for being concentrated at such close quarters who is this man next to you to whom you have not been introduced",
+    "scan": "ec tdemic almos"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 49,
+    "scanWords": 0,
+    "hostedAt": 21927,
+    "hosted": "any amount of possibilities loss of memory for example they say he drugged and i should think its possible to bring on loss of memory in that way he may",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 21,
+    "scanWords": 0,
+    "hostedAt": 22517,
+    "hosted": "what game thought you might be playing shove halfpenny what are you at anyhow it may be news to you that",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 16,
+    "scanWords": 0,
+    "hostedAt": 22939,
+    "hosted": "adopted it would be tedious to record their researches in detail bredon had argued out their",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 17,
+    "scanWords": 1,
+    "hostedAt": 24064,
+    "hosted": "canoe left the lock nigel burtell was at shipcote station or close to it therefore it was",
+    "scan": "itxvl"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 1,
+    "hostedAt": 24099,
+    "hosted": "and in that case nigel was not a murderer or else it",
+    "scan": "d"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 3,
+    "hostedAt": 24651,
+    "hosted": "his pocket he must have valued them a good deal looks much",
+    "scan": "p ketj jle"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 19,
+    "scanWords": 0,
+    "hostedAt": 24674,
+    "hosted": "purpose yes i thought of that too said bredon and so nicely packed away in a watertight cover you",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 25634,
+    "hosted": "their enterprise did not prove a disappointment it was not only on",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 13,
+    "scanWords": 2,
+    "hostedAt": 26168,
+    "hosted": "knitting can give in the intolerably chaste drawing room of the gudgeon while",
+    "scan": "dpeon e"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 28,
+    "scanWords": 0,
+    "hostedAt": 26182,
+    "hosted": "quirk poured out his artless confidences he was it seemed a member of the detective club of america and it was his duty to write up a detective",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 15,
+    "scanWords": 4,
+    "hostedAt": 26811,
+    "hosted": "returned from a morning ramble watched them with angela from the drawing room window leyland",
+    "scan": "retmned i rwlngrom wtndorlumd"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 16,
+    "scanWords": 5,
+    "hostedAt": 26828,
+    "hosted": "were examining what looked like photographs how lucky observed mr quirk that your husband should be",
+    "scan": "wc e l obs d"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 22,
+    "scanWords": 10,
+    "hostedAt": 26845,
+    "hosted": "photographic expert why how on earth did you know asked angela genuinely surprised i dont pride myself very much on my observation",
+    "scan": "k y to ont s jr k w ked vation"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 4,
+    "hostedAt": 27331,
+    "hosted": "alibi a natural one he made no efforts to advertise his presence",
+    "scan": "all i s nce"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 34,
+    "scanWords": 0,
+    "hostedAt": 27888,
+    "hosted": "had dropped off a genuine corpse imagine that there was no corpse that derek was simply doing the disappearing trick it would surely have been possible to find a less",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 29,
+    "scanWords": 0,
+    "hostedAt": 32109,
+    "hosted": "be a simpler plan to hide it somewhere on land till they could fetch it away they hadnt very long you know the search began about four hours afterwards",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 3,
+    "hostedAt": 33664,
+    "hosted": "2 mrs coolman sister of john burtell grandfather widow of james coolman",
+    "scan": "grand nes irinv"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 15,
+    "scanWords": 3,
+    "hostedAt": 33677,
+    "hosted": "business man who left her v well off address brimley house wallingford no will known",
+    "scan": "busi kno vn"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 18,
+    "scanWords": 2,
+    "hostedAt": 33695,
+    "hosted": "was childless so that d and n burtell are nearest relatives has not seen them since infancy but",
+    "scan": "o aia"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 13,
+    "scanWords": 0,
+    "hostedAt": 34788,
+    "hosted": "as far as i know weve no record of any such enemies existing",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 17,
+    "scanWords": 3,
+    "hostedAt": 58325,
+    "hosted": "cousin in order to succeed as his heir and now it occurred to me that in all",
+    "scan": "onri i rtv"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 15,
+    "scanWords": 0,
+    "hostedAt": 58365,
+    "hosted": "in these matters but i suppose that his claims would be the next to be",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 17,
+    "scanWords": 4,
+    "hostedAt": 58383,
+    "hosted": "nigel had in any way heard of mrs coolmans final dispositions would he stick at committing another",
+    "scan": "nicel r coolman fin3"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 12,
+    "scanWords": 6,
+    "hostedAt": 58412,
+    "hosted": "of my mind but on the way from shipcote station to the",
+    "scan": "a vague shipcot s y 15"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 19,
+    "scanWords": 1,
+    "hostedAt": 66294,
+    "hosted": "me i went to bed with an effort and when i got up i found there was a priest",
+    "scan": "p"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 66351,
+    "hosted": "in me the virtue will jolly well have to be its own",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 85,
+    "scanWords": 1,
+    "hostedAt": 66490,
+    "hosted": "punt and who was in them author seems to have mistakenly used punt when he meant canoe in this sentence as for the canoe another gentleman in the punt context",
+    "scan": "london"
+   }
+  ],
+  "repeated10grams": 0
+ },
+ "after": {
+  "words": 66261,
+  "agreeHosted": 98.18,
+  "agreeScan": 98.64,
+  "found": 98.27,
+  "missingPassages": [
+   {
+    "at": 212,
+    "words": 62,
+    "text": "active as early as 1930 however we have been unable to determine taylors life dates which means that we cannot confirm that the frontispiece is in the canadian public domain it has therefore been omitted from this digital edition the"
+   },
+   {
+    "at": 280,
+    "words": 27,
+    "text": "the same author the three taps memories of the future sanctions a frivolity the viaduct murder other eyes than ours a book of acrostics on getting there the footsteps at the lock by ronald a knox methuen co ltd london"
+   },
+   {
+    "at": 342,
+    "words": 38,
+    "text": "it has been reprinted four times fifth edition 1950 catalogue number 2124 u printed and bound in england by hazell watson and viney ltd aylesbury and london contents chapter page i two cousins 7 ii shipcote lock 15 iii the"
+   },
+   {
+    "at": 20748,
+    "words": 21,
+    "text": "at the junction i found the thing lying half hidden in the grass i had read in the papers of course that you took the train at shipcote station after you had left your cousin so naturally it occurred to"
+   },
+   {
+    "at": 66519,
+    "words": 41,
+    "text": "context seems to suggest this should be canoe 2 page 72 corrected typo friend to friends in sentence most of its friend and all of its enemies 3 page 94 corrected typo wtih to with in sentence a prearranged rendezvous"
+   }
+  ],
+  "largeDifferences": [
+   {
+    "op": "delete",
+    "hostedWords": 307,
+    "scanWords": 0,
+    "hostedAt": 0,
+    "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 1,
+    "scanWords": 24,
+    "hostedAt": 326,
+    "hosted": "2",
+    "scan": "london first published april 12th 1928 secwd and cheaper editiw third edition cheap form fourth edition cheap form july 19 9 april igjj i9jj"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 35,
+    "scanWords": 4,
+    "hostedAt": 334,
+    "hosted": "this book was first published april 12th 1928 it has been reprinted four times fifth edition 1950 catalogue number 2124 u printed and bound in england by hazell watson and",
+    "scan": "f8a3 k 15 f"
+   },
+   {
+    "op": "replace",
+    "hostedWords": 1,
+    "scanWords": 23,
+    "hostedAt": 480,
+    "hosted": "131",
+    "scan": "203 two cousins the indescribable has its doubts mr burgess expands nigel goes down discordant notes vu page 1 32 42 83 chap"
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 20182,
+    "hosted": "apollos really so irrevocable they record moments and moments are always irrevocable",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 12,
+    "scanWords": 0,
+    "hostedAt": 20783,
+    "hosted": "so naturally it occurred to me that the films might be yours",
+    "scan": ""
+   },
+   {
+    "op": "delete",
+    "hostedWords": 21,
+    "scanWords": 0,
+    "hostedAt": 27288,
+    "hosted": "leyland that gives him an hour to hurry along the tow path do what he came to do and get back",
+    "scan": ""
+   },
+   {
+    "op": "replace",
+    "hostedWords": 85,
+    "scanWords": 1,
+    "hostedAt": 66490,
+    "hosted": "punt and who was in them author seems to have mistakenly used punt when he meant canoe in this sentence as for the canoe another gentleman in the punt context",
+    "scan": "london"
+   }
+  ],
+  "repeated10grams": 0
+ },
+ "keptOnly": {
+  "blocks": 116,
+  "linesReplaced": 643,
+  "wordsAdded": 1747
+ },
+ "completeness": {
+  "ocr2Words": 66426,
+  "shortLeaves": [],
+  "outputWords": 66993,
+  "ratio": 1.0085
+ },
+ "ocr2TextBlockCoverage": 98.81,
+ "ocr2Gaps": [
+  {
+   "page": "0051",
+   "words": 10,
+   "text": "well you see sir we dont take much stock of"
+  },
+  {
+   "page": "0081",
+   "words": 12,
+   "text": "apollos really so irrevocable they record moments and moments are always irrevocable"
+  },
+  {
+   "page": "0083",
+   "words": 21,
+   "text": "at the junction i found the thing lying half hidden in the grass i had read in the papers of course"
+  },
+  {
+   "page": "0201",
+   "words": 10,
+   "text": "oh the footsteps were photographed in the morning right enough"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "edition": "ia-dreamofgerontius01newmuoft-h1",
+ "ia": "dreamofgerontius01newmuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 13132,
+  "unknown": 18,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1914,
+   "tesseract": 55
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 5
+   },
+   "completeness": {
+    "ocr2Words": 13161,
+    "shortLeaves": [
+     72
+    ],
+    "leavesLostText": [
+     22,
+     26,
+     29,
+     63,
+     70,
+     72
+    ],
+    "outputWords": 13132,
+    "ratio": 0.9978,
+    "leavesMissingRuns": [
+     72
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 13132,
+    "unread": 18,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 13118,
+    "unread": 18,
+    "readByList": 0,
+    "readRate": 0.9986
+   },
+   "it": {
+    "name": "Italian",
+    "words": 8,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 6,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   93
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "rlr": 5,
+  "JlSlSlSlSlSlglSnglglSlSlETlSlSlSlSIal": 1,
+  "Digitized": 1,
+  "IVIicrosoft": 1,
+  "EngUsh": 1,
+  "ovvoi": 1,
+  "espe": 1,
+  "cially": 1,
+  "rrlrrrlrrrlr": 1,
+  "profundus": 1,
+  "nr": 1,
+  "hrlr": 1,
+  "iSSq": 1,
+  "DulT's": 1
+ }
+}

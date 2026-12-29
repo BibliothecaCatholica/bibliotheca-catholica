@@ -1,0 +1,142 @@
+{
+ "edition": "ia-dreamofgerontius00new-h1b",
+ "ia": "dreamofgerontius00new",
+ "readGate": {
+  "gate": 0.995,
+  "words": 20509,
+  "unknown": 77,
+  "readRate": 0.9962,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3092,
+   "tesseract": 108
+  },
+  "scripts": {
+   "latin": {
+    "words": 20509,
+    "unread": 77,
+    "readRate": 0.9962
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 20499,
+    "unread": 77,
+    "readByList": 0,
+    "readRate": 0.9962
+   },
+   "la": {
+    "name": "Latin",
+    "words": 6,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "it": {
+    "name": "Italian",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   117
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 82,
+  "foreignWords": {},
+  "droppedBodyLines": 4,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "i2mo": 10,
+  "rlr": 4,
+  "I2mo": 2,
+  "MMl": 1,
+  "awiM": 1,
+  "wiiiiiiiUMiiunmiiumwHwt": 1,
+  "CoipghtW": 1,
+  "Ainerica": 1,
+  "CONOkESS": 1,
+  "T*vo": 1,
+  "Receivett": 1,
+  "tntry": 1,
+  "suppH-cation": 1,
+  "sup-pHcations": 1,
+  "EngUsh": 1,
+  "Disposessed": 1,
+  "Hol": 1,
+  "CathoUc": 1,
+  "seecula": 1,
+  "alzgu": 1,
+  "iioo": 1,
+  "Sivle": 1,
+  "Elegence": 1,
+  "DeRIYATION": 1,
+  "subiunctive": 1,
+  "Alinn": 1,
+  "sini-in": 1,
+  "devel-ciples": 1,
+  "clas-me": 1,
+  "ics": 1,
+  "Prmcipal": 1,
+  "Sach's": 1,
+  "Gramuw": 1,
+  "tice": 1,
+  "cellaneous": 1,
+  "Prac": 1,
+  "Svo": 1,
+  "Johanneum": 1,
+  "McWiLLiAM": 1,
+  "con-lish": 1,
+  "accu": 1,
+  "thage": 1,
+  "amined": 1,
+  "Tenney": 1,
+  "L'Allegro": 1,
+  "Lyox": 1,
+  "Sophie": 1,
+  "Woodin": 1,
+  "Pancoast": 1,
+  "Minn": 1,
+  "I6mo": 1,
+  "Gustav": 1,
+  "Leis-ler": 1,
+  "uContents": 1,
+  "Konigsberg": 1,
+  "Dakyns": 1,
+  "vol-etic": 1,
+  "ume": 1,
+  "Rorke's": 1,
+  "Montezuma's": 1,
+  "trations": 1,
+  "Cora": 1,
+  "Shakspere*s": 1,
+  "Holin-shed's": 1
+ }
+}

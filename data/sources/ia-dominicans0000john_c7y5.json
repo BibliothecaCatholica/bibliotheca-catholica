@@ -1,0 +1,330 @@
+{
+  "id": "ia-dominicans0000john_c7y5",
+  "kind": "ocr-transcription",
+  "title": "The Dominicans",
+  "author": "John Baptist, O.P. Reeves",
+  "rights": "Public domain in the USA. First published 1930; the scanned printing is of 1930.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dominicans0000john_c7y5",
+      "url": "https://archive.org/details/dominicans0000john_c7y5",
+      "year": 1930,
+      "publisher": null,
+      "ocr": "dominicans0000john_c7y5_djvu.xml",
+      "ocrSha256": "9aa62510e87fefd2650e4d544a676670408e99b49dd0eed9fb42f8a90dd65d1b",
+      "leaves": [
+        0,
+        109
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3253,
+          "tesseract": 7
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (7 of 3260 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 25660,
+  "unknownWords": 46,
+  "readRate": 0.9982,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Pes",
+        "Ft",
+        "Bonvhrake",
+        "Bayton,"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Goodier,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Knowles,"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "oa"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "ized",
+        "penace,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Matey",
+        "ee",
+        "ee:"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Pales-ee"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "equipping",
+        "feudalization",
+        "landowning"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "tradesfolk"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "signorial"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "unremiting"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Calaruega",
+        "Aza,"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Volga",
+        "Dnieper."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "tercian,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Praedicatio,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Stavensby,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Volga"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Christen-dom—a"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Premonstratensian"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "perma-",
+        "nent"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "supervisors"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Lectorate"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Lectorate,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Diffinitors,",
+        "Diffinitors",
+        "Diffinitors",
+        "Diffinitors"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "bloodletting"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Volmar"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Mandonnet,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Wicklif,",
+        "causalty"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "partizan"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "_tinguishes"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "zee:"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "Tuomas",
+      "reading": "Thomas"
+    }
+  ],
+  "text": "data/texts/ia-dominicans0000john_c7y5.txt",
+  "sha256": "e292e827dff553907a0368201a27fd61c53696c7ce7d11c99b9e9a8c4d393ded",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 25660,
+    "unknown": 46,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3253,
+      "tesseract": 7
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 25764,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 25660,
+        "ratio": 0.996,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 25660,
+        "unread": 46,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 25643,
+        "unread": 46,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "la": {
+        "name": "Latin",
+        "words": 17,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      109
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E214: printing to be read from the title page (catalog year 1930); confirm on the title page"
+}

@@ -1,0 +1,615 @@
+{
+  "id": "ia-confessionsaugus00bakeuoft",
+  "kind": "ocr-transcription",
+  "title": "The confessions of venerable Father Augustine Baker, O.S.B.",
+  "author": "Augustine Baker",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "confessionsaugus00bakeuoft",
+      "url": "https://archive.org/details/confessionsaugus00bakeuoft",
+      "year": 1922,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "confessionsaugus00bakeuoft_djvu.xml",
+      "ocrSha256": "6aad04afbeea8e9582df1b4da1474f8b499067a392a09c84a779d77729f8efdf",
+      "leaves": [
+        0,
+        163
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4397,
+          "tesseract": 34
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (34 of 4431 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 35695,
+  "unknownWords": 118,
+  "readRate": 0.9967,
+  "flaggedBlocks": 71,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "Ampleforth",
+        "McCann,",
+        "Ampleforth"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "WvfsmouRNe"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Stanbrook),",
+        "Sweeney",
+        "Gillow",
+        "Ampleforth"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Ampleforth",
+        "Ampleforth,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "tegrating"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "localisation"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Weldon",
+        "Salvin",
+        "Sweeney"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Rawlinson,",
+        "printe:.",
+        "sorre"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "redactions",
+        "Sweeney"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Abergavenny,",
+        "Abergavenny",
+        "Abergavenny."
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Abergavenny."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Cassinese"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "extroverted.\""
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Buckley,",
+        "Cassinese"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Dieulouard",
+        "Ampleforth),",
+        "Dieulouard"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "con-tempktive",
+        "extroverted"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "extroversion"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Fursden"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Fursdens",
+        "Fursden's",
+        "Fursden"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Fursden),",
+        "Brettor"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Dieulouard."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Bedfordshire",
+        "Mabbs)"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Woodhope",
+        "Custodiae",
+        "Lotharingia",
+        "professus,",
+        "valetudine,",
+        "regulari,",
+        "devotissi-misque",
+        "nusquam"
+      ],
+      "n": 10
+    },
+    {
+      "block": 82,
+      "words": [
+        "affectuous"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "effecteth"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "therehence"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "comestible"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "cation."
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "breedeth",
+        "produceth",
+        "enablement",
+        "enablement",
+        "enablement"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "en-ablement."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "inciteth,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "perceivably,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "expressment",
+        "expressment"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Thaulerus"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "conserveth"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "gramercy"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Alack,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "masterless,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "alack!"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "alack!"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "forestudied"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "supposeth",
+        "supposeth",
+        "forcement)",
+        "heaveth"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "includeth"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "bepainted"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "persevereth"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Thaulerus,",
+        "Harphius,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "perfectest"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "exinanitions,"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "enablement",
+        "affirmeth",
+        "expresseth"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "aspirative."
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "perfectest."
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "enablement",
+        "aspiratively,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "spendeth"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "enablement"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "distractive"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "purposeth"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "enablement,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "defectuousness."
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "enabJement"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "extro"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "enablement"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "distractive"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "distractive"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "affordeth",
+        "Mirandula"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "distractive,",
+        "aspirative",
+        "distractive"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "capiunt"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "alack!"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "im-parteth"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "alack!",
+        "conceiveth"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Alack!",
+        "masterless"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "nationi:"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "CARISSIM^E",
+      "reading": "CARISSIME"
+    },
+    {
+      "ocr": "Underbill",
+      "reading": "Underhill"
+    },
+    {
+      "ocr": "Benet",
+      "reading": "Benef"
+    },
+    {
+      "ocr": "shorfer",
+      "reading": "shorter"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-confessionsaugus00bakeuoft.txt",
+  "sha256": "287b484d04aa9098bda4980c55ef68b73447d991b0454974abcda7cdd4cab279",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 35695,
+    "unknown": 118,
+    "readRate": 0.9967,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4397,
+      "tesseract": 34
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 188
+      },
+      "completeness": {
+        "ocr2Words": 35608,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          8
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 35695,
+        "ratio": 1.0024,
+        "leavesMissingRuns": [
+          2
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 35695,
+        "unread": 118,
+        "readRate": 0.9967
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 35696,
+        "unread": 118,
+        "readByList": 0,
+        "readRate": 0.9967
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      163
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 16,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E172: London: Burns Oates & Washbourne, 1922; confirm on the title page"
+}

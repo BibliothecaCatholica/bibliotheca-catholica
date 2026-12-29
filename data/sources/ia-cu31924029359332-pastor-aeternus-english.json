@@ -1,0 +1,162 @@
+{
+  "id": "ia-cu31924029359332-pastor-aeternus-english",
+  "kind": "ocr-transcription",
+  "title": "The Vatican Council and Its Definitions (Appendix IV: Text of the Constitutions)",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1870; the scanned printing is of 1870.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cu31924029359332",
+      "url": "https://archive.org/details/cu31924029359332",
+      "year": 1870,
+      "publisher": "London : Longmans, Green, and Co.",
+      "ocr": "cu31924029359332_djvu.xml",
+      "ocrSha256": "10391cd5f992930d47b56e63c7802b05282b858830763f5f797b35ac8ad52662",
+      "leaves": [
+        226,
+        234
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 309,
+          "tesseract": 29
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (29 of 338 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 3324,
+  "unknownWords": 5,
+  "readRate": 0.9985,
+  "flaggedBlocks": 4,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Ballerini,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "soliditate,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "PontifT,",
+        "irreformable"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Polten,"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "faitliful",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "firin",
+      "reading": "finn"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "doctriue",
+      "reading": "doctrine"
+    }
+  ],
+  "text": "data/texts/ia-cu31924029359332-pastor-aeternus-english.txt",
+  "sha256": "181bef6f3b54dbb4c7eb6c5cdbbdee1f151382c6f1d59d2a13b420b9db50c053",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 3324,
+    "unknown": 5,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 309,
+      "tesseract": 29
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 3299,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 3324,
+        "ratio": 1.0076,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 3324,
+        "unread": 5,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 3324,
+        "unread": 5,
+        "readByList": 0,
+        "readRate": 0.9985
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      226,
+      234
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  }
+}

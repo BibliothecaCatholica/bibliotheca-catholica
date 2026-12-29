@@ -1,0 +1,2082 @@
+{
+  "id": "ia-convivioofdantea00dantiala-nb3",
+  "kind": "ocr-transcription",
+  "title": "THE CONVIVIO OF DANTE ALIGHIERI",
+  "author": "Dante, tr. P. H. Wicksteed",
+  "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "convivioofdantea00dantiala",
+      "url": "https://archive.org/details/convivioofdantea00dantiala",
+      "year": 1903,
+      "publisher": "London : J. M. Dent and co.",
+      "ocr": "convivioofdantea00dantiala_djvu.xml",
+      "ocrSha256": "e6e9552300d06cefc4910e91222976ad78ed332bc75fb9fcb68ea01cfe06a03c",
+      "leaves": [
+        0,
+        469
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 15466,
+          "tesseract": 612
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 295 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (612 of 16078 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 126789,
+  "unknownWords": 332,
+  "readRate": 0.9974,
+  "flaggedBlocks": 199,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "OF-THECONVIVIO"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "^Sk",
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "•>^DCCCCiri-",
+        "tX-M-DeiHT'"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Con-vi-vio,",
+        "Mon-orchia...",
+        "Con-vi-vio",
+        "Commtdia...428",
+        "Cotfvi-vio"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Nt",
+        "Aiajai",
+        "dte"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Cormi-vio"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "con-vi-viuni),",
+        "Corfvito",
+        "Conz/i-vio,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "T\\\\t"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "per-fe-zione.",
+        "Monorchia,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "re-cognised--as."
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Con-vi-vio",
+        "dacche",
+        "conwen",
+        "Elo-quentia,!!."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Con-vi-vio"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Nuo-va",
+        "Convi-v'to"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "breaa"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "cagionei"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "taries"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "conoscente",
+        "connoicen%a"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "obedi-not"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "obedi-"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "-Jimv"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "oppor-"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Onuseful-but"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "well-khown"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Latin-honestim-and",
+        "ParWw,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "T*J^f-°"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "In-vention.",
+        "ititenztone",
+        "defen%ione",
+        "tn-venzione.",
+        "In-vention"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "-tittythihg?",
+        "bBt"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Pusil-"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "/xeyaXoxpvxos",
+        "magnamnto"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "malversation"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "sn]"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "dis-courseth"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "pUaseih",
+        "Jj",
+        "lij-iiioo;!:;;",
+        "Tomata",
+        "t'tlxlieve",
+        "whoishall"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Nuo-va,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Con-vi-vio,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Enumera-first",
+        "protonoe."
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "mani-",
+        "contem-rested"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "^\"ffcls"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "conceiveth"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Typhoi'a",
+        "temnis;",
+        "Typhbian"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "nearc",
+        "jghtly,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "hestialita.",
+        "loi-iio,",
+        "hestialita",
+        "hestialita",
+        "bestialitade,",
+        "Con-vi-vio",
+        "betise.",
+        "OijpiirrTjs)"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "fc"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "meseemed",
+        "sumptu-of"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "arith-veiled"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "exalta-"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "ivT^ix^ia.,",
+        "being-at-itsgoal-ness'"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "explantion"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "Intro-ductioTiy",
+        "Interpretationc,",
+        "Ne^v"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "prohabili."
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "pri-vation.",
+        "Pri-vatioti,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "niove-that"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "ohSo^"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "fascina-lesser;"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Furgator'io,"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "lUii..1",
+        "ij.-'."
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "thetp.,"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "°chMp-ed"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Alpe-tragius"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "deri-ve,",
+        "di-versificantur"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "scientjfica",
+        "ragionati-va",
+        "ragionati'va",
+        "Inventi-va",
+        "•venti-va",
+        "■vlrtutibus",
+        "moralihus."
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "unutterableauthor's",
+        "transcendency,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "soul,.exer-cises"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "^''^tio\"",
+        "thingfs"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Parj-a/or/o,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "wity"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "positron",
+        "nioying"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "ANlTICHTHdN",
+        "|flC",
+        "A^j-.'.1!",
+        "laeso",
+        "Sf",
+        "■■■■nijiftr",
+        "i-siqianiib",
+        "rfl"
+      ],
+      "n": 14
+    },
+    {
+      "block": 508,
+      "words": [
+        "uae."
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "cltmata."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "t^^-.^n-jm"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "sinistra."
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "sriT",
+        ">.mMe:H->AP^TiE«oVX",
+        "pfafee'",
+        "his'ladjTfa^"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "thai",
+        "'oq",
+        "obfira",
+        "boj;"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "iserigi^",
+        "»l3il",
+        "d^fw",
+        "intelli-lorm"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "'^isdom",
+        "^eence"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "ie^a",
+        "divm'e"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "i9no'zi",
+        "riotdve",
+        "sd:",
+        "tivitostit",
+        "nue"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "'QfiHgr-descifndeth",
+        "fioiver."
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "lumin-by"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "tuhatsqever",
+        "thit,."
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "bftitef",
+        "w<I",
+        "'-••^'.-ianuldmaa"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "^'Ofifei^iie^mavie"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "say»ig:.;;c",
+        "G^ntleifihat",
+        "tvhich",
+        "isfound^^^."
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "CEdipus"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "doivn",
+        "Jlamelets"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "pj^^jjy"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Thébais}",
+        "Mersérat-aeterna"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "lAi"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "■jii.?",
+        "explana-explained",
+        "prosopopceia,"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "^nce"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "daW",
+        "apparen'za^"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "inten-x.ione",
+        "intemzionalmente"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "of^c'^P'a*"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Convi-vio."
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "aijd"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "tntelligibile",
+        "intelligihile"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Intelli-"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Intelli-secondary."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "teace,"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "bim"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "reverbera-tione"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "transcend-ency."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "chHo"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "may'st"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "dis-ipated"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "mo-vemefit,"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "Ofthethreefold"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "ci-vility,",
+        "ci-vility.]"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "asmuch"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "^neid,"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "g'wvane."
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "aca-from"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Stagirites,",
+        "imoerial"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "dis-orderliness",
+        "Godjwhohave",
+        "thegovernments"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "defecti-vum,",
+        "'obsolescent.'"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "-voluptade",
+        "-uoluntade"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "noz-f.",
+        "Coni/i-vio"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "luas"
+      ]
+    },
+    {
+      "block": 802,
+      "words": [
+        "bQu](iei-Sj"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "\"imating",
+        "^^grgnce"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "discon-reverence..",
+        "submis-patent"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Submis-"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "actualis-ing"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "trebbiare",
+        "(fulsio,",
+        "i/^^r/g-o),"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Irrele-part"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "santelenas"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "sucessione.",
+        "successio"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "santelena."
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "mani-all"
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "[i8o]"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "falsest,"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Paradcxa"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "accora-"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "mortaUm;"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Nuo-va,"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "Irrele-part"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "smemoratt"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "Purgatorio,'K.y^I."
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "lapetus"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "[Soj"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Magnanimita",
+        "Amativa",
+        "magnanimita",
+        "liberalità.:]"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "probabile",
+        "demonstrati'va.]"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "».y£ij»iaj;i'"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "nvell-nigh"
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "Guini-zelli"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "Nuo-va,"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "hormen."
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "Conw-vio,"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "hormen,"
+      ]
+    },
+    {
+      "block": 1043,
+      "words": [
+        "vov%"
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "mani-"
+      ]
+    },
+    {
+      "block": 1070,
+      "words": [
+        "uni-versam",
+        "ehscuratus",
+        "damans",
+        "expira-vit."
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Adoles-life"
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "^cei^e"
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "Gio-ventuie",
+        "gio-vare."
+      ]
+    },
+    {
+      "block": 1083,
+      "words": [
+        "Jisonomia",
+        "Socrare,"
+      ]
+    },
+    {
+      "block": 1085,
+      "words": [
+        "ragionewolmente,"
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "Pro'verbs,",
+        "lacta-verint",
+        "increpa-tiones"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "Remo-ve",
+        "fra-vum,"
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "JEmid",
+        "Mneid,",
+        "Mneid."
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "magnanimita."
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "^acus.]"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "affa-affable,"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "^acus",
+        "-/Eacus"
+      ]
+    },
+    {
+      "block": 1132,
+      "words": [
+        "^acus"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "accepisris,"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1136,
+      "words": [
+        "crepitude,"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "expuha"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "ofphilo-will"
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "Fahulae",
+        "Aesop'iae",
+        "Phaedrus,"
+      ]
+    },
+    {
+      "block": 1187,
+      "words": [
+        "(ct,"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "irea",
+        "jj^"
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "mtiovi"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "accreditor,"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "sh-ength."
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "overpayed"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "otherwhither:"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "luio"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "scrap'st"
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "d^ombra.*"
+      ]
+    },
+    {
+      "block": 1271,
+      "words": [
+        "omhra."
+      ]
+    },
+    {
+      "block": 1289,
+      "words": [
+        "ptinto"
+      ]
+    },
+    {
+      "block": 1352,
+      "words": [
+        "chiefliest"
+      ]
+    },
+    {
+      "block": 1368,
+      "words": [
+        "Tomata"
+      ]
+    },
+    {
+      "block": 1371,
+      "words": [
+        "targe."
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "dacchè",
+        "tonvien",
+        "itoiR",
+        "boi."
+      ]
+    },
+    {
+      "block": 1407,
+      "words": [
+        "handiest"
+      ]
+    },
+    {
+      "block": 1418,
+      "words": [
+        "pre-sjumption"
+      ]
+    },
+    {
+      "block": 1426,
+      "words": [
+        "ivisdom,",
+        "(Con-vivio,"
+      ]
+    },
+    {
+      "block": 1432,
+      "words": [
+        "Con-vivio"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "hea-ven;"
+      ]
+    },
+    {
+      "block": 1441,
+      "words": [
+        "Fita"
+      ]
+    },
+    {
+      "block": 1445,
+      "words": [
+        "ellipttcities"
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "Con-vi'vio,"
+      ]
+    },
+    {
+      "block": 1466,
+      "words": [
+        "Variorum"
+      ]
+    },
+    {
+      "block": 1468,
+      "words": [
+        "bJ"
+      ]
+    },
+    {
+      "block": 1491,
+      "words": [
+        "iltty^iis,",
+        "RECVUMmi"
+      ]
+    }
+  ],
+  "corrections": 61,
+  "correctionList": [
+    {
+      "ocr": "blanies",
+      "reading": "blames"
+    },
+    {
+      "ocr": "foUoweth",
+      "reading": "followeth"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "Conieliness",
+      "reading": "Comeliness"
+    },
+    {
+      "ocr": "lian",
+      "reading": "llan"
+    },
+    {
+      "ocr": "ternfied",
+      "reading": "terrified"
+    },
+    {
+      "ocr": "a^d",
+      "reading": "ad"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "S^uae",
+      "reading": "Suae"
+    },
+    {
+      "ocr": "\\j^o~]",
+      "reading": "\\jo~]"
+    },
+    {
+      "ocr": "^'l^^O",
+      "reading": "'lO"
+    },
+    {
+      "ocr": "Eccleslastes",
+      "reading": "Ecclesiastes"
+    },
+    {
+      "ocr": "TuUy",
+      "reading": "Tully"
+    },
+    {
+      "ocr": "bebold",
+      "reading": "behold"
+    },
+    {
+      "ocr": "lady^s",
+      "reading": "ladys"
+    },
+    {
+      "ocr": "t^a;",
+      "reading": "ta;"
+    },
+    {
+      "ocr": "fier",
+      "reading": "tier"
+    },
+    {
+      "ocr": "Qiio",
+      "reading": "Quo"
+    },
+    {
+      "ocr": "understandetb",
+      "reading": "understandeth"
+    },
+    {
+      "ocr": "traction",
+      "reading": "fraction"
+    },
+    {
+      "ocr": "tbus",
+      "reading": "thus"
+    },
+    {
+      "ocr": "niind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "eairth",
+      "reading": "earth"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "niingled",
+      "reading": "mingled"
+    },
+    {
+      "ocr": "liot",
+      "reading": "hot"
+    },
+    {
+      "ocr": "verita",
+      "reading": "venta"
+    },
+    {
+      "ocr": "C^^oD",
+      "reading": "CoD"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "liabit",
+      "reading": "habit"
+    },
+    {
+      "ocr": "heholdeth",
+      "reading": "beholdeth"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Avcrroes",
+      "reading": "Averroes"
+    },
+    {
+      "ocr": "Ecclesiastcs",
+      "reading": "Ecclesiastes"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "civihty",
+      "reading": "civility"
+    },
+    {
+      "ocr": "C^^II",
+      "reading": "CII"
+    },
+    {
+      "ocr": "TuUus",
+      "reading": "Tullus"
+    },
+    {
+      "ocr": "TuUy",
+      "reading": "Tully"
+    },
+    {
+      "ocr": "i^d^^",
+      "reading": "id"
+    },
+    {
+      "ocr": "orgariised",
+      "reading": "organised"
+    },
+    {
+      "ocr": "traction",
+      "reading": "fraction"
+    },
+    {
+      "ocr": "fulfiUeth",
+      "reading": "fulfilleth"
+    },
+    {
+      "ocr": "C^oo]",
+      "reading": "Coo]"
+    },
+    {
+      "ocr": "rnen",
+      "reading": "men"
+    },
+    {
+      "ocr": "'^h^H",
+      "reading": "'hH"
+    },
+    {
+      "ocr": "babit",
+      "reading": "habit"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "n^oral",
+      "reading": "noral"
+    },
+    {
+      "ocr": "feli",
+      "reading": "fell"
+    },
+    {
+      "ocr": "biade",
+      "reading": "blade"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "{a^b...)>",
+      "reading": "{ab...)>"
+    },
+    {
+      "ocr": "t^at",
+      "reading": "tat"
+    },
+    {
+      "ocr": "liead",
+      "reading": "head"
+    },
+    {
+      "ocr": "foUoweth",
+      "reading": "followeth"
+    },
+    {
+      "ocr": "pnnce",
+      "reading": "prince"
+    },
+    {
+      "ocr": "Uart",
+      "reading": "Hart"
+    },
+    {
+      "ocr": "Dante^s",
+      "reading": "Dantes"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    }
+  ],
+  "text": "data/texts/ia-convivioofdantea00dantiala-nb3.txt",
+  "sha256": "555bd5de665955c82306ddd162e9561545263bc091c892f705e3f5be2bcbcaf1",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aceste",
+    "Acestes",
+    "Alboino",
+    "Albumassar",
+    "Alcinas",
+    "Alfraganus",
+    "Alpetragius",
+    "Antichthon",
+    "Archemoros",
+    "Asteroids",
+    "Astronomi",
+    "Buti",
+    "Camarte",
+    "Cammino",
+    "Canzoni",
+    "Cephalus",
+    "Convivio",
+    "Deiphyle",
+    "Digestum",
+    "Doglia",
+    "Drusi",
+    "Duessas",
+    "Dumensis",
+    "Eloquentia",
+    "Eous",
+    "Eremite",
+    "Fama",
+    "Galleazzo",
+    "Garamanti",
+    "Gentlehood",
+    "Ginn",
+    "Hipparchus",
+    "Infortiatum",
+    "Italiani",
+    "Italianising",
+    "Lateinische",
+    "Lelius",
+    "Letteratus",
+    "Livius",
+    "Metamorphoses",
+    "Misenus",
+    "Monferrato",
+    "Mutarim",
+    "Nazzaro",
+    "Neoplatonic",
+    "Pederzini",
+    "Pederzini's",
+    "Piscicelli",
+    "Poetica",
+    "Polynices",
+    "Poscia",
+    "Pudicity",
+    "Pyroeis",
+    "Ragione",
+    "Rashdall",
+    "Scipione",
+    "Senettute",
+    "Siccome",
+    "Tarquinii",
+    "Tegni",
+    "Telamon",
+    "Tideus",
+    "Tornata",
+    "Tresor",
+    "Trevulzio",
+    "Uberti",
+    "Volapuk",
+    "Whenso",
+    "Zoppo",
+    "Zopyrus",
+    "abashment",
+    "accomplisheth",
+    "acquiescas",
+    "actualisation",
+    "actualise",
+    "actualised",
+    "actualises",
+    "actualising",
+    "adornat",
+    "aeuo",
+    "aideth",
+    "altra",
+    "altro",
+    "amativa",
+    "amenti",
+    "ardire",
+    "atti",
+    "auieo",
+    "autentin",
+    "averreth",
+    "beautifies",
+    "befouling",
+    "bemazed",
+    "bemazement",
+    "bestialitadi",
+    "bility",
+    "blandishing",
+    "boarhound",
+    "braccio",
+    "cachinnation",
+    "caduti",
+    "canzone",
+    "canzoni",
+    "caviller",
+    "cence",
+    "cerning",
+    "charitous",
+    "chieftaincy",
+    "circleth",
+    "clockwise",
+    "commemorabitur",
+    "comuni",
+    "consigliativa",
+    "conventionalised",
+    "conviene",
+    "counter-clockwise",
+    "crunches",
+    "cryeth",
+    "d'Oc",
+    "d'amor",
+    "d'onore",
+    "dallo",
+    "damnatum",
+    "dementi",
+    "demicians",
+    "deponent",
+    "detrahentia",
+    "diaphano",
+    "dicitori",
+    "dilateth",
+    "discourseth",
+    "dispietata",
+    "doglia",
+    "dolci",
+    "dottrina",
+    "duramente",
+    "elezione",
+    "enamourment",
+    "entelechies",
+    "entelechy",
+    "envoie",
+    "equi-distant",
+    "erba",
+    "erranti",
+    "examineth",
+    "famant",
+    "fectly",
+    "forebear",
+    "formento",
+    "freddo",
+    "frigidities",
+    "gazeth",
+    "gentlehood",
+    "giovanezza",
+    "gioventute",
+    "goup",
+    "gress",
+    "heedest",
+    "hereinafter",
+    "hotlier",
+    "idolon",
+    "immortalem",
+    "incommensurability",
+    "injureth",
+    "insufficiencies",
+    "intelletto",
+    "intelligibili",
+    "intendendo",
+    "intendo",
+    "intesa",
+    "judicativa",
+    "lactare",
+    "lanimity",
+    "lasciato",
+    "lastling",
+    "legati",
+    "lence",
+    "lineam",
+    "lucidum",
+    "lume",
+    "lungi",
+    "marginalia",
+    "memorata",
+    "mesi",
+    "mezza",
+    "mezzo",
+    "minifying",
+    "mortalia",
+    "movete",
+    "mutua",
+    "naturato",
+    "nello",
+    "nobile",
+    "non-letteratus",
+    "nosco",
+    "oaten",
+    "obedite",
+    "onestade",
+    "onesto",
+    "openhandedness",
+    "ordainment",
+    "orreries",
+    "ottimamente",
+    "ovum",
+    "parlar",
+    "participant",
+    "perditur",
+    "perience",
+    "physiognomiscope",
+    "physiognomist",
+    "poco",
+    "poetises",
+    "poetising",
+    "polysemous",
+    "possanza",
+    "potenzia",
+    "proclaimeth",
+    "pronto",
+    "pudicity",
+    "pudorem",
+    "quaeratur",
+    "questa",
+    "radeship",
+    "ragiona",
+    "ragionar",
+    "reca",
+    "rectam",
+    "repaireth",
+    "resemblant",
+    "retaggi",
+    "revolveth",
+    "rispetto",
+    "santeléna",
+    "sapete",
+    "sapiente",
+    "sapientium",
+    "scissum",
+    "segno",
+    "seignory",
+    "sejunct",
+    "sensibili",
+    "senso",
+    "sento",
+    "sidered",
+    "sieno",
+    "smirch",
+    "sophy",
+    "spacial",
+    "spherule",
+    "stiva",
+    "strumento",
+    "studiosus",
+    "stupore",
+    "subsection",
+    "subsections",
+    "summi",
+    "tabular",
+    "taedas",
+    "tance",
+    "taneity",
+    "taneously",
+    "tary",
+    "tela",
+    "terza",
+    "terzo",
+    "theophanies",
+    "thereanent",
+    "therewithin",
+    "tinually",
+    "tornata",
+    "torsion",
+    "tractio",
+    "traitoresses",
+    "traitresses",
+    "tration",
+    "trattare",
+    "tunity",
+    "ultimo",
+    "unriddling",
+    "upstretching",
+    "urgeth",
+    "vance",
+    "vectio",
+    "vedi",
+    "veleno",
+    "ventione",
+    "venute",
+    "vergogna",
+    "verisimilar",
+    "vespero",
+    "viand",
+    "vilipending",
+    "whenas",
+    "whenso",
+    "whirleth"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 126789,
+    "unknown": 332,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 15466,
+      "tesseract": 612
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 187
+      },
+      "completeness": {
+        "ocr2Words": 159736,
+        "shortLeaves": [
+          7,
+          9,
+          71,
+          145,
+          183,
+          267,
+          427,
+          430,
+          455,
+          457,
+          459
+        ],
+        "leavesLostText": [
+          1,
+          5,
+          7,
+          9,
+          14,
+          22,
+          44,
+          57,
+          71,
+          73,
+          100,
+          145,
+          150,
+          162,
+          172,
+          175,
+          177,
+          180,
+          182,
+          183,
+          185,
+          186,
+          188,
+          232,
+          263,
+          267,
+          278,
+          290,
+          310,
+          312,
+          380,
+          396,
+          398,
+          427,
+          430,
+          447,
+          454,
+          455,
+          457,
+          459,
+          461
+        ],
+        "leavesOutOfOrder": [
+          174,
+          239,
+          454,
+          455
+        ],
+        "outputWords": 126789,
+        "ratio": 0.7937,
+        "leavesMissingRuns": [
+          9,
+          71,
+          145,
+          175,
+          180,
+          182,
+          430,
+          447,
+          455,
+          457,
+          459,
+          461
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 126781,
+        "unread": 332,
+        "readRate": 0.9974
+      },
+      "grc": {
+        "words": 8,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 126683,
+        "unread": 327,
+        "readByList": 0,
+        "readRate": 0.9974
+      },
+      "it": {
+        "name": "Italian",
+        "words": 66,
+        "unread": 3,
+        "readByList": 2,
+        "readRate": 0.9545
+      },
+      "la": {
+        "name": "Latin",
+        "words": 38,
+        "unread": 1,
+        "readByList": 3,
+        "readRate": 0.9737
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8889
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      469
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by tine Internet Archive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 295,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 54,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #18: London: J. M. Dent, 1903; confirm title page"
+}

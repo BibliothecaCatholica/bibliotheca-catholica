@@ -1,0 +1,2 @@
+ia-cu31924013585041-nb2 350570c80902 56044 words, read rate 99.85%, 49 repairs, 69 flagged
+WARNING ia-cu31924013585041-nb2: the output has 56044 words, OCR-2 read 60479 (92.7%); leaves with much less text than OCR-2: [219]; leaves with 20 or more words of OCR-2's text missing from the output: [185]; leaves where OCR-2 read a run of words that the chosen lines do not have: [2, 185]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

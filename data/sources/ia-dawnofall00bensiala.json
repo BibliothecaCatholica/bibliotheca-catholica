@@ -1,0 +1,989 @@
+{
+  "id": "ia-dawnofall00bensiala",
+  "kind": "ocr-transcription",
+  "title": "The Dawn of All",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dawnofall00bensiala",
+      "url": "https://archive.org/details/dawnofall00bensiala",
+      "year": 1911,
+      "publisher": "St. Louis : Herder",
+      "ocr": "dawnofall00bensiala_djvu.xml",
+      "ocrSha256": "01f60d534c8f740e0d124487c24c475e31a81cc702fa16be88ac1b54626c3bbe",
+      "leaves": [
+        0,
+        437
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11644,
+          "tesseract": 82
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (82 of 11726 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 88478,
+  "unknownWords": 131,
+  "readRate": 0.9985,
+  "flaggedBlocks": 121,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Farquharson"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Ambrosden"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "directories"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "ef-fectivity,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Mallock,"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Pragmatic"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Catho-lie."
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "grayish",
+        "suffusing"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Ccr-tainly"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "injection,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Qeroline."
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "aeroline."
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "footpace"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "sternwards,"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "cuirassiers,"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "vi-vacious-looking"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "cuirassiers"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Guinet,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "AUet"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Allet,\""
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "blue-chinned"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "cuirassier,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "flagstaff"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Allet,"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "Allet"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "ferraiuolo"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Allet"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Urbi",
+        "Orbi"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "jennet.\""
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "game—cer-tainly"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "waterline"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "ferraiuolo,"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "notabilities,"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "notabilities"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Oostacker,"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "Boissaire"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "amphitheater,"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "upbreak"
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "brancardier"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "brancardiers"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Meurot,",
+        "Meurot"
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "vertebrae.\""
+      ]
+    },
+    {
+      "block": 950,
+      "words": [
+        "brancardiers."
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Meurot"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "radiophotography",
+        "abutted"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "amphitheater,"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "han-die,",
+        "bran-cardiers...."
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "zire"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "sacramentalized,"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "am-phitheater",
+        "miracide"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "amphitheater,"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Meurot"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "step-Hke,",
+        "Bernadette,"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "unverifiable."
+      ]
+    },
+    {
+      "block": 1030,
+      "words": [
+        "Nenivitus"
+      ]
+    },
+    {
+      "block": 1078,
+      "words": [
+        "Ambrosden"
+      ]
+    },
+    {
+      "block": 1093,
+      "words": [
+        "Ambrosden"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "aery"
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "aery,\""
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "abundum"
+      ]
+    },
+    {
+      "block": 1164,
+      "words": [
+        "downbent"
+      ]
+    },
+    {
+      "block": 1166,
+      "words": [
+        "reverberate"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "Ambrosden"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "orderliness,"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "Canon-Theolo-gian"
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "douche"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "exphca-ble",
+        "willful"
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "Thurles."
+      ]
+    },
+    {
+      "block": 1401,
+      "words": [
+        "explanatorily."
+      ]
+    },
+    {
+      "block": 1404,
+      "words": [
+        "smol-dered"
+      ]
+    },
+    {
+      "block": 1407,
+      "words": [
+        "Thurles,"
+      ]
+    },
+    {
+      "block": 1414,
+      "words": [
+        "retreatants"
+      ]
+    },
+    {
+      "block": 1437,
+      "words": [
+        "flattish,"
+      ]
+    },
+    {
+      "block": 1494,
+      "words": [
+        "Thurles"
+      ]
+    },
+    {
+      "block": 1497,
+      "words": [
+        "Thurles"
+      ]
+    },
+    {
+      "block": 1500,
+      "words": [
+        "Thurles?\""
+      ]
+    },
+    {
+      "block": 1610,
+      "words": [
+        "Southminster's"
+      ]
+    },
+    {
+      "block": 1617,
+      "words": [
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1639,
+      "words": [
+        "plash",
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1640,
+      "words": [
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1646,
+      "words": [
+        "Southminster's"
+      ]
+    },
+    {
+      "block": 1651,
+      "words": [
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1660,
+      "words": [
+        "Morpeth"
+      ]
+    },
+    {
+      "block": 1662,
+      "words": [
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1663,
+      "words": [
+        "Southminster,"
+      ]
+    },
+    {
+      "block": 1672,
+      "words": [
+        "\"Southminster,\""
+      ]
+    },
+    {
+      "block": 1693,
+      "words": [
+        "embrasure"
+      ]
+    },
+    {
+      "block": 1710,
+      "words": [
+        "tern-per"
+      ]
+    },
+    {
+      "block": 1718,
+      "words": [
+        "em-brasure"
+      ]
+    },
+    {
+      "block": 1729,
+      "words": [
+        "Southminster"
+      ]
+    },
+    {
+      "block": 1747,
+      "words": [
+        "Queenstown"
+      ]
+    },
+    {
+      "block": 1757,
+      "words": [
+        "Queenstown,"
+      ]
+    },
+    {
+      "block": 1760,
+      "words": [
+        "transhipments"
+      ]
+    },
+    {
+      "block": 1761,
+      "words": [
+        "Queenstown"
+      ]
+    },
+    {
+      "block": 1763,
+      "words": [
+        "irreconcilability,"
+      ]
+    },
+    {
+      "block": 1772,
+      "words": [
+        "unidentifiable"
+      ]
+    },
+    {
+      "block": 1775,
+      "words": [
+        "lumpiness"
+      ]
+    },
+    {
+      "block": 1795,
+      "words": [
+        "or-derliness."
+      ]
+    },
+    {
+      "block": 1802,
+      "words": [
+        "impas-sivity"
+      ]
+    },
+    {
+      "block": 1808,
+      "words": [
+        "majordomo."
+      ]
+    },
+    {
+      "block": 1810,
+      "words": [
+        "rapa-bile"
+      ]
+    },
+    {
+      "block": 1816,
+      "words": [
+        "Otte-one?\""
+      ]
+    },
+    {
+      "block": 1818,
+      "words": [
+        "Otteone"
+      ]
+    },
+    {
+      "block": 1839,
+      "words": [
+        "Otteone"
+      ]
+    },
+    {
+      "block": 1869,
+      "words": [
+        "earthliness"
+      ]
+    },
+    {
+      "block": 1886,
+      "words": [
+        "Otteone....\""
+      ]
+    },
+    {
+      "block": 1888,
+      "words": [
+        "Otteone"
+      ]
+    },
+    {
+      "block": 1926,
+      "words": [
+        "sourish"
+      ]
+    },
+    {
+      "block": 1927,
+      "words": [
+        "impassivity,"
+      ]
+    },
+    {
+      "block": 1963,
+      "words": [
+        "iiper"
+      ]
+    },
+    {
+      "block": 2009,
+      "words": [
+        "Otteone...."
+      ]
+    },
+    {
+      "block": 2045,
+      "words": [
+        "creasing"
+      ]
+    },
+    {
+      "block": 2115,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 2127,
+      "words": [
+        "gloriasits"
+      ]
+    },
+    {
+      "block": 2135,
+      "words": [
+        "self-abnigation,",
+        "death-pen-alty"
+      ]
+    },
+    {
+      "block": 2138,
+      "words": [
+        "basilican"
+      ]
+    },
+    {
+      "block": 2168,
+      "words": [
+        "Sepulcher"
+      ]
+    },
+    {
+      "block": 2170,
+      "words": [
+        "maneuvering,"
+      ]
+    },
+    {
+      "block": 2228,
+      "words": [
+        "Hilgard"
+      ]
+    }
+  ],
+  "corrections": 31,
+  "correctionList": [
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "conld",
+      "reading": "could"
+    },
+    {
+      "ocr": "h^e",
+      "reading": "he"
+    },
+    {
+      "ocr": "nieant",
+      "reading": "meant"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "hsten",
+      "reading": "listen"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "civihzed",
+      "reading": "civilized"
+    },
+    {
+      "ocr": "materiahst",
+      "reading": "materialist"
+    },
+    {
+      "ocr": "Carmehte",
+      "reading": "Carmelite"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Deiim",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "th^at",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiber",
+      "reading": "tiber"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "ghmpse",
+      "reading": "glimpse"
+    },
+    {
+      "ocr": "fiber",
+      "reading": "tiber"
+    },
+    {
+      "ocr": "intentncss",
+      "reading": "intentness"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liint",
+      "reading": "hint"
+    },
+    {
+      "ocr": "worid",
+      "reading": "world"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "gims",
+      "reading": "guns"
+    },
+    {
+      "ocr": "arni",
+      "reading": "arm"
+    },
+    {
+      "ocr": "tiiis",
+      "reading": "tuis"
+    }
+  ],
+  "text": "data/texts/ia-dawnofall00bensiala.txt",
+  "sha256": "570b90cebddc1663ed5cdbe8f7fff525ee5688c5a9659dc153744c15b1124e5a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 88478,
+    "unknown": 131,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11644,
+      "tesseract": 82
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 89239,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2,
+          431
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 88478,
+        "ratio": 0.9915,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 88478,
+        "unread": 131,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 88480,
+        "unread": 131,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      437
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D065: St. Louis: B. Herder, 1911; confirm on the title page"
+}

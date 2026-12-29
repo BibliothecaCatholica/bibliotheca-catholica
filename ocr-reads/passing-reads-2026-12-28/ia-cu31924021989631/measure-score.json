@@ -1,0 +1,134 @@
+{
+ "edition": "ia-cu31924021989631",
+ "ia": "cu31924021989631",
+ "readGate": {
+  "gate": 0.995,
+  "words": 17192,
+  "unknown": 40,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3333,
+   "tesseract": 34
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 12
+   },
+   "completeness": {
+    "ocr2Words": 17474,
+    "shortLeaves": [],
+    "leavesLostText": [
+     9
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 17192,
+    "ratio": 0.9839,
+    "leavesMissingRuns": [
+     9
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 17192,
+    "unread": 40,
+    "readRate": 0.9977
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 17184,
+    "unread": 40,
+    "readByList": 0,
+    "readRate": 0.9977
+   },
+   "la": {
+    "name": "Latin",
+    "words": 8,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   207
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 181,
+  "foreignWords": {},
+  "droppedBodyLines": 29,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "wo'd": 2,
+  "endinq-the": 1,
+  "flrutvr": 1,
+  "ieAtnd": 1,
+  "tAe-Mouvr": 1,
+  "CPrai": 1,
+  "pai'fn": 1,
+  "Wbtr": 1,
+  "fftee": 1,
+  "SitfAl": 1,
+  "ifis": 1,
+  "Slmrfman": 1,
+  "iAee-t": 1,
+  "fapp": 1,
+  "icide": 1,
+  "MDCCCXIX-MDCCCX.CII": 1,
+  "o'erdusked": 1,
+  "cameo'd": 1,
+  "Nomsea": 1,
+  "voyce": 1,
+  "reck'd": 1,
+  "supersensual": 1,
+  "alchemic": 1,
+  "leg-endry": 1,
+  "Blsesilla": 1,
+  "Alcithoe": 1,
+  "jlEthalides": 1,
+  "thou'rt": 1,
+  "Phaeacians": 1,
+  "deny'd": 1,
+  "Patutis": 1,
+  "airiis": 1,
+  "Posteros": 1,
+  "o'erfills": 1,
+  "Tow-Patb": 1,
+  "aligned": 1,
+  "atione": 1,
+  "Tempe-rantiam": 1,
+  "seventeenth-cen-tury": 1
+ }
+}

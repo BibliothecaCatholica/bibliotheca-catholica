@@ -1,0 +1,126 @@
+{
+ "edition": "ia-colouroflifeothe00meyn",
+ "ia": "colouroflifeothe00meyn",
+ "readGate": {
+  "gate": 0.995,
+  "words": 24661,
+  "unknown": 67,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3385,
+   "tesseract": 151
+  },
+  "scripts": {
+   "latin": {
+    "words": 24661,
+    "unread": 67,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 24661,
+    "unread": 67,
+    "readByList": 0,
+    "readRate": 0.9973
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   143
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized by tine Internet Arcliive"
+   ]
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 69,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Kay": 4,
+  "Svo": 3,
+  "Ricketts": 2,
+  "Wolffe": 2,
+  "IVIicrosoft": 1,
+  "BeDlcated": 1,
+  "fi-bm": 1,
+  "sen-ied": 1,
+  "hai-mony": 1,
+  "cmmi": 1,
+  "Divorgons": 1,
+  "Duse's": 1,
+  "Camelias": 1,
+  "Dworqons": 1,
+  "mondfmie": 1,
+  "chai-acters": 1,
+  "fo*t": 1,
+  "out-tan-ied": 1,
+  "ft": 1,
+  "Subui-b": 1,
+  "re-transfonmation": 1,
+  "pi-oves": 1,
+  "wi-itten": 1,
+  "holp": 1,
+  "sym-meti": 1,
+  "transfcending": 1,
+  "mousme": 1,
+  "sym-metiy": 1,
+  "ci-adle": 1,
+  "appi-ehension": 1,
+  "slovenh-ness": 1,
+  "negligeable": 1,
+  "js": 1,
+  "Athencpunt": 1,
+  "Revieiv": 1,
+  "Athetueuni": 1,
+  "LETTRESsSlEl": 1,
+  "Titlepage": 1,
+  "Crofton": 1,
+  "Epithalamies": 1,
+  "Piscatrix": 1,
+  "Luckieboy's": 1,
+  "Ofeg's": 1,
+  "HaNssoN's": 1,
+  "Edgren-Leffler": 1,
+  "hl-BRARY—coHtinueci": 1,
+  "Wampum": 1,
+  "Machen": 1,
+  "vil": 1,
+  "Lowrv": 1,
+  "Dix": 1,
+  "xxn": 1,
+  "LiIPSETT": 1,
+  "Risley": 1,
+  "Putman's": 1,
+  "Echegaray": 1,
+  "SecoJid": 1,
+  "Posies": 1,
+  "Sni": 1,
+  "PF'iii": 1
+ }
+}

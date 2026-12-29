@@ -1,0 +1,617 @@
+{
+  "id": "ia-summacontragenti01thomuoft",
+  "kind": "ocr-transcription",
+  "title": "The Summa contra Gentiles (4 vols.)",
+  "author": "Thomas Aquinas, tr. English Dominican Fathers",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summacontragenti01thomuoft",
+      "url": "https://archive.org/details/summacontragenti01thomuoft",
+      "year": 1929,
+      "publisher": "London : Burns, Oates & Washbourne",
+      "ocr": "summacontragenti01thomuoft_djvu.xml",
+      "ocrSha256": "5c9361ec5a3decd6ec13e80d70f9642df2af78234d598f196890d41dd9c9b54b",
+      "leaves": [
+        0,
+        239
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8195,
+          "tesseract": 68
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (68 of 8263 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 74280,
+  "unknownWords": 79,
+  "readRate": 0.9989,
+  "flaggedBlocks": 65,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "AkA^y"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "tyw^",
+        "Itr.^"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "«oa",
+        "-vwx",
+        "Ljj^^"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Provincialis",
+        "Anglite."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Ncrvejnbris,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Aquinatis,",
+        "Patroni"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "profligatione.",
+        "fatalitas"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "iq8"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "(architec-tores),"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "occupa-"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "surpass-the-capability;of"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "utilit."
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "is-neeessary,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "lawJ"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "of^presumption",
+        "molhex-of-error."
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "(doctas.",
+        "indoctas.).]"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Him-self/the"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Interminabilis."
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "somerhing-cam"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Suffic."
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Phadrus"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "appetent"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "anywhen"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "unitable."
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Thua-us"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Vadiani"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "fMetaph."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "(substat)"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "individualizes"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Zabian"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Elhc."
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "bcxxv."
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Dc"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "appetent",
+        "appetent."
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "tellect"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "vj"
+      ]
+    },
+    {
+      "block": 950,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "certification"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Phvs."
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "prototypical"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "Ixvi.]"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "Ixvi.]"
+      ]
+    },
+    {
+      "block": 1078,
+      "words": [
+        "primaries"
+      ]
+    },
+    {
+      "block": 1085,
+      "words": [
+        "Mflapli."
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "évavrío,"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "iftdm]"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "Ixxiv.]"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "Ixxv.",
+        "Ixxv."
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "appetent"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "Ixxv."
+      ]
+    },
+    {
+      "block": 1191,
+      "words": [
+        "Ixxii.."
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "wilier",
+        "wilier"
+      ]
+    },
+    {
+      "block": 1198,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "wilier",
+        "wilier,"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Ixxv."
+      ]
+    },
+    {
+      "block": 1225,
+      "words": [
+        "wilier"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "bcxiii.",
+        "Ixxxii.",
+        "Ixxxii."
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "Jxxxii.]"
+      ]
+    },
+    {
+      "block": 1355,
+      "words": [
+        "Melaph."
+      ]
+    },
+    {
+      "block": 1433,
+      "words": [
+        "Luciferiani"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "flli",
+      "reading": "fili"
+    },
+    {
+      "ocr": "snum",
+      "reading": "suum"
+    },
+    {
+      "ocr": "canl",
+      "reading": "caul"
+    },
+    {
+      "ocr": "Mctaph",
+      "reading": "Metaph"
+    },
+    {
+      "ocr": "ihas",
+      "reading": "ibas"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "ihas",
+      "reading": "ibas"
+    },
+    {
+      "ocr": "Norn",
+      "reading": "Nom"
+    },
+    {
+      "ocr": "xxviil",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "ixvii",
+      "reading": "lxvii"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "scqq",
+      "reading": "seqq"
+    },
+    {
+      "ocr": "scqq",
+      "reading": "seqq"
+    }
+  ],
+  "text": "data/texts/ia-summacontragenti01thomuoft.txt",
+  "sha256": "91cd1359e790721664584a619660131a7f3aecc7ec658c2dc6500abc1ca42970",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 74280,
+    "unknown": 79,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8195,
+      "tesseract": 68
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 76226,
+        "shortLeaves": [
+          1,
+          2,
+          4
+        ],
+        "leavesLostText": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          102,
+          117,
+          144,
+          149,
+          214,
+          217,
+          222
+        ],
+        "leavesOutOfOrder": [
+          1
+        ],
+        "outputWords": 74280,
+        "ratio": 0.9745,
+        "leavesMissingRuns": [
+          1,
+          2,
+          4
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 74279,
+        "unread": 79,
+        "readRate": 0.9989
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 74259,
+        "unread": 79,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "la": {
+        "name": "Latin",
+        "words": 13,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      239
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L007: London: Burns Oates & Washbourne, 1923 to 1929 (4 vols.); confirm on the title page"
+}

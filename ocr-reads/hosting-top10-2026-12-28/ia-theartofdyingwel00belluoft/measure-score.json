@@ -1,0 +1,140 @@
+{
+ "edition": "ia-theartofdyingwel00belluoft",
+ "ia": "theartofdyingwel00belluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 34526,
+  "unknown": 46,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4761,
+   "tesseract": 91
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 258
+   },
+   "completeness": {
+    "ocr2Words": 34121,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     6,
+     54
+    ],
+    "outputWords": 34526,
+    "ratio": 1.0119,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 34526,
+    "unread": 46,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 34516,
+    "unread": 46,
+    "readByList": 0,
+    "readRate": 0.9987
+   },
+   "fr": {
+    "name": "French",
+    "words": 8,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   165
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "c*r": 1,
+  "Parochi": 1,
+  "liqui": 1,
+  "Avrillon": 1,
+  "jiv": 1,
+  "Ahnsdeeds": 1,
+  "concu": 1,
+  "Exhortat": 1,
+  "squan": 1,
+  "Parian": 1,
+  "Aggseus": 1,
+  "tle": 1,
+  "Casulanus": 1,
+  "terat": 1,
+  "superbiam": 1,
+  "cibique": 1,
+  "Parcitas": 1,
+  "tjorinoae": 1,
+  "tary": 1,
+  "Vene": 1,
+  "ahnsdeeds": 1,
+  "nance": 1,
+  "supposest": 1,
+  "Hedibias": 1,
+  "suf": 1,
+  "Religiosorum": 1,
+  "ble": 1,
+  "Fotamius": 1,
+  "inhe": 1,
+  "Nepotianus": 1,
+  "Sacerdotio": 1,
+  "Chunecunda": 1,
+  "Egdida": 1,
+  "Eleazor": 1,
+  "Dalphina": 1,
+  "chil": 1,
+  "dececitful": 1,
+  "Doe'g": 1,
+  "Doiig": 1,
+  "sertipns": 1,
+  "absentftm": 1,
+  "rodero": 1,
+  "noverit": 1,
+  "Padagogus": 1,
+  "Eustochius": 1,
+  "exhila": 1
+ }
+}

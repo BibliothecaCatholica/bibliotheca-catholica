@@ -1,0 +1,140 @@
+{
+ "edition": "ia-manualforinterio00grouiala",
+ "ia": "manualforinterio00grouiala",
+ "readGate": {
+  "gate": 0.995,
+  "words": 121043,
+  "unknown": 39,
+  "readRate": 0.9997,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 13609,
+   "tesseract": 56
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 12
+   },
+   "completeness": {
+    "ocr2Words": 123446,
+    "shortLeaves": [
+     435
+    ],
+    "leavesLostText": [
+     0,
+     9,
+     435,
+     441
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 121043,
+    "ratio": 0.9805,
+    "leavesMissingRuns": [
+     9,
+     435,
+     441
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 121043,
+    "unread": 39,
+    "readRate": 0.9997
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 120995,
+    "unread": 39,
+    "readByList": 0,
+    "readRate": 0.9997
+   },
+   "fr": {
+    "name": "French",
+    "words": 34,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 14,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   447
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 79,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Grou": 8,
+  "despoilment": 2,
+  "Suthwarcensis": 1,
+  "THkEE": 1,
+  "l6o": 1,
+  "L'Ami": 1,
+  "Mousson": 1,
+  "Leclaire": 1,
+  "forme": 1,
+  "Soi-meme": 1,
+  "Aufroy": 1,
+  "Godmade": 1,
+  "outflow": 1,
+  "brutalise": 1,
+  "jumentum": 1,
+  "familiarise": 1,
+  "specu": 1,
+  "Jation": 1,
+  "self-suffi-ciency": 1,
+  "crucifies": 1,
+  "infantium": 1,
+  "lactentium": 1,
+  "perfecisti": 1,
+  "qucero": 1,
+  "intrepretation": 1,
+  "Zoophilist": 1,
+  "LD-URL": 1,
+  "flJAN": 1,
+  "qf": 1,
+  "tttAfii": 1,
+  "lli'i": 1
+ }
+}

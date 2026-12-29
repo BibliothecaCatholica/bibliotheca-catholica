@@ -1,0 +1,1085 @@
+{
+  "id": "ia-damascene-orthodox-faith",
+  "kind": "ocr-transcription",
+  "title": "Exposition of the Orthodox Faith (NPNF Vol. 9)",
+  "author": "John of Damascus",
+  "rights": "Public domain in the USA. First published 1899; the scanned printing is of 1899.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "St.HilaryOfPoitiers.JohnOfDamascus",
+      "url": "https://archive.org/details/St.HilaryOfPoitiers.JohnOfDamascus",
+      "year": 1899,
+      "publisher": null,
+      "ocr": "St.HilaryOfPoitiers.JohnOfDamascus_djvu.xml",
+      "ocrSha256": "38104034477bcb9e998114b8f5d50b2a6ddb7d8cd587a9d637e73e9540ff50c0",
+      "leaves": [
+        0,
+        399
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14453,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 14463 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 179859,
+  "unknownWords": 278,
+  "readRate": 0.9985,
+  "flaggedBlocks": 138,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Rosings",
+        "busiest,"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Afer,"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "vivida"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "Eccleseasticorum",
+        "Latinorum",
+        "Hilarri",
+        "Pictaviensis",
+        "Zingerle,",
+        "Vindonbonae,"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Pullan,",
+        "Gayford,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "popularizing",
+        "Triniate"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "bilingual.",
+        "Oigen.",
+        "buskin",
+        "Tactius."
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "anaesthetics",
+        "'Marsian",
+        "enhancements"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "theotes"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "allegorism"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Magentius,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Vercel"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Arianisers"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "provocatory",
+        "Arianisers"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Rodanius"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Ariomanitoe,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Semiarians,",
+        "Semiarians",
+        "Hort,",
+        "Semiarian"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "stongest.",
+        "Conservtive"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Athanansius;"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Semiarian",
+        "Semiarians;"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "asperities.",
+        "Semiarian"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Semiarian",
+        "Semiarians",
+        "Homoean",
+        "Semiarian",
+        "Semiarians,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Semiarians,",
+        "Semiarian",
+        "Homoean",
+        "Homoean",
+        "Seleucian"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Homoean",
+        "Saturnius"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Semiarians,",
+        "Homoean;",
+        "homoean",
+        "Semiarian",
+        "Homoean",
+        "Homoean",
+        "Homoean",
+        "Semiarian,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 72,
+      "words": [
+        "Homoeousian",
+        "Homoean",
+        "Homoeousian",
+        "Homoean",
+        "Homoean",
+        "Satuninus",
+        "Homoean",
+        "Semiarians."
+      ],
+      "n": 9
+    },
+    {
+      "block": 74,
+      "words": [
+        "Semiarian",
+        "Egnatian",
+        "Homoeans;",
+        "Enatia",
+        "interned,",
+        "Homoean"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Noeldechen",
+        "homoousios,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Anomoeanism,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Homoeans",
+        "Anomoean",
+        "Anomoeanism"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "treastise"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Mezentian"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "impietati",
+        "insolenti,",
+        "insolentiae",
+        "vaniloquoe,",
+        "vaniloquio",
+        "seducenti,",
+        "treastise"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Semarians",
+        "underestimate"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Saturnius.",
+        "Balens,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "popularizing"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "vagary"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Hersom"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Catenoe",
+        "Cateane",
+        "Catenoe",
+        "Hexepla.",
+        "Septunagint"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Catenoe"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Silvia",
+        "tractaius,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Gamurrini"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "hymni",
+        "eiusdem.'",
+        "Silvia;"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Abra",
+        "spledide."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "commissar",
+        "Quaestor,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Athansius",
+        "presbyterate"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Uracius",
+        "willful",
+        "Bezeirs",
+        "Germinius"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Cuprian"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "'perischoresis'"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "'perichoresis,'",
+        "Theophanies"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Athansius."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Theophanies"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Monarchianism",
+        "Monarchian",
+        "Monarchian",
+        "Monarchianism"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Kenosis,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "'evacuatio,'"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "understate"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "foreordain.",
+        "Clemet",
+        "unsuperable"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "willful",
+        "correlate"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Lahore,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Sirmian",
+        "Blasphemiaby"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Blasphemia."
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Sirmian"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Sirmian",
+        "Sirmian",
+        "subsistit."
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Anomoean"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "6(j,oo\\>aiov."
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "ouxhotjcjiov",
+        "ouxhotjoioc;,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Urascius.",
+        "ouxdougioi",
+        "Sirmian",
+        "opoicuGiov.",
+        "opocuGiov",
+        "ouoouaiov",
+        "Samosatene",
+        "opoouoiov"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "ouxhoijgiov."
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Novempopulana,",
+        "Narbonensis,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Biterrae,"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Potamius"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "expatriation"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Blasphemia,",
+        "ouxhotjgiov"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Blasphemia",
+        "Polamius."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Germinius."
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "oxjgioc,",
+        "opocuoiov,",
+        "opoiouoiov,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "birthless"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "6|xooijgiov."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "birthless"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Coele",
+        "Cyclades,",
+        "Haemimontus,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "birthless"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "birthless"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "6|xooijoiov,",
+        "ouxhoijgiov,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "ouxhotjgiov",
+        "opocuaiov:",
+        "ouxhotjoiov",
+        "ouxjoijoiov",
+        "ouxhoijgiov,",
+        "ojjxjoijoiov.",
+        "ouxhoijgiov."
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "ouxhoijgiov,",
+        "Germinius"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "opooijcnov",
+        "opoiouaiov",
+        "ojiocugiov",
+        "opoouoiov",
+        "opoiouaiov"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "opoo-uoiov?"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "ou-ooijgiov,",
+        "ojxootjoiov."
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "ojxootjgiov);"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "sepulcher"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Samosatene"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "opooiJGiov.'",
+        "ouxhotjgiov?"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "opoo-uaiov",
+        "opooijcjiov",
+        "opoouaiov",
+        "ouxhoijgiov?",
+        "Samosatene",
+        "opooijcnov?",
+        "opoouoiov"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "ouxhoijgiov."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "ouxhoijgiov,",
+        "6|xooijgiov.",
+        "opoouaiov",
+        "ouxhoijgiov,",
+        "opoioiJGiovby",
+        "opoouoiov",
+        "ojjxho'ugiov.",
+        "opoouaiov"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Arii",
+        "Alexandrum"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Sabelluis",
+        "Hieracas,"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Indwealt"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Koauxx;,",
+        "overtax"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "vnoaxacei]"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Hieracas,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "Hebion",
+        "Hebion,",
+        "Hebion,"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "purblind"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Hebion"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Hebion"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "procreative"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Incomprehensibly,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "sepulcher"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "incomprehensibly,"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "illwill"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "equivalence"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "homoousios",
+        "homoousios"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "inalienably"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Hieracas,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "cation"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "conjoint"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "calico"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "fleddest",
+        "fleddest"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "judgeship"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "foreshew"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "fleddest"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "shale"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "transfusion"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "impregnably",
+        "Hieracas,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Hieracas,",
+        "Hieracas",
+        "Hieracas"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "sonlike"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Sepulcher,"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "tov",
+        "Eavtod",
+        "vidv,",
+        "&peiooco,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "sepulchers"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "assertors"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Ebionin"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "willful"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    }
+  ],
+  "text": "data/texts/ia-damascene-orthodox-faith.txt",
+  "sha256": "1775e6c88b5340c87e287dee9eb7f52f4cb99cde9a9691284a6658238c747e6a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 179859,
+    "unknown": 278,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14453,
+      "tesseract": 10
+    },
+    "scripts": {
+      "latin": {
+        "words": 179859,
+        "unread": 278,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 179837,
+        "unread": 278,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "la": {
+        "name": "Latin",
+        "words": 22,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      399
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 6,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Tier 1 Eastern Christian expansion batch (verified pre-1929 US PD on Archive.org: St.HilaryOfPoitiers.JohnOfDamascus). Trim leaves before hosting."
+}

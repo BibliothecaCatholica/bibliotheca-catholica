@@ -1,0 +1,16 @@
+Builds that failed on the home PC, December 28, 2026 (edition, then the last line of the error):
+
+ia-a600426808newmuoft	KeyError: 'firstPublished'
+ia-disciplinarycouncils-08-constantinople-iv	AssertionError: ('ia-disciplinarycouncils-08-constantinople-iv', ['missing evidence'])
+ia-disciplinarycouncils-11-lateran-iii	AssertionError: ('ia-disciplinarycouncils-11-lateran-iii', ['missing evidence'])
+ia-disciplinarycouncils-12-lateran-iv	AssertionError: ('ia-disciplinarycouncils-12-lateran-iv', ['missing evidence'])
+ia-disciplinarycouncils-13-lyons-i	AssertionError: ('ia-disciplinarycouncils-13-lyons-i', ['missing evidence'])
+ia-disciplinarycouncils-17-basel-ferrara-florence	AssertionError: ('ia-disciplinarycouncils-17-basel-ferrara-florence', ['missing evidence'])
+ia-india.history.resource.73132	KeyError: 'firstPublished'
+ia-johnenglandameri00gran-hl	AssertionError: ('ia-johnenglandameri00gran-hl', 'a 1949 printing is pd-date only if firstPublished is a plain first-publication year that is public domain')
+ia-letterstoascepti00balmuoft	KeyError: 'year'
+ia-p2catenaaureacom03thomuoft	AssertionError: ('ia-p2catenaaureacom03thomuoft', 'IA catalog date differs from the printed year; record it in note')
+ia-prayer00moor-hl	AssertionError: ('ia-prayer00moor-hl', 'a 1931 printing is pd-date only if firstPublished is a plain first-publication year that is public domain')
+ia-rightswrongsinin00haas-hl	AssertionError: ('ia-rightswrongsinin00haas-hl', 'a 1933 printing is pd-date only if firstPublished is a plain first-publication year that is public domain')
+ia-selectlibraryofn09auguuoft	AssertionError: ('ia-selectlibraryofn09auguuoft', 'IA catalog date differs from the printed year; record it in note')
+ia-selectlibraryofn12auguuoft	AssertionError: ('ia-selectlibraryofn12auguuoft', 'IA catalog date differs from the printed year; record it in note')

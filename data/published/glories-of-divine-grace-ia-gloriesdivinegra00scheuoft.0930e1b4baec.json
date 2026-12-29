@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-gloriesdivinegra00scheuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-divine-grace-ia-gloriesdivinegra00scheuoft.0930e1b4baec.epub"
+  },
+  "fringe": false,
+  "slug": "glories-of-divine-grace-ia-gloriesdivinegra00scheuoft.0930e1b4baec",
+  "title": "The Glories of Divine Grace",
+  "author": "Matthias Joseph Scheeben",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-gloriesdivinegra00scheuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "glories-of-divine-grace",
+  "editionId": "ia-gloriesdivinegra00scheuoft",
+  "hostedEditionId": "ia-gloriesdivinegra00scheuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/glories-of-divine-grace-ia-gloriesdivinegra00scheuoft.0930e1b4baec.epub",
+    "bytes": 965125,
+    "sha256": "0930e1b4baec4b3ca69904f43a758a7cfcade821fce9c405a009702ddf558153",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/glories-of-divine-grace-ia-gloriesdivinegra00scheuoft.0930e1b4baec.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/glories-of-divine-grace-ia-gloriesdivinegra00scheuoft.0930e1b4baec.epub",
+    "upload": {
+     "at": "2026-12-28",
+     "batch": "batch-1",
+     "bytes": 965125,
+     "sha256": "0930e1b4baec4b3ca69904f43a758a7cfcade821fce9c405a009702ddf558153",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 782,
+  "batch": "batch-1"
+ },
+ "seq": 827
+}

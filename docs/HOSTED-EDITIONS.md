@@ -297,6 +297,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-kings-4-r2 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-frenchrevolution00bellrich | The French Revolution | 0% | map | yes | yes | yes |
 | ia-friendshipofchri00bens-nb-r2 | The Friendship of Christ | 0% | map | yes | yes | yes |
+| ia-gloriesdivinegra00scheuoft | The Glories of Divine Grace | 0% | map | yes | yes | yes |
 | pg-72411-r2 | The Glories of Mary | 97% | map | yes | yes | yes |
 | ebible-dra-john | The Gospel According to St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-luke-r2 | The Gospel According to St. Luke (Douay-Rheims) | 0% | map | yes | yes | yes |

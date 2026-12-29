@@ -1,0 +1,1170 @@
+{
+  "id": "ia-lifeofsaintjohnb00monnuoft",
+  "kind": "ocr-transcription",
+  "title": "Life of Saint John-Baptist Vianney, Curé of Ars",
+  "author": "Alfred Monnin",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofsaintjohnb00monnuoft",
+      "url": "https://archive.org/details/lifeofsaintjohnb00monnuoft",
+      "year": 1907,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "lifeofsaintjohnb00monnuoft_djvu.xml",
+      "ocrSha256": "311ec8cc09b550514f6c4e6a32354e14aecabc87bf30513ce8c21d8086e9dee8",
+      "leaves": [
+        0,
+        369
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11506,
+          "tesseract": 332
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 111 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (332 of 11838 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 110822,
+  "unknownWords": 151,
+  "readRate": 0.9986,
+  "flaggedBlocks": 130,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "davs"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Verrieres—"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Tha"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "aermon"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Vianne?",
+        "madd'ning"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Pingeon."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "dc",
+        "Fra^ois,'",
+        "Fran9ois."
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "cTarmes."
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Meue"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Vian-ney's"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Verrierea"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "conse"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "sus*",
+        "pense"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Charbonniere,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Seminaire",
+        "Verri-eres"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "hia"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Vian-ney's"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "vocabcris;",
+        "prceibis"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Vicaireof"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Vicar-tjeneral;"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "ciwn"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "d'Ars.",
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "d'Ars",
+        "d'Ars,\""
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "m'avise.\""
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "clos<"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "d'Ars",
+        "Fourvieres,*"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Fourvieres."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "xjontain"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Verrieres."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Vi-anney",
+        "waa"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "hei"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Dar-dilly."
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Lassae-ne"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "/oaves"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "sacksful."
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "/ery"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "plexity"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "ij"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "befove"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "desti"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "occa«"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Jaiiaenists*"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "desiiv"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "nands"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Idont't"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "haa"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "‘Lhe"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "effeo",
+        "attrait"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Btinence"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "d'Ars;"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Sceur"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Lacou"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "grap-pin,",
+        "Vican-e"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Vi-anney,"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Tc"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "influentia1"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Four-vieres,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Devie's"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "horriole."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "youi"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "ances"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Monnin's"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Philomena's"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "daugh."
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "wb»*"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "sf",
+        "Philo-meua,"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "andinteriorexpressionchanged"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "frofn",
+        "ehurcli-door"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "d'Ars",
+        "sue-ceeded"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "udgment-seat!"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Car-thusiaii,"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Viaimoy"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "cousc",
+        "latiou"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "joyfu1"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Gareib,"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Vian"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Tocca-nier,"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "Vian"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "con-tinuntion"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "AOt"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "apon"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "sightof"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "Vian"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Vian-ney"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "sou."
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "cleany"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "Ferney,"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "hia"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "aever"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "oeen"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "Phi-lomena,"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "rame",
+        "BetTilsTiem,"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Itumility,"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "self-masterj"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "oj"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "oody."
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "us^ibut"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "Cha-naauite:"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "ki"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "temptec!"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "tha>"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "wai"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "Vi-anney"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "nopeless."
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "\\hemselves,",
+        "Aot"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Sacré-Cour?"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Mon-nin"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "stfll"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Maconnais."
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "feai",
+        "tc"
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "cet&rnum.",
+        "tet",
+        "Beem"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "Tocca"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "cassait"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "kis»"
+      ]
+    },
+    {
+      "block": 1223,
+      "words": [
+        "watcned"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "ccelestem"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "Mon-nin,"
+      ]
+    },
+    {
+      "block": 1260,
+      "words": [
+        "Intro,"
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "etfidelis;"
+      ]
+    }
+  ],
+  "corrections": 33,
+  "correctionList": [
+    {
+      "ocr": "Subdeacou",
+      "reading": "Subdeacon"
+    },
+    {
+      "ocr": "hirn",
+      "reading": "him"
+    },
+    {
+      "ocr": "Balley",
+      "reading": "Bailey"
+    },
+    {
+      "ocr": "tornb",
+      "reading": "tomb"
+    },
+    {
+      "ocr": "Jeau",
+      "reading": "Jean"
+    },
+    {
+      "ocr": "saiutliness",
+      "reading": "saintliness"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "oceasion",
+      "reading": "occasion"
+    },
+    {
+      "ocr": "cles",
+      "reading": "des"
+    },
+    {
+      "ocr": "wori",
+      "reading": "won"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "seern",
+      "reading": "seem"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "middie",
+      "reading": "middle"
+    },
+    {
+      "ocr": "turu",
+      "reading": "turn"
+    },
+    {
+      "ocr": "a^n",
+      "reading": "an"
+    },
+    {
+      "ocr": "editication",
+      "reading": "edification"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Reuard",
+      "reading": "Renard"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Augelus",
+      "reading": "Angelus"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "eave",
+      "reading": "cave"
+    },
+    {
+      "ocr": "fisli",
+      "reading": "fish"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "cu^es",
+      "reading": "cues"
+    },
+    {
+      "ocr": "Eugenie",
+      "reading": "Eugenic"
+    },
+    {
+      "ocr": "beg^a",
+      "reading": "bega"
+    },
+    {
+      "ocr": "cliapel",
+      "reading": "chapel"
+    }
+  ],
+  "text": "data/texts/ia-lifeofsaintjohnb00monnuoft.txt",
+  "sha256": "4623fe824936a2a5f2b7a63f8a72112201982e60db91e63c0bfa599897048acf",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aubineau",
+    "Beaujolais",
+    "Beluse",
+    "Bibot",
+    "Cabuchet",
+    "Camelet",
+    "Cassait",
+    "Chalandon",
+    "Chaney",
+    "Chanoine",
+    "Chante-merle",
+    "Chartreux",
+    "Chevalon",
+    "Claudine",
+    "Clotilde",
+    "Colombini",
+    "Comtesse",
+    "Condren",
+    "Courbon",
+    "Dardilly",
+    "Devie",
+    "Dombes",
+    "Ecully",
+    "Fareins",
+    "Farinists",
+    "Fayot",
+    "Filliat",
+    "Garets",
+    "Joanny",
+    "Juy",
+    "Lacon",
+    "Lacroix",
+    "Langalerie",
+    "Lardet",
+    "Lassagne",
+    "Levate",
+    "Lifegiver",
+    "Maissiat",
+    "Mandy",
+    "Mangeur",
+    "Mdlle",
+    "Mdme",
+    "Melin",
+    "Migravit",
+    "Missionaire",
+    "Moignans",
+    "Monnin",
+    "Montmerle",
+    "Mugnano",
+    "Mullois",
+    "Noanne",
+    "Olier",
+    "Pertinant",
+    "Philomena",
+    "Pignaut",
+    "Quarant",
+    "Roanne",
+    "Rosalie",
+    "Salette",
+    "Savigneux",
+    "Sibour",
+    "Smet",
+    "Tailhades",
+    "Toccanier",
+    "Trivier",
+    "Vianney",
+    "Vianney's",
+    "Vianneys",
+    "Vicaire",
+    "Vicomte",
+    "Villefranche",
+    "antechamber",
+    "austerest",
+    "camail",
+    "canier",
+    "cantiques",
+    "cour",
+    "d'Ain",
+    "dence",
+    "effervescence",
+    "gation",
+    "giddiest",
+    "grappin",
+    "grenier",
+    "haymaking",
+    "lity",
+    "matefaims",
+    "mcsk",
+    "nary",
+    "nn",
+    "obviam",
+    "palliasse",
+    "parare",
+    "perducant",
+    "pipkin",
+    "recuso",
+    "revelationum",
+    "sacristry",
+    "saintliest",
+    "tified",
+    "tourmentaient",
+    "tractions",
+    "trified",
+    "tually",
+    "tuous",
+    "unapt",
+    "vagrancy",
+    "vicaire",
+    "vieille",
+    "vilified",
+    "watchmaker"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 110822,
+    "unknown": 151,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11506,
+      "tesseract": 332
+    },
+    "scripts": {
+      "latin": {
+        "words": 110822,
+        "unread": 151,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 110816,
+        "unread": 151,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      369
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 111,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D291: London: Burns Oates & Washbourne, 1907 (catalog record, unchecked); read the title page before using the credit"
+}

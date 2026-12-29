@@ -1,0 +1,73 @@
+{
+ "edition": "ia-life-of-saint-macrina-by-saint-gregory-o-nb3",
+ "ia": "life-of-saint-macrina-by-saint-gregory-of-nyssa",
+ "readGate": {
+  "gate": 0.995,
+  "words": 11268,
+  "unknown": 9,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 918
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 0
+   },
+   "completeness": {
+    "ocr2Words": 11312,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 11268,
+    "ratio": 0.9961,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 11268,
+    "unread": 9,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 11268,
+    "unread": 9,
+    "readByList": 0,
+    "readRate": 0.9992
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt"
+  ],
+  "leavesScored": [
+   0,
+   31
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-20"
+ },
+ "unreadForms": {
+  "Araxius": 2,
+  "borderline": 1,
+  "Lampadia": 1,
+  "phylactery": 1,
+  "Sebastopolis": 1,
+  "Librivox": 1,
+  "Audio": 1,
+  "foley": 1
+ }
+}

@@ -1,0 +1,3 @@
+ia-lifeofblessedmad00unknuoft 94c02004e7a5 16173 words, read rate 99.91%, 9 repairs, 14 flagged
+WARNING ia-lifeofblessedmad00unknuoft: the output has 16173 words, OCR-2 read 16436 (98.4%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-lifeofblessedmad00unknuoft: 4 lines that look like body text were taken out as a running head or page number, on leaves [25, 36, 85, 86] (first: '2O Blessed Madeleine Sophie Bar at'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

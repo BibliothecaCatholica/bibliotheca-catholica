@@ -1,0 +1,135 @@
+{
+ "edition": "ia-lifescieceandar00helluoft-nb3",
+ "ia": "lifescieceandar00helluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 30462,
+  "unknown": 38,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5441,
+   "tesseract": 16
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 221
+   },
+   "completeness": {
+    "ocr2Words": 35856,
+    "shortLeaves": [
+     7,
+     56,
+     138
+    ],
+    "leavesLostText": [
+     2,
+     5,
+     7,
+     56,
+     138
+    ],
+    "outputWords": 30462,
+    "ratio": 0.8496,
+    "leavesMissingRuns": [
+     5,
+     7,
+     56,
+     138
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 30462,
+    "unread": 38,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 30422,
+    "unread": 36,
+    "readByList": 0,
+    "readRate": 0.9988
+   },
+   "fr": {
+    "name": "French",
+    "words": 31,
+    "unread": 2,
+    "readByList": 2,
+    "readRate": 0.9355
+   },
+   "la": {
+    "name": "Latin",
+    "words": 9,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   187
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-21"
+ },
+ "unreadForms": {
+  "Lorient": 4,
+  "Keroman": 2,
+  "Serre": 2,
+  "Physionomies": 2,
+  "Mdlle": 2,
+  "Lasserre": 2,
+  "Brizeux": 1,
+  "Lycee": 1,
+  "Gratry": 1,
+  "Croise": 1,
+  "Atheisme": 1,
+  "teaux": 1,
+  "Saintship": 1,
+  "enthrone": 1,
+  "tadium": 1,
+  "tance": 1,
+  "odite": 1,
+  "drawrback": 1,
+  "exaltatus": 1,
+  "famil": 1,
+  "cohne": 1,
+  "lieve": 1,
+  "fraternize": 1,
+  "unavowable": 1,
+  "metic": 1,
+  "mation": 1,
+  "Cir": 1,
+  "youwritethe": 1,
+  "Icetificat": 1,
+  "juventutem": 1
+ }
+}

@@ -1,0 +1,743 @@
+{
+  "id": "ia-lifeofpiusx00forb",
+  "kind": "ocr-transcription",
+  "title": "Life of Pius X (2nd ed.)",
+  "author": "Mother Frances Alice Forbes",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofpiusx00forb",
+      "url": "https://archive.org/details/lifeofpiusx00forb",
+      "year": 1918,
+      "publisher": "New York : P. F. Kenedy & Sons",
+      "ocr": "lifeofpiusx00forb_djvu.xml",
+      "ocrSha256": "e41d0c7e5c732f7c79c5cc084df0b0bf5207b7238cf48febff7934ebf5a011ab",
+      "leaves": [
+        2,
+        211
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6295,
+          "tesseract": 61
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 122 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (61 of 6356 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 48345,
+  "unknownWords": 120,
+  "readRate": 0.9975,
+  "flaggedBlocks": 70,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ee",
+        "eet",
+        "fitin",
+        "ieonat"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Forsgs."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "yeung"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Tadlet."
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "mx",
+        "leh"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Tae",
+        "Tae",
+        "Prus"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "BisHorp"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Selon"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "familyin"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "pro-vinee"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "for-getting—the"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "enthisiasm"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Tom-bolo.:"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "A§wail"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "ih"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Chan-",
+        "cellor"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "pase"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "het",
+        "pe.",
+        "nk",
+        "Wy",
+        "tek"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "fi"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Fi",
+        "oFe",
+        "rs",
+        "nee",
+        "ats",
+        "ie",
+        "Pe",
+        "ey"
+      ],
+      "n": 11
+    },
+    {
+      "block": 259,
+      "words": [
+        "Hze-quatur"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "repre-—",
+        "sentative",
+        "youin"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "was+a"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "EKucha-ristic"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Kternal."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Pos-sagno"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "phik",
+        "sophy,"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Ponti-ficate—the"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Itis"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Englandgof"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Inféime;"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "egis"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Look-ing»back"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "‘‘Tt"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "dechristiani-sation"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Heisneeded",
+        "injvarious"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "thought-less—yes,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "ele-ment—and"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "cisaneh"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Bowe"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Lamen-tabili,’’"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Kénigsberg,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Pére",
+        "Laberthonniére,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "pagging",
+        "reeommend-ing"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "are—free-thinkers.’"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "zs"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "of-re-cognising"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "as-piration—there"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "Pus"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Itisa"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Itis"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "con-sideration,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "yay"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "conse-erated"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "doit.",
+        "Doyouhear?"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "ferget"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Redemp-toristine"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "asystematic"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Whenthe"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Ata"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "HOVaAd",
+        "asvd",
+        "Hv,",
+        "Wa"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "Mundt.”"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "Chris-tianity—illustrates",
+        "gar-dener—were"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "OrAziI0,",
+        "Riese;-1,"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "WALDECK-ROUSSEAU,"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Atos!"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Mra",
+        "salty"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "wut"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "iy",
+        "rk",
+        "yee",
+        "mn",
+        "ee",
+        "SwiL",
+        "iu",
+        "Ks"
+      ],
+      "n": 11
+    },
+    {
+      "block": 716,
+      "words": [
+        "gtyt",
+        "ers",
+        "ws",
+        "Deby",
+        "Sotvti",
+        "ak",
+        "lS"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "Filil",
+      "reading": "Filii"
+    },
+    {
+      "ocr": "seraphie",
+      "reading": "seraphic"
+    },
+    {
+      "ocr": "inculeate",
+      "reading": "inculcate"
+    },
+    {
+      "ocr": "baleony",
+      "reading": "balcony"
+    },
+    {
+      "ocr": "eulture",
+      "reading": "culture"
+    },
+    {
+      "ocr": "Blane",
+      "reading": "Blanc"
+    },
+    {
+      "ocr": "earried",
+      "reading": "carried"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Catholies",
+      "reading": "Catholics"
+    }
+  ],
+  "text": "data/texts/ia-lifeofpiusx00forb.txt",
+  "sha256": "be2e3c719d0b457caedba8cf167ae79a6916a383236b609c3a7e226deb036ffd",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amalia",
+    "Apollonio",
+    "Appollonia",
+    "Arago",
+    "Austro-Hungarian",
+    "Autour",
+    "Barrés",
+    "Bellaigue",
+    "Belmonte",
+    "Bepi",
+    "Beppe",
+    "Beppino",
+    "Boevey",
+    "Bressan",
+    "Buisson",
+    "Burano",
+    "Callegari",
+    "Camerlengo",
+    "Canossa",
+    "Cappa",
+    "Carminati",
+    "Carranza",
+    "Casagrande",
+    "Castelfranco",
+    "Cendrole",
+    "Chambre",
+    "Chile",
+    "Coahuila",
+    "Cortile",
+    "Costantini",
+    "Cottafavi",
+    "Crespano",
+    "Crispi",
+    "Cultuelles",
+    "Dica",
+    "Durango",
+    "Eichhorn",
+    "Emprimatur",
+    "Fonsegrive",
+    "Fossalunga",
+    "Fusarini",
+    "Galician",
+    "Galliera",
+    "Giubilato",
+    "Gotti",
+    "Granito",
+    "Gravissimo",
+    "Herera",
+    "Homem",
+    "Houtin",
+    "Huerta",
+    "Inconnu",
+    "Jacuzzi",
+    "Lamentabili",
+    "Liberalis",
+    "Loubet",
+    "Manoel",
+    "Melchite",
+    "Monchamp",
+    "Neuilly",
+    "Oceana",
+    "Oporto",
+    "Orazio",
+    "Oreglia",
+    "Osservatore",
+    "Parroco",
+    "Pascendi",
+    "Perosi",
+    "Poinsard",
+    "Psichari",
+    "Périn",
+    "Rampolla",
+    "Respighi",
+    "Ribot",
+    "Riese",
+    "Salzano",
+    "Sanday",
+    "Semmi",
+    "Senhor",
+    "Serajevo",
+    "Sille",
+    "Sixtine",
+    "Stimmata",
+    "Svampa",
+    "Ségur",
+    "Temere",
+    "Terme",
+    "Tombolani",
+    "Tombolo",
+    "Trainloads",
+    "Vascon",
+    "Vittorino",
+    "Viviani",
+    "Waldeck-Rousseau",
+    "Zampini",
+    "Zinelli",
+    "agonizzante",
+    "ainée",
+    "buffo",
+    "bursaries",
+    "ciples",
+    "decatholicise",
+    "dechristianise",
+    "dechristianising",
+    "demnation",
+    "demned",
+    "embrasure",
+    "fatherliness",
+    "gala",
+    "ingerence",
+    "laicised",
+    "meningitis",
+    "orchestral",
+    "outbalances",
+    "patrimonies",
+    "reformatories",
+    "sfumata",
+    "sto",
+    "traduce",
+    "vetturino",
+    "vocalisation",
+    "wellnigh"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 48345,
+    "unknown": 120,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6295,
+      "tesseract": 61
+    },
+    "scripts": {
+      "latin": {
+        "words": 48345,
+        "unread": 120,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48331,
+        "unread": 120,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "it": {
+        "name": "Italian",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      211
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 123,
+    "foreignWords": {},
+    "droppedBodyLines": 15,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E230: New York: P. F. Kenedy & Sons, 1918; confirm on the title page"
+}

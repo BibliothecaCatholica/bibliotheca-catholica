@@ -1,0 +1,165 @@
+{
+  "id": "ia-life-of-saint-macrina-by-saint-gregory-o-nb3",
+  "kind": "ocr-transcription",
+  "title": "THE LIFE OF SAINT MACRINA",
+  "author": "Gregory of Nyssa, tr. W. K. Lowther Clarke",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "life-of-saint-macrina-by-saint-gregory-of-nyssa",
+      "url": "https://archive.org/details/life-of-saint-macrina-by-saint-gregory-of-nyssa",
+      "year": 1916,
+      "publisher": null,
+      "ocr": "life-of-saint-macrina-by-saint-gregory-of-nyssa_djvu.xml",
+      "ocrSha256": "20ee12652d305aa6499fb77c8aae83fe44fbd8dab3740e62bb6a45f7de8255ad",
+      "leaves": [
+        0,
+        31
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 918
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (0 of 918 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 11268,
+  "unknownWords": 10,
+  "readRate": 0.9991,
+  "flaggedBlocks": 8,
+  "flagged": [
+    {
+      "block": 13,
+      "words": [
+        "borderline"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Lampadia,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "phylactery"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "(Araxius"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Araxius"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Sebastopolis,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Librivox",
+        "Audio"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "lnaleliteny-shalecm\\V/",
+        "foley!"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-life-of-saint-macrina-by-saint-gregory-o-nb3.txt",
+  "sha256": "9af64380f90a0498111f0db776dd5ac9f5160a0afa945ef394566e43b98458eb",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 11268,
+    "unknown": 10,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 918
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 0
+      },
+      "completeness": {
+        "ocr2Words": 11312,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 11268,
+        "ratio": 0.9961,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 11268,
+        "unread": 10,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 11268,
+        "unread": 10,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      31
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #1: SPCK 1916 per Isidore; confirm title page"
+}

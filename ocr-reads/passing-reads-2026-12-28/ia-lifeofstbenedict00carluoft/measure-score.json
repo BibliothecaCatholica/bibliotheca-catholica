@@ -1,0 +1,99 @@
+{
+ "edition": "ia-lifeofstbenedict00carluoft",
+ "ia": "lifeofstbenedict00carluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29484,
+  "unknown": 36,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4398,
+   "tesseract": 40
+  },
+  "scripts": {
+   "latin": {
+    "words": 29484,
+    "unread": 36,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29484,
+    "unread": 36,
+    "readByList": 0,
+    "readRate": 0.9988
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   227
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 118,
+  "foreignWords": {},
+  "droppedBodyLines": 33,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Sanfra-tello": 2,
+  "limilim": 1,
+  "Sou": 1,
+  "Goly": 1,
+  "tV": 1,
+  "Postulator-Generab": 1,
+  "Man-asseri": 1,
+  "eing": 1,
+  "compan": 1,
+  "oains": 1,
+  "Parte-nica": 1,
+  "well-estab": 1,
+  "bv": 1,
+  "Marinco": 1,
+  "sou-briquet": 1,
+  "humil-llity": 1,
+  "Alcamo": 1,
+  "Ficcheto": 1,
+  "juridicial": 1,
+  "Csesar": 1,
+  "tha": 1,
+  "Calatanis-seta": 1,
+  "cus-torn": 1,
+  "Calla-girone": 1,
+  "Bene-clicta": 1,
+  "lufomania": 1,
+  "Nas-tasi": 1,
+  "Valesia": 1,
+  "felici": 1,
+  "cemuries": 1,
+  "after-terwards": 1,
+  "Mandrisio": 1,
+  "beauti-tiful": 1,
+  "venemous": 1,
+  "Calta-girone": 1
+ }
+}

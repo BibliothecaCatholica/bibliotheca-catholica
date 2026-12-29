@@ -1,0 +1,2 @@
+ia-legendsofmadonna00jame_4-h1b 59087dd0c448 122577 words, read rate 99.66%, 116 repairs, 241 flagged
+WARNING ia-legendsofmadonna00jame_4-h1b: the output has 122577 words, OCR-2 read 121771 (100.7%); leaves with much less text than OCR-2: [2, 81]; leaves with 20 or more words of OCR-2's text missing from the output: [2]; leaves where OCR-2 read a run of words that the chosen lines do not have: [1, 2, 6, 60, 81, 491]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

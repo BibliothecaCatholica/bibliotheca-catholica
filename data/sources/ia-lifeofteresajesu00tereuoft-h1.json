@@ -1,0 +1,677 @@
+{
+  "id": "ia-lifeofteresajesu00tereuoft-h1",
+  "kind": "ocr-transcription",
+  "title": "The life of St. Teresa of Jesus, of the Order of Our Lady of Carmel",
+  "author": "Teresa, of Avila, Saint, 1515-1582",
+  "rights": "Public domain in the USA. First published 1904; the scanned printing is of 1904.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofteresajesu00tereuoft",
+      "url": "https://archive.org/details/lifeofteresajesu00tereuoft",
+      "year": 1904,
+      "publisher": "London : T. Baker",
+      "ocr": "lifeofteresajesu00tereuoft_djvu.xml",
+      "ocrSha256": "9f26d177622089c3254ffb0409f4c8893d949f4bf6d1552355ecbf48e1e65e25",
+      "leaves": [
+        0,
+        569
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 21695,
+          "tesseract": 155
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (155 of 21850 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 205838,
+  "unknownWords": 82,
+  "readRate": 0.9996,
+  "flaggedBlocks": 68,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "BSHHWISf"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Fiist"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Gieat"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Sacre-Coeur)."
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Teresienne,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Seiior"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Mcerere"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Sm."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Descalfos,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "trajicerit.]"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Descalcos,"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Descalcos,"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Brizeno,"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "fortyseventh"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Delicise"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "nee"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "gious"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "ordinariae,"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "abhorreas",
+        "tias,"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "columb^e?"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "cation."
+      ]
+    },
+    {
+      "block": 1069,
+      "words": [
+        "quaedam"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "Daemonium"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "aestimabamus"
+      ]
+    },
+    {
+      "block": 1179,
+      "words": [
+        "daemone"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "Teresia?,",
+        "praccordia"
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "plish"
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "chj"
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "ligious"
+      ]
+    },
+    {
+      "block": 1463,
+      "words": [
+        "ex-perience,—I"
+      ]
+    },
+    {
+      "block": 1534,
+      "words": [
+        "(Cobar-"
+      ]
+    },
+    {
+      "block": 1546,
+      "words": [
+        "Dominicae"
+      ]
+    },
+    {
+      "block": 1558,
+      "words": [
+        "haereditatis"
+      ]
+    },
+    {
+      "block": 1559,
+      "words": [
+        "niensuram"
+      ]
+    },
+    {
+      "block": 1720,
+      "words": [
+        "clined"
+      ]
+    },
+    {
+      "block": 1918,
+      "words": [
+        "conscientiae"
+      ]
+    },
+    {
+      "block": 1940,
+      "words": [
+        "nee",
+        "ip^e"
+      ]
+    },
+    {
+      "block": 1941,
+      "words": [
+        "imperitiae"
+      ]
+    },
+    {
+      "block": 1942,
+      "words": [
+        "four-andtwenty,"
+      ]
+    },
+    {
+      "block": 1969,
+      "words": [
+        "Bonilla"
+      ]
+    },
+    {
+      "block": 1985,
+      "words": [
+        "xxiiu"
+      ]
+    },
+    {
+      "block": 2071,
+      "words": [
+        "Senora"
+      ]
+    },
+    {
+      "block": 2160,
+      "words": [
+        "Brizeno,"
+      ]
+    },
+    {
+      "block": 2544,
+      "words": [
+        "Ecstaticus”)"
+      ]
+    },
+    {
+      "block": 2547,
+      "words": [
+        "Ruysbroek,"
+      ]
+    },
+    {
+      "block": 2548,
+      "words": [
+        "existe.\""
+      ]
+    },
+    {
+      "block": 2550,
+      "words": [
+        "Ruysbroek,"
+      ]
+    },
+    {
+      "block": 2578,
+      "words": [
+        "Svo,"
+      ]
+    },
+    {
+      "block": 2586,
+      "words": [
+        "genealogist"
+      ]
+    },
+    {
+      "block": 2610,
+      "words": [
+        "Svo,"
+      ]
+    },
+    {
+      "block": 2613,
+      "words": [
+        "Cantuar.,"
+      ]
+    },
+    {
+      "block": 2616,
+      "words": [
+        "i2mo,"
+      ]
+    },
+    {
+      "block": 2623,
+      "words": [
+        "Garnica,",
+        "Bulletin.",
+        "Grenada",
+        "tical"
+      ]
+    },
+    {
+      "block": 2640,
+      "words": [
+        "Secundce;"
+      ]
+    },
+    {
+      "block": 2645,
+      "words": [
+        "Gillow.",
+        "Soames",
+        "Stanbrook"
+      ]
+    },
+    {
+      "block": 2660,
+      "words": [
+        "Stanbrook"
+      ]
+    },
+    {
+      "block": 2673,
+      "words": [
+        "Weale"
+      ]
+    },
+    {
+      "block": 2685,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 2690,
+      "words": [
+        "i8mo,"
+      ]
+    },
+    {
+      "block": 2692,
+      "words": [
+        "accuratissime"
+      ]
+    },
+    {
+      "block": 2699,
+      "words": [
+        "Conditce",
+        "Perpensis"
+      ]
+    },
+    {
+      "block": 2708,
+      "words": [
+        "Svo,"
+      ]
+    },
+    {
+      "block": 2716,
+      "words": [
+        "Melchisedeck,"
+      ]
+    },
+    {
+      "block": 2719,
+      "words": [
+        "Condren,",
+        "Sacerdoce"
+      ]
+    },
+    {
+      "block": 2720,
+      "words": [
+        "Olier",
+        "Condren"
+      ]
+    },
+    {
+      "block": 2721,
+      "words": [
+        "RC=issue"
+      ]
+    },
+    {
+      "block": 2722,
+      "words": [
+        "Carme"
+      ]
+    },
+    {
+      "block": 2723,
+      "words": [
+        "nei:",
+        "mportance",
+        "tinco-operate",
+        "pha"
+      ]
+    }
+  ],
+  "corrections": 25,
+  "correctionList": [
+    {
+      "ocr": "Monasteiy",
+      "reading": "Monastery"
+    },
+    {
+      "ocr": "yeai",
+      "reading": "yea"
+    },
+    {
+      "ocr": "Bollanclists",
+      "reading": "Bollandists"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "moie",
+      "reading": "mole"
+    },
+    {
+      "ocr": "Doblaclo",
+      "reading": "Doblado"
+    },
+    {
+      "ocr": "sulted",
+      "reading": "suited"
+    },
+    {
+      "ocr": "Castellauos",
+      "reading": "Castellanos"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "Bonix",
+      "reading": "Bouix"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Rcforma",
+      "reading": "Reforma"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "cjus",
+      "reading": "ejus"
+    },
+    {
+      "ocr": "hornini",
+      "reading": "homini"
+    },
+    {
+      "ocr": "Roniani",
+      "reading": "Romani"
+    },
+    {
+      "ocr": "xxxviil",
+      "reading": "xxxviii"
+    },
+    {
+      "ocr": "Nnnquam",
+      "reading": "Nunquam"
+    },
+    {
+      "ocr": "Fuentc",
+      "reading": "Fuente"
+    },
+    {
+      "ocr": "Coliat",
+      "reading": "Collat"
+    },
+    {
+      "ocr": "xxiu",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "piayer",
+      "reading": "player"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Jehn",
+      "reading": "Jehu"
+    }
+  ],
+  "text": "data/texts/ia-lifeofteresajesu00tereuoft-h1.txt",
+  "sha256": "99fb5539373b05b00d8e5389dab20819c144d639de4e438210b7a65588fe23fe",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 205838,
+    "unknown": 82,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 21695,
+      "tesseract": 155
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 410
+      },
+      "completeness": {
+        "ocr2Words": 206715,
+        "shortLeaves": [
+          294
+        ],
+        "leavesLostText": [
+          5,
+          6,
+          294
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 205838,
+        "ratio": 0.9958,
+        "leavesMissingRuns": [
+          294,
+          503
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 205838,
+        "unread": 82,
+        "readRate": 0.9996
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 205372,
+        "unread": 81,
+        "readByList": 0,
+        "readRate": 0.9996
+      },
+      "la": {
+        "name": "Latin",
+        "words": 214,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.9953
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 144,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 107,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      569
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "H1 check of pg-8120: OCR-2 read of the closest scan, to score against the Gutenberg text."
+}

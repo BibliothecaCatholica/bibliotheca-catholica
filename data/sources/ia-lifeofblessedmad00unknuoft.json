@@ -1,0 +1,278 @@
+{
+  "id": "ia-lifeofblessedmad00unknuoft",
+  "kind": "ocr-transcription",
+  "title": "Life of blessed Madeleine Sophie Barat",
+  "author": "Anonymous",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofblessedmad00unknuoft",
+      "url": "https://archive.org/details/lifeofblessedmad00unknuoft",
+      "year": 1908,
+      "publisher": "Roehampton [England] : [s.n.]",
+      "ocr": "lifeofblessedmad00unknuoft_djvu.xml",
+      "ocrSha256": "314de77c9cf272388a7509ced9024a5c96dd85429a08a0bfaf655ceb9c1c541f",
+      "leaves": [
+        0,
+        139
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2428,
+          "tesseract": 46
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 35 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (46 of 2474 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 16173,
+  "unknownWords": 15,
+  "readRate": 0.9991,
+  "flaggedBlocks": 14,
+  "flagged": [
+    {
+      "block": 34,
+      "words": [
+        "Varin's"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "riette"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Varin's"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Cloriviere"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "recon-dilation"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Gcetz,"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Quelen,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "AfFre,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Goetz,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Goetz"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Sophie's"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "busiest"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Sophie's"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "dren",
+        "factresses"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "NlHIL",
+      "reading": "NiHIL"
+    },
+    {
+      "ocr": "tics",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Besanc^on,",
+      "reading": "Besancon,"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "uall",
+      "reading": "hall"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "Chanty",
+      "reading": "Charity"
+    }
+  ],
+  "text": "data/texts/ia-lifeofblessedmad00unknuoft.txt",
+  "sha256": "94c02004e7a5bf9c3e6e3d3fe912d02746caa15fb3b7dab8c0cbf7703638d06d",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abbaye",
+    "Adrienne",
+    "Aloysia",
+    "Barat",
+    "Barat's",
+    "Baudemont",
+    "Berrymead",
+    "Bigeu",
+    "Charbonnel",
+    "Chevroz",
+    "Deshayes",
+    "Desmarquest",
+    "Dusaussoy",
+    "Estève",
+    "Feuillants",
+    "Gramont",
+    "Grosier",
+    "Henriette",
+    "Jouve",
+    "Lante",
+    "Lehon",
+    "Limminghe",
+    "Loquet",
+    "Maillucheau",
+    "Montet",
+    "Philippine",
+    "Riedenburg",
+    "Sophie",
+    "Southwarc",
+    "Tenda",
+    "Varin",
+    "compte",
+    "rendu",
+    "rosebud",
+    "subsidy"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 16173,
+    "unknown": 15,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2428,
+      "tesseract": 46
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 81
+      },
+      "completeness": {
+        "ocr2Words": 16436,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 16173,
+        "ratio": 0.984,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 16173,
+        "unread": 15,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 16174,
+        "unread": 15,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      139
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 35,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E162: printing to be read from the title page (catalog year 1908); confirm on the title page"
+}

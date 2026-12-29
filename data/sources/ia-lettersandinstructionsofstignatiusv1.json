@@ -1,0 +1,584 @@
+{
+  "id": "ia-lettersandinstructionsofstignatiusv1",
+  "kind": "ocr-transcription",
+  "title": "Letters and instructions of St. Ignatius Loyola",
+  "author": "of Loyola Ignatius",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "LettersAndInstructionsOfStIgnatiusV1",
+      "url": "https://archive.org/details/LettersAndInstructionsOfStIgnatiusV1",
+      "year": 1914,
+      "publisher": "St. Louis, Mo. : B. Herder ; London : Manresa Press",
+      "ocr": "LettersAndInstructionsOfStIgnatiusV1_djvu.xml",
+      "ocrSha256": "df610a4e8d23e97d054530fd430f2425c5bcf0cd07df2bf3cff66b8ec4ab019d",
+      "leaves": [
+        0,
+        140
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4140,
+          "tesseract": 74
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 90 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (74 of 4214 lines). The scanner's \"Digitized by Google\" stamp was dropped on 156 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 31815,
+  "unknownWords": 92,
+  "readRate": 0.9971,
+  "flaggedBlocks": 51,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "^Hibil"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "OSaz.."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Cazador....12"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Rejadella...19"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Rejadella...28"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Verdolay...36"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Rejadella...67"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Polanco...88"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "colafizet;",
+        "Iuvenio",
+        "intelligo.",
+        "Cettyls"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "-ius,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Psalmista."
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "prophana",
+        "mundana!",
+        "-qucton",
+        "possi",
+        "-d&ntes,",
+        "haben",
+        "kujus",
+        "forsan."
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "IjIUS."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "pariaf"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "errante"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "guaerenda"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "per-fectionem*"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "pther"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "joumey-ings",
+        "voluniariae",
+        "tatis,",
+        "liiteraturae,",
+        "ulriusque*",
+        "titu",
+        "pTivatim"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "dili",
+        "git"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Rente,"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Dom-enech"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "hospi-tailor"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "aedificationem",
+        "sermon-izing,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Portu-"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Gui-diccioni,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "doof",
+        "accepistis,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "edif-cationem"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "repprt"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "happ^",
+        "litjgtle",
+        "gracfc^",
+        "stacles",
+        "Tetters),"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "ffi"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "ultimae",
+        "divinae."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "ihow"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "adynirabile"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "laboranthim",
+        "impin-guabitur.”"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "revelabi",
+        "Umitate",
+        "asteruum",
+        "stellae",
+        "-tetuas",
+        "aetermtates"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "adminis"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "JJm"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Rationabile"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "festinus",
+        "offendit."
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "proxinti"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "refrenarida,",
+        "incipiente.",
+        "discre-a"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "vanae",
+        "acqmesCere,"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "praedeptum",
+        "-vicem”"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Doha"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "-cuciones",
+        "Compania)"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Az-peitia,"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "lbernta",
+        "moire$"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Qetd,”"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "W^CHARGEO",
+        "overdue",
+        "raRY",
+        "^LoX°noIr|c^oT",
+        "o°v"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "rnihi",
+      "reading": "mihi"
+    },
+    {
+      "ocr": "jllud",
+      "reading": "illud"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    },
+    {
+      "ocr": "quomam",
+      "reading": "quoniam"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "rnay",
+      "reading": "may"
+    },
+    {
+      "ocr": "manua",
+      "reading": "manna"
+    }
+  ],
+  "text": "data/texts/ia-lettersandinstructionsofstignatiusv1.txt",
+  "sha256": "fe83403a8b8dca3677da6841bf2baa9dcae12dbc24fc5971c730662bf6449e74",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aenobardus",
+    "Aspeitia",
+    "Azpeitia",
+    "Brindez",
+    "Broet",
+    "Caceres",
+    "Caesarini",
+    "Calisto",
+    "Carpi",
+    "Cartusiensis",
+    "Cavero",
+    "Cazador",
+    "Codacius",
+    "Domenech",
+    "Ferronius",
+    "Frusius",
+    "Guidiccioni",
+    "Guipuzcoa",
+    "Hogan",
+    "Ignacio",
+    "Ignatiana",
+    "Ignigo",
+    "Joana",
+    "Justinopolis",
+    "Lejay",
+    "Lobet",
+    "Losada",
+    "Manble",
+    "Millan",
+    "Mosen",
+    "Orlandini",
+    "Ortiz",
+    "Pascual",
+    "Perez",
+    "Polanco",
+    "Rejadella",
+    "Riccasolo",
+    "Roehampton",
+    "Sathanae",
+    "Sornoya",
+    "Summulas",
+    "Taurin",
+    "Thiene",
+    "Ugoletti",
+    "Verdolay",
+    "Ysabel",
+    "Zapata",
+    "brevissima",
+    "caetera",
+    "capturi",
+    "certaverit",
+    "combatted",
+    "cupiscit",
+    "currunt",
+    "dendum",
+    "diligatis",
+    "discretionem",
+    "edifies",
+    "feliciter",
+    "festinata",
+    "frangit",
+    "generant",
+    "hereditatem",
+    "hortor",
+    "imputabitur",
+    "iterumque",
+    "iuxta",
+    "judicaturus",
+    "legitime",
+    "lenitatis",
+    "meliori",
+    "mercedi",
+    "minuetur",
+    "municandum",
+    "necessarius",
+    "obiens",
+    "ongoing",
+    "operor",
+    "percipio",
+    "remissio",
+    "repugnantem",
+    "septies",
+    "solutus",
+    "stadio",
+    "syncera",
+    "tierra",
+    "titulum",
+    "tratorii",
+    "vincenti",
+    "volentibus"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 31815,
+    "unknown": 92,
+    "readRate": 0.9971,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4140,
+      "tesseract": 74
+    },
+    "scripts": {
+      "latin": {
+        "words": 31815,
+        "unread": 92,
+        "readRate": 0.9971
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 31686,
+        "unread": 85,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "la": {
+        "name": "Latin",
+        "words": 120,
+        "unread": 6,
+        "readByList": 12,
+        "readRate": 0.95
+      },
+      "it": {
+        "name": "Italian",
+        "words": 9,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8889
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      140
+    ],
+    "scanStamps": {
+      "linesDropped": 156,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 90,
+    "foreignWords": {},
+    "droppedBodyLines": 42,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E163: St. Louis, Mo.: B. Herder; London: Manresa Press, 1914; confirm on the title page"
+}

@@ -1,0 +1,376 @@
+{
+  "id": "ia-lifeofsaintgerar00vassrich",
+  "kind": "ocr-transcription",
+  "title": "Life Of Saint Gerard Majella",
+  "author": "Oswald Vassall-Phillips",
+  "rights": "Public domain in the USA. First published 1893; the scanned printing is of 1915.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofsaintgerar00vassrich",
+      "url": "https://archive.org/details/lifeofsaintgerar00vassrich",
+      "year": 1915,
+      "publisher": "London : Burns Oates & Washbourne Ltd",
+      "ocr": "lifeofsaintgerar00vassrich_djvu.xml",
+      "ocrSha256": "8e26a07ad5324affda47c35c4ebbd0910272c64419356b8d66ae198a064e06b6",
+      "leaves": [
+        0,
+        233
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5965,
+          "tesseract": 24
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 99 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (24 of 5989 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 48448,
+  "unknownWords": 23,
+  "readRate": 0.9995,
+  "flaggedBlocks": 20,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "mmsi"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "jell"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "sobrii"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "mibil"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "3mprimatur."
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "yi"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "quaerentes",
+        "quajrentes",
+        "administratione,",
+        "Quaestionibus"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Pan-nuto."
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Pannuto's"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "gan-grened"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Gorres."
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Videpa$"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Tar-taglione"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "aereo—"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Santorelli's"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Gorres,"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "Granafe"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "pauperemy"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "CDBflflmA^"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Wliich",
+      "reading": "Which"
+    },
+    {
+      "ocr": "ciiltus",
+      "reading": "cultus"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Sain",
+      "reading": "San"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    }
+  ],
+  "text": "data/texts/ia-lifeofsaintgerar00vassrich.txt",
+  "sha256": "0df8cb6427eee070857a80b6f6a71c03a5b2a04f3da81d270e4d8169a6969bdf",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Aigburth",
+    "Apostolicus",
+    "Auletta",
+    "Baerts",
+    "Bilocation",
+    "Bisaccia",
+    "Blasucci",
+    "Boggio",
+    "Buccino",
+    "Buonamano",
+    "Cafaro",
+    "Calitri",
+    "Campsano",
+    "Caposele",
+    "Capotignano",
+    "Capucci",
+    "Castelgrande",
+    "Cioglia",
+    "Ciorani",
+    "Cocchia",
+    "Conza",
+    "Corato",
+    "Corsano",
+    "Costarosa",
+    "Cupertino",
+    "Dechamps",
+    "Deheneffe",
+    "Euch",
+    "Fiocchi",
+    "Foggia",
+    "Fongarelli",
+    "Gerardiello",
+    "Giovanne",
+    "Hofbauer",
+    "Iliceto",
+    "Jeanrenaud",
+    "Lacedogna",
+    "Latessa",
+    "Lucien",
+    "Maddoloni",
+    "Majella",
+    "Margotta",
+    "Margotta's",
+    "Melfi",
+    "Mennona",
+    "Miniello",
+    "Multilocation",
+    "Muro",
+    "Pannuto",
+    "Papaleo",
+    "Petrella",
+    "Pirofalo",
+    "Potestatibus",
+    "Priestridden",
+    "Rectorate",
+    "Redemptorist",
+    "Riola",
+    "Rionero",
+    "Ripacandida",
+    "Rubertis",
+    "Santorelli",
+    "Santorellis",
+    "Saponiero",
+    "Sassi",
+    "Senerchia",
+    "Sisois",
+    "Solito",
+    "Sperduto",
+    "Strina",
+    "Tannoia",
+    "VASSALL-PHILLIPS",
+    "Vassall-Phillips",
+    "Vietri",
+    "Violante",
+    "Zaccardi",
+    "apostrophize",
+    "bilocation",
+    "circumscriptive",
+    "comatose",
+    "commercia",
+    "corporalem",
+    "dimisit",
+    "diverso",
+    "erigens",
+    "excedimus",
+    "jussu",
+    "kerb",
+    "meningitis",
+    "motiveless",
+    "octoginta",
+    "peccavi",
+    "refectorian",
+    "replication",
+    "representationem",
+    "taskmaster",
+    "veneficia",
+    "visibiliter",
+    "watchmaker",
+    "wellnigh"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 48448,
+    "unknown": 23,
+    "readRate": 0.9995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5965,
+      "tesseract": 24
+    },
+    "scripts": {
+      "latin": {
+        "words": 48448,
+        "unread": 23,
+        "readRate": 0.9995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48432,
+        "unread": 23,
+        "readByList": 0,
+        "readRate": 0.9995
+      },
+      "la": {
+        "name": "Latin",
+        "words": 14,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      233
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 99,
+    "foreignWords": {},
+    "droppedBodyLines": 9,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I017: London: R. and T. Washbourne, Ltd., 1915 (fourth edition; imprimatur 16 September 1909); title page read"
+}

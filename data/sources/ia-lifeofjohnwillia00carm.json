@@ -1,0 +1,1167 @@
+{
+  "id": "ia-lifeofjohnwillia00carm",
+  "kind": "ocr-transcription",
+  "title": "The Life of John William Walshe",
+  "author": "Montgomery Carmichael",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofjohnwillia00carm",
+      "url": "https://archive.org/details/lifeofjohnwillia00carm",
+      "year": 1902,
+      "publisher": "New York : E. P. Dutton & co.",
+      "ocr": "lifeofjohnwillia00carm_djvu.xml",
+      "ocrSha256": "9d0d2f5ff092e36972fbb1c572d63c1a8efaddcb1bd3fdb3c217d9f11c5d2d9b",
+      "leaves": [
+        0,
+        301
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7062,
+          "tesseract": 315
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 278 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (315 of 7377 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 56259,
+  "unknownWords": 168,
+  "readRate": 0.997,
+  "flaggedBlocks": 89,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "^ut49f»",
+        "tf»/",
+        "mf",
+        "/t»tr^**f"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Jj»*"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "PalcTeography.",
+        "Palaeography."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "S'^SS^o",
+        "Etttografica,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "CotnpUment"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Uio^hton"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "high-llown"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Beauje."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "nine-teen-hundreds."
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "\"Parnsip",
+        "Mange,\""
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Gipsey's"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "hieh-art"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "IHad",
+        "Grainger's",
+        "Hoole's"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Boxall's"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "goodies."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "sizar"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "bearish"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "def-cient."
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Molli-neux"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Bohme",
+        "participantium."
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Stisted's"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "f(;llow-passengers."
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Boxall's"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "gendeman"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "collazionc,'"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Antelminclli"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Che-ru-",
+        "bim",
+        "cla-mant."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "fc"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "ra-phim,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "glo"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "mu-lis",
+        "eti."
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "xzt",
+        "tcr",
+        "gI6",
+        "nu",
+        "nu-"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Harone!"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "calycanthus,",
+        "orris,"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "horchound,",
+        "bryony",
+        "Salvadore."
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "sumphcri,",
+        "drodo",
+        "lesso",
+        "beetroot,",
+        "zabaione,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "miseri-cordia77i"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Quesumus,",
+        "famule",
+        "Elise:",
+        "contagits",
+        "morta-litatis",
+        "extitaniy",
+        "csterncs",
+        "pm-tem"
+      ],
+      "n": 9
+    },
+    {
+      "block": 226,
+      "words": [
+        "Salvadore.",
+        "beneficis",
+        "sacula",
+        "sacu-lorum."
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "eeshant,"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "con-ladini"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "sermon-ising-."
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "simpafico"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "definiLions,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "satlonal"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "honnete"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "\"col-azione\""
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Bohme",
+        "Rus-brochius,^",
+        "Scu-poli"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "G^ndrateur,",
+        "Petersbourg."
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "dcclaree",
+        "Tacte",
+        "Trente-neuf",
+        "n^cessaires",
+        "l'in-faillibilité",
+        "trompees,",
+        "qu'aucune",
+        "d'elles"
+      ],
+      "n": 11
+    },
+    {
+      "block": 311,
+      "words": [
+        "Pétersbourg",
+        "Deuxihne",
+        "centaure",
+        "re-sultat",
+        "vouloir....",
+        "revoltante",
+        "originel.’"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Lamartinc,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "pouvait",
+        "linconvénient"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Palaeography,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "decen-cles"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "thinof",
+        "d'Oliva's"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Fioretii"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "palaeo-graphy,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "(/imgua"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "n^zznt",
+        "srrr",
+        "3toit",
+        "t3i*=5:"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Kf^—",
+        "fi"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "~fW^^"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "bene-dica!",
+        "I'accompagni!"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Galleria"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "eglise",
+        "célé-brer."
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "LH-E"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Conformitates;"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "ilius,\""
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "imparteth",
+        "»zestra"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "cubitwn",
+        "cBternam."
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "I'^-f-dcrirk,"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "7}iinestra"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "armi-gerous"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "vanitatwrn"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "ccelestibus"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "bendways;",
+        "Walslic"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "saginatum,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "supj)res-sion",
+        "Vallemani."
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "tr^s"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "palaeography,"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Pcrtransiit",
+        "beiicfacicndo:"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Psalmodiae",
+        "Lxdologie",
+        "Leo-poldo"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Boxall's"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "mvocarem",
+        "dilatasti"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "cxaudi",
+        "ora-tionein"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "amine",
+        "amine,",
+        "Rcdcmisti",
+        "Donmie",
+        "mafius",
+        "vicum...."
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "cer-tavi:",
+        "cofisummavi,",
+        "gaudiis."
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "nomzni",
+        "avc!...",
+        "mellitisseme,"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "C2ll___TheJille_SLL"
+      ]
+    }
+  ],
+  "corrections": 32,
+  "correctionList": [
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "W^illiam",
+      "reading": "William"
+    },
+    {
+      "ocr": "tahsman",
+      "reading": "talisman"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "fiight",
+      "reading": "flight"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "iibi",
+      "reading": "ubi"
+    },
+    {
+      "ocr": "etiani",
+      "reading": "etiam"
+    },
+    {
+      "ocr": "filt",
+      "reading": "tilt"
+    },
+    {
+      "ocr": "T^he",
+      "reading": "The"
+    },
+    {
+      "ocr": "iliis",
+      "reading": "illis"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiith",
+      "reading": "filth"
+    },
+    {
+      "ocr": "D^i",
+      "reading": "Di"
+    },
+    {
+      "ocr": "cappa",
+      "reading": "eappa"
+    },
+    {
+      "ocr": "seeniing",
+      "reading": "seeming"
+    },
+    {
+      "ocr": "fube",
+      "reading": "tube"
+    },
+    {
+      "ocr": "tunny",
+      "reading": "funny"
+    },
+    {
+      "ocr": "mysterions",
+      "reading": "mysterious"
+    },
+    {
+      "ocr": "lon^^er",
+      "reading": "loner"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "meain",
+      "reading": "mean"
+    },
+    {
+      "ocr": "spirifum",
+      "reading": "spiritum"
+    },
+    {
+      "ocr": "fideni",
+      "reading": "fidem"
+    },
+    {
+      "ocr": "Jcsu",
+      "reading": "Jesu"
+    },
+    {
+      "ocr": "Tvvas",
+      "reading": "Twas"
+    },
+    {
+      "ocr": "Edinburgli",
+      "reading": "Edinburgh"
+    }
+  ],
+  "text": "data/texts/ia-lifeofjohnwillia00carm.txt",
+  "sha256": "59ddc23165507556d88ad16c9cb3b94520b4e9919fedbf947e1740f586a3e6a4",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Adducite",
+    "Alessandri",
+    "Allobroge",
+    "Allum",
+    "Andorra",
+    "Antignano",
+    "Appendice",
+    "Arazzi",
+    "Archconfraternity",
+    "Argemir",
+    "Arrivederci",
+    "Assisiati",
+    "Bagni",
+    "Barnabite",
+    "Baronessina",
+    "Beltrami",
+    "Benedic",
+    "Bibliografia",
+    "Bibliographia",
+    "Biografica",
+    "Blosii",
+    "Bobbish",
+    "Bollandiana",
+    "Camoens",
+    "Carlini",
+    "Castellina",
+    "Cetera",
+    "Cheetham",
+    "Civezza",
+    "Crisogono",
+    "Ebermann",
+    "Educ",
+    "Eldhurst",
+    "Entretien",
+    "Erica",
+    "Fabriani",
+    "Febronianism",
+    "Feldkirch",
+    "Feliciano",
+    "Fludd",
+    "Fortiguerra",
+    "Frederici",
+    "Froggie",
+    "Gaiche",
+    "Geografica",
+    "Goodrich",
+    "Goodrich's",
+    "Goudin",
+    "Groot",
+    "Guardiano",
+    "Gubernatis",
+    "Gulielmi",
+    "Harphius",
+    "Heraldicum",
+    "Hofbauer",
+    "Hoole",
+    "Huig",
+    "Hymnis",
+    "Incarnazione",
+    "Inkerman",
+    "Jacko",
+    "Jacko's",
+    "Joule",
+    "Justificatives",
+    "Labre",
+    "Leghorn",
+    "Liturgicis",
+    "Livornese",
+    "Livornesi",
+    "Ludovici",
+    "Mangnall",
+    "Mertel",
+    "Methodies",
+    "Mitton",
+    "Mollineux",
+    "Montecarlo",
+    "Montenero",
+    "Nasis",
+    "Nobilitie",
+    "Novalis",
+    "Observantin",
+    "Observantins",
+    "Oreste",
+    "Ortroy",
+    "Palladini",
+    "Pallotti",
+    "Palmerin",
+    "Paschae",
+    "Permissu",
+    "Piedmontese",
+    "Pippo",
+    "Poetica",
+    "Ponte-a-Moriano",
+    "Porcari",
+    "Porziuncola",
+    "Potesne",
+    "Protestante",
+    "Psallendi",
+    "Pyrrhonism",
+    "Rapax",
+    "Rigoli",
+    "Ripafratta",
+    "Rochefoucauld",
+    "Rusbrochius",
+    "Salette",
+    "Salop",
+    "Sanfrancescana",
+    "Schimmelpenninck",
+    "Seamew",
+    "Searle",
+    "Seraphica",
+    "Signorino",
+    "Sigston",
+    "Sterry",
+    "Storica",
+    "Subtilis",
+    "Superiorum",
+    "Syllogismi",
+    "Taigi",
+    "Tamarind",
+    "Thornhaugh",
+    "Tibullus",
+    "Vianney",
+    "Vicario",
+    "Vich",
+    "Wa-a-lshe",
+    "Walshe",
+    "Walshe's",
+    "Walshius",
+    "Yardley",
+    "Yessir",
+    "Zigliara",
+    "accordata",
+    "acte",
+    "adequata",
+    "adsint",
+    "afin",
+    "agir",
+    "allum",
+    "amess",
+    "anchovies",
+    "anglicane",
+    "anointment",
+    "arborea",
+    "argumentatio",
+    "armigerous",
+    "arterial",
+    "artichokes",
+    "aspergillum",
+    "awaiteth",
+    "bagwigged",
+    "baracca",
+    "benedicere",
+    "blason",
+    "bordure",
+    "caboshed",
+    "cabriolet",
+    "camlet",
+    "certamen",
+    "certavi",
+    "chrysalis",
+    "cicali",
+    "cilicium",
+    "cistus",
+    "cloudiest",
+    "codger",
+    "confitendum",
+    "connaissance",
+    "contadini",
+    "crimpy",
+    "ctis",
+    "ctus",
+    "custard",
+    "cwts",
+    "daybook",
+    "desiderantur",
+    "desinare",
+    "dicendam",
+    "dimity",
+    "dix",
+    "doit",
+    "domne",
+    "dourest",
+    "détestable",
+    "déviné",
+    "favorire",
+    "feverfew",
+    "finire",
+    "foible",
+    "frac",
+    "genealogist",
+    "glorifico",
+    "gobony",
+    "grime",
+    "guava",
+    "habitantibus",
+    "hagiography",
+    "hankies",
+    "hartshorn",
+    "hereinbefore",
+    "hobbyhorsical",
+    "holmoaks",
+    "homme",
+    "honoratur",
+    "hugest",
+    "hullabaloo",
+    "inadequata",
+    "inconcevable",
+    "inconnu",
+    "ingreditur",
+    "jalousies",
+    "laissé",
+    "lapwings",
+    "magnolias",
+    "medlars",
+    "mie",
+    "mimosa",
+    "monitorial",
+    "monstreux",
+    "nebulosity",
+    "non-armigerous",
+    "occidite",
+    "ombrellino",
+    "orchis",
+    "oth",
+    "paradisaical",
+    "pareil",
+    "peccavi",
+    "peonies",
+    "persiane",
+    "plurimorum",
+    "podere",
+    "poderi",
+    "porterage",
+    "pranzare",
+    "prigioni",
+    "puissé-je",
+    "qrs",
+    "quandary",
+    "quelque",
+    "radicated",
+    "regat",
+    "requiescant",
+    "rosebud",
+    "saltpetre",
+    "santino",
+    "sarsaparilla",
+    "saucily",
+    "sera",
+    "serait",
+    "shaddocks",
+    "shipment",
+    "shipments",
+    "shirtings",
+    "signorino",
+    "solennellement",
+    "spicci",
+    "stickjaw",
+    "stiver",
+    "successeur",
+    "supersensual",
+    "tablespoon",
+    "taffetas",
+    "tamarind",
+    "tamarinds",
+    "tavola",
+    "teaspoonful",
+    "ternaire",
+    "umble",
+    "verbena",
+    "vertiginous",
+    "vicié",
+    "villam",
+    "vitulum",
+    "warehouseman",
+    "wholesomest",
+    "wsa",
+    "épreuve"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 56259,
+    "unknown": 168,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7062,
+      "tesseract": 315
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 58
+      },
+      "completeness": {
+        "ocr2Words": 56105,
+        "shortLeaves": [
+          9
+        ],
+        "leavesLostText": [
+          3,
+          9,
+          98
+        ],
+        "leavesOutOfOrder": [
+          10,
+          98
+        ],
+        "outputWords": 56259,
+        "ratio": 1.0027,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 56259,
+        "unread": 168,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55827,
+        "unread": 157,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "fr": {
+        "name": "French",
+        "words": 391,
+        "unread": 10,
+        "readByList": 44,
+        "readRate": 0.9744
+      },
+      "la": {
+        "name": "Latin",
+        "words": 33,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.9697
+      },
+      "it": {
+        "name": "Italian",
+        "words": 12,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      301
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 278,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D331: New York: E. P. Dutton & co, 1902 (catalog record, unchecked); read the title page before using the credit"
+}

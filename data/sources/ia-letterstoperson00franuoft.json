@@ -1,0 +1,1391 @@
+{
+  "id": "ia-letterstoperson00franuoft",
+  "kind": "ocr-transcription",
+  "title": "Letters to Persons in Religion",
+  "author": "Francis de Sales, tr. Mackey",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "letterstoperson00franuoft",
+      "url": "https://archive.org/details/letterstoperson00franuoft",
+      "year": 1909,
+      "publisher": "London : Burns & Oates",
+      "ocr": "letterstoperson00franuoft_djvu.xml",
+      "ocrSha256": "bd0540d7503c61595a4658e3a978420d648fb8539254c01c07a03fedac8eef75",
+      "leaves": [
+        0,
+        489
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 192,
+          "archive.org": 15080
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (192 of 15272 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 131424,
+  "unknownWords": 276,
+  "readRate": 0.9979,
+  "flaggedBlocks": 170,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Gtc",
+        "bt",
+        "ij",
+        "u^U",
+        "Qt^",
+        "C^fTf",
+        "brr&tru&r"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "jFottrtf)"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Sceur",
+        "hos-pitaliere.\"",
+        "thao-She",
+        "Marquemont,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Archbishdp",
+        "Entretien,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "dency"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Puits",
+        "Livret,\""
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Chastel,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "selflove,",
+        "gerous"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "d'Orbe).—"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Puits",
+        "d'Orbe",
+        "Puits",
+        "d'Orbe).—"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Puits",
+        "d'Orbe).—",
+        "Puits"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "qg"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "(cartel",
+        "dtfi)"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "BR^CHARD,",
+        "tian's",
+        "Boafc"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "BR£CHARD,",
+        "Dalet",
+        "OUT-SlSTER"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Chastel)."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Frouville).—"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "FlLLES-DlEU",
+        "hdtel-Dieu,",
+        "intro",
+        "duction"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "motet;"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Seguier,",
+        "Nouvelet,",
+        "Seguier",
+        "Rdbboni"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Galemant,",
+        "Aumale.",
+        "Eaubon",
+        "Soulfour;"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "(monas-tique)"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Hennequin,",
+        "Bellintani,",
+        "Costerus,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Scolonius",
+        "inaugura-tione,"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "CMtillon-sur-Seine.",
+        "Brulard,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Bellintani,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Bellintani,"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Capiglia,",
+        "Bellintani,",
+        "Capiglia"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "culpd,",
+        "culpd",
+        "qucesumus",
+        "habitationem",
+        "Requiescant"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "busyminded",
+        "obedi",
+        "ence",
+        "G-erson"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Puits"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Puits",
+        "d'Orbe;"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Saluces"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Platus",
+        "Morigie",
+        "Bellintani",
+        "Capiglia,",
+        "Cacciaguerra,"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "retchings"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "fections"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Cac-ciaguerra"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "reli'jious"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Puits",
+        "d'Orbe,",
+        "Chastillon;"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "admi",
+        "nister",
+        "particu",
+        "vation"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "xvn.]"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "offstripping"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "yXEarlíet",
+        "Chastel",
+        "Blonay,",
+        "Rosset.",
+        "sistera",
+        "Brdchard",
+        "Chastel",
+        "Rosset."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Celse",
+        "Celse"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "gth"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Batiste",
+        "Celse"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "tablette"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "(cartel",
+        "d£fi)"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "[TrJ]"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Ht",
+        "portaverunt)"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Brechard,"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Chastel,"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "presidium,",
+        "Claude-Frangoise"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "hcereditatis",
+        "guerite",
+        "Milletot,"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "qucesumus",
+        "Marie-Adrienne",
+        "Fichet,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Tiollier,"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Blonay,"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "prcesta",
+        "Marie-Francoise-Avoie"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "vincla",
+        "Rosset,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "(caqueterie):",
+        "quesumus,",
+        "Tiollier,"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "sceculorum",
+        "immortali,",
+        "Chardon,",
+        "Onuphrius."
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Gouffier,"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Grangier,"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "liatJi"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "ownself"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Thorens,"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "brcaso?"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Chambery,"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "musky:"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Chatelar,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Gouffier"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Nizier,",
+        "Yulliat,"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Bar-nabite"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Nizier,",
+        "Yulliat"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "fhe"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Suffocate"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "heli-gious"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Thorens"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Montferrand,",
+        "Estienne",
+        "Forez.]"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "gth"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "oth"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "gth"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Arducius,"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "ciously"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "(pr&endantes),"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Sautereau"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "Dutine"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Tertre"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Tertre,"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "Tertre"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "Dalet"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "iviser"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "Brfohard)."
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Moignon,"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "piry"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "Crichant,"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Chastel.)"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "fof"
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "chargeth",
+        "dischargeth."
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "Montferrand,",
+        "Milletot,"
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "Androce",
+        "Suffren"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Adrienne",
+        "Fichet,",
+        "Frangoise-",
+        "Moyran",
+        "daughte*",
+        "Benod,",
+        "(sceur",
+        "Milletot,"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "Chambery."
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "Montferrand",
+        "Montferrand",
+        "Estienne",
+        "Forez;"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "defendentea."
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "Sanguin"
+      ]
+    },
+    {
+      "block": 1078,
+      "words": [
+        "Montferrand",
+        "Eiom."
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "Parise,",
+        "Valeret"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Bu"
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "Jurtber",
+        "tbe"
+      ]
+    },
+    {
+      "block": 1157,
+      "words": [
+        "Bourbilly"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "Thenie'e"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "Minim"
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "Lafon"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "Puits"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "Ixxvii."
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "Descrilles,"
+      ]
+    },
+    {
+      "block": 1213,
+      "words": [
+        "gurgite",
+        "vasto.*"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "Litigare",
+        "insanire"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Falin,"
+      ]
+    },
+    {
+      "block": 1223,
+      "words": [
+        "Garinus"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "Con-fessor—provided"
+      ]
+    },
+    {
+      "block": 1237,
+      "words": [
+        "Garinus,"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "Mayronis,"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Ocham,",
+        "Aureolus,"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "Gabrielle"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "Maubuisson."
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "(avale"
+      ]
+    },
+    {
+      "block": 1303,
+      "words": [
+        "Thonze,"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "tween",
+        "affec"
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "Feuillants,"
+      ]
+    },
+    {
+      "block": 1312,
+      "words": [
+        "Acarie."
+      ]
+    },
+    {
+      "block": 1321,
+      "words": [
+        "cupping,",
+        "syringe,"
+      ]
+    },
+    {
+      "block": 1383,
+      "words": [
+        "Theotimus,"
+      ]
+    },
+    {
+      "block": 1385,
+      "words": [
+        "Manceau,"
+      ]
+    },
+    {
+      "block": 1386,
+      "words": [
+        "composeclness,"
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "Philemona,",
+        "Onesima,"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "xxin.]"
+      ]
+    },
+    {
+      "block": 1467,
+      "words": [
+        "self-renun",
+        "ciation."
+      ]
+    },
+    {
+      "block": 1511,
+      "words": [
+        "dalise"
+      ]
+    },
+    {
+      "block": 1512,
+      "words": [
+        "adieux"
+      ]
+    },
+    {
+      "block": 1518,
+      "words": [
+        "Jnstructfons"
+      ]
+    },
+    {
+      "block": 1519,
+      "words": [
+        "sidered"
+      ]
+    },
+    {
+      "block": 1520,
+      "words": [
+        "outflowings"
+      ]
+    },
+    {
+      "block": 1533,
+      "words": [
+        "\"livret\""
+      ]
+    },
+    {
+      "block": 1539,
+      "words": [
+        "reflec-"
+      ]
+    },
+    {
+      "block": 1554,
+      "words": [
+        "cdtoie),"
+      ]
+    },
+    {
+      "block": 1580,
+      "words": [
+        "orderliness"
+      ]
+    },
+    {
+      "block": 1652,
+      "words": [
+        "Sepa-jrevrai)"
+      ]
+    },
+    {
+      "block": 1680,
+      "words": [
+        "Brechard"
+      ]
+    },
+    {
+      "block": 1682,
+      "words": [
+        "Brechard"
+      ]
+    },
+    {
+      "block": 1698,
+      "words": [
+        "effervescence"
+      ]
+    },
+    {
+      "block": 1713,
+      "words": [
+        "Uaríous"
+      ]
+    },
+    {
+      "block": 1719,
+      "words": [
+        "sweetheartedness"
+      ]
+    },
+    {
+      "block": 1726,
+      "words": [
+        "miel",
+        "succer"
+      ]
+    },
+    {
+      "block": 1750,
+      "words": [
+        "exterminator"
+      ]
+    },
+    {
+      "block": 1766,
+      "words": [
+        "adieux"
+      ]
+    },
+    {
+      "block": 1775,
+      "words": [
+        "Chastel"
+      ]
+    },
+    {
+      "block": 1794,
+      "words": [
+        "mtre",
+        "Agnl*."
+      ]
+    },
+    {
+      "block": 1799,
+      "words": [
+        "litole"
+      ]
+    },
+    {
+      "block": 1805,
+      "words": [
+        "epithem"
+      ]
+    },
+    {
+      "block": 1807,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 1812,
+      "words": [
+        "(peau"
+      ]
+    },
+    {
+      "block": 1821,
+      "words": [
+        "Anastase"
+      ]
+    },
+    {
+      "block": 1829,
+      "words": [
+        "chirrup."
+      ]
+    },
+    {
+      "block": 1845,
+      "words": [
+        "Invi-"
+      ]
+    },
+    {
+      "block": 1846,
+      "words": [
+        "tatory,"
+      ]
+    }
+  ],
+  "corrections": 37,
+  "correctionList": [
+    {
+      "ocr": "atterwards",
+      "reading": "afterwards"
+    },
+    {
+      "ocr": "shoiild",
+      "reading": "should"
+    },
+    {
+      "ocr": "la^t",
+      "reading": "lat"
+    },
+    {
+      "ocr": "Anuecy",
+      "reading": "Annecy"
+    },
+    {
+      "ocr": "ohligation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Grratias",
+      "reading": "Gratias"
+    },
+    {
+      "ocr": "sout",
+      "reading": "sont"
+    },
+    {
+      "ocr": "I^a.",
+      "reading": "Ia."
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "lioly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "Chautal",
+      "reading": "Chantal"
+    },
+    {
+      "ocr": "hejr",
+      "reading": "heir"
+    },
+    {
+      "ocr": "Jo^n",
+      "reading": "Jon"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "mece",
+      "reading": "niece"
+    },
+    {
+      "ocr": "Aim^e",
+      "reading": "Aime"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    },
+    {
+      "ocr": "coujure",
+      "reading": "conjure"
+    },
+    {
+      "ocr": "uttercth",
+      "reading": "uttereth"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    },
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "otten",
+      "reading": "often"
+    },
+    {
+      "ocr": "rari",
+      "reading": "ran"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "novj",
+      "reading": "novi"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "becaiise",
+      "reading": "because"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    }
+  ],
+  "text": "data/texts/ia-letterstoperson00franuoft.txt",
+  "sha256": "5c9d18112b7c1db932212d3f979f5fe4770f9fea3efd0f855140f9e379020946",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 131424,
+    "unknown": 276,
+    "readRate": 0.9979,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 192,
+      "archive.org": 15080
+    },
+    "scripts": {
+      "latin": {
+        "words": 131424,
+        "unread": 276,
+        "readRate": 0.9979
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 131425,
+        "unread": 275,
+        "readByList": 0,
+        "readRate": 0.9979
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8333
+      },
+      "la": {
+        "name": "Latin",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      489
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 233,
+    "droppedHeadings": 140,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D072: London: Burns & Oates, 1909; confirm on the title page"
+}

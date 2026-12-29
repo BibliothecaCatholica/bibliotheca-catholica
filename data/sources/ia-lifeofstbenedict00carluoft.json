@@ -1,0 +1,423 @@
+{
+  "id": "ia-lifeofstbenedict00carluoft",
+  "kind": "ocr-transcription",
+  "title": "Life of St. Benedict surnamed \"The Moor\"",
+  "author": "Giuseppe Carletti",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofstbenedict00carluoft",
+      "url": "https://archive.org/details/lifeofstbenedict00carluoft",
+      "year": 1895,
+      "publisher": "New York : P.J. Kenedy",
+      "ocr": "lifeofstbenedict00carluoft_djvu.xml",
+      "ocrSha256": "703291e0c0e330cc2fb5ae2e9ad9314e1d06e735ff90540665a598070f2ff88f",
+      "leaves": [
+        0,
+        227
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4398,
+          "tesseract": 40
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 117 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (40 of 4438 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 29484,
+  "unknownWords": 36,
+  "readRate": 0.9988,
+  "flaggedBlocks": 29,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "limilim"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Sou"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Goly"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "tV."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Postulator-Generab,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Man-asseri"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "')eing"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "compan",
+        "oains"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Parte-nica,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "well-estab",
+        "bv",
+        "Marinco"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "sou-briquet"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "humil-llity,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Alcamo"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Ficcheto,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "juridicial",
+        "Csesar",
+        "Sanfra-tello,",
+        "tha."
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Calatanis-seta,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "cus-torn,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Calla-girone."
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Bene-clicta"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Sanfra-tello,",
+        "lufomania."
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Nas-tasi,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Valesia"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "felici"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "cemuries."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "after-terwards,"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Mandrisio,"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "beauti-tiful"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "venemous"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Calta-girone,"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Celi",
+      "reading": "Cell"
+    },
+    {
+      "ocr": "sacl",
+      "reading": "sad"
+    },
+    {
+      "ocr": "iands",
+      "reading": "lands"
+    },
+    {
+      "ocr": "Barreri",
+      "reading": "Barren"
+    },
+    {
+      "ocr": "yeafs",
+      "reading": "yeats"
+    }
+  ],
+  "text": "data/texts/ia-lifeofstbenedict00carluoft.txt",
+  "sha256": "081781f9ce37f2a06407c7e4be4b81afefc61eec5911e01d58243448ee72a621",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Ahedo",
+    "Alesi",
+    "Allibert",
+    "Almanara",
+    "Arbaxo",
+    "Baraona",
+    "Bellocero",
+    "Benaccolto",
+    "Bertucci",
+    "Bianca",
+    "Biggio",
+    "Biondo",
+    "Bivona",
+    "Brigitta",
+    "Buratini",
+    "Candela",
+    "Cantarin",
+    "Capizzi",
+    "Carini",
+    "Carletti",
+    "Catalonian",
+    "Centini",
+    "Cirinus",
+    "Coniglione",
+    "Craci",
+    "Demone",
+    "Drepano",
+    "Ereta",
+    "Erta",
+    "Ferreri",
+    "Ficarra",
+    "Fidalia",
+    "Foresta",
+    "Forti",
+    "Gagliardi",
+    "Galletti",
+    "Georland",
+    "Ginepra",
+    "Gravina",
+    "Imbarbera",
+    "Julienne",
+    "Lanca",
+    "Lanza",
+    "Laurentia",
+    "Libert",
+    "Licata",
+    "Livius",
+    "Locitraro",
+    "Lucidi",
+    "Luparelli",
+    "Luparini",
+    "Magdeline",
+    "Manasseri",
+    "Mancusa",
+    "Masciulla",
+    "Matassa",
+    "Mattioli",
+    "Mazzara",
+    "Melazzo",
+    "Mezzara",
+    "Millici",
+    "Montaperto",
+    "Musanti",
+    "Nabuchodonozor",
+    "Nastasi",
+    "Navaretti",
+    "Observantins",
+    "Pagliesi",
+    "Panittera",
+    "Pierrette",
+    "Pirnelta",
+    "Platamone",
+    "Platano",
+    "Polichi",
+    "Polizzi",
+    "Pontremoli",
+    "Precori",
+    "Rebiba",
+    "Reitano",
+    "Reufadali",
+    "Rifesio",
+    "Rocchi",
+    "Rubbiano",
+    "Rubiani",
+    "Rubiano",
+    "Salanto",
+    "Sanfratello",
+    "Sardaigne",
+    "Scalione",
+    "Scicli",
+    "Siricus",
+    "Thebaide",
+    "Tognoletto",
+    "Torongi",
+    "Trepani",
+    "Valdemone",
+    "Vassalli",
+    "Vetellius",
+    "Xava",
+    "apotheoses",
+    "ble",
+    "capouche",
+    "cles",
+    "communicatoins",
+    "galiot",
+    "gious",
+    "gularly",
+    "lished",
+    "lizes",
+    "nized",
+    "orangery",
+    "parestases",
+    "permanency",
+    "piastres",
+    "sciatica",
+    "submerge",
+    "yolks"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 29484,
+    "unknown": 36,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4398,
+      "tesseract": 40
+    },
+    "scripts": {
+      "latin": {
+        "words": 29484,
+        "unread": 36,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 29484,
+        "unread": 36,
+        "readByList": 0,
+        "readRate": 0.9988
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      227
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 118,
+    "foreignWords": {},
+    "droppedBodyLines": 33,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E196: New York: P.J. Kenedy, 1895; confirm on the title page"
+}

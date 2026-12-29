@@ -1,0 +1,139 @@
+{
+ "edition": "ia-lightpeace00quad",
+ "ia": "lightpeace00quad",
+ "readGate": {
+  "gate": 0.995,
+  "words": 36087,
+  "unknown": 50,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5050,
+   "tesseract": 76
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 13
+   },
+   "completeness": {
+    "ocr2Words": 36124,
+    "shortLeaves": [],
+    "leavesLostText": [
+     1
+    ],
+    "outputWords": 36087,
+    "ratio": 0.999,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 36087,
+    "unread": 50,
+    "readRate": 0.9986
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 36078,
+    "unread": 49,
+    "readByList": 0,
+    "readRate": 0.9986
+   },
+   "la": {
+    "name": "Latin",
+    "words": 5,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8
+   },
+   "fr": {
+    "name": "French",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   205
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "unreadForms": {
+  "Barnabite": 2,
+  "Rozaven": 2,
+  "guage": 2,
+  "ecstacies": 2,
+  "V'vWC": 1,
+  "Ludovici": 1,
+  "Eecktold": 1,
+  "Mfg": 1,
+  "Quadru-pani": 1,
+  "Quadrupani": 1,
+  "Bamabite": 1,
+  "Chambon": 1,
+  "M6silliac": 1,
+  "pastilles": 1,
+  "Climachus": 1,
+  "Appolonia": 1,
+  "Peccavi": 1,
+  "self-complac-ency": 1,
+  "Janin": 1,
+  "anathamatized": 1,
+  "Margottet": 1,
+  "lahoratis": 1,
+  "onerati": 1,
+  "Timoth": 1,
+  "Cuper-tino": 1,
+  "sane-tity": 1,
+  "fool-isli": 1,
+  "insiduous": 1,
+  "Cupertino": 1,
+  "Scupoli": 1,
+  "sue-cumb": 1,
+  "amarissima": 1,
+  "ruption": 1,
+  "communiter": 1,
+  "etes": 1,
+  "physiognomies": 1,
+  "ac-complisli": 1,
+  "IVth": 1,
+  "individ-uall": 1,
+  "benumb": 1,
+  "andlvllof": 1,
+  "Deacidified": 1,
+  "Oxide": 1,
+  "PreservationTechnologies": 1,
+  "Cranberry": 1,
+  "Ttr": 1
+ }
+}

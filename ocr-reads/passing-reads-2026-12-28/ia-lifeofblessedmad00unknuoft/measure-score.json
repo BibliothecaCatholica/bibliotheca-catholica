@@ -1,0 +1,98 @@
+{
+ "edition": "ia-lifeofblessedmad00unknuoft",
+ "ia": "lifeofblessedmad00unknuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 16174,
+  "unknown": 15,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2428,
+   "tesseract": 46
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 81
+   },
+   "completeness": {
+    "ocr2Words": 16436,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 16174,
+    "ratio": 0.9841,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 16174,
+    "unread": 15,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 16174,
+    "unread": 15,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   139
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 35,
+  "foreignWords": {},
+  "droppedBodyLines": 4,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-27"
+ },
+ "unreadForms": {
+  "Varin's": 2,
+  "Goetz": 2,
+  "Sophie's": 2,
+  "riette": 1,
+  "Cloriviere": 1,
+  "recon-dilation": 1,
+  "Gcetz": 1,
+  "Quelen": 1,
+  "AfFre": 1,
+  "busiest": 1,
+  "dren": 1,
+  "factresses": 1
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "edition": "ia-lifeofteresajesu00tereuoft-h1",
+ "ia": "lifeofteresajesu00tereuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 205994,
+  "unknown": 76,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 21706,
+   "tesseract": 144
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 412
+   },
+   "completeness": {
+    "ocr2Words": 206715,
+    "shortLeaves": [
+     294
+    ],
+    "leavesLostText": [
+     5,
+     6,
+     294
+    ],
+    "outputWords": 205994,
+    "ratio": 0.9965,
+    "leavesMissingRuns": [
+     294,
+     503
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 205994,
+    "unread": 76,
+    "readRate": 0.9996
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 205522,
+    "unread": 75,
+    "readByList": 0,
+    "readRate": 0.9996
+   },
+   "la": {
+    "name": "Latin",
+    "words": 214,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.9953
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 150,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 107,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   569
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-20"
+ },
+ "unreadForms": {
+  "Svo": 3,
+  "Descalcos": 2,
+  "Brizeno": 2,
+  "nee": 2,
+  "Ruysbroek": 2,
+  "Stanbrook": 2,
+  "Condren": 2,
+  "BSHHWISf": 1,
+  "Fiist": 1,
+  "Exhor": 1,
+  "Gieat": 1,
+  "Teresienne": 1,
+  "Seiior": 1,
+  "Mcerere": 1,
+  "Sm": 1,
+  "Descalfos": 1,
+  "trajicerit": 1,
+  "fortyseventh": 1,
+  "Delicise": 1,
+  "gious": 1,
+  "ordinariae": 1,
+  "abhorreas": 1,
+  "tias": 1,
+  "cation": 1,
+  "quaedam": 1,
+  "Daemonium": 1,
+  "aestimabamus": 1,
+  "daemone": 1,
+  "Teresia": 1,
+  "praccordia": 1,
+  "plish": 1,
+  "chj": 1,
+  "ligious": 1,
+  "Cobar": 1,
+  "Dominicae": 1,
+  "haereditatis": 1,
+  "niensuram": 1,
+  "conscientiae": 1,
+  "imperitiae": 1,
+  "Bonilla": 1,
+  "xxiiu": 1,
+  "Senora": 1,
+  "obe": 1,
+  "Ecstaticus": 1,
+  "existe": 1,
+  "genealogist": 1,
+  "Cantuar": 1,
+  "i2mo": 1,
+  "Garnica": 1,
+  "Bulletin": 1,
+  "Grenada": 1,
+  "tical": 1,
+  "Secundce": 1,
+  "Gillow": 1,
+  "Soames": 1,
+  "Weale": 1,
+  "Grou": 1,
+  "i8mo": 1,
+  "accuratissime": 1,
+  "Conditce": 1,
+  "Perpensis": 1,
+  "Melchisedeck": 1,
+  "Sacerdoce": 1,
+  "Olier": 1,
+  "Carme": 1,
+  "nei": 1,
+  "mportance": 1,
+  "pha": 1
+ }
+}

@@ -1,0 +1,917 @@
+{
+  "id": "ia-lifeofsisterteresamargaret",
+  "kind": "ocr-transcription",
+  "title": "The life of Sister Margaret Teresa Redi, of the Heart of Jesus",
+  "author": "Agostino, Bishop of Arezzo Albergotti",
+  "rights": "Public domain in the USA. First published 1848; the scanned printing is of 1848.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "LifeOfSisterTeresaMargaret",
+      "url": "https://archive.org/details/LifeOfSisterTeresaMargaret",
+      "year": 1848,
+      "publisher": "London ; Dublin ; Derby : Thomas Richardson and Son",
+      "ocr": "LifeOfSisterTeresaMargaret_djvu.xml",
+      "ocrSha256": "dc3950eb7e9a00e8491aa1da5507e40f3280ad42c4a9b58d8569a7999061b897",
+      "leaves": [
+        0,
+        212
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6173,
+          "tesseract": 102
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (102 of 6275 lines). The scanner's \"Digitized by Google\" stamp was dropped on 200 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 46810,
+  "unknownWords": 176,
+  "readRate": 0.9962,
+  "flaggedBlocks": 92,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Redi,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Efficacins",
+        "Modernorum",
+        "cohortant",
+        "confusionis",
+        "etate",
+        "reperiamur"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "self-de-votion",
+        "allure-ments—rank,"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Roncig-lione—to"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "mur-mar"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Pro-te8tant8"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Teresian",
+        "Canford"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Killarney"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Dupuytrien"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Brampston;",
+        "Gradwell,",
+        "Gradwell"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Canford,",
+        "Teresian"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Ronciglione,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Albergotti,",
+        "Cesa",
+        "Redi,"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "€av.",
+        "Redi,",
+        "Ballati,",
+        "Fre-diani,",
+        "Aibergotti,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Cav.",
+        "Redi,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Cav.",
+        "Redi"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Albergotti,",
+        "Crocifissa"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Teresian",
+        "palleas,"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Cioni,",
+        "Teresian"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Cav.",
+        "Redi",
+        "Cioni,",
+        "Tonci",
+        "Colombino",
+        "Tere-sian",
+        "Inghirami,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "vacillate"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Cav."
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Lavernia."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Albergotti,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "emollients,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "nnder-mistress,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Nozzi,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Marianna;",
+        "Guadagni,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Monteforte,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "adhesive,"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "superans",
+        "antiquissi-mam",
+        "supremam",
+        "causam",
+        "adorare.",
+        "Stroinatum."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Albergotti,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Albergotti,",
+        "Man-Godt"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "moschet-tone;"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Incontri,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Albergotti"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Veraz-zano,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "self-mortifica-tion,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Teresian"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Teresian"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Daamantem"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Ricasoli,"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "in|a",
+        "Coloinbino,",
+        "Tonci,",
+        "illtreat",
+        "illtreatment"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Gua'agni"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Teresian"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "phrensied"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "de-fendress"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "de-fendress"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "digy"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Ricasoli"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Verazzani,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Martini,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Consig-",
+        "Jio,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Giancolombino:"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "agonise,"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Covari,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Romiti,",
+        "lacry-mal"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Incontri,",
+        "Romiti,",
+        "Pasquali,",
+        "Vignoli,",
+        "Romiti,"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Redi,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Presciani,",
+        "Albergotti."
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "gangrened,",
+        "emollient",
+        "Zacchia,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "gene-"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "ral",
+        "Albergotti,"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Giacchi,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Nannucci,"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Martelli,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Mancinforte,",
+        "Bartolomei,"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Ginovi,",
+        "Incontri,",
+        "eulogistic"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Piattoli,",
+        "paintress,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Bini,",
+        "Vetturino,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Gesuald",
+        "Cini,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Jacopini,",
+        "pustules"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Marchionni,",
+        "atrophy"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Steffer,",
+        "expectoration,"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Bianchette,",
+        "schirrous"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Fedele,",
+        "Bartolomei,",
+        "Teresian"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Incontri,",
+        "Martini,",
+        "Mattioli,"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Redi,",
+        "Bailiwick"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Lorentino",
+        "Presciani;"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Romiti",
+        "Franchi,",
+        "Gaetan",
+        "Durazzini,",
+        "Albergotti,"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Lorentino",
+        "Presciani,",
+        "Romiti,",
+        "Franchi",
+        "Durazzini,",
+        "desiccation,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Lorentino",
+        "Presciani."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Teresian"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Lomellini",
+        "imitatress"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Martini,",
+        "Tesole,",
+        "Anbrogio,",
+        "Bron-zoli,"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Romiti,"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Ohiui",
+        "Chiaramonti,",
+        "Chiaramonti,",
+        "Diletta"
+      ]
+    }
+  ],
+  "corrections": 39,
+  "correctionList": [
+    {
+      "ocr": "exerf",
+      "reading": "exert"
+    },
+    {
+      "ocr": "eharged",
+      "reading": "charged"
+    },
+    {
+      "ocr": "emiuent",
+      "reading": "eminent"
+    },
+    {
+      "ocr": "Weil",
+      "reading": "Well"
+    },
+    {
+      "ocr": "conviuced",
+      "reading": "convinced"
+    },
+    {
+      "ocr": "relatious",
+      "reading": "relations"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "tiiis",
+      "reading": "tuis"
+    },
+    {
+      "ocr": "rnins",
+      "reading": "ruins"
+    },
+    {
+      "ocr": "Anua",
+      "reading": "Anna"
+    },
+    {
+      "ocr": "ofteu",
+      "reading": "often"
+    },
+    {
+      "ocr": "eveu",
+      "reading": "even"
+    },
+    {
+      "ocr": "iuto",
+      "reading": "into"
+    },
+    {
+      "ocr": "Auna",
+      "reading": "Anna"
+    },
+    {
+      "ocr": "rouud",
+      "reading": "round"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "doue",
+      "reading": "done"
+    },
+    {
+      "ocr": "mnch",
+      "reading": "much"
+    },
+    {
+      "ocr": "agajnst",
+      "reading": "against"
+    },
+    {
+      "ocr": "amnsed",
+      "reading": "amused"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "virtne",
+      "reading": "virtue"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "them^as",
+      "reading": "themas"
+    },
+    {
+      "ocr": "kuow",
+      "reading": "know"
+    },
+    {
+      "ocr": "iufirmarian",
+      "reading": "infirmarian"
+    },
+    {
+      "ocr": "conld",
+      "reading": "could"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "innoceut",
+      "reading": "innocent"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "siie",
+      "reading": "sue"
+    },
+    {
+      "ocr": "Iufirmarian",
+      "reading": "Infirmarian"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "astouished",
+      "reading": "astonished"
+    },
+    {
+      "ocr": "accompauied",
+      "reading": "accompanied"
+    },
+    {
+      "ocr": "paiuful",
+      "reading": "painful"
+    }
+  ],
+  "text": "data/texts/ia-lifeofsisterteresamargaret.txt",
+  "sha256": "702589eb48a0064d9068c8402ab4ab1710c6ab20b6e14f0040c9f148af78bacf",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 46810,
+    "unknown": 176,
+    "readRate": 0.9962,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6173,
+      "tesseract": 102
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 32
+      },
+      "completeness": {
+        "ocr2Words": 46788,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 46810,
+        "ratio": 1.0005,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 46810,
+        "unread": 176,
+        "readRate": 0.9962
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 46807,
+        "unread": 176,
+        "readByList": 0,
+        "readRate": 0.9962
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      212
+    ],
+    "scanStamps": {
+      "linesDropped": 200,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E190: London; Dublin; Derby: Thomas Richardson and Son, 1848; confirm on the title page"
+}

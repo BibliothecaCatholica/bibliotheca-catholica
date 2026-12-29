@@ -20,7 +20,7 @@ const unesc=s=>s.replace(/&#x27;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'
 const ERA={};hub.eras.forEach(e=>{ERA[e.id]=e.label});
 const skip=new Set(flags.hubAuthors||[]);
 const noHosted=hub.authors.filter(a=>!skip.has(a.id)&&!ctx.auHosted(a.id));
-test('430 authors have no hosted work; 46 do (December 29, 2026: Catherine of Genoa and Anne Catherine Emmerich hosted; December 28, 2026: Scheeben hosted; December 23, 2026: six rebuilt reads hosted, Fulton Sheen moved one author to hosted; easy-wins Tier 2 batch A (Newman), 2026-12-22; easy-wins batch 2, 2026-12-21; Leo XIII and Bonaventure, 2026-12-21; Eusebius, 2026-12-21; Knox added 2026-11-15; Maurice Baring, C, 2026-11-20; Prudentius and Jerome, 2026-11-21; Anselm, 2026-12-11; three more authors, 2026-12-19; six saints whose hosted books gained their author link, 2026-12-20)',()=>{assert.equal(noHosted.length,430)});
+test('429 authors have no hosted work; 47 do (December 29, 2026: Catherine of Genoa, Anne Catherine Emmerich and Louis of Granada hosted; December 28, 2026: Scheeben hosted; December 23, 2026: six rebuilt reads hosted, Fulton Sheen moved one author to hosted; easy-wins Tier 2 batch A (Newman), 2026-12-22; easy-wins batch 2, 2026-12-21; Leo XIII and Bonaventure, 2026-12-21; Eusebius, 2026-12-21; Knox added 2026-11-15; Maurice Baring, C, 2026-11-20; Prudentius and Jerome, 2026-11-21; Anselm, 2026-12-11; three more authors, 2026-12-19; six saints whose hosted books gained their author link, 2026-12-20)',()=>{assert.equal(noHosted.length,429)});
 test('auIntro() matches the static intro on every page without a hosted work',()=>{
  for(const a of noHosted){
   const html=fs.readFileSync('author/'+a.id+'/index.html','utf8');

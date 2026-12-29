@@ -532,7 +532,7 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
-QUOTE_FINDER_V='20261228-qf3'  # bump when scripts/quote-finder.js changes
+QUOTE_FINDER_V='20261229-qf4'  # bump when scripts/quote-finder.js changes
 TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph

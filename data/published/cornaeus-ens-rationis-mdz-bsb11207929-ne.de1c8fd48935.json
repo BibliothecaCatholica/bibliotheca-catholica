@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "mdz-bsb11207929-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/cornaeus-ens-rationis-mdz-bsb11207929-ne.de1c8fd48935.epub"
+  },
+  "fringe": false,
+  "slug": "cornaeus-ens-rationis-mdz-bsb11207929-ne.de1c8fd48935",
+  "title": "Ens rationis Luthero-Calvinicum",
+  "author": "Melchior Cornaeus, S.J.",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition mdz-bsb11207929-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "cornaeus-ens-rationis",
+  "editionId": "mdz-bsb11207929-ne",
+  "hostedEditionId": "mdz-bsb11207929-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/cornaeus-ens-rationis-mdz-bsb11207929-ne.de1c8fd48935.epub",
+    "bytes": 144927,
+    "sha256": "de1c8fd489358e016bcaf4ca1e232de6db785069b82de76f7644fa77e969b5be",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/cornaeus-ens-rationis-mdz-bsb11207929-ne.de1c8fd48935.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/cornaeus-ens-rationis-mdz-bsb11207929-ne.de1c8fd48935.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 784,
+  "batch": "batch-1"
+ },
+ "seq": 831
+}

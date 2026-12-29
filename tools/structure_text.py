@@ -284,6 +284,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('glories-of-divine-grace', 'ia-gloriesdivinegra00scheuoft'),
                   # Hand-made map (December 28, 2026): A Voyage to the World of Cartesius (ia-daniel-cartesius-1692-ne), 9 parts.
                   ('daniel-voyage-to-the-world-of-cartesius', 'ia-daniel-cartesius-1692-ne'),
+                  # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.
+                  ('cornaeus-ens-rationis', 'mdz-bsb11207929-ne'),
                   # auto_map draft (December 29, 2026): Treatise on Purgatory (ia-thetreatiseonpurgatory), 19 parts.
                   ('treatise-on-purgatory', 'ia-thetreatiseonpurgatory'),
                   # auto_map draft (December 29, 2026): Manual for Interior Souls (ia-manualforinterio00grouiala), 65 parts.

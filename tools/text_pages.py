@@ -9397,6 +9397,22 @@ WORKS = {
    ('04-part-iv', 'IV', 'Part IV', ('A VOYAGE TO THE WORLD OF CARTESIUS.', 'PART IV.'), 'MY Soul thus seated on the Pineal Gland of my ', 't obedient Servant, and most zealous Disciple.'),
    ('05-index', 'Index', 'The Index', 'THE INDEX.', 'Index to Part I.', 'THE END.'),
   ]),
+ # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.
+ 'cornaeus-ens-rationis': dict(edition='mdz-bsb11207929-ne', kind='ch', noun='Part', nouns='Parts',
+  start_after='*** START OF THE TRANSCRIPTION ***',
+  parts=[
+   ('01-title-and-dedication', 'Dedication', 'Title page and dedication', ('ENS RATIONIS LUTHERO-CALVINICUM ab Aristotele redivivo explicatum.', 'Autore R.P. MELCHIORE CORNÆO è Societ. JESU.', 'Ex Officina Typographica JOBI HERTZII Anno M. DC. LIX.'), 'ADMODVM REVERENDO ET RELIGIOSISSIMO DOMINO', 'er indubios fidei vestræ articulos admittatis.'),
+   ('02-caput-i', 'I', 'Caput I', 'CAPUT I.', 'Articuli fidei divinæ supra rationem humanam q', 'd illa non minus, quam natura vacuum abhorret.'),
+   ('03-caput-ii', 'II', 'Caput II: faith contrary to natural reason is false', ('CAPUT II.', 'Fides quæ rationi naturali adversa, falsa.'), 'Tantum ergo abest, ut fides nostra christiana ', ' habet. Redeamus nunc eo, unde digressi sumus.'),
+   ('04-caput-iii-section-i', 'III. 1', 'Caput III, section I: man not free in doing good', ('CAPUT III.', 'Fides ac religio Luthero-Calvinica est lumini naturali & rectæ rationi adversa.'), 'Fides ea ac religio, quæ lumini naturali ac ra', 'quidem hanc in tamen insaniam satis repellere.'),
+   ('05-section-ii', 'III. 2', 'Section II', '§. II.', 'Alterum Ens rationis Luthero-Calvinicum: Fides', 'uædam vestratium tum protervitas, tum ineptia.'),
+   ('06-section-iii', 'III. 3', 'Section III', '§. III.', 'Tertium Ens rationis Luthero-Calvinicum Omnia ', 'nosco[?]. Quid enim libeat veritati repugnare?'),
+   ('07-section-iv', 'III. 4', 'Section IV', '§. IV.', 'Quartum Ens rationis Luthero-Calvinicum: Omnia', 'non Deum, quo turpius monstrum nemo excogitet.'),
+   ('08-section-v', 'III. 5', 'Section V', '§ V.', 'Quintum Ens rationis Luthero-Calvinicum, Præce', 'tionis obruis, ut quo me pene vertam, nesciam.'),
+   ('09-section-vi', 'III. 6', 'Section VI: the Bible is the pure word of God', ('§. VI.', 'Sextum Ens rationis Calvino-Luthericum:', 'Evidens esse, quod Biblia sint verum & purum Dei verbum.'), 'ARIST. Nondum tamen satis habes. Ad Biblia ven', 'ia fabrefactum agnoscas. NICOD. Quodnam illud?'),
+   ('10-section-vii', 'III. 7', 'Section VII: the Bible is clear and perspicuous', ('§. VII.', 'Septimum Ens rationis Luthero-Calvinicum:', 'Biblia esse clara & perspicua.'), 'ARIST. Nimirum vulgare vestrorum est effatum: ', 'res? NICOD. Res cogit fateri, ut maximè nolim.'),
+   ('11-section-viii', 'III. 8', 'Section VIII: calumny against Catholics and Jesuits', ('§. VIII.', 'Octavum Ens rationis Luthero-Calvinicum:', 'Calumnia in Catholicos & præsertim Iesuitas falsissimè confictæ.'), 'ARIST. Quid verò de ijsdem tuis censes, quando', 'FINIS.'),
+  ]),
  # auto_map draft (December 29, 2026): Treatise on Purgatory (ia-thetreatiseonpurgatory), 19 parts.
  'treatise-on-purgatory': dict(edition='ia-thetreatiseonpurgatory', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='1858.',

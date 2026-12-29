@@ -3054,3 +3054,10 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 /* Magisterium AI passages arrive as they are written (hard-wrapped, with Markdown headings; see magText() in scripts/quote-finder.js): never edit the words, and let a long one scroll inside its box. */
 .qf-mag .qf-passage{max-height:15rem;overflow:auto}
 .qf-mag .qf-passage:focus-visible{outline:2px solid var(--gold-ink);outline-offset:2px}
+/* Chapter pages (December 29, 2026): the chapter bar sits under the site header instead of on top of it, and the contents
+   column travels with the reader, scrolling inside itself when it is long. */
+.ch-bar{top:var(--hdr,78px);z-index:29}
+@media(min-width:861px){
+ .ch-layout>.ch-toc{position:sticky;top:calc(var(--hdr,78px) + 48px);align-self:start;max-height:calc(100vh - var(--hdr,78px) - 60px);overflow:auto;padding-top:20px;scrollbar-width:thin;overscroll-behavior:contain}
+}
+@media(max-width:760px){.ch-bar{top:var(--hdr,66px)}}

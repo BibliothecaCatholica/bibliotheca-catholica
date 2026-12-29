@@ -91,3 +91,8 @@ test("Magisterium AI's real Search shape (data.results[] with author and documen
   const r=await handle(req(LINE),{MAGISTERIUM_API_KEY:'k'},{fetch:standIn(body),cache:null});
   assert.deepStrictEqual((await r.json()).results,[{text:'The joys and the hopes.',source:'Pope Paul VI, Gaudium et Spes',url:'https://www.magisterium.com/x'}]);
 });
+test('a passage keeps its words: hard wraps become spaces, blank lines paragraphs, a # heading is bold, markup is escaped',()=>{
+  const Q=require('../scripts/quote-finder.js');
+  const h=Q.magHtml([{text:'# PREFACE\n\n1. The joys and the hopes of the men\n            of this <i>age</i>.',source:'S',url:''}]);
+  assert.ok(h.includes('<strong>PREFACE</strong><br><br>1. The joys and the hopes of the men of this &lt;i&gt;age&lt;/i&gt;.'));
+});

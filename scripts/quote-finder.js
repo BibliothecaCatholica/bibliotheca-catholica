@@ -111,10 +111,15 @@ function spanText(text,run){
 }
 /* "Powered by Magisterium AI": passages from their Search API, via /api/magisterium-search (functions/api/magisterium-search.js).
    Shown apart from our own results, in their own section, with the words exactly as returned. Never mixed with the books' matches. */
+/* The passage's words are never changed; only its layout is: blank lines start a paragraph, other line breaks (hard wraps) become spaces, and a Markdown heading marker (#) is shown as bold text. */
+function magText(t){
+ return String(t||'').split(/\n\s*\n/).map(function(p){p=p.replace(/\s+/g,' ').trim();if(!p)return '';
+  var h=/^#{1,6}\s+(.*)$/.exec(p);return h?'<strong>'+esc(h[1])+'</strong>':esc(p)}).filter(Boolean).join('<br><br>');
+}
 function magHtml(res){
  return res.map(function(r){
   var src=r.source?(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.source)+'</a>':esc(r.source)):(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Open source</a>':'');
-  return '<li class="qf-mag-hit"><blockquote class="qf-passage">'+esc(r.text)+'</blockquote>'+(src?'<p class="qf-where">'+src+'</p>':'')+'</li>';
+  return '<li class="qf-mag-hit"><blockquote class="qf-passage" tabindex="0">'+magText(r.text)+'</blockquote>'+(src?'<p class="qf-where">'+src+'</p>':'')+'</li>';
  }).join('');
 }
 var api={W:W,magHtml:magHtml,clean:clean,parse:parse,findRun:findRun,lcs:lcs,bestLcs:bestLcs,modern:modern,judge:judge,show:show,sentences:sentences,sameSaying:sameSaying,CLOSE_MIN:CLOSE_MIN};

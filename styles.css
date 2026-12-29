@@ -3051,3 +3051,6 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 @media(min-width:860px){.pr-leaf[data-lang=both] .pl-cols{max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .pl-next{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:22px;font:italic 500 19px var(--display)}
 .pl-next a{color:var(--rubric);text-decoration:none}.pl-next a:hover{text-decoration:underline}
+/* Magisterium AI passages arrive as they are written (hard-wrapped, with Markdown headings; see magText() in scripts/quote-finder.js): never edit the words, and let a long one scroll inside its box. */
+.qf-mag .qf-passage{max-height:15rem;overflow:auto}
+.qf-mag .qf-passage:focus-visible{outline:2px solid var(--gold-ink);outline-offset:2px}

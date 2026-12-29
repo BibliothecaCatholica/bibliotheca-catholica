@@ -9383,4 +9383,18 @@ WORKS = {
    ('24-reasons-for-the-severity-of-religious-communities', 'XXIV', 'Reasons for the Severity of Religious Communities', ('XXIV.', 'Reasons for the Severity of Religious Communities.'), 'MY DEAR FRIEND, — You might have remarked that', 'I remain, &c., J. B.'),
    ('25-the-sceptics-objection-to-the-miraculous', 'XXV', "The Sceptic's Objection to the Miraculous", ('XXV.', "The Sceptic's Objection to the Miraculous."), 'MY ESTEEMED FRIEND, — The state of mind manifested', 'B. KELLY, 8 GRAFTON STREET, DUBLIN.'),
   ]),
+ # Hand-made map (December 28, 2026): A Voyage to the World of Cartesius (ia-daniel-cartesius-1692-ne), 9 parts.
+ 'daniel-voyage-to-the-world-of-cartesius': dict(edition='ia-daniel-cartesius-1692-ne', kind='ch', noun='Part', nouns='Parts',
+  start_after='First published in French 1690 (Paris); this English translation London, 1692. Public domain in the USA.',
+  parts=[
+   ('00-epistle-dedicatory', 'Epistle', 'The Epistle Dedicatory', ('THE EPISTLE DEDICATORY.', 'To my Friend JAMES LUDFORD of ANSELY, Esq;'), 'SIR,', 'T. Taylor.'),
+   ('00-advertisement-of-the-author', 'Advertisement', 'Advertisement of the Author', 'ADVERTISEMENT OF THE AUTHOR.', 'IT is almost three years since this Book was i', 'ians having not left our World till after him.'),
+   ('00-general-view-of-the-whole-work', 'General View', 'A General View of the Whole Work', 'A GENERAL VIEW OF THE WHOLE WORK.', 'LUCIAN, in his Entry upon his true History, ha', 'e History what ought to be our Thoughts of it.'),
+   ('00-errata', 'Errata', 'Errata', 'ERRATA.', 'P. H. nomenas read Phenomena, whereever it is.', '5. l. 31. r. resist. p. 259. l. 19. dele more.'),
+   ('01-part-i', 'I', 'Part I', ('A VOYAGE TO THE WORLD OF CARTESIUS.', 'PART I.'), 'IT fares with the World of Monsieur Descartes,', 'thout any more Demurs, set out to follow them.'),
+   ('02-part-ii', 'II', 'Part II', ('A VOYAGE TO THE WORLD OF CARTESIUS.', 'PART II.'), 'THE Weather was very serene, the Air extreamly', ' the Subject of the Third Part of my Relation.'),
+   ('03-part-iii', 'III', 'Part III', ('A VOYAGE TO THE WORLD OF CARTESIUS.', 'PART III.'), 'THE Third Heaven of the World of Descartes, is', " this Relation, and with which I'll finish it."),
+   ('04-part-iv', 'IV', 'Part IV', ('A VOYAGE TO THE WORLD OF CARTESIUS.', 'PART IV.'), 'MY Soul thus seated on the Pineal Gland of my ', 't obedient Servant, and most zealous Disciple.'),
+   ('05-index', 'Index', 'The Index', 'THE INDEX.', 'Index to Part I.', 'THE END.'),
+  ]),
 }

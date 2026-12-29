@@ -1,0 +1,371 @@
+{
+  "id": "ia-foursquare00rickuoft",
+  "kind": "ocr-transcription",
+  "title": "Four-Square or The Cardinal Virtues",
+  "author": "Joseph, S.J. Rickaby",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "foursquare00rickuoft",
+      "url": "https://archive.org/details/foursquare00rickuoft",
+      "year": 1908,
+      "publisher": "New York : J. F. Wagner",
+      "ocr": "foursquare00rickuoft_djvu.xml",
+      "ocrSha256": "8103963ef5915ed363bfeb60670a0e285481bf0065ef1d1f187574ac8c07780f",
+      "leaves": [
+        0,
+        115
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2743,
+          "tesseract": 13
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (13 of 2756 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 29792,
+  "unknownWords": 56,
+  "readRate": 0.9981,
+  "flaggedBlocks": 36,
+  "flagged": [
+    {
+      "block": 31,
+      "words": [
+        "misologus,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "\"Lucanian"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "gymnast"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "dence"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "cardo,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "underdoing"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "embruing",
+        "hindquarters"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "dence;"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "dence.",
+        "ablundering",
+        "aslumbering"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "\"hipped\"",
+        "dence",
+        "overeat"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "dyspetic?"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "conterminous",
+        "spirituous"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "vie-toria,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "enkrateia",
+        "akrasia.",
+        "akrasia",
+        "sq."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "pleuro-pneumonia,",
+        "Owenites"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "(thumos)"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "nudges,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "sepulcrum",
+        "puellae,",
+        "inclytae\""
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "timiditate",
+        "Theages,\""
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "pule",
+        "cowardliness"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "internis"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Connecticut."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "volenti",
+        "injuria,"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "res-titutive.",
+        "facias.",
+        "restitutive"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "eral"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "caudatum,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "wardship"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "reipublicae"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "religens,",
+        "lego"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "facias,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "prayerless."
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "atrophy."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "subsidized"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "boggles",
+        "subsidize",
+        "subsidizing"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "plexus"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    }
+  ],
+  "text": "data/texts/ia-foursquare00rickuoft.txt",
+  "sha256": "a419d13e00388bb0fa0dd0262d6baf1eb43009503b95729ba673397435a577f2",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 29792,
+    "unknown": 56,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2743,
+      "tesseract": 13
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 159
+      },
+      "completeness": {
+        "ocr2Words": 29661,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 29792,
+        "ratio": 1.0044,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 29792,
+        "unread": 56,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 29789,
+        "unread": 56,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      115
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E215: New York: J. F. Wagner, 1908; confirm on the title page"
+}

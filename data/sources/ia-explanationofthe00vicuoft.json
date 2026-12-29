@@ -1,0 +1,200 @@
+{
+  "id": "ia-explanationofthe00vicuoft",
+  "kind": "ocr-transcription",
+  "title": "Explanation of the Rule of St. Augustine",
+  "author": "Hugh of St. Victor",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "explanationofthe00vicuoft",
+      "url": "https://archive.org/details/explanationofthe00vicuoft",
+      "year": 1911,
+      "publisher": "London : Sands",
+      "ocr": "explanationofthe00vicuoft_djvu.xml",
+      "ocrSha256": "5e483f34d1eaf76301ff62eb984efdd6e483470cdab8ebbf23348779c30aead7",
+      "leaves": [
+        0,
+        147
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3699,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 3709 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 29144,
+  "unknownWords": 27,
+  "readRate": 0.9991,
+  "flaggedBlocks": 9,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Attento",
+        "suffragio",
+        "Adm:",
+        "Prsefecti",
+        "facultatem",
+        "Rmo.",
+        "Aloysio",
+        "typis"
+      ],
+      "n": 13
+    },
+    {
+      "block": 4,
+      "words": [
+        "CEdibus",
+        "Novembris"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Secretarius."
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Edimburgen."
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Blanken-burg,",
+        "Hartingham,",
+        "Hamerlene,",
+        "Habberstadt,",
+        "Champleaux,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "cellary,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "sitit",
+        "laqueum.\""
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "overtax"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "cellary,"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    }
+  ],
+  "text": "data/texts/ia-explanationofthe00vicuoft.txt",
+  "sha256": "2acf931c94f15b8839fbe853cb882a7006ada0c22e04e0a6382211fd12603c20",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 29144,
+    "unknown": 27,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3699,
+      "tesseract": 10
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 29154,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 29144,
+        "ratio": 0.9997,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 29144,
+        "unread": 27,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 29144,
+        "unread": 27,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      147
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E056: London: Sands, 1911 (catalog record, unchecked); read the title page before using the credit"
+}

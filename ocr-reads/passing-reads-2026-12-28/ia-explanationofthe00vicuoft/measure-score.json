@@ -1,0 +1,112 @@
+{
+ "edition": "ia-explanationofthe00vicuoft",
+ "ia": "explanationofthe00vicuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29146,
+  "unknown": 27,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3700,
+   "tesseract": 9
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 2
+   },
+   "completeness": {
+    "ocr2Words": 29154,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 29146,
+    "ratio": 0.9997,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 29146,
+    "unread": 27,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29146,
+    "unread": 27,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   147
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "cellary": 2,
+  "Attento": 1,
+  "suffragio": 1,
+  "Adm": 1,
+  "Prsefecti": 1,
+  "facultatem": 1,
+  "Rmo": 1,
+  "Aloysio": 1,
+  "typis": 1,
+  "evulgandi": 1,
+  "versionem": 1,
+  "anglicam": 1,
+  "servatis": 1,
+  "servandis": 1,
+  "CEdibus": 1,
+  "Novembris": 1,
+  "Secretarius": 1,
+  "Edimburgen": 1,
+  "Blanken-burg": 1,
+  "Hartingham": 1,
+  "Hamerlene": 1,
+  "Habberstadt": 1,
+  "Champleaux": 1,
+  "sitit": 1,
+  "laqueum": 1,
+  "overtax": 1
+ }
+}

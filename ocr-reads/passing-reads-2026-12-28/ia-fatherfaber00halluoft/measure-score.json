@@ -1,0 +1,115 @@
+{
+ "edition": "ia-fatherfaber00halluoft",
+ "ia": "fatherfaber00halluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 8766,
+  "unknown": 40,
+  "readRate": 0.9954,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1453,
+   "tesseract": 7
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 30
+   },
+   "completeness": {
+    "ocr2Words": 8989,
+    "shortLeaves": [
+     41
+    ],
+    "leavesLostText": [
+     0,
+     41,
+     53
+    ],
+    "outputWords": 8766,
+    "ratio": 0.9752,
+    "leavesMissingRuns": [
+     41
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 8766,
+    "unread": 40,
+    "readRate": 0.9954
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 8766,
+    "unread": 40,
+    "readByList": 0,
+    "readRate": 0.9954
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   91
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Elton": 8,
+  "Chiesa": 3,
+  "Dalgairns": 2,
+  "Sibthorp": 2,
+  "Wilfridians": 2,
+  "Cheadle": 2,
+  "Maryvale": 2,
+  "iru": 1,
+  "Foreword": 1,
+  "Whateley": 1,
+  "Roundell": 1,
+  "Newdigate": 1,
+  "incon": 1,
+  "Ambleside": 1,
+  "tutorise": 1,
+  "speechmakers": 1,
+  "Baggs": 1,
+  "workathis": 1,
+  "vic": 1,
+  "Dolour": 1,
+  "Colmore": 1,
+  "Cobb": 1,
+  "Eltonian": 1,
+  "Philippine": 1,
+  "Stonor": 1,
+  "Farleigh": 1
+ }
+}

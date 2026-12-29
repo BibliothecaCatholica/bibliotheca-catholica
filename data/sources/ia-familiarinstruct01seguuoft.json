@@ -1,0 +1,576 @@
+{
+  "id": "ia-familiarinstruct01seguuoft",
+  "kind": "ocr-transcription",
+  "title": "Familiar instructions and evening lectures on all the truth of religion",
+  "author": "Louis Gaston de Ségur",
+  "rights": "Public domain in the USA. First published 1863; the scanned printing is of 1863.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "familiarinstruct01seguuoft",
+      "url": "https://archive.org/details/familiarinstruct01seguuoft",
+      "year": 1863,
+      "publisher": "London : Burns & Oates",
+      "ocr": "familiarinstruct01seguuoft_djvu.xml",
+      "ocrSha256": "6d7c1ae71750521b2260c4bd9e5a902ae782f63a62288bbf6ee8bc0a666061aa",
+      "leaves": [
+        0,
+        287
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10913,
+          "tesseract": 199
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (199 of 11112 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 104518,
+  "unknownWords": 61,
+  "readRate": 0.9994,
+  "flaggedBlocks": 51,
+  "flagged": [
+    {
+      "block": 26,
+      "words": [
+        "Eesurrection"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Atger,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Ordei.."
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "d'hote"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "d'hdte",
+        "d'hdte"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "omelets",
+        "omelet"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "omelets.\""
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "omelets."
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Mouseig-neur,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "bSte",
+        "s'evanouit.\""
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "imprescriptible"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Sibour,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "maternities"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "efinite"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "ever-laith-ful"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "dis-clple,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Lomine"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "crucifige"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "provable"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "airty-three,"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "stigmatise"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Lareveillere",
+        "Lepeaux,",
+        "theophilanthropists,",
+        "Lareveillere"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "theophilanthropism"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Cheverus,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "canonisable,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Mei,possi-dete",
+        "parratum"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Recedite",
+        "male-dicti,"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "judg-tments—“if"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "Discedite",
+        "maledicti,"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "vsnisti?"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Arsenus"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "Unfor"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Atger;",
+        "Pont-de-Montvert,"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "Pont-de-Montvert,"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "othermen."
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "ucl"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "indiscretely"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "vinaigre,"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "conjungo,"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "libitum."
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "pecu-"
+      ]
+    },
+    {
+      "block": 1066,
+      "words": [
+        "Secours"
+      ]
+    },
+    {
+      "block": 1097,
+      "words": [
+        "affec-tiun,"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "Kabiles,"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "Morbleu!"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "vastates"
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "brutalises"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "illtreats"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "deteriorates"
+      ]
+    },
+    {
+      "block": 1253,
+      "words": [
+        "Gonzaque,"
+      ]
+    }
+  ],
+  "corrections": 33,
+  "correctionList": [
+    {
+      "ocr": "ricli",
+      "reading": "rich"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "legious",
+      "reading": "legions"
+    },
+    {
+      "ocr": "rieh",
+      "reading": "rich"
+    },
+    {
+      "ocr": "Jesiis",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Capliarnaum",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "chiet",
+      "reading": "chief"
+    },
+    {
+      "ocr": "caiight",
+      "reading": "caught"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "Jesiis",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "taithful",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "Sucli",
+      "reading": "Such"
+    },
+    {
+      "ocr": "Catholie",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "eharacter",
+      "reading": "character"
+    },
+    {
+      "ocr": "celi",
+      "reading": "cell"
+    },
+    {
+      "ocr": "hiisbands",
+      "reading": "husbands"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "nions",
+      "reading": "mons"
+    },
+    {
+      "ocr": "piayers",
+      "reading": "players"
+    },
+    {
+      "ocr": "oatli",
+      "reading": "oath"
+    },
+    {
+      "ocr": "tuem",
+      "reading": "them"
+    },
+    {
+      "ocr": "meaus",
+      "reading": "means"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-familiarinstruct01seguuoft.txt",
+  "sha256": "4910d09ed237d47376a8dfa9201d0bb38d93eb00d29fb73dee8dc652889ff8cf",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 104518,
+    "unknown": 61,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10913,
+      "tesseract": 199
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 414
+      },
+      "completeness": {
+        "ocr2Words": 103782,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          76
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 104518,
+        "ratio": 1.0071,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 104518,
+        "unread": 61,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 104504,
+        "unread": 61,
+        "readByList": 0,
+        "readRate": 0.9994
+      },
+      "fr": {
+        "name": "French",
+        "words": 14,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      287
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D393: London: Burns & Oates, 1863; confirm on the title page"
+}

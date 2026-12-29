@@ -1,0 +1,478 @@
+{
+  "id": "ia-estoperpetuaalge00belluoft",
+  "kind": "ocr-transcription",
+  "title": "Esto Perpetua",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1906; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "estoperpetuaalge00belluoft",
+      "url": "https://archive.org/details/estoperpetuaalge00belluoft",
+      "year": 1906,
+      "publisher": "London : Duckworth",
+      "ocr": "estoperpetuaalge00belluoft_djvu.xml",
+      "ocrSha256": "a7e79adfcc88213820c3b6616835b91b8a465ef265c1b8ee14435777125d7647",
+      "leaves": [
+        0,
+        213
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 66,
+          "archive.org": 4524
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 87 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (66 of 4590 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 30096,
+  "unknownWords": 42,
+  "readRate": 0.9986,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "IVIicrosoft",
+        "iiurftli",
+        "Clliantidttg"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "BySioPFORD"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Huekkek.",
+        "Hueher.",
+        "Jefi"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "middle-wa}^"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Hermaean"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "V^^fc/",
+        "monu-r",
+        "civi-had",
+        "Af-would"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Ird"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Skotts,",
+        "Chelif"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Uhi"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "influ-centuries"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "B^rycynthienne",
+        "Enfante"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "per-meation,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Con-..>«-S.V.VA^V"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "iden-ogive."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "civi-"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Djurd-jura."
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Pla-teaux"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Touggourt:"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "us-tified,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "\"R'aho,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "hke"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "wa-decay."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "mani-absurd,"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Cher-chel",
+        "Medi-terranéan—it"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Lambese."
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Lambese,"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Httle"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Lambese,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "R'ahof",
+        "Mek-toub,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "cr^me"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Lambese."
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "Scries",
+      "reading": "Series"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "difterence",
+      "reading": "difference"
+    },
+    {
+      "ocr": "mihtary",
+      "reading": "military"
+    },
+    {
+      "ocr": "'f^^r",
+      "reading": "'fr"
+    },
+    {
+      "ocr": "lonehness",
+      "reading": "loneliness"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "locahty",
+      "reading": "locality"
+    },
+    {
+      "ocr": "nobihty",
+      "reading": "nobility"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "unfamihar",
+      "reading": "unfamiliar"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "dehcately",
+      "reading": "delicately"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "Aur^s)",
+      "reading": "Aurs)"
+    },
+    {
+      "ocr": "ahen",
+      "reading": "alien"
+    }
+  ],
+  "text": "data/texts/ia-estoperpetuaalge00belluoft.txt",
+  "sha256": "1c3c123aae5300b7dce76527f8024df54610695fc5bd8e3d3e5e04dd19de586b",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Afrigya",
+    "Ain-Yagout",
+    "Balearics",
+    "Batna",
+    "Bedawin",
+    "Bettesworth",
+    "Bevis",
+    "Bignor",
+    "Biskra",
+    "Carchedon",
+    "Cherbourg",
+    "Cherchel",
+    "Decumanian",
+    "Djurjura",
+    "Dolmens",
+    "Farina",
+    "Gafsa",
+    "Galicians",
+    "Guelma",
+    "Icosium",
+    "Ifrigya",
+    "Karthadtha",
+    "Kasbah",
+    "Lamboesis",
+    "Libyan",
+    "Maghreb",
+    "Mahon",
+    "Massinissa",
+    "Mektoub",
+    "Melcarth",
+    "Menhirs",
+    "Nevada",
+    "Oran",
+    "Philippeville",
+    "Plateaux",
+    "Rockies",
+    "Roncesvalles",
+    "Roum",
+    "Rubein",
+    "Rummel",
+    "Selene",
+    "Setif",
+    "Tebessa",
+    "Telle",
+    "Tenedos",
+    "Timgad",
+    "Touaregs",
+    "Tripolitan",
+    "Triumvir",
+    "Verecunda",
+    "Zanzibar",
+    "anneals",
+    "appalls",
+    "barian",
+    "bernous",
+    "bivouac",
+    "chesnut",
+    "clack",
+    "cognise",
+    "dieux",
+    "ence",
+    "erosion",
+    "fore-and-aft",
+    "foresail",
+    "halyard",
+    "ingemuerunt",
+    "innoculation",
+    "interact",
+    "jib",
+    "ksours",
+    "landfall",
+    "lateen",
+    "lateens",
+    "luggers",
+    "nant",
+    "northerly",
+    "phantasies",
+    "plateaux",
+    "rainfall",
+    "re-Christianise",
+    "rigged",
+    "sackedand",
+    "scurries",
+    "skimped",
+    "steppe",
+    "tical",
+    "urmount"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 30096,
+    "unknown": 42,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 66,
+      "archive.org": 4524
+    },
+    "scripts": {
+      "latin": {
+        "words": 30096,
+        "unread": 42,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 30085,
+        "unread": 41,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "fr": {
+        "name": "French",
+        "words": 13,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.9231
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      213
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by the Internet Archive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 87,
+    "foreignWords": {},
+    "droppedBodyLines": 18,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E081: London: Duckworth, 1906 (catalog record, unchecked); read the title page before using the credit"
+}

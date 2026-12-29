@@ -1,0 +1,1674 @@
+{
+  "id": "ia-fromfriarscell00mcnauoft",
+  "kind": "ocr-transcription",
+  "title": "From a Friar's Cell",
+  "author": "Vincent McNabb",
+  "rights": "Public domain in the USA. First published 1923; the scanned printing is of 1923.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "fromfriarscell00mcnauoft",
+      "url": "https://archive.org/details/fromfriarscell00mcnauoft",
+      "year": 1923,
+      "publisher": "New Yor : P.J. Kenedy",
+      "ocr": "fromfriarscell00mcnauoft_djvu.xml",
+      "ocrSha256": "ecf08a125eae1cdf036effafb44102a8c1203528e5215c7e25259abb5daa9707",
+      "leaves": [
+        2,
+        271
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7748,
+          "tesseract": 146
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (146 of 7894 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 59171,
+  "unknownWords": 268,
+  "readRate": 0.9955,
+  "flaggedBlocks": 172,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "l®Rary"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "EX-PROVINCIALI"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "rchiepiscopus",
+        "Birmingamiensis."
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Binningamiae,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Provincialis.",
+        "Aquinatis,]"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Calaroga,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Gumiel",
+        "Premonstratensian",
+        "Gumiel",
+        "d'Izan",
+        "Premonstratensian"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Octavium",
+        "Marchetti",
+        "Ascetico-Mysticae",
+        "Gregoriana",
+        "Universitate.]"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Bernardette",
+        "Soubirous,"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Ontologism.",
+        "overtax"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Ontologism."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "charismatic"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Ontologism."
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "saeculi,",
+        "judicaturus",
+        "redditurus",
+        "reprobris",
+        "gestant"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "avdaraaiv",
+        "v€Kpd)v"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Milleniarists,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "gospellers."
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Lk."
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Lk."
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Lk."
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "(Lk."
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Capernahum"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "provable"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "procreative"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "electron.",
+        "electron."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Efficiens"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Cytology",
+        "frictionless",
+        "adhesive"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Gillie,",
+        "Bramwell"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "ofjioovaios;",
+        "©cotokos."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "apostrophised"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Dollings,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "acerbities."
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "(Ency."
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Curae"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "referatur,",
+        "Orientalem",
+        "obligat"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Clifton"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Enghsh-speaking"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "^mdred"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "self-wUl,"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Zanzibar"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "legacied"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Curae,",
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "timeservers"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "stabiUse"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "sacreligious"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "servilisation"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "semi-ofhcial",
+        "forgathered"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "qualitative",
+        "crystallisation"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "molecules"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "gradings"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "w-ork"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "aeternitatis,"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "seerdom."
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Binomial"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "astern"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "in-terests—the"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "[eixv-qad-q)"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "{ejjLvrjad-qaav)"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "(iixvijaOrjaav)"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "(ifjuvrjadrjaav)"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "{ifxvTJaOrjGav)"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "pyyatos)"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Wigan,",
+        "Augh!",
+        "pitheads"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "twleve?"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "yeowoman,"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Cotswold",
+        "Cotswolds"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "craftswomen"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "coarsening."
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "sterilities"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Killick"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "politicoeconomic"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "neo-malthu-sianism",
+        "de-odorants,",
+        "disinfectants."
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "clinic",
+        "Holloway."
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "masturbation!",
+        "msdom-seat"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "meretricias",
+        "quaerit",
+        "attendit",
+        "meretrice",
+        "attenderet.\""
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "accessibihty"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Eimtes"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "proximo"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "commonalties"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "extremis"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "God-liead.",
+        "affix",
+        "^EKKArjala"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "perennis,\""
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "amatur",
+        "cognoscatur"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Philosophiae",
+        "alumnorum",
+        "diciplinis",
+        "fertractent",
+        "Angelici",
+        "Doctoris",
+        "Fmtsto",
+        "appetente,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "proximo.\""
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "sturdiest"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Stavensby,",
+        "Stavensby,",
+        "Ankren",
+        "Osmund"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Fishacre,",
+        "Bovill,",
+        "Kilwardby,",
+        "Bromyard",
+        "Trivet,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Ankren"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "stigmatising"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "mentalite,",
+        "Fonsegrive",
+        "half-waj-"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "midpoint"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "precis-making"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Lamennais,"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "L'Avenir",
+        "dcKrjaLs"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "college-wall—had",
+        "superconscious"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "outwork"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "extremis"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "specificative"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "operabilibus.\""
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "restingplace"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "legahse"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "ethnically"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "communistic"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Rashdall",
+        "Apollonarianism."
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "trsl.)."
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "doceri",
+        "sequentes",
+        "degentis",
+        "ignoravisse,",
+        "quorumdam",
+        "recentiorum",
+        "limitata,",
+        "universale?"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "ectural"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "^ctive"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "XpiGTOTOKos,",
+        "Scotokos,"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "sufferable"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "highast"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Aoyos",
+        "o/xoouaios-but",
+        "*Ylos",
+        "ofioovaios."
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Rashdall",
+        "Rashdall]"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Rashdall)"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Aoyos",
+        "'Ylos.",
+        "Aoyos",
+        "*Yi6s"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "God=Word,"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Autour"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "irresponsiveness",
+        "Marcan"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Trat."
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "$wvy",
+        "róv"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Tiberia"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "interwove"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "hermeneutic"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Rashdall",
+        "Anglo-CathoHcs"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Anglo-CathoHcism"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Hinton"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "revisably"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "Tritheism",
+        "Tritheism"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "Tritheism"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "Rashdall's",
+        "tritheism"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "accipiendo),",
+        "notiona"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "equivo-]"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Rashdall,"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Rashdall's"
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "{filatio),"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "Rashdall",
+        "classifies"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "(substat)",
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Rashdall"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "(rudi"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "semi-offtcial"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Hermeneutics."
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Hoonacker,"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Arr."
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "exegete"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "falsum",
+        "asseri)"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "falsum",
+        "asseri)."
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "(rudi"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "(rudi"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "exegete."
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "unclutured",
+        "(rudi"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "(rudi",
+        "(imbecillitati",
+        "condescendens)"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "con-descensio.\""
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "(equivoce).",
+        "equivocationem",
+        "designandam)"
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "(significatur",
+        "equivocatio"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Maimonides",
+        "Erroribus",
+        "Philosophorum",
+        "Maimonides.^",
+        "Erroribus",
+        "Philoso-phorum"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Mandonnet,"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "opinionem"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Thorah,"
+      ]
+    }
+  ],
+  "corrections": 102,
+  "correctionList": [
+    {
+      "ocr": "leams",
+      "reading": "learns"
+    },
+    {
+      "ocr": "connaturahty",
+      "reading": "connaturality"
+    },
+    {
+      "ocr": "hghts",
+      "reading": "lights"
+    },
+    {
+      "ocr": "foreshadow^ed",
+      "reading": "foreshadowed"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "woiild",
+      "reading": "would"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Angehc",
+      "reading": "Angelic"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Ehsabeth",
+      "reading": "Elisabeth"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "Anghcan",
+      "reading": "Anglican"
+    },
+    {
+      "ocr": "pohticians",
+      "reading": "politicians"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "imanimity",
+      "reading": "unanimity"
+    },
+    {
+      "ocr": "Commimion",
+      "reading": "Communion"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "recalhng",
+      "reading": "recalling"
+    },
+    {
+      "ocr": "Ehzabeth",
+      "reading": "Elizabeth"
+    },
+    {
+      "ocr": "immade",
+      "reading": "unmade"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "eariiest",
+      "reading": "earliest"
+    },
+    {
+      "ocr": "reahse",
+      "reading": "realise"
+    },
+    {
+      "ocr": "infalhble",
+      "reading": "infallible"
+    },
+    {
+      "ocr": "qiiam",
+      "reading": "quam"
+    },
+    {
+      "ocr": "pubhsh",
+      "reading": "publish"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "abimdance",
+      "reading": "abundance"
+    },
+    {
+      "ocr": "hfe's",
+      "reading": "life's"
+    },
+    {
+      "ocr": "hkely",
+      "reading": "likely"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "hturgy",
+      "reading": "liturgy"
+    },
+    {
+      "ocr": "Edmimd",
+      "reading": "Edmund"
+    },
+    {
+      "ocr": "reahsed",
+      "reading": "realised"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Liberahsm",
+      "reading": "Liberalism"
+    },
+    {
+      "ocr": "w^hether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "Liberahsm",
+      "reading": "Liberalism"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "pohtic",
+      "reading": "politic"
+    },
+    {
+      "ocr": "crumbhng",
+      "reading": "crumbling"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "fiesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "imtranslatable",
+      "reading": "untranslatable"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "possibihty",
+      "reading": "possibility"
+    },
+    {
+      "ocr": "beheves",
+      "reading": "believes"
+    },
+    {
+      "ocr": "beheves",
+      "reading": "believes"
+    },
+    {
+      "ocr": "intelhgence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "Sunima",
+      "reading": "Summa"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "j^et",
+      "reading": "jet"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "Monothehtes",
+      "reading": "Monothelites"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "beheveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "personahty",
+      "reading": "personality"
+    },
+    {
+      "ocr": "Gahlee",
+      "reading": "Galilee"
+    },
+    {
+      "ocr": "(i^i),",
+      "reading": "(ii),"
+    },
+    {
+      "ocr": "imfortunately",
+      "reading": "unfortunately"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "Novv",
+      "reading": "Now"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "rationahstic",
+      "reading": "rationalistic"
+    },
+    {
+      "ocr": "subversiv^e",
+      "reading": "subversive"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    },
+    {
+      "ocr": "univocaUy",
+      "reading": "univocally"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "deahng",
+      "reading": "dealing"
+    },
+    {
+      "ocr": "Bibhcal",
+      "reading": "Biblical"
+    },
+    {
+      "ocr": "beheving",
+      "reading": "believing"
+    },
+    {
+      "ocr": "Evangehsts",
+      "reading": "Evangelists"
+    },
+    {
+      "ocr": "Evangehsts",
+      "reading": "Evangelists"
+    },
+    {
+      "ocr": "Evangehsts",
+      "reading": "Evangelists"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "j^ou",
+      "reading": "jou"
+    },
+    {
+      "ocr": "homihes",
+      "reading": "homilies"
+    },
+    {
+      "ocr": "statemeut",
+      "reading": "statement"
+    },
+    {
+      "ocr": "beheving",
+      "reading": "believing"
+    }
+  ],
+  "text": "data/texts/ia-fromfriarscell00mcnauoft.txt",
+  "sha256": "9bd7d2c599c04f3e9b65609e9130557cd867c7179bb082a44e3fd9dda0faf2cb",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 59171,
+    "unknown": 268,
+    "readRate": 0.9955,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7748,
+      "tesseract": 146
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 36
+      },
+      "completeness": {
+        "ocr2Words": 59229,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 59171,
+        "ratio": 0.999,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 59160,
+        "unread": 268,
+        "readRate": 0.9955
+      },
+      "grc": {
+        "words": 11,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 59142,
+        "unread": 268,
+        "readByList": 0,
+        "readRate": 0.9955
+      },
+      "la": {
+        "name": "Latin",
+        "words": 23,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      271
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 25,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D133: New Yor: P.J. Kenedy, 1923 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,416 @@
+{
+  "id": "ia-fatherdamienopen00stevuoft",
+  "kind": "ocr-transcription",
+  "title": "Father Damien : an open letter to the Reverend Dr. Hyde of Honolulu",
+  "author": "Stevenson, Robert Louis, 1850-1894",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "fatherdamienopen00stevuoft",
+      "url": "https://archive.org/details/fatherdamienopen00stevuoft",
+      "year": 1916,
+      "publisher": "New York : C. Scribner's sons",
+      "ocr": "fatherdamienopen00stevuoft_djvu.xml",
+      "ocrSha256": "1841c5991bd8766a3cd1800716d33a6ea7986b1bb9e8d855e480182e09b09d47",
+      "leaves": [
+        0,
+        67
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1006,
+          "tesseract": 91
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 22 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (91 of 1097 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 6885,
+  "unknownWords": 30,
+  "readRate": 0.9956,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "vTHER"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "tha"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "witii",
+        "IVIicrosoft",
+        "Sather",
+        "3Hyoe",
+        "Monolulu"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Wotre"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "3Hypoe",
+        "honolulu"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "\"lours,",
+        "Hydb.\"*"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "criminid,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "paj"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Bere-tania"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Ragsdale's",
+        "waj-s,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "S3rmpa-thy;"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "suj)er-vision,",
+        "Kala-wao."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "drink-ing—drinking,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "IBoolk."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "~('*ttb«",
+        "Xcpera",
+        "flDolobai,\"",
+        "Cbarlce",
+        "\"Oaarren",
+        "StoN>art.)"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "defanter"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "STE\\rEKSON,"
+      ]
+    }
+  ],
+  "corrections": 43,
+  "correctionList": [
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "j^et",
+      "reading": "jet"
+    },
+    {
+      "ocr": "answ^er",
+      "reading": "answer"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "aw^ay.",
+      "reading": "away."
+    },
+    {
+      "ocr": "w^rite",
+      "reading": "write"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "j^ou",
+      "reading": "jou"
+    },
+    {
+      "ocr": "w^indy,",
+      "reading": "windy,"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "j^ou",
+      "reading": "jou"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "j^ou",
+      "reading": "jou"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^ays",
+      "reading": "ways"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^orst",
+      "reading": "worst"
+    },
+    {
+      "ocr": "w^ays",
+      "reading": "ways"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^hether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^hose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "w^hat",
+      "reading": "what"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "w^ork",
+      "reading": "work"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "tow^el",
+      "reading": "towel"
+    },
+    {
+      "ocr": "w^omen,",
+      "reading": "women,"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "w^onder",
+      "reading": "wonder"
+    }
+  ],
+  "text": "data/texts/ia-fatherdamienopen00stevuoft.txt",
+  "sha256": "e58bf451684a7de1073913ed37fbe5768ede0b17b0e3ecb52d75c94747460746",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Apia",
+    "Beretania",
+    "Chinatown",
+    "Goodrow",
+    "Hawaiian",
+    "Honolulu",
+    "Kalaupapa",
+    "Kalawao",
+    "Kanaka",
+    "Kanakas",
+    "Mokolii",
+    "Stoddard",
+    "Stoddard's",
+    "Valete",
+    "ahina",
+    "gehenna",
+    "manse",
+    "overvailing",
+    "shoreline",
+    "sparred",
+    "utilize",
+    "wainropes"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 6885,
+    "unknown": 30,
+    "readRate": 0.9956,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1006,
+      "tesseract": 91
+    },
+    "scripts": {
+      "latin": {
+        "words": 6885,
+        "unread": 30,
+        "readRate": 0.9956
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6925,
+        "unread": 30,
+        "readByList": 0,
+        "readRate": 0.9957
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      67
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by tine Internet Archive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 22,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Worldwide Catholic Library Wave 1 (Oceania_Pacific). Verified pre-1929 open PD scan on Archive.org: fatherdamienopen00stevuoft. Trim leaves before hosting."
+}

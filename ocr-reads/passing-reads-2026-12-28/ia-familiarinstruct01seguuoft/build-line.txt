@@ -1,0 +1,2 @@
+ia-familiarinstruct01seguuoft 4910d09ed237 104518 words, read rate 99.94%, 33 repairs, 51 flagged
+WARNING ia-familiarinstruct01seguuoft: the output has 104518 words, OCR-2 read 103782 (100.7%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 76]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

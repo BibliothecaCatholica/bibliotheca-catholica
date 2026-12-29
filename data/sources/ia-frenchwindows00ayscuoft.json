@@ -1,0 +1,1047 @@
+{
+  "id": "ia-frenchwindows00ayscuoft",
+  "kind": "ocr-transcription",
+  "title": "French Windows",
+  "author": "John Ayscough",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "frenchwindows00ayscuoft",
+      "url": "https://archive.org/details/frenchwindows00ayscuoft",
+      "year": 1918,
+      "publisher": "New York : Longmans, Green",
+      "ocr": "frenchwindows00ayscuoft_djvu.xml",
+      "ocrSha256": "901b1fa448533693547dab7292dab8ba676428e99a9152a643757d544423b931",
+      "leaves": [
+        0,
+        315
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8313,
+          "tesseract": 91
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 265 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (91 of 8404 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 61987,
+  "unknownWords": 120,
+  "readRate": 0.9981,
+  "flaggedBlocks": 97,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Itr"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "par-ticipant:"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "havng"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "betise"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "volun-teer-chaplain,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "piou-piou"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "olten^fefe^riests"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "succes"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "cow-medi-cines"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "banalite"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "hoos-band",
+        "anoother"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Pre-ceptory",
+        "half-fortalice,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "unf",
+        "retf"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Hieland-man"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "MEBBY-AIKED"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "orgotten:"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "ortalice,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "jectur"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "sibila-tion"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "fete-clothes,"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "good-tem-pered;"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Aumonier?\""
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "tantot!\""
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "kilometres"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "wunsche",
+        "Prelat?"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "ecrasee,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Jieureux"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "bran-cardiers"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "cultivateurs",
+        "Provengaux,",
+        "tantot!\""
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "commis-voyageur.\""
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "qa"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Philomene"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Philomene,"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "bourgeoise."
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "vil-lage-folk"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "\"DoZlookunbaptized?\""
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "Aumonier",
+        "Alienees",
+        "agitees.",
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "Aumonier."
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "Aumonier."
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "Eector,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "archi-tectual"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "PAu-monier,"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Aumonier's",
+        "'Aumonier"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "maniere"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Aumonier"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "Aumonier"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "Aumonier"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "'Aumonier"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Aumonier."
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Aumonier,"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "explana-torily."
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "tantót,\""
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "walkedst"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "cceur!\""
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "PArmee"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "sour-tem-pered,"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "l'Aumônier"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "Argeles,"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "Fidoy\""
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "Wal-loon.",
+        "Resfugiee.",
+        "refugiees"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "kilometres"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "Refugies.\""
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "remergions,"
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "presump^"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "Aumonier."
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "ortalice",
+        "procalim-ing"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "etes"
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "pretre,",
+        "Aumonier"
+      ]
+    },
+    {
+      "block": 1269,
+      "words": [
+        "J'avais"
+      ]
+    },
+    {
+      "block": 1271,
+      "words": [
+        "Nostalgic"
+      ]
+    },
+    {
+      "block": 1273,
+      "words": [
+        "Nostalgic!",
+        "PAumonier;"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "soigne"
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "ortalice",
+        "peacefulest"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "experimente....\""
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "Esperons.\""
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "Philo-sophe."
+      ]
+    },
+    {
+      "block": 1338,
+      "words": [
+        "parenthese"
+      ]
+    },
+    {
+      "block": 1345,
+      "words": [
+        "gene.\""
+      ]
+    },
+    {
+      "block": 1346,
+      "words": [
+        "gene"
+      ]
+    },
+    {
+      "block": 1378,
+      "words": [
+        "baptéme,",
+        "élevée;"
+      ]
+    },
+    {
+      "block": 1395,
+      "words": [
+        "Voila",
+        "illustree,\""
+      ]
+    },
+    {
+      "block": 1432,
+      "words": [
+        "penetree"
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "soigne"
+      ]
+    },
+    {
+      "block": 1449,
+      "words": [
+        "hos-pitality—when"
+      ]
+    },
+    {
+      "block": 1458,
+      "words": [
+        "Eosiere"
+      ]
+    },
+    {
+      "block": 1459,
+      "words": [
+        "Eosiere."
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "Keumont,",
+        "Gateau"
+      ]
+    },
+    {
+      "block": 1466,
+      "words": [
+        "Crepy"
+      ]
+    },
+    {
+      "block": 1467,
+      "words": [
+        "Ognes,",
+        "Montge,"
+      ]
+    },
+    {
+      "block": 1471,
+      "words": [
+        "Gateau?"
+      ]
+    },
+    {
+      "block": 1478,
+      "words": [
+        "Can-nebiere;",
+        "StaePs"
+      ]
+    },
+    {
+      "block": 1480,
+      "words": [
+        "Chezy-en-Ormois:",
+        "instancy\""
+      ]
+    },
+    {
+      "block": 1482,
+      "words": [
+        "restaure.",
+        "Bethisy"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "slioot",
+      "reading": "shoot"
+    },
+    {
+      "ocr": "titter",
+      "reading": "fitter"
+    },
+    {
+      "ocr": "Hein",
+      "reading": "Heiu"
+    },
+    {
+      "ocr": "cliose",
+      "reading": "chose"
+    },
+    {
+      "ocr": "motlier",
+      "reading": "mother"
+    },
+    {
+      "ocr": "Reetor",
+      "reading": "Rector"
+    },
+    {
+      "ocr": "Hein",
+      "reading": "Heiu"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "fiapped",
+      "reading": "flapped"
+    },
+    {
+      "ocr": "Hainan",
+      "reading": "Hanan"
+    },
+    {
+      "ocr": "langhter",
+      "reading": "laughter"
+    },
+    {
+      "ocr": "freat",
+      "reading": "treat"
+    }
+  ],
+  "text": "data/texts/ia-frenchwindows00ayscuoft.txt",
+  "sha256": "ff26966e52e3c027b45ca102bede6da638eb5a6e102991cf45a5bae86382f407",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Arques",
+    "Barlasch",
+    "Benjy",
+    "Bernadette",
+    "Bertry",
+    "Billy-en-Orques",
+    "Blackstrap",
+    "Boche",
+    "Boches",
+    "Buchendhomme",
+    "Burchell",
+    "Cagny",
+    "Capt",
+    "Carrousel",
+    "Catholique",
+    "Chacrise",
+    "Charlespont",
+    "Charmesneuil",
+    "Chasseur",
+    "Coppet",
+    "Courcelles",
+    "Coutroy",
+    "Cugny",
+    "Dardanelles",
+    "Dickebusch",
+    "Dooty",
+    "Droizy",
+    "Elton",
+    "Etes",
+    "Evangelisch",
+    "Ficklest",
+    "Gabrielle",
+    "Gallieni",
+    "Gandeloup",
+    "Gardiner",
+    "Gorsse",
+    "Gracechurch",
+    "Gulule",
+    "Hadr",
+    "Hartennes",
+    "Hesdigneul",
+    "Heureux",
+    "Hospic",
+    "Howth",
+    "Huntley",
+    "Ihnen",
+    "Impur",
+    "Indiscret",
+    "Ja",
+    "Jenlain",
+    "Joli",
+    "Katholisch",
+    "Kekk",
+    "Kommen",
+    "Logis",
+    "Longpoint",
+    "Lutetia",
+    "Lyonnais",
+    "Mairie",
+    "Malaprop",
+    "Maleysh-Kulloolum",
+    "Marseillais",
+    "Matilde",
+    "Maurois",
+    "Mery",
+    "Midden",
+    "Monarque",
+    "Montpichet",
+    "Morgue",
+    "Moroccan",
+    "Moroccans",
+    "Nanteuil",
+    "Nubians",
+    "Orams",
+    "Ozeley",
+    "Pertuis",
+    "Philippin",
+    "Philosophe",
+    "Pierrefonds",
+    "Ponto",
+    "Preceptory",
+    "Provencial",
+    "Rembrandtish",
+    "Restauré",
+    "Rémy",
+    "Saacy",
+    "Salaam",
+    "Savoie",
+    "Schuster",
+    "Serches",
+    "Tidworth",
+    "Tournau",
+    "Troisville",
+    "Tuileries",
+    "Veuve",
+    "Villereau",
+    "Villerspol",
+    "Whew",
+    "Wildbad",
+    "acidities",
+    "akimbo",
+    "almanack",
+    "artiflot",
+    "artilleur",
+    "aul",
+    "barouchelandeau",
+    "beetroot-foliage",
+    "biggish",
+    "bivouac",
+    "bivouacking",
+    "black-mudded",
+    "blob",
+    "bogged",
+    "brevet",
+    "bulletin",
+    "camarade",
+    "caravel",
+    "caricaturish",
+    "casserole",
+    "chasseur",
+    "chasseurs",
+    "chassuer",
+    "choom",
+    "coldish",
+    "comprends",
+    "concours",
+    "cooldna",
+    "coomfort",
+    "corn-stook",
+    "cornette",
+    "couldna",
+    "crupper",
+    "cuirassier",
+    "cuirassiers",
+    "cultivateur",
+    "curligigs",
+    "cuvette",
+    "daintest",
+    "detrained",
+    "devilment",
+    "didna",
+    "dilapidation",
+    "dirtiness",
+    "disturbin",
+    "douche",
+    "douches",
+    "doute",
+    "duvets",
+    "eether",
+    "ennuie",
+    "entrained",
+    "escritore",
+    "estaminet",
+    "exposin",
+    "faim",
+    "fantassin",
+    "farmstead",
+    "fauteuil",
+    "flanc",
+    "floury",
+    "footfalls",
+    "fortalice-hospice",
+    "frankest",
+    "fusty",
+    "gangrened",
+    "garderai",
+    "gentlier",
+    "gourmandises",
+    "grenier",
+    "grime",
+    "hadna",
+    "hame",
+    "hoondred",
+    "impregnably",
+    "impur",
+    "insinuez",
+    "iver",
+    "ja",
+    "jalousin",
+    "jolie",
+    "kilometre",
+    "know'd",
+    "laddy",
+    "lagged",
+    "litre",
+    "medalled",
+    "meerschaum",
+    "meridional",
+    "midden",
+    "mither",
+    "monkeyish",
+    "mortuary",
+    "mousey",
+    "mudded",
+    "nane",
+    "nerveuse",
+    "noo",
+    "onise",
+    "oozy",
+    "opaline",
+    "orderlies",
+    "orientated",
+    "outcrop",
+    "overdue",
+    "overfed",
+    "palimpsest",
+    "perky",
+    "perr-haps",
+    "persiennes",
+    "pharmacie",
+    "philosophe",
+    "pinky",
+    "pirtly",
+    "pittilessly",
+    "poilu",
+    "porcelaine",
+    "prelatical",
+    "priestless",
+    "privacies",
+    "promener",
+    "quelqu",
+    "quelque",
+    "riderless",
+    "rouge-pantalon",
+    "sanctuaried",
+    "selon",
+    "sidewards",
+    "skrapnel",
+    "slobber",
+    "snappish",
+    "soigner",
+    "soldat",
+    "somnambulance",
+    "sonless",
+    "spectatorship",
+    "splattered",
+    "sprechen",
+    "squatted",
+    "squealin",
+    "sunfall",
+    "superadd",
+    "swampish",
+    "threnody",
+    "tressle",
+    "tricolore",
+    "tricoteuses",
+    "trooble",
+    "troobled",
+    "tryin",
+    "unlit",
+    "usines",
+    "varra",
+    "verstehe",
+    "villafied",
+    "voulez",
+    "wasna",
+    "weazened",
+    "wi",
+    "wiedersehen",
+    "withy-beds",
+    "woodpecker",
+    "wordier",
+    "wouldna",
+    "wull",
+    "yoong"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 61987,
+    "unknown": 120,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8313,
+      "tesseract": 91
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 38
+      },
+      "completeness": {
+        "ocr2Words": 61930,
+        "shortLeaves": [],
+        "leavesLostText": [
+          6
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 61987,
+        "ratio": 1.0009,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 61987,
+        "unread": 120,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 61945,
+        "unread": 119,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "fr": {
+        "name": "French",
+        "words": 42,
+        "unread": 1,
+        "readByList": 6,
+        "readRate": 0.9762
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      315
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 266,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D280: New York: Longmans, Green, 1918 (catalog record, unchecked); read the title page before using the credit"
+}

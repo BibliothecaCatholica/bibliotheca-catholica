@@ -1,0 +1,3 @@
+ia-englishpoemsric00huttgoog 49f4c2ce88e0 43866 words, read rate 99.69%, 13 repairs, 113 flagged
+WARNING ia-englishpoemsric00huttgoog: the output has 43866 words, OCR-2 read 43812 (100.1%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: [9, 255]; leaves where OCR-2 read a run of words that the chosen lines do not have: [8, 9, 20, 255, 257]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-englishpoemsric00huttgoog: 2 lines that look like body text were taken out as a running head or page number, on leaves [251, 253] (first: '36 Essex Street, W.C.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

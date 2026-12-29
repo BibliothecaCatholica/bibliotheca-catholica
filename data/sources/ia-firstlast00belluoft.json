@@ -1,0 +1,1367 @@
+{
+  "id": "ia-firstlast00belluoft",
+  "kind": "ocr-transcription",
+  "title": "First and Last",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "firstlast00belluoft",
+      "url": "https://archive.org/details/firstlast00belluoft",
+      "year": 1911,
+      "publisher": "London : Methuen",
+      "ocr": "firstlast00belluoft_djvu.xml",
+      "ocrSha256": "77490af28d365c3e69f51cc18c2cf98848e983f9f3ce671abf131549dc780972",
+      "leaves": [
+        0,
+        333
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8972,
+          "tesseract": 36
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (36 of 9008 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 69262,
+  "unknownWords": 307,
+  "readRate": 0.9956,
+  "flaggedBlocks": 187,
+  "flagged": [
+    {
+      "block": 21,
+      "words": [
+        "^Sf5"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "capstan",
+        "capstan",
+        "capstan"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "ratchet"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "jib"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "landfall"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Aldborough,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Reveillon",
+        "Frocot,",
+        "Frocot",
+        "tauten",
+        "Frocot"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Nobilitas,\""
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "twiddly",
+        "propedy"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "horripilised",
+        "uncials",
+        "uncials"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Dolichocephalics"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Rocquefort:",
+        "Camernbert,",
+        "Parmesan,",
+        "rancid",
+        "Parmesan.",
+        "Parmesan"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "creamy",
+        "chalky",
+        "Dunlop"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Quesnoy",
+        "Engrace,",
+        "Tardets,",
+        "Limburg,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "quandary"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "dinars"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "speechifying"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "dinars.\""
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "investors"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "speedometer.\""
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "speedometer"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "baggy",
+        "speedometer"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "speedometer",
+        "magneto.",
+        "magneto"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "deteriorates"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "deteriorates,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "speedo-meter"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "bevel",
+        "Conkling"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "parabolic"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "so'm"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Camion's"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Fusionary",
+        "Stannaries.",
+        "Fusionary"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Analyist."
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Cotswolds,",
+        "Malverns;",
+        "Delamere",
+        "Beeston,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "tunnelling"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "landfall"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "glacis",
+        "Cotswold,"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Cotswold",
+        "Malvern"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Beeston",
+        "Delamere."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Glossop,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "wildtalk"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "investors."
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "inherit-ance—I"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "corpuscular"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "parabolic"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "momeni,"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "canalize"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Thermidor,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "schoolman,",
+        "integrate"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Thibaut,"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Benevente,",
+        "Sahagun.",
+        "Sahagun"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Sahagun)"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Argonne"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Dumouriez,",
+        "Botidoux,",
+        "Massenback,"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "deadest"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Chil-li"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Menehould."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Hougoumont"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "underestimating,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "dunderheads"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "topographer"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Itius"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "followable",
+        "Stane"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Timgad",
+        "Laimboesis."
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Barnato"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "to-day,while"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Rait's"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Grenewey's",
+        "Blackie's"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Jemappes."
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Trebbia"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "underbrush"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "shoeless,"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "drummer;"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Cerdagne.",
+        "Cerdagne,"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "crystallize,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Dourlers;"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Dourlers,",
+        "Dourlers"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Pierrat's"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "self-apprecia-tion"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Coruila,",
+        "Coruiia",
+        "glutinous"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "parium"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Prevost,"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Brazza"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Stockport;"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Rousillon,"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Cheviot"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Aumale",
+        "Bresle",
+        "Pontorson,",
+        "Couesnon,",
+        "Neufchatel,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Cherbourg,",
+        "Bresle",
+        "Bresle",
+        "Couesnon,"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Visigothic"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "metalled",
+        "draughtsmen",
+        "woodreeve,"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "ridgeway",
+        "Streatley"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Foreland,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "silt,"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Brede."
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "jiotence,",
+        "echelon."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "thefashion",
+        "Quadrille.\"",
+        "hemispherical"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "glacis",
+        "epaulements,",
+        "galvon",
+        "synchrony"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Berkhampstead."
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "mano2uvres"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "palimpsest."
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "alignment,",
+        "Estree,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Yvetot"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Itius,",
+        "Domqueur,",
+        "Novelle",
+        "Novelle-en-Chaussee,",
+        "Novelle",
+        "Estree"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Estree"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Roye",
+        "Choisy,"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "alignment,",
+        "Vermand,",
+        "Vermand",
+        "Vermand",
+        "Nervii,",
+        "Vermand."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Mono-motopa,"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Monomotopan"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Monomotopan"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Monomotopa,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Monomotopa",
+        "Monomotopans"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "intempestive"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "prong",
+        "hoick",
+        "impounded",
+        "hostelries"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "sequin"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Monomotopa"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Monomotopan"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Monomotopan"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "créme"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "snowdrift",
+        "Setif",
+        "Batna:"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Aragonese"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "\"Depeche\""
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Pamplona,"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "intermarried,"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "scapegoat;"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Stodge"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "tippet"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Valparaiso"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Trasimene."
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Eure;",
+        "Eure",
+        "Louviers",
+        "Anet,",
+        "unclimbable"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Guadarama"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Tarbes.",
+        "Tarbes",
+        "Oberland",
+        "plateaux",
+        "Foreze",
+        "Limagne,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Aubusson,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Nevada,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Andorra,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Phoceans,"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Jedburgh,",
+        "Vac.",
+        "Bocardo"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Arun"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "culvert,",
+        "culvert"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "Whernside",
+        "Ingleborough",
+        "Ayr.",
+        "Malham"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Plinlimmon,",
+        "Llygnant,",
+        "Rheidol,"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "estopper"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Cuirassiers."
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "canteen-wagon",
+        "Massenbach",
+        "Grandpre",
+        "Mack"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "slighest",
+        "sappers."
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "pompoms"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Picquart's"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "biplane,",
+        "Bleriot",
+        "monoplane"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "im-aginaries"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "permeation",
+        "flatways,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "alignment,"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "metalled"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Nervii,"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "endur.",
+        "Roncesvalles,",
+        "Tenedos.",
+        "tel"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "saigement",
+        "Ceux",
+        "fantaisie",
+        "Sera",
+        "envers",
+        "Tousjours",
+        "acheveront",
+        "quelque"
+      ],
+      "n": 10
+    },
+    {
+      "block": 663,
+      "words": [
+        "contraband"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "contraband"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "contraband",
+        "Andorra,"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "slop"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "phosphates",
+        "phosphates;"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "piquet?"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Piquet"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Thermo-dynamics."
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Vidame.\""
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Vidame",
+        "Vidame"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "chasse,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "foible),"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "Itian"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "Cadwalla."
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "Spithead"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "Calshott"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Burgage-tenure,"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "vagary",
+        "Wringland,"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "nastiness."
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "landfall,"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "landfalls"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Meudon."
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "twoyears"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "Meudon",
+        "Meudon:"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Guadarrama,",
+        "Tuolumne"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "roominess"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Egdean"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Whitney,",
+        "Fussyites,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "brume;"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "metalled,"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "Whitney,"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "'tisn't"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "Where'd"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "sma*tfmr*m***"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Rait",
+      "reading": "Rat"
+    },
+    {
+      "ocr": "a^d",
+      "reading": "ad"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    }
+  ],
+  "text": "data/texts/ia-firstlast00belluoft.txt",
+  "sha256": "62e4635838cdf75b69579158f4ae168cfbb7c6c466680037b11a16bd984cc72a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 69262,
+    "unknown": 307,
+    "readRate": 0.9956,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8972,
+      "tesseract": 36
+    },
+    "scripts": {
+      "latin": {
+        "words": 69262,
+        "unread": 307,
+        "readRate": 0.9956
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69254,
+        "unread": 307,
+        "readByList": 0,
+        "readRate": 0.9956
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      333
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D148: London: Methuen, 1911 (catalog record, unchecked); read the title page before using the credit"
+}

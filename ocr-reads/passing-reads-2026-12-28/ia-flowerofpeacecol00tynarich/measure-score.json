@@ -1,0 +1,141 @@
+{
+ "edition": "ia-flowerofpeacecol00tynarich",
+ "ia": "flowerofpeacecol00tynarich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 12645,
+  "unknown": 58,
+  "readRate": 0.9954,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2259,
+   "tesseract": 27
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "completeness": {
+    "ocr2Words": 12726,
+    "shortLeaves": [
+     13
+    ],
+    "leavesLostText": [
+     13
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 12645,
+    "ratio": 0.9936,
+    "leavesMissingRuns": [
+     13
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 12645,
+    "unread": 58,
+    "readRate": 0.9954
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 12645,
+    "unread": 58,
+    "readByList": 0,
+    "readRate": 0.9954
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   123
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized by the Internet Archive"
+   ]
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 1,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "footfall": 3,
+  "daisied": 3,
+  "Whisht": 2,
+  "ambergris": 2,
+  "Deirdre": 2,
+  "Maeve": 2,
+  "bogland": 2,
+  "UC-NRLF": 1,
+  "IVIicrosoft": 1,
+  "gJ": 1,
+  "rrureiJ": 1,
+  "tAe": 1,
+  "jbmjc": 1,
+  "Encrimsoned": 1,
+  "hollies": 1,
+  "starward": 1,
+  "shepherdmen": 1,
+  "hautboys": 1,
+  "dronken-deep": 1,
+  "miniver": 1,
+  "Crucifige": 1,
+  "Lordkin": 1,
+  "Birdkin": 1,
+  "Holydom": 1,
+  "neediest": 1,
+  "Dearlings": 1,
+  "manchet-ends": 1,
+  "marrowy": 1,
+  "tear-bedrowned": 1,
+  "alack": 1,
+  "PhyUis": 1,
+  "Prue": 1,
+  "milkless": 1,
+  "starshine": 1,
+  "growest": 1,
+  "ashine": 1,
+  "swound": 1,
+  "mirk": 1,
+  "Heartsease": 1,
+  "Mak'st": 1,
+  "mak'st": 1,
+  "Artizan": 1,
+  "nectarine": 1,
+  "ruddier": 1,
+  "posies": 1,
+  "giddily": 1,
+  "overdue": 1,
+  "I99x": 1,
+  "ft": 1
+ }
+}

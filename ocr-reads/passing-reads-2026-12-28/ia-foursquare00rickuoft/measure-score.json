@@ -1,0 +1,144 @@
+{
+ "edition": "ia-foursquare00rickuoft",
+ "ia": "foursquare00rickuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29792,
+  "unknown": 56,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2743,
+   "tesseract": 13
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 159
+   },
+   "completeness": {
+    "ocr2Words": 29661,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 29792,
+    "ratio": 1.0044,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 29792,
+    "unread": 56,
+    "readRate": 0.9981
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29789,
+    "unread": 56,
+    "readByList": 0,
+    "readRate": 0.9981
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   115
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "dence": 4,
+  "akrasia": 2,
+  "facias": 2,
+  "misologus": 1,
+  "Lucanian": 1,
+  "gymnast": 1,
+  "cardo": 1,
+  "underdoing": 1,
+  "embruing": 1,
+  "hindquarters": 1,
+  "ablundering": 1,
+  "aslumbering": 1,
+  "hipped": 1,
+  "overeat": 1,
+  "dyspetic": 1,
+  "conterminous": 1,
+  "spirituous": 1,
+  "vie-toria": 1,
+  "enkrateia": 1,
+  "sq": 1,
+  "pleuro-pneumonia": 1,
+  "Owenites": 1,
+  "thumos": 1,
+  "nudges": 1,
+  "sepulcrum": 1,
+  "puellae": 1,
+  "inclytae": 1,
+  "timiditate": 1,
+  "Theages": 1,
+  "pule": 1,
+  "cowardliness": 1,
+  "internis": 1,
+  "Connecticut": 1,
+  "volenti": 1,
+  "injuria": 1,
+  "res-titutive": 1,
+  "restitutive": 1,
+  "eral": 1,
+  "prescind": 1,
+  "caudatum": 1,
+  "wardship": 1,
+  "reipublicae": 1,
+  "religens": 1,
+  "lego": 1,
+  "prayerless": 1,
+  "atrophy": 1,
+  "subsidized": 1,
+  "boggles": 1,
+  "subsidize": 1,
+  "subsidizing": 1,
+  "plexus": 1
+ }
+}

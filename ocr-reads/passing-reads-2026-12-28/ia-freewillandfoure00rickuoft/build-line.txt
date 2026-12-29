@@ -1,0 +1,2 @@
+ia-freewillandfoure00rickuoft 42ba779082c0 67919 words, read rate 99.52%, 17 repairs, 147 flagged
+WARNING ia-freewillandfoure00rickuoft: the output has 67919 words, OCR-2 read 67547 (100.6%); leaves with much less text than OCR-2: [232]; leaves with 20 or more words of OCR-2's text missing from the output: [232]; leaves where OCR-2 read a run of words that the chosen lines do not have: [0, 22, 24, 26, 134, 232]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

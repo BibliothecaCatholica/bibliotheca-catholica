@@ -1,0 +1,1088 @@
+{
+  "id": "ia-englishpoemsric00huttgoog",
+  "kind": "ocr-transcription",
+  "title": "The English Poems of Richard Crashaw",
+  "author": "Richard Crashaw",
+  "rights": "Public domain in the USA. First published 1901; the scanned printing is of 1901.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "englishpoemsric00huttgoog",
+      "url": "https://archive.org/details/englishpoemsric00huttgoog",
+      "year": 1901,
+      "publisher": "Methuen",
+      "ocr": "englishpoemsric00huttgoog_djvu.xml",
+      "ocrSha256": "aa73622c5ee707445cd374baf94dbd55e6cd2f978b2d6da18cffd8c98fb6bbca",
+      "leaves": [
+        1,
+        258
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7150,
+          "tesseract": 190
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 183 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (190 of 7340 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 43866,
+  "unknownWords": 137,
+  "readRate": 0.9969,
+  "flaggedBlocks": 113,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Hoty",
+        "wm^n^m-w^—m^",
+        "Xt,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Gt+igL.",
+        "HmAc-J:",
+        "PtJU",
+        "Csc*"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "d'Herode."
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "TW\"W»P^"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Shel-ford,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Grosart's"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "sow'st,"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "violU."
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Nuzzel'd"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "AnthojpermuMy"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "med'cinable",
+        "ypu."
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "wanton'st"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "*tice1"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "tearme,1"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "had'st"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Jbrought'st"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Hiro,,"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Mother-maid,.Then"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "saveus"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "transferr'd"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "quelPd"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "pronounc'd",
+        "panegyris.1"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "shrillest"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "dawn'd"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Embosom*"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "rev'rend"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "stall'd",
+        "horn'd"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "idolising"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "calPd"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Parthenope,1"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "burnish'd"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "gain'dst"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "xiu"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "exprest."
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "nimblest"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "o'ertakes,"
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "Thyestes"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "Medsea,"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "tim&d"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "Lestrigonians6"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Mezentius,10"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Pherae,"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "Phalaris,1",
+        "Ochus,2",
+        "Ezelinus,3"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Eccelino"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "sleep'st"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "o'ermastering"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Transumed,2"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "docu"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "ransom'd"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "couch'd"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "seek'st"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Ble$t"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "wheresoe'er"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "rivall'd"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "activ'st"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "T_J"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "Solvet",
+        "sseclum"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "reck'ning"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "lrtJTJunejQwn",
+        "cajLfiiflh,",
+        "J^pve"
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "absolvfsti,"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "should'st"
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "Heaven-besiegéd"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "aery"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "'t^T'HAT",
+        "Heavenentreated"
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        "burthen'd"
+      ]
+    },
+    {
+      "block": 1166,
+      "words": [
+        "ProaigaL"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "spak'st"
+      ]
+    },
+    {
+      "block": 1191,
+      "words": [
+        "turn'st"
+      ]
+    },
+    {
+      "block": 1213,
+      "words": [
+        "thou'rt"
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "Was't"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "Giv'st"
+      ]
+    },
+    {
+      "block": 1239,
+      "words": [
+        "trimm'st"
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "rous",
+        "unstain'd"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "occafions",
+        "Colledge",
+        "defidiosus"
+      ]
+    },
+    {
+      "block": 1294,
+      "words": [
+        "Mofeley,"
+      ]
+    },
+    {
+      "block": 1302,
+      "words": [
+        "perch'd"
+      ]
+    },
+    {
+      "block": 1304,
+      "words": [
+        "ripen'd"
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "obsequy;",
+        "grutch,3"
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "ru'th,"
+      ]
+    },
+    {
+      "block": 1339,
+      "words": [
+        "\\jPor"
+      ]
+    },
+    {
+      "block": 1349,
+      "words": [
+        "verypopular"
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "feign'd,"
+      ]
+    },
+    {
+      "block": 1361,
+      "words": [
+        "fill'd"
+      ]
+    },
+    {
+      "block": 1372,
+      "words": [
+        "Stopp'd"
+      ]
+    },
+    {
+      "block": 1377,
+      "words": [
+        "exprest"
+      ]
+    },
+    {
+      "block": 1379,
+      "words": [
+        "wish'd"
+      ]
+    },
+    {
+      "block": 1445,
+      "words": [
+        "unfeign'd",
+        "curtain'd"
+      ]
+    },
+    {
+      "block": 1454,
+      "words": [
+        "wheresoe'er"
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "TTi",
+        "fimlii",
+        "|fi>"
+      ]
+    },
+    {
+      "block": 1464,
+      "words": [
+        "orizons,1"
+      ]
+    },
+    {
+      "block": 1473,
+      "words": [
+        "Howe'er"
+      ]
+    },
+    {
+      "block": 1478,
+      "words": [
+        "V>x***v*"
+      ]
+    },
+    {
+      "block": 1483,
+      "words": [
+        "fill'd,"
+      ]
+    },
+    {
+      "block": 1495,
+      "words": [
+        "mean'st"
+      ]
+    },
+    {
+      "block": 1505,
+      "words": [
+        "lay'st"
+      ]
+    },
+    {
+      "block": 1522,
+      "words": [
+        "May'st",
+        "may'st"
+      ]
+    },
+    {
+      "block": 1539,
+      "words": [
+        "wat'ry"
+      ]
+    },
+    {
+      "block": 1562,
+      "words": [
+        "wing'd"
+      ]
+    },
+    {
+      "block": 1576,
+      "words": [
+        "sufFer'd",
+        "high'st"
+      ]
+    },
+    {
+      "block": 1586,
+      "words": [
+        "sugar'd"
+      ]
+    },
+    {
+      "block": 1608,
+      "words": [
+        "nak't,"
+      ]
+    },
+    {
+      "block": 1621,
+      "words": [
+        "Trikka,"
+      ]
+    },
+    {
+      "block": 1623,
+      "words": [
+        "need'st"
+      ]
+    },
+    {
+      "block": 1624,
+      "words": [
+        "provok'st"
+      ]
+    },
+    {
+      "block": 1632,
+      "words": [
+        "tun&d"
+      ]
+    },
+    {
+      "block": 1661,
+      "words": [
+        "Hybla's"
+      ]
+    },
+    {
+      "block": 1662,
+      "words": [
+        "thou'rt"
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "HaiJ,"
+      ]
+    },
+    {
+      "block": 1673,
+      "words": [
+        "Hear'st"
+      ]
+    },
+    {
+      "block": 1691,
+      "words": [
+        "hid'st"
+      ]
+    },
+    {
+      "block": 1696,
+      "words": [
+        "mak'st",
+        "turn'st"
+      ]
+    },
+    {
+      "block": 1735,
+      "words": [
+        "Dumdum,"
+      ]
+    },
+    {
+      "block": 1736,
+      "words": [
+        "Adatnson’"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "xxui",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "LlBRO",
+      "reading": "LiBRO"
+    },
+    {
+      "ocr": "XLVIl",
+      "reading": "XLVIi"
+    },
+    {
+      "ocr": "firecl",
+      "reading": "fired"
+    },
+    {
+      "ocr": "agecl",
+      "reading": "aged"
+    },
+    {
+      "ocr": "i^x",
+      "reading": "ix"
+    },
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "Ricu",
+      "reading": "Rich"
+    }
+  ],
+  "text": "data/texts/ia-englishpoemsric00huttgoog.txt",
+  "sha256": "49f4c2ce88e0e3977893640498cc43db034dc43094cfaf1e51defcb11718d9cf",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abico",
+    "Agylla",
+    "Alexias",
+    "Borean",
+    "Bove",
+    "Budgebudge",
+    "Cantabo",
+    "Charicleia",
+    "Chariclia",
+    "Confutatis",
+    "Crafhaw",
+    "Cytherea",
+    "Drest",
+    "Ecelin",
+    "Eothen",
+    "Euphormione",
+    "Georgica",
+    "Gere",
+    "Gidding",
+    "Gladding",
+    "Groome",
+    "Grosart",
+    "Heav'n",
+    "Hebe's",
+    "Hephaestos",
+    "Hymen",
+    "Hyperborean",
+    "Itys",
+    "Kingsfield",
+    "Lavengro",
+    "Learn'd",
+    "Lethean",
+    "Libyan",
+    "Lycaon",
+    "Mageris",
+    "Matheson",
+    "Morpheus",
+    "Moseley",
+    "Mulligatawney",
+    "NQN-RECEIPT",
+    "Nail'd",
+    "Nanus",
+    "Nuzzled",
+    "O'erlook",
+    "Palotta",
+    "Peterhouse",
+    "Phaethon",
+    "Pharoan",
+    "Phereus",
+    "Phineus",
+    "Ponto",
+    "Poseth",
+    "Pour'd",
+    "Proco",
+    "Ravish'd",
+    "Recordare",
+    "Ringsfield",
+    "Salvatorem",
+    "Schinis",
+    "Scironian",
+    "Scyron",
+    "Shelford",
+    "Sibylla",
+    "Sidneian",
+    "Sophy",
+    "Sospetto",
+    "Stanninow",
+    "Strage",
+    "Syren",
+    "Taffeta",
+    "Tereus",
+    "Therodamas",
+    "Thyrsis",
+    "Tityrus",
+    "Trispar",
+    "Tutin",
+    "Untouch'd",
+    "Zephyrus",
+    "acribus",
+    "addictis",
+    "agas",
+    "arm'd",
+    "astonish'd",
+    "balsamea",
+    "beguilest",
+    "bellow'd",
+    "betray'd",
+    "bloomy",
+    "blubber'd",
+    "cayenne",
+    "cheatest",
+    "chokt",
+    "chymic",
+    "compell'd",
+    "contentful",
+    "cremer",
+    "crost",
+    "damp'd",
+    "deflower",
+    "deign'd",
+    "descrier",
+    "dress'd",
+    "drest",
+    "drown'd",
+    "eclips'd",
+    "egad",
+    "enrich'd",
+    "epode",
+    "euphuism",
+    "exaudisti",
+    "fasto",
+    "feverous",
+    "fix'd",
+    "flatter'd",
+    "floodgate",
+    "foamy",
+    "forepast",
+    "frisk",
+    "frondi",
+    "gingle",
+    "huntress",
+    "hurl'd",
+    "in't",
+    "is't",
+    "joy'd",
+    "judicetur",
+    "kist",
+    "languishments",
+    "latronem",
+    "lik'st",
+    "list'ning",
+    "lour",
+    "lours",
+    "lubric",
+    "maledictis",
+    "meanders",
+    "miss'd",
+    "nemorum",
+    "oblationem",
+    "on't",
+    "oppress'd",
+    "opprest",
+    "oraculous",
+    "patronum",
+    "payedst",
+    "perenni",
+    "perish'd",
+    "perspicil",
+    "plough'd",
+    "pour'd",
+    "quenchless",
+    "rank'd",
+    "ravish'd",
+    "rogaturus",
+    "scriptus",
+    "silvis",
+    "sluttish",
+    "sluttishness",
+    "snatch'd",
+    "snatcht",
+    "snow-capt",
+    "soe'er",
+    "sourest",
+    "stray'd",
+    "strow",
+    "strowes",
+    "strows",
+    "suck'd",
+    "supprest",
+    "unlock'd",
+    "unsearch'd",
+    "untouch'd",
+    "upon't",
+    "venging",
+    "vex'd",
+    "vext",
+    "vow'd",
+    "wash'd",
+    "wav'd",
+    "weighedst",
+    "whisper'd",
+    "wizened",
+    "woo'd"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 43866,
+    "unknown": 137,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7150,
+      "tesseract": 190
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 39
+      },
+      "completeness": {
+        "ocr2Words": 43812,
+        "shortLeaves": [],
+        "leavesLostText": [
+          8,
+          9,
+          20,
+          255,
+          257
+        ],
+        "leavesOutOfOrder": [
+          197
+        ],
+        "outputWords": 43866,
+        "ratio": 1.0012,
+        "leavesMissingRuns": [
+          9,
+          255
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 43865,
+        "unread": 137,
+        "readRate": 0.9969
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 43852,
+        "unread": 137,
+        "readByList": 0,
+        "readRate": 0.9969
+      },
+      "la": {
+        "name": "Latin",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      1,
+      258
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 183,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E046: London: Methuen, 1901; confirm on the title page"
+}

@@ -1,0 +1,149 @@
+{
+ "edition": "ia-familiarinstruct01seguuoft",
+ "ia": "familiarinstruct01seguuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 104523,
+  "unknown": 61,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 10920,
+   "tesseract": 192
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 414
+   },
+   "completeness": {
+    "ocr2Words": 103782,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     76
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 104523,
+    "ratio": 1.0071,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 104523,
+    "unread": 61,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 104509,
+    "unread": 61,
+    "readByList": 0,
+    "readRate": 0.9994
+   },
+   "fr": {
+    "name": "French",
+    "words": 14,
+    "unread": 0,
+    "readByList": 3,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   287
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "omelets": 3,
+  "Atger": 2,
+  "d'hdte": 2,
+  "Lareveillere": 2,
+  "Pont-de-Montvert": 2,
+  "Eesurrection": 1,
+  "Ordei": 1,
+  "d'hote": 1,
+  "omelet": 1,
+  "Mouseig-neur": 1,
+  "bSte": 1,
+  "s'evanouit": 1,
+  "imprescriptible": 1,
+  "Sibour": 1,
+  "maternities": 1,
+  "efinite": 1,
+  "ever-laith-ful": 1,
+  "dis-clple": 1,
+  "Lomine": 1,
+  "crucifige": 1,
+  "affix": 1,
+  "provable": 1,
+  "airty-three": 1,
+  "stigmatise": 1,
+  "Lepeaux": 1,
+  "theophilanthropists": 1,
+  "theophilanthropism": 1,
+  "Cheverus": 1,
+  "canonisable": 1,
+  "Mei,possi-dete": 1,
+  "parratum": 1,
+  "Recedite": 1,
+  "male-dicti": 1,
+  "judg-tments—“if": 1,
+  "Discedite": 1,
+  "maledicti": 1,
+  "vsnisti": 1,
+  "Arsenus": 1,
+  "Unfor": 1,
+  "othermen": 1,
+  "ucl": 1,
+  "indiscretely": 1,
+  "vinaigre": 1,
+  "conjungo": 1,
+  "libitum": 1,
+  "pecu": 1,
+  "Secours": 1,
+  "affec-tiun": 1,
+  "Kabiles": 1,
+  "Morbleu": 1,
+  "vastates": 1,
+  "brutalises": 1,
+  "illtreats": 1,
+  "deteriorates": 1,
+  "Gonzaque": 1
+ }
+}

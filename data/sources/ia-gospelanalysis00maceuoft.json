@@ -1,0 +1,7430 @@
+{
+  "id": "ia-gospelanalysis00maceuoft",
+  "kind": "ocr-transcription",
+  "title": "An Exposition Of The Gospels Of Ss. Matthew And Mark",
+  "author": "John MacEvilly",
+  "rights": "Public domain in the USA. First published 1898; the scanned printing is of 1898.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "gospelanalysis00maceuoft",
+      "url": "https://archive.org/details/gospelanalysis00maceuoft",
+      "year": 1898,
+      "publisher": "Dublin : M. H. Gill & Son",
+      "ocr": "gospelanalysis00maceuoft_djvu.xml",
+      "ocrSha256": "342fff7258c5b42104f9d641978e8329793ebf6a511e08af789d434c7e1fe76a",
+      "leaves": [
+        0,
+        701
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 31105,
+          "tesseract": 2574
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (2574 of 33679 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 430758,
+  "unknownWords": 1696,
+  "readRate": 0.9961,
+  "flaggedBlocks": 824,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "^j^tK",
+        "Moib"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "doctrinse",
+        "sanctitatem,",
+        "depulsis",
+        "erroribus",
+        "corruptis",
+        "disseminantur.\"",
+        "Martini,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Bedell,",
+        "MacCarthy,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Gandavensis,",
+        "Patrizzi",
+        "Barradius,",
+        "Burgensis,",
+        "Iprensis,",
+        "Sylveria,",
+        "Martini,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "nia"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "MAcEYILLY."
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Hoeres.",
+        "Ireeneus"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "3rdly."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Nazarean"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "elapseu",
+        "Hacetdama,\""
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Ei-anffeliumotnniereatur0nQ/Laxk.xvi.",
+        "quinon",
+        "obediuni",
+        "Ecangelio,",
+        "pcena*",
+        "dalunt,",
+        "fyc.\"",
+        "metonomy,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 88,
+      "words": [
+        "u-ife"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Tha-mar.\""
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Lyranus"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "egrediciur"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Patrizzi",
+        "Harduin,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Harduin,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Kino-s"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Ἡεῖ"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Levirate"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Josia\",",
+        "Harduin,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "rj",
+        "yei/eo-ts,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "ju-v^areutfcio-Tys",
+        "noverat\""
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Patrizzi",
+        "citato)."
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "celaretur"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Jesuah,",
+        "Jasah,",
+        "Jehosuah,",
+        "Jesuah,",
+        "Jehosuah,",
+        "Jesuah,",
+        "Jehosuah,",
+        "Jehosunh"
+      ],
+      "n": 13
+    },
+    {
+      "block": 174,
+      "words": [
+        "Patrizzi",
+        "2ndly."
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "abscondita",
+        "aspectibus.\"",
+        "molesti",
+        "9ndly."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "carath,",
+        "tLis",
+        "sfalt"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Patrizzi",
+        "/xvT/o-reu^etcr^s,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "lehola"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "andfty"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "resumptive"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "(lorScuV)"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Divinit.",
+        "Alcib.",
+        "Danielis),"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Mattheum)"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Vespasianum;",
+        "Divinit.",
+        "rov"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "sequentes",
+        "latte:"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "velox",
+        "(Sopharini)",
+        "Sanhe-crim",
+        "predictior"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "(xiA-iao-tv)",
+        "Iprensis",
+        "Alluph,"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "πομρανεί"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Herodii"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "(Trpoo-Kwew)",
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "scpeliendum",
+        "Juvencus:",
+        "rcyique",
+        "hominique",
+        "Deoque",
+        "venient",
+        "Arubuni,\"",
+        "Alinsdceds"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "(xp7/x.aTio-$en-es)"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Patrizzi,",
+        "Evangelis.",
+        "Mandiut,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Ozee",
+        "Ozee"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "formidine",
+        "dis-pensatione"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Ozee",
+        "comminueiis"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Typhron",
+        "Josippus;"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "bimatu"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Sahete"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "^VcT'0'",
+        "Josepauf^e",
+        "determi^",
+        "Alexas,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "quarunt",
+        "ranas",
+        "penetralifais",
+        "docibiles"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "ethnarch"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "(xp^fumcrdets"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Nezir,",
+        "Marcionem;"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "(Netzer*}",
+        "Nezir,",
+        "Psade",
+        "Neizer,",
+        "Na£apaios;",
+        "Naçopaios.",
+        "(Netzer}"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Nominator,\""
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "agite,",
+        "(jteT€vo??crav)",
+        "(,*eravoia)",
+        "^ravourf.",
+        "/xcTavocn-e",
+        "\"pcenitentiam",
+        "egissent",
+        "cinere"
+      ],
+      "n": 10
+    },
+    {
+      "block": 295,
+      "words": [
+        "/xcravoeire"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "agite,",
+        "Rhemish",
+        "incu-l"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "JTol-Jiore,",
+        "damans'),",
+        "Heresi"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "camlet,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Jovinianum)"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "tp_tlie_cleansing",
+        "jPrenfr",
+        "Baptis.)",
+        "Donatistas;"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Petilianum),",
+        "lavaeri",
+        "pracursorium.\""
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "(€fouooyoupsevor)",
+        "Acfe",
+        "-ofjth^^le^xixMJ),"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "adjudication,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "(he^separated},",
+        "nfj^hg_pflnplft",
+        "nT*",
+        "\"^'mnt-oLllieir"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "tsedec",
+        "unTjeTicvers;",
+        "E^ngujgans.",
+        "Machabaous,",
+        "vv\\A-"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "\\vnoxttrimll",
+        "junt",
+        "xanct",
+        "cation"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "e^om-eral,",
+        "0aAAertu,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Thej^eoj^lejBejnj^Jh^",
+        "tb^",
+        "JimeJbyjtlie_JLews;",
+        "termjnarked",
+        "loF",
+        "fEeir",
+        "niundam\"",
+        "2ndl\\-,"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "unto_^enance^^^^",
+        "JjigLQl",
+        "whichjthey",
+        "piQperties_pf,",
+        "\"^r^L'^eansed",
+        "Ht",
+        "up~m"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "reach.jth.eJmd^_aii3-Jaipify",
+        "bapjj",
+        "sm_of_J()h_Ti)^but",
+        "shalLconfer",
+        "eflectiTof",
+        "the~nafu?al",
+        "effecfs'andjictiye",
+        "agency_of"
+      ],
+      "n": 10
+    },
+    {
+      "block": 340,
+      "words": [
+        "effect_of_bo^h^ihe].eitteT",
+        "istaken",
+        "^throuo-h",
+        "Baptismum...",
+        "coactor,”",
+        "Hermeneutics,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "sform-alLjuto",
+        "S^jH£with_thejHoly_Ghost."
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "ασβεσῶ",
+        "devorante..."
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "citato)"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "(ovx"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "(SteKwAvtv)",
+        "χρεῖαν",
+        "\\vords",
+        "i_s"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "hetherjMir"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "saiv"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "nosins_to^jconfess,",
+        "afterHis"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "saiv",
+        "saiv\"",
+        "avrov,",
+        "kirn",
+        "euurov,",
+        "\"aperti,",
+        "cceli\""
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Reedeemer."
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "ayarnros"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "u-ritten,"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "avrjxOr)"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Quarantania,\"",
+        "disembogues"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Marcellum;",
+        "Quadriges.,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Permittiiur",
+        "esurire",
+        "tentandi",
+        "proebeatur."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "(£?7<reTai,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "egrediente",
+        "egrediente"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "tentalitis,\""
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Quarautania,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "tempta-iions,"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "heai-cn"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "fy",
+        "tfiou",
+        "(Xarpfva-fii'",
+        "Xarpeia",
+        "Xarpem."
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "(wpoo-Kvnpreis)"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "tenelarum\""
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "emer&n"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "Jordanem."
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Jordanem,",
+        "Jordanem,",
+        "Jordanem."
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "(58ov",
+        "-nja-",
+        "OaXaa-crrjs)."
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Ganda-vensis,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "y>eoph."
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "capiens"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Asmonean"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Pærea,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "and-jnorality,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "metQuaQstances^ut",
+        "s^jlifflifie^as",
+        "MaTthew^ln'detalii^Mw-rfs.",
+        "St^SSthew"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "allat",
+        "oiH'p,",
+        "nnd",
+        "entjirftjj"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "\"aperiem",
+        "maledixit,\"",
+        "cgitc\""
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "arwxor,"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "“radix"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "regnaoimus"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "dclectabuntur"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "''inebriabuntur",
+        "ubertate",
+        "torrente",
+        "voluptatis",
+        "potabis"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "maligno"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "\"fortia",
+        "fortia"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "contrarius"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "rhat"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "forearms,"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "(ovetSto-wcri)."
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "evangelizaverit,\"",
+        "bitumen"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Sitjypva"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Provhels.",
+        "sin£fi",
+        "Haj!ully_yerified",
+        "ancienkjproplmcjes."
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "One__JotS'"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Itgisjustificabuntur",
+        "ingredi"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "2ndly.",
+        "habebis"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Moysem"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "twentyj-three",
+        "of_grievou§_-^2Bl§nt,",
+        "with_the",
+        "of^life,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Gehenna",
+        "Gehenna,",
+        "Toph,",
+        "Toph,"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Beelen"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "(avriSucos),"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "luent,”"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "perfecisse",
+        "sacrilegiuem",
+        "vidatur",
+        "supplicio",
+        "Imandment;"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "pepigi",
+        "cogitarem",
+        "rtspicias"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "waj3jiot_commanded.",
+        "jierm^e^jgfc^Terated",
+        "LawVse^ix^^.",
+        "casó-m-merf/",
+        "Jgnile\\"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "la^ter^restrictiiig",
+        "ihe^pjiviLfigejif",
+        "o^Suttery"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "2ndly.",
+        "ivorce",
+        "heelf",
+        "biitjtQ-aekitatnaands",
+        "theJU",
+        "pi",
+        "3rdly.",
+        "marriageT"
+      ],
+      "n": 12
+    },
+    {
+      "block": 613,
+      "words": [
+        "givin",
+        "unh^^sh^wa^jiaxrj£dJa__another;"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Carriere"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "vinculum"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "thorum,",
+        "'^horume^nensam",
+        "cjmseB",
+        "ae:e_G0mract,"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "sas"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "vinculu"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "assertonj"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "jurabis.\""
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "2ndly,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "fyl'&liFS^h,!",
+        "in^fa^tifr.",
+        "iniudament,",
+        "atuLju^ijl^M^\""
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Wickliffe.",
+        "“Juravit"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "ceptive",
+        "Marcellinum",
+        "dealbate,”’"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "(ayyapevoe).",
+        "(anyariaverit],",
+        "(angar,",
+        "Persic,",
+        "angari,",
+        "(ayyapos)"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Reagh,"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Reagh,"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "tary"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "ao-Trao-^o-flc,",
+        "osculo"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "7rep«rcrov,"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "videant"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "(airc^cwo-i)"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Kitto's"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "(fixrXoyricnrre},",
+        "pernoctavit"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "ignoranti;",
+        "Matthei)."
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "prateritis,",
+        "prcesentibus,"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "seculorum\""
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "facitis"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "signi,",
+        "signi,",
+        "signi",
+        "signi",
+        "signi",
+        "signi,"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Jacta",
+        "enutriet",
+        "ccelo,\"",
+        "super-altetur",
+        "justissima,",
+        "amabilissima"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "(CTTIOVO-IOI/)",
+        "supersub",
+        "“supersubstantialis,”",
+        "\\vhatisnecessaryfor",
+        "jussu",
+        "Damasi",
+        "emovcnov,",
+        "quotidianum"
+      ],
+      "n": 11
+    },
+    {
+      "block": 745,
+      "words": [
+        "tempta-ti.m,",
+        "comparctur"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "Gandavensis)",
+        "Enchiridio,"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "adversative"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "Dominicse",
+        "Doctrin.",
+        "sanctiorem",
+        "aX^^cos."
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "G-othic,",
+        "Bloomfield",
+        "Matthei,",
+        "Scholz,",
+        "Scholz,",
+        "complut.",
+        "Erasmo,",
+        "Camerario."
+      ],
+      "n": 15
+    },
+    {
+      "block": 752,
+      "words": [
+        "Bloomfield,"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "afavi^ova-i,",
+        "exter-minant,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Bloomfield)"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "thieres"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "Pharisrt-s"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "ἐμων"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "adagial"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "(avOetercLi)",
+        "av6e£cTai."
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Onkelos,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "seeJe.",
+        "Jtnoweth"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "fiepLpva",
+        "<nrmfy.}"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "rejec-ts"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "sudore"
+      ]
+    },
+    {
+      "block": 802,
+      "words": [
+        "(Jansen.",
+        "Gandav.)"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Barradius),"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "ovpavios),"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "soliciti"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "ustice"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "znquirentes"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "(/Aeptjunjcnpe)"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "sudore",
+        "comedes"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "adagial"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "coui-se,"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "adagial,"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "adagial,"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "emereri"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "2ndly,"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "Crescentium,"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Nabi,",
+        "maliynari\"",
+        "Elizeus",
+        "prophctavit,\""
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "sanctimonious",
+        "evtraor-dinary"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "natlt-r.////.v"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "defectu.\""
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Gandavensis)",
+        "cognoscetis",
+        "reflexo;"
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "wao-e"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "rogat,",
+        "duhitat\""
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Marcionem),",
+        "mandatory"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "(SovXos).",
+        "oraslave."
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "venti"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "loj-par/A),"
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "stridor",
+        "dentium.\""
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "reliquimus"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "accommoditio."
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "imputability,",
+        "nasa,",
+        "onera",
+        "portate.\"",
+        "nasa,",
+        "auferre\"",
+        "Forerius"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "(Barradius)"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "O-CKT/AOS,",
+        "AcuAai^,"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "Gergesenes\""
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "ημιν"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "u-atera."
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "€#avpxo-ov,",
+        "cavilled"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "reXon/?;?)",
+        "Mancipes,",
+        "Plancio.",
+        "equitum",
+        "ornamentum",
+        "Reipub-licce.\"",
+        "Theocrytus",
+        "(Theocrytus"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1104,
+      "words": [
+        "ἐλεος",
+        "“volui"
+      ]
+    },
+    {
+      "block": 1113,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1115,
+      "words": [
+        "(TrX^pw/xa),"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "(TTPOO-CKWCI)"
+      ]
+    },
+    {
+      "block": 1137,
+      "words": [
+        "inveteracy",
+        "Kpao-TreSov)",
+        "JUiseus"
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "radix"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "(Kta<f>ov),"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "(vocros),",
+        "(voo-os),",
+        "(uadaxav)."
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "fcnrXayxv^Or],"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "insie-nificant,"
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "Trpwro?,",
+        "(Heresi"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "pracipuus."
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "Iscarioth,",
+        "Iscarioth"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "Garazim,",
+        "Garazim,"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "Garazim"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "JEritis"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "\"Digitus"
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "2ndly.",
+        "tfrdly."
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Gandav.,"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "zonam,"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "sicoi-d"
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "precamini"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "pi-ayer"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "conrcrtetur.\""
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "excussi",
+        "maledictio",
+        "relinquitur.\""
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "(aKepcuoi),"
+      ]
+    },
+    {
+      "block": 1244,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "couiicils\""
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "(o-weSpta)",
+        "G-entile",
+        "(rweSpiov."
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "dence,"
+      ]
+    },
+    {
+      "block": 1259,
+      "words": [
+        "currentis,",
+        "volcntis;",
+        "miserentis"
+      ]
+    },
+    {
+      "block": 1260,
+      "words": [
+        "forearms",
+        "ullus"
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "founchwf-o^'GUjd's"
+      ]
+    },
+    {
+      "block": 1280,
+      "words": [
+        "@ehenua,",
+        "opprobious",
+        "Demoniorum,",
+        "demonia\""
+      ]
+    },
+    {
+      "block": 1302,
+      "words": [
+        "discedite"
+      ]
+    },
+    {
+      "block": 1333,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1352,
+      "words": [
+        "themseJLx£sJ£L-prea,cb,",
+        "wlthojiLHim.",
+        "whatthey"
+      ]
+    },
+    {
+      "block": 1353,
+      "words": [
+        "ium",
+        "operalitur",
+        "ium",
+        "remuneralitur\""
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "infirmatur",
+        "infirmor"
+      ]
+    },
+    {
+      "block": 1359,
+      "words": [
+        "ep^o^tevos,"
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "_miracles^in_theirj3rjjaaace."
+      ]
+    },
+    {
+      "block": 1364,
+      "words": [
+        "anau.",
+        "anauim"
+      ]
+    },
+    {
+      "block": 1366,
+      "words": [
+        "^nndaljjfc",
+        "5^r>rrLjTpfdr",
+        "8pirUual__ruin",
+        "i-oek",
+        "of-scaudal,"
+      ]
+    },
+    {
+      "block": 1372,
+      "words": [
+        "thaV-k*y"
+      ]
+    },
+    {
+      "block": 1376,
+      "words": [
+        "Paranymph.",
+        "-dU^r'-«i-viilue",
+        "hi&..ojficej_not"
+      ]
+    },
+    {
+      "block": 1378,
+      "words": [
+        "Ajigcljl'",
+        "bv__offi£eijnit",
+        "not^by^nat,ure;",
+        "lujld,"
+      ]
+    },
+    {
+      "block": 1387,
+      "words": [
+        "uv^^urdvae",
+        "lea_st__of",
+        "than^John^",
+        "*fc»a\"fcfow^^"
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "Lesser_in",
+        "thejcin^dom\"",
+        "isj^say^younger^than"
+      ]
+    },
+    {
+      "block": 1392,
+      "words": [
+        "infinit-ly"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "(TjvX^Ka^ev),"
+      ]
+    },
+    {
+      "block": 1420,
+      "words": [
+        "wisdjpn\"",
+        "cro^ta,"
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "avnjs),"
+      ]
+    },
+    {
+      "block": 1423,
+      "words": [
+        "debui",
+        "mez",
+        "Gandavensis.)"
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "Corozainites,"
+      ]
+    },
+    {
+      "block": 1439,
+      "words": [
+        "aphonia-urn.\""
+      ]
+    },
+    {
+      "block": 1441,
+      "words": [
+        "Capharnaites."
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "(oV)",
+        "av",
+        "/j-eravorja-av,",
+        "servetur",
+        "av,",
+        "egissent.\""
+      ]
+    },
+    {
+      "block": 1443,
+      "words": [
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 1451,
+      "words": [
+        "liedeemer"
+      ]
+    },
+    {
+      "block": 1452,
+      "words": [
+        "Capharnaites,",
+        "Caphamaites,",
+        "Capharnaites."
+      ]
+    },
+    {
+      "block": 1455,
+      "words": [
+        "Capharnaites."
+      ]
+    },
+    {
+      "block": 1462,
+      "words": [
+        "superexaltetur",
+        "amabilissima"
+      ]
+    },
+    {
+      "block": 1465,
+      "words": [
+        "“Manzfestavi",
+        "exceptive"
+      ]
+    },
+    {
+      "block": 1467,
+      "words": [
+        "(avaTravo-co),"
+      ]
+    },
+    {
+      "block": 1470,
+      "words": [
+        "creare..,"
+      ]
+    },
+    {
+      "block": 1476,
+      "words": [
+        "amatur,",
+        "laboratur;",
+        "laboratur,",
+        "amatur\""
+      ]
+    },
+    {
+      "block": 1492,
+      "words": [
+        "(SeurepoTrpwro)",
+        "TrptaroTrpurrov,",
+        "vpwrra.,",
+        "irpwroTrporrov,",
+        "SeurepoTrpwrov,"
+      ]
+    },
+    {
+      "block": 1493,
+      "words": [
+        "o-a/3/^arots,"
+      ]
+    },
+    {
+      "block": 1507,
+      "words": [
+        "deordination"
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "Ozee"
+      ]
+    },
+    {
+      "block": 1519,
+      "words": [
+        "Gandav.)"
+      ]
+    },
+    {
+      "block": 1533,
+      "words": [
+        "Truptocns,"
+      ]
+    },
+    {
+      "block": 1550,
+      "words": [
+        "Trais,"
+      ]
+    },
+    {
+      "block": 1551,
+      "words": [
+        "\"suscipiam"
+      ]
+    },
+    {
+      "block": 1552,
+      "words": [
+        "ayaTrrjTos),",
+        "(euSo/c^o-ev);"
+      ]
+    },
+    {
+      "block": 1557,
+      "words": [
+        "clamabit\"",
+        "Paraphrast,"
+      ]
+    },
+    {
+      "block": 1559,
+      "words": [
+        "Jrwo-fold"
+      ]
+    },
+    {
+      "block": 1562,
+      "words": [
+        "ovopaTi,",
+        "laio."
+      ]
+    },
+    {
+      "block": 1589,
+      "words": [
+        "Thyaneus,"
+      ]
+    },
+    {
+      "block": 1596,
+      "words": [
+        "£</>#ao-ev,"
+      ]
+    },
+    {
+      "block": 1599,
+      "words": [
+        "contrai-y,"
+      ]
+    },
+    {
+      "block": 1604,
+      "words": [
+        "ejicio",
+        "dcemonia.\""
+      ]
+    },
+    {
+      "block": 1609,
+      "words": [
+        "Gandav.)"
+      ]
+    },
+    {
+      "block": 1615,
+      "words": [
+        "audientis\"",
+        "Gandav."
+      ]
+    },
+    {
+      "block": 1623,
+      "words": [
+        "calumniari.\""
+      ]
+    },
+    {
+      "block": 1625,
+      "words": [
+        "lut",
+        "exceptive"
+      ]
+    },
+    {
+      "block": 1633,
+      "words": [
+        "\"/xerevo^o-av,\"",
+        "austerest"
+      ]
+    },
+    {
+      "block": 1635,
+      "words": [
+        "Meroe,",
+        "Cambyses",
+        "Meroe,",
+        "Meroe"
+      ]
+    },
+    {
+      "block": 1636,
+      "words": [
+        "(ffAeiov),"
+      ]
+    },
+    {
+      "block": 1691,
+      "words": [
+        "recm-ded."
+      ]
+    },
+    {
+      "block": 1692,
+      "words": [
+        "(provej^s}.",
+        "Tfoth",
+        "Jfarshah."
+      ]
+    },
+    {
+      "block": 1696,
+      "words": [
+        "‘‘Familiare",
+        "Palestinis",
+        "jungere\""
+      ]
+    },
+    {
+      "block": 1697,
+      "words": [
+        "•••m^^MMV«*II*w*'lrr**",
+        "2ndly.",
+        "citato.}"
+      ]
+    },
+    {
+      "block": 1701,
+      "words": [
+        "ofparflbolifl-IflMaiflgfl—"
+      ]
+    },
+    {
+      "block": 1702,
+      "words": [
+        "AsajHesaid:",
+        "lanp;nagfij_hftnflTisfl,",
+        "singularjFaYOur^bv",
+        "the\"Evangelical_tjuths,.",
+        "jdJ^hjiuldJmQW^ajidjwhich",
+        "JTtherefore,"
+      ]
+    },
+    {
+      "block": 1707,
+      "words": [
+        "adagial",
+        "through_their"
+      ]
+    },
+    {
+      "block": 1720,
+      "words": [
+        "(/xr^TTore),"
+      ]
+    },
+    {
+      "block": 1721,
+      "words": [
+        "sanatio"
+      ]
+    },
+    {
+      "block": 1727,
+      "words": [
+        "iravros",
+        "aKOUovro?",
+        "rov",
+        "\\oyov",
+        "/SacrtXetas,"
+      ]
+    },
+    {
+      "block": 1728,
+      "words": [
+        "(o-Trapas),"
+      ]
+    },
+    {
+      "block": 1729,
+      "words": [
+        "(o-Trapets),",
+        "seminatus",
+        "lætificantes"
+      ]
+    },
+    {
+      "block": 1733,
+      "words": [
+        "viro^ovr],"
+      ]
+    },
+    {
+      "block": 1735,
+      "words": [
+        "Ageruchia;",
+        "Anman),"
+      ]
+    },
+    {
+      "block": 1746,
+      "words": [
+        "mullitu"
+      ]
+    },
+    {
+      "block": 1754,
+      "words": [
+        "Hine,"
+      ]
+    },
+    {
+      "block": 1763,
+      "words": [
+        "expressive-efrage."
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "Brugensis),"
+      ]
+    },
+    {
+      "block": 1774,
+      "words": [
+        "permanency,"
+      ]
+    },
+    {
+      "block": 1778,
+      "words": [
+        "seah"
+      ]
+    },
+    {
+      "block": 1783,
+      "words": [
+        "parabolic",
+        "parabolic"
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "enigmata",
+        "(chidoth}",
+        "enigmata,",
+        "enigmata,"
+      ]
+    },
+    {
+      "block": 1808,
+      "words": [
+        "desiderabilia",
+        "pretiosum.\"",
+        "topazion\""
+      ]
+    },
+    {
+      "block": 1826,
+      "words": [
+        "Luk;"
+      ]
+    },
+    {
+      "block": 1831,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 1832,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 1837,
+      "words": [
+        "ivFx",
+        "^.rjecorded"
+      ]
+    },
+    {
+      "block": 1855,
+      "words": [
+        "Tetrarchites,",
+        "Ethnarch,"
+      ]
+    },
+    {
+      "block": 1859,
+      "words": [
+        "Sunamis",
+        "(evepyouo-t),"
+      ]
+    },
+    {
+      "block": 1862,
+      "words": [
+        "Macherus,",
+        "Asphaltites,",
+        "Petrea."
+      ]
+    },
+    {
+      "block": 1863,
+      "words": [
+        "Asmoneau"
+      ]
+    },
+    {
+      "block": 1873,
+      "words": [
+        "Macherus,",
+        "Asphaltites,",
+        "Macherus"
+      ]
+    },
+    {
+      "block": 1874,
+      "words": [
+        "Fulvia,"
+      ]
+    },
+    {
+      "block": 1882,
+      "words": [
+        "ivhs-n"
+      ]
+    },
+    {
+      "block": 1885,
+      "words": [
+        "a/covo-as"
+      ]
+    },
+    {
+      "block": 1890,
+      "words": [
+        "Gaulonitis,\"",
+        "Gaulonitis,"
+      ]
+    },
+    {
+      "block": 1891,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 1897,
+      "words": [
+        "diate"
+      ]
+    },
+    {
+      "block": 1905,
+      "words": [
+        "Cophinus",
+        "foenumque",
+        "supellex.\"",
+        "Cophino",
+        "fcenoque",
+        "relicto.\"",
+        "panniers,"
+      ]
+    },
+    {
+      "block": 1906,
+      "words": [
+        "wcret",
+        "TrevraKLa-x^oi,"
+      ]
+    },
+    {
+      "block": 1908,
+      "words": [
+        "parare"
+      ]
+    },
+    {
+      "block": 1912,
+      "words": [
+        "(Patrizzi"
+      ]
+    },
+    {
+      "block": 1936,
+      "words": [
+        "etfoW",
+        "edeXovrws",
+        "icillingly",
+        "(Bloomfield)."
+      ]
+    },
+    {
+      "block": 1937,
+      "words": [
+        "Trpoo-e/cwijcrai/,"
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "Gerasa"
+      ]
+    },
+    {
+      "block": 1951,
+      "words": [
+        "lare-e"
+      ]
+    },
+    {
+      "block": 1974,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1975,
+      "words": [
+        "Cabbala.",
+        "fraternarum",
+        "traditionum.\"",
+        "Pharisaus.\""
+      ]
+    },
+    {
+      "block": 1976,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 1981,
+      "words": [
+        "soiiie__casest",
+        "religion,_if_the",
+        "necessarv_support_of",
+        "((fndly)"
+      ]
+    },
+    {
+      "block": 1989,
+      "words": [
+        "dilexerunt",
+        "mentiti"
+      ]
+    },
+    {
+      "block": 1990,
+      "words": [
+        "(/x,ar^v),"
+      ]
+    },
+    {
+      "block": 1992,
+      "words": [
+        "redargued"
+      ]
+    },
+    {
+      "block": 1994,
+      "words": [
+        "Idolothytes,"
+      ]
+    },
+    {
+      "block": 1998,
+      "words": [
+        "germen"
+      ]
+    },
+    {
+      "block": 2019,
+      "words": [
+        "(cAAiyns),"
+      ]
+    },
+    {
+      "block": 2024,
+      "words": [
+        "circumcisionis\""
+      ]
+    },
+    {
+      "block": 2026,
+      "words": [
+        "(/caAov),"
+      ]
+    },
+    {
+      "block": 2046,
+      "words": [
+        "northerly",
+        "(/aoyytXoXov),"
+      ]
+    },
+    {
+      "block": 2080,
+      "words": [
+        "fermento",
+        "Phariseorum,"
+      ]
+    },
+    {
+      "block": 2096,
+      "words": [
+        "Panium,"
+      ]
+    },
+    {
+      "block": 2104,
+      "words": [
+        "AjDostieship",
+        "(MarFiii.",
+        "JLukejri._14|,"
+      ]
+    },
+    {
+      "block": 2105,
+      "words": [
+        "(oJ^Horos,",
+        "™jT©eoiD",
+        "Sou",
+        "ofthe"
+      ]
+    },
+    {
+      "block": 2106,
+      "words": [
+        "immortalitatem.”"
+      ]
+    },
+    {
+      "block": 2107,
+      "words": [
+        "damonia.\""
+      ]
+    },
+    {
+      "block": 2112,
+      "words": [
+        "ttoujtrtCepJias,",
+        "and_upon.",
+        "I_witt",
+        "-rerpo?,",
+        "Trtrpa^"
+      ]
+    },
+    {
+      "block": 2116,
+      "words": [
+        "(aSoi;.,.",
+        "Fascic"
+      ]
+    },
+    {
+      "block": 2131,
+      "words": [
+        "-pecrflvrepiov,"
+      ]
+    },
+    {
+      "block": 2132,
+      "words": [
+        "ordinai-y",
+        "Ἀκεος"
+      ]
+    },
+    {
+      "block": 2133,
+      "words": [
+        "redargued"
+      ]
+    },
+    {
+      "block": 2145,
+      "words": [
+        "redimit,",
+        "nonredimethomo\""
+      ]
+    },
+    {
+      "block": 2165,
+      "words": [
+        "duorum",
+        "testium"
+      ]
+    },
+    {
+      "block": 2172,
+      "words": [
+        "(e£oSov)"
+      ]
+    },
+    {
+      "block": 2174,
+      "words": [
+        "(KaAoi',",
+        "nescitis",
+        "petatis.\"",
+        "Satiabor"
+      ]
+    },
+    {
+      "block": 2175,
+      "words": [
+        "pom's",
+        "nubem",
+        "ascensum"
+      ]
+    },
+    {
+      "block": 2176,
+      "words": [
+        "aryamyros),",
+        "(ayaTnjTos),",
+        "(ftovoyei^s),",
+        "lya-nrjTos",
+        "/xovoyev^",
+        "ayaryros,"
+      ]
+    },
+    {
+      "block": 2177,
+      "words": [
+        "Aorist"
+      ]
+    },
+    {
+      "block": 2182,
+      "words": [
+        "trans-ligufle,drand"
+      ]
+    },
+    {
+      "block": 2197,
+      "words": [
+        "n-hatxocrer"
+      ]
+    },
+    {
+      "block": 2210,
+      "words": [
+        "redargued"
+      ]
+    },
+    {
+      "block": 2216,
+      "words": [
+        "comprirais,",
+        "elevas,",
+        "ambigimu*.)"
+      ]
+    },
+    {
+      "block": 2220,
+      "words": [
+        "(Avuo-rpe^o/xei'wv),"
+      ]
+    },
+    {
+      "block": 2225,
+      "words": [
+        "Tlu-n"
+      ]
+    },
+    {
+      "block": 2227,
+      "words": [
+        "Olieseletli-Thabor,"
+      ]
+    },
+    {
+      "block": 2230,
+      "words": [
+        "consub-stautial",
+        "Krjvcros",
+        "\"trilntum",
+        "ccnsum;\"",
+        "drachmse,"
+      ]
+    },
+    {
+      "block": 2232,
+      "words": [
+        "didrachma,\"",
+        "didrachma,",
+        "drachmae"
+      ]
+    },
+    {
+      "block": 2256,
+      "words": [
+        "sequius",
+        "demissa",
+        "fidelibus?",
+        "Poetica).",
+        "gloric,",
+        "contentione"
+      ]
+    },
+    {
+      "block": 2259,
+      "words": [
+        "ὅμμειζων"
+      ]
+    },
+    {
+      "block": 2262,
+      "words": [
+        "G-ool,"
+      ]
+    },
+    {
+      "block": 2266,
+      "words": [
+        "(y^iAos",
+        "asinaria\"",
+        "Siculus),",
+        "vitio",
+        "revocabant",
+        "perdere,",
+        "pugnare.\""
+      ]
+    },
+    {
+      "block": 2269,
+      "words": [
+        "permittere"
+      ]
+    },
+    {
+      "block": 2274,
+      "words": [
+        "vermes"
+      ]
+    },
+    {
+      "block": 2285,
+      "words": [
+        "valentibmmedicus\""
+      ]
+    },
+    {
+      "block": 2300,
+      "words": [
+        "2ndly,"
+      ]
+    },
+    {
+      "block": 2307,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 2308,
+      "words": [
+        "3rdly."
+      ]
+    },
+    {
+      "block": 2310,
+      "words": [
+        "externo"
+      ]
+    },
+    {
+      "block": 2314,
+      "words": [
+        "Controver.,"
+      ]
+    },
+    {
+      "block": 2325,
+      "words": [
+        "felloiv-servant"
+      ]
+    },
+    {
+      "block": 2347,
+      "words": [
+        "Gilboe."
+      ]
+    },
+    {
+      "block": 2353,
+      "words": [
+        "mai-riage"
+      ]
+    },
+    {
+      "block": 2366,
+      "words": [
+        "Jordanem\"},",
+        "Jordanem",
+        "Jordanem,\"",
+        "Perea,",
+        "irepav",
+        "'lopSavov)"
+      ]
+    },
+    {
+      "block": 2370,
+      "words": [
+        "Schamai",
+        "Schamai",
+        "feditatem,”"
+      ]
+    },
+    {
+      "block": 2372,
+      "words": [
+        "TroiT/o-a?",
+        "KT«ras,"
+      ]
+    },
+    {
+      "block": 2374,
+      "words": [
+        "gue",
+        "sisagosaqugr,"
+      ]
+    },
+    {
+      "block": 2377,
+      "words": [
+        "ftgain^t^«ise^iot_^ontemplated",
+        "wherenTlrod\"",
+        "estaMshea_an_",
+        "exce])^j_on,^ucE~as",
+        "ATJOggeTtTttor.",
+        "yu."
+      ]
+    },
+    {
+      "block": 2380,
+      "words": [
+        "(o-KXr)poKap$ia\\"
+      ]
+    },
+    {
+      "block": 2381,
+      "words": [
+        "vinculum",
+        "vinculum,"
+      ]
+    },
+    {
+      "block": 2382,
+      "words": [
+        "exceptively,",
+        "Adulterinis",
+        "syntactic",
+        "exceptive",
+        "exceptive",
+        "iropma,",
+        "Lachman,",
+        "vaptKros"
+      ],
+      "n": 12
+    },
+    {
+      "block": 2383,
+      "words": [
+        "exceptive"
+      ]
+    },
+    {
+      "block": 2384,
+      "words": [
+        "word,jro£veta,",
+        "ftotYcta),",
+        "/xoix^ovras",
+        "avrrp."
+      ]
+    },
+    {
+      "block": 2385,
+      "words": [
+        "Syjro-Chaldaic,",
+        "exceptive",
+        "cohabitationem,"
+      ]
+    },
+    {
+      "block": 2386,
+      "words": [
+        "cxterno,"
+      ]
+    },
+    {
+      "block": 2388,
+      "words": [
+        "(x^poixri),"
+      ]
+    },
+    {
+      "block": 2389,
+      "words": [
+        "eastraverunt,"
+      ]
+    },
+    {
+      "block": 2390,
+      "words": [
+        "(agonothetes),",
+        "xwP€tv>",
+        "xwPetT(0-"
+      ]
+    },
+    {
+      "block": 2415,
+      "words": [
+        "fecerit"
+      ]
+    },
+    {
+      "block": 2416,
+      "words": [
+        "sepelire",
+        "respuens",
+        "deputaretur",
+        "aya#os),"
+      ]
+    },
+    {
+      "block": 2419,
+      "words": [
+        "aTrocrrepTio-Tis.",
+        "apTreums."
+      ]
+    },
+    {
+      "block": 2422,
+      "words": [
+        "superadd"
+      ]
+    },
+    {
+      "block": 2428,
+      "words": [
+        "reliquimus"
+      ]
+    },
+    {
+      "block": 2431,
+      "words": [
+        "humpy",
+        "humpy",
+        "querunt?"
+      ]
+    },
+    {
+      "block": 2441,
+      "words": [
+        "Gandav.,",
+        "dimittit,\"",
+        "dimittit.\""
+      ]
+    },
+    {
+      "block": 2446,
+      "words": [
+        "sedelitis"
+      ]
+    },
+    {
+      "block": 2450,
+      "words": [
+        "constitues",
+        "genui"
+      ]
+    },
+    {
+      "block": 2455,
+      "words": [
+        "centenarius",
+        "comparetur\"",
+        "divitiarum"
+      ]
+    },
+    {
+      "block": 2478,
+      "words": [
+        "Trpwroi,",
+        "oieo-xarot,"
+      ]
+    },
+    {
+      "block": 2488,
+      "words": [
+        "‘‘denarius.””",
+        "denarius"
+      ]
+    },
+    {
+      "block": 2496,
+      "words": [
+        "^rc*"
+      ]
+    },
+    {
+      "block": 2497,
+      "words": [
+        "wor^^^j^/ui^^re_callcd,\"",
+        "afortiori^",
+        "are^xcLadeda].y3^ffierr1fcOfEeTsnexplain,",
+        "Confj^andrngnts;"
+      ]
+    },
+    {
+      "block": 2498,
+      "words": [
+        "eeternitatis"
+      ]
+    },
+    {
+      "block": 2505,
+      "words": [
+        "ollatus"
+      ]
+    },
+    {
+      "block": 2511,
+      "words": [
+        "oocidere",
+        "quenquam.\""
+      ]
+    },
+    {
+      "block": 2527,
+      "words": [
+        "deordinate"
+      ]
+    },
+    {
+      "block": 2529,
+      "words": [
+        "reconcileable"
+      ]
+    },
+    {
+      "block": 2532,
+      "words": [
+        "profundù",
+        "limo,",
+        "tempestas",
+        "demersit"
+      ]
+    },
+    {
+      "block": 2538,
+      "words": [
+        "(aAAa)"
+      ]
+    },
+    {
+      "block": 2542,
+      "words": [
+        "(KaraKvpievova-iv}"
+      ]
+    },
+    {
+      "block": 2543,
+      "words": [
+        "/ueyaXoi),"
+      ]
+    },
+    {
+      "block": 2545,
+      "words": [
+        "pre-eirinence"
+      ]
+    },
+    {
+      "block": 2548,
+      "words": [
+        "(Avrpov),",
+        "tulit.\""
+      ]
+    },
+    {
+      "block": 2560,
+      "words": [
+        "aperientur",
+        "cacorum"
+      ]
+    },
+    {
+      "block": 2561,
+      "words": [
+        "tnrXo.y^yiOu';,",
+        "visceral"
+      ]
+    },
+    {
+      "block": 2571,
+      "words": [
+        "spre"
+      ]
+    },
+    {
+      "block": 2573,
+      "words": [
+        "•rjyyia-f,",
+        "-rjyyi^ovcrw,"
+      ]
+    },
+    {
+      "block": 2576,
+      "words": [
+        "ἐλαων",
+        "(Kay*??)",
+        "(rqv",
+        "Karevarn"
+      ]
+    },
+    {
+      "block": 2578,
+      "words": [
+        "«vho",
+        "Gandavensis."
+      ]
+    },
+    {
+      "block": 2581,
+      "words": [
+        "αποστελει"
+      ]
+    },
+    {
+      "block": 2585,
+      "words": [
+        "(ep^crai),",
+        "hani;"
+      ]
+    },
+    {
+      "block": 2586,
+      "words": [
+        "(ovos),",
+        "(ovoV",
+        "SeSe^cvijv),"
+      ]
+    },
+    {
+      "block": 2587,
+      "words": [
+        "chamor,",
+        "chamor,"
+      ]
+    },
+    {
+      "block": 2588,
+      "words": [
+        "(inro£uyiov),"
+      ]
+    },
+    {
+      "block": 2590,
+      "words": [
+        "(eTravw",
+        "avruv),",
+        "Beelen",
+        "Greecitatis,"
+      ]
+    },
+    {
+      "block": 2592,
+      "words": [
+        "Hosianna,",
+        "hosianna,\"",
+        "Hosianna,",
+        "hoscia",
+        "Gandav.",
+        "Hosianna,"
+      ]
+    },
+    {
+      "block": 2593,
+      "words": [
+        "queso",
+        "viw,"
+      ]
+    },
+    {
+      "block": 2596,
+      "words": [
+        "epxop-vos),"
+      ]
+    },
+    {
+      "block": 2598,
+      "words": [
+        "V^WTTOIS),"
+      ]
+    },
+    {
+      "block": 2616,
+      "words": [
+        "/coXAu/3io-Tot",
+        "KoXXvfios,",
+        "auferte"
+      ]
+    },
+    {
+      "block": 2619,
+      "words": [
+        "\"igneum",
+        "lucebat"
+      ]
+    },
+    {
+      "block": 2625,
+      "words": [
+        "iissadta",
+        "infantium\"",
+        "2ndly.",
+        "destruas"
+      ]
+    },
+    {
+      "block": 2626,
+      "words": [
+        "TrcuSas,"
+      ]
+    },
+    {
+      "block": 2641,
+      "words": [
+        "I^wouldjbe",
+        "sjiee£es^_fon]rtg_suppose,",
+        "Eedeemer",
+        "i-ursedjhe_fig-tree",
+        "findingfruit",
+        "fniit_c^uld_be_expectedl",
+        "HeTalso",
+        "typJfied^HisJustice"
+      ],
+      "n": 13
+    },
+    {
+      "block": 2642,
+      "words": [
+        "precej^i^cl^nm^lmperceptibly"
+      ]
+    },
+    {
+      "block": 2643,
+      "words": [
+        "(SiaKpifj-rfre),"
+      ]
+    },
+    {
+      "block": 2645,
+      "words": [
+        "(e£owia),",
+        "\"nee"
+      ]
+    },
+    {
+      "block": 2675,
+      "words": [
+        "transtulisti,\""
+      ]
+    },
+    {
+      "block": 2676,
+      "words": [
+        "vallasti"
+      ]
+    },
+    {
+      "block": 2678,
+      "words": [
+        "c-ouutrj-,"
+      ]
+    },
+    {
+      "block": 2681,
+      "words": [
+        "stoxed,”"
+      ]
+    },
+    {
+      "block": 2685,
+      "words": [
+        "verebuntur"
+      ]
+    },
+    {
+      "block": 2688,
+      "words": [
+        "loitli"
+      ]
+    },
+    {
+      "block": 2699,
+      "words": [
+        "themseH-as,"
+      ]
+    },
+    {
+      "block": 2700,
+      "words": [
+        "frequentlyempjoy_od",
+        "__b^_ii"
+      ]
+    },
+    {
+      "block": 2703,
+      "words": [
+        "stimulum",
+        "calcitrare.\"",
+        "dispei-|ion^fJhj^J^w^_by_Titus;",
+        "thoselo",
+        "wlioni",
+        "They^eFagamsfthis",
+        "JJ^jS^tterl^^ffrln^mf",
+        "arejneant,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 2707,
+      "words": [
+        "besto-yed"
+      ]
+    },
+    {
+      "block": 2721,
+      "words": [
+        "ganm-nt?"
+      ]
+    },
+    {
+      "block": 2741,
+      "words": [
+        "Judaico)."
+      ]
+    },
+    {
+      "block": 2743,
+      "words": [
+        "Q-entiles"
+      ]
+    },
+    {
+      "block": 2745,
+      "words": [
+        "“Eritis"
+      ]
+    },
+    {
+      "block": 2754,
+      "words": [
+        "negandi",
+        "abscondita",
+        "manifestabit"
+      ]
+    },
+    {
+      "block": 2774,
+      "words": [
+        "denarius,"
+      ]
+    },
+    {
+      "block": 2775,
+      "words": [
+        "denarius,",
+        "denarius,",
+        "didrachma,",
+        "denarii,",
+        "denarius",
+        "denarii,",
+        "denarius",
+        "denarii,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 2780,
+      "words": [
+        "numisnia",
+        "numisma",
+        "reddite",
+        "Casari\""
+      ]
+    },
+    {
+      "block": 2782,
+      "words": [
+        "Iprensis),"
+      ]
+    },
+    {
+      "block": 2784,
+      "words": [
+        "regimine"
+      ]
+    },
+    {
+      "block": 2809,
+      "words": [
+        "ya^ovan",
+        "\"nubo\""
+      ]
+    },
+    {
+      "block": 2815,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 2826,
+      "words": [
+        "\"^uo-e,\""
+      ]
+    },
+    {
+      "block": 2831,
+      "words": [
+        "(yvyg);"
+      ]
+    },
+    {
+      "block": 2832,
+      "words": [
+        "(Siavota);",
+        "2ndly.",
+        "3rdly.",
+        "mtensitively",
+        "halitwu"
+      ]
+    },
+    {
+      "block": 2833,
+      "words": [
+        "εντλη"
+      ]
+    },
+    {
+      "block": 2850,
+      "words": [
+        "Tamerlane,",
+        "Bajazet,"
+      ]
+    },
+    {
+      "block": 2871,
+      "words": [
+        "(tKaOurav],",
+        "(Beelen)."
+      ]
+    },
+    {
+      "block": 2874,
+      "words": [
+        "cavete",
+        "afermento",
+        "Pharisceorum,\""
+      ]
+    },
+    {
+      "block": 2877,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 2880,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 2911,
+      "words": [
+        "epulchres,"
+      ]
+    },
+    {
+      "block": 2918,
+      "words": [
+        "(e/jiTrpoa-Oev",
+        "av#/3o»r<ov)."
+      ]
+    },
+    {
+      "block": 2921,
+      "words": [
+        "sanctimony,"
+      ]
+    },
+    {
+      "block": 2922,
+      "words": [
+        "/xaKpa",
+        "Trposcv^Ojitevoi."
+      ]
+    },
+    {
+      "block": 2925,
+      "words": [
+        "advena,",
+        "adventitius,"
+      ]
+    },
+    {
+      "block": 2932,
+      "words": [
+        "(aTi-oSe/con-oure,",
+        "decimatis),"
+      ]
+    },
+    {
+      "block": 2936,
+      "words": [
+        "(decimatis),"
+      ]
+    },
+    {
+      "block": 2940,
+      "words": [
+        "(aKpao-ias),"
+      ]
+    },
+    {
+      "block": 2941,
+      "words": [
+        "presumestto"
+      ]
+    },
+    {
+      "block": 2945,
+      "words": [
+        "dilapidation."
+      ]
+    },
+    {
+      "block": 2948,
+      "words": [
+        "ecwrois,"
+      ]
+    },
+    {
+      "block": 2953,
+      "words": [
+        "propitiato",
+        "mctu.\""
+      ]
+    },
+    {
+      "block": 2954,
+      "words": [
+        "ii-onical"
+      ]
+    },
+    {
+      "block": 2977,
+      "words": [
+        "(rj",
+        "aTroKraVowa...",
+        "icat",
+        "XiOofioXova-a),"
+      ]
+    },
+    {
+      "block": 2980,
+      "words": [
+        "signi,"
+      ]
+    },
+    {
+      "block": 2982,
+      "words": [
+        "revertimini,",
+        "revertimini,",
+        "moriemini?\""
+      ]
+    },
+    {
+      "block": 2984,
+      "words": [
+        "Eomans.",
+        "lleliqui",
+        "dimisihereditatcm"
+      ]
+    },
+    {
+      "block": 2986,
+      "words": [
+        "Patrizzi",
+        "Qusestio",
+        "videbunt",
+        "transfixerunt.\"",
+        "venimtamen",
+        "videbunt"
+      ]
+    },
+    {
+      "block": 2988,
+      "words": [
+        "2ndly,"
+      ]
+    },
+    {
+      "block": 3003,
+      "words": [
+        "(cTropuero",
+        "tepoC)."
+      ]
+    },
+    {
+      "block": 3004,
+      "words": [
+        "Zorobabelic",
+        "(Bloomfield)."
+      ]
+    },
+    {
+      "block": 3005,
+      "words": [
+        "magni-iicent"
+      ]
+    },
+    {
+      "block": 3008,
+      "words": [
+        "and2ndly.",
+        "pi-obable,"
+      ]
+    },
+    {
+      "block": 3009,
+      "words": [
+        "Gandav."
+      ]
+    },
+    {
+      "block": 3011,
+      "words": [
+        "Simoni,"
+      ]
+    },
+    {
+      "block": 3017,
+      "words": [
+        "Acts'xi."
+      ]
+    },
+    {
+      "block": 3020,
+      "words": [
+        "(uSmac)."
+      ]
+    },
+    {
+      "block": 3024,
+      "words": [
+        "stantially"
+      ]
+    },
+    {
+      "block": 3027,
+      "words": [
+        "thec-e"
+      ]
+    },
+    {
+      "block": 3028,
+      "words": [
+        "separabit"
+      ]
+    },
+    {
+      "block": 3031,
+      "words": [
+        "parcelling"
+      ]
+    },
+    {
+      "block": 3049,
+      "words": [
+        "βδέλγμα",
+        "Ccestius",
+        "emplebyseditiousJews",
+        "X^he",
+        "thefim^JfOWillWfwrtrtBHrit",
+        "Ccestius,",
+        "Coestius;"
+      ]
+    },
+    {
+      "block": 3050,
+      "words": [
+        "suspensive",
+        "Coestius,",
+        "(Patrizzi,"
+      ]
+    },
+    {
+      "block": 3052,
+      "words": [
+        "dou-n,\""
+      ]
+    },
+    {
+      "block": 3054,
+      "words": [
+        "Coestius,"
+      ]
+    },
+    {
+      "block": 3061,
+      "words": [
+        "Philostrato)."
+      ]
+    },
+    {
+      "block": 3065,
+      "words": [
+        "Vespas.)",
+        "Gforia,",
+        "Barchochabas,",
+        "orietur"
+      ]
+    },
+    {
+      "block": 3068,
+      "words": [
+        "diviso;",
+        "compo&ito;"
+      ]
+    },
+    {
+      "block": 3071,
+      "words": [
+        "Goria,"
+      ]
+    },
+    {
+      "block": 3074,
+      "words": [
+        "yap"
+      ]
+    },
+    {
+      "block": 3087,
+      "words": [
+        "cceli,",
+        "codorumque"
+      ]
+    },
+    {
+      "block": 3088,
+      "words": [
+        "judicandum"
+      ]
+    },
+    {
+      "block": 3089,
+      "words": [
+        "icive"
+      ]
+    },
+    {
+      "block": 3090,
+      "words": [
+        "videlunt",
+        "tramfixerunt\"",
+        "distributio",
+        "generilus",
+        "generum.",
+        "(KO\\I/OVTO.L),"
+      ]
+    },
+    {
+      "block": 3091,
+      "words": [
+        "hominus",
+        "veniel-at.\"",
+        "vidisti*"
+      ]
+    },
+    {
+      "block": 3093,
+      "words": [
+        "reverberate"
+      ]
+    },
+    {
+      "block": 3095,
+      "words": [
+        "axpwv;",
+        "dxpwy",
+        "ovpavwy",
+        "a/v-pwi/,",
+        "aKpovyrjs",
+        "eiosaxpou",
+        "ovpaiW),"
+      ]
+    },
+    {
+      "block": 3098,
+      "words": [
+        "(ycveav)"
+      ]
+    },
+    {
+      "block": 3115,
+      "words": [
+        "aic"
+      ]
+    },
+    {
+      "block": 3120,
+      "words": [
+        "Lallemont)."
+      ]
+    },
+    {
+      "block": 3150,
+      "words": [
+        "loiter"
+      ]
+    },
+    {
+      "block": 3176,
+      "words": [
+        "(<£o/?ou/A€$a),",
+        "(Beelen.)"
+      ]
+    },
+    {
+      "block": 3201,
+      "words": [
+        "anacoluthon."
+      ]
+    },
+    {
+      "block": 3215,
+      "words": [
+        "considerat",
+        "lucri",
+        "studii"
+      ]
+    },
+    {
+      "block": 3218,
+      "words": [
+        "synchoresis,"
+      ]
+    },
+    {
+      "block": 3219,
+      "words": [
+        "synchoresis,",
+        "synchoresis"
+      ]
+    },
+    {
+      "block": 3230,
+      "words": [
+        "Gandavensis)."
+      ]
+    },
+    {
+      "block": 3257,
+      "words": [
+        "freedwomen,"
+      ]
+    },
+    {
+      "block": 3261,
+      "words": [
+        "icorld\""
+      ]
+    },
+    {
+      "block": 3262,
+      "words": [
+        "KA^povo/rj/o-are,"
+      ]
+    },
+    {
+      "block": 3263,
+      "words": [
+        "l-inndoin\""
+      ]
+    },
+    {
+      "block": 3267,
+      "words": [
+        "visito,",
+        "poto,",
+        "redww,",
+        "tego,",
+        "colligo,",
+        "condo,",
+        "castiga,"
+      ]
+    },
+    {
+      "block": 3268,
+      "words": [
+        "ictu"
+      ]
+    },
+    {
+      "block": 3278,
+      "words": [
+        "extinguit",
+        "extinguit",
+        "coronaturus",
+        "imputabit.",
+        "siexaminem",
+        "appendam",
+        "diligentissime",
+        "damnem."
+      ],
+      "n": 10
+    },
+    {
+      "block": 3281,
+      "words": [
+        "excusandas",
+        "excusationes"
+      ]
+    },
+    {
+      "block": 3286,
+      "words": [
+        "cnr",
+        "(cuwviov)."
+      ]
+    },
+    {
+      "block": 3290,
+      "words": [
+        "cceli,"
+      ]
+    },
+    {
+      "block": 3303,
+      "words": [
+        "ytverai,"
+      ]
+    },
+    {
+      "block": 3306,
+      "words": [
+        "lOthNisan,",
+        "Azyms,"
+      ]
+    },
+    {
+      "block": 3307,
+      "words": [
+        "Brugensis,"
+      ]
+    },
+    {
+      "block": 3308,
+      "words": [
+        "Patrizzi,",
+        "2ndly.",
+        "sacrificali*",
+        "Patrizzi,",
+        "3rdly.",
+        "Parawve,",
+        "(irapaa-KW)},"
+      ]
+    },
+    {
+      "block": 3309,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 3312,
+      "words": [
+        "\"Crucifige,",
+        "crucifige"
+      ]
+    },
+    {
+      "block": 3313,
+      "words": [
+        "Antiochenus,"
+      ]
+    },
+    {
+      "block": 3314,
+      "words": [
+        "venality"
+      ]
+    },
+    {
+      "block": 3315,
+      "words": [
+        "orpciTTjyoi,"
+      ]
+    },
+    {
+      "block": 3319,
+      "words": [
+        "Mai-tha"
+      ]
+    },
+    {
+      "block": 3320,
+      "words": [
+        "denarii,",
+        "vdpSov",
+        "pistici,",
+        "potable,",
+        "the-gpjkenard"
+      ]
+    },
+    {
+      "block": 3321,
+      "words": [
+        "ciroTimafeances",
+        "denarius,"
+      ]
+    },
+    {
+      "block": 3336,
+      "words": [
+        "apyupov;",
+        "(argentcus,",
+        "ee"
+      ]
+    },
+    {
+      "block": 3337,
+      "words": [
+        "peccavi..."
+      ]
+    },
+    {
+      "block": 3353,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 3354,
+      "words": [
+        "Goyeintothecity\""
+      ]
+    },
+    {
+      "block": 3356,
+      "words": [
+        "avcoyewv"
+      ]
+    },
+    {
+      "block": 3357,
+      "words": [
+        "Cestius,"
+      ]
+    },
+    {
+      "block": 3358,
+      "words": [
+        "Ben-arbaiim,",
+        "vesperam\"",
+        "Sacrif."
+      ]
+    },
+    {
+      "block": 3376,
+      "words": [
+        "εσθιόντων",
+        "ccenantilus"
+      ]
+    },
+    {
+      "block": 3380,
+      "words": [
+        "testatus"
+      ]
+    },
+    {
+      "block": 3382,
+      "words": [
+        "Hedibiam),",
+        "conieditur.\"",
+        "Spectaculis;",
+        "Catechesi;"
+      ]
+    },
+    {
+      "block": 3383,
+      "words": [
+        "mutabis",
+        "mutaberis"
+      ]
+    },
+    {
+      "block": 3387,
+      "words": [
+        "evei-y"
+      ]
+    },
+    {
+      "block": 3394,
+      "words": [
+        "specierum.",
+        "Sii}'),",
+        "TTOTT^PIOV...",
+        "vn-ep",
+        "^K-^VVO^VOV",
+        "manducation,"
+      ]
+    },
+    {
+      "block": 3396,
+      "words": [
+        "consecrary,"
+      ]
+    },
+    {
+      "block": 3397,
+      "words": [
+        "(ava/Av^cnv),",
+        "facietis,\""
+      ]
+    },
+    {
+      "block": 3398,
+      "words": [
+        "transubstantiating"
+      ]
+    },
+    {
+      "block": 3405,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 3407,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 3412,
+      "words": [
+        "Ascensionis,”",
+        "to-rnorrow,"
+      ]
+    },
+    {
+      "block": 3413,
+      "words": [
+        "/cain}s"
+      ]
+    },
+    {
+      "block": 3416,
+      "words": [
+        "cK^wofievov,",
+        "eff-undetur\"",
+        "ivhich",
+        "vxtp"
+      ]
+    },
+    {
+      "block": 3417,
+      "words": [
+        "effundetur",
+        "vn"
+      ]
+    },
+    {
+      "block": 3420,
+      "words": [
+        "ToTyptov",
+        "SiabyKy",
+        "év",
+        "atpart"
+      ]
+    },
+    {
+      "block": 3425,
+      "words": [
+        "Cantate",
+        "Canticum"
+      ]
+    },
+    {
+      "block": 3430,
+      "words": [
+        "fyivr/o-ai/res,",
+        "Confitemini"
+      ]
+    },
+    {
+      "block": 3450,
+      "words": [
+        "Q-ethsemani"
+      ]
+    },
+    {
+      "block": 3457,
+      "words": [
+        "2ndly.",
+        "Srdly."
+      ]
+    },
+    {
+      "block": 3460,
+      "words": [
+        "volun-taiilv"
+      ]
+    },
+    {
+      "block": 3461,
+      "words": [
+        "Gcthsemant\"",
+        "torrentc"
+      ]
+    },
+    {
+      "block": 3465,
+      "words": [
+        "εκθαμβεῖσθαι"
+      ]
+    },
+    {
+      "block": 3467,
+      "words": [
+        "TreplWos,\"",
+        "\"intraverunt"
+      ]
+    },
+    {
+      "block": 3473,
+      "words": [
+        "bail"
+      ]
+    },
+    {
+      "block": 3480,
+      "words": [
+        "calicis",
+        "calicis",
+        "mwto\""
+      ]
+    },
+    {
+      "block": 3493,
+      "words": [
+        "somnolency"
+      ]
+    },
+    {
+      "block": 3500,
+      "words": [
+        "παραδοται"
+      ]
+    },
+    {
+      "block": 3524,
+      "words": [
+        "maledixisset",
+        "sustinuissem",
+        "notus",
+        "capiebas"
+      ]
+    },
+    {
+      "block": 3528,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 3530,
+      "words": [
+        "3rdly,"
+      ]
+    },
+    {
+      "block": 3534,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 3546,
+      "words": [
+        "hiyh-priest"
+      ]
+    },
+    {
+      "block": 3552,
+      "words": [
+        "aorist",
+        "(aTreo-reiAei/),",
+        "pluperfect",
+        "(Beelen);"
+      ]
+    },
+    {
+      "block": 3553,
+      "words": [
+        "Ellenus,"
+      ]
+    },
+    {
+      "block": 3558,
+      "words": [
+        "serutati",
+        "serutantes,\"",
+        "mentita",
+        "estiniquitas"
+      ]
+    },
+    {
+      "block": 3559,
+      "words": [
+        "duorum"
+      ]
+    },
+    {
+      "block": 3560,
+      "words": [
+        "2ndly.",
+        "/caiicrai",
+        "papTvplat",
+        "^<rav,"
+      ]
+    },
+    {
+      "block": 3565,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 3568,
+      "words": [
+        "Piie-t."
+      ]
+    },
+    {
+      "block": 3571,
+      "words": [
+        "adversative",
+        "adversative"
+      ]
+    },
+    {
+      "block": 3593,
+      "words": [
+        "πυλωνα"
+      ]
+    },
+    {
+      "block": 3596,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 3600,
+      "words": [
+        "morningwhen",
+        "Jewsthe"
+      ]
+    },
+    {
+      "block": 3614,
+      "words": [
+        "(irpujv^",
+        "a-n-eXOuv",
+        "aTTT/y^cn-o,"
+      ]
+    },
+    {
+      "block": 3619,
+      "words": [
+        "IpioS,",
+        "ZpioS,",
+        "Za^aptoi;."
+      ]
+    },
+    {
+      "block": 3621,
+      "words": [
+        "appretiati",
+        "appretiaverunt.\""
+      ]
+    },
+    {
+      "block": 3646,
+      "words": [
+        "whichshouldbeprefixed"
+      ]
+    },
+    {
+      "block": 3657,
+      "words": [
+        "justificabit"
+      ]
+    },
+    {
+      "block": 3661,
+      "words": [
+        "bail,",
+        "imputability."
+      ]
+    },
+    {
+      "block": 3662,
+      "words": [
+        "(<£payeAAwoW),"
+      ]
+    },
+    {
+      "block": 3675,
+      "words": [
+        "\"fogiven"
+      ]
+    },
+    {
+      "block": 3677,
+      "words": [
+        "psallebant,",
+        "bibebant"
+      ]
+    },
+    {
+      "block": 3696,
+      "words": [
+        "namea"
+      ]
+    },
+    {
+      "block": 3697,
+      "words": [
+        "(ayyapos),",
+        "•impressment,"
+      ]
+    },
+    {
+      "block": 3700,
+      "words": [
+        "Gol-Goltha,",
+        "Bal-lel.",
+        "\\o\\rf,",
+        "absinthium,",
+        "escam",
+        "siti",
+        "potaverunt"
+      ]
+    },
+    {
+      "block": 3702,
+      "words": [
+        "plaga"
+      ]
+    },
+    {
+      "block": 3704,
+      "words": [
+        "Judeos,"
+      ]
+    },
+    {
+      "block": 3710,
+      "words": [
+        "stantially"
+      ]
+    },
+    {
+      "block": 3712,
+      "words": [
+        "operuit"
+      ]
+    },
+    {
+      "block": 3713,
+      "words": [
+        "rno-t"
+      ]
+    },
+    {
+      "block": 3715,
+      "words": [
+        "Nazarenus."
+      ]
+    },
+    {
+      "block": 3722,
+      "words": [
+        "Heah.",
+        "Heah.]"
+      ]
+    },
+    {
+      "block": 3723,
+      "words": [
+        "deorsum"
+      ]
+    },
+    {
+      "block": 3726,
+      "words": [
+        "dence"
+      ]
+    },
+    {
+      "block": 3733,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 3736,
+      "words": [
+        "sulphureous",
+        "Thallus,",
+        "Apollophanus,",
+        "casum",
+        "\"relatum",
+        "Archivis",
+        "habetis.\"",
+        "Thallus"
+      ]
+    },
+    {
+      "block": 3740,
+      "words": [
+        "Azabtcmi;",
+        "*C4zabtani."
+      ]
+    },
+    {
+      "block": 3741,
+      "words": [
+        "\"exauditus"
+      ]
+    },
+    {
+      "block": 3742,
+      "words": [
+        "plainingly,"
+      ]
+    },
+    {
+      "block": 3746,
+      "words": [
+        "siti",
+        "potaverunt”’"
+      ]
+    },
+    {
+      "block": 3758,
+      "words": [
+        "(Catechesi"
+      ]
+    },
+    {
+      "block": 3763,
+      "words": [
+        "Ezechial,"
+      ]
+    },
+    {
+      "block": 3769,
+      "words": [
+        "steterunt.\""
+      ]
+    },
+    {
+      "block": 3778,
+      "words": [
+        "Ramathaim",
+        "Sophim",
+        "w-ble",
+        "(3ov\\£vrr]<i,"
+      ]
+    },
+    {
+      "block": 3780,
+      "words": [
+        "2ndly.",
+        "3rdly.",
+        "dence,"
+      ]
+    },
+    {
+      "block": 3788,
+      "words": [
+        "Sabbath-dav."
+      ]
+    },
+    {
+      "block": 3797,
+      "words": [
+        "exere>",
+        "habetis"
+      ]
+    },
+    {
+      "block": 3799,
+      "words": [
+        "\"madesure",
+        "thesepulchre"
+      ]
+    },
+    {
+      "block": 3800,
+      "words": [
+        "(cr^payto-avTes)"
+      ]
+    },
+    {
+      "block": 3811,
+      "words": [
+        "2ndly,",
+        "o-a/J/Sarwv),",
+        "/xiav",
+        "o-a^arwv,",
+        "**jejuno"
+      ]
+    },
+    {
+      "block": 3812,
+      "words": [
+        "(oi^e",
+        "o-a^arwv).",
+        "(uav",
+        "o-a.ppa.Twv}.",
+        "sedulity",
+        "woi-ds",
+        "aorist"
+      ]
+    },
+    {
+      "block": 3813,
+      "words": [
+        "sedulity"
+      ]
+    },
+    {
+      "block": 3815,
+      "words": [
+        "(Cyrilof",
+        "genui",
+        "Prosperum",
+        "senten."
+      ]
+    },
+    {
+      "block": 3818,
+      "words": [
+        "(/Caracas),",
+        "(7rpocreX$wv),"
+      ]
+    },
+    {
+      "block": 3824,
+      "words": [
+        "stantilus,",
+        "gustabunt"
+      ]
+    },
+    {
+      "block": 3834,
+      "words": [
+        "(irpoayet),"
+      ]
+    },
+    {
+      "block": 3849,
+      "words": [
+        "Sunamis"
+      ]
+    },
+    {
+      "block": 3851,
+      "words": [
+        "Narralo"
+      ]
+    },
+    {
+      "block": 3862,
+      "words": [
+        "2ndly,"
+      ]
+    },
+    {
+      "block": 3864,
+      "words": [
+        "adhibes?”’",
+        "obdormisti,",
+        "scrutando",
+        "defecisti,\""
+      ]
+    },
+    {
+      "block": 3865,
+      "words": [
+        "captivavit",
+        "discipulum,",
+        "captivavit",
+        "militem",
+        "sepulchri"
+      ]
+    },
+    {
+      "block": 3867,
+      "words": [
+        "Anaceph.",
+        "Apologet.",
+        "Chronico"
+      ]
+    },
+    {
+      "block": 3878,
+      "words": [
+        "Consen."
+      ]
+    },
+    {
+      "block": 3885,
+      "words": [
+        "abieritis.\""
+      ]
+    },
+    {
+      "block": 3886,
+      "words": [
+        "/u-aftpreuo-are),"
+      ]
+    },
+    {
+      "block": 3887,
+      "words": [
+        "baptizetur",
+        "Armenos],",
+        "copulative"
+      ]
+    },
+    {
+      "block": 3891,
+      "words": [
+        "(paOrrreva-aTe),",
+        "(SiSao-Kovrcs),"
+      ]
+    },
+    {
+      "block": 3897,
+      "words": [
+        "victuros",
+        "credentibus",
+        "recessurum"
+      ]
+    },
+    {
+      "block": 3900,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 3905,
+      "words": [
+        "(Haeresi",
+        "Eusebium,",
+        "Consen."
+      ]
+    },
+    {
+      "block": 3906,
+      "words": [
+        "Eusebium,",
+        "Haeresi",
+        "Catalogo,"
+      ]
+    },
+    {
+      "block": 3908,
+      "words": [
+        "Alexan.,",
+        "Stromat,",
+        "Eusebium,",
+        "Catalogo,"
+      ]
+    },
+    {
+      "block": 3909,
+      "words": [
+        "Catalogo,",
+        "(Epiphan."
+      ]
+    },
+    {
+      "block": 3910,
+      "words": [
+        "Catalogo,"
+      ]
+    },
+    {
+      "block": 3911,
+      "words": [
+        "(Synopsi,",
+        "Athanas.,"
+      ]
+    },
+    {
+      "block": 3912,
+      "words": [
+        "(Epilog."
+      ]
+    },
+    {
+      "block": 3913,
+      "words": [
+        "Eusebium,",
+        "(Catalogo,"
+      ]
+    },
+    {
+      "block": 3914,
+      "words": [
+        "Consen."
+      ]
+    },
+    {
+      "block": 3921,
+      "words": [
+        "whc"
+      ]
+    },
+    {
+      "block": 3945,
+      "words": [
+        "generationis"
+      ]
+    },
+    {
+      "block": 3947,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 3949,
+      "words": [
+        "Schol."
+      ]
+    },
+    {
+      "block": 3950,
+      "words": [
+        "natui-e,"
+      ]
+    },
+    {
+      "block": 3951,
+      "words": [
+        "Cantabrigensis.",
+        "Patrizzi,",
+        "Beresith;",
+        "Misle,"
+      ]
+    },
+    {
+      "block": 3953,
+      "words": [
+        "testimoniis",
+        "Evangelistee",
+        "assumpserunt,",
+        "curiosius",
+        "attendendum",
+        "sensum.\""
+      ]
+    },
+    {
+      "block": 3964,
+      "words": [
+        "Q-ospel"
+      ]
+    },
+    {
+      "block": 3972,
+      "words": [
+        "ja^uov",
+        "arreptitii;",
+        "energumjni,",
+        "Gandav.,"
+      ]
+    },
+    {
+      "block": 3975,
+      "words": [
+        "aggravatedbv_our",
+        "powerTo"
+      ]
+    },
+    {
+      "block": 3976,
+      "words": [
+        "expeT"
+      ]
+    },
+    {
+      "block": 3977,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 3978,
+      "words": [
+        "resuUin^_from_the_ciire,"
+      ]
+    },
+    {
+      "block": 3979,
+      "words": [
+        "Patrizzi",
+        "Energuments,"
+      ]
+    },
+    {
+      "block": 3981,
+      "words": [
+        "Amtzed,\"",
+        "efla/^r/o-av,"
+      ]
+    },
+    {
+      "block": 4004,
+      "words": [
+        "Sai//,ovi£o/Aevous)."
+      ]
+    },
+    {
+      "block": 4007,
+      "words": [
+        "(Patrizzi,"
+      ]
+    },
+    {
+      "block": 4009,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 4011,
+      "words": [
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 4050,
+      "words": [
+        "f£urrcur6<u,"
+      ]
+    },
+    {
+      "block": 4087,
+      "words": [
+        "energumeni,",
+        "θεον"
+      ]
+    },
+    {
+      "block": 4088,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 4109,
+      "words": [
+        "eternu"
+      ]
+    },
+    {
+      "block": 4115,
+      "words": [
+        "óc",
+        "e^eo-r??,",
+        "estimabamus"
+      ]
+    },
+    {
+      "block": 4117,
+      "words": [
+        "(Patrizzi)."
+      ]
+    },
+    {
+      "block": 4122,
+      "words": [
+        "2ndly."
+      ]
+    },
+    {
+      "block": 4131,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 4167,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 4175,
+      "words": [
+        "Mavk,",
+        "nequando),"
+      ]
+    },
+    {
+      "block": 4176,
+      "words": [
+        "Swarat,"
+      ]
+    },
+    {
+      "block": 4179,
+      "words": [
+        "dence,"
+      ]
+    },
+    {
+      "block": 4183,
+      "words": [
+        "seminat,",
+        "metet.\""
+      ]
+    },
+    {
+      "block": 4188,
+      "words": [
+        "eyetpercu,",
+        "avafiaivei,"
+      ]
+    },
+    {
+      "block": 4191,
+      "words": [
+        "irapaSw",
+        "KapTros.",
+        "eavrov,",
+        "produxerit"
+      ]
+    },
+    {
+      "block": 4193,
+      "words": [
+        "mow"
+      ]
+    },
+    {
+      "block": 4195,
+      "words": [
+        "declinaverunt?",
+        "quotquot"
+      ]
+    },
+    {
+      "block": 4208,
+      "words": [
+        "επείνε"
+      ]
+    },
+    {
+      "block": 4237,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 4238,
+      "words": [
+        "Patrizzi."
+      ]
+    },
+    {
+      "block": 4239,
+      "words": [
+        "Trposxwew,"
+      ]
+    },
+    {
+      "block": 4242,
+      "words": [
+        "legio,\""
+      ]
+    },
+    {
+      "block": 4250,
+      "words": [
+        "Gerasa."
+      ]
+    },
+    {
+      "block": 4274,
+      "words": [
+        "Bloomfield."
+      ]
+    },
+    {
+      "block": 4313,
+      "words": [
+        "G-ospels,",
+        "(Patrizzi)."
+      ]
+    },
+    {
+      "block": 4314,
+      "words": [
+        "e£e7rA?7cro-oiTo"
+      ]
+    },
+    {
+      "block": 4316,
+      "words": [
+        "roLavrai,"
+      ]
+    },
+    {
+      "block": 4322,
+      "words": [
+        "rrjv",
+        "amo-nav,",
+        "c^au/xao-e"
+      ]
+    },
+    {
+      "block": 4324,
+      "words": [
+        "Jansen.",
+        "Ganclav."
+      ]
+    },
+    {
+      "block": 4326,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 4330,
+      "words": [
+        "2ndly.",
+        "3rdly."
+      ]
+    },
+    {
+      "block": 4331,
+      "words": [
+        "insinuatum,\""
+      ]
+    },
+    {
+      "block": 4368,
+      "words": [
+        "Gaulonitis"
+      ]
+    },
+    {
+      "block": 4371,
+      "words": [
+        "i-han"
+      ]
+    },
+    {
+      "block": 4385,
+      "words": [
+        "commanament"
+      ]
+    },
+    {
+      "block": 4400,
+      "words": [
+        "Koiva,"
+      ]
+    },
+    {
+      "block": 4405,
+      "words": [
+        "Appion.),",
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 4432,
+      "words": [
+        "disci-phis"
+      ]
+    },
+    {
+      "block": 4455,
+      "words": [
+        "Caisarea-Phitippi;"
+      ]
+    },
+    {
+      "block": 4463,
+      "words": [
+        "wei-e"
+      ]
+    },
+    {
+      "block": 4464,
+      "words": [
+        "Gerasa,",
+        "(jiayaiSavrjv,",
+        "Magedena.",
+        "Csesarea-Philippi,"
+      ]
+    },
+    {
+      "block": 4469,
+      "words": [
+        "Aposiopesis,",
+        "introibunt",
+        "mentiar\""
+      ]
+    },
+    {
+      "block": 4472,
+      "words": [
+        "Gaulonitis;",
+        "Bethsaida-Gaulonitis,",
+        "(Patrizzi).",
+        "Bethsaida-Gaulonitis."
+      ]
+    },
+    {
+      "block": 4477,
+      "words": [
+        "περπατούντας"
+      ]
+    },
+    {
+      "block": 4480,
+      "words": [
+        "loiter"
+      ]
+    },
+    {
+      "block": 4483,
+      "words": [
+        "tacenda",
+        "indicavit,",
+        "putavit,",
+        "prceteriit.\"",
+        "scipso",
+        "leguntur",
+        "narrationum",
+        "sermonumque"
+      ]
+    },
+    {
+      "block": 4492,
+      "words": [
+        "*uul?"
+      ]
+    },
+    {
+      "block": 4500,
+      "words": [
+        "Patrizzi,"
+      ]
+    },
+    {
+      "block": 4504,
+      "words": [
+        "(/foo-iAetai/",
+        "0eov",
+        "XrjXvQeiav},"
+      ]
+    },
+    {
+      "block": 4538,
+      "words": [
+        "completurus"
+      ]
+    },
+    {
+      "block": 4542,
+      "words": [
+        "(Patrizzi)."
+      ]
+    },
+    {
+      "block": 4543,
+      "words": [
+        "αυτον",
+        "Anacoluthon",
+        "(Beelen,",
+        "Grsecitatis),",
+        "(irvevpa},",
+        "(Patrizzi,"
+      ]
+    },
+    {
+      "block": 4544,
+      "words": [
+        "inveteracy"
+      ]
+    },
+    {
+      "block": 4562,
+      "words": [
+        "oecause"
+      ]
+    },
+    {
+      "block": 4563,
+      "words": [
+        "irape-rropf.vovTo,",
+        "ciropeuovro"
+      ]
+    },
+    {
+      "block": 4574,
+      "words": [
+        "answeredHim,"
+      ]
+    },
+    {
+      "block": 4592,
+      "words": [
+        "terreat",
+        "comminatio",
+        "vehemens",
+        "unextinguishable",
+        "contritione",
+        "contereeos.\"",
+        "Contemplat."
+      ]
+    },
+    {
+      "block": 4597,
+      "words": [
+        "Patrizzi"
+      ]
+    },
+    {
+      "block": 4599,
+      "words": [
+        "securest"
+      ]
+    },
+    {
+      "block": 4635,
+      "words": [
+        "Patrizzi",
+        "wro"
+      ]
+    },
+    {
+      "block": 4641,
+      "words": [
+        "befal"
+      ]
+    },
+    {
+      "block": 4683,
+      "words": [
+        "Hg-tree"
+      ]
+    },
+    {
+      "block": 4700,
+      "words": [
+        "servent"
+      ]
+    },
+    {
+      "block": 4753,
+      "words": [
+        "Phylacium,"
+      ]
+    },
+    {
+      "block": 4755,
+      "words": [
+        "\"quadrans",
+        "nummorum"
+      ]
+    },
+    {
+      "block": 4768,
+      "words": [
+        "syna-gogiks"
+      ]
+    },
+    {
+      "block": 4805,
+      "words": [
+        "Hesychium)."
+      ]
+    },
+    {
+      "block": 4929,
+      "words": [
+        "sedulity"
+      ]
+    },
+    {
+      "block": 4951,
+      "words": [
+        "devotionate"
+      ]
+    },
+    {
+      "block": 4954,
+      "words": [
+        "2ndly.",
+        "emereri"
+      ]
+    },
+    {
+      "block": 4956,
+      "words": [
+        "Hedibiam",
+        "Consen.",
+        "Synopsi);"
+      ]
+    },
+    {
+      "block": 4960,
+      "words": [
+        "(avooras),"
+      ]
+    },
+    {
+      "block": 4961,
+      "words": [
+        "incredulitas,"
+      ]
+    },
+    {
+      "block": 4964,
+      "words": [
+        "tary"
+      ]
+    },
+    {
+      "block": 4986,
+      "words": [
+        "Angari,"
+      ]
+    },
+    {
+      "block": 4989,
+      "words": [
+        "Thyaneus,"
+      ]
+    },
+    {
+      "block": 5035,
+      "words": [
+        "Denarius,"
+      ]
+    },
+    {
+      "block": 5045,
+      "words": [
+        "Energumeni,"
+      ]
+    },
+    {
+      "block": 5059,
+      "words": [
+        "Figtree,"
+      ]
+    },
+    {
+      "block": 5129,
+      "words": [
+        "Macherus,"
+      ]
+    },
+    {
+      "block": 5132,
+      "words": [
+        "Meroe,"
+      ]
+    },
+    {
+      "block": 5178,
+      "words": [
+        "Quarentania,"
+      ]
+    },
+    {
+      "block": 5208,
+      "words": [
+        "Synchoresis,"
+      ]
+    },
+    {
+      "block": 5210,
+      "words": [
+        "Tamerlane,"
+      ]
+    },
+    {
+      "block": 5229,
+      "words": [
+        "Transubstantion,"
+      ]
+    },
+    {
+      "block": 5252,
+      "words": [
+        "DE-SENSITIZED"
+      ]
+    }
+  ],
+  "corrections": 363,
+  "correctionList": [
+    {
+      "ocr": "Roil",
+      "reading": "Roll"
+    },
+    {
+      "ocr": "enco*unter",
+      "reading": "encounter"
+    },
+    {
+      "ocr": "Alphcus",
+      "reading": "Alpheus"
+    },
+    {
+      "ocr": "Marciou",
+      "reading": "Marcion"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Adani",
+      "reading": "Adam"
+    },
+    {
+      "ocr": "hiimble",
+      "reading": "humble"
+    },
+    {
+      "ocr": "Acliab",
+      "reading": "Achab"
+    },
+    {
+      "ocr": "Joakirn",
+      "reading": "Joakim"
+    },
+    {
+      "ocr": "Grenere",
+      "reading": "Genere"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "Kin^s",
+      "reading": "Kins"
+    },
+    {
+      "ocr": "ehild",
+      "reading": "child"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "elaus",
+      "reading": "claus"
+    },
+    {
+      "ocr": "urhs",
+      "reading": "urbs"
+    },
+    {
+      "ocr": "probahly",
+      "reading": "probably"
+    },
+    {
+      "ocr": "punishnient",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "Rationalistie",
+      "reading": "Rationalistic"
+    },
+    {
+      "ocr": "incu",
+      "reading": "inch"
+    },
+    {
+      "ocr": "consubstautial",
+      "reading": "consubstantial"
+    },
+    {
+      "ocr": "erying",
+      "reading": "crying"
+    },
+    {
+      "ocr": "Judca",
+      "reading": "Judea"
+    },
+    {
+      "ocr": "Sadducces",
+      "reading": "Sadducees"
+    },
+    {
+      "ocr": "teUs",
+      "reading": "tells"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "Thcy",
+      "reading": "They"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "cliaff",
+      "reading": "chaff"
+    },
+    {
+      "ocr": "iipon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "fultil",
+      "reading": "fulfil"
+    },
+    {
+      "ocr": "baptizcth",
+      "reading": "baptizeth"
+    },
+    {
+      "ocr": "proceedcth",
+      "reading": "proceedeth"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "liat",
+      "reading": "hat"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "liome",
+      "reading": "home"
+    },
+    {
+      "ocr": "Duli",
+      "reading": "Dull"
+    },
+    {
+      "ocr": "anto",
+      "reading": "auto"
+    },
+    {
+      "ocr": "Chrysostorn",
+      "reading": "Chrysostom"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Zebcdee",
+      "reading": "Zebedee"
+    },
+    {
+      "ocr": "Zcbedee",
+      "reading": "Zebedee"
+    },
+    {
+      "ocr": "orcl",
+      "reading": "ord"
+    },
+    {
+      "ocr": "Joun",
+      "reading": "John"
+    },
+    {
+      "ocr": "Alpueus",
+      "reading": "Alpheus"
+    },
+    {
+      "ocr": "niac",
+      "reading": "mac"
+    },
+    {
+      "ocr": "Fjrst",
+      "reading": "First"
+    },
+    {
+      "ocr": "postnre",
+      "reading": "posture"
+    },
+    {
+      "ocr": "tmderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "Merc",
+      "reading": "Mere"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "reahties",
+      "reading": "realities"
+    },
+    {
+      "ocr": "Roni",
+      "reading": "Rom"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "hunian",
+      "reading": "human"
+    },
+    {
+      "ocr": "nierit",
+      "reading": "merit"
+    },
+    {
+      "ocr": "scau",
+      "reading": "scan"
+    },
+    {
+      "ocr": "cjus",
+      "reading": "ejus"
+    },
+    {
+      "ocr": "scau",
+      "reading": "scan"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sanctitication",
+      "reading": "sanctification"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "exliv",
+      "reading": "cxliv"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "Epli",
+      "reading": "Eph"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "the*e",
+      "reading": "thee"
+    },
+    {
+      "ocr": "laborioiis",
+      "reading": "laborious"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Tliat",
+      "reading": "That"
+    },
+    {
+      "ocr": "foUow",
+      "reading": "follow"
+    },
+    {
+      "ocr": "nolitc",
+      "reading": "nolite"
+    },
+    {
+      "ocr": "heresiarcli",
+      "reading": "heresiarch"
+    },
+    {
+      "ocr": "fortli",
+      "reading": "forth"
+    },
+    {
+      "ocr": "neeclest",
+      "reading": "needest"
+    },
+    {
+      "ocr": "Tertulliau",
+      "reading": "Tertullian"
+    },
+    {
+      "ocr": "wais",
+      "reading": "was"
+    },
+    {
+      "ocr": "tollowing",
+      "reading": "following"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "countiy",
+      "reading": "country"
+    },
+    {
+      "ocr": "Heuce",
+      "reading": "Hence"
+    },
+    {
+      "ocr": "Wliether",
+      "reading": "Whether"
+    },
+    {
+      "ocr": "bitting",
+      "reading": "hitting"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "Grentile",
+      "reading": "Gentile"
+    },
+    {
+      "ocr": "heahng",
+      "reading": "healing"
+    },
+    {
+      "ocr": "Capharnaurn",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "serip",
+      "reading": "scrip"
+    },
+    {
+      "ocr": "dous",
+      "reading": "dons"
+    },
+    {
+      "ocr": "Jansenins",
+      "reading": "Jansenius"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "sintul",
+      "reading": "sinful"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "ncque",
+      "reading": "neque"
+    },
+    {
+      "ocr": "liom",
+      "reading": "hom"
+    },
+    {
+      "ocr": "faUing",
+      "reading": "falling"
+    },
+    {
+      "ocr": "cxivi",
+      "reading": "cxlvi"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "stili",
+      "reading": "still"
+    },
+    {
+      "ocr": "suould",
+      "reading": "should"
+    },
+    {
+      "ocr": "domesties",
+      "reading": "domestics"
+    },
+    {
+      "ocr": "suffcreth",
+      "reading": "suffereth"
+    },
+    {
+      "ocr": "incrediility",
+      "reading": "incredulity"
+    },
+    {
+      "ocr": "gratity",
+      "reading": "gratify"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "facK",
+      "reading": "tacK"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "jiist",
+      "reading": "just"
+    },
+    {
+      "ocr": "erushed",
+      "reading": "crushed"
+    },
+    {
+      "ocr": "ca*teth",
+      "reading": "eateth"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "feei",
+      "reading": "feel"
+    },
+    {
+      "ocr": "calurnniously",
+      "reading": "calumniously"
+    },
+    {
+      "ocr": "tliy",
+      "reading": "thy"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "secking",
+      "reading": "seeking"
+    },
+    {
+      "ocr": "waiketh",
+      "reading": "walketh"
+    },
+    {
+      "ocr": "antl",
+      "reading": "anti"
+    },
+    {
+      "ocr": "luxnry",
+      "reading": "luxury"
+    },
+    {
+      "ocr": "Findetli",
+      "reading": "Findeth"
+    },
+    {
+      "ocr": "pertorm",
+      "reading": "perform"
+    },
+    {
+      "ocr": "haih",
+      "reading": "hah"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "hearcth",
+      "reading": "heareth"
+    },
+    {
+      "ocr": "comcth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "catchcth",
+      "reading": "catcheth"
+    },
+    {
+      "ocr": "hearcth",
+      "reading": "heareth"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "conseqiience",
+      "reading": "consequence"
+    },
+    {
+      "ocr": "understandcth",
+      "reading": "understandeth"
+    },
+    {
+      "ocr": "hcaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "Capharnauni",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "tcmpore",
+      "reading": "tempore"
+    },
+    {
+      "ocr": "Labau",
+      "reading": "Laban"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "stupitied",
+      "reading": "stupified"
+    },
+    {
+      "ocr": "Catholies",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "mece",
+      "reading": "niece"
+    },
+    {
+      "ocr": "thec",
+      "reading": "thee"
+    },
+    {
+      "ocr": "Judais",
+      "reading": "Judas"
+    },
+    {
+      "ocr": "Galii",
+      "reading": "Galli"
+    },
+    {
+      "ocr": "Eeclesia",
+      "reading": "Ecclesia"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "coimsel",
+      "reading": "counsel"
+    },
+    {
+      "ocr": "Shatt",
+      "reading": "Shaft"
+    },
+    {
+      "ocr": "Thesbitc",
+      "reading": "Thesbite"
+    },
+    {
+      "ocr": "hringeth",
+      "reading": "bringeth"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "sauction",
+      "reading": "sanction"
+    },
+    {
+      "ocr": "praycr",
+      "reading": "prayer"
+    },
+    {
+      "ocr": "erying",
+      "reading": "crying"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Capharnanm",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "thec",
+      "reading": "thee"
+    },
+    {
+      "ocr": "refereuce",
+      "reading": "reference"
+    },
+    {
+      "ocr": "gocth",
+      "reading": "goeth"
+    },
+    {
+      "ocr": "shoiild",
+      "reading": "should"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "oiitside",
+      "reading": "outside"
+    },
+    {
+      "ocr": "interno",
+      "reading": "inferno"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "Wlio",
+      "reading": "Who"
+    },
+    {
+      "ocr": "lill",
+      "reading": "lili"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "info",
+      "reading": "into"
+    },
+    {
+      "ocr": "uubeliever",
+      "reading": "unbeliever"
+    },
+    {
+      "ocr": "fuiy",
+      "reading": "fury"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "iinmarried",
+      "reading": "unmarried"
+    },
+    {
+      "ocr": "committefh",
+      "reading": "committeth"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "interno",
+      "reading": "inferno"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liunc",
+      "reading": "hunc"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "bour",
+      "reading": "hour"
+    },
+    {
+      "ocr": "whereiu",
+      "reading": "wherein"
+    },
+    {
+      "ocr": "Grod's",
+      "reading": "God's"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "duodccim",
+      "reading": "duodecim"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "houscholder",
+      "reading": "householder"
+    },
+    {
+      "ocr": "uine",
+      "reading": "nine"
+    },
+    {
+      "ocr": "shitting",
+      "reading": "shifting"
+    },
+    {
+      "ocr": "Chrysostorn",
+      "reading": "Chrysostom"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "niany",
+      "reading": "many"
+    },
+    {
+      "ocr": "pondiis",
+      "reading": "pondus"
+    },
+    {
+      "ocr": "exliii",
+      "reading": "cxliii"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "propliet",
+      "reading": "prophet"
+    },
+    {
+      "ocr": "hanau",
+      "reading": "hanan"
+    },
+    {
+      "ocr": "hosca",
+      "reading": "hosea"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "Hcarest",
+      "reading": "Hearest"
+    },
+    {
+      "ocr": "nians",
+      "reading": "mans"
+    },
+    {
+      "ocr": "liast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "foliy",
+      "reading": "folly"
+    },
+    {
+      "ocr": "aiithority",
+      "reading": "authority"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Liike",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "aitar",
+      "reading": "altar"
+    },
+    {
+      "ocr": "Chrysostoni",
+      "reading": "Chrysostom"
+    },
+    {
+      "ocr": "bcrn",
+      "reading": "bern"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "clas",
+      "reading": "das"
+    },
+    {
+      "ocr": "Hyreanus",
+      "reading": "Hyrcanus"
+    },
+    {
+      "ocr": "Ecclesiz",
+      "reading": "Ecclesiæ"
+    },
+    {
+      "ocr": "Saddueees",
+      "reading": "Sadducees"
+    },
+    {
+      "ocr": "Tliou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "fouud",
+      "reading": "found"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "csse",
+      "reading": "esse"
+    },
+    {
+      "ocr": "comc",
+      "reading": "come"
+    },
+    {
+      "ocr": "eometh",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "decrevif",
+      "reading": "decrevit"
+    },
+    {
+      "ocr": "Seribes",
+      "reading": "Scribes"
+    },
+    {
+      "ocr": "speakiug",
+      "reading": "speaking"
+    },
+    {
+      "ocr": "Sanetum",
+      "reading": "Sanctum"
+    },
+    {
+      "ocr": "eornm",
+      "reading": "eorum"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "flesli",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "eareth",
+      "reading": "careth"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Messiali",
+      "reading": "Messiah"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "inipletur",
+      "reading": "impletur"
+    },
+    {
+      "ocr": "conveycd",
+      "reading": "conveyed"
+    },
+    {
+      "ocr": "S^OTO//^™—",
+      "reading": "SOTO//™—"
+    },
+    {
+      "ocr": "oniy",
+      "reading": "only"
+    },
+    {
+      "ocr": "Judca",
+      "reading": "Judea"
+    },
+    {
+      "ocr": "faithfui",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "mana",
+      "reading": "maria"
+    },
+    {
+      "ocr": "Grod's",
+      "reading": "God's"
+    },
+    {
+      "ocr": "Dominns",
+      "reading": "Dominus"
+    },
+    {
+      "ocr": "aiiy",
+      "reading": "airy"
+    },
+    {
+      "ocr": "haih",
+      "reading": "hah"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "ciime",
+      "reading": "clime"
+    },
+    {
+      "ocr": "nnder",
+      "reading": "under"
+    },
+    {
+      "ocr": "angeh",
+      "reading": "angeli"
+    },
+    {
+      "ocr": "upou",
+      "reading": "upon"
+    },
+    {
+      "ocr": "Bethauia",
+      "reading": "Bethania"
+    },
+    {
+      "ocr": "paraseeve",
+      "reading": "parasceve"
+    },
+    {
+      "ocr": "Fcria",
+      "reading": "Feria"
+    },
+    {
+      "ocr": "Betliania",
+      "reading": "Bethania"
+    },
+    {
+      "ocr": "Jndas",
+      "reading": "Judas"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hune",
+      "reading": "hunc"
+    },
+    {
+      "ocr": "iinder",
+      "reading": "under"
+    },
+    {
+      "ocr": "Enimaus",
+      "reading": "Emmaus"
+    },
+    {
+      "ocr": "Enimaus",
+      "reading": "Emmaus"
+    },
+    {
+      "ocr": "althoiigh",
+      "reading": "although"
+    },
+    {
+      "ocr": "biood",
+      "reading": "blood"
+    },
+    {
+      "ocr": "coii",
+      "reading": "coil"
+    },
+    {
+      "ocr": "T^s",
+      "reading": "Ts"
+    },
+    {
+      "ocr": "spiritiial",
+      "reading": "spiritual"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Dominc",
+      "reading": "Domine"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "shali",
+      "reading": "shall"
+    },
+    {
+      "ocr": "xvili",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "exeepted",
+      "reading": "excepted"
+    },
+    {
+      "ocr": "iinto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "shatt",
+      "reading": "shaft"
+    },
+    {
+      "ocr": "Jcsu",
+      "reading": "Jesu"
+    },
+    {
+      "ocr": "canie",
+      "reading": "came"
+    },
+    {
+      "ocr": "comcst",
+      "reading": "comest"
+    },
+    {
+      "ocr": "piace",
+      "reading": "place"
+    },
+    {
+      "ocr": "Dien",
+      "reading": "Dieu"
+    },
+    {
+      "ocr": "tnum",
+      "reading": "tuum"
+    },
+    {
+      "ocr": "cireumstances",
+      "reading": "circumstances"
+    },
+    {
+      "ocr": "ntes",
+      "reading": "rites"
+    },
+    {
+      "ocr": "rnost",
+      "reading": "most"
+    },
+    {
+      "ocr": "eives",
+      "reading": "elves"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Liai",
+      "reading": "Lia"
+    },
+    {
+      "ocr": "cjus",
+      "reading": "ejus"
+    },
+    {
+      "ocr": "EEis",
+      "reading": "EEls"
+    },
+    {
+      "ocr": "erucified",
+      "reading": "crucified"
+    },
+    {
+      "ocr": "confi",
+      "reading": "conti"
+    },
+    {
+      "ocr": "mcorum",
+      "reading": "meorum"
+    },
+    {
+      "ocr": "meiim",
+      "reading": "meum"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "womeu",
+      "reading": "women"
+    },
+    {
+      "ocr": "louged",
+      "reading": "longed"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "o^e,",
+      "reading": "oe,"
+    },
+    {
+      "ocr": "sepiilchre",
+      "reading": "sepulchre"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Emniaus",
+      "reading": "Emmaus"
+    },
+    {
+      "ocr": "lieaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "Grentile",
+      "reading": "Gentile"
+    },
+    {
+      "ocr": "Zcbedee",
+      "reading": "Zebedee"
+    },
+    {
+      "ocr": "erying",
+      "reading": "crying"
+    },
+    {
+      "ocr": "Malaehias",
+      "reading": "Malachias"
+    },
+    {
+      "ocr": "anxiousiy",
+      "reading": "anxiously"
+    },
+    {
+      "ocr": "throug",
+      "reading": "throng"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "foUowed",
+      "reading": "followed"
+    },
+    {
+      "ocr": "taug",
+      "reading": "tang"
+    },
+    {
+      "ocr": "iaying",
+      "reading": "laying"
+    },
+    {
+      "ocr": "Heuce",
+      "reading": "Hence"
+    },
+    {
+      "ocr": "hune",
+      "reading": "hunc"
+    },
+    {
+      "ocr": "indetinite",
+      "reading": "indefinite"
+    },
+    {
+      "ocr": "knowcth",
+      "reading": "knoweth"
+    },
+    {
+      "ocr": "puttcth",
+      "reading": "putteth"
+    },
+    {
+      "ocr": "Evangclist",
+      "reading": "Evangelist"
+    },
+    {
+      "ocr": "himt",
+      "reading": "hunt"
+    },
+    {
+      "ocr": "Capharnauni",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "shait",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "pleuteously",
+      "reading": "plenteously"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Grod's",
+      "reading": "God's"
+    },
+    {
+      "ocr": "etiani",
+      "reading": "etiam"
+    },
+    {
+      "ocr": "Ehas",
+      "reading": "Elias"
+    },
+    {
+      "ocr": "hune",
+      "reading": "hunc"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "Wlio",
+      "reading": "Who"
+    },
+    {
+      "ocr": "shali",
+      "reading": "shall"
+    },
+    {
+      "ocr": "ehanged",
+      "reading": "changed"
+    },
+    {
+      "ocr": "Jausenius",
+      "reading": "Jansenius"
+    },
+    {
+      "ocr": "Arimatliea",
+      "reading": "Arimathea"
+    }
+  ],
+  "text": "data/texts/ia-gospelanalysis00maceuoft.txt",
+  "sha256": "2146dace85f1ddbcd9a95e3236bf595246a0f6541be3a7577c67e19be507a025",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 430758,
+    "unknown": 1696,
+    "readRate": 0.9961,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 31105,
+      "tesseract": 2574
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 1126
+      },
+      "completeness": {
+        "ocr2Words": 438968,
+        "shortLeaves": [
+          7,
+          51,
+          133,
+          149,
+          403
+        ],
+        "leavesLostText": [
+          0,
+          7,
+          49,
+          51,
+          65,
+          66,
+          71,
+          97,
+          109,
+          110,
+          149,
+          210,
+          223,
+          276,
+          308,
+          379,
+          402,
+          403,
+          411,
+          506
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 430758,
+        "ratio": 0.9813,
+        "leavesMissingRuns": [
+          7,
+          49,
+          51,
+          403
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 430671,
+        "unread": 1675,
+        "readRate": 0.9961
+      },
+      "grc": {
+        "words": 87,
+        "unread": 21,
+        "unreadForms": {
+          "Ἡεῖ": 1,
+          "πομρανεί": 1,
+          "ασβεσῶ": 1,
+          "χρεῖαν": 1,
+          "ἐμων": 1,
+          "ημιν": 1,
+          "ἐλεος": 1,
+          "Ἀκεος": 1,
+          "ὅμμειζων": 1,
+          "ἐλαων": 1,
+          "αποστελει": 1,
+          "εντλη": 1,
+          "βδέλγμα": 1,
+          "εσθιόντων": 1,
+          "εκθαμβεῖσθαι": 1,
+          "παραδοται": 1,
+          "πυλωνα": 1,
+          "θεον": 1,
+          "επείνε": 1,
+          "περπατούντας": 1,
+          "αυτον": 1
+        },
+        "readRate": 0.7586
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 430419,
+        "unread": 1666,
+        "readByList": 0,
+        "readRate": 0.9961
+      },
+      "la": {
+        "name": "Latin",
+        "words": 230,
+        "unread": 6,
+        "readByList": 20,
+        "readRate": 0.9739
+      },
+      "fr": {
+        "name": "French",
+        "words": 28,
+        "unread": 3,
+        "readByList": 0,
+        "readRate": 0.8929
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      701
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 2,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I003: Dublin: M. H. Gill and Son; New York: Benziger Brothers, 1898 (third edition, enlarged); title page read (the year is 1898 in the OCR as \"l8q8\")"
+}

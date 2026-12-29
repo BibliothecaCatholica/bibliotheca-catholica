@@ -1,0 +1,108 @@
+{
+ "edition": "ia-estoperpetuaalge00belluoft",
+ "ia": "estoperpetuaalge00belluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 30103,
+  "unknown": 38,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 64,
+   "archive.org": 4526
+  },
+  "scripts": {
+   "latin": {
+    "words": 30103,
+    "unread": 38,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 30090,
+    "unread": 38,
+    "readByList": 0,
+    "readRate": 0.9987
+   },
+   "fr": {
+    "name": "French",
+    "words": 13,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   213
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized by the Internet Archive"
+   ]
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 87,
+  "foreignWords": {},
+  "droppedBodyLines": 18,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Lambese": 4,
+  "IVIicrosoft": 1,
+  "iiurftli": 1,
+  "Clliantidttg": 1,
+  "BySioPFORD": 1,
+  "Huekkek": 1,
+  "Hueher": 1,
+  "Jefi": 1,
+  "middle-wa": 1,
+  "Hermaean": 1,
+  "monu-r": 1,
+  "civi-had": 1,
+  "Af-would": 1,
+  "Ird": 1,
+  "Skotts": 1,
+  "Chelif": 1,
+  "Uhi": 1,
+  "influ-centuries": 1,
+  "Enfante": 1,
+  "per-meation": 1,
+  "iden-ogive": 1,
+  "civi": 1,
+  "Djurd-jura": 1,
+  "Pla-teaux": 1,
+  "Touggourt": 1,
+  "us-tified": 1,
+  "R'aho": 1,
+  "hke": 1,
+  "wa-decay": 1,
+  "mani-absurd": 1,
+  "Cher-chel": 1,
+  "Medi-terranéan—it": 1,
+  "Httle": 1,
+  "R'ahof": 1,
+  "Mek-toub": 1
+ }
+}

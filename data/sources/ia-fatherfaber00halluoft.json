@@ -1,0 +1,303 @@
+{
+  "id": "ia-fatherfaber00halluoft",
+  "kind": "ocr-transcription",
+  "title": "Father Faber",
+  "author": "W Hall-Patch",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "fatherfaber00halluoft",
+      "url": "https://archive.org/details/fatherfaber00halluoft",
+      "year": 1914,
+      "publisher": "London : Burns & Oates",
+      "ocr": "fatherfaber00halluoft_djvu.xml",
+      "ocrSha256": "d1489d8909cd71c791051e8a40c4e238e067c14c21f0e38cd3f53c6419474ba2",
+      "leaves": [
+        0,
+        91
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1453,
+          "tesseract": 7
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (7 of 1460 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 8754,
+  "unknownWords": 38,
+  "readRate": 0.9957,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "iru"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Whateley?"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Roundell",
+        "Newdigate"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Ambleside,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "tutorise"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "speechmakers,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Elton,",
+        "Elton"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Baggs,",
+        "Chiesa"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Dalgairns",
+        "Sibthorp",
+        "Sibthorp"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "workathis",
+        "Elton,"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Elton,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Elton"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Elton."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Dolour"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Colmore",
+        "Wilfridians,\""
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Wilfridians"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Cheadle,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Cheadle,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Cobb"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Elton,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Elton"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Maryvale,",
+        "Eltonian",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Stonor"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Dalgairns,",
+        "Maryvale,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Farleigh,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Chiesa"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Chiesa"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-fatherfaber00halluoft.txt",
+  "sha256": "90aa1b980e1cb829ebb667fb87f8ab026632bbadad17e2eb4f921c024cbc360c",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 8754,
+    "unknown": 38,
+    "readRate": 0.9957,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1453,
+      "tesseract": 7
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 30
+      },
+      "completeness": {
+        "ocr2Words": 8989,
+        "shortLeaves": [
+          41
+        ],
+        "leavesLostText": [
+          0,
+          41,
+          53
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 8754,
+        "ratio": 0.9739,
+        "leavesMissingRuns": [
+          41
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 8754,
+        "unread": 38,
+        "readRate": 0.9957
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 8754,
+        "unread": 38,
+        "readByList": 0,
+        "readRate": 0.9957
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      91
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E146: London: Burns & Oates, 1914; confirm on the title page"
+}

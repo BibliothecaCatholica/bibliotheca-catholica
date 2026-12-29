@@ -1,0 +1,233 @@
+{
+ "edition": "ia-geoffreyaustinst00sheeuoft",
+ "ia": "geoffreyaustinst00sheeuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 70945,
+  "unknown": 102,
+  "readRate": 0.9986,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8248,
+   "tesseract": 138
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 41
+   },
+   "completeness": {
+    "ocr2Words": 70936,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     6,
+     137,
+     187,
+     214
+    ],
+    "leavesOutOfOrder": [
+     211
+    ],
+    "outputWords": 70945,
+    "ratio": 1.0001,
+    "leavesMissingRuns": [
+     187,
+     214
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 70943,
+    "unread": 102,
+    "readRate": 0.9986
+   },
+   "grc": {
+    "words": 2,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 70889,
+    "unread": 99,
+    "readByList": 0,
+    "readRate": 0.9986
+   },
+   "fr": {
+    "name": "French",
+    "words": 21,
+    "unread": 2,
+    "readByList": 1,
+    "readRate": 0.9048
+   },
+   "de": {
+    "name": "German",
+    "words": 14,
+    "unread": 1,
+    "readByList": 3,
+    "readRate": 0.9286
+   },
+   "la": {
+    "name": "Latin",
+    "words": 8,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "pt": {
+    "name": "Portuguese",
+    "words": 6,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   229
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 265,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 1,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Versaillais": 3,
+  "Edipus": 2,
+  "Enzgagement": 2,
+  "enzgagement": 2,
+  "fipirtiii": 1,
+  "ft*9t": 1,
+  "8rv": 1,
+  "fff": 1,
+  "FATBf": 1,
+  "Inspectorship": 1,
+  "Trochu": 1,
+  "boords": 1,
+  "academ-ress": 1,
+  "WhoisCoulette": 1,
+  "quad-roon": 1,
+  "Manilla": 1,
+  "outri": 1,
+  "unin-stmctive": 1,
+  "ingineering": 1,
+  "Nothwendiglceit": 1,
+  "sug-tion": 1,
+  "mosth": 1,
+  "dethestable": 1,
+  "Zhennan": 1,
+  "fleidelberg": 1,
+  "Korner": 1,
+  "gon": 1,
+  "sumption": 1,
+  "vhalk": 1,
+  "Azdronomer": 1,
+  "zpend": 1,
+  "Eector": 1,
+  "tfxoVou": 1,
+  "Wba-a-t": 1,
+  "demon-strandum": 1,
+  "nity": 1,
+  "fancj": 1,
+  "YULE-TTDB": 1,
+  "Tirul": 1,
+  "de'br": 1,
+  "Vale*rien": 1,
+  "Kanvier": 1,
+  "ficole": 1,
+  "reveilU": 1,
+  "setUrat": 1,
+  "Vse": 1,
+  "Gof": 1,
+  "Uatffdeh": 1,
+  "brauras": 1,
+  "ticavct": 1,
+  "Kufa": 1,
+  "servantein": 1,
+  "i'alle": 1,
+  "susurrusy": 1,
+  "deraonstra": 1,
+  "dyavy": 1,
+  "O'Dell'e": 1,
+  "trisect-ing": 1,
+  "Kathmines": 1,
+  "Vhy": 1,
+  "vorget": 1,
+  "understandt": 1,
+  "Siebenkds": 1,
+  "poéme": 1,
+  "har-mony—whether": 1,
+  "Eurblind": 1,
+  "zurrounded": 1,
+  "anoder": 1,
+  "fi": 1,
+  "Otfrts": 1,
+  "aluva": 1,
+  "5toix": 1,
+  "Mdprvpes": 1,
+  "6pdal": 1,
+  "rolffi": 1,
+  "Qavovtrtv": 1,
+  "vpdKTOpft": 1,
+  "aiyuaros": 1,
+  "Lempriere": 1,
+  "Thcrsites": 1,
+  "Kesult": 1,
+  "new-bora": 1,
+  "Theatre-Eoyal": 1,
+  "keep'st": 1,
+  "posei-bility": 1,
+  "DelpH": 1,
+  "chokiiig": 1,
+  "caJ": 1,
+  "vrjfji": 1,
+  "frrl": 1,
+  "jcetrcu": 1,
+  "ffhose": 1,
+  "Mallon's": 1,
+  "B,fin-de-si&cle": 1,
+  "repevoir": 1,
+  "N'importe": 1,
+  "aplomo": 1
+ }
+}

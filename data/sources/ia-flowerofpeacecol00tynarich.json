@@ -1,0 +1,463 @@
+{
+  "id": "ia-flowerofpeacecol00tynarich",
+  "kind": "ocr-transcription",
+  "title": "The Flower of Peace",
+  "author": "Katharine Tynan",
+  "rights": "Public domain in the USA. First published 1915; the scanned printing is of 1915.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "flowerofpeacecol00tynarich",
+      "url": "https://archive.org/details/flowerofpeacecol00tynarich",
+      "year": 1915,
+      "publisher": "New York, C. Scribner's Sons",
+      "ocr": "flowerofpeacecol00tynarich_djvu.xml",
+      "ocrSha256": "6b854ca69b195899be6c6e217b69da1951b52e4b4b81451aa4358bfbb8975ae8",
+      "leaves": [
+        0,
+        123
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2258,
+          "tesseract": 28
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (28 of 2286 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 12639,
+  "unknownWords": 59,
+  "readRate": 0.9953,
+  "flaggedBlocks": 50,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "UC-NRLF"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "gJ.",
+        "^rrureiJ",
+        "tAe^",
+        "^Jo^irvLi",
+        "jbmjc."
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Encrimsoned"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "hollies"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "starward,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Whisht!"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Whisht!"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "shepherdmen,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "hautboys"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "ambergris,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "dronken-deep,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "miniver."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Crucifige!"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Lordkin;"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Birdkin;"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Holydom."
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "neediest."
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "\"Dearlings,\""
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "manchet-ends.",
+        "marrowy"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "tear-bedrowned."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "footfall"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "footfall."
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "footfall,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "alack."
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Deirdre",
+        "Maeve."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "PhyUis,",
+        "Prue,"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Deirdre"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Maeve."
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "milkless"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "starshine"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "growest"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "ashine:"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "ambergris."
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "swound,"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "mirk"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Heartsease,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "daisied"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "bogland"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "bogland"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Mak'st",
+        "mak'st"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Artizan"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "nectarine.",
+        "ruddier"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "posies."
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "daisied"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "giddily."
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "daisied"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "overdue,"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "I99x"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "ft"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "w^here",
+      "reading": "where"
+    },
+    {
+      "ocr": "God^s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "flow^ers",
+      "reading": "flowers"
+    },
+    {
+      "ocr": "w^ill.",
+      "reading": "will."
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "moil",
+      "reading": "moll"
+    },
+    {
+      "ocr": "iAST",
+      "reading": "lAST"
+    }
+  ],
+  "text": "data/texts/ia-flowerofpeacecol00tynarich.txt",
+  "sha256": "a29d4100b6e6a855d4e6e4df0e3990e5c069ae5befb710ada50ab89bd5723f14",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 12639,
+    "unknown": 59,
+    "readRate": 0.9953,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2258,
+      "tesseract": 28
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 6
+      },
+      "completeness": {
+        "ocr2Words": 12726,
+        "shortLeaves": [
+          13
+        ],
+        "leavesLostText": [
+          13
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 12639,
+        "ratio": 0.9932,
+        "leavesMissingRuns": [
+          13
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 12639,
+        "unread": 59,
+        "readRate": 0.9953
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 12644,
+        "unread": 59,
+        "readByList": 0,
+        "readRate": 0.9953
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      123
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": [
+        "Digitized by the Internet Archive"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E094: New York, C. Scribner's Sons, 1915 (catalog record, unchecked); read the title page before using the credit"
+}

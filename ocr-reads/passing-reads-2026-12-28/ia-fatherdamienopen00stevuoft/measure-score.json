@@ -1,0 +1,94 @@
+{
+ "edition": "ia-fatherdamienopen00stevuoft",
+ "ia": "fatherdamienopen00stevuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6936,
+  "unknown": 28,
+  "readRate": 0.996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1014,
+   "tesseract": 83
+  },
+  "scripts": {
+   "latin": {
+    "words": 6936,
+    "unread": 28,
+    "readRate": 0.996
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 6936,
+    "unread": 28,
+    "readByList": 0,
+    "readRate": 0.996
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   67
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized by tine Internet Archive"
+   ]
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 22,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "vTHER": 1,
+  "dy": 1,
+  "witii": 1,
+  "IVIicrosoft": 1,
+  "Sather": 1,
+  "RcvcrenO": 1,
+  "Monolulu": 1,
+  "Wotre": 1,
+  "3Hypoe": 1,
+  "honolulu": 1,
+  "lours": 1,
+  "Hydb": 1,
+  "criminid": 1,
+  "paj": 1,
+  "Bere-tania": 1,
+  "Ragsdale's": 1,
+  "waj-s": 1,
+  "S3rmpa-thy": 1,
+  "suj)er-vision": 1,
+  "Kala-wao": 1,
+  "drink-ing—drinking": 1,
+  "IBoolk": 1,
+  "ttb": 1,
+  "Xcpera": 1,
+  "flDolobai": 1,
+  "Cbarlce": 1,
+  "Oaarren": 1,
+  "defanter": 1
+ }
+}

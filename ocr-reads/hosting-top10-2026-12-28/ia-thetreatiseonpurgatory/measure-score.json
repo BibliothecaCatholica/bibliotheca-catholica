@@ -1,0 +1,100 @@
+{
+ "edition": "ia-thetreatiseonpurgatory",
+ "ia": "TheTreatiseOnPurgatory",
+ "readGate": {
+  "gate": 0.995,
+  "words": 8081,
+  "unknown": 22,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1021,
+   "tesseract": 10
+  },
+  "scripts": {
+   "latin": {
+    "words": 8081,
+    "unread": 22,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 8053,
+    "unread": 20,
+    "readByList": 0,
+    "readRate": 0.9975
+   },
+   "la": {
+    "name": "Latin",
+    "words": 24,
+    "unread": 1,
+    "readByList": 3,
+    "readRate": 0.9583
+   },
+   "fr": {
+    "name": "French",
+    "words": 4,
+    "unread": 1,
+    "readByList": 1,
+    "readRate": 0.75
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   44
+  ],
+  "scanStamps": {
+   "linesDropped": 41,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 28,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "digitized": 1,
+  "nnlYA": 1,
+  "CHANTIU-Y": 1,
+  "Cranolotrti": 1,
+  "Ecclesift": 1,
+  "Fontai": 1,
+  "theprero-gatives": 1,
+  "poverties": 1,
+  "thpusand": 1,
+  "upqn": 1,
+  "pcenam": 1,
+  "animce": 1,
+  "corrumpit": 1,
+  "ipsiuemet": 1,
+  "pra-cedens": 1,
+  "causatuf": 1,
+  "actualir": 1,
+  "venialtbus": 1,
+  "ima": 1,
+  "pediment": 1,
+  "immodera-tus": 1,
+  "tri-bulationibus": 1
+ }
+}

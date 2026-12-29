@@ -1,0 +1,334 @@
+{
+  "id": "ia-the-life-of-antony-by-saint-athanasius-of-alexandria",
+  "kind": "ocr-transcription",
+  "title": "The Life of Antony",
+  "author": "Athanasius of Alexandria",
+  "rights": "Public domain in the USA. First published 1892; the scanned printing is of 1892.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "the-life-of-antony-by-saint-athanasius-of-alexandria",
+      "url": "https://archive.org/details/the-life-of-antony-by-saint-athanasius-of-alexandria",
+      "year": 1892,
+      "publisher": null,
+      "ocr": "the-life-of-antony-by-saint-athanasius-of-alexandria_djvu.xml",
+      "ocrSha256": "16665e125fc84c966b56c4e0afc3eeaab4a741aadb74876e55426749a480629c",
+      "leaves": [
+        0,
+        92
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2323,
+          "tesseract": 4
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 123 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (4 of 2327 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 29221,
+  "unknownWords": 23,
+  "readRate": 0.9992,
+  "flaggedBlocks": 13,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Athanas"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Anda"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "reliquiA',",
+        "littA@raires,",
+        "sA@rie,",
+        "AmA©lineau,",
+        "MusA©e"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "MA@{nchtums",
+        "fAMr",
+        "MAinchtum'",
+        "MAQller,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "diegeseos'"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "A§A§71,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "PhilA’,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "monachous)?"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "tribuendum"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "IsraA«l"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Atg.",
+        "pronoi&"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "(A§A8§3,",
+        "ignauiA!"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Atgypt.",
+        "converasiton,"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    }
+  ],
+  "text": "data/texts/ia-the-life-of-antony-by-saint-athanasius-of-alexandria.txt",
+  "sha256": "765d8f7ef6fff43bac092a94d32042773780f2c4ed3288c977c9a2abf5b2d386",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amunem",
+    "Animadversio",
+    "Aphraates",
+    "Appx",
+    "Arcaph",
+    "Arsenoitic",
+    "Athanasii",
+    "Athanasio",
+    "Atonii",
+    "Audio",
+    "Barnaba",
+    "Bornemann",
+    "Bornemann's",
+    "Bucolia",
+    "Chaereu",
+    "Coenobium",
+    "Contemplativa",
+    "Copticorum",
+    "Cronos",
+    "Dracontius",
+    "Eich",
+    "Eichhorn",
+    "Ellershaw",
+    "Encycl",
+    "Euhemerism",
+    "Evagrian",
+    "Fug",
+    "Giessen",
+    "Guimet",
+    "Gwatkin",
+    "Hanmer's",
+    "Hephaestus",
+    "Hera",
+    "Herzog",
+    "Keim",
+    "Lehrb",
+    "Librivox",
+    "Ltz",
+    "Ltzg",
+    "Lycus",
+    "Mingarelli",
+    "Mongolo1984",
+    "Monitum",
+    "Muis",
+    "Nicine",
+    "Origenis",
+    "Pinnes",
+    "Polycratia",
+    "Prolegg",
+    "Pronoias",
+    "Revillout",
+    "Sant'Agostino",
+    "Senuti",
+    "Sozomenus",
+    "Syrianus",
+    "Texte",
+    "Tripolitana",
+    "Uio",
+    "Untersuchungen",
+    "Urchr",
+    "Weing",
+    "Weingarten",
+    "Weingarten's",
+    "Wikimedia",
+    "Zeit-tafeln",
+    "Zeitsch",
+    "Zeitschr",
+    "Zoega",
+    "Ztsch",
+    "antilegomenon",
+    "armlet",
+    "ascetica",
+    "biou",
+    "carissimo",
+    "civitatum",
+    "concedo",
+    "copticorum",
+    "desertis",
+    "diiudicari",
+    "dubitandi",
+    "editus",
+    "einai",
+    "ekousthe",
+    "emele",
+    "esp",
+    "exclusit",
+    "excreta",
+    "frisk",
+    "habenda",
+    "hagiographic",
+    "hagneuontes",
+    "heauton",
+    "hemin",
+    "homoiopathous",
+    "horismenen",
+    "idias",
+    "investigando",
+    "kinoumena",
+    "krisin",
+    "loiter",
+    "monachatus",
+    "monadikou",
+    "mone",
+    "mothologousin",
+    "muneribus",
+    "nachkonst",
+    "nomothesian",
+    "patros",
+    "pheme",
+    "plasmati",
+    "poieitai",
+    "pregmaton",
+    "prolambanein",
+    "pronoia",
+    "pronoian",
+    "scientifiques",
+    "sectatores",
+    "sq",
+    "stayest",
+    "taxei",
+    "uix",
+    "xene",
+    "zeitalter"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 29221,
+    "unknown": 23,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2323,
+      "tesseract": 4
+    },
+    "scripts": {
+      "latin": {
+        "words": 29221,
+        "unread": 23,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 29211,
+        "unread": 23,
+        "readByList": 0,
+        "readRate": 0.9992
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      92
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 123,
+    "foreignWords": {},
+    "droppedBodyLines": 29,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E126: printing to be read from the title page (catalog year 1892); confirm on the title page"
+}

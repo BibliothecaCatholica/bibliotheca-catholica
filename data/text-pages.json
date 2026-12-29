@@ -149212,6 +149212,257 @@
     "em": []
    }
   },
+  "cornaeus-ens-rationis": {
+   "partD": {
+    "about": "Melchior Cornaeus, S.J., writes a dialogue in which Aristotle, risen from the dead, answers the Lutheran Nicodemus and argues that the Lutheran and Calvinist teachings are 'beings of reason', things that exist only in the mind: that man is not free in doing good, that the Bible is clear to every reader, and others. The Latin of 1659 is read from the Munich scan and corrected against the page images; the English beside it is a machine-assisted draft that no person has reviewed. A few misreadings may remain, and some printed accents are not kept.",
+    "words": 13028,
+    "minutes": 57
+   },
+   "edition": "mdz-bsb11207929-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "54aac189c857366697d4f89fcc9de955c747da7875f8507b00705eb5a15502f5",
+   "blocks": 194,
+   "items": [
+    {
+     "slug": "01-title-and-dedication",
+     "num": "Dedication",
+     "title": "Title page and dedication",
+     "heading": 6,
+     "start": 9,
+     "end": 22,
+     "section": 0,
+     "words": 672,
+     "firstWords": "ADMODVM REVERENDO ET RELIGIOSISSIMO DOMINO",
+     "titleBlocks": [
+      7,
+      8
+     ]
+    },
+    {
+     "slug": "02-caput-i",
+     "num": "I",
+     "title": "Caput I",
+     "heading": 23,
+     "start": 24,
+     "end": 43,
+     "section": 0,
+     "words": 2230,
+     "firstWords": "Articuli fidei divinæ supra rationem humanam quandoque esse possunt, contra esse non"
+    },
+    {
+     "slug": "03-caput-ii",
+     "num": "II",
+     "title": "Caput II: faith contrary to natural reason is false",
+     "heading": 44,
+     "start": 46,
+     "end": 48,
+     "section": 1,
+     "words": 227,
+     "firstWords": "Tantum ergo abest, ut fides nostra christiana rationi naturali repugnet, ut vel",
+     "titleBlocks": [
+      45
+     ]
+    },
+    {
+     "slug": "04-caput-iii-section-i",
+     "num": "III. 1",
+     "title": "Caput III, section I: man not free in doing good",
+     "heading": 49,
+     "start": 51,
+     "end": 80,
+     "section": 1,
+     "words": 1650,
+     "firstWords": "Fides ea ac religio, quæ lumini naturali ac rationis discrimini est adversa,",
+     "titleBlocks": [
+      50
+     ]
+    },
+    {
+     "slug": "05-section-ii",
+     "num": "III. 2",
+     "title": "Section II",
+     "heading": 81,
+     "start": 82,
+     "end": 115,
+     "section": 2,
+     "words": 2624,
+     "firstWords": "Alterum Ens rationis Luthero-Calvinicum: Fides sola salvifica."
+    },
+    {
+     "slug": "06-section-iii",
+     "num": "III. 3",
+     "title": "Section III",
+     "heading": 116,
+     "start": 117,
+     "end": 129,
+     "section": 3,
+     "words": 1136,
+     "firstWords": "Tertium Ens rationis Luthero-Calvinicum Omnia opera nostra, etiam bona, esse peccata mortalia."
+    },
+    {
+     "slug": "07-section-iv",
+     "num": "III. 4",
+     "title": "Section IV",
+     "heading": 130,
+     "start": 131,
+     "end": 134,
+     "section": 3,
+     "words": 361,
+     "firstWords": "Quartum Ens rationis Luthero-Calvinicum: Omnia peccata esse mortalia natura sua."
+    },
+    {
+     "slug": "08-section-v",
+     "num": "III. 5",
+     "title": "Section V",
+     "heading": 135,
+     "start": 136,
+     "end": 151,
+     "section": 3,
+     "words": 1174,
+     "firstWords": "Quintum Ens rationis Luthero-Calvinicum, Præcepta Dei non posse à nobis impleri &"
+    },
+    {
+     "slug": "09-section-vi",
+     "num": "III. 6",
+     "title": "Section VI: the Bible is the pure word of God",
+     "heading": 152,
+     "start": 155,
+     "end": 176,
+     "section": 4,
+     "words": 1616,
+     "firstWords": "ARIST. Nondum tamen satis habes. Ad Biblia veniamus, si placet. Nunquid tui",
+     "titleBlocks": [
+      153,
+      154
+     ]
+    },
+    {
+     "slug": "10-section-vii",
+     "num": "III. 7",
+     "title": "Section VII: the Bible is clear and perspicuous",
+     "heading": 177,
+     "start": 180,
+     "end": 184,
+     "section": 5,
+     "words": 638,
+     "firstWords": "ARIST. Nimirum vulgare vestrorum est effatum: Biblia esse clara & perspicua. Non",
+     "titleBlocks": [
+      178,
+      179
+     ]
+    },
+    {
+     "slug": "11-section-viii",
+     "num": "III. 8",
+     "title": "Section VIII: calumny against Catholics and Jesuits",
+     "heading": 185,
+     "start": 188,
+     "end": 192,
+     "section": 5,
+     "words": 700,
+     "firstWords": "ARIST. Quid verò de ijsdem tuis censes, quando tam perfricta fronte calumnias",
+     "titleBlocks": [
+      186,
+      187
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "54aac189c857366697d4f89fcc9de955c747da7875f8507b00705eb5a15502f5",
+    "source": "data/structured/cornaeus-ens-rationis-mdz-bsb11207929-ne.json",
+    "roles": [
+     [
+      6,
+      "chapter"
+     ],
+     [
+      7,
+      "heading"
+     ],
+     [
+      8,
+      "heading"
+     ],
+     [
+      23,
+      "chapter"
+     ],
+     [
+      44,
+      "chapter"
+     ],
+     [
+      45,
+      "heading"
+     ],
+     [
+      49,
+      "chapter"
+     ],
+     [
+      50,
+      "heading"
+     ],
+     [
+      81,
+      "chapter"
+     ],
+     [
+      116,
+      "chapter"
+     ],
+     [
+      130,
+      "chapter"
+     ],
+     [
+      135,
+      "chapter"
+     ],
+     [
+      152,
+      "chapter"
+     ],
+     [
+      153,
+      "heading"
+     ],
+     [
+      154,
+      "heading"
+     ],
+     [
+      177,
+      "chapter"
+     ],
+     [
+      178,
+      "heading"
+     ],
+     [
+      179,
+      "heading"
+     ],
+     [
+      185,
+      "chapter"
+     ],
+     [
+      186,
+      "heading"
+     ],
+     [
+      187,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "treatise-on-purgatory": {
    "partD": {
     "about": "Our edition, transcribed from the scan of the 1858 Burns and Lambert printing, with Manning's preface and two appendices.",
@@ -151523,6 +151774,1542 @@
      [
       266,
       "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "dolorous-passion-emmerich": {
+   "partD": {
+    "about": "Our edition, transcribed from the scan of the 1862 Burns and Lambert printing: sixty-six chapters in nine meditations, with the preface and introductions.",
+    "words": 123009,
+    "minutes": 535
+   },
+   "edition": "ia-thedolorouspassion",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "73d5d6ef7bf3a485785e7ba8074514a46db5b13ac77b93258136ed23c9c5a686",
+   "blocks": 862,
+   "items": [
+    {
+     "slug": "01-introduction",
+     "num": "1",
+     "title": "Introduction",
+     "heading": 32,
+     "start": 33,
+     "end": 121,
+     "section": 0,
+     "words": 19655,
+     "firstWords": "The following meditations will probably rank high among many similar works which"
+    },
+    {
+     "slug": "02-to-the-reader",
+     "num": "2",
+     "title": "To the Reader",
+     "heading": 122,
+     "start": 123,
+     "end": 224,
+     "section": 3,
+     "words": 10230,
+     "firstWords": "\"Whoever compares the following meditations with the short history of the Last"
+    },
+    {
+     "slug": "03-introduction",
+     "num": "3",
+     "title": "Introduction, Continued",
+     "heading": 225,
+     "start": 226,
+     "end": 228,
+     "section": 6,
+     "words": 711,
+     "firstWords": "On the evening of the 18th of February, 1823, a friend of"
+    },
+    {
+     "slug": "04-jesus-in-the-garden-of-olives",
+     "num": "I",
+     "title": "Jesus in the Garden of Olives",
+     "heading": 229,
+     "start": 231,
+     "end": 283,
+     "section": 6,
+     "words": 9070,
+     "firstWords": "When Jesus left the supper-room with the eleven Apostles, after the institution",
+     "titleBlocks": [
+      230
+     ]
+    },
+    {
+     "slug": "05-judas-and-his-band",
+     "num": "II",
+     "title": "Judas and his Band",
+     "heading": 284,
+     "start": 286,
+     "end": 294,
+     "section": 8,
+     "words": 2100,
+     "firstWords": "Judas had not expected that his treason would have produced such fatal",
+     "titleBlocks": [
+      285
+     ]
+    },
+    {
+     "slug": "06-jesus-is-arrested",
+     "num": "III",
+     "title": "Jesus is arrested",
+     "heading": 295,
+     "start": 297,
+     "end": 316,
+     "section": 8,
+     "words": 4052,
+     "firstWords": "Jesus was standing with his three Apostles on the road between Gethsemani",
+     "titleBlocks": [
+      296
+     ]
+    },
+    {
+     "slug": "07-means-employed-by-the-enemies-of-jesus-for-carrying-out",
+     "num": "IV",
+     "title": "Means employed by the enemies of Jesus for carrying out their designs against him",
+     "heading": 317,
+     "start": 319,
+     "end": 322,
+     "section": 9,
+     "words": 719,
+     "firstWords": "No sooner was Jesus arrested than Annas and Caiphas were informed, and",
+     "titleBlocks": [
+      318
+     ]
+    },
+    {
+     "slug": "08-a-glance-at-jerusalem",
+     "num": "V",
+     "title": "A Glance at Jerusalem",
+     "heading": 323,
+     "start": 325,
+     "end": 334,
+     "section": 9,
+     "words": 1770,
+     "firstWords": "The customary prayers and preparations for the celebration of the festival being",
+     "titleBlocks": [
+      324
+     ]
+    },
+    {
+     "slug": "09-jesus-before-annas",
+     "num": "VI",
+     "title": "Jesus before Annas",
+     "heading": 335,
+     "start": 337,
+     "end": 346,
+     "section": 9,
+     "words": 1383,
+     "firstWords": "It was towards midnight when Jesus reached the palace of Annas, and",
+     "titleBlocks": [
+      336
+     ]
+    },
+    {
+     "slug": "10-the-tribunal-of-caiphas",
+     "num": "VII",
+     "title": "The Tribunal of Caiphas",
+     "heading": 347,
+     "start": 349,
+     "end": 349,
+     "section": 9,
+     "words": 745,
+     "firstWords": "To enter Caiphas's tribunal, persons had to pass through a large court,",
+     "titleBlocks": [
+      348
+     ]
+    },
+    {
+     "slug": "11-jesus-before-caiphas",
+     "num": "VIII",
+     "title": "Jesus before Caiphas",
+     "heading": 350,
+     "start": 352,
+     "end": 364,
+     "section": 10,
+     "words": 2752,
+     "firstWords": "JESUS was led across the court, and the mob received him with",
+     "titleBlocks": [
+      351
+     ]
+    },
+    {
+     "slug": "12-the-insults-received-by-jesus-in-the-court-of-caiphas",
+     "num": "IX",
+     "title": "The insults received by Jesus in the Court of Caiphas",
+     "heading": 365,
+     "start": 367,
+     "end": 372,
+     "section": 10,
+     "words": 890,
+     "firstWords": "No sooner did Caiphas, with the other members of the Council, leave",
+     "titleBlocks": [
+      366
+     ]
+    },
+    {
+     "slug": "13-the-denial-of-st-peter",
+     "num": "X",
+     "title": "The denial of St. Peter",
+     "heading": 373,
+     "start": 375,
+     "end": 379,
+     "section": 10,
+     "words": 1188,
+     "firstWords": "At the moment when Jesus uttered the words, \" Thou hast said",
+     "titleBlocks": [
+      374
+     ]
+    },
+    {
+     "slug": "14-mary-in-the-house-of-caiphas",
+     "num": "XI",
+     "title": "Mary in the house of Caiphas",
+     "heading": 380,
+     "start": 382,
+     "end": 387,
+     "section": 10,
+     "words": 1310,
+     "firstWords": "The Blessed Virgin was ever united to her Divine Son by interior",
+     "titleBlocks": [
+      381
+     ]
+    },
+    {
+     "slug": "15-jesus-confined-in-the-subterranean-prison",
+     "num": "XII",
+     "title": "Jesus confined in the subterranean prison",
+     "heading": 388,
+     "start": 390,
+     "end": 398,
+     "section": 11,
+     "words": 1158,
+     "firstWords": "The Jews, having quite exhausted their barbarity, shut Jesus up in a",
+     "titleBlocks": [
+      389
+     ]
+    },
+    {
+     "slug": "16-the-morning-trial",
+     "num": "XIII",
+     "title": "The Morning Trial",
+     "heading": 399,
+     "start": 401,
+     "end": 404,
+     "section": 11,
+     "words": 881,
+     "firstWords": "Caiphas, Annas, the ancients, and the scribes assembled again in the morning",
+     "titleBlocks": [
+      400
+     ]
+    },
+    {
+     "slug": "17-the-despair-of-judas",
+     "num": "XIV",
+     "title": "The despair of Judas",
+     "heading": 405,
+     "start": 407,
+     "end": 409,
+     "section": 11,
+     "words": 1081,
+     "firstWords": "Whilst the Jews were conducting Jesus to Pilate, the traitor Judas walked",
+     "titleBlocks": [
+      406
+     ]
+    },
+    {
+     "slug": "18-jesus-is-taken-before-pilate",
+     "num": "XV",
+     "title": "Jesus is taken before Pilate",
+     "heading": 410,
+     "start": 412,
+     "end": 414,
+     "section": 11,
+     "words": 1161,
+     "firstWords": "The malicious enemies of our Saviour led him through the most public",
+     "titleBlocks": [
+      411
+     ]
+    },
+    {
+     "slug": "19-description-of-pilates-palace-and-the-adjacent-buildings",
+     "num": "XVI",
+     "title": "Description of Pilate's palace and the adjacent buildings",
+     "heading": 415,
+     "start": 417,
+     "end": 419,
+     "section": 11,
+     "words": 1345,
+     "firstWords": "TE palace of the Roman Governor, Pilate, was built on the north-west",
+     "titleBlocks": [
+      416
+     ]
+    },
+    {
+     "slug": "20-jesus-before-pilate",
+     "num": "XVII",
+     "title": "Jesus before Pilate",
+     "heading": 420,
+     "start": 422,
+     "end": 440,
+     "section": 12,
+     "words": 2325,
+     "firstWords": "It was about eight in the morning, according to our method of",
+     "titleBlocks": [
+      421
+     ]
+    },
+    {
+     "slug": "21-the-origin-of-the-way-of-the-cross",
+     "num": "XVIII",
+     "title": "The origin of the Way of the Cross",
+     "heading": 441,
+     "start": 443,
+     "end": 444,
+     "section": 12,
+     "words": 696,
+     "firstWords": "During the whole of the scene which we have just described, the",
+     "titleBlocks": [
+      442
+     ]
+    },
+    {
+     "slug": "22-pilate-and-his-wife",
+     "num": "XIX",
+     "title": "Pilate and his Wife",
+     "heading": 445,
+     "start": 447,
+     "end": 451,
+     "section": 12,
+     "words": 979,
+     "firstWords": "\"Whilst the Jews were leading Jesus to Herod, I saw Pilate go",
+     "titleBlocks": [
+      446
+     ]
+    },
+    {
+     "slug": "23-jesus-before-herod",
+     "num": "XX",
+     "title": "Jesus before Herod",
+     "heading": 452,
+     "start": 454,
+     "end": 464,
+     "section": 12,
+     "words": 2127,
+     "firstWords": "The palace of the Tetrarch Herod was built on the north side",
+     "titleBlocks": [
+      453
+     ]
+    },
+    {
+     "slug": "24-jesus-led-back-from-the-court-of-herod-to-that-of-pilate",
+     "num": "XXI",
+     "title": "Jesus led back from the Court of Herod to that of Pilate",
+     "heading": 465,
+     "start": 467,
+     "end": 480,
+     "section": 13,
+     "words": 2070,
+     "firstWords": "The enemies of Jesus were perfectly infuriated at being obliged to take",
+     "titleBlocks": [
+      466
+     ]
+    },
+    {
+     "slug": "25-the-scourging-of-jesus",
+     "num": "XXII",
+     "title": "The Scourging of Jesus",
+     "heading": 481,
+     "start": 483,
+     "end": 495,
+     "section": 13,
+     "words": 1911,
+     "firstWords": "That most weak and undecided of all judges, Pilate, had several times",
+     "titleBlocks": [
+      482
+     ]
+    },
+    {
+     "slug": "26-mary-during-the-flagellation-of-our-lord",
+     "num": "XXIII",
+     "title": "Mary during the Flagellation of our Lord",
+     "heading": 496,
+     "start": 498,
+     "end": 501,
+     "section": 14,
+     "words": 564,
+     "firstWords": "I saw the Blessed Virgin in a continual ecstasy during the time",
+     "titleBlocks": [
+      497
+     ]
+    },
+    {
+     "slug": "27-interruption-of-the-visions-of-the-passion-by-the",
+     "num": "XXIV",
+     "title": "Interruption of the visions of the Passion by the appearance of St. Joseph under the form of a child",
+     "heading": 502,
+     "start": 504,
+     "end": 515,
+     "section": 14,
+     "words": 2287,
+     "firstWords": "DURING the whole time of the visions which we have just narrated",
+     "titleBlocks": [
+      503
+     ]
+    },
+    {
+     "slug": "28-description-of-the-personal-appearance-of-the-blessed",
+     "num": "XXV",
+     "title": "Description of the personal appearance of the Blessed Virgin",
+     "heading": 516,
+     "start": 518,
+     "end": 520,
+     "section": 14,
+     "words": 552,
+     "firstWords": "\"While these sad events were taking place I was in Jerusalem, sometimes",
+     "titleBlocks": [
+      517
+     ]
+    },
+    {
+     "slug": "29-the-crowning-with-thorns",
+     "num": "XXVI",
+     "title": "The Crowning with thorns",
+     "heading": 521,
+     "start": 523,
+     "end": 529,
+     "section": 14,
+     "words": 827,
+     "firstWords": "No sooner did Sister Emmerich recommence the narrative of her visions on",
+     "titleBlocks": [
+      522
+     ]
+    },
+    {
+     "slug": "30-ecce-homo",
+     "num": "XXVII",
+     "title": "Ecce Homo",
+     "heading": 530,
+     "start": 532,
+     "end": 537,
+     "section": 15,
+     "words": 1051,
+     "firstWords": "\" The cruel executioners then reconducted our Lord to Pilate's palace, with",
+     "titleBlocks": [
+      531
+     ]
+    },
+    {
+     "slug": "31-reflections-on-the-visions",
+     "num": "XXVIII",
+     "title": "Reflections on the Visions",
+     "heading": 538,
+     "start": 540,
+     "end": 544,
+     "section": 15,
+     "words": 570,
+     "firstWords": "WHENEVER, during my meditations on the Passion of our Lord, I imagine",
+     "titleBlocks": [
+      539
+     ]
+    },
+    {
+     "slug": "32-jesus-condemned-to-be-crucified",
+     "num": "XXIX",
+     "title": "Jesus condemned to be crucified",
+     "heading": 545,
+     "start": 547,
+     "end": 570,
+     "section": 15,
+     "words": 2256,
+     "firstWords": "Pilate, who did not desire to know the truth, but was solely",
+     "titleBlocks": [
+      546
+     ]
+    },
+    {
+     "slug": "33-the-carriage-of-the-cross",
+     "num": "XXX",
+     "title": "The Carriage of the Cross",
+     "heading": 571,
+     "start": 573,
+     "end": 575,
+     "section": 16,
+     "words": 1327,
+     "firstWords": "When Pilate left the tribunal a portion of the soldiers followed him,",
+     "titleBlocks": [
+      572
+     ]
+    },
+    {
+     "slug": "34-the-first-fall-of-jesus",
+     "num": "XXXI",
+     "title": "The first fall of Jesus",
+     "heading": 576,
+     "start": 578,
+     "end": 578,
+     "section": 16,
+     "words": 288,
+     "firstWords": "The street of which we have just spoken, after turning a little",
+     "titleBlocks": [
+      577
+     ]
+    },
+    {
+     "slug": "35-the-second-fall-of-jesus",
+     "num": "XXXII",
+     "title": "The second fall of Jesus",
+     "heading": 579,
+     "start": 581,
+     "end": 582,
+     "section": 16,
+     "words": 877,
+     "firstWords": "The afflicted Mother of Jesus had left the Forum, accompanied by John",
+     "titleBlocks": [
+      580
+     ]
+    },
+    {
+     "slug": "36-simon-of-cyrene-third-fall-of-jesus",
+     "num": "XXXIII",
+     "title": "Simon of Cyrene., Third fall of Jesus",
+     "heading": 583,
+     "start": 585,
+     "end": 586,
+     "section": 16,
+     "words": 392,
+     "firstWords": "The procession had reached an arch formed in an old wall belonging",
+     "titleBlocks": [
+      584
+     ]
+    },
+    {
+     "slug": "37-the-veil-of-veronica",
+     "num": "XXXIV",
+     "title": "The Veil of Veronica",
+     "heading": 587,
+     "start": 589,
+     "end": 594,
+     "section": 16,
+     "words": 1086,
+     "firstWords": "While the procession was passing through a long street an incident took",
+     "titleBlocks": [
+      588
+     ]
+    },
+    {
+     "slug": "38-the-fourth-and-fifth-fall-of-jesus-the-daughters-of",
+     "num": "XXXV",
+     "title": "The fourth and fifth fall of Jesus., The Daughters of Jerusalem",
+     "heading": 595,
+     "start": 597,
+     "end": 600,
+     "section": 17,
+     "words": 664,
+     "firstWords": "The procession was still at some distance from the south-west gate, which",
+     "titleBlocks": [
+      596
+     ]
+    },
+    {
+     "slug": "39-jesus-on-mount-golgotha-sixth-and-seventh-falls-of-jesus",
+     "num": "XXXVI",
+     "title": "Jesus on Mount Golgotha., Sixth and seventh falls of. Jesus",
+     "heading": 601,
+     "start": 603,
+     "end": 606,
+     "section": 17,
+     "words": 973,
+     "firstWords": "The procession again moved on; the road was very steep and rough",
+     "titleBlocks": [
+      602
+     ]
+    },
+    {
+     "slug": "40-the-departure-of-mary-and-the-holy-women-for-calvary",
+     "num": "XXXVII",
+     "title": "The departure of Mary and the holy women for Calvary",
+     "heading": 607,
+     "start": 609,
+     "end": 611,
+     "section": 17,
+     "words": 597,
+     "firstWords": "Although the Blessed Virgin was carried away fainting after the sad meeting",
+     "titleBlocks": [
+      608
+     ]
+    },
+    {
+     "slug": "41-the-nailing-of-jesus-to-the-cross",
+     "num": "XXXVIII",
+     "title": "The nailing of Jesus to the Cross",
+     "heading": 612,
+     "start": 614,
+     "end": 620,
+     "section": 17,
+     "words": 1689,
+     "firstWords": "THE preparations for the crucifixion being finished, four archers went to the",
+     "titleBlocks": [
+      613
+     ]
+    },
+    {
+     "slug": "42-exaltation-of-the-cross",
+     "num": "XXXIX",
+     "title": "Exaltation of the Cross",
+     "heading": 621,
+     "start": 623,
+     "end": 625,
+     "section": 17,
+     "words": 537,
+     "firstWords": "\"When the executioners had finished the crucifixion of our Lord, they tied",
+     "titleBlocks": [
+      622
+     ]
+    },
+    {
+     "slug": "43-crucifixion-of-the-thieves",
+     "num": "XL",
+     "title": "Crucifixion of the thieves",
+     "heading": 626,
+     "start": 628,
+     "end": 629,
+     "section": 17,
+     "words": 656,
+     "firstWords": "DURING the time of the crucifixion of Jesus, the two thieves were",
+     "titleBlocks": [
+      627
+     ]
+    },
+    {
+     "slug": "44-jesus-hanging-on-the-cross-between-two-thieves",
+     "num": "XLI",
+     "title": "Jesus hanging on the Cross between two thieves",
+     "heading": 630,
+     "start": 632,
+     "end": 634,
+     "section": 18,
+     "words": 846,
+     "firstWords": "The tremendous concussion caused by the fall of the cross into the",
+     "titleBlocks": [
+      631
+     ]
+    },
+    {
+     "slug": "45-first-word-of-jesus-on-the-cross",
+     "num": "XLII",
+     "title": "First word of Jesus on the Cross",
+     "heading": 635,
+     "start": 637,
+     "end": 639,
+     "section": 18,
+     "words": 746,
+     "firstWords": "As soon as the executioners had crucified the two thieves and divided",
+     "titleBlocks": [
+      636
+     ]
+    },
+    {
+     "slug": "46-eclipse-of-the-sun-second-and-third-word-of-jesus-on-the",
+     "num": "XLIII",
+     "title": "Eclipse of the Sun., Second and third word of Jesus on the Cross",
+     "heading": 640,
+     "start": 642,
+     "end": 644,
+     "section": 18,
+     "words": 833,
+     "firstWords": "A little hail had fallen at about ten o'clock, — when Pilate",
+     "titleBlocks": [
+      641
+     ]
+    },
+    {
+     "slug": "47-the-fear-felt-by-the-inhabitants-of-jerusalem-fourth-word",
+     "num": "XLIV",
+     "title": "The fear felt by the inhabitants of Jerusalem., Fourth word of Jesus on the Cross",
+     "heading": 645,
+     "start": 647,
+     "end": 653,
+     "section": 18,
+     "words": 2114,
+     "firstWords": "It was about half-past one o'clock when I was taken into Jerusalem",
+     "titleBlocks": [
+      646
+     ]
+    },
+    {
+     "slug": "48-fifth-sixth-and-seventh-words-of-jesus-on-the-cross-his",
+     "num": "XLV",
+     "title": "Fifth, sixth, and seventh words of Jesus on the Cross., His death",
+     "heading": 654,
+     "start": 656,
+     "end": 663,
+     "section": 18,
+     "words": 1395,
+     "firstWords": "The light continued to return by degrees, and the livid, exhausted countenance",
+     "titleBlocks": [
+      655
+     ]
+    },
+    {
+     "slug": "49-the-earthquake-apparitions-of-the-dead-in-jerusalem",
+     "num": "XLVI",
+     "title": "The Earthquake., Apparitions of the dead in Jerusalem",
+     "heading": 664,
+     "start": 666,
+     "end": 675,
+     "section": 18,
+     "words": 1797,
+     "firstWords": "I saw the soul of Jesus, at the moment he expired, appear",
+     "titleBlocks": [
+      665
+     ]
+    },
+    {
+     "slug": "50-the-request-of-joseph-of-arimathea-to-be-allowed-to-have",
+     "num": "XLVII",
+     "title": "The request of Joseph of Arimathea to be allowed to have the body of Jesus",
+     "heading": 676,
+     "start": 678,
+     "end": 680,
+     "section": 19,
+     "words": 527,
+     "firstWords": "Scarcely had the commotion which the town had been thrown into begun",
+     "titleBlocks": [
+      677
+     ]
+    },
+    {
+     "slug": "51-the-opening-of-the-side-of-jesus-death-of-the-two-thieves",
+     "num": "XLVIII",
+     "title": "The opening of the side of Jesus., Death of the two thieves",
+     "heading": 681,
+     "start": 683,
+     "end": 688,
+     "section": 19,
+     "words": 1159,
+     "firstWords": "Whilst these events were taking place in Jerusalem, silence reigned around Calvary.",
+     "titleBlocks": [
+      682
+     ]
+    },
+    {
+     "slug": "52-a-description-of-some-parts-of-ancient-jerusalem",
+     "num": "XLIX",
+     "title": "A description of some parts of Ancient Jerusalem",
+     "heading": 689,
+     "start": 691,
+     "end": 695,
+     "section": 19,
+     "words": 1495,
+     "firstWords": "This chapter will contain some descriptions of places given by Sister Emmerich",
+     "titleBlocks": [
+      690
+     ]
+    },
+    {
+     "slug": "53-the-descent-from-the-cross",
+     "num": "L",
+     "title": "The descent from the Cross",
+     "heading": 696,
+     "start": 698,
+     "end": 705,
+     "section": 19,
+     "words": 1822,
+     "firstWords": "At the time when every one had left the neighbourhood of the",
+     "titleBlocks": [
+      697
+     ]
+    },
+    {
+     "slug": "54-the-embalming-of-the-body-of-jesus",
+     "num": "LI",
+     "title": "The embalming of the body of Jesus",
+     "heading": 706,
+     "start": 708,
+     "end": 720,
+     "section": 20,
+     "words": 2728,
+     "firstWords": "The Blessed Virgin seated herself upon a large cloth spread on the",
+     "titleBlocks": [
+      707
+     ]
+    },
+    {
+     "slug": "55-the-body-of-our-lord-placed-in-the-sepulchre",
+     "num": "LII",
+     "title": "The body of our Lord placed in the Sepulchre",
+     "heading": 721,
+     "start": 723,
+     "end": 727,
+     "section": 20,
+     "words": 682,
+     "firstWords": "THE men placed the sacred body on a species of leathern hand-barrow,",
+     "titleBlocks": [
+      722
+     ]
+    },
+    {
+     "slug": "56-the-return-from-the-sepulchre-joseph-of-arimathea-is-put",
+     "num": "LIII",
+     "title": "The return from the Sepulchre., Joseph of Arimathea is put in prison",
+     "heading": 728,
+     "start": 730,
+     "end": 736,
+     "section": 20,
+     "words": 1119,
+     "firstWords": "The Sabbath was close at hand, and Nicodemus and Joseph returned to",
+     "titleBlocks": [
+      729
+     ]
+    },
+    {
+     "slug": "57-on-the-name-of-calvary",
+     "num": "LIV",
+     "title": "On the name of Calvary",
+     "heading": 737,
+     "start": 739,
+     "end": 743,
+     "section": 21,
+     "words": 626,
+     "firstWords": "Whilst meditating on the name of Golgotha, Calvary, the 'place of skulls,",
+     "titleBlocks": [
+      738
+     ]
+    },
+    {
+     "slug": "58-the-cross-and-the-wine-press",
+     "num": "LV",
+     "title": "The Cross and the Wine Press",
+     "heading": 744,
+     "start": 746,
+     "end": 747,
+     "section": 21,
+     "words": 631,
+     "firstWords": "As I was meditating upon these words or thoughts of Jesus when",
+     "titleBlocks": [
+      745
+     ]
+    },
+    {
+     "slug": "59-apparitions-on-occasion-of-the-death-of-jesus",
+     "num": "LVI",
+     "title": "Apparitions on occasion of the death of Jesus",
+     "heading": 748,
+     "start": 750,
+     "end": 756,
+     "section": 21,
+     "words": 1041,
+     "firstWords": "Among the dead who rose from their graves, and who were certainly",
+     "titleBlocks": [
+      749
+     ]
+    },
+    {
+     "slug": "60-guards-are-placed-around-the-tomb-of-jesus",
+     "num": "LVII",
+     "title": "Guards are placed around the Tomb of Jesus",
+     "heading": 757,
+     "start": 759,
+     "end": 760,
+     "section": 21,
+     "words": 432,
+     "firstWords": "Late on Friday night, I saw Caiphas and some of the chief",
+     "titleBlocks": [
+      758
+     ]
+    },
+    {
+     "slug": "61-a-glance-at-the-disciples-of-jesus-on-holy-saturday",
+     "num": "LVIII",
+     "title": "A glance at the disciples of Jesus on Holy Saturday",
+     "heading": 761,
+     "start": 763,
+     "end": 774,
+     "section": 21,
+     "words": 1959,
+     "firstWords": "The faithful disciples of our Lord assembled together in the Cenaculum, to",
+     "titleBlocks": [
+      762
+     ]
+    },
+    {
+     "slug": "62-a-detached-account-of-the-descent-into-hell",
+     "num": "LIX",
+     "title": "A detached account of the descent into Hell",
+     "heading": 775,
+     "start": 777,
+     "end": 788,
+     "section": 22,
+     "words": 2680,
+     "firstWords": "When Jesus, after uttering a loud cry, expired, I saw his heavenly",
+     "titleBlocks": [
+      776
+     ]
+    },
+    {
+     "slug": "63-the-eve-of-the-resurrection",
+     "num": "LX",
+     "title": "The eve of the Resurrection",
+     "heading": 789,
+     "start": 791,
+     "end": 795,
+     "section": 22,
+     "words": 500,
+     "firstWords": "Towards the close of the Sabbath-day, John came to see the holy",
+     "titleBlocks": [
+      790
+     ]
+    },
+    {
+     "slug": "64-joseph-of-arimathea-miraculously-set-at-large",
+     "num": "LXI",
+     "title": "Joseph of Arimathea miraculously set at large",
+     "heading": 796,
+     "start": 798,
+     "end": 800,
+     "section": 22,
+     "words": 345,
+     "firstWords": "A SHORT time after the return of the Blessed Virgin to the",
+     "titleBlocks": [
+      797
+     ]
+    },
+    {
+     "slug": "65-the-night-of-the-resurrection",
+     "num": "LXII",
+     "title": "The night of the Resurrection",
+     "heading": 801,
+     "start": 803,
+     "end": 812,
+     "section": 22,
+     "words": 1488,
+     "firstWords": "I soon after beheld the tomb of our Lord. All was calm",
+     "titleBlocks": [
+      802
+     ]
+    },
+    {
+     "slug": "66-the-resurrection-of-our-lord",
+     "num": "LXIII",
+     "title": "The Resurrection of our Lord",
+     "heading": 813,
+     "start": 815,
+     "end": 819,
+     "section": 23,
+     "words": 666,
+     "firstWords": "I beheld the soul of our Lord between two angels, who were",
+     "titleBlocks": [
+      814
+     ]
+    },
+    {
+     "slug": "67-the-holy-women-at-the-sepulchre",
+     "num": "LXIV",
+     "title": "The holy women at the Sepulchre",
+     "heading": 820,
+     "start": 822,
+     "end": 835,
+     "section": 23,
+     "words": 2677,
+     "firstWords": "The holy women were very near the door of Nicodemus's house at",
+     "titleBlocks": [
+      821
+     ]
+    },
+    {
+     "slug": "68-the-relation-which-was-given-by-the-sentinels-who-were",
+     "num": "LXV",
+     "title": "The relation which was given by the sentinels who were placed around the Sepulchre",
+     "heading": 836,
+     "start": 838,
+     "end": 840,
+     "section": 23,
+     "words": 901,
+     "firstWords": "Cassius hastened to the house of Pilate about an hour after the",
+     "titleBlocks": [
+      837
+     ]
+    },
+    {
+     "slug": "69-the-end-of-the-lenten-meditations",
+     "num": "LXVI",
+     "title": "The end of the Lenten meditations",
+     "heading": 841,
+     "start": 843,
+     "end": 847,
+     "section": 24,
+     "words": 462,
+     "firstWords": "On the following Sunday,* if I remember right, I saw the Jews",
+     "titleBlocks": [
+      842
+     ]
+    },
+    {
+     "slug": "70-appendix",
+     "num": "70",
+     "title": "Appendix",
+     "heading": 848,
+     "start": 849,
+     "end": 860,
+     "section": 24,
+     "words": 1836,
+     "firstWords": "Detached account of Longinus."
+    }
+   ],
+   "structure": {
+    "sha256": "73d5d6ef7bf3a485785e7ba8074514a46db5b13ac77b93258136ed23c9c5a686",
+    "source": "data/structured/dolorous-passion-emmerich-ia-thedolorouspassion.json",
+    "roles": [
+     [
+      32,
+      "chapter"
+     ],
+     [
+      122,
+      "chapter"
+     ],
+     [
+      225,
+      "chapter"
+     ],
+     [
+      229,
+      "chapter"
+     ],
+     [
+      230,
+      "heading"
+     ],
+     [
+      284,
+      "chapter"
+     ],
+     [
+      285,
+      "heading"
+     ],
+     [
+      295,
+      "chapter"
+     ],
+     [
+      296,
+      "heading"
+     ],
+     [
+      317,
+      "chapter"
+     ],
+     [
+      318,
+      "heading"
+     ],
+     [
+      323,
+      "chapter"
+     ],
+     [
+      324,
+      "heading"
+     ],
+     [
+      335,
+      "chapter"
+     ],
+     [
+      336,
+      "heading"
+     ],
+     [
+      347,
+      "chapter"
+     ],
+     [
+      348,
+      "heading"
+     ],
+     [
+      350,
+      "chapter"
+     ],
+     [
+      351,
+      "heading"
+     ],
+     [
+      365,
+      "chapter"
+     ],
+     [
+      366,
+      "heading"
+     ],
+     [
+      373,
+      "chapter"
+     ],
+     [
+      374,
+      "heading"
+     ],
+     [
+      380,
+      "chapter"
+     ],
+     [
+      381,
+      "heading"
+     ],
+     [
+      388,
+      "chapter"
+     ],
+     [
+      389,
+      "heading"
+     ],
+     [
+      399,
+      "chapter"
+     ],
+     [
+      400,
+      "heading"
+     ],
+     [
+      405,
+      "chapter"
+     ],
+     [
+      406,
+      "heading"
+     ],
+     [
+      410,
+      "chapter"
+     ],
+     [
+      411,
+      "heading"
+     ],
+     [
+      415,
+      "chapter"
+     ],
+     [
+      416,
+      "heading"
+     ],
+     [
+      420,
+      "chapter"
+     ],
+     [
+      421,
+      "heading"
+     ],
+     [
+      441,
+      "chapter"
+     ],
+     [
+      442,
+      "heading"
+     ],
+     [
+      445,
+      "chapter"
+     ],
+     [
+      446,
+      "heading"
+     ],
+     [
+      452,
+      "chapter"
+     ],
+     [
+      453,
+      "heading"
+     ],
+     [
+      465,
+      "chapter"
+     ],
+     [
+      466,
+      "heading"
+     ],
+     [
+      481,
+      "chapter"
+     ],
+     [
+      482,
+      "heading"
+     ],
+     [
+      496,
+      "chapter"
+     ],
+     [
+      497,
+      "heading"
+     ],
+     [
+      502,
+      "chapter"
+     ],
+     [
+      503,
+      "heading"
+     ],
+     [
+      516,
+      "chapter"
+     ],
+     [
+      517,
+      "heading"
+     ],
+     [
+      521,
+      "chapter"
+     ],
+     [
+      522,
+      "heading"
+     ],
+     [
+      530,
+      "chapter"
+     ],
+     [
+      531,
+      "heading"
+     ],
+     [
+      538,
+      "chapter"
+     ],
+     [
+      539,
+      "heading"
+     ],
+     [
+      545,
+      "chapter"
+     ],
+     [
+      546,
+      "heading"
+     ],
+     [
+      571,
+      "chapter"
+     ],
+     [
+      572,
+      "heading"
+     ],
+     [
+      576,
+      "chapter"
+     ],
+     [
+      577,
+      "heading"
+     ],
+     [
+      579,
+      "chapter"
+     ],
+     [
+      580,
+      "heading"
+     ],
+     [
+      583,
+      "chapter"
+     ],
+     [
+      584,
+      "heading"
+     ],
+     [
+      587,
+      "chapter"
+     ],
+     [
+      588,
+      "heading"
+     ],
+     [
+      595,
+      "chapter"
+     ],
+     [
+      596,
+      "heading"
+     ],
+     [
+      601,
+      "chapter"
+     ],
+     [
+      602,
+      "heading"
+     ],
+     [
+      607,
+      "chapter"
+     ],
+     [
+      608,
+      "heading"
+     ],
+     [
+      612,
+      "chapter"
+     ],
+     [
+      613,
+      "heading"
+     ],
+     [
+      621,
+      "chapter"
+     ],
+     [
+      622,
+      "heading"
+     ],
+     [
+      626,
+      "chapter"
+     ],
+     [
+      627,
+      "heading"
+     ],
+     [
+      630,
+      "chapter"
+     ],
+     [
+      631,
+      "heading"
+     ],
+     [
+      635,
+      "chapter"
+     ],
+     [
+      636,
+      "heading"
+     ],
+     [
+      640,
+      "chapter"
+     ],
+     [
+      641,
+      "heading"
+     ],
+     [
+      645,
+      "chapter"
+     ],
+     [
+      646,
+      "heading"
+     ],
+     [
+      654,
+      "chapter"
+     ],
+     [
+      655,
+      "heading"
+     ],
+     [
+      664,
+      "chapter"
+     ],
+     [
+      665,
+      "heading"
+     ],
+     [
+      676,
+      "chapter"
+     ],
+     [
+      677,
+      "heading"
+     ],
+     [
+      681,
+      "chapter"
+     ],
+     [
+      682,
+      "heading"
+     ],
+     [
+      689,
+      "chapter"
+     ],
+     [
+      690,
+      "heading"
+     ],
+     [
+      696,
+      "chapter"
+     ],
+     [
+      697,
+      "heading"
+     ],
+     [
+      706,
+      "chapter"
+     ],
+     [
+      707,
+      "heading"
+     ],
+     [
+      721,
+      "chapter"
+     ],
+     [
+      722,
+      "heading"
+     ],
+     [
+      728,
+      "chapter"
+     ],
+     [
+      729,
+      "heading"
+     ],
+     [
+      737,
+      "chapter"
+     ],
+     [
+      738,
+      "heading"
+     ],
+     [
+      744,
+      "chapter"
+     ],
+     [
+      745,
+      "heading"
+     ],
+     [
+      748,
+      "chapter"
+     ],
+     [
+      749,
+      "heading"
+     ],
+     [
+      757,
+      "chapter"
+     ],
+     [
+      758,
+      "heading"
+     ],
+     [
+      761,
+      "chapter"
+     ],
+     [
+      762,
+      "heading"
+     ],
+     [
+      775,
+      "chapter"
+     ],
+     [
+      776,
+      "heading"
+     ],
+     [
+      789,
+      "chapter"
+     ],
+     [
+      790,
+      "heading"
+     ],
+     [
+      796,
+      "chapter"
+     ],
+     [
+      797,
+      "heading"
+     ],
+     [
+      801,
+      "chapter"
+     ],
+     [
+      802,
+      "heading"
+     ],
+     [
+      813,
+      "chapter"
+     ],
+     [
+      814,
+      "heading"
+     ],
+     [
+      820,
+      "chapter"
+     ],
+     [
+      821,
+      "heading"
+     ],
+     [
+      836,
+      "chapter"
+     ],
+     [
+      837,
+      "heading"
+     ],
+     [
+      841,
+      "chapter"
+     ],
+     [
+      842,
+      "heading"
+     ],
+     [
+      848,
+      "chapter"
      ]
     ],
     "front": [],

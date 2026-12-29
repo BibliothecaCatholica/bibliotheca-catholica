@@ -20,7 +20,9 @@ function normalize(r){
   var text=str(r.text)||str(r.content)||str(r.passage)||str(r.excerpt)||str(r.snippet);
   if(!text)return null;
   var c=r.citation||r.source||r.document||r.metadata||{},source='';
-  if(typeof c==='string')source=c.trim();
+  /* Magisterium AI's Search answer (checked Dec 29, 2026): data.results[] of {url, title, ref, author, document_title, text, score}. */
+  if(str(r.document_title)||str(r.author))source=[str(r.author),str(r.document_title)].filter(Boolean).join(', ');
+  else if(typeof c==='string')source=c.trim();
   else if(c&&typeof c==='object'){
     var title=str(c.title)||str(c.work)||str(c.name)||str(c.document_title),author=str(c.author);
     source=[author,title].filter(Boolean).join(', ')||str(c.citation)||str(c.reference);
@@ -31,9 +33,20 @@ function normalize(r){
   return {text:text,source:source,url:url};
 }
 function results(body,max){
-  var list=Array.isArray(body)?body:(body&&(body.results||body.data||body.passages||body.documents))||[];
+  var d=body&&body.data,list=Array.isArray(body)?body:(body&&(body.results||(d&&(Array.isArray(d)?d:d.results))||body.passages||body.documents))||[];
   if(!Array.isArray(list))return [];
   return list.map(normalize).filter(Boolean).slice(0,max);
+}
+/* A best-effort daily cap on calls to Magisterium AI (default 80, under the free tier's 100). The count lives in the colo's cache,
+   so it is per Cloudflare location, not global: a Cloudflare rate-limiting rule is the real guard against a flood. Searches that
+   are answered from our own cache cost nothing and are not counted */
+async function take(cache,origin,cap){
+  if(!cache)return true;
+  var day=new Date().toISOString().slice(0,10),k=new Request(origin+'/api/magisterium-search/count/'+day),n=0,hit=await cache.match(k);
+  if(hit){n=parseInt(await hit.text(),10)||0}
+  if(n>=cap)return false;
+  await cache.put(k,new Response(String(n+1),{headers:{'Cache-Control':'public, max-age=86400'}}));
+  return true;
 }
 function json(status,obj,cache){
   return new Response(JSON.stringify(obj),{status:status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache||'no-store','X-Content-Type-Options':'nosniff'}});
@@ -50,17 +63,20 @@ async function handle(request,env,deps){
   if(q.length<MINQ||q.length>MAXQ)return json(400,{error:'query'});
   if(!env||!env.MAGISTERIUM_API_KEY)return json(503,{error:'not_configured'});
   var key=new Request(url.origin+'/api/magisterium-search?q='+encodeURIComponent(q.toLowerCase()),{method:'GET'});
+  var cap=parseInt(env.MAGISTERIUM_DAILY_CAP,10)||80;
   if(cache){var hit=await cache.match(key);if(hit)return hit}
   var max=Math.min(10,Math.max(1,parseInt(env.MAGISTERIUM_NUM_RESULTS,10)||MAXRESULTS)),base=(env.MAGISTERIUM_API_BASE||BASE).replace(/\/+$/,'');
-  var up;
+  if(!(await take(cache,url.origin,cap)))return json(429,{error:'busy'});
+  var sent={query:q,numResults:max},up;
   try{
     up=await fetchFn(base+'/search',{method:'POST',headers:{'Authorization':'Bearer '+env.MAGISTERIUM_API_KEY,'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({query:q,numResults:max}),signal:AbortSignal.timeout(TIMEOUT)});
+      body:JSON.stringify(sent),signal:AbortSignal.timeout(TIMEOUT)});
   }catch(e){return json(502,{error:'upstream'})}
   if(up.status===429)return json(429,{error:'busy'});
   if(!up.ok)return json(502,{error:'upstream'});
   var data;try{data=await up.json()}catch(e){return json(502,{error:'upstream'})}
-  var res=json(200,{provider:'Magisterium AI',results:results(data,max)},'public, max-age='+TTL);
+  var list=results(data,max),res=json(200,{provider:'Magisterium AI',results:list},list.length?'public, max-age='+TTL:'no-store');
+  if(!list.length)return res;  // an empty answer is never cached
   if(cache&&deps&&deps.waitUntil)deps.waitUntil(cache.put(key,res.clone()));else if(cache)await cache.put(key,res.clone());
   return res;
 }

@@ -40,7 +40,7 @@ test('upstream trouble gives a plain error and is never cached',async()=>{
   assert.strictEqual((await handle(req(LINE),env,{fetch:standIn({},500),cache})).status,502);
   assert.strictEqual((await handle(req(LINE),env,{fetch:standIn({},429),cache})).status,429);
   assert.strictEqual((await handle(req(LINE),env,{fetch:async()=>{throw new Error('down')},cache})).status,502);
-  assert.deepStrictEqual(Object.keys(cache.m),[]);
+  assert.deepStrictEqual(Object.keys(cache.m).filter(k=>!k.includes('/count/')),[]);
 });
 test('a link that is not http(s) is dropped',async()=>{
   const {normalize}=await load();
@@ -68,4 +68,26 @@ test('an unexpected response shape gives no passages, never an error page or a b
   }
   const bad=await handle(req(LINE),env,{fetch:async()=>new Response('<html>oops</html>',{status:200}),cache:null});
   assert.strictEqual(bad.status,502);
+});
+test('the daily cap counts real calls, not cached answers, and stops at the cap',async()=>{
+  const {handle}=await load(),calls=[],cache=memCache(),env={MAGISTERIUM_API_KEY:'k',MAGISTERIUM_DAILY_CAP:'2'};
+  const d={fetch:standIn({results:[{text:'a passage'}]},200,calls),cache};
+  const rq=n=>req('A distinct line number '+n+' for the cap');
+  assert.strictEqual((await handle(rq(1),env,d)).status,200);
+  assert.strictEqual((await handle(rq(1),env,d)).status,200);          // cached: not counted
+  assert.strictEqual((await handle(rq(2),env,d)).status,200);
+  assert.strictEqual((await handle(rq(3),env,d)).status,429);          // third real call is over the cap
+  assert.strictEqual(calls.length,2);
+});
+test('an empty answer is not cached',async()=>{
+  const {handle}=await load(),cache=memCache(),env={MAGISTERIUM_API_KEY:'k'};
+  const r=await handle(req(LINE),env,{fetch:standIn({data:{results:[]}}),cache});
+  assert.deepStrictEqual((await r.json()).results,[]);
+  assert.deepStrictEqual(Object.keys(cache.m).filter(k=>!k.includes('/count/')),[]);
+});
+test("Magisterium AI's real Search shape (data.results[] with author and document_title) is read",async()=>{
+  const {handle}=await load();
+  const body={data:{results:[{url:'https://www.magisterium.com/x',title:'Part I',ref:'1',author:'Pope Paul VI',document_title:'Gaudium et Spes',text:'The joys and the hopes.',score:0.9}]}};
+  const r=await handle(req(LINE),{MAGISTERIUM_API_KEY:'k'},{fetch:standIn(body),cache:null});
+  assert.deepStrictEqual((await r.json()).results,[{text:'The joys and the hopes.',source:'Pope Paul VI, Gaudium et Spes',url:'https://www.magisterium.com/x'}]);
 });

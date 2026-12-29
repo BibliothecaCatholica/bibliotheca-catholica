@@ -30,4 +30,9 @@ Free Preview tier: 100 requests a day. Pay as you go: Search $4.00 per 1,000 req
 2. In our books: paste `Our Father, who art in heaven; Hallowed be Thy name; Thy Kingdom come`. Expect "Found word for word", no Magisterium AI section, nothing sent.
 3. Status check: `/api/magisterium-search?status=1` answers 200 `{"enabled":true}` with the key, 503 without it.
 If the section stays hidden on test 1, the function answered with an error or an unfamiliar shape: look at the response of `/api/magisterium-search?q=<the line>` in the browser's network tab and adjust `normalize()`.
-Docs could not be read from the build sandbox (magisterium.com returns 429 to it), so the field names in `normalize()` are unverified guesses until this test is run.
+Their docs could not be read from the build sandbox, so the shape above came from the live probe.
+
+## Diagnostics and cap (Dec 29, 2026)
+- Response shape confirmed Dec 29, 2026 with a live key (the temporary `?shape=1` probe is removed): `{data:{results:[{url,title,ref,author,document_title,text,score}]}}`. The source line is author plus document_title; `title` and `ref` are not shown until their values are checked.
+- Daily cap: `MAGISTERIUM_DAILY_CAP` (default 80) per Cloudflare location, kept in the cache, so it is a best-effort guard, not a global limit. Add a Cloudflare rate-limiting rule on `/api/magisterium-search` as the real guard.
+- Empty answers are never cached.

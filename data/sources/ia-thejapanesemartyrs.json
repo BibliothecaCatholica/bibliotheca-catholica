@@ -1,0 +1,540 @@
+{
+  "id": "ia-thejapanesemartyrs",
+  "kind": "ocr-transcription",
+  "title": "The Japanese martyrs",
+  "author": "Emmanuel Kenners",
+  "rights": "Public domain in the USA. First published 1862; the scanned printing is of 1862.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheJapaneseMartyrs",
+      "url": "https://archive.org/details/TheJapaneseMartyrs",
+      "year": 1862,
+      "publisher": "Manchester, Alex Ireland",
+      "ocr": "TheJapaneseMartyrs_djvu.xml",
+      "ocrSha256": "2eab2e14973e06193d8b537b5a090d1a44c9a00ea346828c17ff6eafc31ec13b",
+      "leaves": [
+        0,
+        182
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6129,
+          "tesseract": 58
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 135 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (58 of 6187 lines). The scanner's \"Digitized by Google\" stamp was dropped on 231 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49647,
+  "unknownWords": 51,
+  "readRate": 0.999,
+  "flaggedBlocks": 41,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "weak-ihings"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Penti-cost,"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "fJeddo"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Matsmai.]"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Mat8mai",
+        "S°nthe™",
+        "Coa8t"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "concu-"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "<^mld"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Fbancis,"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Aca-pulco"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Talavere"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "ISstevan,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "oyerwhelmed"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Ma-nilla,",
+        "gettingthe"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "drmy"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "qf"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "patienoe."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Nanga-zaki,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Yomi,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "scrupuluous"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Gibo-noshio"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Organtine.”"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "unfor-",
+        "tunate"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Fazam-buro,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Martinusde"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "twentythree",
+        "twentysix"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "h6art"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Suzuchi.",
+        "bom",
+        "Ufct"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Noblenlen",
+        "rivalship",
+        "wijh"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Tacacuqui,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "upen"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Nanga-zaki;"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Bonaventdra.]"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Suzuchi.]"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Kisal]"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Ibabchi.]"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Fazam-buro"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "zed"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "tndte"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "uniyerse.",
+        "wd"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "Naugasaki",
+      "reading": "Nangasaki"
+    },
+    {
+      "ocr": "inuer",
+      "reading": "inner"
+    },
+    {
+      "ocr": "ignoranee",
+      "reading": "ignorance"
+    },
+    {
+      "ocr": "Taik",
+      "reading": "Talk"
+    },
+    {
+      "ocr": "Franeiscus",
+      "reading": "Franciscus"
+    },
+    {
+      "ocr": "nohle",
+      "reading": "noble"
+    },
+    {
+      "ocr": "peaee",
+      "reading": "peace"
+    },
+    {
+      "ocr": "Beari",
+      "reading": "Bean"
+    },
+    {
+      "ocr": "treatnient",
+      "reading": "treatment"
+    },
+    {
+      "ocr": "Francisean",
+      "reading": "Franciscan"
+    },
+    {
+      "ocr": "jnst",
+      "reading": "just"
+    }
+  ],
+  "text": "data/texts/ia-thejapanesemartyrs.txt",
+  "sha256": "db9a22bf62c020a991cde26a0d6c9b1cb706391defe610eabd2516fa463b7056",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alphoro",
+    "Amacusa",
+    "Amanguchi",
+    "Apostolicus",
+    "Avana",
+    "Becaim",
+    "Bigen",
+    "Camerines",
+    "Cangoxima",
+    "Canonise",
+    "Carasuma",
+    "Carazu",
+    "Chimoia",
+    "Cobos",
+    "Coccini",
+    "Cochin",
+    "Commonitorium",
+    "Comorin",
+    "Cosacki",
+    "Cubo",
+    "Cuxi",
+    "Danchi",
+    "Daybut",
+    "Dayri",
+    "Derbrie",
+    "Doimo",
+    "Facata",
+    "Facunda",
+    "Farini",
+    "Faxega",
+    "Fazamburo",
+    "Ferando",
+    "Fergora",
+    "Ferranda",
+    "Figen",
+    "Fimexi",
+    "Firengo",
+    "Fiunga",
+    "Focoto",
+    "Fremant",
+    "Fugimen",
+    "Fuscino",
+    "Gemonogis",
+    "Genifuin",
+    "Gibonoshio",
+    "Gracia",
+    "Gurimon",
+    "Gusman",
+    "Harmanos",
+    "Isk",
+    "Jacobinical",
+    "Jacuinus",
+    "Japon",
+    "Joya",
+    "Macoa",
+    "Maguore",
+    "Manilla",
+    "Manzanedi",
+    "Maxita",
+    "Meliapor",
+    "Molucca",
+    "Moluccas",
+    "Monterey",
+    "Nangayu",
+    "Nangazaki",
+    "Nangoia",
+    "Niphon",
+    "Nobununga",
+    "Nozu",
+    "Nuntius",
+    "Oaris",
+    "Parilla",
+    "Pasius",
+    "Perouse",
+    "Philippine",
+    "Pirovani",
+    "Prolocutor",
+    "Rabodineira",
+    "Rebima",
+    "Ribadinrerio",
+    "Ruiz",
+    "Saccachibara",
+    "Saccai",
+    "Sackae",
+    "Sacradotal",
+    "Sacrati",
+    "Sanciano",
+    "Sega",
+    "Sikokf",
+    "Sinoncho",
+    "Suchegiro",
+    "Suzughi",
+    "Tacuinus",
+    "Tagunfa",
+    "Taiko",
+    "Taiko-Sama",
+    "Tango",
+    "Tarazava",
+    "Tonchizu",
+    "Tonge",
+    "Toya",
+    "Travancor",
+    "Ucondino",
+    "Ufioio",
+    "Urundo",
+    "Xiki",
+    "Ximo",
+    "Yedogawa",
+    "Zamorra",
+    "awoken",
+    "camphire",
+    "chicanery",
+    "cotemporaneously",
+    "crossbeam",
+    "engulph",
+    "esculent",
+    "evangelise",
+    "gazaki",
+    "governorship",
+    "indiscribable",
+    "iterates",
+    "japanned",
+    "libidinous",
+    "libitum",
+    "merriest",
+    "naturaliter",
+    "ongoing",
+    "prohibitory",
+    "remunerative",
+    "rhus",
+    "serviam",
+    "terraqueus",
+    "tri-partite",
+    "underdress",
+    "vermix"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 49647,
+    "unknown": 51,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6129,
+      "tesseract": 58
+    },
+    "scripts": {
+      "latin": {
+        "words": 49647,
+        "unread": 51,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 49647,
+        "unread": 51,
+        "readByList": 0,
+        "readRate": 0.999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      182
+    ],
+    "scanStamps": {
+      "linesDropped": 231,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 135,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 3,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E182: Manchester, Alex Ireland, 1862; confirm on the title page"
+}

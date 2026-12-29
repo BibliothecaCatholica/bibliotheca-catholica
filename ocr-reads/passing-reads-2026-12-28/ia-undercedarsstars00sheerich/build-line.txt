@@ -1,0 +1,3 @@
+ia-undercedarsstars00sheerich 97d379f23ed9 96957 words, read rate 99.75%, 100 repairs, 147 flagged
+WARNING ia-undercedarsstars00sheerich: the output has 96957 words, OCR-2 read 96972 (100.0%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [2]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-undercedarsstars00sheerich: 1 lines that look like body text were taken out as a running head or page number, on leaves [105] (first: 'q6 under the cedars and the stars.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

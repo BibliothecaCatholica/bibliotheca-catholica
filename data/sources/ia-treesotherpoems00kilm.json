@@ -1,0 +1,168 @@
+{
+  "id": "ia-treesotherpoems00kilm",
+  "kind": "ocr-transcription",
+  "title": "Trees and Other Poems",
+  "author": "Joyce Kilmer",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "treesotherpoems00kilm",
+      "url": "https://archive.org/details/treesotherpoems00kilm",
+      "year": 1914,
+      "publisher": "Garden City, N.Y. : Doubleday",
+      "ocr": "treesotherpoems00kilm_djvu.xml",
+      "ocrSha256": "0882a045ca8e88db148261ef4212afd0ca2d68162e21d9ff7ccfe3f7486aa48a",
+      "leaves": [
+        0,
+        87
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1201,
+          "tesseract": 6
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 34 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (6 of 1207 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 6418,
+  "unknownWords": 5,
+  "readRate": 0.9992,
+  "flaggedBlocks": 4,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Tyglcl*?",
+        "poernz>."
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "Cy/"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "headlight's"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "wheresoe'er"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "titter",
+      "reading": "fitter"
+    }
+  ],
+  "text": "data/texts/ia-treesotherpoems00kilm.txt",
+  "sha256": "72d11fa4e7efc9a8984426323522bc6f4a54b7e13f9090e7f03b670fcc2fca2e",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alden",
+    "Aline",
+    "Allendale",
+    "Bellman",
+    "Clifton",
+    "Daly",
+    "Dave",
+    "Delicatessen",
+    "Doubleday",
+    "Greylock",
+    "Hohokus",
+    "Holliday",
+    "Houvenkopf",
+    "Kenton",
+    "Mahwah",
+    "Passaic",
+    "Ridgewood",
+    "Shadowland",
+    "Suffern",
+    "Teasdale",
+    "Waldwick",
+    "Williamstown",
+    "barnyard",
+    "bespectacled",
+    "blizzard",
+    "blosmy",
+    "brookside",
+    "debonair",
+    "flippertigibbets",
+    "nickles",
+    "oaten",
+    "shiftless",
+    "skyey",
+    "trafficker"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 6418,
+    "unknown": 5,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1201,
+      "tesseract": 6
+    },
+    "scripts": {
+      "latin": {
+        "words": 6418,
+        "unread": 5,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6418,
+        "unread": 5,
+        "readByList": 0,
+        "readRate": 0.9992
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      87
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 34,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E003: New York: George H. Doran, 1914; confirm on the title page"
+}

@@ -1,0 +1,625 @@
+{
+  "id": "ia-thesacredheartan00kelluoft",
+  "kind": "ocr-transcription",
+  "title": "The Sacred Heart",
+  "author": "Joseph Anton Keller",
+  "rights": "Public domain in the USA. First published 1899; the scanned printing is of 1899.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thesacredheartan00kelluoft",
+      "url": "https://archive.org/details/thesacredheartan00kelluoft",
+      "year": 1899,
+      "publisher": "New York : Benziger",
+      "ocr": "thesacredheartan00kelluoft_djvu.xml",
+      "ocrSha256": "3a7dd5cdf692c1e91c0c22126a84c5b07b4ca8f7fb116b741ba735cc56fd36c9",
+      "leaves": [
+        0,
+        267
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5944,
+          "tesseract": 137
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (137 of 6081 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 37577,
+  "unknownWords": 95,
+  "readRate": 0.9975,
+  "flaggedBlocks": 65,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "WIN^OP"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Jansenistic",
+        "Courbet,",
+        "Ecuador"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Peo"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Eudistes,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "apos"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "tbe",
+        "Xbaute*",
+        "cour;"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "dence"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "gies"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Semur-en-Auxois"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "tise"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Semur-en-Auxois,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Croiset,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Eleanore"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Janson,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "5.—Qbe"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Pis-toja,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "fbeatt."
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Croiset",
+        "mutatione"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "dis-tunbance,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Iftot"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "flfcecbtilfce."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Mechtilde,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Mechtilde",
+        "conaecra-tion"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Sagen,",
+        "Mohamme-danmonk).",
+        "toberansomed,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "sighest",
+        "dBarg"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "nary"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "lin"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "tude"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Jansenistic"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Sophie",
+        "Barat,",
+        "Jansenistic",
+        "Sophie"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Mallac."
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "B&miral",
+        "Courbet,",
+        "tbe",
+        "tbe"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Courbet,"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Belzunce"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "tTbe",
+        "IRepublfc",
+        "^Ecuador"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Ecuador",
+        "Moreno,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Ecuador."
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Ecuador."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Guillemain:"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Tung-Kiang",
+        "nize"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Busterthal,"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Caruna,",
+        "d'Alene",
+        "Caruna"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Bayalogam.\"",
+        "Bayalogam"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Bayalogam"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Anlapam,"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "/tootbers",
+        "\"TOpeO"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Carrara"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "aration"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "47.—Cherefold",
+        "Epos-tleebfp"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Gbe",
+        "Ibeatt",
+        "tbe",
+        "loofc."
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Arkansas."
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "respiratory"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "tbe",
+        "Xfps",
+        "Cbflfc."
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "diphtheria"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "asmakingnovenasto"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Deatb-bed"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "tbe",
+        "Ibcart."
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Kurraday"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "wheretwelve"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "chii-dren,"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "holo-caust"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Keller,"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "Bricf",
+      "reading": "Brief"
+    },
+    {
+      "ocr": "iove",
+      "reading": "love"
+    },
+    {
+      "ocr": "Fatber",
+      "reading": "Father"
+    },
+    {
+      "ocr": "Sacrecl",
+      "reading": "Sacred"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "cro^s,",
+      "reading": "cros,"
+    },
+    {
+      "ocr": "beart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "Deatb",
+      "reading": "Death"
+    },
+    {
+      "ocr": "Thresbold",
+      "reading": "Threshold"
+    },
+    {
+      "ocr": "Almigbty",
+      "reading": "Almighty"
+    },
+    {
+      "ocr": "Tbroat",
+      "reading": "Throat"
+    },
+    {
+      "ocr": "Motber",
+      "reading": "Mother"
+    },
+    {
+      "ocr": "Deatb",
+      "reading": "Death"
+    },
+    {
+      "ocr": "witb",
+      "reading": "with"
+    },
+    {
+      "ocr": "Chanty",
+      "reading": "Charity"
+    },
+    {
+      "ocr": "Tbanks",
+      "reading": "Thanks"
+    },
+    {
+      "ocr": "Wben",
+      "reading": "When"
+    },
+    {
+      "ocr": "gentle*man",
+      "reading": "gentleman"
+    },
+    {
+      "ocr": "Montb",
+      "reading": "Month"
+    },
+    {
+      "ocr": "caust",
+      "reading": "canst"
+    }
+  ],
+  "text": "data/texts/ia-thesacredheartan00kelluoft.txt",
+  "sha256": "9ce59b3acd5e5a6df175d059741205be125177218d964595420ef6dd6b91274a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 37577,
+    "unknown": 95,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5944,
+      "tesseract": 137
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 465
+      },
+      "completeness": {
+        "ocr2Words": 41024,
+        "shortLeaves": [
+          4
+        ],
+        "leavesLostText": [
+          0,
+          2,
+          4,
+          20
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 37577,
+        "ratio": 0.916,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 37577,
+        "unread": 95,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 37579,
+        "unread": 95,
+        "readByList": 0,
+        "readRate": 0.9975
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      267
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 21,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D381: New York: Benziger, 1899; confirm on the title page"
+}

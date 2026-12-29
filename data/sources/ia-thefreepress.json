@@ -1,0 +1,370 @@
+{
+  "id": "ia-thefreepress",
+  "kind": "ocr-transcription",
+  "title": "The Free Press",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheFreePress",
+      "url": "https://archive.org/details/TheFreePress",
+      "year": 1918,
+      "publisher": null,
+      "ocr": "TheFreePress_djvu.xml",
+      "ocrSha256": "98af8e11080c9a271b33cce6b0d245531bbe2d5ca0bdcf1aee1807dffa7d6c18",
+      "leaves": [
+        0,
+        108
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2810,
+          "tesseract": 53
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (53 of 2863 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 19309,
+  "unknownWords": 41,
+  "readRate": 0.9979,
+  "flaggedBlocks": 35,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "Mv",
+        "OcMer"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "subsidy,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "vagary"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "dissemi-nator"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "vitiation"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "subsidy.",
+        "wa^lejirthat",
+        "pai^E^^Ji-^Sf^r"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "shareholder"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "subsidy."
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Muslim,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "garble."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "cir-culation—by",
+        "re-flected—not"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "trickster"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "misunder-stood—because"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "depletes"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "invertebrate"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "anodyne"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Veuillot,"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "vulnerability,",
+        "develop-ments—it"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "vulgarian"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Maurras"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Brailsford,"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "subsidy."
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "flaccid"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "exiguity",
+        "nitric"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "underestimate"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Selah.”"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "repre-ssion."
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "swag"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Crozan"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Szconp"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "i-eal"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "aily",
+      "reading": "ally"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "riie",
+      "reading": "rue"
+    },
+    {
+      "ocr": "itselt",
+      "reading": "itself"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "motiv^e",
+      "reading": "motive"
+    },
+    {
+      "ocr": "creaition",
+      "reading": "creation"
+    },
+    {
+      "ocr": "Angell",
+      "reading": "Angeli"
+    },
+    {
+      "ocr": "throiigh",
+      "reading": "through"
+    }
+  ],
+  "text": "data/texts/ia-thefreepress.txt",
+  "sha256": "be4871ff94745f9d4103bb1e86846fe3672670ac1ed9145e9f801f6e992ab976",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 19309,
+    "unknown": 41,
+    "readRate": 0.9979,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2810,
+      "tesseract": 53
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 24
+      },
+      "completeness": {
+        "ocr2Words": 19371,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 19309,
+        "ratio": 0.9968,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 19309,
+        "unread": 41,
+        "readRate": 0.9979
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 19310,
+        "unread": 41,
+        "readByList": 0,
+        "readRate": 0.9979
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      108
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E074: printing to be read from the title page (catalog year 1918) (catalog record, unchecked); read the title page before using the credit"
+}

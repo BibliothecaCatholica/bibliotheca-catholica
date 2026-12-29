@@ -1,0 +1,153 @@
+{
+ "edition": "ia-themysticalflora00franuoft",
+ "ia": "themysticalflora00franuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 33884,
+  "unknown": 77,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3737,
+   "tesseract": 48
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 109
+   },
+   "completeness": {
+    "ocr2Words": 33725,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     2,
+     4,
+     136
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 33884,
+    "ratio": 1.0047,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 33884,
+    "unread": 77,
+    "readRate": 0.9977
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 33871,
+    "unread": 77,
+    "readByList": 0,
+    "readRate": 0.9977
+   },
+   "it": {
+    "name": "Italian",
+    "words": 7,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 6,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   145
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 9,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Theotime": 22,
+  "theriaca": 3,
+  "aproxis": 2,
+  "aspalathus": 2,
+  "chamomile": 2,
+  "verjuice": 2,
+  "Acquinas": 1,
+  "nurseling": 1,
+  "Chelidonian": 1,
+  "Philothca": 1,
+  "orpine": 1,
+  "Asphaltite": 1,
+  "Theriacal": 1,
+  "theriacal": 1,
+  "ophiusa": 1,
+  "Profuturus": 1,
+  "fleshpots": 1,
+  "muscadines": 1,
+  "Tylos": 1,
+  "mandragora": 1,
+  "teasels": 1,
+  "reamlet": 1,
+  "aspalatus": 1,
+  "Glycera": 1,
+  "rosebud": 1,
+  "desideraveram": 1,
+  "gutturi": 1,
+  "Quinquagesima": 1,
+  "lectulus": 1,
+  "floridus": 1,
+  "salientis": 1,
+  "Lxpandi": 1,
+  "marjoram": 1,
+  "dodecatheos": 1,
+  "betony": 1,
+  "bugloss": 1,
+  "chicory": 1,
+  "scitica": 1,
+  "overfed": 1,
+  "sweetish": 1,
+  "worldings": 1,
+  "Jgeniumefc": 1,
+  "bg": 1,
+  "f*Btujs": 1,
+  "lungwort": 1,
+  "Aspalathus": 1,
+  "Chamomile": 1,
+  "Chicory": 1,
+  "feis": 1,
+  "Mandragora": 1
+ }
+}

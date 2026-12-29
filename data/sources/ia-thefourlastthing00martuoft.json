@@ -1,0 +1,474 @@
+{
+  "id": "ia-thefourlastthing00martuoft",
+  "kind": "ocr-transcription",
+  "title": "The Four Last Things",
+  "author": "Martin von Cochem",
+  "rights": "Public domain in the USA. First published 1899; the scanned printing is of 1899.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thefourlastthing00martuoft",
+      "url": "https://archive.org/details/thefourlastthing00martuoft",
+      "year": 1899,
+      "publisher": "New York : Benziger",
+      "ocr": "thefourlastthing00martuoft_djvu.xml",
+      "ocrSha256": "ddb8442680d6c1cc71f08d5c9b86d0f6e3af90ab47c7b9f65aa5c45d9b41723b",
+      "leaves": [
+        0,
+        247
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6543,
+          "tesseract": 27
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 133 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (27 of 6570 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 53067,
+  "unknownWords": 40,
+  "readRate": 0.9992,
+  "flaggedBlocks": 36,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "i2mo,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Ribil"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "fmprimatut:"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "cutions"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "knoivn"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "congratu-"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "known'that"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Ixxxix."
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "trangressed"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "ating"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "weie,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "thov"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Ixxvi."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Theophi-ius"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "n'ke"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "«iot"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Tesniere."
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "LITURGI^E."
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Tesniere."
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Coube."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "O'Brien."
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Bonomelli-"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "ivicGowan."
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Perraud."
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Owx",
+        "jj"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "D'Orl«ans"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "NEO-COMMUNICANTIUM.",
+        "Garesche."
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "Saintrain."
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Schieler-"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "ntt,",
+        "Uemore."
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "ntt,"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "ntt,"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Sienkicwicr."
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "GarroldL",
+        "Sckmid."
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "PANCHiTA."
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "shalf",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "Ferran",
+      "reading": "Ferrari"
+    },
+    {
+      "ocr": "Wehs",
+      "reading": "Webs"
+    }
+  ],
+  "text": "data/texts/ia-thefourlastthing00martuoft.txt",
+  "sha256": "455c0be1c247bab75d8967814c347841e2f399c23dffa81ced94bbbe12cf4014",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Agathon",
+    "Alzog",
+    "Antiph",
+    "Aumerle",
+    "Ayscough",
+    "Bachofen",
+    "Bayma",
+    "Bearne",
+    "Bierbaum",
+    "Bonesteel",
+    "Bonomelli-Byrne",
+    "Bornier",
+    "Brackel",
+    "Brann",
+    "Brinkmeyer",
+    "Brucker",
+    "Brueck",
+    "Brunowe",
+    "Bryson",
+    "Buchmann",
+    "Buckenham",
+    "Bugg",
+    "Businger-Brennan",
+    "Callerio",
+    "Cathrein",
+    "Chaignon",
+    "Champol",
+    "Cobbet",
+    "Cochem",
+    "Cochem-Hammer",
+    "Colton",
+    "Copella",
+    "Copus",
+    "Crowley",
+    "Delamare",
+    "Dever",
+    "Devivier",
+    "Dewe",
+    "Donnelly",
+    "Dorsey",
+    "Edhor",
+    "Faa",
+    "Fairbanks",
+    "Frassinetti",
+    "Garrold",
+    "Geiermann",
+    "Giehrl",
+    "Gigot",
+    "Girardey",
+    "Giraud-Thurston",
+    "Grou",
+    "Guinan",
+    "Heuser",
+    "Hinkson",
+    "Hunolt",
+    "Ilg",
+    "Keiley",
+    "Keller",
+    "Keon",
+    "Klauder",
+    "Konings",
+    "Krebs",
+    "L'Ermite",
+    "Lamothe",
+    "Lanslots",
+    "Lasance",
+    "Lingen",
+    "Lutz",
+    "Mack",
+    "Maery",
+    "Mannix",
+    "Martj",
+    "McCallen",
+    "Melandri",
+    "Messmer",
+    "Mulholland",
+    "Musser",
+    "Navery",
+    "Nepveu-Ryan",
+    "Nirdlinger",
+    "Nixon-Roulet",
+    "Noldin",
+    "O'Malley",
+    "Palau-Ryan",
+    "Perinaldo",
+    "Pottgeisser",
+    "Rohner-Brennan",
+    "Rolfus",
+    "Rolfus-Brandle",
+    "Sandeau",
+    "Schaching",
+    "Scheeben",
+    "Scheurer-Lasance",
+    "Schmid",
+    "Schmitt",
+    "Schneider",
+    "Schouppe",
+    "Schuech",
+    "Schuen",
+    "Schulte",
+    "Semple",
+    "Shahan",
+    "Sheehan",
+    "Skinner",
+    "Slater-Rauch",
+    "Sloan",
+    "Smetana",
+    "Spalding",
+    "Spirago",
+    "Stang",
+    "Taggart",
+    "Thein",
+    "Tissot",
+    "Trithelmus",
+    "Vercruysse",
+    "Verheyen",
+    "Waggaman",
+    "Wapelhorst",
+    "Whitmire",
+    "Wirth",
+    "Yorke",
+    "Zulueta",
+    "adises",
+    "appearest",
+    "bespangle",
+    "clivities",
+    "fic",
+    "heil-fire",
+    "nance",
+    "nominatum",
+    "proclivities",
+    "tice",
+    "woebegone"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 53067,
+    "unknown": 40,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6543,
+      "tesseract": 27
+    },
+    "scripts": {
+      "latin": {
+        "words": 53067,
+        "unread": 40,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 53067,
+        "unread": 40,
+        "readByList": 0,
+        "readRate": 0.9992
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      247
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 133,
+    "foreignWords": {},
+    "droppedBodyLines": 26,
+    "droppedHeadings": 26,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E069: New York: Benziger, 1899 (catalog record, unchecked); read the title page before using the credit"
+}

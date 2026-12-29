@@ -1,0 +1,727 @@
+{
+  "id": "ia-themysticalexpla00franuoft",
+  "kind": "ocr-transcription",
+  "title": "The Mystical Explanation of the Canticle of Canticles",
+  "author": "Francis de Sales",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "themysticalexpla00franuoft",
+      "url": "https://archive.org/details/themysticalexpla00franuoft",
+      "year": 1908,
+      "publisher": "London : Burns & Oates",
+      "ocr": "themysticalexpla00franuoft_djvu.xml",
+      "ocrSha256": "2fc2e44383884dda397b62eb1129baa6588cb99b844f5841cb46cf6bf9ecbd34",
+      "leaves": [
+        0,
+        287
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8026,
+          "tesseract": 160
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (160 of 8186 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 62495,
+  "unknownWords": 117,
+  "readRate": 0.9981,
+  "flaggedBlocks": 84,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Woolhampton,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "lation.]"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "cautery"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "brieties,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "phantasies"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "embellishest"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "isMibt"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "ecstacies,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Colloques",
+        "spirituels"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "dissimula-"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "vincto"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "(Euvres",
+        "I'amour",
+        "(Bookplate,",
+        "cœurbon,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Fremyot,",
+        "Ramus,"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Frumyot,",
+        "Ramus,",
+        "Fremyot,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Fremyot,",
+        "Fremyot,",
+        "Berbisi,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Annemasse."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Thorens."
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Thorens,"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Sionnaz,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Gres"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Feuillants,"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Vallon,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "d'Avully,"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Thorens,"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "deponent,",
+        "Fremyot,",
+        "Ramus,"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Feuillants,",
+        "Minim,"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "bailiwick"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Faucigny,",
+        "undervest",
+        "undervest,",
+        "undervest"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Larose,",
+        "Boucard,"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Thorens",
+        "Viuz,"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "Serisier."
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "d'eluder."
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "Barnabite"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Talloire:"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "mepris"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Marquemont"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "dressing-roorn,"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "d'Abondance",
+        "Feuillant"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "tinently"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "metipsos",
+        "defendentes",
+        "vindicta,",
+        "retribuam,"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "bailiwick"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Feuillant",
+        "hemorrhage"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "quinsy,",
+        "hemorrhage."
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Thorens"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Viuz,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Barnabite"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "ry,"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Flocard,"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Quoe'x,"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Paola."
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "Jdsus,"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "Coton,",
+        "Coton"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "Suffren,"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "Feuillants"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "Valbonne"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "Cre'mieux,"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "Rumilly,"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "Talloires,",
+        "Sixt"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "Voiron,"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "Rumilly,"
+      ]
+    },
+    {
+      "block": 1042,
+      "words": [
+        "Barnabite"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "Genevan"
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "Marque-mont."
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "immortalise"
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "bailiwick"
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "underclothing"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "Bouvart,",
+        "Monthouz,",
+        "Decroux"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "canonising"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "Fremyot,"
+      ]
+    },
+    {
+      "block": 1137,
+      "words": [
+        "Cusy,"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Christine,"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Feuillant"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Feuillants,"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "Embrun"
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "cantharides"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "Feuillants"
+      ]
+    },
+    {
+      "block": 1187,
+      "words": [
+        "Meximieux,",
+        "Valbonne,"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "Culoz,",
+        "Cusy,",
+        "Pingon",
+        "Culoz."
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "Seyrsel",
+        "ardcnte*"
+      ]
+    },
+    {
+      "block": 1213,
+      "words": [
+        "Feuillants;",
+        "Minim;"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Ducrest,"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Fremyot,"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "initialled"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "rnyrrh",
+      "reading": "myrrh"
+    },
+    {
+      "ocr": "clifts",
+      "reading": "cliffs"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Illustrioiis",
+      "reading": "Illustrious"
+    },
+    {
+      "ocr": "saiv",
+      "reading": "salv"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "fro^m",
+      "reading": "from"
+    }
+  ],
+  "text": "data/texts/ia-themysticalexpla00franuoft.txt",
+  "sha256": "bcea31387794226b42c47047b5db8f7098f1e1882e66573297182b3e6cea01c3",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 62495,
+    "unknown": 117,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8026,
+      "tesseract": 160
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 189
+      },
+      "completeness": {
+        "ocr2Words": 62278,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          281
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 62495,
+        "ratio": 1.0035,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 62495,
+        "unread": 117,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 62459,
+        "unread": 115,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "fr": {
+        "name": "French",
+        "words": 33,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.9394
+      },
+      "la": {
+        "name": "Latin",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      287
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 86,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D113: London: Burns & Oates, 1908 (catalog record, unchecked); read the title page before using the credit"
+}

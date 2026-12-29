@@ -1,0 +1,126 @@
+{
+ "edition": "ia-vademecumpropose00ferruoft",
+ "ia": "vademecumpropose00ferruoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23111,
+  "unknown": 47,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3056,
+   "tesseract": 30
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 124
+   },
+   "completeness": {
+    "ocr2Words": 22958,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 23111,
+    "ratio": 1.0067,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23111,
+    "unread": 47,
+    "readRate": 0.998
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23111,
+    "unread": 47,
+    "readByList": 0,
+    "readRate": 0.998
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   139
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Ferrero": 5,
+  "Nigna": 3,
+  "fecundates": 2,
+  "iBruigua": 1,
+  "crudieris": 1,
+  "docueris": 1,
+  "Gourgertown": 1,
+  "commendamus": 1,
+  "Comi": 1,
+  "Georgetown": 1,
+  "Piccinelli": 1,
+  "brochure": 1,
+  "Yademecum": 1,
+  "Philomena": 1,
+  "Visitandine": 1,
+  "Pignerol": 1,
+  "lence": 1,
+  "fructified": 1,
+  "solata": 1,
+  "pulmonary": 1,
+  "Sume": 1,
+  "guish": 1,
+  "unguentorum": 1,
+  "currimus": 1,
+  "requirest": 1,
+  "palpitation": 1,
+  "ormest": 1,
+  "predilette": 1,
+  "Disfida": 1,
+  "buonissimo": 1,
+  "reposest": 1,
+  "despoilment": 1,
+  "imbroglio": 1,
+  "enchain": 1,
+  "Eumuilata": 1,
+  "Thefire": 1,
+  "Camerlata": 1,
+  "eta": 1,
+  "Foreword": 1,
+  "I'ia": 1
+ }
+}

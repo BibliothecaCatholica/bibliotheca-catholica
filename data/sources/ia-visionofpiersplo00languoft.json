@@ -1,0 +1,703 @@
+{
+  "id": "ia-visionofpiersplo00languoft",
+  "kind": "ocr-transcription",
+  "title": "The Vision of Piers Plowman (modern English)",
+  "author": "William Langland, tr. Skeat",
+  "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "visionofpiersplo00languoft",
+      "url": "https://archive.org/details/visionofpiersplo00languoft",
+      "year": 1905,
+      "publisher": "London : A. Moring",
+      "ocr": "visionofpiersplo00languoft_djvu.xml",
+      "ocrSha256": "313c43fcf6cb713faad65719b00783da5a81f9d272d40b2a66ba7f225ccf7561",
+      "leaves": [
+        0,
+        205
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3980,
+          "tesseract": 117
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 180 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (117 of 4097 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33240,
+  "unknownWords": 68,
+  "readRate": 0.998,
+  "flaggedBlocks": 57,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "B-MCN-"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "S^tl^f",
+        "ttgW)",
+        "TlOfa"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Puitenham."
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "D'lsraeli."
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Willelmi"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Arg-ument"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Do-ivell,",
+        "Do-ivell"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Trand'ring",
+        "r^st;"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "d'eep"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "ofyblk",
+        "lydund"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "vóws"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "(Hereyis"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "bést"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "w6rds;"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "provisory"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "iz6)"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Creqy"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "avere"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "ivho"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "pen'orth"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "diadem'd"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "True-tongue-telI-me-no-ta!es-"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "unreivarded'"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "cuckold's"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "at-the-Stiie,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Forthebestbookwe"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "M'uerere-mei,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "comparea"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "paeony-seed,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "heatus-vir"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "blessed-is-he-iuhose-sin-is-forgiven",
+        "lo-ving-kindness"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "O'ertax"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "o'ersee"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "frompain!"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "engend'rer"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "beat't-omties,"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "lab'ring",
+        "lifelihood's"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "purgat'ry"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "l*aWM3ta»,",
+        "tTl[-|LltJ.LBI>LilllJ.WiM.li",
+        "Thou'rt"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "might'st",
+        "imiplens.'\""
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "sterilem",
+        "iuvenilem"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "soien,"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "provisor"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "pjeony-seed"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "redyng-kyng,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Bcatus-vir"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "-ws-s"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "ampulla,"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "Ape-ivard,"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Satui"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "i4t."
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "ig."
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "li^r"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "etj-mologi'"
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "Edmundsbury,"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "McKerrow."
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Bruni's"
+      ]
+    }
+  ],
+  "corrections": 10,
+  "correctionList": [
+    {
+      "ocr": "g^l^^",
+      "reading": "gl"
+    },
+    {
+      "ocr": "autlior",
+      "reading": "author"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Conseience",
+      "reading": "Conscience"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "inliabitants",
+      "reading": "inhabitants"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "chiet",
+      "reading": "chief"
+    }
+  ],
+  "text": "data/texts/ia-visionofpiersplo00languoft.txt",
+  "sha256": "9093ed2160fe15e451eef229d20295734d29705121e19faf9c323e576ab18e94",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amantis",
+    "Amerce",
+    "Andover",
+    "Anglicanus",
+    "Arcite",
+    "Beadsman",
+    "Bedrid",
+    "Biennial",
+    "Biennials",
+    "Breadcorn",
+    "Bromholm",
+    "Bromholm-rood",
+    "Brétigny",
+    "Calote",
+    "Chapmen",
+    "Clarice",
+    "Cleobury",
+    "Clerkship",
+    "Confessio",
+    "Denot",
+    "Dobest",
+    "Dobet",
+    "Dowel",
+    "Foregoeres",
+    "Forestalleth",
+    "Gallician",
+    "Garlickhithe",
+    "Gib",
+    "Godolphin",
+    "Gramercy",
+    "Hei",
+    "Hick",
+    "Jackie",
+    "Kitte",
+    "Lechery",
+    "Lovedays",
+    "Luef",
+    "Lydgate",
+    "Malvern",
+    "Mauls",
+    "Meatless",
+    "Millenium",
+    "Palamon",
+    "Parnel",
+    "Philobiblon",
+    "Phyllis",
+    "Pillories",
+    "Redeless",
+    "Roodee",
+    "Shoreditch",
+    "Susannah",
+    "Thopas",
+    "Unguerdoned",
+    "Vigilate",
+    "Warin",
+    "Weyhill",
+    "Wychwood",
+    "accurst",
+    "alliterated",
+    "alliterates",
+    "amerce",
+    "apeward",
+    "arear",
+    "assisors",
+    "assoil",
+    "astrolabes",
+    "bail",
+    "bawd",
+    "beadsman",
+    "beadsmen",
+    "bedrid",
+    "beggeth",
+    "begrudge",
+    "beslobbered",
+    "biddeth",
+    "birch-sprig",
+    "bleary",
+    "booteth",
+    "brokerage",
+    "brownest",
+    "cardin-is",
+    "cardo",
+    "chapmen",
+    "chidden",
+    "collops",
+    "commenceth",
+    "coulter",
+    "cuckold",
+    "cutpurse",
+    "deathday",
+    "deprave",
+    "doit",
+    "doornail",
+    "dotest",
+    "doughtiest",
+    "drest",
+    "dullard",
+    "duxi",
+    "enfeoffment",
+    "enfeoffs",
+    "enthrone",
+    "farthingworth",
+    "fastdays",
+    "feigneth",
+    "fennel-seed",
+    "foileth",
+    "glaze",
+    "gramercy",
+    "graspeth",
+    "handicapping",
+    "hasped",
+    "ichester",
+    "keptest",
+    "kirkward",
+    "lambskin",
+    "lechery",
+    "leechcraft",
+    "lemans",
+    "liefest",
+    "lightlier",
+    "limitor",
+    "limitors",
+    "linden",
+    "lockgate",
+    "lordlings",
+    "louse",
+    "lousy",
+    "lovedays",
+    "lubbers",
+    "medial",
+    "mercer",
+    "misdid",
+    "misdo",
+    "moneyless",
+    "moot-hall",
+    "mumble",
+    "neediest",
+    "oaten",
+    "obsolescent",
+    "ostiary",
+    "palfrey",
+    "pannel",
+    "pashes",
+    "peasen",
+    "pillories",
+    "pinfold",
+    "placebo",
+    "plough'd",
+    "pokeful",
+    "potful",
+    "prayerbooks",
+    "rego",
+    "regrater",
+    "robberlike",
+    "runagate",
+    "sackful",
+    "shapeth",
+    "shiftless",
+    "shrift",
+    "shrifts",
+    "sisour",
+    "snivelled",
+    "soothest",
+    "spendeth",
+    "steelyard",
+    "subdeans",
+    "tripp'd",
+    "unsow",
+    "upholsterers",
+    "vernicle",
+    "videto",
+    "vitaillers",
+    "weeneth",
+    "wendest",
+    "wey",
+    "whereso",
+    "whinny",
+    "wondred",
+    "worktime",
+    "worts"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 33240,
+    "unknown": 68,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3980,
+      "tesseract": 117
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 28
+      },
+      "completeness": {
+        "ocr2Words": 33180,
+        "shortLeaves": [
+          30
+        ],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          36
+        ],
+        "outputWords": 33240,
+        "ratio": 1.0018,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33239,
+        "unread": 68,
+        "readRate": 0.998
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33240,
+        "unread": 68,
+        "readByList": 0,
+        "readRate": 0.998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      205
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 180,
+    "foreignWords": {},
+    "droppedBodyLines": 5,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E040: London: Alexander Moring, The De La More Press, 1905 (King's Classics); confirm on the title page"
+}

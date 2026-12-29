@@ -1,0 +1,713 @@
+{
+  "id": "ia-threecatholicref00alliuoft",
+  "kind": "ocr-transcription",
+  "title": "Three Catholic reformers of the fifteenth century",
+  "author": "Mary H. (Mary Helen) Allies",
+  "rights": "Public domain in the USA. First published 1878; the scanned printing is of 1878.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "threecatholicref00alliuoft",
+      "url": "https://archive.org/details/threecatholicref00alliuoft",
+      "year": 1878,
+      "publisher": "London : Burns & Oates",
+      "ocr": "threecatholicref00alliuoft_djvu.xml",
+      "ocrSha256": "da3b1f3089bcb57049e87e22c3c7ec9dbc0d0b52ab51da98530b2a2b8543ce6d",
+      "leaves": [
+        0,
+        259
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6712,
+          "tesseract": 77
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 137 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (77 of 6789 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 53450,
+  "unknownWords": 77,
+  "readRate": 0.9986,
+  "flaggedBlocks": 57,
+  "flagged": [
+    {
+      "block": 116,
+      "words": [
+        "manifestec"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "l'AGE"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "a»d"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Johr"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "repro-",
+        "tradi"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "pregnan-cles;"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "TAbbe"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Briick,",
+        "Kirchengeschichle,"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Hergenrbther,",
+        "Abtheilurig,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "xot."
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Hergenrother,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Papauti"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Brtick,",
+        "Kirchcngcschichtc.]"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Pefiiscola,",
+        "Munoz,",
+        "Pefiiscola.",
+        "Munoz"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Dotnine,"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Mapheo",
+        "Laudensi,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Maphceo",
+        "Lav"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Barnabeo"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "dcs"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Seraphica"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "vin-citrice,"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Cesarc"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "pi"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "(Hergenróther,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Epiphania"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Dc"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "fartialitatum"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "spuma"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Man-fredians"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Maphcei,"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "emiment"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "cerrades",
+        "lengiia"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Capis-tran,"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "7iianifestavi"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Cantix,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "excu-tion"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Prcevius"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Prav."
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Prcev."
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Prcvv."
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "temblingly",
+        "Prccv."
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "miror"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "lutais"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "omis"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "self-annihila-tion."
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Prcvv.,"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Ssarly"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Judaei",
+        "exigerc:",
+        "vicis-sim",
+        "rcciperc,",
+        "balncis",
+        "Prcrv."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Abbruzzo,"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "animalculae,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Pafaut/",
+        "XVtime"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "repre"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Wladis-laus",
+        "Bran-kowitz,",
+        "Caesarini,",
+        "Caesarini"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Paleo-logus."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Prcsv."
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Hunyad's"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "excelfence."
+      ]
+    }
+  ],
+  "corrections": 22,
+  "correctionList": [
+    {
+      "ocr": "superriatural",
+      "reading": "supernatural"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Histoirc",
+      "reading": "Histoire"
+    },
+    {
+      "ocr": "Dini",
+      "reading": "Dim"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "pronouncecl",
+      "reading": "pronounced"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "auctorc",
+      "reading": "auctore"
+    },
+    {
+      "ocr": "religioncm",
+      "reading": "religionem"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "nomcn",
+      "reading": "nomen"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Bemardine",
+      "reading": "Bernardine"
+    }
+  ],
+  "text": "data/texts/ia-threecatholicref00alliuoft.txt",
+  "sha256": "c5cd37a568a755ef0ef4e94cb93c79596703018fb86541e08c39ac77c142b4ec",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abenbalva",
+    "Albech",
+    "Albiceschi",
+    "Albornoz",
+    "Alfaquins",
+    "Alphaquins",
+    "Amurath",
+    "Analectis",
+    "Apulea",
+    "Asculum",
+    "Assis",
+    "Avignonese",
+    "Bernardinus",
+    "Bracchi",
+    "Brufa",
+    "Capistran",
+    "Capistran's",
+    "Capistrani",
+    "Capranica",
+    "Capriola",
+    "Chinchilla",
+    "Christophe",
+    "Christophoro",
+    "Czech",
+    "Digan",
+    "Ezija",
+    "Falacrina",
+    "Finisterre",
+    "Francina",
+    "Férrier",
+    "Graus",
+    "Guadalascara",
+    "Huniady",
+    "Hunyad",
+    "Judenburg",
+    "Kirchengeschichte",
+    "Lacombe",
+    "Ladislao",
+    "Ladislaum",
+    "Ladislaus",
+    "Lanciano",
+    "Malou",
+    "Neapolitanum",
+    "Nomini",
+    "Ortona",
+    "Paleologus",
+    "Paoletto",
+    "Penisia",
+    "Perugian",
+    "Philosophorum",
+    "Photian",
+    "Prignano",
+    "Puebla",
+    "Quidvis",
+    "Rienzo",
+    "Ristorio",
+    "Savona",
+    "Senensi",
+    "Sienne",
+    "Surgite",
+    "Szegedin",
+    "Tagliacotus",
+    "Teoli",
+    "Tolla",
+    "Tollo",
+    "Traduction",
+    "Ubaldo",
+    "Universale",
+    "Utino",
+    "Validior",
+    "Vallis-puta",
+    "Varisio",
+    "Varna",
+    "Vegio",
+    "Vigesima",
+    "Viterbium",
+    "Wilak",
+    "Wladislaus",
+    "Wratislau",
+    "alearum",
+    "argenteus",
+    "aureorum",
+    "bendita",
+    "blackamoor",
+    "blasphemare",
+    "bocas",
+    "busiest",
+    "capiat",
+    "catuli",
+    "credite",
+    "credula",
+    "curare",
+    "depeopled",
+    "ducenta",
+    "durissimo",
+    "ence",
+    "equipping",
+    "erexerunt",
+    "erste",
+    "eversam",
+    "experto",
+    "fateamur",
+    "foible",
+    "fucatas",
+    "gambol",
+    "governorship",
+    "hostilia",
+    "humiliat",
+    "interdictum",
+    "interpellation",
+    "invitum",
+    "llagas",
+    "muliebri",
+    "nius",
+    "nomini",
+    "oleumque",
+    "opaco",
+    "oppignorabantur",
+    "partialitatibus",
+    "petulancy",
+    "petulantiam",
+    "portatoria",
+    "premunt",
+    "prohibebantur",
+    "proponas",
+    "purblind",
+    "quity",
+    "resuscitabo",
+    "salietur",
+    "seguramente",
+    "serviam",
+    "solveret",
+    "sus",
+    "ticular",
+    "todos",
+    "vomitum",
+    "worldiness"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 53450,
+    "unknown": 77,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6712,
+      "tesseract": 77
+    },
+    "scripts": {
+      "latin": {
+        "words": 53450,
+        "unread": 77,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 53401,
+        "unread": 77,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "la": {
+        "name": "Latin",
+        "words": 24,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 22,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 3,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      259
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 137,
+    "foreignWords": {},
+    "droppedBodyLines": 71,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E208: London: Burns & Oates, 1878; confirm on the title page"
+}

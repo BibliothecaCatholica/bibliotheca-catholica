@@ -1,0 +1,816 @@
+{
+  "id": "ia-thespiritualascent",
+  "kind": "ocr-transcription",
+  "title": "The Spiritual Ascent: A Devotional Treatise",
+  "author": "Gerard Zerbolt",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheSpiritualAscent",
+      "url": "https://archive.org/details/TheSpiritualAscent",
+      "year": 1908,
+      "publisher": null,
+      "ocr": "TheSpiritualAscent_djvu.xml",
+      "ocrSha256": "0cd9cc3341ff753d7ccdf9c31fc0a680d466bd6e9a9eca0ddba9f4562ac94b38",
+      "leaves": [
+        0,
+        198
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6805,
+          "tesseract": 97
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (97 of 6902 lines). The scanner's \"Digitized by Google\" stamp was dropped on 183 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 54009,
+  "unknownWords": 152,
+  "readRate": 0.9972,
+  "flaggedBlocks": 98,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle.",
+        "Zerbolt,"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "dbyGoogk",
+        "dbyGoogk",
+        "Hscent",
+        "dbyGoogk"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "mcmvttj"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "lArindelensts",
+        "Zerbolt,",
+        "Novitiorum,",
+        "Amiliusof",
+        "Radewin,"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "yGoogk",
+        "Zerbolt,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Zerbolt"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "eremite"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Zerbolt"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Zerbolt"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "thesluggish,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Lubert,",
+        "xij",
+        "Zerbolt"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Amilius",
+        "Dickeninghe,",
+        "Wintiesem,",
+        "Amilius",
+        "madeanswer,",
+        "\"Soseemeth"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Zerbolt",
+        "vij",
+        "minishing",
+        "downgoing*",
+        "minishing"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Caia-has,",
+        "upgoing",
+        "upgoings",
+        "upgoings",
+        "accidie"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "chidden,",
+        "upgoing"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "theplace",
+        "GoDhath"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "upgoing,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "consideringdiligently"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "theeaftertys"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "affec-",
+        "obe-",
+        "dience"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "minishing"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "minisned",
+        "immesh",
+        "minishing"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "viscous"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "moreupgoings"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "indulgeth"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "downgoing"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "downgoings,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "minishing"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "minishing"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "viscousand"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "bestirring"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "upgo-t",
+        "upgoings"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "sanctifica-;"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "upgoing",
+        "upgoings"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "fetor"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "aspireth",
+        "elusion"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "themorequietand"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "understandingbeyondthat",
+        "thelower"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "inor-,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "fervency"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "as-jpect;"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "profitableenoughinspiritualmatters(as,forexam-ple,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "partakest."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "thisdidincrease"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "shaltthou"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "entreatment,"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "picksome"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "fer-vency"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Theseought"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "bypaths"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "straightpastthecampof"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Machse-beus,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Esias"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "urgeth"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "upgoing,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "upgoing"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "accidie,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "com-pundlion,",
+        "bedrouzed,"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "apoison"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Accidie"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "accidie"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "accidie,",
+        "accidie",
+        "accidie,",
+        "accidie"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "accidie",
+        "accidie"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "somnolence"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "accidie",
+        "accidie"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "accidie"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "accidie",
+        "accidie,\""
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "accidie.",
+        "accidie,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "caltrop,"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "chattersome,"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "referreth"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "upgoings"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "upgoing."
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "aJmonished"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "expresseth"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "upgoings",
+        "toilest",
+        "fadeless"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "toobeyoutofcharityismoremeritorious,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "admonishingthemsofar",
+        "thoucanst,"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "upgoings,"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "hath'been"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "assaithjohn,\"",
+        "butgood.\""
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "dbyGoogk",
+        "cTarifyXse^e.",
+        "STnton!",
+        "ect",
+        "Fre",
+        "uent"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "dbyGoogk"
+      ]
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "beginnetb",
+      "reading": "beginneth"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "XVlII",
+      "reading": "XViII"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "siftest",
+      "reading": "sittest"
+    },
+    {
+      "ocr": "fajl",
+      "reading": "fail"
+    },
+    {
+      "ocr": "ieadeth",
+      "reading": "leadeth"
+    }
+  ],
+  "text": "data/texts/ia-thespiritualascent.txt",
+  "sha256": "706b4fa89147801193a334624e0df7c1adbd7768124a41df28163ea9209e434a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 54009,
+    "unknown": 152,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6805,
+      "tesseract": 97
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 50
+      },
+      "completeness": {
+        "ocr2Words": 54470,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 54009,
+        "ratio": 0.9915,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 54009,
+        "unread": 152,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 54009,
+        "unread": 152,
+        "readByList": 0,
+        "readRate": 0.9972
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      198
+    ],
+    "scanStamps": {
+      "linesDropped": 183,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 35,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E185: printing to be read from the title page (catalog year 1908); confirm on the title page"
+}

@@ -1,0 +1,663 @@
+{
+  "id": "ia-thepriestoftheeucharist",
+  "kind": "ocr-transcription",
+  "title": "The priest of the Eucharist, or, A sketch of the life of th Very Rev. Peter J. Eymard, founder of the Society of the Most Holy Sacrament",
+  "author": "Mary Elizabeth Herbert, Baroness Herbert",
+  "rights": "Public domain in the USA. First published 1881; the scanned printing is of 1881.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ThePriestOfTheEucharist",
+      "url": "https://archive.org/details/ThePriestOfTheEucharist",
+      "year": 1881,
+      "publisher": "London : Burns and Oates",
+      "ocr": "ThePriestOfTheEucharist_djvu.xml",
+      "ocrSha256": "5db83cbc993e537ed77b99991bd32448af65b826da9a70c98f2e5244ce5051d1",
+      "leaves": [
+        0,
+        144
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4297,
+          "tesseract": 75
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 129 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (75 of 4372 lines). The scanner's \"Digitized by Google\" stamp was dropped on 129 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 30802,
+  "unknownWords": 84,
+  "readRate": 0.9973,
+  "flaggedBlocks": 49,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "PETEiL",
+        "J;;E#MAKD,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "ULULu"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Adbeniat"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "jv,]"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Wisk",
+        "d'Isere,",
+        "anda"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "J>pr,e;",
+        "dOu",
+        "ambkion",
+        "otthis",
+        "imapiis",
+        "IfcVoA",
+        "Qoi"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "mechanician,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Ey-mard"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Mon-teynard."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Ottr",
+        "Fourvieres"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Four-vieres."
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "withoVt",
+        "whic\\"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "tahemacle,",
+        "th^msefves",
+        "bodv",
+        "Hostby",
+        "rifiCeS",
+        "alrea",
+        "ns",
+        "EyinKd"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "volup-tatis.'"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "vilescunt."
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Con-ceptio"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "self-indulg-ent"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "self-devo-tion"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "quete"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "lamination"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "concen-irated",
+        "pas-sionum"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "ctip"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "communicatione"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "likewiso"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Pfere"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Carme-.",
+        "Tartiaries",
+        "Cheranc^,"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Ren6"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "ScupolL"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Bérignan."
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "ciotn*",
+        "Roine.",
+        "D'Eremao,"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Nub^cm"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Wayn-flete.",
+        "Linda's"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Creche"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "j^y",
+        "VjOOg"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Laboure,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Hauff's"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Annani."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Riletoi"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Theophane",
+        "Venard,",
+        "rs."
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Thérése,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Lifeof",
+        "Lifeof"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Mar-sciano.",
+        "git.,",
+        "Gcfogte",
+        "'ortraits",
+        "wey,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Rilet"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "eval,",
+        "Li^vin"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "OrlebaT"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Marie-Eustelle"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Papin-Dupout,",
+        "Meric.",
+        "Kev."
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Bythe"
+      ]
+    }
+  ],
+  "corrections": 21,
+  "correctionList": [
+    {
+      "ocr": "TliE",
+      "reading": "ThE"
+    },
+    {
+      "ocr": "Tuan",
+      "reading": "Than"
+    },
+    {
+      "ocr": "chur^l*.",
+      "reading": "churl*."
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "ahyss",
+      "reading": "abyss"
+    },
+    {
+      "ocr": "hetter",
+      "reading": "better"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wenf",
+      "reading": "went"
+    },
+    {
+      "ocr": "Sacrarnent",
+      "reading": "Sacrament"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "Aets",
+      "reading": "Acts"
+    },
+    {
+      "ocr": "ohedience",
+      "reading": "obedience"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "Huugary",
+      "reading": "Hungary"
+    },
+    {
+      "ocr": "Noue",
+      "reading": "None"
+    }
+  ],
+  "text": "data/texts/ia-thepriestoftheeucharist.txt",
+  "sha256": "432ea43faa9a9ab8c0ac2741e5a781ec316fee264e40ce2b6c1680036614dd16",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Anderdon",
+    "Apostolici",
+    "Assueta",
+    "Bartle",
+    "Bernadette",
+    "Berneux",
+    "Bouillerie",
+    "Boylesve",
+    "Brame",
+    "Bruillard",
+    "Carvajal",
+    "Cattivo",
+    "Chartreux",
+    "Chatte",
+    "Choppart",
+    "Chouannerie",
+    "Clifton",
+    "Clitherow",
+    "Collette",
+    "Corballis",
+    "Cowpen",
+    "Digitized",
+    "Divinissimo",
+    "Drane",
+    "Edw",
+    "Emmerich",
+    "Eymard",
+    "Eymard's",
+    "Formby",
+    "Frideswide",
+    "Gallwey",
+    "Gennings",
+    "Geraldine",
+    "Glancey",
+    "Goldie",
+    "Grantley",
+    "Gwendalin",
+    "Harpain",
+    "Hattler",
+    "Haywarden",
+    "Hendrick",
+    "Heywood",
+    "Kavanagh",
+    "Killeevy",
+    "Kolbe",
+    "Ladywell",
+    "Laidlaw",
+    "Lataste",
+    "Livesey",
+    "Longhaye",
+    "Maclaughlin",
+    "Maltus",
+    "Mazenod",
+    "Mdlle",
+    "Melton",
+    "Meyrick",
+    "Monnin",
+    "Monteynard",
+    "Muard",
+    "Mulholland",
+    "O'Meara",
+    "O'Reilly",
+    "O'Shea",
+    "Olier",
+    "Olivaint",
+    "Pouvillon",
+    "Priestman",
+    "Purbrick",
+    "Ratisbonne",
+    "Ricketicketack",
+    "Rosiere",
+    "Sabela",
+    "Salette",
+    "Shapcote",
+    "Sharowood",
+    "Sherwin",
+    "Sibour",
+    "Skey",
+    "Stoneleigh",
+    "Stoneleighs",
+    "Teeling",
+    "Thekla",
+    "Thurles",
+    "Trahit",
+    "Tyborne",
+    "Veva",
+    "Vossian",
+    "Waynflete",
+    "Whelan",
+    "Winefride",
+    "Zouave",
+    "abneganter",
+    "adimpleo",
+    "altum",
+    "annuntietur",
+    "automated",
+    "bevelled",
+    "buckram",
+    "calico",
+    "caritate",
+    "cenaculum",
+    "credidimus",
+    "crucifies",
+    "decepit",
+    "desolationem",
+    "desunt",
+    "digitize",
+    "erimus",
+    "extragilt",
+    "fletum",
+    "fractionis",
+    "guidelines",
+    "hilate",
+    "humiliatio",
+    "marginalia",
+    "ministerio",
+    "modestiam",
+    "momento",
+    "munditiam",
+    "munity",
+    "neuralgic",
+    "nipotent",
+    "onscript",
+    "orationi",
+    "patienta",
+    "patior",
+    "soldered",
+    "vincam",
+    "watermark"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 30802,
+    "unknown": 84,
+    "readRate": 0.9973,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4297,
+      "tesseract": 75
+    },
+    "scripts": {
+      "latin": {
+        "words": 30802,
+        "unread": 84,
+        "readRate": 0.9973
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 30791,
+        "unread": 83,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8889
+      },
+      "la": {
+        "name": "Latin",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      144
+    ],
+    "scanStamps": {
+      "linesDropped": 129,
+      "cutFromLines": [
+        "to Man, - - Digitlzed - by Gcfogte 1 0"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 129,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E164: London: Burns and Oates, 1881; confirm on the title page"
+}

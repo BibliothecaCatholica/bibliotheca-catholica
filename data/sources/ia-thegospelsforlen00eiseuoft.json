@@ -1,0 +1,302 @@
+{
+  "id": "ia-thegospelsforlen00eiseuoft",
+  "kind": "ocr-transcription",
+  "title": "The Gospels for Lent and the Passion of Christ",
+  "author": "C. J. (Carl Jacob) Eisenring",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thegospelsforlen00eiseuoft",
+      "url": "https://archive.org/details/thegospelsforlen00eiseuoft",
+      "year": 1911,
+      "publisher": "St. Louis, Mo. : B. Herder",
+      "ocr": "thegospelsforlen00eiseuoft_djvu.xml",
+      "ocrSha256": "54246d284775b47b2e938389b8598090f086301af3782a55cf256bc548991280",
+      "leaves": [
+        0,
+        199
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5191,
+          "tesseract": 43
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (43 of 5234 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 41199,
+  "unknownWords": 54,
+  "readRate": 0.9987,
+  "flaggedBlocks": 25,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "ie",
+        "vad"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Crookston."
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Ludovici,",
+        "Ludovici,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Bruggen,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "ie",
+        "ee",
+        "ie"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "ee",
+        "ie"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Scoursea"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "eles"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "\"Ihe"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Anointment"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "vıu,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Seatac"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Sichai;"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Reedemer,"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "edifies",
+        "Seraphia"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "difh-culties,"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "ala-",
+        "baster"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "-pheming,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "‘sn",
+        "uO",
+        "uO",
+        "‘sn",
+        "uo"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "‘sn",
+        "uo"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "‘sn",
+        "19A1jop",
+        "‘snsaf",
+        "‘sn",
+        "JeIy",
+        "yovesaq"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "nee:"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Eisenring,"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Smo",
+        "Pade",
+        "nr",
+        "ee",
+        "wanna",
+        "relen",
+        "Sehnen",
+        "tnt"
+      ],
+      "n": 13
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    }
+  ],
+  "text": "data/texts/ia-thegospelsforlen00eiseuoft.txt",
+  "sha256": "90af907fd8dee096bd69bc3c39b68c893c06f809de91052b4612f5e755100e26",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 41199,
+    "unknown": 54,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5191,
+      "tesseract": 43
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 29
+      },
+      "completeness": {
+        "ocr2Words": 41258,
+        "shortLeaves": [],
+        "leavesLostText": [
+          186
+        ],
+        "leavesOutOfOrder": [
+          37,
+          195
+        ],
+        "outputWords": 41199,
+        "ratio": 0.9986,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 41199,
+        "unread": 54,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 41199,
+        "unread": 54,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      199
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E186: St. Louis, Mo.: B. Herder, 1911; confirm on the title page"
+}

@@ -1,0 +1,98 @@
+{
+ "edition": "ia-theholywillofgod",
+ "ia": "TheHolyWillOfGod",
+ "readGate": {
+  "gate": 0.995,
+  "words": 13881,
+  "unknown": 14,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2086,
+   "tesseract": 45
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 17
+   },
+   "completeness": {
+    "ocr2Words": 13892,
+    "shortLeaves": [
+     5
+    ],
+    "leavesLostText": [
+     5
+    ],
+    "outputWords": 13881,
+    "ratio": 0.9992,
+    "leavesMissingRuns": [
+     5
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 13881,
+    "unread": 14,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 13881,
+    "unread": 14,
+    "readByList": 0,
+    "readRate": 0.999
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   80
+  ],
+  "scanStamps": {
+   "linesDropped": 79,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "praisest": 4,
+  "ongoing": 1,
+  "likeable": 1,
+  "es-sence—is": 1,
+  "immoveably": 1,
+  "self-obla-tion": 1,
+  "yoitr": 1,
+  "Uumanitate": 1,
+  "iation": 1,
+  "Balduke": 1,
+  "fil": 1
+ }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "ia-themeaningoflife00gooduoft",
+  "kind": "ocr-transcription",
+  "title": "The meaning of life and other essays",
+  "author": "Alban Goodier",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "themeaningoflife00gooduoft",
+      "url": "https://archive.org/details/themeaningoflife00gooduoft",
+      "year": 1914,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "themeaningoflife00gooduoft_djvu.xml",
+      "ocrSha256": "d763de6898d54ae8018afcb66f5ddc5f4daee2112834c26817303bfe63c139df",
+      "leaves": [
+        0,
+        159
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4580,
+          "tesseract": 17
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (17 of 4597 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 36644,
+  "unknownWords": 34,
+  "readRate": 0.9991,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Hihil"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "footfall"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "self-decep-tion"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "self-com-placency,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "backslider,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Lataste",
+        "Labre"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Absorpta"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "crystallizes"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "adoramus",
+        "glorificamus"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Machados,",
+        "Bre-boeufs"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "boneless",
+        "Jogged"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "blizzard,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "muffling"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "caduca,\"",
+        "nitatem"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "recurret,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "gradient."
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "self-congratula-tion"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "lacrymosa"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Brendon"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Galton,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Coghlan,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Gibergues,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Prdvot."
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Jacquin,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Goodier,"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Goodier,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Goodier,",
+        "Coghlan,"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Maucourant."
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-themeaningoflife00gooduoft.txt",
+  "sha256": "0967dd1b99e8a657110a8a3b5e87f66daa4000b15516baf8090e61fc5ad71d3d",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 36644,
+    "unknown": 34,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4580,
+      "tesseract": 17
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 8
+      },
+      "completeness": {
+        "ocr2Words": 36643,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 36644,
+        "ratio": 1.0,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 36644,
+        "unread": 34,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 36644,
+        "unread": 34,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      159
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E170: London: Burns Oates & Washbourne, 1914; confirm on the title page"
+}

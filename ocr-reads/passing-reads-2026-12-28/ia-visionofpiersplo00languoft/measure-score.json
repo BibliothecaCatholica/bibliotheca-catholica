@@ -1,0 +1,157 @@
+{
+ "edition": "ia-visionofpiersplo00languoft",
+ "ia": "visionofpiersplo00languoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 33247,
+  "unknown": 64,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3985,
+   "tesseract": 112
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 27
+   },
+   "completeness": {
+    "ocr2Words": 33180,
+    "shortLeaves": [
+     30
+    ],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [
+     36
+    ],
+    "outputWords": 33247,
+    "ratio": 1.002,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 33246,
+    "unread": 64,
+    "readRate": 0.9981
+   },
+   "grc": {
+    "words": 1,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 33246,
+    "unread": 64,
+    "readByList": 0,
+    "readRate": 0.9981
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   205
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 180,
+  "foreignWords": {},
+  "droppedBodyLines": 5,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Do-ivell": 2,
+  "B-MCN": 1,
+  "ttgW": 1,
+  "TlOfa": 1,
+  "Puitenham": 1,
+  "D'lsraeli": 1,
+  "Willelmi": 1,
+  "Arg-ument": 1,
+  "Trand'ring": 1,
+  "d'eep": 1,
+  "ofyblk": 1,
+  "lydund": 1,
+  "vóws": 1,
+  "Hereyis": 1,
+  "bést": 1,
+  "w6rds": 1,
+  "provisory": 1,
+  "iz6": 1,
+  "Creqy": 1,
+  "avere": 1,
+  "ivho": 1,
+  "pen'orth": 1,
+  "diadem'd": 1,
+  "True-tongue-telI-me-no-ta!es": 1,
+  "unreivarded": 1,
+  "cuckold's": 1,
+  "at-the-Stiie": 1,
+  "Forthebestbookwe": 1,
+  "M'uerere-mei": 1,
+  "comparea": 1,
+  "paeony-seed": 1,
+  "heatus-vir": 1,
+  "blessed-is-he-iuhose-sin-is-forgiven": 1,
+  "lo-ving-kindness": 1,
+  "O'ertax": 1,
+  "o'ersee": 1,
+  "frompain": 1,
+  "engend'rer": 1,
+  "beat't-omties": 1,
+  "lab'ring": 1,
+  "lifelihood's": 1,
+  "purgat'ry": 1,
+  "l*aWM3ta": 1,
+  "Thou'rt": 1,
+  "might'st": 1,
+  "imiplens": 1,
+  "sterilem": 1,
+  "iuvenilem": 1,
+  "soien": 1,
+  "provisor": 1,
+  "pjeony-seed": 1,
+  "redi^ng-iyngf": 1,
+  "Bcatus-vir": 1,
+  "ws-s": 1,
+  "ampulla": 1,
+  "Ape-ivard": 1,
+  "Satui": 1,
+  "i4t": 1,
+  "ig": 1,
+  "etj-mologi": 1,
+  "Edmundsbury": 1,
+  "McKerrow": 1,
+  "Bruni's": 1
+ }
+}

@@ -1,0 +1,1612 @@
+{
+ "edition": "ia-thecanonsanddecrees-trent-dolman",
+ "hosted": "peo-trent-1848-r2",
+ "readGate": {
+  "gate": 0.995,
+  "words": 95020,
+  "unknown": 209,
+  "readRate": 0.9978,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 10433,
+   "tesseract": 226
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 72
+   }
+  },
+  "leavesScored": [
+   271,
+   559
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 95020,
+ "unknownWords": 209,
+ "hostedWordsFromBull": 93371,
+ "scanWords": 95397,
+ "agreementFromBull": 98.63,
+ "agreementAllHosted": 97.43,
+ "foundFromBull": 98.93,
+ "flagged": [
+  {
+   "block": 7,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 8,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 9,
+   "words": [
+    "Novemb."
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "Constantiense,",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 45,
+   "words": [
+    "Tolet."
+   ]
+  },
+  {
+   "block": 47,
+   "words": [
+    "Hippen."
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "Ixetare"
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Machabecs,"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "Davidicum,"
+   ]
+  },
+  {
+   "block": 57,
+   "words": [
+    "Pnesidiis.]"
+   ]
+  },
+  {
+   "block": 74,
+   "words": [
+    "Radi,"
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "Fomitem.",
+    "agonem,",
+    "Extravag.",
+    "precexcelsa,",
+    "Reliq.",
+    "Cabilon."
+   ]
+  },
+  {
+   "block": 82,
+   "words": [
+    "capitulari,"
+   ]
+  },
+  {
+   "block": 86,
+   "words": [
+    "contcmpserit."
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "Itcbv."
+   ]
+  },
+  {
+   "block": 108,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 116,
+   "words": [
+    "PrcTcniri.",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "Otiosa,"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Hobr."
+   ]
+  },
+  {
+   "block": 135,
+   "words": [
+    "subesse",
+    "falsum."
+   ]
+  },
+  {
+   "block": 138,
+   "words": [
+    "blandiri"
+   ]
+  },
+  {
+   "block": 151,
+   "words": [
+    "influat.",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 156,
+   "words": [
+    "Coe"
+   ]
+  },
+  {
+   "block": 157,
+   "words": [
+    "CtElest."
+   ]
+  },
+  {
+   "block": 170,
+   "words": [
+    "cial."
+   ]
+  },
+  {
+   "block": 187,
+   "words": [
+    "Infidelitatis,"
+   ]
+  },
+  {
+   "block": 188,
+   "words": [
+    "Reatus"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "Reatus"
+   ]
+  },
+  {
+   "block": 197,
+   "words": [
+    "Pallaviciui.",
+    "Istor."
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 212,
+   "words": [
+    "Pontificalia."
+   ]
+  },
+  {
+   "block": 227,
+   "words": [
+    "Conficiunt,",
+    "Conficiendum."
+   ]
+  },
+  {
+   "block": 272,
+   "words": [
+    "Ordinandi",
+    "Arctatus.",
+    "prender"
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "civilibus",
+    "mercedum,",
+    "miserabilium"
+   ]
+  },
+  {
+   "block": 322,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 336,
+   "words": [
+    "Catholio"
+   ]
+  },
+  {
+   "block": 337,
+   "words": [
+    "Conversionem"
+   ]
+  },
+  {
+   "block": 341,
+   "words": [
+    "exhibeant.",
+    "Digitized",
+    ")ogIc]"
+   ]
+  },
+  {
+   "block": 346,
+   "words": [
+    "sacrario,",
+    "Rhem.",
+    "Agathens."
+   ]
+  },
+  {
+   "block": 349,
+   "words": [
+    "ssepe;"
+   ]
+  },
+  {
+   "block": 361,
+   "words": [
+    "Proponendum,",
+    "sacrario.",
+    "exhibitum,"
+   ]
+  },
+  {
+   "block": 367,
+   "words": [
+    "-locutory"
+   ]
+  },
+  {
+   "block": 371,
+   "words": [
+    "suph"
+   ]
+  },
+  {
+   "block": 381,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 389,
+   "words": [
+    "Digitized",
+    "oq"
+   ]
+  },
+  {
+   "block": 408,
+   "words": [
+    "detestatio",
+    "commisso,",
+    "ctetero."
+   ]
+  },
+  {
+   "block": 414,
+   "words": [
+    "Beferantur,"
+   ]
+  },
+  {
+   "block": 416,
+   "words": [
+    "mfiversum.",
+    "xriii."
+   ]
+  },
+  {
+   "block": 419,
+   "words": [
+    "blandiri,",
+    "flatlet"
+   ]
+  },
+  {
+   "block": 445,
+   "words": [
+    "Conceptam,"
+   ]
+  },
+  {
+   "block": 460,
+   "words": [
+    "apprehendunt,"
+   ]
+  },
+  {
+   "block": 461,
+   "words": [
+    "Alleviare,"
+   ]
+  },
+  {
+   "block": 474,
+   "words": [
+    "episcopalem"
+   ]
+  },
+  {
+   "block": 480,
+   "words": [
+    "Procuratoribus,"
+   ]
+  },
+  {
+   "block": 489,
+   "words": [
+    "Edictum."
+   ]
+  },
+  {
+   "block": 521,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 530,
+   "words": [
+    "Proponentibus",
+    "pnesidentibua.",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 538,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 541,
+   "words": [
+    "Apostolio"
+   ]
+  },
+  {
+   "block": 545,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 546,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 564,
+   "words": [
+    "Constantiens*.",
+    "conficicntea.",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 568,
+   "words": [
+    "Statuto,"
+   ]
+  },
+  {
+   "block": 575,
+   "words": [
+    "tiense"
+   ]
+  },
+  {
+   "block": 585,
+   "words": [
+    "Probabilem."
+   ]
+  },
+  {
+   "block": 616,
+   "words": [
+    "immoated"
+   ]
+  },
+  {
+   "block": 624,
+   "words": [
+    "Pccuis,"
+   ]
+  },
+  {
+   "block": 629,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 635,
+   "words": [
+    "Qnini",
+    "Sezt."
+   ]
+  },
+  {
+   "block": 655,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 657,
+   "words": [
+    "Quarumdam",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 665,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 676,
+   "words": [
+    "Dispositionum,"
+   ]
+  },
+  {
+   "block": 701,
+   "words": [
+    "hierar"
+   ]
+  },
+  {
+   "block": 713,
+   "words": [
+    "tendatur."
+   ]
+  },
+  {
+   "block": 714,
+   "words": [
+    "ordinatione",
+    "institutam."
+   ]
+  },
+  {
+   "block": 719,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 739,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 741,
+   "words": [
+    "ucceed"
+   ]
+  },
+  {
+   "block": 742,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 745,
+   "words": [
+    "initietur,"
+   ]
+  },
+  {
+   "block": 750,
+   "words": [
+    "probati,"
+   ]
+  },
+  {
+   "block": 754,
+   "words": [
+    "muneri",
+    "satisfaciant."
+   ]
+  },
+  {
+   "block": 761,
+   "words": [
+    "Alere,"
+   ]
+  },
+  {
+   "block": 764,
+   "words": [
+    "episcopalis."
+   ]
+  },
+  {
+   "block": 765,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 768,
+   "words": [
+    "Scholesterias.",
+    "Scholasteria."
+   ]
+  },
+  {
+   "block": 770,
+   "words": [
+    "Antiquioribus."
+   ]
+  },
+  {
+   "block": 790,
+   "words": [
+    "Affectatam,"
+   ]
+  },
+  {
+   "block": 796,
+   "words": [
+    "beurritecTm",
+    "himJbe"
+   ]
+  },
+  {
+   "block": 797,
+   "words": [
+    "Anteponendum,"
+   ]
+  },
+  {
+   "block": 802,
+   "words": [
+    "Rata."
+   ]
+  },
+  {
+   "block": 805,
+   "words": [
+    "Quitus",
+    "denuntiationibus",
+    "Intellecto,"
+   ]
+  },
+  {
+   "block": 810,
+   "words": [
+    "parochie",
+    "matrimonio",
+    "conjungere,",
+    "benedicere."
+   ]
+  },
+  {
+   "block": 816,
+   "words": [
+    "Acoedat."
+   ]
+  },
+  {
+   "block": 822,
+   "words": [
+    "impedimentum."
+   ]
+  },
+  {
+   "block": 827,
+   "words": [
+    "raptorem",
+    "raptam,"
+   ]
+  },
+  {
+   "block": 833,
+   "words": [
+    "Docentor.]"
+   ]
+  },
+  {
+   "block": 841,
+   "words": [
+    "cogant."
+   ]
+  },
+  {
+   "block": 844,
+   "words": [
+    "Ambientium,"
+   ]
+  },
+  {
+   "block": 856,
+   "words": [
+    "Debeant.",
+    "Debeant.]"
+   ]
+  },
+  {
+   "block": 862,
+   "words": [
+    "Victualibus.",
+    "stabilia.",
+    "Viotualia.]"
+   ]
+  },
+  {
+   "block": 875,
+   "words": [
+    "conscientis.",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 878,
+   "words": [
+    "solemnia."
+   ]
+  },
+  {
+   "block": 883,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 885,
+   "words": [
+    "Versatus."
+   ]
+  },
+  {
+   "block": 894,
+   "words": [
+    "Perquisites",
+    "Hebdomadarius",
+    "(Tumarius)."
+   ]
+  },
+  {
+   "block": 899,
+   "words": [
+    "Officialera."
+   ]
+  },
+  {
+   "block": 904,
+   "words": [
+    "Receptivis."
+   ]
+  },
+  {
+   "block": 912,
+   "words": [
+    "Kxpcctativic:"
+   ]
+  },
+  {
+   "block": 916,
+   "words": [
+    "Digi"
+   ]
+  },
+  {
+   "block": 919,
+   "words": [
+    "nee",
+    "teilin",
+    "Pnerijiere,"
+   ]
+  },
+  {
+   "block": 923,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 931,
+   "words": [
+    "Juvari,"
+   ]
+  },
+  {
+   "block": 935,
+   "words": [
+    "Rudem.",
+    "falsi"
+   ]
+  },
+  {
+   "block": 937,
+   "words": [
+    "Habendas.",
+    "Colendic.]"
+   ]
+  },
+  {
+   "block": 942,
+   "words": [
+    "Indoita:",
+    "plebi,"
+   ]
+  },
+  {
+   "block": 956,
+   "words": [
+    "Usumfrnctum.",
+    "immobilia."
+   ]
+  },
+  {
+   "block": 969,
+   "words": [
+    "cancellorum",
+    "fenestellam."
+   ]
+  },
+  {
+   "block": 973,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 976,
+   "words": [
+    "Debeat"
+   ]
+  },
+  {
+   "block": 989,
+   "words": [
+    "Pallavicini:",
+    "tuttavia"
+   ]
+  },
+  {
+   "block": 990,
+   "words": [
+    "pioibire",
+    "Giesft",
+    "possa",
+    "chiesa",
+    "Istituto",
+    "approvato",
+    "Digitized"
+   ]
+  },
+  {
+   "block": 997,
+   "words": [
+    "Convertitas."
+   ]
+  },
+  {
+   "block": 1005,
+   "words": [
+    "Badie",
+    "Priorati",
+    "chiamano",
+    "figliuoli"
+   ]
+  },
+  {
+   "block": 1011,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 1018,
+   "words": [
+    "edictum,"
+   ]
+  },
+  {
+   "block": 1022,
+   "words": [
+    "Familinritatem,"
+   ]
+  },
+  {
+   "block": 1026,
+   "words": [
+    "Praebendis",
+    "theologalibus,",
+    "magistralibus,",
+    "doctoralibus."
+   ]
+  },
+  {
+   "block": 1028,
+   "words": [
+    "funzioni."
+   ]
+  },
+  {
+   "block": 1032,
+   "words": [
+    "Vota",
+    "exquirat,"
+   ]
+  },
+  {
+   "block": 1046,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 1065,
+   "words": [
+    "Regulis."
+   ]
+  },
+  {
+   "block": 1070,
+   "words": [
+    "gravitatem."
+   ]
+  },
+  {
+   "block": 1074,
+   "words": [
+    "Proscriptionis,"
+   ]
+  },
+  {
+   "block": 1075,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 1077,
+   "words": [
+    "Domieellis."
+   ]
+  },
+  {
+   "block": 1098,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 1139,
+   "words": [
+    "Pamphilcs,"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 584,
+   "hosted": "",
+   "scan": "ps liv 23 the 23rd of may matth lviii 20 note hebr v 2 0 john x 16 digitized by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 2189,
+   "hosted": "",
+   "scan": "june 28th note 0 novemb 1 k the 1st of may b 2 note h acts r 41 i eph u 14"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 3762,
+   "hosted": "",
+   "scan": "p legates note n concil constantiense bess 39 ps xxxvi 5 digitized by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 4687,
+   "hosted": "",
+   "scan": "i 17 t i 5 ps cx 10 w gal v 16"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 5061,
+   "hosted": "",
+   "scan": "1 tim ii t j lb v 2 l tim ii 2 4 john i 5"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 5,
+   "scanWords": 32,
+   "hostedAt": 5896,
+   "hosted": "indiction of the next session",
+   "scan": "note c ephes vi 12 d lb v 10 16 17 e concil nicen rom i sub julio i concil hippen in prince concil constant vi act 17 f matt"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 25,
+   "hostedAt": 6626,
+   "hosted": "",
+   "scan": "note 5 tamquam fontem omnis et salutaris veritatis et morum discipline h pari pietatis affectu sentiment ac reverentia 1 psalterium davidicum the psalter called davids"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 7895,
+   "hosted": "",
+   "scan": "note n hebr ii 14 rom v 13 n l tim ii 5 p inest unicuique proprium 1 cor i 30"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 49,
+   "hostedAt": 8355,
+   "hosted": "",
+   "scan": "and if any one is of a contrary sentiment let him be anathema note acts iv 2 t john i 29 t gal iii 27 acts ii 38 x rom"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 57,
+   "hostedAt": 8612,
+   "hosted": "",
+   "scan": "note c horn via 17 d fomitem o ad agonem to be wrestled with 0 2 tim ii 5 s rom vi viii hb extravag cum precexcelsa et grave nimis"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 19,
+   "hostedAt": 10920,
+   "hosted": "chapter",
+   "scan": "b note 9 is lxiv 6 1 ephes ii 3 rom vi 17 t 2 cor i 3 gal"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 25,
+   "hostedAt": 10922,
+   "hosted": "",
+   "scan": "4 w lb t 4 x rom ix 30 r rom iii 25 1 john ii 2 3 2 cor y 15 digitized by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 11074,
+   "hosted": "",
+   "scan": "l coloss i 12 11 c rom v 23 john iii f"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 23,
+   "hostedAt": 11517,
+   "hosted": "chapter vii",
+   "scan": "p note e zach i 3 0 lam v 21 s prctcniri 1 rom x 17 rom iii 24 3 digitized by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 82,
+   "hostedAt": 12053,
+   "hosted": "",
+   "scan": "t hebr xi w ephes ir 23 note k hebr xi 6 0 matth ii 5 n eccli i 27 n acts ii 38 matth xxviii 19 p 1 kings"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 42,
+   "hostedAt": 12654,
+   "hosted": "chapter xi",
+   "scan": "r note h cui non potest subesse falsum ephes ii 19 k ps lxxxiii 8 2 cor ir 16 coloss iii 5 rom vi 13 19 apoc xxii il p"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 51,
+   "hostedAt": 13233,
+   "hosted": "chapter xii",
+   "scan": "note s st aug de nat et gr c 43 t 1 john r 3 v matth xi 30 w sermones words john xiv 15 rom vi 18 y titus"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 28,
+   "hostedAt": 13332,
+   "hosted": "chapter xiii",
+   "scan": "note b rom viii 17 2 peter i 10 c hebr v 8 9 d 1 cor ix 24 26 27 f ps cxviii 112 hebr xi 26"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 6,
+   "scanWords": 24,
+   "hostedAt": 13580,
+   "hosted": "on the fallen and their restoration",
+   "scan": "4 k philipp i 6 ii 13 l 1 cor x 12 m philipp ii 12 l peter i 3 rom viii 12 13"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 28,
+   "hostedAt": 13901,
+   "hosted": "chapter xv",
+   "scan": "x note p hieron ep ad demetr s john xx 22 23 r pg 1 19 8 ephes iv 30 1 cor iii 17 r apoc ii 5"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 62,
+   "hostedAt": 14731,
+   "hosted": "",
+   "scan": "note 2 cor vii 10 matth iii 2 r rom xvi 18 1 cor vi 9 10 1 cor xv 58 t hebr vi 10 c lb x 35 note"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 40,
+   "hostedAt": 14878,
+   "hosted": "",
+   "scan": "note i epis coe lest i c 12 labb t ii p 1617 de qua vid constant in ep note 21 ctelest m james iii 2 n l cor iv"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 15,
+   "hostedAt": 15245,
+   "hosted": "",
+   "scan": "9 rem esse de solo titulo a thing in name only un etre de raison"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 20,
+   "hostedAt": 16333,
+   "hosted": "",
+   "scan": "infidelitatis unbelief culpa reatus a fern a poena condemnation to eternal punishment reatus poena temporalis condemnation to a temporal punishment"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 40,
+   "hostedAt": 17163,
+   "hosted": "chapter ii",
+   "scan": "note i acts xx 28 2 tim iv 5 b ezech xxxiii 6 c a phrase equivalent to ipso facto and is so rendered throughout by pallaviciui see vol i"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 21018,
+   "hosted": "",
+   "scan": "in civilibus causis mercedum et miserabilium personarum faculty to transfer the council 65"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 6,
+   "scanWords": 18,
+   "hostedAt": 24313,
+   "hosted": "general council of trent thirteenth session",
+   "scan": "note november 14th digitized by google 1 cujus praecipue causa agitur for whose sake principally it is held"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 2,
+   "hostedAt": 24948,
+   "hosted": "chapter ii on the reason of the institution of this most holy sacrament",
+   "scan": "w almo"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 15,
+   "hostedAt": 25457,
+   "hosted": "chapter iv",
+   "scan": "note ps cx 4 1 cor xi 26 john vi 58 1 cor i 10"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 24,
+   "hostedAt": 25866,
+   "hosted": "chapter vi",
+   "scan": "note e do exhibit or tender quin exhibeant f ps xcvi 7 matt u 11 memores unforgetful ps cxi 10 digitized by c ogic"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 45,
+   "hostedAt": 26185,
+   "hosted": "chapter viii",
+   "scan": "note k in sacrario sacred place or vessel 1 nicen i c 13 m concil rhem c 2 10 labbe t p 1693 concil later sub innoc iii c 26"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 26547,
+   "hosted": "",
+   "scan": "note p quamprimum q s august c donat ssepe s prosper in lib sentent gal v 6 matth xxii 11 12"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 26,
+   "hostedAt": 27116,
+   "hosted": "",
+   "scan": "note 0 separatione facta when a separation has been made t proponendum set before exposed w in sacrario dig to x exhibitum presented note 6 ii"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 27780,
+   "hosted": "",
+   "scan": "tim iv 2 note 7 habits copia confessors a titus i 7 eo ipso by that very act b luke xxii 25"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 30683,
+   "hosted": "",
+   "scan": "23 9 gr naz or 39 j damasc l iv de fide c 10"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 20,
+   "hostedAt": 30954,
+   "hosted": "",
+   "scan": "r p quasi materia q res r animi dolor ac detestatio de peccato commisso cum proposito non peccandi de ctetero"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 31336,
+   "hosted": "",
+   "scan": "veteris past ezech xviii 31 ps 1 6 ps vi 7 is xxxviii 16 y voluntatem peccandi"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 34,
+   "hostedAt": 31989,
+   "hosted": "",
+   "scan": "ephes ii 3 note beferantur should he accused this passage may also be rendered that in accordance with the power of the keys for the forgiveness or retention of sins"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 11,
+   "scanWords": 12,
+   "hostedAt": 32373,
+   "hosted": "chapter vi on the ministry of this sacrament and on absolution",
+   "scan": "note e in mfiversum ps xriii 13 satis consults note 7 ii"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 14,
+   "hostedAt": 32739,
+   "hosted": "chapter vii",
+   "scan": "note 0 matth xviii 18 john xi 23 h sibi blandiri flatlet himself upon"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 44,
+   "hostedAt": 33779,
+   "hosted": "chapter ix",
+   "scan": "note 2 tim iii i k culpam i 1 cor iii 17 e plies ir 30 n hebr x 29 rom ii 4 note p 2 cor iii 5 q"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 26,
+   "hostedAt": 44053,
+   "hosted": "",
+   "scan": "note ps cxxi 6 is xlix 15 rom xv 6 coloss iii 14 15 b ps xciv 8 c ephes iv 17 rt rom xv 3"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 22,
+   "scanWords": 0,
+   "hostedAt": 45813,
+   "hosted": "decree on communion under both species and the communion of infants note this title is missing in the waterworth translation 1848 edition",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 21,
+   "hostedAt": 46064,
+   "hosted": "",
+   "scan": "note 0 is xi 2 concil constantiens h non conficicntea salva fide digitized by google on communion in one kind 141"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 46391,
+   "hosted": "",
+   "scan": "k statuto appointment 1 salva illorum substantia m 1 cor iv 1"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 19,
+   "hostedAt": 46654,
+   "hosted": "",
+   "scan": "n 1 cor xx 34 altera p concil const an tiense sess 13 on the communion of infants 143"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 3,
+   "scanWords": 16,
+   "hostedAt": 47056,
+   "hosted": "decree on reformation",
+   "scan": "note 9 probabilem r eos nulla salutis necessitate id fecisse necessitate salutis as necessary for salvation"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 23,
+   "hostedAt": 50164,
+   "hosted": "chapter ii",
+   "scan": "note 5 heb vii 11 18 2 v 11 2 heb ix 5 b v 12 ps cix 4 4 luke xxii 19"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 50278,
+   "hosted": "",
+   "scan": "e coloss i 13 f malach i il 8 1 cor x 21 h heb iv 6"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 50533,
+   "hosted": "",
+   "scan": "pccuis pains k purgatis purged s angus de civ dei l viii c 27"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 24,
+   "hostedAt": 51066,
+   "hosted": "",
+   "scan": "note m synod qnini sezt cap 32 cone carthag iii c 24 concil flor n john xix 34 apoc xvii is p passim indiscriminately"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 25,
+   "hostedAt": 52071,
+   "hosted": "",
+   "scan": "jerem xlviii 10 t per y ephes i 5 v pro missis novis probably first masses or may be masses newly appointed digitized by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 55977,
+   "hosted": "",
+   "scan": "note b perficitur c 2 tim i g 7 d cant vi 3 ephes vi 11 12"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 3,
+   "scanWords": 19,
+   "hostedAt": 56411,
+   "hosted": "decree on reformation",
+   "scan": "h per quos velut per gradus quosdam in sacerdotium tendatur i imprimi k divina ordinatione ordinance institutam l rite"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 36,
+   "hostedAt": 57143,
+   "hosted": "",
+   "scan": "note m assistant this word was for a long time opposed by those who denied the residence of bishops to be of divine right i peter v 3 note 9"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 13,
+   "scanWords": 0,
+   "hostedAt": 57769,
+   "hosted": "chapter iii bishops except in case of illness shall confer order in person",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 13,
+   "scanWords": 16,
+   "hostedAt": 59722,
+   "hosted": "chapter xvi those who are ordained shall be assigned to a particular church",
+   "scan": "w ut suo muneri their duty satisfaciant z per saltum omitting that is an inferior order"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 61820,
+   "hosted": "",
+   "scan": "c scholesterias d scholasteria e synodus metropolitans other early editions have metropolitans 0 antiquioribus"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 18,
+   "hostedAt": 62403,
+   "hosted": "",
+   "scan": "l instinctu inspiration matth xix 6 k ibid h gen ii 23 24 l ephes v 25 32"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 64050,
+   "hosted": "",
+   "scan": "v conjuges the married couple alterius parochie sponsos matrimonio conjungere aut benedicere"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 64840,
+   "hosted": "",
+   "scan": "b inter raptorem et raptam between the ravisher and her who is ravished"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 27,
+   "hostedAt": 66428,
+   "hosted": "",
+   "scan": "h propria i the passage may also be translated may in a more useful manner provide for those churches for the advantage of the lords flock c"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 71420,
+   "hosted": "",
+   "scan": "x perquisites arising from presentations attached to the turnus or office of hebdomadarius tumarius"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 33,
+   "hostedAt": 73856,
+   "hosted": "",
+   "scan": "m undata de providendo papal mandates to bishops enjoining them to promote a given individual to a certain vacant benefice b kxpcctativic directions to promote a given individual to the"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 29,
+   "hostedAt": 74200,
+   "hosted": "",
+   "scan": "note c reservationes mentales when no individual was named in the order for promotion to the first vacant benefice the commissions were called mental reservations digi 3d by google"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 74529,
+   "hosted": "",
+   "scan": "1 nec in secunda nee in teilin instant ia pnerijiere to forestall"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 19,
+   "hostedAt": 75133,
+   "hosted": "",
+   "scan": "f on exemptions of chapters e see sess vi can 30 sess xxii cap 2 3 h juvari relieved"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 31,
+   "hostedAt": 75828,
+   "hosted": "",
+   "scan": "note 1 ad eorum orationes opem auxilium confugere m 1 tim ii 5 n voce vel mente 1 cor iii 6 p habendas colendic on the invocation of saints c"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 12,
+   "scanWords": 0,
+   "hostedAt": 77426,
+   "hosted": "chapter v provision is made for the enclosure and safety of nuns",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 62,
+   "hostedAt": 79876,
+   "hosted": "chapter xvii",
+   "scan": "note cl as these words are variously punctuated i will give the passage as translated by pallavicini per queste cose tuttavia il concilio non intends dinnovare note 6 di pioibire"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 21,
+   "hostedAt": 81147,
+   "hosted": "chapter xxii",
+   "scan": "note f primates e pallav translates somewhat differently 6 le badie e i priorati che si chiamano figliuoli di tali capi"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 39,
+   "hostedAt": 84369,
+   "hosted": "",
+   "scan": "note n vota exquirat demand their opinions or votes o access right of accession to a benefice at some future period regress right of returning to a benefice vacated in"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 88924,
+   "hosted": "",
+   "scan": "eo ipso by the act itself x proscriptionis forfeiture 18 ii digitized by google"
+  }
+ ],
+ "missingFromHosted": [],
+ "witness": {
+  "edition": "ia-cu31924029369760-trent (Burns and Oates)",
+  "agreementOfDolman": 96.86,
+  "burnsFoundInDolman": 97.93,
+  "dolmanFoundInBurns": 96.93,
+  "burnsPassagesNotInDolman": [
+   "f john i 29 gal iii 27 note acts ii 38 ii rom v 12 it john iii 5 radi cancelled tt rom viii i vi 4 note",
+   "note hebr xi 6 t matth ii 5 j eccli i 27 note actsii 38 ii matth xxviii 19 it i kings vii 3 titus iii 7 ft i cor",
+   "coustant in ep 21 coelest t james iii 2 i cor iv 3 4 note i cor iv 5 ii",
+   "do exhibit or render quin exhibeant t ps xcvi 7 j matth ii 11 note memores unforgetful ii ps cxi 10",
+   "note veteris past t ezech xviii 31 j ps 1 6 note ps vi 7 ii is xxxviii 15 it voluntatem peccandi",
+   "t is xlix 15 x rom xv 6 note colos iii 14 15 ii ps xciv 8 tf ephes iv 17"
+  ],
+  "dolmanPassagesNotInBurns": [
+   [
+    20,
+    "note 0 novemb 1 k the 1st of may b 2 note h acts r 41 i eph u 14"
+   ],
+   [
+    25,
+    "note n hebr ii 14 rom v 13 n l tim ii 5 p inest unicuique proprium 1 cor i 30 4 if any one"
+   ],
+   [
+    28,
+    "t john i 29 t gal iii 27 acts ii 38 x rom v 12 r john iii 5 z radi cancelled rom viii 1 vi 4 b"
+   ],
+   [
+    23,
+    "p note e zach i 3 0 lam v 21 s prctcniri 1 rom x 17 rom iii 24 3 digitized by google"
+   ],
+   [
+    55,
+    "t hebr xi w ephes ir 23 note k hebr xi 6 0 matth ii 5 n eccli i 27 n acts ii 38 matth xxviii 19 p 1 kings"
+   ],
+   [
+    22,
+    "b ephes v 6 4 luke xv 22 x 1 cor xii 2 rom t 5 c matth xix 17 3 ii"
+   ],
+   [
+    21,
+    "constant in ep note 21 ctelest m james iii 2 n l cor iv 3 1 1 cor iv 5 p"
+   ],
+   [
+    23,
+    "e do exhibit or tender quin exhibeant f ps xcvi 7 matt u 11 memores unforgetful ps cxi 10 digitized by c ogic"
+   ],
+   [
+    20,
+    "0 is xi 2 concil constantiens h non conficicntea salva fide digitized by google on communion in one kind 141"
+   ],
+   [
+    26,
+    "against clerics who keep concubines is prescribed how shameful a thing and how unworthy it is of the name of clerics who have devoted themselves to"
+   ],
+   [
+    34,
+    "may be recalled to that continency and integrity of life which becomes them and that the people may hence learn to reverence them the more that they know them to"
+   ],
+   [
+    22,
+    "of whom any suspicion can exist either in their own houses or elsewhere or to presume to have any intercourse with them"
+   ],
+   [
+    20,
+    "bishop if however persisting in the same crime with the same or some integro jure in its entire right fully"
+   ]
+  ]
+ },
+ "ocr2Coverage": 98.91,
+ "ocr2Uncovered": [
+  {
+   "leaf": 372,
+   "words": 16,
+   "text": "i 2 tim iii 5 m ephes iv 30 k culpam 1 hebr x 29 1 1 cor iii 17 rom ii 4"
+  }
+ ]
+}

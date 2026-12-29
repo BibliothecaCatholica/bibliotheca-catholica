@@ -1,0 +1,571 @@
+{
+  "id": "ia-thedominicanlaybrother",
+  "kind": "ocr-transcription",
+  "title": "The Dominican Lay Brother",
+  "author": "Victor Francis, O.P. O'Daniel",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheDominicanLayBrother",
+      "url": "https://archive.org/details/TheDominicanLayBrother",
+      "year": 1921,
+      "publisher": "New York : Bureau of the Holy Name",
+      "ocr": "TheDominicanLayBrother_djvu.xml",
+      "ocrSha256": "faa1ec81cdccea84ac208a85580e367d3f3179443efebae2e6388cf066e36257",
+      "leaves": [
+        0,
+        200
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5637,
+          "tesseract": 26
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 153 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (26 of 5663 lines). The scanner's \"Digitized by Google\" stamp was dropped on 201 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 38318,
+  "unknownWords": 50,
+  "readRate": 0.9987,
+  "flaggedBlocks": 48,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "SSomtmcan"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "McAllister,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Proviocialis."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Baltimorenais."
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "l-rary"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Lexington"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Foreword...9"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "portance,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "perma-nency"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "(scrip-toritm)."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Premon-strants,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "obiect"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "breathren"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "princi-ciple",
+        "Premonstraten-sians,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Catho-"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "commision"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "withold"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Monsigniori"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "tarsia,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "primarly"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Ansa."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Pasqnera,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Manilla,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Aca-pulco,"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "d'Orange."
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Benodict"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "givon."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "brethern"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Sevcrsk."
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "L^NuX"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "instaace"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "mulat-to's"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "possiby"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "mu-latto"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Arcos"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "confrere"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Con-necticut,"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Zanes-ville,"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Whe-lan"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "thifJUgh"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "har-tto"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "ent"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "O'Keefe,"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "Nipoz-zano,",
+        "Be-tified"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "\"Mon-signiori\"."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "\"geriod\"."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "ter-tianship"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "elerics",
+      "reading": "clerics"
+    },
+    {
+      "ocr": "woridliness",
+      "reading": "worldliness"
+    },
+    {
+      "ocr": "faithfiilly",
+      "reading": "faithfully"
+    }
+  ],
+  "text": "data/texts/ia-thedominicanlaybrother.txt",
+  "sha256": "ee3c30d90deadc82d98aec04b94c7764f8879564c6f76f38119e620e69bab190",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abrogino",
+    "Agnelli",
+    "Ambrogino",
+    "Anastasio",
+    "Arcangelo",
+    "Archidioecesis",
+    "Asinelli",
+    "Athenry",
+    "Aveiro",
+    "Avignonet",
+    "Azas",
+    "Azavedo",
+    "Ballachi",
+    "Balsamo",
+    "Barragan",
+    "Barrameda",
+    "Basel",
+    "Bemfica",
+    "Benicia",
+    "Bianchedi",
+    "Borrey",
+    "Boughan",
+    "Brachetti",
+    "Brady",
+    "Brives",
+    "Busko",
+    "Caleruega",
+    "Capt",
+    "Carino",
+    "Carleone",
+    "Cashin",
+    "Casinave",
+    "Cassin",
+    "Ceresano",
+    "Cidonia",
+    "Clincon",
+    "Colombia",
+    "Connecticut",
+    "Constantinow",
+    "Corcoran",
+    "Corley",
+    "Coyne",
+    "Crowley",
+    "Cumana",
+    "Cuzco",
+    "Czernobil",
+    "Devereux",
+    "Doherty",
+    "Domicans",
+    "Dwyer",
+    "Ecuador",
+    "Edmond",
+    "Fahy",
+    "Feeny",
+    "Fenwick",
+    "Flaherty",
+    "Frontera",
+    "Gaffney",
+    "Gampi",
+    "Gaynor",
+    "Glennon",
+    "Gough",
+    "Guardavalle",
+    "Hanlon",
+    "Hornick",
+    "Jaen",
+    "Jerica",
+    "Jesupol",
+    "Keheeley",
+    "Kief",
+    "Kilbeggan",
+    "Ky",
+    "Lappaccini",
+    "Latyczow",
+    "Lemberg",
+    "Louisville",
+    "Luchente",
+    "Lunigiana",
+    "Macrensis",
+    "Mahoney",
+    "Manila",
+    "Marcojano",
+    "Massias",
+    "Monsignori",
+    "Moran",
+    "Mostisca",
+    "Mulholland",
+    "Naughton",
+    "Nipozzano",
+    "Novgorod",
+    "Oaxaca",
+    "Oderic",
+    "Onuphrius",
+    "Ortega",
+    "Oveton",
+    "Palacios",
+    "Penafiel",
+    "Philippine",
+    "Pistoja",
+    "Podkamien",
+    "Premonstrants",
+    "Premonstratensian",
+    "Premonstratensians",
+    "Puebla",
+    "Reichert",
+    "Rivera",
+    "Ronda",
+    "Rueda",
+    "Sandin",
+    "Sandomir",
+    "Santarem",
+    "Savannah",
+    "Sinsinawa",
+    "Soncino",
+    "Sonsino",
+    "Soriano",
+    "Springfield",
+    "Synodus",
+    "Talenti",
+    "Tarsia",
+    "Tartari",
+    "Todos",
+    "Tralee",
+    "Tridentina",
+    "Vilarrasa",
+    "Whelan",
+    "Wisconsin",
+    "Zanesville",
+    "align",
+    "automated",
+    "beautification",
+    "benefitted",
+    "brather",
+    "caliber",
+    "christianization",
+    "conversi",
+    "crystallize",
+    "d'Agello",
+    "d'Andrada",
+    "digitize",
+    "godsend",
+    "guidelines",
+    "issuance",
+    "lagged",
+    "marginalia",
+    "mulatto",
+    "novitate",
+    "postulantship",
+    "remunerative",
+    "smoldered",
+    "subprior",
+    "tertianship",
+    "watermark"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 38318,
+    "unknown": 50,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5637,
+      "tesseract": 26
+    },
+    "scripts": {
+      "latin": {
+        "words": 38318,
+        "unread": 50,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 38309,
+        "unread": 50,
+        "readByList": 0,
+        "readRate": 0.9987
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      200
+    ],
+    "scanStamps": {
+      "linesDropped": 201,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 153,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E228: New York: Bureau of the Holy Name, 1921; confirm on the title page"
+}

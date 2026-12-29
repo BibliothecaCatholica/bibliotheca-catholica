@@ -1,0 +1,1121 @@
+{
+  "id": "ia-thepopeandthepeople",
+  "kind": "ocr-transcription",
+  "title": "The Pope and the People: Select Letters and Addresses on Social Questions",
+  "author": "Leo XIII",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ThePopeAndThePeople",
+      "url": "https://archive.org/details/ThePopeAndThePeople",
+      "year": 1895,
+      "publisher": "London and Leamington, Art and book company; New York [etc.] Benziger brothers",
+      "ocr": "ThePopeAndThePeople_djvu.xml",
+      "ocrSha256": "7acf71453d294f5c846641e14734f2354928d5ad53fa0fc3f30e3cbc6bc2f283",
+      "leaves": [
+        0,
+        292
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9465,
+          "tesseract": 123
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (123 of 9588 lines). The scanner's \"Digitized by Google\" stamp was dropped on 194 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 78407,
+  "unknownWords": 198,
+  "readRate": 0.9975,
+  "flaggedBlocks": 126,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "conrary"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "workingby_^ontract,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Tlie/Socialis^lu^"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "remunerative"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "FamUy."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "fidence,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Cla8a",
+        "wjUiJJiejiotion",
+        "by-nature-to-tive",
+        "^flict."
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "insolvency.",
+        "con-demnedji)^"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Wh°",
+        "P°SSeSS",
+        "n0t",
+        "8lfts",
+        "caff"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Tbe"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "con-shouid",
+        "sideration"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Regimine"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "tojjejd^with",
+        "interesT£~frTe^"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "§afe-guarding"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "suchj"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "encour-"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "manipulates"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "munity",
+        "no^megjis^To^^sorb",
+        "jt^aTtojgthex,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "impugnantes"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "asso-",
+        "Reli-elation."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "gious"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "JKJom",
+        "fir6rOUS"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Associa-.,.",
+        "encoura-"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "ev^h^afflct^he"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "rejec-lies"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "civiliza-"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "perienced"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "ObservanceofQod's"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "healthless"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "€iIURCH>"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "accu-traces",
+        "sations"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "SStSTSSS",
+        "h°Pe",
+        "brieht",
+        "jurispru-",
+        "dence."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "by^od,",
+        "thority,",
+        "exer-"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Tli©",
+        "ob©di©nc©"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "moral^erson?^"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "miShtv",
+        "multi^de",
+        "indepen-"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "thority,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "famUy"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Cyrillum",
+        "Cfr."
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "larses"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Marctllinum,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "dence",
+        "tracedtoP«ie",
+        "SS^JSSSJ"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "n^rtyofCo^^"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "calcu-i"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "stitution",
+        "trary"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "iealous"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "c^tho^^th"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "swerv-to",
+        "weU",
+        "lng"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "tic"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "neglectman"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "rell-",
+        "gion"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Venera-encyclical"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "chil-",
+        "Catho-dren"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "COgnise"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "oushttohelpin",
+        "espe-teaching.",
+        "cially",
+        "Witnes8ofthe",
+        "to^reac^by"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "conjoin"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "reneci"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Scnp-matter\""
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "feV<>Ur"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "tianity."
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "rulersof",
+        "Quodlib."
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "founda-"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "poris"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Immortale"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "suaque"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "facul-xne",
+        "choosinffevilimplies",
+        "js",
+        "0ften",
+        "tfce"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "manding'"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "trary,"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "eter-"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "civilisa-"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "tually",
+        "dience"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "efFec-from"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "°cm\""
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "tnese"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "consis-that",
+        "incon-",
+        "sistent"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "perfeSio^of",
+        "toteUect"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "wrongfaltesmn."
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "pru-in",
+        "dence"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "treasonably"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "aggrandise"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "dition",
+        "\"ue"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "toSlM'"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "orderwhich"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "bres",
+        "wh",
+        "outflowed"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "at?^ef°r"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "rte"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Halicar."
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "stituted"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "perfec-proi^se^to"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "tneir",
+        "reve-",
+        "con-rence"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "exer-"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "protec-.."
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "free-love,f",
+        "Phalansterians,"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "totreat",
+        "itasamere"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "conjugiu"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Aposttes,",
+        "prjncjpaj",
+        "rujer",
+        "Qf"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "volved",
+        "diriment"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "attemper"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "de-heen"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "acknow-",
+        "offhe'Sfarrted"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "s^oflJ^ing"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "horts",
+        "seeching",
+        "tQ"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "cepts"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "to^avoTd^!^68",
+        "easilv"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "tolic"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "p^ons^brtngs",
+        "pou"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "0£k®y^mpleofthe",
+        "tnoughts",
+        "vou"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "crownest"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "cnaracrer"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "pre-thority,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "circum-teachin&s"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "incul-"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "middlemost,",
+        "middlemost"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Storellberty"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "attemper"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "pil-and",
+        "gnmages,"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "co^cern^/fhosT8"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "t^mg"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "equipping"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "tio£6",
+        "PoUtical",
+        "Qaes\""
+      ]
+    }
+  ],
+  "corrections": 32,
+  "correctionList": [
+    {
+      "ocr": "wjth",
+      "reading": "with"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Civll",
+      "reading": "Civil"
+    },
+    {
+      "ocr": "M^SSS^^",
+      "reading": "MSSS"
+    },
+    {
+      "ocr": "ievy",
+      "reading": "levy"
+    },
+    {
+      "ocr": "ruljng",
+      "reading": "ruling"
+    },
+    {
+      "ocr": "iove",
+      "reading": "love"
+    },
+    {
+      "ocr": "P0werS",
+      "reading": "PowerS"
+    },
+    {
+      "ocr": "C0Urse",
+      "reading": "CoUrse"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "trjals",
+      "reading": "trials"
+    },
+    {
+      "ocr": "caunot",
+      "reading": "cannot"
+    },
+    {
+      "ocr": "cbrist",
+      "reading": "christ"
+    },
+    {
+      "ocr": "thls",
+      "reading": "this"
+    },
+    {
+      "ocr": "wjth",
+      "reading": "with"
+    },
+    {
+      "ocr": "bere",
+      "reading": "here"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ciouded",
+      "reading": "clouded"
+    },
+    {
+      "ocr": "tnis",
+      "reading": "tuis"
+    },
+    {
+      "ocr": "aiso",
+      "reading": "also"
+    },
+    {
+      "ocr": "t^e",
+      "reading": "te"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "J^us",
+      "reading": "Jus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-thepopeandthepeople.txt",
+  "sha256": "3a0d35b473306f3416e46c5d613c87d0dd01496a74587491365bc2b091ac03da",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 78407,
+    "unknown": 198,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9465,
+      "tesseract": 123
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 78
+      },
+      "completeness": {
+        "ocr2Words": 82974,
+        "shortLeaves": [
+          125,
+          166,
+          253
+        ],
+        "leavesLostText": [
+          2,
+          39,
+          51,
+          87,
+          89,
+          91,
+          98,
+          103,
+          104,
+          114,
+          125,
+          127,
+          136,
+          154,
+          155,
+          159,
+          166,
+          170,
+          178,
+          194,
+          197,
+          203,
+          216,
+          235
+        ],
+        "leavesOutOfOrder": [
+          40,
+          96,
+          120,
+          121,
+          156,
+          162,
+          167,
+          180,
+          184,
+          191,
+          192,
+          248,
+          254,
+          262,
+          275,
+          277,
+          284
+        ],
+        "outputWords": 78407,
+        "ratio": 0.945,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 78407,
+        "unread": 198,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 78412,
+        "unread": 198,
+        "readByList": 0,
+        "readRate": 0.9975
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      292
+    ],
+    "scanStamps": {
+      "linesDropped": 194,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D115: London and Leamington, Art and book company; New York [etc.] Benziger brothers, 1895 (catalog record, unchecked); read the title page before using the credit"
+}

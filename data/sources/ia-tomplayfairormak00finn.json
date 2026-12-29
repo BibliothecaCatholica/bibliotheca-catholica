@@ -1,0 +1,626 @@
+{
+  "id": "ia-tomplayfairormak00finn",
+  "kind": "ocr-transcription",
+  "title": "Tom Playfair; or, Making a Start",
+  "author": "Francis J. Finn",
+  "rights": "Public domain in the USA. First published 1891; the scanned printing is of 1891.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "tomplayfairormak00finn",
+      "url": "https://archive.org/details/tomplayfairormak00finn",
+      "year": 1891,
+      "publisher": "New York : Benziger",
+      "ocr": "tomplayfairormak00finn_djvu.xml",
+      "ocrSha256": "8072a8af34a49fe5bbc2df02b9134472d4f0c5d25d17ce83244aced9fe9a17b0",
+      "leaves": [
+        0,
+        289
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9430,
+          "tesseract": 65
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 206 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (65 of 9495 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 70721,
+  "unknownWords": 45,
+  "readRate": 0.9994,
+  "flaggedBlocks": 40,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "•mmmm"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "lamo,",
+        "lamo,",
+        "i2mo,",
+        "iamo,"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "lamo,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "i2ruo,",
+        "iamo,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "hysteron-proteron"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "hea"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Peath,,,..,,,,"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "be'en"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "chahge"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "how'll"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "line—pardona-ble;"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "speling"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "takin"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Keenan's"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "sseclum"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "stricte"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "scap'lers."
+      ]
+    },
+    {
+      "block": 1352,
+      "words": [
+        "yes'm"
+      ]
+    },
+    {
+      "block": 1366,
+      "words": [
+        "well-consti-tuted"
+      ]
+    },
+    {
+      "block": 1370,
+      "words": [
+        "\"Imeanhow'll"
+      ]
+    },
+    {
+      "block": 1374,
+      "words": [
+        "oys-ter-house,"
+      ]
+    },
+    {
+      "block": 1775,
+      "words": [
+        "sniffled."
+      ]
+    },
+    {
+      "block": 1900,
+      "words": [
+        "Car-mody"
+      ]
+    },
+    {
+      "block": 1931,
+      "words": [
+        "outnum-bering"
+      ]
+    },
+    {
+      "block": 1974,
+      "words": [
+        "apos-trophized"
+      ]
+    },
+    {
+      "block": 2033,
+      "words": [
+        "bulle-tin,—"
+      ]
+    },
+    {
+      "block": 2042,
+      "words": [
+        "bul-letin"
+      ]
+    },
+    {
+      "block": 2205,
+      "words": [
+        "Donnel's"
+      ]
+    },
+    {
+      "block": 2515,
+      "words": [
+        "SPIRAGO-CLARKE."
+      ]
+    },
+    {
+      "block": 2522,
+      "words": [
+        "Gaou,"
+      ]
+    },
+    {
+      "block": 2539,
+      "words": [
+        "JESUS-AGONISANT."
+      ]
+    },
+    {
+      "block": 2569,
+      "words": [
+        "ILG-CLARKE."
+      ]
+    },
+    {
+      "block": 2600,
+      "words": [
+        "Moorfsh"
+      ]
+    },
+    {
+      "block": 2648,
+      "words": [
+        "emcndata"
+      ]
+    },
+    {
+      "block": 2650,
+      "words": [
+        "emendatior."
+      ]
+    },
+    {
+      "block": 2661,
+      "words": [
+        "Eloquen-e."
+      ]
+    },
+    {
+      "block": 2665,
+      "words": [
+        "Cele-brandae."
+      ]
+    },
+    {
+      "block": 2677,
+      "words": [
+        "expolitior"
+      ]
+    },
+    {
+      "block": 2678,
+      "words": [
+        "Cloih,"
+      ]
+    },
+    {
+      "block": 2691,
+      "words": [
+        "\"ft\\X'VWW",
+        "^wfefci^M?"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "scat",
+      "reading": "seat"
+    },
+    {
+      "ocr": "tads",
+      "reading": "fads"
+    },
+    {
+      "ocr": "candies",
+      "reading": "candles"
+    },
+    {
+      "ocr": "fite",
+      "reading": "fife"
+    },
+    {
+      "ocr": "encl",
+      "reading": "end"
+    },
+    {
+      "ocr": "smiie",
+      "reading": "smile"
+    },
+    {
+      "ocr": "TOM^S",
+      "reading": "TOMS"
+    },
+    {
+      "ocr": "giOwing",
+      "reading": "glOwing"
+    },
+    {
+      "ocr": "tads",
+      "reading": "fads"
+    },
+    {
+      "ocr": "jobn",
+      "reading": "john"
+    },
+    {
+      "ocr": "curis",
+      "reading": "curls"
+    }
+  ],
+  "text": "data/texts/ia-tomplayfairormak00finn.txt",
+  "sha256": "f32a5caa12d2c12b4f4dfef9b354f7a394b5bc5312b710d4fb25f284b9c32989",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Accomodavit",
+    "Administrandi",
+    "Aegidius",
+    "Aldine",
+    "Aldine's",
+    "Alexia",
+    "Americani",
+    "Appendice",
+    "Aw",
+    "Beakey",
+    "Beakey's",
+    "Belmont",
+    "Benedictionum",
+    "Candy",
+    "Canonicae",
+    "Carmody",
+    "Chausee",
+    "Chicago-ooo-and",
+    "Christianae",
+    "Cleary",
+    "Clippers",
+    "Coget",
+    "Danesville",
+    "Dimmy",
+    "Diocesanae",
+    "Donnel",
+    "Fightin",
+    "Foah",
+    "Foederata",
+    "Formularum",
+    "Georgiopolitano",
+    "Gimme",
+    "Grignon",
+    "Halloa",
+    "Hartnett",
+    "Hartnett's",
+    "Hoffbauer",
+    "Holloa",
+    "Howdo",
+    "Hydrostatic",
+    "Jansenistic",
+    "Jeff",
+    "Jeff's",
+    "Katie",
+    "Keenan",
+    "Lambskin",
+    "Lectio",
+    "Lery",
+    "Liturgiae",
+    "McCoy",
+    "McNeff",
+    "McRoy",
+    "Monfort",
+    "Mullan",
+    "Navantibus",
+    "Naw",
+    "Nixie",
+    "Notionibus",
+    "Ogdensburg",
+    "Operam",
+    "Ouch",
+    "Pawnee",
+    "Peragendi",
+    "Phelan",
+    "Praefectis",
+    "Provincialis",
+    "Pullman",
+    "Redacta",
+    "Redemptorist",
+    "Rituali",
+    "Roan",
+    "Ryan",
+    "Sadie",
+    "Sah",
+    "Seein",
+    "Seminariorum",
+    "Shane",
+    "Shoestrings",
+    "Sibylla",
+    "Sissy",
+    "Solidamque",
+    "Solvet",
+    "Sonny",
+    "Spalding",
+    "Svendsen",
+    "Synodi",
+    "Teeman",
+    "Touzle",
+    "Tuba",
+    "Ugh",
+    "Usui",
+    "Vincentian",
+    "Vte",
+    "Whew",
+    "Woodstock",
+    "Wynn",
+    "Xt",
+    "Ziegler",
+    "accommodata",
+    "accommodatum",
+    "accomodata",
+    "admonitor",
+    "ahs",
+    "aint",
+    "aliquibus",
+    "almanax",
+    "axident",
+    "bagging",
+    "barkeeper",
+    "baseball",
+    "baseman",
+    "basemen",
+    "batsman",
+    "batted",
+    "bilding",
+    "boo-hoo",
+    "brakeman",
+    "brudder",
+    "buggy",
+    "bull-pup",
+    "bulletin",
+    "candy",
+    "chaw",
+    "chromo",
+    "classmates",
+    "comin",
+    "concedi",
+    "concinnatum",
+    "cowhide",
+    "cowhiding",
+    "crestfallen",
+    "curante",
+    "cursin",
+    "custard",
+    "d'Antin",
+    "deadner",
+    "deporting",
+    "desumptas",
+    "discussurus",
+    "dollish",
+    "dousing",
+    "faucet",
+    "favilla",
+    "gemman",
+    "gemmen",
+    "gimme",
+    "grabbed",
+    "hackmen",
+    "halloa",
+    "handball",
+    "hard-hitters",
+    "heartstrings",
+    "hodiernis",
+    "hollering",
+    "honaw",
+    "infirmos",
+    "innings",
+    "lambskin",
+    "limn",
+    "macaronic",
+    "makin",
+    "midspring",
+    "muffed",
+    "mumble-peg",
+    "nonplussed",
+    "nothin",
+    "novissime",
+    "ohs",
+    "overtax",
+    "paregoric",
+    "pijins",
+    "pinning",
+    "providendi",
+    "puffick",
+    "quaedam",
+    "quizzing",
+    "regionum",
+    "rigged",
+    "sah",
+    "schoolmates",
+    "septima",
+    "seriam",
+    "shovelful",
+    "shovelled",
+    "skinny",
+    "snowfall",
+    "solitas",
+    "sonum",
+    "spargens",
+    "spile",
+    "sputtered",
+    "squatted",
+    "stickin",
+    "teaspoonful",
+    "terbacker",
+    "three-bagger",
+    "tipping",
+    "titter",
+    "tuk",
+    "uptown",
+    "utes",
+    "vigente",
+    "walloped",
+    "washroom",
+    "weazen",
+    "weazen-face"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 70721,
+    "unknown": 45,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9430,
+      "tesseract": 65
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 36
+      },
+      "completeness": {
+        "ocr2Words": 71402,
+        "shortLeaves": [],
+        "leavesLostText": [
+          4,
+          8,
+          266
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 70721,
+        "ratio": 0.9905,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 70721,
+        "unread": 45,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 70714,
+        "unread": 45,
+        "readByList": 0,
+        "readRate": 0.9994
+      },
+      "la": {
+        "name": "Latin",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      289
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 206,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D303: New York: Benziger, 1891 (catalog record, unchecked); read the title page before using the credit"
+}

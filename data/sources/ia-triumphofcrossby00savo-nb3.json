@@ -1,0 +1,946 @@
+{
+  "id": "ia-triumphofcrossby00savo-nb3",
+  "kind": "ocr-transcription",
+  "title": "THE TRIUMPH OF THE CROSS",
+  "author": "Girolamo Savonarola",
+  "rights": "Public domain in the USA. First published 1868; the scanned printing is of 1868.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "triumphofcrossby00savo",
+      "url": "https://archive.org/details/triumphofcrossby00savo",
+      "year": 1868,
+      "publisher": "London : Hodder and Stoughton",
+      "ocr": "triumphofcrossby00savo_djvu.xml",
+      "ocrSha256": "469547884896c00fb14af9e8dfb33aaaad0c4e83b7253cfd59b7c75037bcafa2",
+      "leaves": [
+        0,
+        315
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 119,
+          "archive.org": 8088
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 172 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (119 of 8207 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73468,
+  "unknownWords": 145,
+  "readRate": 0.998,
+  "flaggedBlocks": 86,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "ry",
+        "anatase:",
+        "ee",
+        "eka"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "SSeS:"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "ee",
+        "eee",
+        "ao,"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Wh",
+        "CRTatadat",
+        "ue",
+        "ey"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "sateoat",
+        "saatatenats",
+        "Seve",
+        "raey"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Gis."
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "aoe",
+        "Wi",
+        "soulisimmortal...",
+        "aad"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "vce",
+        "Giabg",
+        "Gi",
+        "B.O-OiKee"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Piha",
+        "“ee",
+        "ify",
+        "yi"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "ven-geance—that"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "thou-sands—he"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Gz"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "ee",
+        "eee"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Gerfmany,"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Venet.1517."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "renovatione"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Genue,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Missee."
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Domini-canorum"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "MeMeL"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "mysterio"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "quaeedam."
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "habite.",
+        "Michezam.",
+        "Latiné",
+        "Salmantice,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "unicus"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Aggzeum"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Apologeticae."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "renovatione"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "brevicule",
+        "Jeremiz."
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Wittembergeze,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Folosz,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "dar-gestellt."
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Reformator"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Biblischen"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Minu-"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Dy"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "arbi-ee"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Sk",
+        "ean",
+        "gh",
+        "hae"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "ANMeD",
+        "Rae"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "EVs"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "(cidos),",
+        "Ue",
+        "ey"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "\"Bici",
+        "diede"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "tage"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "ik"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Ee"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "handworkers",
+        "ee",
+        "eee",
+        "ee]"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Luttenback,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "blessed-ee"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "eg"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "cM"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Encyklopiidie"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "eee:",
+        "ie"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "bx"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "ee",
+        "eee",
+        "/ese-mazeste;"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Nee"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "hae",
+        "Faw"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "ees",
+        "ee"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Erkenntniss,”"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Entwicklungsges-lichte",
+        "eee",
+        "ee]"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "“ik."
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "hve"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "utu",
+        "tae”"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "yr"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "body.is-necessary."
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "lanity"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Cyrzenaici"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "aaa",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "suc-sessively"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "acci-dents"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "super-stitlous"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "cg",
+        "ee"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "shel"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "consum-mation,”—which"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "pe",
+        "Ue"
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "Rane"
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "unauflésliche",
+        "Umlenkung",
+        "fiihrenden",
+        "héchste",
+        "geht.”’",
+        "heavenending"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "cS"
+      ]
+    },
+    {
+      "block": 963,
+      "words": [
+        "F-R.G.S."
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Hee",
+        "eee"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "Sesemsee"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "spint",
+      "reading": "spirit"
+    },
+    {
+      "ocr": "XXXVIl",
+      "reading": "XXXVIi"
+    },
+    {
+      "ocr": "Sponse",
+      "reading": "Spouse"
+    },
+    {
+      "ocr": "Ecclesiz",
+      "reading": "Ecclesiæ"
+    },
+    {
+      "ocr": "nght",
+      "reading": "right"
+    },
+    {
+      "ocr": "spint",
+      "reading": "spirit"
+    },
+    {
+      "ocr": "Anus",
+      "reading": "Arius"
+    },
+    {
+      "ocr": "conceming",
+      "reading": "concerning"
+    }
+  ],
+  "text": "data/texts/ia-triumphofcrossby00savo-nb3.txt",
+  "sha256": "46a0602140912574ba6acd3230537d32eae56d564e5824f19e356692402f5155",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Absch",
+    "Apologeticus",
+    "Apostel",
+    "Argumenti",
+    "Aristoteles",
+    "Arrabiati",
+    "Artizan",
+    "Astrologiam",
+    "Barm",
+    "Baur",
+    "Biographien",
+    "Buonaccorsi",
+    "Burlam",
+    "Burlamacchi",
+    "Burlamachi",
+    "Calliphon",
+    "Calonne",
+    "Christiane",
+    "Christliche",
+    "Compagnacci",
+    "Confessionum",
+    "Decalogi",
+    "Dialogi",
+    "Diligentis",
+    "Dinomachus",
+    "Divinatricem",
+    "Dolfo",
+    "Einleit",
+    "Erleuchtung",
+    "Eruditorium",
+    "Erweckliche",
+    "Ethik",
+    "Exhortatio",
+    "Exodum",
+    "Ezechielem",
+    "Firenze",
+    "Florent",
+    "Florenz",
+    "Giornata",
+    "Girol",
+    "Gonfaloniere",
+    "Gott",
+    "Gratianop",
+    "Gratianopoli",
+    "Grundzug",
+    "Harless",
+    "Heidenthums",
+    "Heiligung",
+    "Herilli",
+    "Heyel",
+    "Ingolst",
+    "Italice",
+    "Justyn",
+    "Kirchengeschichte",
+    "Lamentatio",
+    "Margarita",
+    "Maruffi",
+    "Medicean",
+    "Meditatio",
+    "Menschheit",
+    "Mirand",
+    "Nardi",
+    "Neue",
+    "Nicolaum",
+    "Nicoli",
+    "Nothwendigkeit",
+    "Oraculum",
+    "Orationem",
+    "Peripatetici",
+    "Perrens",
+    "Philosophica",
+    "Physiognomia",
+    "Piagnoni",
+    "Pico",
+    "Platonismas",
+    "Predigt",
+    "Propheten",
+    "Prophetica",
+    "Protestantische",
+    "Psalmum",
+    "Psych",
+    "Quadragesimales",
+    "Quadruplex",
+    "Quellen",
+    "Quetif",
+    "Rapp",
+    "Recollectorium",
+    "Revelationum",
+    "Rondinelli",
+    "Rudelbach",
+    "Rudimentorum",
+    "Sav",
+    "Savon",
+    "Savonarole",
+    "Schenkel",
+    "Schwegler",
+    "Seibert",
+    "Signori",
+    "Spini",
+    "Stutt",
+    "Threnos",
+    "Traducianism",
+    "Triumphus",
+    "Tubingen",
+    "Tzschirner",
+    "Vasona",
+    "Venet",
+    "Viduali",
+    "Villari",
+    "Wallis",
+    "Weg",
+    "Weltgeschichte",
+    "Zechariam",
+    "Zeit",
+    "Zenonis",
+    "addictus",
+    "aliosq",
+    "ascendendi",
+    "batallions",
+    "censet",
+    "cius",
+    "communione",
+    "concio",
+    "condemnable",
+    "congruenter",
+    "contexture",
+    "devastator",
+    "dif",
+    "discreto",
+    "dolendo",
+    "ecrits",
+    "effusio",
+    "everthing",
+    "frequenti",
+    "gorises",
+    "graduum",
+    "gratifie",
+    "honestate",
+    "immortalise",
+    "immoveably",
+    "incognisable",
+    "intelligencies",
+    "interloc",
+    "interlocutorum",
+    "junxerunt",
+    "latam",
+    "molecules",
+    "monarchial",
+    "ordinato",
+    "parabolic",
+    "perfectionem",
+    "posit",
+    "precentur",
+    "preliminarily",
+    "privatione",
+    "prophetia",
+    "quamplurimi",
+    "ralis",
+    "relievest",
+    "rosebush",
+    "savans",
+    "scientiarum",
+    "sequimur",
+    "stoicorum",
+    "stunk",
+    "suscepto",
+    "tendendi",
+    "teraphim",
+    "ternary",
+    "timony",
+    "voluptate",
+    "zum"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 73468,
+    "unknown": 145,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 119,
+      "archive.org": 8088
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 80
+      },
+      "completeness": {
+        "ocr2Words": 73050,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          79
+        ],
+        "leavesOutOfOrder": [
+          12,
+          43,
+          93,
+          127,
+          145,
+          157,
+          197,
+          263,
+          293
+        ],
+        "outputWords": 73468,
+        "ratio": 1.0057,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 73466,
+        "unread": 145,
+        "readRate": 0.998
+      },
+      "grc": {
+        "words": 2,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 73357,
+        "unread": 141,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "de": {
+        "name": "German",
+        "words": 61,
+        "unread": 4,
+        "readByList": 8,
+        "readRate": 0.9344
+      },
+      "la": {
+        "name": "Latin",
+        "words": 21,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 16,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 11,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      315
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 172,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 29,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #11: London: Hodder and Stoughton, 1868; confirm title page"
+}

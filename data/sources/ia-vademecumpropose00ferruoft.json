@@ -1,0 +1,391 @@
+{
+  "id": "ia-vademecumpropose00ferruoft",
+  "kind": "ocr-transcription",
+  "title": "Vademecum proposed to religious souls",
+  "author": "Benigna Consolata Ferrero",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "vademecumpropose00ferruoft",
+      "url": "https://archive.org/details/vademecumpropose00ferruoft",
+      "year": 1921,
+      "publisher": "Washingon, D.C. : Printed for Georgetown Visitation Convent",
+      "ocr": "vademecumpropose00ferruoft_djvu.xml",
+      "ocrSha256": "2147bf7e63ab00bba7fc9c01d1b03149bd912be5e7f64dc7e7c783e322468bda",
+      "leaves": [
+        0,
+        139
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3050,
+          "tesseract": 36
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (36 of 3086 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23104,
+  "unknownWords": 47,
+  "readRate": 0.998,
+  "flaggedBlocks": 36,
+  "flagged": [
+    {
+      "block": 11,
+      "words": [
+        "iBruigua"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "crudieris",
+        "docueris"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Gourgertown"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "commendamus."
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Comi"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Georgetown,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Ferrero,\"",
+        "Piccinelli,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "brochure"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "\"Yademecum"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Ferrero,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Philomena.",
+        "Ferrero"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Visitandine,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Pignerol,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "lence"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "fructified"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "solata",
+        "pulmonary"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "('Sume"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "guish"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "unguentorum",
+        "currimus."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "requirest"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "palpitation"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Ferrero,\""
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "ormest"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "predilette"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Disfida"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "(buonissimo)"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "reposest"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "fecundates",
+        "fecundates"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "despoilment"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Nigna,",
+        "Nigna,",
+        "Nigna,",
+        "imbroglio"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "enchain"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "(Eumuilata"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Thefire",
+        "Camerlata."
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "eta"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Ferrero",
+        "Foreword,"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "I'ia"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "SlSTER",
+      "reading": "SiSTER"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "benedctto",
+      "reading": "benedetto"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "thec",
+      "reading": "thee"
+    },
+    {
+      "ocr": "Thec",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "benedctto",
+      "reading": "benedetto"
+    },
+    {
+      "ocr": "woulclst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "hacl",
+      "reading": "had"
+    }
+  ],
+  "text": "data/texts/ia-vademecumpropose00ferruoft.txt",
+  "sha256": "71f6c8bb8c1c8d127d3520b7b45612a3bc4e7644b1ef9a37937020debb6e496e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23104,
+    "unknown": 47,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3050,
+      "tesseract": 36
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 124
+      },
+      "completeness": {
+        "ocr2Words": 22958,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 23104,
+        "ratio": 1.0064,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23104,
+        "unread": 47,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23104,
+        "unread": 47,
+        "readByList": 0,
+        "readRate": 0.998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      139
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E161: Washingon, D.C.: Printed for Georgetown Visitation Convent, 1921; confirm on the title page"
+}

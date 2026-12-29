@@ -1,0 +1,119 @@
+{
+ "edition": "ia-thedominicanlaybrother",
+ "ia": "TheDominicanLayBrother",
+ "readGate": {
+  "gate": 0.995,
+  "words": 38319,
+  "unknown": 48,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5636,
+   "tesseract": 27
+  },
+  "scripts": {
+   "latin": {
+    "words": 38319,
+    "unread": 48,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 38310,
+    "unread": 48,
+    "readByList": 0,
+    "readRate": 0.9987
+   },
+   "fr": {
+    "name": "French",
+    "words": 9,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   200
+  ],
+  "scanStamps": {
+   "linesDropped": 201,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 153,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "qooqle": 1,
+  "SSomtmcan": 1,
+  "McAllister": 1,
+  "Proviocialis": 1,
+  "Baltimorenais": 1,
+  "l-rary": 1,
+  "Lexington": 1,
+  "Foreword...9": 1,
+  "portance": 1,
+  "perma-nency": 1,
+  "scrip-toritm": 1,
+  "Premon-strants": 1,
+  "obiect": 1,
+  "breathren": 1,
+  "princi-ciple": 1,
+  "Premonstraten-sians": 1,
+  "Catho": 1,
+  "commision": 1,
+  "withold": 1,
+  "Monsigniori": 1,
+  "tarsia": 1,
+  "primarly": 1,
+  "Ansa": 1,
+  "Pasqnera": 1,
+  "Manilla": 1,
+  "Aca-pulco": 1,
+  "d'Orange": 1,
+  "Benodict": 1,
+  "givon": 1,
+  "brethern": 1,
+  "Sevcrsk": 1,
+  "instaace": 1,
+  "mulat-to's": 1,
+  "possiby": 1,
+  "mu-latto": 1,
+  "Arcos": 1,
+  "confrere": 1,
+  "Con-necticut": 1,
+  "Zanes-ville": 1,
+  "Whe-lan": 1,
+  "har-tto": 1,
+  "ent": 1,
+  "O'Keefe": 1,
+  "Nipoz-zano": 1,
+  "Be-tified": 1,
+  "Mon-signiori": 1,
+  "geriod": 1,
+  "ter-tianship": 1
+ }
+}

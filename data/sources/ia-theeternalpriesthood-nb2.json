@@ -1,0 +1,1234 @@
+{
+  "id": "ia-theeternalpriesthood-nb2",
+  "kind": "ocr-transcription",
+  "title": "THE ETERNAL PRIESTHOOD",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1884; the scanned printing is of 1884.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheEternalPriesthood",
+      "url": "https://archive.org/details/TheEternalPriesthood",
+      "year": 1884,
+      "publisher": "London : Burns and Oates ; New York : Catholic Publication Society Co.",
+      "ocr": "TheEternalPriesthood_djvu.xml",
+      "ocrSha256": "d65796441ea769b38dac60e0073436fd400703482ed3cf6f846b8f465f34d862",
+      "leaves": [
+        0,
+        304
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7949,
+          "tesseract": 130
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (130 of 8079 lines). The scanner's \"Digitized by Google\" stamp was dropped on 303 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 64885,
+  "unknownWords": 304,
+  "readRate": 0.9953,
+  "flaggedBlocks": 136,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "voluisti",
+        "quaesumus,",
+        "dicimur,",
+        "unitate"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "commemoratiofiem.",
+        "regendam",
+        "positum\""
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Sacerdotio,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Sacerdotio,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Evangelum,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "existens",
+        "pacifica,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Ixiii."
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "victima",
+        "victimce",
+        "hostice",
+        "primitivum,",
+        "quisque"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "χαρακτηρ",
+        "uxrtjg",
+        "configuratus"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "percipiens",
+        "characterem",
+        "imprimat.\""
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "quoddam",
+        "insignitur,",
+        "ordinatnm",
+        "derivator",
+        "sacerdotio"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "tripliciter:",
+        "actionis;",
+        "quoddammodo",
+        "imprimitur,",
+        "baptismum,",
+        "confirmationem,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "characlerem;",
+        "participationem.\""
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "quoddam",
+        "signaculumquoanimaiDsigniturad",
+        "suscipiendum,",
+        "tradendum",
+        "potentise",
+        "animffi,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "recipiendo",
+        "utrumque",
+        "quoedam",
+        "tradendum",
+        "requiritur",
+        "activa;",
+        "accipiendum",
+        "passiva."
+      ],
+      "n": 9
+    },
+    {
+      "block": 79,
+      "words": [
+        "Obediente",
+        "voci"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "exercere"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Mundamini",
+        "fertis"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "imafacere"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "gregis",
+        "fabula:",
+        "soliditate"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Bles.",
+        "EpUcopalis,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "(rtXtlovs)"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Elementa"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "prcesentia.",
+        "savitia"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "exercendam",
+        "perfectionem"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "imperfecti."
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "exercere",
+        "perfectionem."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Ordinatione"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "adquirendce,",
+        "exercende,",
+        "conservande,",
+        "augmentandce.",
+        "Apoo."
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "hcec",
+        "meditare,",
+        "exercitium"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "singularium",
+        "communicatarum",
+        "quandocunque",
+        "sublimem"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "auxilia"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "ordina-"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "urgeth"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "pastionis,",
+        "pascere,",
+        "convincitur"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "rationabile,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "perfectores;"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Ccelest."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Smyro.",
+        "recensio",
+        "longior,"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "carbonem.",
+        "Per-fidus",
+        "Judceus,",
+        "perfidus",
+        "fundit."
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "claudat",
+        "incendat",
+        "gratuito?\""
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "maneam",
+        "venialibus",
+        "miuimisque",
+        "impoenitentia,",
+        "blasphemia",
+        "blasphemia",
+        "irremissibilis.\""
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "horarium,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "busiest"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "overtax"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "scarcest",
+        "otium",
+        "qucerit",
+        "sarcinam",
+        "imponit,",
+        "percipienda",
+        "intuendce",
+        "vacan-dum"
+      ],
+      "n": 9
+    },
+    {
+      "block": 253,
+      "words": [
+        "automatous."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Isaiaa"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "prceseruat,",
+        "reparat,",
+        "delectat",
+        "auget."
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "mixta",
+        "meditare,",
+        "manifestus"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Ephefl."
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "tumescit",
+        "tabescit.”"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Multogue",
+        "imperfectis",
+        "rusticitatem",
+        "eloquentiam"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "inebriabitur"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "lepra",
+        "medi-cum."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "ance",
+        "Salmanticenses"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "busiest",
+        "mandatorum",
+        "cucurri,"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "dilatasti"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Sacerdotio,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "custodient",
+        "busiest",
+        "subsecive."
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Horarium.",
+        "Horarium"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Horarium"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "ulcus"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "lxxyi."
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "doxes"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "cautery."
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Inv-mici",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Calasanctius,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "nolle."
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "volui"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Clerico"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Verbaque",
+        "prcevisam",
+        "virilis",
+        "simpli-citas—his"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "siccatus:",
+        "siccatus"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "conditus"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "<p<vri<r(Aog,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "diffusa"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "adhceret"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "mandments."
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "liberrimo"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "reddenda",
+        "quisque",
+        "quisque",
+        "Prtelatos"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "invitatus",
+        "convivia",
+        "recusat,",
+        "contemnitur."
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "XTi."
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Jilia,"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "obedientiarum,"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "nove."
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "implebit",
+        "splendoribus"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "divitiarum",
+        "inhsrendo"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "salientis"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "floodgate,"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Icetabuntur",
+        "Icetantur"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "\"IThess."
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Consolationis,"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "perfi-ciet."
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "reprehendeth"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "(prcecipimus)"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Westm.",
+        "Thnrles."
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Westm."
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "honorarium,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "pcenitenda",
+        "contagia....",
+        "Adulterium",
+        "citur",
+        "lenocinante",
+        "auctoritatis",
+        "vccihoxronvg.11"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Westm."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Bigalt,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "spectacula",
+        "comcediorum,",
+        "bancos",
+        "bufforum",
+        "prudentice",
+        "Aquil."
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "interpretantes,",
+        "occidet."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "illicitae",
+        "plerumque",
+        "licita"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "zimarra"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "eruditionis",
+        "cessamus",
+        "infatuatum"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Ordin."
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "gemina"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Alphon."
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Indefessum",
+        "prqficiendi",
+        "etjugis",
+        "perfectionem",
+        "repu-tatur."
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "perfectioni,",
+        "prqficere"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "ccliv."
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "custodient",
+        "requirent"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Incertus",
+        "sacerdotibus",
+        "plebium",
+        "requiri,",
+        "populare,",
+        "multitudinis.",
+        "Sobriam",
+        "turbis"
+      ],
+      "n": 24
+    },
+    {
+      "block": 628,
+      "words": [
+        "Aggaenm.]"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Imperfecti"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "gregis."
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "conscientice",
+        "ligamine"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Ordin-j"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "juramenti",
+        "vinculum,"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "credidi,",
+        "certus"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "subitanea",
+        "improvisa"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Recordare"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Anctor",
+        "Incert.",
+        "‘Laici",
+        "emendantur,",
+        "inemendabiles"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "licent,",
+        "cedificant\""
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Erubescet"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "horarium"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "sacerdotale"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "venio,",
+        "perficiet,",
+        "Introibo"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Demco"
+      ]
+    }
+  ],
+  "corrections": 27,
+  "correctionList": [
+    {
+      "ocr": "Thorna",
+      "reading": "Thoma"
+    },
+    {
+      "ocr": "Lnke",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "tahernacle",
+      "reading": "tabernacle"
+    },
+    {
+      "ocr": "hreathed",
+      "reading": "breathed"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "tahernacle",
+      "reading": "tabernacle"
+    },
+    {
+      "ocr": "onght",
+      "reading": "ought"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "siir",
+      "reading": "sur"
+    },
+    {
+      "ocr": "menm",
+      "reading": "meum"
+    },
+    {
+      "ocr": "Spiritnm",
+      "reading": "Spiritum"
+    },
+    {
+      "ocr": "warniug",
+      "reading": "warning"
+    },
+    {
+      "ocr": "songht",
+      "reading": "sought"
+    },
+    {
+      "ocr": "hore",
+      "reading": "bore"
+    },
+    {
+      "ocr": "Th^re",
+      "reading": "Thre"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "coii",
+      "reading": "coil"
+    },
+    {
+      "ocr": "Tiii",
+      "reading": "Tui"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xiiv",
+      "reading": "xliv"
+    },
+    {
+      "ocr": "hegin",
+      "reading": "begin"
+    }
+  ],
+  "text": "data/texts/ia-theeternalpriesthood-nb2.txt",
+  "sha256": "a4f25b9f25a12fd5011a938034a08ec483b505ced20df88ff75a3232b00a4fee",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 64885,
+    "unknown": 304,
+    "readRate": 0.9953,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7949,
+      "tesseract": 130
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 30
+      },
+      "completeness": {
+        "ocr2Words": 64861,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9,
+          23,
+          32,
+          78,
+          261,
+          274,
+          303
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 64885,
+        "ratio": 1.0004,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 64878,
+        "unread": 303,
+        "readRate": 0.9953
+      },
+      "grc": {
+        "words": 7,
+        "unread": 1,
+        "unreadForms": {
+          "χαρακτηρ": 1
+        },
+        "readRate": 0.8571
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 64611,
+        "unread": 297,
+        "readByList": 0,
+        "readRate": 0.9954
+      },
+      "la": {
+        "name": "Latin",
+        "words": 256,
+        "unread": 5,
+        "readByList": 28,
+        "readRate": 0.9805
+      },
+      "fr": {
+        "name": "French",
+        "words": 11,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9091
+      },
+      "it": {
+        "name": "Italian",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      304
+    ],
+    "scanStamps": {
+      "linesDropped": 303,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 2 #12: London: Burns & Oates, 1884; confirm title/copyright page before credit"
+}

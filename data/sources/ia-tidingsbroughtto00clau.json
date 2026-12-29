@@ -1,0 +1,412 @@
+{
+  "id": "ia-tidingsbroughtto00clau",
+  "kind": "ocr-transcription",
+  "title": "The Tidings Brought to Mary",
+  "author": "Paul Claudel, tr. Sill",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "tidingsbroughtto00clau",
+      "url": "https://archive.org/details/tidingsbroughtto00clau",
+      "year": 1916,
+      "publisher": "New Haven, Conn. : Yale University Press",
+      "ocr": "tidingsbroughtto00clau_djvu.xml",
+      "ocrSha256": "1980a83e1b79689ce0d9c4e844f8ceff256f7df20204c09473f032307493e4dd",
+      "leaves": [
+        0,
+        191
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4856,
+          "tesseract": 21
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 76 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (21 of 4877 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 31150,
+  "unknownWords": 37,
+  "readRate": 0.9988,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Aator,",
+        "Lpnox."
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "snick"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Geyn."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Mon-sanvierge"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Saint-Remy",
+        "Parc-aux-Ouilles,1",
+        "yesteryear."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "in-norant"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "hayloft."
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "mullein!"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Com-bernon",
+        "Remy"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Remy"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Geyn,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "bunghole,"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Bruyeres"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Bruyeres"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "on'y",
+        "oor",
+        "hi'self"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "keepin'"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "fulgebit.'3"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Geyn?"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "A'most",
+        "t'same"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "her'll",
+        "rifcj^tn't",
+        "anigh"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "Monsan-vierge"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "Monsan-vierge,"
+      ]
+    },
+    {
+      "block": 1085,
+      "words": [
+        "Sagit-tarius"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Vio-laine."
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "TEpine,"
+      ]
+    },
+    {
+      "block": 1195,
+      "words": [
+        "Fond-d'Ardenne"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Gres-qui-va-boire"
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "Monsan-vierge"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "FlLII",
+      "reading": "FiLII"
+    },
+    {
+      "ocr": "bumming",
+      "reading": "humming"
+    },
+    {
+      "ocr": "phant",
+      "reading": "pliant"
+    },
+    {
+      "ocr": "QU^E",
+      "reading": "QUE"
+    },
+    {
+      "ocr": "in^its",
+      "reading": "inits"
+    }
+  ],
+  "text": "data/texts/ia-tidingsbroughtto00clau.txt",
+  "sha256": "2d75d1c6d2455e46ca3f391ec0cdedc3046cad8eba664ab3a127113309dfd9bd",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abondant",
+    "Adoue",
+    "Al-Zohar",
+    "Alack",
+    "Arcy",
+    "Aubaine",
+    "Baude",
+    "Baudon",
+    "Beant",
+    "Bellotte",
+    "Bourguignons",
+    "Brainard",
+    "Braine",
+    "Breughel",
+    "Champenois",
+    "Champenoise",
+    "Chevoche",
+    "Chinchy",
+    "Clinchy",
+    "Combernon",
+    "Craie",
+    "Cramail",
+    "Demi-muids",
+    "Dept",
+    "Faraud",
+    "Fisme",
+    "Flac",
+    "Heh",
+    "Hury",
+    "Immortelle",
+    "Jacquin",
+    "Loys",
+    "Monsanvierge",
+    "Naphtali",
+    "Onzemillevierges",
+    "Parate",
+    "Perrot",
+    "Radulphe",
+    "Rrr",
+    "Saponay",
+    "Vercors",
+    "Violaine",
+    "Zabillet",
+    "Zebulun",
+    "alluvium",
+    "annulment",
+    "artichoke",
+    "aspera",
+    "backboard",
+    "beant",
+    "begrudge",
+    "brasier",
+    "colossi",
+    "columnar",
+    "dahlia",
+    "doin",
+    "enshrine",
+    "fathe",
+    "forrow",
+    "matrass",
+    "mossel",
+    "noria",
+    "nunnish",
+    "orchestral",
+    "overdue",
+    "prava",
+    "rosebush",
+    "sabot",
+    "sandpit",
+    "shallna",
+    "tegmen",
+    "ultramarine",
+    "varmint",
+    "wi",
+    "woodpecker",
+    "writin"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 31150,
+    "unknown": 37,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4856,
+      "tesseract": 21
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 5
+      },
+      "completeness": {
+        "ocr2Words": 31253,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          4,
+          106,
+          187
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 31150,
+        "ratio": 0.9967,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 31150,
+        "unread": 37,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 31140,
+        "unread": 37,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "la": {
+        "name": "Latin",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      191
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 76,
+    "foreignWords": {},
+    "droppedBodyLines": 5,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E037: New Haven: Yale University Press, 1916; confirm on the title page"
+}

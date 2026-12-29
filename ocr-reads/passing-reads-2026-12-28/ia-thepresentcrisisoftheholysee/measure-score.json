@@ -1,0 +1,185 @@
+{
+ "edition": "ia-thepresentcrisisoftheholysee",
+ "ia": "ThePresentCrisisOfTheHolySee",
+ "readGate": {
+  "gate": 0.995,
+  "words": 25679,
+  "unknown": 102,
+  "readRate": 0.996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3298,
+   "tesseract": 46
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 25605,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 25679,
+    "ratio": 1.0029,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 25672,
+    "unread": 101,
+    "readRate": 0.9961
+   },
+   "grc": {
+    "words": 7,
+    "unread": 1,
+    "unreadForms": {
+     "πλοτεως": 1
+    },
+    "readRate": 0.8571
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 25657,
+    "unread": 100,
+    "readByList": 0,
+    "readRate": 0.9961
+   },
+   "la": {
+    "name": "Latin",
+    "words": 9,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 6,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8333
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   115
+  ],
+  "scanStamps": {
+   "linesDropped": 104,
+   "cutFromLines": [
+    "j Digitized by Google"
+   ]
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "anticatholic": 8,
+  "Malvenda": 7,
+  "Antichristo": 5,
+  "Viegas": 4,
+  "Bellarm": 3,
+  "lava": 2,
+  "Tocqueville": 2,
+  "iUicita": 2,
+  "I-ane": 1,
+  "XpvaeLoov": 1,
+  "fecerit": 1,
+  "expecta": 1,
+  "Zuinglianism": 1,
+  "subjacent": 1,
+  "Ttve": 1,
+  "aTroa-TrjaovTcu": 1,
+  "airo": 1,
+  "πλοτεως": 1,
+  "faithand": 1,
+  "Algasiam": 1,
+  "Semiarian": 1,
+  "Ugion": 1,
+  "obser-vation—nature": 1,
+  "Hillebrand": 1,
+  "affec": 1,
+  "condense": 1,
+  "parasitic": 1,
+  "Anticatholic": 1,
+  "iniquus": 1,
+  "avOpwiro": 1,
+  "rrj": 1,
+  "apaprLa": 1,
+  "vlb": 1,
+  "airwXela": 1,
+  "reliquice": 1,
+  "Greswell": 1,
+  "evaefieLas": 1,
+  "fivo-nipiov": 1,
+  "fivo-Trjpiov": 1,
+  "rfjs": 1,
+  "dvopbias": 1,
+  "Yiegas": 1,
+  "praefatione": 1,
+  "Apocalypsin": 1,
+  "ttjv": 1,
+  "dydirrjv": 1,
+  "Gres": 1,
+  "Bellarrn": 1,
+  "Praecursoribus": 1,
+  "Anticliristi": 1,
+  "Ecumenius": 1,
+  "Institutionibus": 1,
+  "livraison": 1,
+  "whoholdeth": 1,
+  "avofio": 1,
+  "tranquilised": 1,
+  "commutatnm": 1,
+  "tern-porali": 1,
+  "Distinc": 1,
+  "abhorret": 1,
+  "dywoxparias": 1,
+  "Donoso": 1,
+  "Démocratieen": 1,
+  "casualty": 1,
+  "dispen": 1,
+  "Polémique": 1,
+  "Journaux": 1,
+  "574-sation": 1,
+  "diametrical": 1,
+  "No-hmus": 1,
+  "Hippolyto": 1,
+  "tributus": 1,
+  "Consum": 1,
+  "Melus": 1,
+  "Bosius": 1,
+  "Erbermann": 1,
+  "Lanark": 1
+ }
+}

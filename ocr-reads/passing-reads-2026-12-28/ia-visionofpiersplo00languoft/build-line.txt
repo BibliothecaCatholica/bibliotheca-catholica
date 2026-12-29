@@ -1,0 +1,3 @@
+ia-visionofpiersplo00languoft 9093ed2160fe 33240 words, read rate 99.80%, 10 repairs, 57 flagged
+WARNING ia-visionofpiersplo00languoft: the output has 33240 words, OCR-2 read 33180 (100.2%); leaves with much less text than OCR-2: [30]; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: none. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-visionofpiersplo00languoft: 5 lines that look like body text were taken out as a running head or page number, on leaves [106, 149, 152, 180, 185] (first: 'The Confession of Envy.'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

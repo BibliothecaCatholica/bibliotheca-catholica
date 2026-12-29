@@ -1,0 +1,842 @@
+{
+  "id": "ia-thehiddenlifeofjesus",
+  "kind": "ocr-transcription",
+  "title": "The hidden life of Jesus : a lesson and model to Christians",
+  "author": "Henri-Marie Boudon",
+  "rights": "Public domain in the USA. First published 1869; the scanned printing is of 1869.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheHiddenLifeOfJesus",
+      "url": "https://archive.org/details/TheHiddenLifeOfJesus",
+      "year": 1869,
+      "publisher": "London : Burns & Oates ; New York : Catholic Publication Society Co.",
+      "ocr": "TheHiddenLifeOfJesus_djvu.xml",
+      "ocrSha256": "ca46856276bb14fbe0e74d20bdbe6ac6786c314680182c2079962a464ce53faa",
+      "leaves": [
+        0,
+        236
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7762,
+          "tesseract": 131
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (131 of 7893 lines). The scanner's \"Digitized by Google\" stamp was dropped on 230 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 65237,
+  "unknownWords": 143,
+  "readRate": 0.9978,
+  "flaggedBlocks": 102,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "HENEI-MAEIE"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "abscondita"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "inadvertencies,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Folie",
+        "d'Appilly"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Condren's",
+        "self-com-placent."
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Condren..."
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Condren.",
+        "Condren",
+        "Mataincourt."
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Onuphrius,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Taurinus,*"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Taurinus,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "laidst"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "compellest",
+        "effectest"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "establishest"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "labouredst",
+        "obtainest",
+        "Taurinus."
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Eternus,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "askedst.",
+        "devotedst",
+        "sheddest"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Laudius,",
+        "straitest",
+        "forsookest",
+        "renouncedst",
+        "Taurinus,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "deport"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "wiliest"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "abstrusest"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "complacencies"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "establishest"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "maladministration"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "viator"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "ecstacies,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "referrest",
+        "commencest",
+        "hangest,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "abor"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "engulphs"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "artizan,"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "genuflexion"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "referrest",
+        "ex-piatest"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "crea-tures—who"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "immodesties,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "befal"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Coudren,",
+        "in-dubitable—we"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "sullies"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Melau",
+        "Bernay,",
+        "Cochin"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Onufrius,"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Eguia,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Manareo,",
+        "Eguia"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Condren,",
+        "Condren"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Condren"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "wiliest,",
+        "wiliest,",
+        "wiliest!"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Condren"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Condren,",
+        "Mataincourt,",
+        "affix"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "remunerating"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "con-timially"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Condren"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "self-complacencies,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "^arth,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Condren"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Mechtilde"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Onuphrius,"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "HENKIE-MABIE"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Faillon,",
+        "Olier,”",
+        "Dubreul,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "MAEIE-ETJSTELLE",
+        "Sempstress",
+        "Saint-Pallais,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Eegreac."
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "L'ArcJie"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Campenéac."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Portuan"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Quaranf"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "A'Kempis.",
+        "roan,"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Boan,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Boan,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Xepveu."
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "McGill."
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "(Kev."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Maynard"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Liturgica:"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Eaccolta"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Stolberg's"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Spalding's"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Eustelle",
+        "Harpam.",
+        "Olier",
+        "Gd."
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Rosalie",
+        "Malle,",
+        "La-mourous."
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Bs."
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Darras'"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Spalding."
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Quito,"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Abulchar",
+        "Bisciarah."
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Soyecourt,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Bs.",
+        "Gd."
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Seton,"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "Andreis."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Dife",
+        "Gd."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Philomena,"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Bruté."
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "Flaget."
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Maginn,"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "M'Auley,"
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "ntter",
+      "reading": "utter"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Pontitf",
+      "reading": "Pontiff"
+    },
+    {
+      "ocr": "beboldest",
+      "reading": "beholdest"
+    },
+    {
+      "ocr": "doesf",
+      "reading": "doest"
+    },
+    {
+      "ocr": "beeu",
+      "reading": "been"
+    },
+    {
+      "ocr": "t*uly",
+      "reading": "thly"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "onght",
+      "reading": "ought"
+    },
+    {
+      "ocr": "eveiything",
+      "reading": "everything"
+    },
+    {
+      "ocr": "eveiything",
+      "reading": "everything"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Modem",
+      "reading": "Modern"
+    },
+    {
+      "ocr": "Borie",
+      "reading": "Bone"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lAfe",
+      "reading": "lAte"
+    }
+  ],
+  "text": "data/texts/ia-thehiddenlifeofjesus.txt",
+  "sha256": "ea8d831d05b749488908d7ae9482785d3f46d16b0de46c84ff4eabc27d936a5e",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 65237,
+    "unknown": 143,
+    "readRate": 0.9978,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7762,
+      "tesseract": 131
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 34
+      },
+      "completeness": {
+        "ocr2Words": 65175,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 65237,
+        "ratio": 1.001,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 65237,
+        "unread": 143,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 65233,
+        "unread": 143,
+        "readByList": 0,
+        "readRate": 0.9978
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      236
+    ],
+    "scanStamps": {
+      "linesDropped": 230,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 35,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E200: London: Burns & Oates; New York: Catholic Publication Society Co, 1869; confirm on the title page"
+}

@@ -1,0 +1,492 @@
+{
+  "id": "ia-thelightinvisible",
+  "kind": "ocr-transcription",
+  "title": "The Light Invisible",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1906; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheLightInvisible",
+      "url": "https://archive.org/details/TheLightInvisible",
+      "year": 1906,
+      "publisher": "London : Pitman",
+      "ocr": "TheLightInvisible_djvu.xml",
+      "ocrSha256": "e138b605094aeca679d5a3c718387d14d6fc94b04e8ec6e5657f1e05527d5f15",
+      "leaves": [
+        0,
+        274
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5760,
+          "tesseract": 56
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (56 of 5816 lines). The scanner's \"Digitized by Google\" stamp was dropped on 294 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 38755,
+  "unknownWords": 80,
+  "readRate": 0.9979,
+  "flaggedBlocks": 51,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Raynal,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Blood-Eaglf...."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Gatewat",
+        "Damni.65"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "d'abord",
+        "rendre",
+        "l'organe",
+        "semblable",
+        "Fobiet",
+        "doit"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "strug-g"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "broomsquire's"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "broomsquires,'"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "ill-kempt.",
+        "mumble"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "broomsquires,",
+        "shovelled"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "broomsquire"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "wallflowers."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "uncut"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Damni"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Damni"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "damni"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Awcock"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Awcock's"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "wheelmarks,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "belong-ng"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "faldstool,"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "yie."
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "hisvoice",
+        "twoor"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "thought-trans-ference"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Fhesu"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Abscndit",
+        "ambus"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "donnez-moi",
+        "charbonnier"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Truro,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "silt"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "silted",
+        "skree"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "fFcy."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "ichelon."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "awmbry"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "ct",
+        "viatico",
+        "rapti"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "andaran",
+        "sotto",
+        "pondo",
+        "talvolta",
+        "sogna,",
+        "disparmente",
+        "angosciate",
+        "tondo"
+      ],
+      "n": 10
+    },
+    {
+      "block": 467,
+      "words": [
+        "tippet"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "rumpled"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "sea-ereatures"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "lambskin,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "lambskin,"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "daintier"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "lambskin,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "reaI1",
+        "ConUmp."
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "ournal",
+        "ournal"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "lambskin"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "Exhac^from",
+        "tks"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "adolesence"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "friend*s",
+      "reading": "friends"
+    },
+    {
+      "ocr": "fhere",
+      "reading": "there"
+    },
+    {
+      "ocr": "Jesn",
+      "reading": "Jesu"
+    },
+    {
+      "ocr": "beautifiil",
+      "reading": "beautiful"
+    },
+    {
+      "ocr": "hghted",
+      "reading": "lighted"
+    },
+    {
+      "ocr": "coiild",
+      "reading": "could"
+    }
+  ],
+  "text": "data/texts/ia-thelightinvisible.txt",
+  "sha256": "b830318ad8ca76cb187abd15f73bbecca8f159efff3b5576ee214e2cbd8776cf",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 38755,
+    "unknown": 80,
+    "readRate": 0.9979,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5760,
+      "tesseract": 56
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 19
+      },
+      "completeness": {
+        "ocr2Words": 39397,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 38755,
+        "ratio": 0.9837,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 38755,
+        "unread": 80,
+        "readRate": 0.9979
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 38742,
+        "unread": 79,
+        "readByList": 0,
+        "readRate": 0.998
+      },
+      "it": {
+        "name": "Italian",
+        "words": 9,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8889
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      274
+    ],
+    "scanStamps": {
+      "linesDropped": 294,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 13,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D033: London: Sir Isaac Pitman, 1906; confirm on the title page"
+}

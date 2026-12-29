@@ -1,0 +1,568 @@
+{
+  "id": "ia-themysticalflora00franuoft",
+  "kind": "ocr-transcription",
+  "title": "The mystical flora of St. Francis de Sales",
+  "author": "de Sales Francis",
+  "rights": "Public domain in the USA. First published 1877; the scanned printing is of 1877.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "themysticalflora00franuoft",
+      "url": "https://archive.org/details/themysticalflora00franuoft",
+      "year": 1877,
+      "publisher": "Dublin : M. H. Gill",
+      "ocr": "themysticalflora00franuoft_djvu.xml",
+      "ocrSha256": "6f33c94b5bc0afaac754a997ddc3c71c67f1eadc32f5ea6a85d5ffaf4a780661",
+      "leaves": [
+        0,
+        145
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3735,
+          "tesseract": 50
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 3785 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33882,
+  "unknownWords": 77,
+  "readRate": 0.9977,
+  "flaggedBlocks": 58,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "Acquinas,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "nurseling"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Chelidonian"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Philothca,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "orpine,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Theotime?"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Asphaltite,",
+        "Theotime;",
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Theriacal",
+        "theriacal",
+        "theriaca,",
+        "theriaca,",
+        "theriaca"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "ophiusa"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Profuturus,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "aproxis"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "fleshpots,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "muscadines"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Tylos,*"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "mandragora"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "teasels"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "reamlet,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Theotime,",
+        "aspalatus."
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Glycera"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "rosebud"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "desideraveram",
+        "gutturi"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Quinquagesima"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Theotime;"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "lectulus",
+        "floridus."
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "aspalathus"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "salientis",
+        "Lxpandi"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "chamomile."
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "marjoram,"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "dodecatheos",
+        "betony,",
+        "bugloss,"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "chicory,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Theotime,",
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "aspalathus,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "aproxis,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Theotime,",
+        "verjuice",
+        "verjuice,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Theotime,",
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "scitica,"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "chamomile"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "overfed"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "sweetish",
+        "Theotime,"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "worldings"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Jgeniumefc",
+        "bg",
+        "<f*Btujs"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "(lungwort),"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Aspalathus,"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Chamomile,"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Chicory,"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "feis"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "Mandragora,"
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "lious",
+      "reading": "lions"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "Devou",
+      "reading": "Devon"
+    },
+    {
+      "ocr": "otten",
+      "reading": "often"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "mout",
+      "reading": "mont"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    }
+  ],
+  "text": "data/texts/ia-themysticalflora00franuoft.txt",
+  "sha256": "6b446f6996e0858e4faf241c163504f1dcc5762ad743b71ed070cec8002f2f24",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33882,
+    "unknown": 77,
+    "readRate": 0.9977,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3735,
+      "tesseract": 50
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 108
+      },
+      "completeness": {
+        "ocr2Words": 33725,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2,
+          4,
+          136
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 33882,
+        "ratio": 1.0047,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33882,
+        "unread": 77,
+        "readRate": 0.9977
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33869,
+        "unread": 77,
+        "readByList": 0,
+        "readRate": 0.9977
+      },
+      "it": {
+        "name": "Italian",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      145
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 9,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E165: Dublin: M. H. Gill, 1877; confirm on the title page"
+}

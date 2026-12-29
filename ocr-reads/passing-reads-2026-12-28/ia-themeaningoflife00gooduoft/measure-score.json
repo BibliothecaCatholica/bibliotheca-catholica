@@ -1,0 +1,117 @@
+{
+ "edition": "ia-themeaningoflife00gooduoft",
+ "ia": "themeaningoflife00gooduoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 36644,
+  "unknown": 34,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4580,
+   "tesseract": 17
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 8
+   },
+   "completeness": {
+    "ocr2Words": 36643,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 36644,
+    "ratio": 1.0,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 36644,
+    "unread": 34,
+    "readRate": 0.9991
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 36644,
+    "unread": 34,
+    "readByList": 0,
+    "readRate": 0.9991
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   159
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Goodier": 3,
+  "Coghlan": 2,
+  "Hihil": 1,
+  "footfall": 1,
+  "self-decep-tion": 1,
+  "self-com-placency": 1,
+  "backslider": 1,
+  "Lataste": 1,
+  "Labre": 1,
+  "Absorpta": 1,
+  "crystallizes": 1,
+  "adoramus": 1,
+  "glorificamus": 1,
+  "Machados": 1,
+  "Bre-boeufs": 1,
+  "boneless": 1,
+  "Jogged": 1,
+  "blizzard": 1,
+  "muffling": 1,
+  "caduca": 1,
+  "nitatem": 1,
+  "recurret": 1,
+  "gradient": 1,
+  "self-congratula-tion": 1,
+  "lacrymosa": 1,
+  "Brendon": 1,
+  "Galton": 1,
+  "Gibergues": 1,
+  "Prdvot": 1,
+  "Jacquin": 1,
+  "Maucourant": 1
+ }
+}

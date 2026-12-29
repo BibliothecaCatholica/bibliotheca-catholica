@@ -1,0 +1,98 @@
+{
+ "edition": "ia-thefourlastthing00martuoft",
+ "ia": "thefourlastthing00martuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 53068,
+  "unknown": 37,
+  "readRate": 0.9993,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6542,
+   "tesseract": 28
+  },
+  "scripts": {
+   "latin": {
+    "words": 53068,
+    "unread": 37,
+    "readRate": 0.9993
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 53068,
+    "unread": 37,
+    "readByList": 0,
+    "readRate": 0.9993
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   247
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 133,
+  "foreignWords": {},
+  "droppedBodyLines": 26,
+  "droppedHeadings": 26,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "ntt": 3,
+  "Tesniere": 2,
+  "i2mo": 1,
+  "Ribil": 1,
+  "fmprimatut": 1,
+  "cutions": 1,
+  "knoivn": 1,
+  "congratu": 1,
+  "Ixxxix": 1,
+  "trangressed": 1,
+  "ating": 1,
+  "weie": 1,
+  "Ixv": 1,
+  "thov": 1,
+  "Ixxvi": 1,
+  "Theophi-ius": 1,
+  "n'ke": 1,
+  "iot": 1,
+  "Coube": 1,
+  "O'Brien": 1,
+  "Bonomelli": 1,
+  "ivicGowan": 1,
+  "Perraud": 1,
+  "Owx": 1,
+  "jj": 1,
+  "NEO-COMMUNICANTIUM": 1,
+  "Garesche": 1,
+  "Saintrain": 1,
+  "Schieler": 1,
+  "Uemore": 1,
+  "Sienkicwicr": 1,
+  "GarroldL": 1,
+  "Sckmid": 1,
+  "PANCHiTA": 1
+ }
+}

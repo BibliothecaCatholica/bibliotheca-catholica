@@ -1,0 +1,504 @@
+{
+  "id": "ia-twelvedegreesofh0000bern",
+  "kind": "ocr-transcription",
+  "title": "The Twelve Degrees of Humility and Pride",
+  "author": "tr. Barton Mills",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "twelvedegreesofh0000bern",
+      "url": "https://archive.org/details/twelvedegreesofh0000bern",
+      "year": 1929,
+      "publisher": "London : Society for Promoting Christian Knowledge ; New York ; Toronto : Macmillan",
+      "ocr": "twelvedegreesofh0000bern_djvu.xml",
+      "ocrSha256": "e57d0e9570316ab76e6a3036064d03cd56f1405b32972a3bd08dafe10a0cbcd4",
+      "leaves": [
+        0,
+        141
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3927,
+          "tesseract": 60
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 44 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (60 of 3987 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 31879,
+  "unknownWords": 118,
+  "readRate": 0.9963,
+  "flaggedBlocks": 38,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "rhard"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Superbiz."
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Bruyère.¹"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Bruyére,",
+        "Bruyére,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Usuwm"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "emendationt",
+        "subjaceat).2"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Cisterciencis"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Pe:.",
+        "ey",
+        "ee",
+        "fs"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Tothisl"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Self-assertion—holding"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "‘morjes6t}",
+        "aojs{ndxe",
+        "ernj1edep",
+        "epet",
+        "TOISSIIUpS",
+        "os0Jeq",
+        "epEnT",
+        "eq"
+      ],
+      "n": 27
+    },
+    {
+      "block": 131,
+      "words": [
+        "INBWIee3ah",
+        "Ny",
+        "109dS",
+        "NOUWesdYd",
+        "SNOId",
+        "BdNLtLv"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "B7v95G",
+        "1LS3ls"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "AIBIdS",
+        "dINsOBVH",
+        "SNis",
+        "ssinay",
+        "WatWIs",
+        "DuswNoN",
+        "Avy"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "YaLwonwn",
+        "LNBNOAYd",
+        "@sNQgmreQnga"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "vefectos"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "alitter"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "righteous-ness—how"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "RWIIUTr",
+        "rym"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Truth—self-scrutiny—reveals"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "(imstruite)",
+        "xaraprticete"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "law-suits—much"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "exvi.",
+        "astate",
+        "ofecstasy"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "exvi."
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "exvi."
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "acentury",
+        "weare",
+        "Nowit"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "/iberaliter"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "dvvauis"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "reluct-ance—of"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "supposest"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "fiy"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "rs"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Ecclusxvii."
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Catitarn-s",
+        "adit",
+        "beegi",
+        "ee",
+        "ao",
+        "Saag",
+        "ky:",
+        "ey"
+      ],
+      "n": 26
+    },
+    {
+      "block": 375,
+      "words": [
+        "humilitat:"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "superbiæ.",
+        "atS",
+        "iy"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Rae"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "eleturatarattetets",
+        "eeaaptetes",
+        "Sitanadece"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "Wuen",
+      "reading": "When"
+    },
+    {
+      "ocr": "Quls",
+      "reading": "Quis"
+    },
+    {
+      "ocr": "Hane",
+      "reading": "Hanc"
+    },
+    {
+      "ocr": "foliows",
+      "reading": "follows"
+    },
+    {
+      "ocr": "Jobn",
+      "reading": "John"
+    },
+    {
+      "ocr": "niinistry",
+      "reading": "ministry"
+    },
+    {
+      "ocr": "exii",
+      "reading": "cxii"
+    },
+    {
+      "ocr": "exix",
+      "reading": "cxix"
+    },
+    {
+      "ocr": "exviii",
+      "reading": "cxviii"
+    },
+    {
+      "ocr": "exix",
+      "reading": "cxix"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "nani",
+      "reading": "nam"
+    }
+  ],
+  "text": "data/texts/ia-twelvedegreesofh0000bern.txt",
+  "sha256": "73ebf49b294435eccf496f26cd4a910048d12d1666fae3dc624118166f642530",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "20cm",
+    "Caecus",
+    "Charnwood",
+    "Cognatus",
+    "Coulton",
+    "Dispensatione",
+    "Eales",
+    "Guignard",
+    "Libani",
+    "Marg",
+    "Molesme",
+    "Monactism",
+    "Perowne",
+    "Pourrat",
+    "Precepto",
+    "Quatriduanus",
+    "Rainaldus",
+    "Rhemish",
+    "Sargeaunt",
+    "Vacandard",
+    "caritate",
+    "cellaria",
+    "circumcisio",
+    "cocta",
+    "conversi",
+    "diligendo",
+    "effectibus",
+    "egere",
+    "gemina",
+    "instruere",
+    "intersperse",
+    "jocundat",
+    "liberalitas",
+    "longstanding",
+    "post-exilian",
+    "pulmentaria",
+    "rapina",
+    "reficientes",
+    "reficit",
+    "sealest",
+    "similitudinis",
+    "superbiae",
+    "taciturnitas",
+    "unco"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 31879,
+    "unknown": 118,
+    "readRate": 0.9963,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3927,
+      "tesseract": 60
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 77
+      },
+      "completeness": {
+        "ocr2Words": 31504,
+        "shortLeaves": [
+          0
+        ],
+        "leavesLostText": [
+          0,
+          8,
+          47,
+          138
+        ],
+        "leavesOutOfOrder": [
+          46
+        ],
+        "outputWords": 31879,
+        "ratio": 1.0119,
+        "leavesMissingRuns": [
+          8,
+          47
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 31879,
+        "unread": 118,
+        "readRate": 0.9963
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 31875,
+        "unread": 118,
+        "readByList": 0,
+        "readRate": 0.9963
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      141
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 44,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E075: London: Society for Promoting Christian Knowledge; New York; Toronto: Macmillan, 1929 (catalog record, unchecked); read the title page before using the credit"
+}

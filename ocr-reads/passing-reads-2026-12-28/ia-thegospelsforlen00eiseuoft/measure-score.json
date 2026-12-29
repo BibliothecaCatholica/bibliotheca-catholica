@@ -1,0 +1,130 @@
+{
+ "edition": "ia-thegospelsforlen00eiseuoft",
+ "ia": "thegospelsforlen00eiseuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 41199,
+  "unknown": 54,
+  "readRate": 0.9987,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5192,
+   "tesseract": 42
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 29
+   },
+   "completeness": {
+    "ocr2Words": 41258,
+    "shortLeaves": [],
+    "leavesLostText": [
+     186
+    ],
+    "leavesOutOfOrder": [
+     37,
+     195
+    ],
+    "outputWords": 41199,
+    "ratio": 0.9986,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 41199,
+    "unread": 54,
+    "readRate": 0.9987
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 41199,
+    "unread": 54,
+    "readByList": 0,
+    "readRate": 0.9987
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   199
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "sn": 5,
+  "ie": 4,
+  "ee": 3,
+  "Ludovici": 2,
+  "uO": 2,
+  "uo": 2,
+  "rn": 2,
+  "vad": 1,
+  "Crookston": 1,
+  "Bruggen": 1,
+  "Scoursea": 1,
+  "eles": 1,
+  "Ihe": 1,
+  "Anointment": 1,
+  "vıu": 1,
+  "Seatac": 1,
+  "Sichai": 1,
+  "Reedemer": 1,
+  "edifies": 1,
+  "Seraphia": 1,
+  "difh-culties": 1,
+  "begrudge": 1,
+  "ala": 1,
+  "baster": 1,
+  "pheming": 1,
+  "19A1jop": 1,
+  "snsaf": 1,
+  "JeIy": 1,
+  "yovesaq": 1,
+  "nee": 1,
+  "Eisenring": 1,
+  "Smo": 1,
+  "Pade": 1,
+  "nr": 1,
+  "wanna": 1,
+  "relen": 1,
+  "Sehnen": 1,
+  "tnt": 1,
+  "awn": 1,
+  "eertes": 1,
+  "bau": 1
+ }
+}

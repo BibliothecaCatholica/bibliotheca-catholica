@@ -1,0 +1,1027 @@
+{
+  "id": "ia-thelifeofsaintfrancis",
+  "kind": "ocr-transcription",
+  "title": "The Life of Saint Francis",
+  "author": "Bonaventure",
+  "rights": "Public domain in the USA. First published 1904; the scanned printing is of 1904.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheLifeOfSaintFrancis",
+      "url": "https://archive.org/details/TheLifeOfSaintFrancis",
+      "year": 1904,
+      "publisher": "London, Toronto : J.M. Dent",
+      "ocr": "TheLifeOfSaintFrancis_djvu.xml",
+      "ocrSha256": "e9cd7be722c831b304106b6d8c3e503e01e1270ade95a3ab3adb238756a3cdbc",
+      "leaves": [
+        0,
+        238
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7354,
+          "tesseract": 145
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (145 of 7499 lines). The scanner's \"Digitized by Google\" stamp was dropped on 217 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 60217,
+  "unknownWords": 166,
+  "readRate": 0.9972,
+  "flaggedBlocks": 114,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "fC*>"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "JSLOlNCHOUSe",
+        "S-rs"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "-descension"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "thuswise"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "prac-"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "sorteth"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "neediest,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "hairshirt",
+        "coverec^",
+        "tne"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "piti-gladness,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "pCwer"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "utterest",
+        "ulcerated"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "pn"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "shamefastness"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "afeared,"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "afeared"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Crossbearers,",
+        "electuary,",
+        "stancy"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "abstin-to",
+        "biddeth,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "afeared"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "herouteth"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "shamefast"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "shamefastness,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "cautery,",
+        "cautery.",
+        "cautery",
+        "cautery"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "masterbuilder",
+        "obrotiier"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "shamefastness,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "reasoneth",
+        "urgeth"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "dovelike"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "permitteth",
+        "permitteth",
+        "affordeth"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "queath"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "funda."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Appari-between",
+        "Campiglio",
+        "counte-"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "foJJ§"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Satriano",
+        "shamefastness,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "phy-visit"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "inciteth"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "needier",
+        "whenas"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Vereeondo"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "horted"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "boatside"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "streameth"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "tne",
+        "needf^"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "bezant"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "heaventy-jsoulisel,",
+        "give-Vp*"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "contem-"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "perience"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "encc"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "tonied"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "beca"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "shamefastness,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "impos-",
+        "sible"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "fectly"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "(iescension"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "streng-"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "afeared,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "meseemeth"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "man-aac-an"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "^oltk",
+        "whenas"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "^^Jist"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "demonstrateth"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "urgeth",
+        "endur-ance,—he",
+        "meseemeth",
+        "pareth"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "P^ce",
+        "horted",
+        "paft"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "gladder"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Jj^Sf1^"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Venera-parts"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "isation",
+        "lation"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "recog-",
+        "tQ",
+        "Q^jp",
+        "j^g"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "afeared,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "mangonel,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Marano,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Pamarco,",
+        "bewailest,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Voltorno,",
+        "upi"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Sessa,"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "tcrushed"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Gerlandino,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "hospi-",
+        "talky,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Pofi,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "8k°uta>"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "t£at"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Whileas"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Dallder",
+        "anceof",
+        "TOCCOur"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Gimignano",
+        "byJiis"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Tamarid,"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "advo-"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Alesia,",
+        "afeared,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Guidolotto",
+        "Gimignano"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Carvio,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "leechcraft"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Pofi,"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Zancati,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Iseo,"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Sticano,",
+        "Fora,",
+        "Cisterna,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Buono,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Mario,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "afeared.\""
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Simo,",
+        "^q^Ss"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Oletto,",
+        "Piglio,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "blasphe-tongue"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Gagliano,",
+        "Sulmona,",
+        "firmity,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Facondo,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "Vilese"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Paleuria"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Pietramala"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Amiterno",
+        "Interdoco",
+        "Montolmo,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "travelleth",
+        "whileas"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "uj"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "stan-dard-bearer"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Bonavcnturae"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "J%i97c",
+        "MAY^jJ?"
+      ]
+    }
+  ],
+  "corrections": 38,
+  "correctionList": [
+    {
+      "ocr": "dien",
+      "reading": "dieu"
+    },
+    {
+      "ocr": "c^oa^",
+      "reading": "coa"
+    },
+    {
+      "ocr": "J^ord",
+      "reading": "Jord"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tics",
+      "reading": "ties"
+    },
+    {
+      "ocr": "woot",
+      "reading": "woof"
+    },
+    {
+      "ocr": "Praycr",
+      "reading": "Prayer"
+    },
+    {
+      "ocr": "lamhs",
+      "reading": "lambs"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Cclano",
+      "reading": "Celano"
+    },
+    {
+      "ocr": "pirit",
+      "reading": "pint"
+    },
+    {
+      "ocr": "teachirig",
+      "reading": "teaching"
+    },
+    {
+      "ocr": "wheri",
+      "reading": "when"
+    },
+    {
+      "ocr": "matf",
+      "reading": "matt"
+    },
+    {
+      "ocr": "su^mD^",
+      "reading": "sumD"
+    },
+    {
+      "ocr": "ca^e<^",
+      "reading": "cae<"
+    },
+    {
+      "ocr": "faUeth",
+      "reading": "falleth"
+    },
+    {
+      "ocr": "t^e",
+      "reading": "te"
+    },
+    {
+      "ocr": "mjre",
+      "reading": "mire"
+    },
+    {
+      "ocr": "t0uch",
+      "reading": "touch"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "raiscd",
+      "reading": "raised"
+    },
+    {
+      "ocr": "P^ace",
+      "reading": "Pace"
+    },
+    {
+      "ocr": "dressei",
+      "reading": "dressel"
+    },
+    {
+      "ocr": "Jain",
+      "reading": "Jan"
+    },
+    {
+      "ocr": "Pnest",
+      "reading": "Priest"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "cles",
+      "reading": "des"
+    },
+    {
+      "ocr": "Cori",
+      "reading": "Con"
+    }
+  ],
+  "text": "data/texts/ia-thelifeofsaintfrancis.txt",
+  "sha256": "c849fe7dfd21e8537ed115279f6594aaf8b0d2854dadb5f017a185df522b09cf",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 60217,
+    "unknown": 166,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7354,
+      "tesseract": 145
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 55
+      },
+      "completeness": {
+        "ocr2Words": 60458,
+        "shortLeaves": [
+          216
+        ],
+        "leavesLostText": [
+          1,
+          8,
+          9,
+          10,
+          11,
+          35,
+          89,
+          112,
+          139,
+          141,
+          186,
+          216,
+          237
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 60217,
+        "ratio": 0.996,
+        "leavesMissingRuns": [
+          10,
+          11,
+          112,
+          237
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 60217,
+        "unread": 166,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 60224,
+        "unread": 166,
+        "readByList": 0,
+        "readRate": 0.9972
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      238
+    ],
+    "scanStamps": {
+      "linesDropped": 217,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 2,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E027: London: J. M. Dent, 1904 (Temple Classics); confirm on the title page"
+}

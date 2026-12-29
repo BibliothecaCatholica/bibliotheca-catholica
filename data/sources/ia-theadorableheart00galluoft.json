@@ -1,0 +1,673 @@
+{
+  "id": "ia-theadorableheart00galluoft",
+  "kind": "ocr-transcription",
+  "title": "The adorable heart of Jesus",
+  "author": "Joseph de Galliffet",
+  "rights": "Public domain in the USA. First published 1890; the scanned printing is of 1890.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theadorableheart00galluoft",
+      "url": "https://archive.org/details/theadorableheart00galluoft",
+      "year": 1890,
+      "publisher": "Philadelphia : Messenger of the Sacred Heart",
+      "ocr": "theadorableheart00galluoft_djvu.xml",
+      "ocrSha256": "6c041027d7361593fad967475892214e3f2661c2a93099a7c28eb92de4c79b88",
+      "leaves": [
+        0,
+        333
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9182,
+          "tesseract": 47
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (47 of 9229 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 79627,
+  "unknownWords": 121,
+  "readRate": 0.9985,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Philadelphiensis."
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Galliffet"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Galliffet"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Greyfie;"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "unques"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Galliffet,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Galliffet,",
+        "Tertianship,",
+        "GallifTet's",
+        "Galliffet,",
+        "Sacrosancti",
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Galliffet"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Galliffet",
+        "Cordioles,\"",
+        "Alacoquistes,\""
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "theless,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "insti"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Charolais,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "GEuvres",
+        "cerned"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Croiset),"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Galliffet"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Loménie"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Billaine."
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Galliffet"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Mecthildis,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Mechtildis"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Mechtildis,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Mechtildis,",
+        "sanabat"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Abscondisti",
+        "prudentibus,",
+        "revelasti"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "enshrine"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Ixviii."
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "sufferedest"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "fr@m"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Ixviii."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "presentedst",
+        "commencedst",
+        "enrichedst"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "submerge"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Ixxxvi.:",
+        "Ixxxvii.:"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "palpitations"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "palpi",
+        "tations"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Suzo"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "palpitation"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Paluzzi,",
+        "Morlupo."
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "palpitation"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "palpitations"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Montargis",
+        "Cle'ment",
+        "Galice,",
+        "Barnabite,",
+        "Coudren",
+        "Suffren,",
+        "Galice,",
+        "Galice"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Galice,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "attri-"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Mechtildis"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "d'Agreda"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Diptychon,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Passiom"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Suzo,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Chartreux"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "exer."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Lanuza,",
+        "Barbastro"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Bonacina"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Brugensis,",
+        "pericardium,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Sylveira,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Mallonius,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Ludolph",
+        "Ixiii.),"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "pericardium.",
+        "cardium",
+        "pericardium.\""
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Menochius"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Pinto,",
+        "High^Priest"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Lobbetius,"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Lyraeus,"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Drexelius,"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "lence;",
+        "fidence,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Abscondisti",
+        "prudentibus,",
+        "revelasti"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "practicse",
+        "\"Spi",
+        "utUissimarum",
+        "institutionum,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "apostolicceque"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Ptactic"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "foraminibus",
+        "caverna",
+        "macerice\""
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Ixi.)"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Guerricius,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Mechtildis."
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Mechtildis,",
+        "Mechtildis):"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "jeterno",
+        "proeparabat",
+        "aderam"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "divitiae",
+        "superbee\"",
+        "repleam"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "vitce"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Liberatrix,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Saint-Ce'saire"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Mechtildis,"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "•rence,"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "feeljto"
+      ]
+    }
+  ],
+  "corrections": 10,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "jnvite",
+      "reading": "invite"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Celi",
+      "reading": "Cell"
+    },
+    {
+      "ocr": "xxvil",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "clifts",
+      "reading": "cliffs"
+    },
+    {
+      "ocr": "clifts",
+      "reading": "cliffs"
+    },
+    {
+      "ocr": "Desceridit",
+      "reading": "Descendit"
+    },
+    {
+      "ocr": "deigried",
+      "reading": "deigned"
+    }
+  ],
+  "text": "data/texts/ia-theadorableheart00galluoft.txt",
+  "sha256": "92ea804e2adb7a4b2ceeb841779a3c01d8c6abd954212c09360cfd2050a57594",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 79627,
+    "unknown": 121,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9182,
+      "tesseract": 47
+    },
+    "scripts": {
+      "latin": {
+        "words": 79627,
+        "unread": 121,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 79613,
+        "unread": 120,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "fr": {
+        "name": "French",
+        "words": 8,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.875
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      333
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 22,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D414: Philadelphia: Messenger of the Sacred Heart, 1890; confirm on the title page"
+}

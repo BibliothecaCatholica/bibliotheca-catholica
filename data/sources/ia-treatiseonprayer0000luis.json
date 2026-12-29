@@ -1,0 +1,971 @@
+{
+  "id": "ia-treatiseonprayer0000luis",
+  "kind": "ocr-transcription",
+  "title": "A Treatise On Prayer And Meditation",
+  "author": "Luis de Granada",
+  "rights": "Public domain in the USA. First published 1862; the scanned printing is of 1862.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "treatiseonprayer0000luis",
+      "url": "https://archive.org/details/treatiseonprayer0000luis",
+      "year": 1862,
+      "publisher": "Chester, Eng. : Griffith",
+      "ocr": "treatiseonprayer0000luis_djvu.xml",
+      "ocrSha256": "837adace7bbab56a9e244678fd4a7ed120edde31ee6f4b1a6e7c54909f9ad0b0",
+      "leaves": [
+        0,
+        283
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9401,
+          "tesseract": 148
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (148 of 9549 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 94283,
+  "unknownWords": 143,
+  "readRate": 0.9985,
+  "flaggedBlocks": 104,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "ee",
+        "eee",
+        "Soe",
+        "ee"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Ny"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Chabot",
+        "Oakland"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Watergate",
+        "Seite"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "ee",
+        "eee"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "eee"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "kek"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Barrabbas,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "superexaltate,",
+        "Benedic",
+        "nomini"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "examinest"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "gratifica-"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "continuest"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Exec,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "stye",
+        "Eccle."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "ceed"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "self-lenorledge"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "continuest"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "respondest",
+        "thwartest",
+        "hastenest",
+        "mismanagest"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Ephe."
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "providest"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "gainest",
+        "ravelling,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "venemous"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "midden"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "summersault"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Eecle."
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Ecele."
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Keele."
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "derange"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "veer",
+        "ieee"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "camelion"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "stalkest",
+        "browsest",
+        "inhalest",
+        "pollutest",
+        "alterest"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "cuttest"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "weighest"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "pentance"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "regulatest"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Eecle.",
+        "Chimacus"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Ecele."
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "counsellers"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "rammer",
+        "rammer",
+        "midden"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Sibils"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "journied,",
+        "foun-"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "fulminate"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "stuttering"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "swearest",
+        "Sedicias"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Osea."
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "perty,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Ricardus,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "libidinous"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "murmerers"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "bequeathest"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "adorest."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "ee",
+        "Stk"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Phalaris,",
+        "Heclesi."
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "aoe"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "impalpability,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "founda-"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "scite"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "ayi"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "prizest"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "tutilage"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "quities,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "reasons'thou"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "compune-tion"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "regulatest"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "ren",
+        "attractest",
+        "confoundest",
+        "tiest"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "phet"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Johni.",
+        "Lukei,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Lukexii.",
+        "cametocast"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "receiy-ing."
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "sellest"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "imagi-",
+        "nable",
+        "Zac."
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "muddied"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "foreswore"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "stirrer",
+        "guzzler;"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "-stancy,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Sudges-xvi-"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "eruci-fied;"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "vilified"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "muddied",
+        "muddied"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "medi-?",
+        "Fis",
+        "ator"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "phemed"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "reinstator"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "illtreated"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "sheddest"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "drest,"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "amartyrdom"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Lamen:"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "muddied"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "eyer,"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "accom-iia"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "tribtlations"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "Ixxix."
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "Emisenus",
+        "clothest"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "wrotest",
+        "wrotest"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "suffuse"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "resusci-ae",
+        "tation."
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "Casianus"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "teaze"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "guage"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "GROSYENOR-STR"
+      ]
+    }
+  ],
+  "corrections": 43,
+  "correctionList": [
+    {
+      "ocr": "erucified",
+      "reading": "crucified"
+    },
+    {
+      "ocr": "bours",
+      "reading": "hours"
+    },
+    {
+      "ocr": "watehfulness",
+      "reading": "watchfulness"
+    },
+    {
+      "ocr": "eure",
+      "reading": "cure"
+    },
+    {
+      "ocr": "accouut",
+      "reading": "account"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "xxili",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "fext",
+      "reading": "text"
+    },
+    {
+      "ocr": "xeiii",
+      "reading": "xciii"
+    },
+    {
+      "ocr": "ealled",
+      "reading": "called"
+    },
+    {
+      "ocr": "ereated",
+      "reading": "created"
+    },
+    {
+      "ocr": "sball",
+      "reading": "shall"
+    },
+    {
+      "ocr": "seene",
+      "reading": "scene"
+    },
+    {
+      "ocr": "ineursions",
+      "reading": "incursions"
+    },
+    {
+      "ocr": "humam",
+      "reading": "humani"
+    },
+    {
+      "ocr": "seusations",
+      "reading": "sensations"
+    },
+    {
+      "ocr": "Isal",
+      "reading": "Isai"
+    },
+    {
+      "ocr": "xxxiil",
+      "reading": "xxxiii"
+    },
+    {
+      "ocr": "exlii",
+      "reading": "cxlii"
+    },
+    {
+      "ocr": "xviil",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "chureh",
+      "reading": "church"
+    },
+    {
+      "ocr": "sereams",
+      "reading": "screams"
+    },
+    {
+      "ocr": "aceursed",
+      "reading": "accursed"
+    },
+    {
+      "ocr": "exlv",
+      "reading": "cxlv"
+    },
+    {
+      "ocr": "exliv",
+      "reading": "cxliv"
+    },
+    {
+      "ocr": "xxil",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "Isalah",
+      "reading": "Isaiah"
+    },
+    {
+      "ocr": "seatters",
+      "reading": "scatters"
+    },
+    {
+      "ocr": "Eyek",
+      "reading": "Eyck"
+    },
+    {
+      "ocr": "saered",
+      "reading": "sacred"
+    },
+    {
+      "ocr": "eaptive",
+      "reading": "captive"
+    },
+    {
+      "ocr": "shouid",
+      "reading": "should"
+    },
+    {
+      "ocr": "xxil",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "eonsidered",
+      "reading": "considered"
+    },
+    {
+      "ocr": "aceused",
+      "reading": "accused"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "erying",
+      "reading": "crying"
+    },
+    {
+      "ocr": "xxvil",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "Beeause",
+      "reading": "Because"
+    },
+    {
+      "ocr": "Uist",
+      "reading": "Hist"
+    },
+    {
+      "ocr": "exxxi",
+      "reading": "cxxxi"
+    },
+    {
+      "ocr": "JObn",
+      "reading": "JOhn"
+    },
+    {
+      "ocr": "lieart",
+      "reading": "heart"
+    }
+  ],
+  "text": "data/texts/ia-treatiseonprayer0000luis.txt",
+  "sha256": "dd3f80f4eb0a8ccef961b53b243e5709e866fcc015bde315d10f1f043308a05f",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 94283,
+    "unknown": 143,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9401,
+      "tesseract": 148
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 135
+      },
+      "completeness": {
+        "ocr2Words": 93988,
+        "shortLeaves": [],
+        "leavesLostText": [
+          12,
+          13,
+          14,
+          20,
+          279
+        ],
+        "leavesOutOfOrder": [
+          12,
+          13,
+          14,
+          195
+        ],
+        "outputWords": 94283,
+        "ratio": 1.0031,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 94283,
+        "unread": 143,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 94279,
+        "unread": 143,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      283
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I025: Chester: Griffith, printer, 1862 (translated from the Spanish of Fray Luis de Granada); title page read"
+}

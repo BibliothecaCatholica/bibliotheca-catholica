@@ -1,0 +1,658 @@
+{
+  "id": "ia-thoughtsofsaintt0000vari-nb3",
+  "kind": "ocr-transcription",
+  "title": "THOUGHTS OF SAINT THÉRÈSE",
+  "author": "Thérèse of Lisieux",
+  "rights": "Public domain in the USA. First published 1915; the scanned printing is of 1915.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thoughtsofsaintt0000vari",
+      "url": "https://archive.org/details/thoughtsofsaintt0000vari",
+      "year": 1915,
+      "publisher": null,
+      "ocr": "thoughtsofsaintt0000vari_djvu.xml",
+      "ocrSha256": "d47b02617501708e25bc1e589a79baa51285a1dcc8d181cfff3960cc157c138c",
+      "leaves": [
+        0,
+        197
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4734,
+          "tesseract": 46
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (46 of 4780 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33226,
+  "unknownWords": 151,
+  "readRate": 0.9955,
+  "flaggedBlocks": 78,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Pensées"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Rockford,",
+        "Illinois",
+        "Lafort,"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Retypeset",
+        "Typogra-phy"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Rockford,",
+        "Illinois"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Therese",
+        "Therese",
+        "Therese"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Therese",
+        "Therese",
+        "Therese"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Therese",
+        "Therese"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Therese",
+        "Therese"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "AbDouteSte",
+        "Therese",
+        "Kovetort",
+        "ee",
+        "Lovero",
+        "oom",
+        "Stn",
+        "ls"
+      ],
+      "n": 48
+    },
+    {
+      "block": 82,
+      "words": [
+        "insofar"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "fcnel"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Taber-nacle—never"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "heartbeat"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Therese:"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "lit-tle...Oh!"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "per-fect—that"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Dorne"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "willful"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Thetese"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Celine",
+        "Celine."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "seige",
+        "defenseless.."
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Therese,",
+        "inig-uities,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "What-aban-donment"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "wellnigh",
+        "self-aban-donment"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "glamor"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Therese,"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "acclima-tized"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Therese",
+        "Therese",
+        "Therese"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Dorne",
+        "palliasse",
+        "Therese"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Therese;"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Dorne"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Therese,",
+        "Therese"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Celine",
+        "Celine"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "Inclinavi",
+        "retributionem.”"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "offer-myciife"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Therese?",
+        "Therese’).”"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Frs.",
+        "Downey",
+        "Mundelein,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "straightaway"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "Therese"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Therese",
+        "Therese",
+        "Therese"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Mame",
+      "reading": "Marne"
+    },
+    {
+      "ocr": "onesclf",
+      "reading": "oneself"
+    },
+    {
+      "ocr": "Cuarity",
+      "reading": "Charity"
+    },
+    {
+      "ocr": "Durna",
+      "reading": "Duma"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "Benc",
+      "reading": "Bene"
+    },
+    {
+      "ocr": "sarne",
+      "reading": "same"
+    }
+  ],
+  "text": "data/texts/ia-thoughtsofsaintt0000vari-nb3.txt",
+  "sha256": "dd5448bfccca5dac0224e8e147747fe2607d0fa98928be3956bcfc321742b62a",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33226,
+    "unknown": 151,
+    "readRate": 0.9955,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4734,
+      "tesseract": 46
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 42
+      },
+      "completeness": {
+        "ocr2Words": 34525,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          195
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 33226,
+        "ratio": 0.9624,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33226,
+        "unread": 151,
+        "readRate": 0.9955
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33218,
+        "unread": 151,
+        "readByList": 0,
+        "readRate": 0.9955
+      },
+      "fr": {
+        "name": "French",
+        "words": 8,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      197
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #8: 1915 printing; confirm title page"
+}

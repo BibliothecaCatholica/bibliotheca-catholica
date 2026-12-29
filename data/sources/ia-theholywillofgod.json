@@ -1,0 +1,329 @@
+{
+  "id": "ia-theholywillofgod",
+  "kind": "ocr-transcription",
+  "title": "The holy will of God : a short rule of perfection",
+  "author": "de Canfield Benoît",
+  "rights": "Public domain in the USA. First published 1878; the scanned printing is of 1878.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheHolyWillOfGod",
+      "url": "https://archive.org/details/TheHolyWillOfGod",
+      "year": 1878,
+      "publisher": "London : Thomas Richardson and Sons",
+      "ocr": "TheHolyWillOfGod_djvu.xml",
+      "ocrSha256": "c0e79bca1f7086880d913bc747d945f4ed26bdea79979d8008f72f04ab1081c3",
+      "leaves": [
+        0,
+        80
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2084,
+          "tesseract": 47
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (47 of 2131 lines). The scanner's \"Digitized by Google\" stamp was dropped on 79 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 13879,
+  "unknownWords": 14,
+  "readRate": 0.999,
+  "flaggedBlocks": 11,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ongoing"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "praisest",
+        "praisest",
+        "praisest",
+        "praisest"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "likeable,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "es-sence—is"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "immoveably"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "self-obla-tion"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "yoitr"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Uumanitate"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "iation"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Balduke,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "fil"
+      ]
+    }
+  ],
+  "corrections": 34,
+  "correctionList": [
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "nndone",
+      "reading": "undone"
+    },
+    {
+      "ocr": "entrauce",
+      "reading": "entrance"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "fiud",
+      "reading": "find"
+    },
+    {
+      "ocr": "siugle",
+      "reading": "single"
+    },
+    {
+      "ocr": "poiuts",
+      "reading": "points"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Ameu",
+      "reading": "Amen"
+    },
+    {
+      "ocr": "nnto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "ontward",
+      "reading": "outward"
+    },
+    {
+      "ocr": "resistetli",
+      "reading": "resisteth"
+    },
+    {
+      "ocr": "snch",
+      "reading": "such"
+    },
+    {
+      "ocr": "sayiug",
+      "reading": "saying"
+    },
+    {
+      "ocr": "iutention",
+      "reading": "intention"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "drawiug",
+      "reading": "drawing"
+    },
+    {
+      "ocr": "ouly",
+      "reading": "only"
+    },
+    {
+      "ocr": "bauds",
+      "reading": "bands"
+    },
+    {
+      "ocr": "favonr",
+      "reading": "favour"
+    },
+    {
+      "ocr": "eometh",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "eommended",
+      "reading": "commended"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "snpport",
+      "reading": "support"
+    },
+    {
+      "ocr": "Mauhood",
+      "reading": "Manhood"
+    },
+    {
+      "ocr": "fancyiug",
+      "reading": "fancying"
+    },
+    {
+      "ocr": "thiuk",
+      "reading": "think"
+    },
+    {
+      "ocr": "fieiy",
+      "reading": "fiery"
+    },
+    {
+      "ocr": "siou",
+      "reading": "sion"
+    },
+    {
+      "ocr": "abandou",
+      "reading": "abandon"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "afflictiou",
+      "reading": "affliction"
+    },
+    {
+      "ocr": "thiug",
+      "reading": "thing"
+    }
+  ],
+  "text": "data/texts/ia-theholywillofgod.txt",
+  "sha256": "4946ce47eaf429d1a6d636600961a1c6484b21f8f07b6eb1f4b7f09fabc06554",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 13879,
+    "unknown": 14,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2084,
+      "tesseract": 47
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 17
+      },
+      "completeness": {
+        "ocr2Words": 13892,
+        "shortLeaves": [
+          5
+        ],
+        "leavesLostText": [
+          5
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 13879,
+        "ratio": 0.9991,
+        "leavesMissingRuns": [
+          5
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 13879,
+        "unread": 14,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 13879,
+        "unread": 14,
+        "readByList": 0,
+        "readRate": 0.999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      80
+    ],
+    "scanStamps": {
+      "linesDropped": 79,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 18,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E131: London: Thomas Richardson and Sons, 1878; confirm on the title page"
+}

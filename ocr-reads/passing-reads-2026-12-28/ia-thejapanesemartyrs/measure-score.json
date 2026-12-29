@@ -1,0 +1,111 @@
+{
+ "edition": "ia-thejapanesemartyrs",
+ "ia": "TheJapaneseMartyrs",
+ "readGate": {
+  "gate": 0.995,
+  "words": 49647,
+  "unknown": 50,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6132,
+   "tesseract": 55
+  },
+  "scripts": {
+   "latin": {
+    "words": 49647,
+    "unread": 50,
+    "readRate": 0.999
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 49647,
+    "unread": 50,
+    "readByList": 0,
+    "readRate": 0.999
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   182
+  ],
+  "scanStamps": {
+   "linesDropped": 231,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 135,
+  "foreignWords": {},
+  "droppedBodyLines": 3,
+  "droppedHeadings": 3,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "Nanga-zaki": 2,
+  "Fazam-buro": 2,
+  "Suzuchi": 2,
+  "digitized": 1,
+  "weak-ihings": 1,
+  "Penti-cost": 1,
+  "fJeddo": 1,
+  "Matsmai": 1,
+  "Mat8mai": 1,
+  "Coa8t": 1,
+  "concu": 1,
+  "mld": 1,
+  "Fbancis": 1,
+  "Aca-pulco": 1,
+  "Talavere": 1,
+  "ISstevan": 1,
+  "oyerwhelmed": 1,
+  "Ma-nilla": 1,
+  "gettingthe": 1,
+  "drmy": 1,
+  "qf": 1,
+  "patienoe": 1,
+  "Yomi": 1,
+  "scrupuluous": 1,
+  "Gibo-noshio": 1,
+  "Organtine": 1,
+  "unfor": 1,
+  "tunate": 1,
+  "Martinusde": 1,
+  "twentythree": 1,
+  "twentysix": 1,
+  "GoogI": 1,
+  "h6art": 1,
+  "bom": 1,
+  "Ufct": 1,
+  "Noblenlen": 1,
+  "rivalship": 1,
+  "wijh": 1,
+  "Tacacuqui": 1,
+  "upen": 1,
+  "Bonaventdra": 1,
+  "Kisal": 1,
+  "Ibabchi": 1,
+  "zed": 1,
+  "tndte": 1,
+  "uniyerse": 1,
+  "wd": 1
+ }
+}

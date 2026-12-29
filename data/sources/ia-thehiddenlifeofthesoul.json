@@ -1,0 +1,1131 @@
+{
+  "id": "ia-thehiddenlifeofthesoul",
+  "kind": "ocr-transcription",
+  "title": "The Hidden Life of the Soul",
+  "author": "Jean Nicolas Grou",
+  "rights": "Public domain in the USA. First published 1889; the scanned printing is of 1889.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheHiddenLifeOfTheSoul",
+      "url": "https://archive.org/details/TheHiddenLifeOfTheSoul",
+      "year": 1889,
+      "publisher": "London : Rivingtons",
+      "ocr": "TheHiddenLifeOfTheSoul_djvu.xml",
+      "ocrSha256": "714601bc51226a2c3b34b1c9ce8169361b3431240d6d22a30b8e260c3cdb6bf3",
+      "leaves": [
+        0,
+        278
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6928,
+          "tesseract": 241
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (241 of 7169 lines). The scanner's \"Digitized by Google\" stamp was dropped on 388 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 52790,
+  "unknownWords": 260,
+  "readRate": 0.9951,
+  "flaggedBlocks": 117,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Avmo*",
+        "FMNcn"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "\"Omrtifits",
+        "Ckrtii",
+        "C*t"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Grou's"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Grou's"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Grou's"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Grou",
+        "dogmatique"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Lulworth,",
+        "Grou",
+        "Grou"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Grou",
+        "Lulworth,",
+        "Grou"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "aufethoot"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "isy"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Sooft",
+        "Pooco",
+        "Fokh",
+        "Humm",
+        "HoMt",
+        "NothJofoOM"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Hwoilky",
+        "Oolho",
+        "ThoBMndnMtofMiMi",
+        "Tht",
+        "Wtokntoi",
+        "Corroptioo",
+        "Hoirt.",
+        "Uulo"
+      ],
+      "n": 18
+    },
+    {
+      "block": 67,
+      "words": [
+        "\"AHroywWiOod"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "^totbTScked.\"",
+        "\"Kgio*",
+        "ithouiwserye",
+        "t**i",
+        "l«v«ngGod"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "nlv",
+        "•ecxeta",
+        "darshan",
+        "«tearingito«tofo»rhe^,^*",
+        "whote",
+        "unresis",
+        "W™V>",
+        "J^^TgWe"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "apmtud",
+        "wdniaterialpleasure*",
+        "serwms",
+        "^utiona,",
+        "dJJ-JJ"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Self-in-terested,",
+        "expressL",
+        "£rf«",
+        "°,,ron",
+        "ea*M.",
+        "devol",
+        "\"ece^nl,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "nK>mcnt",
+        "toZf^***",
+        "™rLTL"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "8TOWth"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "ercninthawhj",
+        "SSgible-such"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "T*Ug",
+        "ruay",
+        "SfeuUe"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "»>t»ewhotrS;"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Hisservice",
+        "ugustines",
+        "Stll?",
+        "kraowethno",
+        "«*AewMj",
+        "crucifies"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "t*vk",
+        "Houtnss",
+        "busini",
+        "*l*f*",
+        "fiuniliar",
+        "recofdHi,",
+        "lSS",
+        "P«ying"
+      ],
+      "n": 9
+    },
+    {
+      "block": 91,
+      "words": [
+        "STZft",
+        "emember",
+        "Wiriest",
+        "nl",
+        "oTap^L",
+        "roUghneM",
+        "Wcw,",
+        "wem."
+      ],
+      "n": 10
+    },
+    {
+      "block": 92,
+      "words": [
+        "\"veriog;",
+        "mn^JS^",
+        "r^y",
+        "wT^o!^",
+        "\"•otatewill",
+        "Peonfe^",
+        "fi",
+        "ShL-t?"
+      ],
+      "n": 15
+    },
+    {
+      "block": 96,
+      "words": [
+        "wh",
+        "J^S"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Ztt?::",
+        "houw",
+        "^ssstsa",
+        "boolJaSiS",
+        "dwpen?",
+        "»Ung"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "f™J?*?f",
+        "chaimeWnL?"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "^\"otmakeatortureofconfe^onl.",
+        "nZ"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Uilcrorp"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "reluct-",
+        "•nceto"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "(Corf**)"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Pi.",
+        "exlx.",
+        "•Pi."
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "com-munion—still"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "free-wflL"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "trans-formation—unity—like"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "inadvertencies,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Tbe"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "inad-vertent,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "con-straint—his"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "happi-nets,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "self-renun-ciation"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "SPIEtT"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "carthliness,"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "all-impor-tant"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "vL"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "•UktLrf."
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "LaktiLss."
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "GoogI",
+        "sclf-forgetting"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "ill-rcgulated.love"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "TttX",
+        "HIDDElf"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Hth."
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "sfl."
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "drinktth"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Cfirfftt*",
+        "Ix>ve"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "(acui-ties,"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "wcU"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Hobe"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "ext",
+        "ft",
+        "iaqvtctuni",
+        "nwtru",
+        "ptnrtwfet",
+        "AucciT.",
+        "C#q~",
+        "reoogi]"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "deteriorate,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "self-tor-ture"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "ctmmandmmt",
+        "unfyti,",
+        "Thai",
+        "ytUvetme"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "VjUU",
+        "His-servanfs"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "spirituaUy-minded"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "earthliness,"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "probaret"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "l6l"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "self-contempla-tion."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Digitiz6d",
+        "Vt"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "laborosum",
+        "laboriosum",
+        "relinquere."
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "\"ToloModmelvc%"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "mandatorum",
+        "Thorum",
+        "cucurri,",
+        "cxvill.",
+        "ys"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "wick-edness\"—is"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "irtil"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "*'Aitvtnrfertl)rlnMUIi«fct.",
+        "trtry"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "holi-"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Jfofaftjm"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Mutt"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "self-corn-placency,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "GoogI<"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "selfaccusation."
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Ml",
+        "taikm",
+        "rt^mn",
+        "u&mn"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "GoogI"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "GoogI",
+        "flparp",
+        "flpartfta*"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Ixxiil"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "-ence",
+        "fccul-"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Digitized",
+        "fi«!>",
+        "wun",
+        "•oul",
+        "Deare",
+        "ilU",
+        "^tig-kindness"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "(Etetmftp."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "TeVese"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Besson,"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Perreyve."
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Bernller-S.",
+        "Olier."
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Htppolyte",
+        "Flandrin."
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "WATBi"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Boracrs,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Pasoal's"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Maigre"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "HALP-A-CROWN"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Seif-Renunbiation."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "GoogI",
+        "GoogI"
+      ]
+    }
+  ],
+  "corrections": 34,
+  "correctionList": [
+    {
+      "ocr": "t^e",
+      "reading": "te"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "pcak",
+      "reading": "peak"
+    },
+    {
+      "ocr": "nnperceived",
+      "reading": "unperceived"
+    },
+    {
+      "ocr": "Lltt",
+      "reading": "Litt"
+    },
+    {
+      "ocr": "Pirit",
+      "reading": "Pint"
+    },
+    {
+      "ocr": "wbat",
+      "reading": "what"
+    },
+    {
+      "ocr": "confi",
+      "reading": "conti"
+    },
+    {
+      "ocr": "diligentiy",
+      "reading": "diligently"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "strengthencth",
+      "reading": "strengtheneth"
+    },
+    {
+      "ocr": "Ueth",
+      "reading": "Heth"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "wilf",
+      "reading": "wilt"
+    },
+    {
+      "ocr": "eftorts",
+      "reading": "efforts"
+    },
+    {
+      "ocr": "givcth",
+      "reading": "giveth"
+    },
+    {
+      "ocr": "morc",
+      "reading": "more"
+    },
+    {
+      "ocr": "cnough",
+      "reading": "enough"
+    },
+    {
+      "ocr": "comcth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "Hani",
+      "reading": "Ham"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Botu",
+      "reading": "Both"
+    },
+    {
+      "ocr": "trnth",
+      "reading": "truth"
+    },
+    {
+      "ocr": "Covctousness",
+      "reading": "Covetousness"
+    },
+    {
+      "ocr": "cxlx",
+      "reading": "cxix"
+    },
+    {
+      "ocr": "JouN",
+      "reading": "JohN"
+    },
+    {
+      "ocr": "itselt",
+      "reading": "itself"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xlil",
+      "reading": "xlii"
+    },
+    {
+      "ocr": "sanctiflcation",
+      "reading": "sanctification"
+    },
+    {
+      "ocr": "leam",
+      "reading": "learn"
+    },
+    {
+      "ocr": "Augnstin",
+      "reading": "Augustin"
+    },
+    {
+      "ocr": "cach",
+      "reading": "each"
+    }
+  ],
+  "text": "data/texts/ia-thehiddenlifeofthesoul.txt",
+  "sha256": "a424856da2848d338018c6dde41e03094b0c975905eb51dd7433817545cb67ec",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 52790,
+    "unknown": 260,
+    "readRate": 0.9951,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6928,
+      "tesseract": 241
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 73
+      },
+      "completeness": {
+        "ocr2Words": 53203,
+        "shortLeaves": [
+          25,
+          27,
+          29,
+          33,
+          37,
+          39,
+          41,
+          195,
+          261
+        ],
+        "leavesLostText": [
+          7,
+          25,
+          27,
+          29,
+          33,
+          35,
+          37,
+          39,
+          41,
+          53,
+          55,
+          113,
+          159,
+          185,
+          195,
+          207,
+          233,
+          243,
+          259,
+          261,
+          263
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 52790,
+        "ratio": 0.9922,
+        "leavesMissingRuns": [
+          25,
+          27,
+          33,
+          37,
+          39,
+          41,
+          195,
+          261
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 52790,
+        "unread": 260,
+        "readRate": 0.9951
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 52779,
+        "unread": 259,
+        "readByList": 0,
+        "readRate": 0.9951
+      },
+      "la": {
+        "name": "Latin",
+        "words": 12,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.9167
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      278
+    ],
+    "scanStamps": {
+      "linesDropped": 388,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D301: London: Rivingtons, 1889 (catalog record, unchecked); read the title page before using the credit"
+}

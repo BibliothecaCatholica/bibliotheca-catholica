@@ -1,0 +1,401 @@
+{
+  "id": "ia-themodernist",
+  "kind": "ocr-transcription",
+  "title": "The Modernist",
+  "author": "Joseph, S.J. Rickaby",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheModernist",
+      "url": "https://archive.org/details/TheModernist",
+      "year": 1908,
+      "publisher": "London : Catholic Truth Society",
+      "ocr": "TheModernist_djvu.xml",
+      "ocrSha256": "fca54753fb4d9a223c3eb80c9b1aac8fbd307c354ba68dc0f77672ac1424b096",
+      "leaves": [
+        0,
+        84
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2157,
+          "tesseract": 13
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (13 of 2170 lines). The scanner's \"Digitized by Google\" stamp was dropped on 81 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 13346,
+  "unknownWords": 54,
+  "readRate": 0.996,
+  "flaggedBlocks": 40,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Lamentabili",
+        "Pascendi",
+        "gregis"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "provable,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Mastei"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "adscription"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Aison,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "(Propp."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "uniformities",
+        "(Propp."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "rejuvenate"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "utilities;"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Propp."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "lacunae",
+        "(Propp."
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "provable",
+        "specu-"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "chlorine,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "modernize"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "atrophy"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "colligations",
+        "moot"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "excogitated"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Abdera,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "(Propp."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "(Propp."
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Clifton,",
+        "calescimus",
+        "semina"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "fulfillable."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "eviscerate"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "irre-formable,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Fichtian"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Southwarcensis."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Inscrutabili\""
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "\"Immortale"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Sabientia"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Prastantissimum,”"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "\"Arcanum"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Exeunte"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Apostolici",
+        "Afuneris\""
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Cest",
+        "unt",
+        "culiere"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Gratulationis"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "beiief",
+      "reading": "belief"
+    },
+    {
+      "ocr": "traction",
+      "reading": "fraction"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Som^a",
+      "reading": "Soma"
+    },
+    {
+      "ocr": "Episeopus",
+      "reading": "Episcopus"
+    }
+  ],
+  "text": "data/texts/ia-themodernist.txt",
+  "sha256": "b7bea69ce36af7cc09340b238ea41e99316b30aee1be140740d8b849801c95a7",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 13346,
+    "unknown": 54,
+    "readRate": 0.996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2157,
+      "tesseract": 13
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 6
+      },
+      "completeness": {
+        "ocr2Words": 13356,
+        "shortLeaves": [],
+        "leavesLostText": [
+          5,
+          83
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 13346,
+        "ratio": 0.9993,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 13345,
+        "unread": 54,
+        "readRate": 0.996
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 13346,
+        "unread": 54,
+        "readByList": 0,
+        "readRate": 0.996
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      84
+    ],
+    "scanStamps": {
+      "linesDropped": 81,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E212: London: Catholic Truth Society, 1908; confirm on the title page"
+}

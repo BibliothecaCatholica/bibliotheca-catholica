@@ -1,0 +1,160 @@
+{
+ "edition": "ia-thesacredheartan00kelluoft",
+ "ia": "thesacredheartan00kelluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 37583,
+  "unknown": 93,
+  "readRate": 0.9975,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5950,
+   "tesseract": 131
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 462
+   },
+   "completeness": {
+    "ocr2Words": 41024,
+    "shortLeaves": [
+     4
+    ],
+    "leavesLostText": [
+     0,
+     2,
+     4,
+     20
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 37583,
+    "ratio": 0.9161,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 37583,
+    "unread": 93,
+    "readRate": 0.9975
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 37584,
+    "unread": 93,
+    "readByList": 0,
+    "readRate": 0.9975
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   267
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 21,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "tbe": 7,
+  "Mechtilde": 5,
+  "Ecuador": 5,
+  "Jansenistic": 3,
+  "Courbet": 3,
+  "Bayalogam": 3,
+  "Semur-en-Auxois": 2,
+  "Croiset": 2,
+  "Sophie": 2,
+  "Caruna": 2,
+  "Peo": 1,
+  "apos": 1,
+  "Xbaute": 1,
+  "cour": 1,
+  "dence": 1,
+  "gies": 1,
+  "tise": 1,
+  "Eleanore": 1,
+  "Janson": 1,
+  "5.—Qbe": 1,
+  "Pis-toja": 1,
+  "fbeatt": 1,
+  "mutatione": 1,
+  "dis-tunbance": 1,
+  "Iftot": 1,
+  "flfcecbtilfce": 1,
+  "conaecra-tion": 1,
+  "Sagen": 1,
+  "Mohamme-danmonk": 1,
+  "toberansomed": 1,
+  "sighest": 1,
+  "dBarg": 1,
+  "nary": 1,
+  "lin": 1,
+  "tude": 1,
+  "Barat": 1,
+  "Mallac": 1,
+  "Belzunce": 1,
+  "tTbe": 1,
+  "IRepublfc": 1,
+  "Moreno": 1,
+  "Guillemain": 1,
+  "Tung-Kiang": 1,
+  "nize": 1,
+  "Busterthal": 1,
+  "d'Alene": 1,
+  "Anlapam": 1,
+  "tootbers": 1,
+  "TOpeO": 1,
+  "Carrara": 1,
+  "aration": 1,
+  "47.—Cherefold": 1,
+  "Epos-tleebfp": 1,
+  "Gbe": 1,
+  "Ibeatt": 1,
+  "loofc": 1,
+  "Arkansas": 1,
+  "respiratory": 1,
+  "Xfps": 1,
+  "Cbflfc": 1,
+  "diphtheria": 1,
+  "asmakingnovenasto": 1,
+  "Deatb-bed": 1,
+  "Ibcart": 1,
+  "Kurraday": 1,
+  "wheretwelve": 1,
+  "chii-dren": 1,
+  "holo-caust": 1,
+  "Keller": 1
+ }
+}

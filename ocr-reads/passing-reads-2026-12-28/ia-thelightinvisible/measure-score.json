@@ -1,0 +1,171 @@
+{
+ "edition": "ia-thelightinvisible",
+ "ia": "TheLightInvisible",
+ "readGate": {
+  "gate": 0.995,
+  "words": 38759,
+  "unknown": 79,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5764,
+   "tesseract": 52
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 17
+   },
+   "completeness": {
+    "ocr2Words": 39397,
+    "shortLeaves": [],
+    "leavesLostText": [
+     2
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 38759,
+    "ratio": 0.9838,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 38759,
+    "unread": 79,
+    "readRate": 0.998
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 38746,
+    "unread": 79,
+    "readByList": 0,
+    "readRate": 0.998
+   },
+   "it": {
+    "name": "Italian",
+    "words": 9,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   274
+  ],
+  "scanStamps": {
+   "linesDropped": 294,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 14,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "lambskin": 4,
+  "automated": 3,
+  "broomsquires": 2,
+  "Damni": 2,
+  "ournal": 2,
+  "marginalia": 1,
+  "guidelines": 1,
+  "digitize": 1,
+  "watermark": 1,
+  "qooqle": 1,
+  "Raynal": 1,
+  "Blood-Eaglf": 1,
+  "Gatewat": 1,
+  "Damni.65": 1,
+  "d'abord": 1,
+  "rendre": 1,
+  "l'organe": 1,
+  "semblable": 1,
+  "Fobiet": 1,
+  "doit": 1,
+  "strug-g": 1,
+  "broomsquire's": 1,
+  "ill-kempt": 1,
+  "mumble": 1,
+  "shovelled": 1,
+  "broomsquire": 1,
+  "wallflowers": 1,
+  "uncut": 1,
+  "damni": 1,
+  "Awcock": 1,
+  "Awcock's": 1,
+  "wheelmarks": 1,
+  "belong-ng": 1,
+  "faldstool": 1,
+  "yie": 1,
+  "hisvoice": 1,
+  "twoor": 1,
+  "thought-trans-ference": 1,
+  "Fhesu": 1,
+  "Abscndit": 1,
+  "ambus": 1,
+  "donnez-moi": 1,
+  "charbonnier": 1,
+  "Truro": 1,
+  "silt": 1,
+  "silted": 1,
+  "skree": 1,
+  "fFcy": 1,
+  "ichelon": 1,
+  "awmbry": 1,
+  "ct": 1,
+  "viatico": 1,
+  "rapti": 1,
+  "andaran": 1,
+  "sotto": 1,
+  "pondo": 1,
+  "talvolta": 1,
+  "sogna": 1,
+  "disparmente": 1,
+  "angosciate": 1,
+  "tondo": 1,
+  "caligine": 1,
+  "tippet": 1,
+  "JuJUm": 1,
+  "rumpled": 1,
+  "sea-ereatures": 1,
+  "daintier": 1,
+  "reaI1": 1,
+  "ConUmp": 1,
+  "tks": 1,
+  "adolesence": 1
+ }
+}

@@ -1,0 +1,1011 @@
+{
+  "id": "ia-triumphofcross00savorich",
+  "kind": "ocr-transcription",
+  "title": "The triumph of the cross",
+  "author": "Girolamo Savonarola",
+  "rights": "Public domain in the USA. First published 1901; the scanned printing is of 1901.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "triumphofcross00savorich",
+      "url": "https://archive.org/details/triumphofcross00savorich",
+      "year": 1901,
+      "publisher": "London : Sands ; Dublin : M. H. Gill",
+      "ocr": "triumphofcross00savorich_djvu.xml",
+      "ocrSha256": "1b02428ccf8645e844c720a2b88376345774080faf6aac036eb6a8d33710e2e3",
+      "leaves": [
+        2,
+        261
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7153,
+          "tesseract": 435
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (435 of 7588 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 65262,
+  "unknownWords": 163,
+  "readRate": 0.9975,
+  "flaggedBlocks": 100,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "fm^^iimalur."
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Capecelatro,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Vallicella,",
+        "Quetif,",
+        "bnjth_anid__reason.",
+        "Jhe",
+        "expositiotufti^the"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Henrici-Pietri,",
+        "Balesdens,",
+        "Onufrius",
+        "Mency."
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Benevieni,",
+        "Benevieni",
+        "Bindoni,",
+        "Bibliandrus,",
+        "Commentatiuncula",
+        "Savonarolse",
+        "Mahumeticam",
+        "carere"
+      ],
+      "n": 9
+    },
+    {
+      "block": 24,
+      "words": [
+        "Etude",
+        "Savojiarole,",
+        "Onufrius"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Perrens",
+        "Lodovico",
+        "Ferretti",
+        "Predicatori"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "eviscerated",
+        "O'Dell"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Venuvidatiir",
+        "aedibus",
+        "Ascensianis.",
+        "Typog.",
+        "Ascensiana,",
+        "Ascensius",
+        "Woodchester,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "adorari)",
+        "transpiutari"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "b^^_^Krist~toStPeb^^"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "bespatter"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Afologeticum",
+        "(perversum",
+        "Tiii^s_booins_^his^Mstimony"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Luotto,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Quetif,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Villari",
+        "tBe",
+        "as\"oniie^hurch"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "ig"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "loi"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "oX-Gpd;"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "w?/.y/^agree_aMut"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "bv",
+        "prjde_andj/ain-glory,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Supreme-JTruth."
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "alwaj-s"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "a-ctu,",
+        "{dejiciens",
+        "fecTi"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "powex„vested^in^ne"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "superterrestrial"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Co^mmCrv"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "fi-om"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "^o-operat^"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "umted-tflL-thfiJjody"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "tlie_sQiirbeJthe",
+        "oj"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "thingj3i^wWch.iLi3jdi£",
+        "ajid,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "intellectualsoul^suffers"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "pprfrrfinn",
+        "Qf._C^n'g-tian"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "pf^rf/^rj-mn",
+        "nf",
+        "fg",
+        "mnrp",
+        "Jiij^iJielig;'\"\""
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "himsel£fromjeartM^"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "^iiiLplidtj^gfJJiKi^tiim^ife}"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Nabuchadonosor,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "of-lhfijuture."
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "parabolic"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "sciolists,",
+        "perfecFTife.",
+        "Holy„Si::ripture"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "TRUTHjOF^IIiE"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "cannDt,",
+        "thereibr^-deny-that",
+        "qnjhose",
+        "bad^cannot"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "less-harmjony.and"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "midstoflsufifering,",
+        "not^natural"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "incoinparable"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "same-end;which-is"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "beatitude,_^is_senses^,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "reput£,alL^a£thly"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "rneaoii-of"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Prottot"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "infinlte_lY__superior",
+        "jiig_^ffects,"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Divine_£roces-sion."
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "JkOki"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "faitLi^uLreason,",
+        "three_things"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "*flicted"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "hTiFTo~appre\"cTaTelhe^exceITence'of"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "eai:Lh^JXL„the_love",
+        "of_eternal"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "his,cr.eatiQQ_^frQm_"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "of^ouHirst"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "state-QLoriginal"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "nevei^inned,\"courd"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "everj/thing^xoiitaiiiedin."
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "o£the",
+        "will^penjds^gntirely"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "forbids_hqrrucida_;„J:he"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "TION^ND_CODE_OF^"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "means_of_C£rlaiiL"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "aversion.^f_the"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "beTmmortaI7tRey"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Christ,..jaiid_ta."
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "£I.FSSF,D-EUCHARIST."
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "winey~and\"that,~aFTFie~"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "demum",
+        "vacilles,",
+        "fragmento,",
+        "tegitur,\""
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "InnU-pH"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "in-Cheistian"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "of^any"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "influQiice.",
+        "-the-understandmg--aiid._fr-ee-wilL"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "phantasies."
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "astrolabe;"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Pico"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Astrologiaiii",
+        "Divinatricem"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "JEWISH-PERFEDY-"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "cefttrjed..■nQft—t^te—M-essta^-^fer-"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "nior''Ho'^,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "La^he",
+        "tlie^seventy"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Nabuchadonosor,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "teraphim."
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "notTsihcellie"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "it-is_necessary-that"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "hee.^",
+        "vp",
+        "ueen,"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "This^^_it3elf,"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "TIUEL-MAHOMETAN"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "outnumber"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "you-all-days,even"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "usnEcTlace^even"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "there^existj",
+        "Jjje^jnto"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "astrologists,"
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "rm",
+        "JUi-",
+        "IBBf"
+      ]
+    }
+  ],
+  "corrections": 54,
+  "correctionList": [
+    {
+      "ocr": "F^^a",
+      "reading": "Fa"
+    },
+    {
+      "ocr": "Girolanio",
+      "reading": "Girolamo"
+    },
+    {
+      "ocr": "bla^nc",
+      "reading": "blanc"
+    },
+    {
+      "ocr": "xxvili",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "Deoriim",
+      "reading": "Deorum"
+    },
+    {
+      "ocr": "coniprehension",
+      "reading": "comprehension"
+    },
+    {
+      "ocr": "not^a",
+      "reading": "nota"
+    },
+    {
+      "ocr": "wantjng",
+      "reading": "wanting"
+    },
+    {
+      "ocr": "W^ILL,",
+      "reading": "WILL,"
+    },
+    {
+      "ocr": "rnust",
+      "reading": "must"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "rnore",
+      "reading": "more"
+    },
+    {
+      "ocr": "complefe",
+      "reading": "complete"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^orse",
+      "reading": "worse"
+    },
+    {
+      "ocr": "'the^ad",
+      "reading": "'thead"
+    },
+    {
+      "ocr": "vvith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^ill",
+      "reading": "will"
+    },
+    {
+      "ocr": "info^rmed",
+      "reading": "informed"
+    },
+    {
+      "ocr": "musf",
+      "reading": "must"
+    },
+    {
+      "ocr": "accom^plish",
+      "reading": "accomplish"
+    },
+    {
+      "ocr": "suade",
+      "reading": "shade"
+    },
+    {
+      "ocr": "Novv",
+      "reading": "Now"
+    },
+    {
+      "ocr": "unknow^n.",
+      "reading": "unknown."
+    },
+    {
+      "ocr": "dowri",
+      "reading": "down"
+    },
+    {
+      "ocr": "jud^e",
+      "reading": "jude"
+    },
+    {
+      "ocr": "Hirn",
+      "reading": "Him"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Hurnan",
+      "reading": "Human"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "uide",
+      "reading": "hide"
+    },
+    {
+      "ocr": "aftections",
+      "reading": "affections"
+    },
+    {
+      "ocr": "so^ar",
+      "reading": "soar"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "howev^er,",
+      "reading": "however,"
+    },
+    {
+      "ocr": "^\"\"l^it",
+      "reading": "\"\"lit"
+    },
+    {
+      "ocr": "quahfications",
+      "reading": "qualifications"
+    },
+    {
+      "ocr": "firiished",
+      "reading": "finished"
+    },
+    {
+      "ocr": "p^and",
+      "reading": "pand"
+    },
+    {
+      "ocr": "meni",
+      "reading": "mem"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Theretore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "an^other",
+      "reading": "another"
+    },
+    {
+      "ocr": "Mahornet",
+      "reading": "Mahomet"
+    },
+    {
+      "ocr": "nien",
+      "reading": "men"
+    },
+    {
+      "ocr": "liot",
+      "reading": "hot"
+    },
+    {
+      "ocr": "bljndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "w^hich,",
+      "reading": "which,"
+    },
+    {
+      "ocr": "w^hole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "iniaged",
+      "reading": "imaged"
+    }
+  ],
+  "text": "data/texts/ia-triumphofcross00savorich.txt",
+  "sha256": "2f3bb2636ebe57ec219cd894f9a0476ef2e21dd31c3b0a321893b52ec8fc6f9b",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 65262,
+    "unknown": 163,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7153,
+      "tesseract": 435
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 87
+      },
+      "completeness": {
+        "ocr2Words": 65109,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 65262,
+        "ratio": 1.0023,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 65262,
+        "unread": 163,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 65261,
+        "unread": 163,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "it": {
+        "name": "Italian",
+        "words": 17,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      261
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 49,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D377: London: Sands; Dublin: M. H. Gill, 1901; confirm on the title page"
+}

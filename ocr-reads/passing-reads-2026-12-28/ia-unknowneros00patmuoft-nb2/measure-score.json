@@ -1,0 +1,122 @@
+{
+ "edition": "ia-unknowneros00patmuoft-nb2",
+ "ia": "unknowneros00patmuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 19587,
+  "unknown": 63,
+  "readRate": 0.9968,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3328,
+   "tesseract": 112
+  },
+  "scripts": {
+   "latin": {
+    "words": 19587,
+    "unread": 63,
+    "readRate": 0.9968
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 19587,
+    "unread": 63,
+    "readByList": 0,
+    "readRate": 0.9968
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   229
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 114,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "should'st": 3,
+  "Midge's": 2,
+  "Is't": 2,
+  "nurst": 2,
+  "Delicice": 1,
+  "cumfiliis": 1,
+  "light-thrilPd": 1,
+  "dropp'd": 1,
+  "Dash'd": 1,
+  "kiss'd": 1,
+  "knew'st": 1,
+  "risk'd": 1,
+  "Rispah": 1,
+  "Perchanc6": 1,
+  "wind-kissM": 1,
+  "rainbow'd": 1,
+  "vow'd": 1,
+  "unkissM": 1,
+  "carefu": 1,
+  "sitt'st": 1,
+  "prsediluvian": 1,
+  "fledd'st": 1,
+  "frighten'd": 1,
+  "is't": 1,
+  "pray'd": 1,
+  "Was't": 1,
+  "fearfullest": 1,
+  "lov'st": 1,
+  "attaint": 1,
+  "love-forebodiug": 1,
+  "praeternuptial": 1,
+  "soe'er": 1,
+  "Hush'd": 1,
+  "mad'st": 1,
+  "fiird": 1,
+  "kind-eouchM": 1,
+  "Heav'n": 1,
+  "Belov'd": 1,
+  "leav'st": 1,
+  "remember'd": 1,
+  "mean'st": 1,
+  "marr'd": 1,
+  "Fve": 1,
+  "urgence": 1,
+  "scorn'st": 1,
+  "kissest": 1,
+  "festoonM": 1,
+  "o'ercushion'd": 1,
+  "kernelFd": 1,
+  "long'd": 1,
+  "foredoom'd": 1,
+  "wing'd": 1,
+  "sav'st": 1,
+  "IJnguess'd": 1,
+  "Sitt'st": 1,
+  "lead'st": 1,
+  "guess'd": 1,
+  "pray'rs": 1
+ }
+}

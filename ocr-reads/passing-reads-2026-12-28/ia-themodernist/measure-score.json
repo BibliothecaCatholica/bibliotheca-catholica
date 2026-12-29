@@ -1,0 +1,136 @@
+{
+ "edition": "ia-themodernist",
+ "ia": "TheModernist",
+ "readGate": {
+  "gate": 0.995,
+  "words": 13347,
+  "unknown": 54,
+  "readRate": 0.996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2157,
+   "tesseract": 13
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "completeness": {
+    "ocr2Words": 13356,
+    "shortLeaves": [],
+    "leavesLostText": [
+     5,
+     83
+    ],
+    "outputWords": 13347,
+    "ratio": 0.9993,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 13346,
+    "unread": 54,
+    "readRate": 0.996
+   },
+   "grc": {
+    "words": 1,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 13346,
+    "unread": 54,
+    "readByList": 0,
+    "readRate": 0.996
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   84
+  ],
+  "scanStamps": {
+   "linesDropped": 81,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Propp": 6,
+  "automated": 3,
+  "provable": 2,
+  "marginalia": 1,
+  "guidelines": 1,
+  "digitize": 1,
+  "watermark": 1,
+  "qooqle": 1,
+  "Lamentabili": 1,
+  "Pascendi": 1,
+  "gregis": 1,
+  "Mastei": 1,
+  "adscription": 1,
+  "Aison": 1,
+  "uniformities": 1,
+  "rejuvenate": 1,
+  "utilities": 1,
+  "lacunae": 1,
+  "specu": 1,
+  "chlorine": 1,
+  "modernize": 1,
+  "atrophy": 1,
+  "colligations": 1,
+  "moot": 1,
+  "excogitated": 1,
+  "Abdera": 1,
+  "Clifton": 1,
+  "calescimus": 1,
+  "semina": 1,
+  "fulfillable": 1,
+  "eviscerate": 1,
+  "irre-formable": 1,
+  "Fichtian": 1,
+  "Southwarcensis": 1,
+  "Inscrutabili": 1,
+  "Immortale": 1,
+  "Sabientia": 1,
+  "Prastantissimum": 1,
+  "Arcanum": 1,
+  "Exeunte": 1,
+  "Apostolici": 1,
+  "Afuneris": 1,
+  "Cest": 1,
+  "unt": 1,
+  "culiere": 1,
+  "Gratulationis": 1
+ }
+}

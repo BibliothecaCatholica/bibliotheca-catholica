@@ -1,0 +1,120 @@
+{
+ "edition": "ia-theepistlesofsti01srawuoft",
+ "ia": "theepistlesofsti01srawuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23344,
+  "unknown": 68,
+  "readRate": 0.9971,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2744,
+   "tesseract": 53
+  },
+  "scripts": {
+   "latin": {
+    "words": 23344,
+    "unread": 68,
+    "readRate": 0.9971
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23339,
+    "unread": 68,
+    "readByList": 0,
+    "readRate": 0.9971
+   },
+   "de": {
+    "name": "German",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   99
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 41,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Eev": 8,
+  "Gd": 5,
+  "Chronologic": 4,
+  "Bev": 3,
+  "Docetae": 2,
+  "Zahn's": 2,
+  "Svo": 2,
+  "Cburdb": 1,
+  "fCO": 1,
+  "dEMJioit": 1,
+  "Untersuch-ungen": 1,
+  "guandam,1": 1,
+  "miscon": 1,
+  "Tyssington": 1,
+  "Vindidce": 1,
+  "Ignatiance": 1,
+  "Lightfcot": 1,
+  "2iy>7": 1,
+  "gasan": 1,
+  "OeoQopoQ": 1,
+  "demned": 1,
+  "yewriT6s": 1,
+  "ayfvvrjTos": 1,
+  "tvxapio-ria": 1,
+  "oiWoAu'cw": 1,
+  "avrtyvxov": 1,
+  "Mseander": 1,
+  "rfaov": 1,
+  "rd-rov": 1,
+  "eoG": 1,
+  "ening": 1,
+  "sug": 1,
+  "iden": 1,
+  "tifies": 1,
+  "corruit": 1,
+  "BandbooKs": 1,
+  "bistoro": 1,
+  "Ron-Christian": 1,
+  "I'cap": 1,
+  "Taouism": 1,
+  "Coran": 1,
+  "Quran": 1,
+  "CLAIR-TISDALL": 1,
+  "HlTCHCOCK": 1,
+  "McCLUBE": 1,
+  "Kev": 1,
+  "SrENcE-JowEss": 1,
+  "Lirron": 1,
+  "Younc": 1
+ }
+}

@@ -1,0 +1,597 @@
+{
+  "id": "ia-themasss00yorkuoft",
+  "kind": "ocr-transcription",
+  "title": "The Mass",
+  "author": "Peter C. Yorke",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "themasss00yorkuoft",
+      "url": "https://archive.org/details/themasss00yorkuoft",
+      "year": 1921,
+      "publisher": "San Francisco : Text Book Publishing Co.",
+      "ocr": "themasss00yorkuoft_djvu.xml",
+      "ocrSha256": "0d7e8430e41357d6703c587236a5176cd62fd8bc071f6ce59012fadc00a2973d",
+      "leaves": [
+        0,
+        299
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9059,
+          "tesseract": 164
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 109 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (164 of 9223 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73742,
+  "unknownWords": 253,
+  "readRate": 0.9966,
+  "flaggedBlocks": 38,
+  "flagged": [
+    {
+      "block": 25,
+      "words": [
+        "\"Adora"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "non-Catholies,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Seagate"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Ipipfll"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Sacramen-lals,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "\"Ekkle-sia,\""
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Jl*",
+        "'''3!tff'*Cjt'&",
+        "-rmL",
+        "^\"^•isr^Sj;",
+        "\"\"J^^A!"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "strue-ture"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "(kat-e-ku'men)."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "(di-a-kon'i-kum)."
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "(re-ta'ble).",
+        "(rer'dos)."
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "ante-pendium"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "(an-tif'o-na-rl),",
+        "(an’tif-ôn)",
+        "(sak-ra-men'ta-ri)."
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "(Te'u),",
+        "(Wo'den),",
+        "(Sát'érn)."
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "\"super-pelliceum,\""
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "\"manipulns\""
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "piirifi-cator"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "tern-pie"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "\"leav"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Confitear"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "un-elean"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "censing."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "ssi",
+        "PsnlmJudge"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "saidto",
+        "aiidyou",
+        "sayto"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "ilate,"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "Massi"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "prc"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "len"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "oblationptc.,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "f6r:"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "an'tl-fon",
+        "fi-bi-sln'i-a",
+        "ak'wll-a",
+        "a-dri-at'ik",
+        "ag'a-tha",
+        "a'ri-an-izm",
+        "dà'e",
+        "al'eg-zan'der"
+      ],
+      "n": 29
+    },
+    {
+      "block": 1069,
+      "words": [
+        "kor'pus",
+        "kre'ste",
+        "ka'llks",
+        "kos'mos",
+        "kan-sel'e",
+        "kre-dens",
+        "kan'on",
+        "krd'zher"
+      ],
+      "n": 12
+    },
+    {
+      "block": 1070,
+      "words": [
+        "kru-sad'",
+        "kru-sad'er",
+        "kar'thaj",
+        "kru'so",
+        "kar-thu'zhan",
+        "kas'ok",
+        "ku'rat",
+        "si'kl"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1071,
+      "words": [
+        "dal-mfit'ik",
+        "(irim'as-cus",
+        "ael'tik",
+        "de-kn",
+        "sen'kre",
+        "di-a-kon'i-kum",
+        "sen'ser",
+        "ehap'el"
+      ],
+      "n": 155
+    },
+    {
+      "block": 1108,
+      "words": [
+        "Sacristry,"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "Croxier"
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "P-igc"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "Pa»e"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "fiee",
+      "reading": "flee"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Publie",
+      "reading": "Public"
+    },
+    {
+      "ocr": "undetiled",
+      "reading": "undefiled"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "ealled",
+      "reading": "called"
+    },
+    {
+      "ocr": "chet",
+      "reading": "chef"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Hane",
+      "reading": "Hanc"
+    },
+    {
+      "ocr": "saerarium",
+      "reading": "sacrarium"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "mo^^th",
+      "reading": "moth"
+    },
+    {
+      "ocr": "Caphamaum",
+      "reading": "Capharnaum"
+    },
+    {
+      "ocr": "hank",
+      "reading": "bank"
+    },
+    {
+      "ocr": "Mozarabie",
+      "reading": "Mozarabic"
+    },
+    {
+      "ocr": "Subcleacon",
+      "reading": "Subdeacon"
+    },
+    {
+      "ocr": "Sereen",
+      "reading": "Screen"
+    }
+  ],
+  "text": "data/texts/ia-themasss00yorkuoft.txt",
+  "sha256": "e1b48f537d2dff40b88afcca65b7e582ad1c0ca6a0c4fd8346318332d5d560ed",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Achaian",
+    "Achaians",
+    "Ala",
+    "Altus",
+    "Baldac",
+    "Baptistries",
+    "Barret-cap",
+    "Berretta",
+    "Burse",
+    "Calendarium",
+    "Calyx",
+    "Cantata",
+    "Catechumenate",
+    "Cenchre",
+    "Churchmas",
+    "Columkille",
+    "Confessio",
+    "Cruciata",
+    "Cucullus",
+    "Diaconicum",
+    "Dominicum",
+    "Donnough",
+    "Donnoughpatrick",
+    "Eastra",
+    "Ekklesia",
+    "Epiklesis",
+    "Ethiopic",
+    "Evangeliary",
+    "Frigu",
+    "Halel",
+    "Halel-u-ya",
+    "Hallel",
+    "Hallel-u-Ya",
+    "Heiroglyphic",
+    "Hossanna",
+    "Humeral",
+    "Iconostasis",
+    "Judica",
+    "Kenny",
+    "Kirchmesse",
+    "Kirmess",
+    "Koelner",
+    "Kyriake",
+    "Manipulus",
+    "Mordere",
+    "Orphreys",
+    "Ostensorium",
+    "Pellis",
+    "Pesach",
+    "Purificator",
+    "Quadragesima",
+    "Quasimodo",
+    "Quinquagesima",
+    "Rublics",
+    "Rubrica",
+    "Saetern",
+    "Scapulae",
+    "Semidouble",
+    "Subtus",
+    "Sudeacon",
+    "Tiw",
+    "Transeptum",
+    "Vincentian",
+    "Vincentians",
+    "Willful",
+    "ala",
+    "altus",
+    "barret-cap",
+    "beffroi",
+    "berretta",
+    "blanketlike",
+    "burse",
+    "caliber",
+    "calyx",
+    "cancelli",
+    "cellae",
+    "censes",
+    "collops",
+    "cucullus",
+    "cyclopaedia",
+    "deneth",
+    "diaconicum",
+    "ek",
+    "feare",
+    "fiteor",
+    "fixion",
+    "flectio",
+    "footgear",
+    "geniti",
+    "gladdeneth",
+    "humeral",
+    "humerus",
+    "kaleo",
+    "klesia",
+    "lessor",
+    "minical",
+    "mordere",
+    "orientated",
+    "orphreys",
+    "paean",
+    "parels",
+    "sank'tis",
+    "scapulae",
+    "sepulcher",
+    "stroken",
+    "tice",
+    "tween",
+    "vigilare",
+    "whittle"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 73742,
+    "unknown": 253,
+    "readRate": 0.9966,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9059,
+      "tesseract": 164
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 445
+      },
+      "completeness": {
+        "ocr2Words": 71862,
+        "shortLeaves": [
+          250
+        ],
+        "leavesLostText": [
+          0,
+          159,
+          238,
+          240,
+          245,
+          247,
+          249,
+          250,
+          279,
+          280
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 73742,
+        "ratio": 1.0262,
+        "leavesMissingRuns": [
+          279,
+          280
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 73742,
+        "unread": 253,
+        "readRate": 0.9966
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 73743,
+        "unread": 253,
+        "readByList": 0,
+        "readRate": 0.9966
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      299
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 109,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I024: San Francisco: The Text Book Publishing Company, 1921 (imprimatur 21 June 1921); title page read"
+}

@@ -1,0 +1,601 @@
+{
+  "id": "ia-unknowneros00patmuoft-nb2",
+  "kind": "ocr-transcription",
+  "title": "THE UNKNOWN EROS",
+  "author": "Coventry Patmore",
+  "rights": "Public domain in the USA. First published 1878; the scanned printing is of 1878.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "unknowneros00patmuoft",
+      "url": "https://archive.org/details/unknowneros00patmuoft",
+      "year": 1878,
+      "publisher": "London G. Bell",
+      "ocr": "unknowneros00patmuoft_djvu.xml",
+      "ocrSha256": "498cc9fb9083d4fa853f574eae1e458e5a3703575b080785f74eb9ea6d155924",
+      "leaves": [
+        0,
+        229
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3322,
+          "tesseract": 118
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 114 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (118 of 3440 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 19583,
+  "unknownWords": 64,
+  "readRate": 0.9967,
+  "flaggedBlocks": 58,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Delicice",
+        "cumfiliis"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Midge's"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "light-thrilPd"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "dropp'd,"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Dash'd"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "kiss'd"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "knew'st"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "risk'd?"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Rispah"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Perchanc6"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "wind-kissM",
+        "rainbow'd"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "vow'd"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "unkissM,"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "carefu"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "sitt'st"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "prsediluvian"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "should'st"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "fledd'st"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "should'st"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "frighten'd"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Is't"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "nurst"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "is't",
+        "should'st"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "erst^puld"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "pray'd"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Was't"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "fearfullest"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "lov'st,"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "attaint"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "love-forebodiug"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "praeternuptial"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "soe'er,"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Hush'd"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "mad'st"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "fiird"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "kind-eouchM"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Heav'n,"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Belov'd,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "leav'st"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "remember'd"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Midge's"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "mean'st"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "marr'd"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Fve"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "urgence"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "scorn'st"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "kissest"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "festoonM;",
+        "o'ercushion'd"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "kernelFd"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "long'd"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "nurst,"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "Is't"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "foredoom'd"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "wing'd"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "sav'st",
+        "IJnguess'd"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "Sitt'st"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "lead'st",
+        "guess'd"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "pray'rs"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "mece",
+      "reading": "niece"
+    },
+    {
+      "ocr": "hoon",
+      "reading": "boon"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "Wonld",
+      "reading": "Would"
+    },
+    {
+      "ocr": "VIT^E.",
+      "reading": "VITE."
+    },
+    {
+      "ocr": "Eair",
+      "reading": "Ear"
+    },
+    {
+      "ocr": "draff",
+      "reading": "draft"
+    }
+  ],
+  "text": "data/texts/ia-unknowneros00patmuoft-nb2.txt",
+  "sha256": "729d4309ea409376a1df7d0c0986084f7ede3b38f8c05715cec75acb80ddaf0e",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Abora",
+    "Behoveful",
+    "Chiffinch",
+    "Dallies",
+    "Dighton",
+    "Feminility",
+    "Hymen",
+    "Innocencies",
+    "Kersey",
+    "Kiss'd",
+    "Lycon",
+    "Ochrous",
+    "Perturb",
+    "Timocles",
+    "Trophonian",
+    "Tu-whoo",
+    "Tward",
+    "Unlit",
+    "Uranian",
+    "Warblest",
+    "abraded",
+    "accurst",
+    "amerce",
+    "anodynes",
+    "aptest",
+    "ask'd",
+    "aweary",
+    "bawl",
+    "belov'd",
+    "blazonries",
+    "blissfullest",
+    "blurr",
+    "blurring",
+    "bondless",
+    "bray'd",
+    "brummagem",
+    "cark",
+    "charmful",
+    "chrysalis",
+    "cocoon",
+    "conjoint",
+    "crost",
+    "daisied",
+    "dastard",
+    "deific",
+    "delicatest",
+    "dilaceration",
+    "disemparadised",
+    "disobey'd",
+    "droop'd",
+    "dullard",
+    "emparadised",
+    "err'd",
+    "eyelet",
+    "fetter'd",
+    "flapp'd",
+    "fleckless",
+    "fruitfuller",
+    "giddiest",
+    "gladdest",
+    "glimps'd",
+    "helmless",
+    "hurl'd",
+    "inconceiv'd",
+    "inerrably",
+    "ingot",
+    "ingratiant",
+    "injucundity",
+    "interstellar",
+    "lazuline",
+    "learn'd",
+    "lightlier",
+    "limn",
+    "loons",
+    "lovesome",
+    "lowlihead",
+    "lyest",
+    "maugre",
+    "meseem'd",
+    "mind'st",
+    "miss'd",
+    "murk",
+    "omniloquent",
+    "pangful",
+    "panglessly",
+    "partest",
+    "photosphere",
+    "potence",
+    "prepense-occulted",
+    "purvey",
+    "quenchless",
+    "quintessential",
+    "quiver'd",
+    "ruddiest",
+    "sdaining",
+    "separatest",
+    "slop",
+    "stormful",
+    "summ'd",
+    "termless",
+    "thou'dst",
+    "thou'rt",
+    "transpicuous",
+    "trill",
+    "turfy",
+    "tween",
+    "unapproach'd",
+    "unbid",
+    "unguess'd",
+    "unwash'd",
+    "uplooking",
+    "vacuous",
+    "weet",
+    "widowhead"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 19583,
+    "unknown": 64,
+    "readRate": 0.9967,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3322,
+      "tesseract": 118
+    },
+    "scripts": {
+      "latin": {
+        "words": 19583,
+        "unread": 64,
+        "readRate": 0.9967
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 19584,
+        "unread": 64,
+        "readByList": 0,
+        "readRate": 0.9967
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      229
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 114,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 2 #8: London: G. Bell, 1878; confirm title/copyright page before credit"
+}

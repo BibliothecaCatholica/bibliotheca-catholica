@@ -1,0 +1,616 @@
+{
+  "id": "ia-thenunhercharact00lelouoft",
+  "kind": "ocr-transcription",
+  "title": "The nun : her character and work",
+  "author": "Etienne Lelong",
+  "rights": "Public domain in the USA. First published 1925; the scanned printing is of 1925.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thenunhercharact00lelouoft",
+      "url": "https://archive.org/details/thenunhercharact00lelouoft",
+      "year": 1925,
+      "publisher": "London : Kegan Paul, Trench, Trubner",
+      "ocr": "thenunhercharact00lelouoft_djvu.xml",
+      "ocrSha256": "5445399e97a98392fb2af878c334a8808c75efee747b718073b7fb40ccface54",
+      "leaves": [
+        0,
+        365
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10995,
+          "tesseract": 55
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (55 of 11050 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 87142,
+  "unknownWords": 102,
+  "readRate": 0.9988,
+  "flaggedBlocks": 76,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "ifeach-]"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "Fernleigh",
+        "Bolo..."
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Alinari"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "FRONTISPm^^£Q^~"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "\"dfc"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Lelong's"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Lelong,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Lelong",
+        "imprescriptible",
+        "Sceurs"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Bernadette",
+        "Soubirons,",
+        "Sceur"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Saulge,",
+        "Nivernais,",
+        "Laveyne",
+        "Scholastique",
+        "Marchangy."
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Laveyne",
+        "creches,",
+        "dispen-saries,",
+        "Withdean,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Delete"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "injecting"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "tiful"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "somnolence,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "diligendo"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Trap-pistine,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "desola-"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Gaume,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Entretiens",
+        "Spirituels:.",
+        "entret,",
+        "GEuvres"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "enchain"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "lhe"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "enchain,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "self-annihila-tion"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "ior"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "diffi-culties—coolness"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "pacifies"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Cenacle"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "stigmatising"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "octav.",
+        "Paschae,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Lamenta."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Clotilde's",
+        "Radegonde:"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Nativit."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "fledgelings"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Ixx."
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "delectate"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "andearthly;",
+        "re-ligious—in"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "nodesire"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "underestimate"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "rootlets"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Ig"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "mannequins"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Chorozain;"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "rootlet"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "outcrop"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "diagnosti-cated,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Entret.",
+        "CEuvres"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "qualincatives"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Entret."
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "verance."
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "hairshirts,"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "perfectionment"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Cassien,"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "edifies"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "uncut",
+        "theii",
+        "uncut",
+        "mineralogist"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "trammelled"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "cribbled"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "com-munity—since,"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "evangelise?"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "enchain"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "creatureship,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "imitatress"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "per-fection—nay,"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "propor-"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Cenacle,",
+        "annealed"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "Himcelf,"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "somnolence,"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "creatureship"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "imitatresses"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "oj"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "Landrieux,",
+        "Yorke",
+        "Foreword"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Didon,"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Lelong,",
+        "(mcih)"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "unrningled",
+      "reading": "unmingled"
+    },
+    {
+      "ocr": "Lcvit",
+      "reading": "Levit"
+    },
+    {
+      "ocr": "sanctiflcation",
+      "reading": "sanctification"
+    },
+    {
+      "ocr": "Tnus",
+      "reading": "Tuus"
+    },
+    {
+      "ocr": "Tnis",
+      "reading": "Tuis"
+    },
+    {
+      "ocr": "Haig",
+      "reading": "Hag"
+    }
+  ],
+  "text": "data/texts/ia-thenunhercharact00lelouoft.txt",
+  "sha256": "c88ffd14faaa53a7f425a7650fbc9dbd60eb121f4c6597b7d0943de63ac46574",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 87142,
+    "unknown": 102,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10995,
+      "tesseract": 55
+    },
+    "scripts": {
+      "latin": {
+        "words": 87142,
+        "unread": 102,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 87118,
+        "unread": 101,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "fr": {
+        "name": "French",
+        "words": 24,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9583
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      365
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D429: London: Kegan Paul, Trench, Trubner, 1925; confirm on the title page"
+}

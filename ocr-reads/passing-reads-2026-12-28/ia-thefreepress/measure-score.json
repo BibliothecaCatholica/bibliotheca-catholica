@@ -1,0 +1,116 @@
+{
+ "edition": "ia-thefreepress",
+ "ia": "TheFreePress",
+ "readGate": {
+  "gate": 0.995,
+  "words": 19322,
+  "unknown": 39,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2815,
+   "tesseract": 48
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 18
+   },
+   "completeness": {
+    "ocr2Words": 19371,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 19322,
+    "ratio": 0.9975,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 19322,
+    "unread": 39,
+    "readRate": 0.998
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 19322,
+    "unread": 39,
+    "readByList": 0,
+    "readRate": 0.998
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   108
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "subsidy": 8,
+  "Mv": 1,
+  "OcMer": 1,
+  "vagary": 1,
+  "dissemi-nator": 1,
+  "vitiation": 1,
+  "shareholder": 1,
+  "Muslim": 1,
+  "garble": 1,
+  "cir-culation—by": 1,
+  "re-flected—not": 1,
+  "trickster": 1,
+  "misunder-stood—because": 1,
+  "depletes": 1,
+  "invertebrate": 1,
+  "anodyne": 1,
+  "Veuillot": 1,
+  "vulnerability": 1,
+  "develop-ments—it": 1,
+  "vulgarian": 1,
+  "Maurras": 1,
+  "Brailsford": 1,
+  "flaccid": 1,
+  "exiguity": 1,
+  "nitric": 1,
+  "underestimate": 1,
+  "Selah": 1,
+  "repre-ssion": 1,
+  "swag": 1,
+  "Crozan": 1,
+  "Szconp": 1,
+  "i-eal": 1
+ }
+}

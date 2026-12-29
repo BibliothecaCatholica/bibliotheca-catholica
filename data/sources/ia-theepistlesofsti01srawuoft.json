@@ -1,0 +1,521 @@
+{
+  "id": "ia-theepistlesofsti01srawuoft",
+  "kind": "ocr-transcription",
+  "title": "The Epistles of St. Ignatius (and Polycarp)",
+  "author": "tr. J. H. Srawley",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theepistlesofsti01srawuoft",
+      "url": "https://archive.org/details/theepistlesofsti01srawuoft",
+      "year": 1910,
+      "publisher": "London : Society for Promoting Christian Knowledge",
+      "ocr": "theepistlesofsti01srawuoft_djvu.xml",
+      "ocrSha256": "b15b026a42c69583c2ba3d988e3b02e5e0c4c2146fa9a40da7e4352680cdb41e",
+      "leaves": [
+        0,
+        99
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2743,
+          "tesseract": 54
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 41 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (54 of 2797 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23340,
+  "unknownWords": 71,
+  "readRate": 0.997,
+  "flaggedBlocks": 57,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Cburdb"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "fCO"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "dEMJioit,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Chronologic",
+        "Untersuch-ungen,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "guandam,1"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "miscon"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Tyssington"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Vindidce",
+        "Ignatiance"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "(Lightfcot)."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Chronologic,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "2iy>7"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "(Chronologic,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "(Chronologic,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Docetae,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "^gasan."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "6eo<f>6pos",
+        "OeoQopoQ."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "demned"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "yewriT6s",
+        "ayfvvrjTos."
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Zahn's"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "tvxapio-ria"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "(oiWoAu'cw),"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Zahn's"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "avrtyvxov,",
+        "I<r6tyvxos,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Mseander"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "rd^tv"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "rfaov,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "rd-rov,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "©eoG"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Docetae."
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "ening"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "sug"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "iden",
+        "tifies"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "corruit,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "BandbooKs",
+        "bistoro"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Svo,",
+        "Gd."
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Gd.",
+        "Gd.",
+        "Gd."
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Gd."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Ron-Christian"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "I'cap."
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Taouism."
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Coran:"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Quran."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "CLAIR-TISDALL,"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "HlTCHCOCK,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Eev.",
+        "Eev."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Eev."
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Eev.",
+        "Eev."
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Eev."
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Bev."
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "McCLUBE,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Kev."
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "SrENcE-JowEss,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Lirron."
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Svo,",
+        "Younc."
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Bev."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Bev.",
+        "Eev."
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Eev."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "Eusebins",
+      "reading": "Eusebius"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Smyrnzans",
+      "reading": "Smyrnæans"
+    }
+  ],
+  "text": "data/texts/ia-theepistlesofsti01srawuoft.txt",
+  "sha256": "7a1d630f4fc3244d34150214e397b74e9686c38350804b23a2bc6ff47e5cc845",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Altchristlichen",
+    "Antiochien",
+    "Cassobola",
+    "Coele-Syria",
+    "Curetonian",
+    "Davidic",
+    "Goltz",
+    "Gonville",
+    "Grossteste",
+    "Hort",
+    "Judaistic",
+    "Litteratur",
+    "Medicean",
+    "Montacute",
+    "Morsu",
+    "Polyc",
+    "Prelatical",
+    "Rabbinic",
+    "Romanensium",
+    "Selwyn",
+    "Servianus",
+    "Smectymnuus",
+    "Smyrn",
+    "Stephan",
+    "Texte",
+    "Vossian",
+    "Wodeford",
+    "Zahn",
+    "angelology",
+    "bevelled",
+    "ception",
+    "compedagogita",
+    "condolens",
+    "despiritualize",
+    "esp",
+    "interpolator",
+    "notavit",
+    "noxialis",
+    "pomi",
+    "solveret",
+    "sq"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 23340,
+    "unknown": 71,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2743,
+      "tesseract": 54
+    },
+    "scripts": {
+      "latin": {
+        "words": 23340,
+        "unread": 71,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23335,
+        "unread": 71,
+        "readByList": 0,
+        "readRate": 0.997
+      },
+      "de": {
+        "name": "German",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      99
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 41,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-L045: read the title page before using the credit"
+}

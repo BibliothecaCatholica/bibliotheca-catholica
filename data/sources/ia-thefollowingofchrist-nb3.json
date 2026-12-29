@@ -1,0 +1,1301 @@
+{
+  "id": "ia-thefollowingofchrist-nb3",
+  "kind": "ocr-transcription",
+  "title": "THE FOLLOWING OF CHRIST (MEDITATIONS OF TAULER)",
+  "author": "Johannes Tauler",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheFollowingOfChrist",
+      "url": "https://archive.org/details/TheFollowingOfChrist",
+      "year": 1918,
+      "publisher": "London, John M. Watkins",
+      "ocr": "TheFollowingOfChrist_djvu.xml",
+      "ocrSha256": "7448980ad9b4046420fff8f0377725cf71857e363f012e56fdcb16c368c4a429",
+      "leaves": [
+        0,
+        376
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12019,
+          "tesseract": 398
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 305 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (398 of 12417 lines). The scanner's \"Digitized by Google\" stamp was dropped on 173 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 89358,
+  "unknownWords": 152,
+  "readRate": 0.9983,
+  "flaggedBlocks": 79,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "qooqle.",
+        "Morell's"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Ttibingen"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "anti-quity,t"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Janssen"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "rrrefuoHKdv"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Süss,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "coeiorum..."
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "faci-lius"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "ambiant",
+        "fecere"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "voùs..",
+        "avrov",
+        "xava",
+        "xa)",
+        "ovdtvbg",
+        "nrs",
+        "'savrov",
+        "stspov"
+      ],
+      "n": 9
+    },
+    {
+      "block": 72,
+      "words": [
+        "seipsa,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "EinsidL,",
+        "processi-bus",
+        "Haee"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "princi-paliter"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "communiter"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "de-fectum"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "(vermd'gen)."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "iy"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "151,!ij2"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "accidence.",
+        "acci-dence?",
+        "tnis"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "acquir-eth"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "VjOOJ2"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "ill-regu-lated"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "eter-pity,"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "histhingsunsold",
+        "tnis"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "mi-ht"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "contem-"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "theiriuternallydwellingin"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "at-taineth"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "fructifieth"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "j>arteth"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "satis-fy"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "exer-ciseth"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "pi"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "tnis"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "tnis"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "accom-plisheth"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "fruitfulne88"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Oor."
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "rlil"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "in-fringeth"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "spSt"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "wf",
+        "alwa"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "righteouscannotbe"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Seneth"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "dow-ereth"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Apendlx."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Itroyeth"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "unchangeahle-ness;"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "re-volveth"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "nothinj"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "dam-neth"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "crease"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Jpuotop",
+        "SfAoUf)",
+        "<f>l\\ov."
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Monch",
+        "Heil-bronn,",
+        "jcotrd",
+        "Tiput&repop",
+        "wpérepov",
+        "eîvar",
+        "$uaet",
+        "Ooxet,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Thomaa,",
+        "propinquiora"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "Rationabile"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "curae,"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "ob-viantia"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "de-struit"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "ignosci-turos,"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "“Eorw",
+        "àáperi)",
+        "xpoatpercxy",
+        "tv",
+        "peod-rrfri",
+        "ov<ra",
+        "rij",
+        "irpos"
+      ],
+      "n": 21
+    },
+    {
+      "block": 762,
+      "words": [
+        "TCth.",
+        "\"Eo-rtyap",
+        "<j>l\\os",
+        "dWos",
+        "airrbs."
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "stercora."
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "hiimilium",
+        "in-structio,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "^Egydius",
+        "dia-phani,"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "quaeounque"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "ttj",
+        "repl",
+        "fwartxa",
+        "dedfmra",
+        "avvrbvtp",
+        "&a-rpi^ij",
+        "aladiljaett",
+        "kcli"
+      ],
+      "n": 13
+    },
+    {
+      "block": 824,
+      "words": [
+        "(divisi-onem);"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "aegns"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "iFhe",
+        "ohn"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "cogno-verit,",
+        "om-nia.—Homil."
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "principioruni"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "rationa-bilem.",
+        "affectiva,"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "abandat,\""
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "contu-melia"
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "flentibus"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Sitzung's",
+        "StefTensen"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "toeppoKij",
+        "koi",
+        "ttjs",
+        "dperijs",
+        "fJLeadrrjs."
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "pravitatis",
+        "inquinat,"
+      ]
+    }
+  ],
+  "corrections": 74,
+  "correctionList": [
+    {
+      "ocr": "Seuse",
+      "reading": "Sense"
+    },
+    {
+      "ocr": "qnod",
+      "reading": "quod"
+    },
+    {
+      "ocr": "atqiie",
+      "reading": "atque"
+    },
+    {
+      "ocr": "tiat",
+      "reading": "fiat"
+    },
+    {
+      "ocr": "virtntis",
+      "reading": "virtutis"
+    },
+    {
+      "ocr": "onght",
+      "reading": "ought"
+    },
+    {
+      "ocr": "thiugs",
+      "reading": "things"
+    },
+    {
+      "ocr": "huuger",
+      "reading": "hunger"
+    },
+    {
+      "ocr": "ahove",
+      "reading": "above"
+    },
+    {
+      "ocr": "hirth",
+      "reading": "birth"
+    },
+    {
+      "ocr": "iuward",
+      "reading": "inward"
+    },
+    {
+      "ocr": "l^ath",
+      "reading": "lath"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "hefalls",
+      "reading": "befalls"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "tnan",
+      "reading": "trian"
+    },
+    {
+      "ocr": "faUeth",
+      "reading": "falleth"
+    },
+    {
+      "ocr": "maketb",
+      "reading": "maketh"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "distiuguishing",
+      "reading": "distinguishing"
+    },
+    {
+      "ocr": "wiUeth",
+      "reading": "willeth"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "nohlest",
+      "reading": "noblest"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "acceptetli",
+      "reading": "accepteth"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "hurthened",
+      "reading": "burthened"
+    },
+    {
+      "ocr": "speaketb",
+      "reading": "speaketh"
+    },
+    {
+      "ocr": "givetli",
+      "reading": "giveth"
+    },
+    {
+      "ocr": "worketb",
+      "reading": "worketh"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "M*ill",
+      "reading": "Mill"
+    },
+    {
+      "ocr": "conditiou",
+      "reading": "condition"
+    },
+    {
+      "ocr": "eart",
+      "reading": "cart"
+    },
+    {
+      "ocr": "eonsidereth",
+      "reading": "considereth"
+    },
+    {
+      "ocr": "lu^ts",
+      "reading": "luts"
+    },
+    {
+      "ocr": "husy",
+      "reading": "busy"
+    },
+    {
+      "ocr": "Tiii",
+      "reading": "Tui"
+    },
+    {
+      "ocr": "xviil",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "conieth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "speaketb",
+      "reading": "speaketh"
+    },
+    {
+      "ocr": "elean",
+      "reading": "clean"
+    },
+    {
+      "ocr": "Cbrist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "nohle",
+      "reading": "noble"
+    },
+    {
+      "ocr": "conieth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "diggetli",
+      "reading": "diggeth"
+    },
+    {
+      "ocr": "withont",
+      "reading": "without"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "perceivetli",
+      "reading": "perceiveth"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "xili",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "snffering",
+      "reading": "suffering"
+    },
+    {
+      "ocr": "niust",
+      "reading": "must"
+    },
+    {
+      "ocr": "kilieth",
+      "reading": "killeth"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "cometli",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "bouI",
+      "reading": "bonI"
+    },
+    {
+      "ocr": "unlikeriess",
+      "reading": "unlikeness"
+    },
+    {
+      "ocr": "retumeth",
+      "reading": "returneth"
+    },
+    {
+      "ocr": "moie",
+      "reading": "mole"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tbey",
+      "reading": "they"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "bouI",
+      "reading": "bonI"
+    },
+    {
+      "ocr": "Deni",
+      "reading": "Dem"
+    },
+    {
+      "ocr": "riew",
+      "reading": "new"
+    }
+  ],
+  "text": "data/texts/ia-thefollowingofchrist-nb3.txt",
+  "sha256": "18c2cecee91fd36aa1c26e26ba403419fb4c369a4f2070fedc5f3f701f608c1f",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Anschauungen",
+    "Aristoteles",
+    "Beatificat",
+    "Begriffe",
+    "Berichten",
+    "Bescheidenheit",
+    "Besoldum",
+    "Bischof",
+    "Blesensis",
+    "Bohringer",
+    "Christophorum",
+    "Christumque",
+    "Diepenbr",
+    "Divinae",
+    "Dixi",
+    "Eckius",
+    "Erforte",
+    "Eudaemus",
+    "Friheit",
+    "Fritzlar",
+    "Gattung",
+    "Gelzer",
+    "Germar",
+    "Graz",
+    "Greith",
+    "Guigo",
+    "Hasslach",
+    "Heilbronn",
+    "Helwic",
+    "Hertling",
+    "Hof",
+    "Hosee",
+    "Institut",
+    "Itinerar",
+    "Jahrhunderts",
+    "Joann",
+    "Laurentio",
+    "Lindau",
+    "Materie",
+    "Mediol",
+    "Menzdorf",
+    "Minnesingers",
+    "Mog",
+    "Mogunt",
+    "Moguntiae",
+    "Monathsbl",
+    "Morell",
+    "Moveover",
+    "Mystiker",
+    "Nobilissima",
+    "Nolle",
+    "Pfeiffer",
+    "Pfeiffer's",
+    "Potenz",
+    "Predigten",
+    "Quemlibet",
+    "Rursum",
+    "Rusbroek",
+    "Ruysbrock",
+    "Salmantic",
+    "Sandaeus",
+    "Sudermann",
+    "Surio",
+    "Swer",
+    "Thimoth",
+    "Tubingen",
+    "Venet",
+    "Vexatio",
+    "Volkes",
+    "Vorstellungen",
+    "Wezen",
+    "Winkworth",
+    "abandoneth",
+    "abgescheiden",
+    "accidentalis",
+    "accomplisheth",
+    "acteth",
+    "adhaerendo",
+    "adhibet",
+    "admitteth",
+    "adviseth",
+    "aimeth",
+    "alicujus",
+    "alligat",
+    "amaverat",
+    "amittit",
+    "antiph",
+    "applieth",
+    "arbitror",
+    "arriveth",
+    "atoneth",
+    "attacheth",
+    "attacketh",
+    "attaineth",
+    "attempteth",
+    "attributis",
+    "auditui",
+    "augmentum",
+    "automated",
+    "awakeneth",
+    "beckoneth",
+    "beggeth",
+    "biddeth",
+    "bloz",
+    "busieth",
+    "caligine",
+    "camelum",
+    "caminus",
+    "capias",
+    "celsitudo",
+    "cernuntur",
+    "citieren",
+    "closeth",
+    "clotheth",
+    "coacervari",
+    "coactionis",
+    "coelest",
+    "cogitando",
+    "concentrateth",
+    "concurrit",
+    "confidat",
+    "confirmare",
+    "conspicitis",
+    "construeth",
+    "consumens",
+    "controlleth",
+    "corrigit",
+    "counselleth",
+    "courseth",
+    "creare",
+    "crosseth",
+    "cumber",
+    "cumbers",
+    "cupido",
+    "damneth",
+    "dedignarer",
+    "derelinquit",
+    "despicere",
+    "devoteth",
+    "diaphaneitatem",
+    "didicerunt",
+    "digitize",
+    "diligendo",
+    "diminuit",
+    "discardeth",
+    "dismisseth",
+    "disturbeth",
+    "divisio",
+    "divitem",
+    "diviti",
+    "divitiarum",
+    "droppeth",
+    "eandem",
+    "earthliness",
+    "elabitur",
+    "employeth",
+    "endoweth",
+    "enricheth",
+    "erudire",
+    "essentialis",
+    "essentiality",
+    "evangelizantur",
+    "exaggerando",
+    "exaggerens",
+    "excita",
+    "exerciseth",
+    "expresseth",
+    "facilius",
+    "facultatem",
+    "fervorem",
+    "fitteth",
+    "fliest",
+    "floodeth",
+    "fortasse",
+    "freeth",
+    "fruatur",
+    "frui",
+    "furatur",
+    "gewandelt",
+    "gnade",
+    "guidelines",
+    "gulam",
+    "habendus",
+    "handleth",
+    "hasteneth",
+    "hitteth",
+    "hovereth",
+    "hungereth",
+    "hurrieth",
+    "husheth",
+    "ignoreth",
+    "ignoscituros",
+    "illata",
+    "immanens",
+    "immort",
+    "imparteth",
+    "impediunt",
+    "infallibilitatis",
+    "inflicteth",
+    "inhaerere",
+    "intelligat",
+    "interesteth",
+    "introire",
+    "invoketh",
+    "kennen",
+    "lateat",
+    "lesemeister",
+    "likeneth",
+    "loadeth",
+    "loweth",
+    "luxuriam",
+    "marginalia",
+    "medicamenta",
+    "memorari",
+    "meriti",
+    "mirabantur",
+    "mulsum",
+    "muoz",
+    "negativis",
+    "nequeat",
+    "occasionaliter",
+    "occasioneth",
+    "odiosa",
+    "omniaque",
+    "operabilium",
+    "opibus",
+    "otiosus",
+    "outflow",
+    "outflowing",
+    "outrunneth",
+    "overloadeth",
+    "paineth",
+    "penetrateth",
+    "percipisse",
+    "perficit",
+    "permitteth",
+    "perpetrare",
+    "pfennigs",
+    "pinguia",
+    "potentiis",
+    "procureth",
+    "produceth",
+    "proemii",
+    "proficere",
+    "proficiunt",
+    "proximo",
+    "pusheth",
+    "qualitas",
+    "rapitur",
+    "rapiunt",
+    "recipientis",
+    "recipitur",
+    "referreth",
+    "removetur",
+    "reprehensibilia",
+    "respectu",
+    "revelleth",
+    "rouseth",
+    "scinditur",
+    "scintilla",
+    "scirem",
+    "semetipso",
+    "sequantur",
+    "servabit",
+    "shipmates",
+    "similiora",
+    "simplicibus",
+    "sinketh",
+    "soareth",
+    "spanneth",
+    "spuria",
+    "sq",
+    "steadieth",
+    "steppeth",
+    "streameth",
+    "strippeth",
+    "sublimior",
+    "sublimissima",
+    "sucketh",
+    "sullieth",
+    "superbiam",
+    "superfluitas",
+    "supermundanum",
+    "suspectum",
+    "synteresis",
+    "tenuissimae",
+    "thanketh",
+    "thrusteth",
+    "transcendit",
+    "transformatur",
+    "uniri",
+    "vacare",
+    "valueth",
+    "vesp",
+    "viand",
+    "vieweth",
+    "vilescunt",
+    "violenti",
+    "voluisse",
+    "warmeth",
+    "watermark",
+    "waz",
+    "weeneth",
+    "welleth",
+    "wurt"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 89358,
+    "unknown": 152,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12019,
+      "tesseract": 398
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 60
+      },
+      "completeness": {
+        "ocr2Words": 88198,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9,
+          27,
+          35,
+          38,
+          42,
+          165,
+          241,
+          250,
+          324
+        ],
+        "leavesOutOfOrder": [
+          70,
+          81,
+          98,
+          114,
+          132,
+          154,
+          242,
+          247,
+          337
+        ],
+        "outputWords": 89358,
+        "ratio": 1.0132,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 89354,
+        "unread": 152,
+        "readRate": 0.9983
+      },
+      "grc": {
+        "words": 4,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 89092,
+        "unread": 149,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "la": {
+        "name": "Latin",
+        "words": 217,
+        "unread": 2,
+        "readByList": 19,
+        "readRate": 0.9908
+      },
+      "fr": {
+        "name": "French",
+        "words": 27,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.963
+      },
+      "de": {
+        "name": "German",
+        "words": 21,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      376
+    ],
+    "scanStamps": {
+      "linesDropped": 173,
+      "cutFromLines": [
+        "Digitized by VjOOJ2 IVC"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 305,
+    "foreignWords": {},
+    "droppedBodyLines": 19,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 3 #16: London: John M. Watkins, 1918; confirm title page"
+}

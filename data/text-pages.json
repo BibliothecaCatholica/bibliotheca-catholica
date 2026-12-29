@@ -149017,6 +149017,200 @@
     "front": [],
     "em": []
    }
+  },
+  "daniel-voyage-to-the-world-of-cartesius": {
+   "partD": {
+    "about": "Père Daniel's satire on Descartes in the 1692 English translation: a traveller's soul visits Descartes's invented world of vortices, with Aristotle, Plato and the Cartesians disputing, in four parts and a closing letter to Descartes. The printer's spellings are kept. The epistle, advertisement, general view, errata and index have their own pages.",
+    "words": 86164,
+    "minutes": 375
+   },
+   "edition": "ia-daniel-cartesius-1692-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "98134e61fb539ed74ba753aecf4850159266b57f7142484543ed8cc7c3f7f231",
+   "blocks": 620,
+   "items": [
+    {
+     "slug": "00-epistle-dedicatory",
+     "num": "Epistle",
+     "title": "The Epistle Dedicatory",
+     "heading": 5,
+     "start": 7,
+     "end": 13,
+     "section": 0,
+     "words": 617,
+     "firstWords": "SIR,",
+     "titleBlocks": [
+      6
+     ]
+    },
+    {
+     "slug": "00-advertisement-of-the-author",
+     "num": "Advertisement",
+     "title": "Advertisement of the Author",
+     "heading": 14,
+     "start": 15,
+     "end": 16,
+     "section": 0,
+     "words": 358,
+     "firstWords": "IT is almost three years since this Book was in a capacity"
+    },
+    {
+     "slug": "00-general-view-of-the-whole-work",
+     "num": "General View",
+     "title": "A General View of the Whole Work",
+     "heading": 17,
+     "start": 18,
+     "end": 23,
+     "section": 0,
+     "words": 1346,
+     "firstWords": "LUCIAN, in his Entry upon his true History, hath taken the most"
+    },
+    {
+     "slug": "00-errata",
+     "num": "Errata",
+     "title": "Errata",
+     "heading": 24,
+     "start": 25,
+     "end": 25,
+     "section": 0,
+     "words": 342,
+     "firstWords": "P. H. nomenas read Phenomena, whereever it is. p. 2. b. 15."
+    },
+    {
+     "slug": "01-part-i",
+     "num": "I",
+     "title": "Part I",
+     "heading": 26,
+     "start": 28,
+     "end": 110,
+     "section": 0,
+     "words": 15872,
+     "firstWords": "IT fares with the World of Monsieur Descartes, as with other lately",
+     "titleBlocks": [
+      27
+     ]
+    },
+    {
+     "slug": "02-part-ii",
+     "num": "II",
+     "title": "Part II",
+     "heading": 111,
+     "start": 113,
+     "end": 285,
+     "section": 3,
+     "words": 33610,
+     "firstWords": "THE Weather was very serene, the Air extreamly clear, the Moon was",
+     "titleBlocks": [
+      112
+     ]
+    },
+    {
+     "slug": "03-part-iii",
+     "num": "III",
+     "title": "Part III",
+     "heading": 286,
+     "start": 288,
+     "end": 418,
+     "section": 8,
+     "words": 17762,
+     "firstWords": "THE Third Heaven of the World of Descartes, is the same with",
+     "titleBlocks": [
+      287
+     ]
+    },
+    {
+     "slug": "04-part-iv",
+     "num": "IV",
+     "title": "Part IV",
+     "heading": 419,
+     "start": 421,
+     "end": 530,
+     "section": 11,
+     "words": 14958,
+     "firstWords": "MY Soul thus seated on the Pineal Gland of my Brain, as",
+     "titleBlocks": [
+      420
+     ]
+    },
+    {
+     "slug": "05-index",
+     "num": "Index",
+     "title": "The Index",
+     "heading": 531,
+     "start": 532,
+     "end": 618,
+     "section": 15,
+     "words": 1299,
+     "firstWords": "Index to Part I."
+    }
+   ],
+   "structure": {
+    "sha256": "98134e61fb539ed74ba753aecf4850159266b57f7142484543ed8cc7c3f7f231",
+    "source": "data/structured/daniel-voyage-to-the-world-of-cartesius-ia-daniel-cartesius-1692-ne.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      6,
+      "heading"
+     ],
+     [
+      14,
+      "chapter"
+     ],
+     [
+      17,
+      "chapter"
+     ],
+     [
+      24,
+      "chapter"
+     ],
+     [
+      26,
+      "chapter"
+     ],
+     [
+      27,
+      "heading"
+     ],
+     [
+      111,
+      "chapter"
+     ],
+     [
+      112,
+      "heading"
+     ],
+     [
+      286,
+      "chapter"
+     ],
+     [
+      287,
+      "heading"
+     ],
+     [
+      419,
+      "chapter"
+     ],
+     [
+      420,
+      "heading"
+     ],
+     [
+      531,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

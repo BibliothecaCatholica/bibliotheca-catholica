@@ -10,7 +10,7 @@ function wanted(req,url){
   if(req.method!=='GET'||req.headers.has('range'))return false;
   if(url.origin===TEXTS)return true;
   if(url.origin!==self.location.origin)return false;
-  return !/^\/(downloads|data\/audio|pagefind)\//.test(url.pathname)&&!/\.(mp3|m4a|m4b|ogg|epub|pdf)$/i.test(url.pathname);
+  return !/^\/(downloads|data\/audio|pagefind|api)\//.test(url.pathname)&&!/\.(mp3|m4a|m4b|ogg|epub|pdf)$/i.test(url.pathname);
 }
 function trim(cache){return cache.keys().then(function(ks){if(ks.length<=MAX)return;return Promise.all(ks.slice(0,ks.length-MAX).map(function(k){return cache.delete(k)}))})}
 function refreshSaved(req,copy){caches.open(SAVED).then(function(c){return c.match(req).then(function(hit){if(hit)return c.put(req,copy)})}).catch(function(){})}

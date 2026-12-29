@@ -130,7 +130,7 @@ def magisterium_vs_chatgpt_html():
      '<tr><td>Built for</td><td>Questions about Catholic teaching, answered from Church documents</td><td>General conversation, writing, and analysis</td></tr>'
      '<tr><td>Citations</td><td>Shows the sources behind an answer</td><td>Depends on the request; references can be wrong, so check each one</td></tr>'
      '<tr><td>Good for</td><td>Finding where the Church taught on a subject, and which documents to read</td><td>Drafting outlines, summaries, and language help</td></tr>'
-     '<tr><td>Cost</td><td>Free to start; a Pro subscription is available, and readers using our link may get a discount of up to 25%</td><td>Free tier and paid plans</td></tr>'
+     '<tr><td>Cost</td><td>Free to start; a Pro subscription is available, and readers using our link get 25% off their first invoice (annual plans save the most)</td><td>Free tier and paid plans</td></tr>'
      '<tr><td>Try it</td><td>'+_mag_link('Magisterium AI','comparison_table','vs_chatgpt_table')+'</td><td>From OpenAI</td></tr>'
      '</tbody></table>'
      '<h2>Can an AI tool get a Summa or council citation wrong?</h2>'

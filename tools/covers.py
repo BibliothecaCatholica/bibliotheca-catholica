@@ -51,9 +51,18 @@ def title_lines(title, caps=True):
     t = title.upper() if caps else title
     n = len(t)
     size = (66 if n <= 12 else 60 if n <= 20 else 52 if n <= 32 else 46) if caps else (84 if n <= 12 else 72 if n <= 20 else 62 if n <= 32 else 54)
-    per = max(8, int(W * 0.74 / (size * (0.6 if caps else 0.47))))
-    lines = wrap(t, per)[:5]
-    return lines, size, size * 1.1
+    em = 0.6 if caps else 0.47
+    per = max(8, int(W * 0.74 / (size * em)))
+    lines = wrap(t, per)
+    # A single long word (LUTHERO-CALVINICUM) is first broken after its hyphen, then, if a line still runs past the frame,
+    # the type is made smaller until every line fits inside the inner border (about 470 of the 520 px between the rules).
+    if any(len(l) > per for l in lines):
+        lines = wrap(t.replace('-', '-\u2060 '), per)
+        lines = [l.replace('\u2060', '').replace('- ', '-') for l in lines]
+        spacing = 3 if caps else 0
+        while size > 28 and max(len(l) for l in lines) * (size * em + spacing) > 470:
+            size -= 2
+    return lines[:5], size, size * 1.1
 
 
 def title_svg(lines, size, lh, cx, first_baseline, color, caps=True):

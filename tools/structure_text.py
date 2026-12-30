@@ -146,7 +146,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
                   ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
-                  ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
+                  ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2-r2'),
                   # Chapter maps batch 12 (December 18, 2026)
                   ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft-r2'),
                   # Chapter maps batch 13 (December 18, 2026)
@@ -194,7 +194,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Parochial and Plain Sermons, Volume VII (ia-parochialplainse07newm), 17 parts.
                   ('parochial-plain-sermons-vii', 'ia-parochialplainse07newm'),
                   # auto_map draft (December 21, 2026): An Explanation of the Baltimore Catechism of Christian Doctrine (ia-explanationofbal00kink), 48 parts.
-                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r2'),
+                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r3'),
                   # auto_map draft (December 21, 2026): The Decrees of the Vatican Council (ia-thedecreesofthe00unknuoft), 4 parts.
                   ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft-r2'),
                   # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.
@@ -250,6 +250,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
                   ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft-r2'),
                   ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
+                  ('plotinus-nature-of-the-soul-mackenna', 'ia-onnatureofsoulbe0003plot'),
                   ('hannay-wisdom-of-the-desert', 'ia-wisdomofdesert00birmrich'),
                   ('roper-life-of-sir-thomas-more', 'ia-lifeofsirthomasm00ropeuoft'),
                   ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),
@@ -278,6 +279,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('vie-de-saint-raymond-de-pennafort', 'ia-viedesaintraymon0000cons-ne'),
                   # Hand-made map (December 24, 2026): Le bienheureux Raymond de Capoue (ia-lebienheureuxray00corm-ne), 12 parts.
                   ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
+                  # Hand-made map (December 30, 2026): Lettere di Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), 33 letters and the Osservazioni.
+                  ('lettere-giovanni-dalle-celle', 'ia-bub_gb_Y29JAAAAMAAJ-ne'),
                   # auto_map draft (December 28, 2026): Letters to a Sceptic on Religious Matters (ia-letterstoascepti00balmuoft-ne), 25 parts.
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
@@ -303,6 +306,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('visits-to-the-most-holy-sacrament', 'ia-visitstothemosth00liguuoft'),
                   # Hand-made map (December 30, 2026): The Crown of Sorrow (ia-thecrownofsorrow00gooduoft), the Harmony and 52 meditations.
                   ('crown-of-sorrow', 'ia-thecrownofsorrow00gooduoft'),
+                  # auto_map draft (December 30, 2026): The Faith of Our Fathers (ia-thefaithofourfathers), 33 parts.
+                  ('faith-of-our-fathers', 'ia-thefaithofourfathers'),
+                  # auto_map draft (December 30, 2026): The Excellence of the Rosary (ia-theexcellenceoft00frinuoft), 11 parts.
+                  ('excellence-of-the-rosary', 'ia-theexcellenceoft00frinuoft'),
+                  # auto_map draft (December 30, 2026): The Sacrament of Friendship (ia-sacramentoffrien00schuuoft), 13 parts.
+                  ('sacrament-of-friendship', 'ia-sacramentoffrien00schuuoft'),
+                  # Hand-made map (December 30, 2026): Little Book of Eternal Wisdom (ia-littlebookofeter00seusiala-nb2).
+                  ('little-book-of-eternal-wisdom', 'ia-littlebookofeter00seusiala-nb2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

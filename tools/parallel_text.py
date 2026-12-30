@@ -595,6 +595,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'le-bienheureux-raymond-de-capoue', 'original': 'ia-lebienheureuxray00corm-ne', 'lang': 'fr',
         'la_label': 'Imprimerie Vaticane, Rome, 1899',
     },
+    'ia-bub_gb_Y29JAAAAMAAJ-ne-en': {
+        'kind': 'translation', 'work': 'lettere-giovanni-dalle-celle', 'original': 'ia-bub_gb_Y29JAAAAMAAJ-ne', 'lang': 'it',
+        'la_label': 'Tipografia dei classici sacri, Roma, 1845',
+    },
 }
 
 

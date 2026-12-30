@@ -1333,7 +1333,9 @@ def main():
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'+study_partner.contextual_cta('search_helper')
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['councils/subjects']=(council_subjects.TITLE+' · Bibliotheca Catholica',council_subjects.DESC,crumb_html(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,''))+council_subjects.body(),[crumbs(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,'councils/subjects/'))])
-    out['magisterium/trinity']=(council_subjects.PAGE_TITLE+' · Church Documents · Bibliotheca Catholica',council_subjects.PAGE_DESC,crumb_html(('Church Documents','magisterium/'),(council_subjects.PAGE_TITLE,''))+council_subjects.page_body(),[crumbs(('Church Documents','magisterium/'),(council_subjects.PAGE_TITLE,'magisterium/trinity/'))])
+    for _pg in council_subjects.page_ids():
+        _m=council_subjects.page_meta(_pg)
+        out['magisterium/'+_pg]=(_m['title']+' · Church Documents · Bibliotheca Catholica',_m['desc'],crumb_html(('Church Documents','magisterium/'),(_m['title'],''))+council_subjects.page_body(_pg),[crumbs(('Church Documents','magisterium/'),(_m['title'],'magisterium/'+_pg+'/'))])
     # Search inside the hosted texts (scripts/text-search.js; the index is data/search/ from tools/build_text_search.py).
     n_ed=sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))
     ts=(head('Search the reading room','Search inside the texts','Find a word or phrase in the '+str(n_ed)+' editions hosted here. Put a phrase in quotation marks to find it exactly. Each result opens the book at that paragraph.')

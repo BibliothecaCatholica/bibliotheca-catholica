@@ -3065,7 +3065,7 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 /* Church Documents page: a full-width painting on black, then the title and the passages (Dec 30, 2026) */
 .cd-hero{padding-top:22px;margin:0 0 0 calc(50% - 50vw);width:100vw;max-width:none;background:var(--ox)}
 .cd-hero picture,.cd-hero img{display:block;width:100%;height:auto}
-.cd-hero img{margin:0 auto;mix-blend-mode:lighten}
+.cd-hero img{margin:0 auto}
 .cd-hero.cd-a img{width:auto;max-width:100%;max-height:84vh}
 @media(max-width:720px){.cd-hero img{width:100%!important;max-height:none!important}}
 main:has(.cd-hero){padding-top:0}

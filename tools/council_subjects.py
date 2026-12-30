@@ -230,7 +230,7 @@ def body():
 # --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
 LATIN_MIN = 5   # the switch appears only when at least this many passages have their Latin (Micah via the coordinator, Dec 30: a switch that works for one in six would feel broken)
 PAGE_TITLE = 'The Trinity'
-PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, each linked to its place in our hosted text.'
+PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, from Nicaea to 1566.'
 VARIANT = 'a'
 PAGE_CREDIT = 'Hendrik van Balen, The Trinity, about 1620. The Cleveland Museum of Art (1996.26). CC0.'
 PAGE_ALT = 'The Trinity by Hendrik van Balen: God the Father in gold and red holds the dead Christ, with the dove in a burst of light above and angels bearing the instruments of the Passion.'

@@ -48,7 +48,7 @@ class Councils(unittest.TestCase):
     def test_linked_from_church_documents_and_footer_not_nav(self):
         mag=(ROOT/'magisterium/index.html').read_text();main=mag[mag.index('<main'):]
         self.assertIn(councils_page.MAGISTERIUM_LINK,main)
-        self.assertLess(main.index('href="/councils/"'),main.index('<ul>'))  # before the resource list
+        self.assertLess(main.index('href="/councils/"'),main.index('class="cd-hosted"'))  # before the hosted documents
         app=(ROOT/'app.js').read_text()
         self.assertIn("if(k==='magisterium')h+='"+councils_page.MAGISTERIUM_LINK+"'",app)
         self.assertRegex(app,r"return path==='councils'\|\|")

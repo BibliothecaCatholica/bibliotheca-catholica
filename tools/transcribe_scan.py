@@ -401,8 +401,14 @@ def page_set(stem, names):
     return {} if found == '_jp2.zip' else {'images': found[1:4], 'archive': found[5:]}
 
 
+class NotCached(Exception):
+    """BIB_NO_FETCH is set and this scan's archive reading is not in the cache: a report run lists the book and goes on."""
+
+
 def fetch(ia, cache):
     p = Path(cache) / f'{ia}_djvu.xml'
+    if not p.exists() and os.environ.get('BIB_NO_FETCH'):
+        raise NotCached(ia)  # a trial run over cached reads must never go to the network
     if not p.exists():
         meta = json.loads(get(f'https://archive.org/metadata/{ia}'))
         assert not meta['metadata'].get('access-restricted-item'), f'{ia}: lending-only scan'
@@ -1382,14 +1388,37 @@ PAGE_GAP = 70  # words: the longest stretch of one leaf's reading that may be ab
 PAGE_GAP_LOST = 60  # of those, how many must be absent (running heads and a stray margin word do not make a passage)
 
 
-def looping(words, least=150):
-    """True when a leaf's reading is a loop: one word, or one run of four words, makes up half or more of at least
-    `least` words (OCR-2 on December 29, 2026: "I" 3,632 times; "S. M. W. K. R. Y." 663 times)."""
-    if len(words) < least:
-        return False
-    top = collections.Counter(words).most_common(1)[0][1]
-    four = collections.Counter(zip(words, words[1:], words[2:], words[3:])).most_common(1)[0][1]
-    return top >= 0.5 * len(words) or 4 * four >= 0.5 * len(words)
+def loop_run(words, longest_period=40):
+    """The longest stretch of words that only repeats itself: w[i] == w[i + p] without a break, for some period p up to
+    `longest_period` ("I I I I", "the first of the first of", or one sentence over and over: OCR-2 gave a sentence of
+    Bonaventure 529 times). A genealogy ("which was the son of Amos, which was the son of
+    Naum") breaks at every name, so it is no loop."""
+    best = 0
+    for p in range(1, longest_period + 1):
+        run = 0
+        for i in range(len(words) - p):
+            run = run + 1 if words[i] == words[i + p] else 0
+            if run > best:
+                best = run
+    return best
+
+
+def counting_run(words):
+    """The longest run of bare numbers in a row (OCR-2 on a preface page, December 30, 2026: "637 638 639 640 ..." for 700 words)."""
+    best = run = 0
+    for w in words:
+        run = run + 1 if w.isdigit() else 0
+        best = max(best, run)
+    return best
+
+
+LOOP_RUN = 40  # words of pure repetition, or of bare numbers in a row, that make a reading (or the output) a loop
+
+
+def looping(words, least=LOOP_RUN):
+    """True when a reading holds a loop: `least` words or more that only repeat themselves, or that many bare numbers in a row
+    (OCR-2 on December 29, 2026: "I" 3,632 times; "S. M. W. K. R. Y." 663 times). Twenty "Amen"s are not a loop."""
+    return len(words) > least and (loop_run(words) >= least or counting_run(words) >= least)
 
 
 def page_faults(e, readings, out):
@@ -1397,10 +1426,12 @@ def page_faults(e, readings, out):
     scheduled with all of printed page 232 absent, and 633 pages in books that passed had a looped or empty OCR-2 reading).
     readings: {engine: [(leaf, words_key of that engine's reading)]}. A leaf is at fault when
       'missing': an engine read a passage there, PAGE_GAP words long, of which PAGE_GAP_LOST or more are not in the output;
-      'loop': an engine's reading of it is a loop and no other engine read 40 words or more there (nothing vouches for the page).
-    A looped reading is never a witness for 'missing'. Leaves the spec explains are left out: blankLeaves, omitted leaves, and
-    acceptedPageFaults (checked on the page image: an index, an advertisement, a table). No check is made where the text is
-    cut on purpose (startsWith, endsWith, canonsOnly), as in completeness()."""
+      'loop': the output itself holds a loop (the looped reading was used). Its leaf is the first whose reading loops, or -1.
+    A reading that holds a loop is never a witness for 'missing', and a looped reading alone is no fault: tried on the PC over
+    495 books on December 30, 2026, such leaves were blank pages and plates the engine had filled with repetition, while the
+    output was sound. Bare numbers are not counted as lost words. Leaves the spec explains are left out: blankLeaves, omitted
+    leaves, and acceptedPageFaults (checked on the page image: an index, an advertisement, a table). No check is made where
+    the text is cut on purpose (startsWith, endsWith, canonsOnly), as in completeness()."""
     if any(e.get(k) for k in ('startsWith', 'endsWith', 'canonsOnly')):
         return []
     skip = set(e.get('blankLeaves', [])) | set(e.get('acceptedPageFaults', []))
@@ -1421,15 +1452,17 @@ def page_faults(e, readings, out):
         sound = {k: w for k, w in by_leaf[leaf].items() if k not in loops}
         hit = None
         for engine, w in sorted(sound.items()):
+            w = [x for x in w if not x.isdigit()]  # page, verse and note numbers are not the passage
             if len(w) >= PAGE_GAP_LOST:
                 lost = lost_words(w, '', window=PAGE_GAP, trigrams=trigrams)
                 if lost >= PAGE_GAP_LOST:
                     hit = {'leaf': leaf, 'kind': 'missing', 'engine': engine, 'words': lost}
                     break
-        if not hit and loops and not any(len(w) >= 40 for w in sound.values()):
-            hit = {'leaf': leaf, 'kind': 'loop', 'engine': sorted(loops)[0], 'words': len(by_leaf[leaf][sorted(loops)[0]])}
         if hit:
             faults.append(hit)
+    if loop_run(out_words) >= LOOP_RUN:  # numbers in a row are not judged in the output: an index or a table has them
+        first = next((leaf for leaf in sorted(by_leaf) if any(looping(w) for w in by_leaf[leaf].values())), -1)
+        faults.append({'leaf': first, 'kind': 'loop', 'engine': 'output', 'words': loop_run(out_words)})
     return faults
 
 

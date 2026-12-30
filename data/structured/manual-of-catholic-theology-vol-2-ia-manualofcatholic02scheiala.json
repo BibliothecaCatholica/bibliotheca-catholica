@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-manualofcatholic02scheiala.txt",
-  "sha256": "bf641c088b7942f2a9c9823d708375adc4d6a3a17242f12d3230d08462fe6cca",
-  "blocks": 1946,
+  "sha256": "98163c0ac1ab4823ec0b2b3efe31df9931f48bac78ad47d37a0251dfeccb5847",
+  "blocks": 1952,
   "bodyStart": 5,
-  "bodyEnd": 1944
+  "bodyEnd": 1950
  },
  "source": "chapter map (tools/text_pages.py), 37 chapters",
  "blocks": [
@@ -133,99 +133,99 @@
    "role": "chapter"
   },
   {
-   "block": 828,
+   "block": 834,
    "role": "chapter"
   },
   {
-   "block": 829,
+   "block": 835,
    "role": "heading"
   },
   {
-   "block": 896,
+   "block": 902,
    "role": "chapter"
   },
   {
-   "block": 897,
+   "block": 903,
    "role": "heading"
   },
   {
-   "block": 941,
+   "block": 947,
    "role": "chapter"
   },
   {
-   "block": 943,
+   "block": 949,
    "role": "chapter"
   },
   {
-   "block": 944,
+   "block": 950,
    "role": "heading"
   },
   {
-   "block": 948,
+   "block": 954,
    "role": "chapter"
   },
   {
-   "block": 983,
+   "block": 989,
    "role": "chapter"
   },
   {
-   "block": 984,
+   "block": 990,
    "role": "heading"
   },
   {
-   "block": 1001,
+   "block": 1007,
    "role": "chapter"
   },
   {
-   "block": 1108,
+   "block": 1114,
    "role": "chapter"
   },
   {
-   "block": 1143,
+   "block": 1149,
    "role": "chapter"
   },
   {
-   "block": 1194,
+   "block": 1200,
    "role": "chapter"
   },
   {
-   "block": 1195,
+   "block": 1201,
    "role": "heading"
   },
   {
-   "block": 1198,
+   "block": 1204,
    "role": "chapter"
   },
   {
-   "block": 1257,
+   "block": 1263,
    "role": "chapter"
   },
   {
-   "block": 1300,
+   "block": 1306,
    "role": "chapter"
   },
   {
-   "block": 1323,
+   "block": 1329,
    "role": "chapter"
   },
   {
-   "block": 1559,
+   "block": 1565,
    "role": "chapter"
   },
   {
-   "block": 1644,
+   "block": 1650,
    "role": "chapter"
   },
   {
-   "block": 1693,
+   "block": 1699,
    "role": "chapter"
   },
   {
-   "block": 1754,
+   "block": 1760,
    "role": "chapter"
   },
   {
-   "block": 1840,
+   "block": 1846,
    "role": "chapter"
   }
  ],
@@ -248,7 +248,7 @@
   },
   {
    "num": "I",
-   "title": "Book IV, Chapter I: Sin",
+   "title": "Sin",
    "heading": 132,
    "start": 133,
    "end": 168,
@@ -256,7 +256,7 @@
   },
   {
    "num": "II",
-   "title": "Book IV, Chapter II: The Fall of the Angels",
+   "title": "The Fall of the Angels",
    "heading": 169,
    "start": 170,
    "end": 178,
@@ -264,7 +264,7 @@
   },
   {
    "num": "III",
-   "title": "Book IV, Chapter III: The Fall of Man",
+   "title": "The Fall of Man",
    "heading": 179,
    "start": 180,
    "end": 229,
@@ -288,7 +288,7 @@
   },
   {
    "num": "I",
-   "title": "Book V, Part I, Chapter I: The Conditions of Redemption",
+   "title": "The Conditions of Redemption",
    "heading": 238,
    "start": 241,
    "end": 254,
@@ -296,7 +296,7 @@
   },
   {
    "num": "II",
-   "title": "Book V, Part I, Chapter II: The Preparation for Redemption",
+   "title": "The Preparation for Redemption",
    "heading": 255,
    "start": 256,
    "end": 268,
@@ -304,7 +304,7 @@
   },
   {
    "num": "I",
-   "title": "Book V, Part II, Chapter I: The Dogma of the Redeemer",
+   "title": "The Dogma of the Redeemer",
    "heading": 269,
    "start": 270,
    "end": 357,
@@ -312,7 +312,7 @@
   },
   {
    "num": "II",
-   "title": "Book V, Part II, Chapter II: The Constitution of Christ",
+   "title": "The Constitution of Christ",
    "heading": 358,
    "start": 360,
    "end": 405,
@@ -320,7 +320,7 @@
   },
   {
    "num": "III",
-   "title": "Book V, Part II, Chapter III: The Attributes of Christ in General",
+   "title": "The Attributes of Christ in General",
    "heading": 406,
    "start": 409,
    "end": 500,
@@ -328,7 +328,7 @@
   },
   {
    "num": "III-B",
-   "title": "Book V, Part II, Chapter III: The Supernatural Attributes of Christ’s Humanity",
+   "title": "The Supernatural Attributes of Christ’s Humanity",
    "heading": 501,
    "start": 503,
    "end": 584,
@@ -336,7 +336,7 @@
   },
   {
    "num": "III-C",
-   "title": "Book V, Part II, Chapter III: States and Principal Mysteries of Christ’s Human Life",
+   "title": "States and Principal Mysteries of Christ’s Human Life",
    "heading": 585,
    "start": 587,
    "end": 625,
@@ -344,7 +344,7 @@
   },
   {
    "num": "I",
-   "title": "Book V, Part III, Chapter I: Work of the Redeemer",
+   "title": "Work of the Redeemer",
    "heading": 626,
    "start": 629,
    "end": 668,
@@ -352,7 +352,7 @@
   },
   {
    "num": "II",
-   "title": "Book V, Part III, Chapter II: Functions of the Redeemer",
+   "title": "Functions of the Redeemer",
    "heading": 669,
    "start": 670,
    "end": 702,
@@ -368,162 +368,162 @@
   },
   {
    "num": "I",
-   "title": "Book VI, Chapter I: Grace the Principle of Regeneration",
+   "title": "Grace the Principle of Regeneration",
    "heading": 756,
    "start": 757,
-   "end": 827,
-   "words": 6352
+   "end": 833,
+   "words": 6710
   },
   {
    "num": "II",
-   "title": "Book VI, Chapter II: Justification",
-   "heading": 828,
-   "start": 830,
-   "end": 895,
+   "title": "Justification",
+   "heading": 834,
+   "start": 836,
+   "end": 901,
    "words": 6348
   },
   {
    "num": "III",
-   "title": "Book VI, Chapter III: Order and Economy of Grace in God’s Providence",
-   "heading": 896,
-   "start": 898,
-   "end": 940,
+   "title": "Order and Economy of Grace in God’s Providence",
+   "heading": 902,
+   "start": 904,
+   "end": 946,
    "words": 6250
   },
   {
    "num": "Book VII",
    "title": "Book VII: The Church and the Sacraments, Introduction",
-   "heading": 941,
-   "start": 942,
-   "end": 942,
+   "heading": 947,
+   "start": 948,
+   "end": 948,
    "words": 40
   },
   {
    "num": "Part I",
    "title": "Book VII, Part I: The Church",
-   "heading": 943,
-   "start": 945,
-   "end": 947,
+   "heading": 949,
+   "start": 951,
+   "end": 953,
    "words": 300
   },
   {
    "num": "I",
-   "title": "Book VII, Part I, Chapter I: The Preparation for the Church",
-   "heading": 948,
-   "start": 949,
-   "end": 982,
+   "title": "The Preparation for the Church",
+   "heading": 954,
+   "start": 955,
+   "end": 988,
    "words": 4581
   },
   {
    "num": "II",
-   "title": "Book VII, Part I, Chapter II: The Institution and Constitution of the Church",
-   "heading": 983,
-   "start": 985,
-   "end": 1000,
+   "title": "The Institution and Constitution of the Church",
+   "heading": 989,
+   "start": 991,
+   "end": 1006,
    "words": 2408
   },
   {
    "num": "III",
-   "title": "Book VII, Part I, Chapter III: The Primacy of St. Peter",
-   "heading": 1001,
-   "start": 1002,
-   "end": 1107,
+   "title": "The Primacy of St. Peter",
+   "heading": 1007,
+   "start": 1008,
+   "end": 1113,
    "words": 9877
   },
   {
    "num": "IV",
-   "title": "Book VII, Part I, Chapter IV: The Primacy of the Roman Pontiff",
-   "heading": 1108,
-   "start": 1109,
-   "end": 1142,
+   "title": "The Primacy of the Roman Pontiff",
+   "heading": 1114,
+   "start": 1115,
+   "end": 1148,
    "words": 5047
   },
   {
    "num": "V",
-   "title": "Book VII, Part I, Chapter V: The Properties and Marks of the Church",
-   "heading": 1143,
-   "start": 1144,
-   "end": 1193,
+   "title": "The Properties and Marks of the Church",
+   "heading": 1149,
+   "start": 1150,
+   "end": 1199,
    "words": 6886
   },
   {
    "num": "Part II",
    "title": "Book VII, Part II: The Sacraments",
-   "heading": 1194,
-   "start": 1196,
-   "end": 1197,
+   "heading": 1200,
+   "start": 1202,
+   "end": 1203,
    "words": 138
   },
   {
    "num": "I",
-   "title": "Book VII, Part II, Chapter I: The Sacraments Generally",
-   "heading": 1198,
-   "start": 1199,
-   "end": 1256,
+   "title": "The Sacraments Generally",
+   "heading": 1204,
+   "start": 1205,
+   "end": 1262,
    "words": 7142
   },
   {
    "num": "II",
-   "title": "Book VII, Part II, Chapter II: Baptism",
-   "heading": 1257,
-   "start": 1258,
-   "end": 1299,
+   "title": "Baptism",
+   "heading": 1263,
+   "start": 1264,
+   "end": 1305,
    "words": 5699
   },
   {
    "num": "III",
-   "title": "Book VII, Part II, Chapter III: Confirmation",
-   "heading": 1300,
-   "start": 1301,
-   "end": 1322,
+   "title": "Confirmation",
+   "heading": 1306,
+   "start": 1307,
+   "end": 1328,
    "words": 2877
   },
   {
    "num": "IV",
-   "title": "Book VII, Part II, Chapter IV: The Holy Eucharist",
-   "heading": 1323,
-   "start": 1324,
-   "end": 1558,
+   "title": "The Holy Eucharist",
+   "heading": 1329,
+   "start": 1330,
+   "end": 1564,
    "words": 23433
   },
   {
    "num": "VI",
-   "title": "Book VII, Part II, Chapters VI and VII: Penance and Extreme Unction",
-   "heading": 1559,
-   "start": 1560,
-   "end": 1643,
+   "title": "Penance and Extreme Unction",
+   "heading": 1565,
+   "start": 1566,
+   "end": 1649,
    "words": 11196
   },
   {
    "num": "VIII",
-   "title": "Book VII, Part II, Chapter VIII: Holy Order",
-   "heading": 1644,
-   "start": 1645,
-   "end": 1692,
+   "title": "Holy Order",
+   "heading": 1650,
+   "start": 1651,
+   "end": 1698,
    "words": 5859
   },
   {
    "num": "IX",
-   "title": "Book VII, Part II, Chapter IX: Matrimony",
-   "heading": 1693,
-   "start": 1694,
-   "end": 1753,
+   "title": "Matrimony",
+   "heading": 1699,
+   "start": 1700,
+   "end": 1759,
    "words": 8561
   },
   {
    "num": "Book VIII",
    "title": "Book VIII: The Last Things",
-   "heading": 1754,
-   "start": 1755,
-   "end": 1839,
+   "heading": 1760,
+   "start": 1761,
+   "end": 1845,
    "words": 10493
   },
   {
    "num": "Index",
    "title": "Index",
-   "heading": 1840,
-   "start": 1841,
-   "end": 1944,
+   "heading": 1846,
+   "start": 1847,
+   "end": 1950,
    "words": 2442
   }
  ],

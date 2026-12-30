@@ -20,7 +20,7 @@
     }
   ],
   "method": "Two readings of every page: Tesseract on the Internet Archive page images (positional) and the archive.org plain-text OCR, merged by word alignment; about 3,200 differences between two readings were settled by AI readers looking at whole-line crops of the page image (ledger in docs/research/scheeben-manual-2-2026-12-30/). Margin notes (short labels printed beside the text), running heads and page numbers were removed by their position on the page; the margin notes are kept in a separate list. Then tools/transcribe_scan.py: paragraphs from the scan, words rejoined across line breaks, unique known-word OCR repairs recorded. Title page read from the image; dotted leaders in the printed contents cleaned by rule. 1086 unread names, Latin and Greek forms were checked against the page images and are listed in verifiedWords; garbled forms were corrected from the page image (pageCorrections). The scan's covers, colour card and library stamps (leaves 0-7 and 583-591) are not part of the text.",
-  "words": 203202,
+  "words": 203560,
   "unknownWords": 149,
   "readRate": 0.9993,
   "flaggedBlocks": 80,
@@ -627,18 +627,18 @@
     }
   ],
   "text": "data/texts/ia-manualofcatholic02scheiala.txt",
-  "sha256": "bf641c088b7942f2a9c9823d708375adc4d6a3a17242f12d3230d08462fe6cca",
+  "sha256": "98163c0ac1ab4823ec0b2b3efe31df9931f48bac78ad47d37a0251dfeccb5847",
   "checked": "2026-12-30",
   "readGate": {
     "gate": 0.995,
-    "words": 203202,
+    "words": 203560,
     "unknown": 149,
     "readRate": 0.9993,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "Tesseract on archive.org page images, merged with archive.org plain-text OCR",
     "scripts": {
       "latin": {
-        "words": 201972,
+        "words": 202330,
         "unread": 143,
         "readRate": 0.9993
       },
@@ -658,7 +658,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 202209,
+        "words": 202567,
         "unread": 1825,
         "readByList": 0,
         "readRate": 0.991
@@ -6326,6 +6326,14 @@
       "old": "dotted-leader garble",
       "new": "removed runs of junk tokens (142)",
       "reader": "rule (script)"
+    },
+    {
+      "leaf": 248,
+      "page": "232",
+      "old": "(whole page missing from the text)",
+      "new": "about 340 words restored from the page image and the archive text; three engine slips fixed",
+      "count": 1,
+      "reader": "Claude, read against the page image (ocr-audit 2026-12-30)"
     }
   ]
 }

@@ -15,6 +15,7 @@ ORDER = [
  ('francis-of-assisi','assets/saint-art/francis-rubens.webp'),
  ('augustine-of-hippo','assets/saint-art/augustine-pianca.webp'),
  ('teresa-of-avila','assets/saint-art/teresa-ribera.webp'),
+ ('joan-of-arc','assets/saint-wall/src/bastien-lepage-joan.webp'),
  ('michael-the-archangel','assets/prayer-cards/michael-reni.webp'),
  ('mary-magdalene','assets/saint-art/mary-magdalene-la-tour.webp'),
  ('peter-the-apostle','assets/saint-art/peter-ribera.webp'),
@@ -46,7 +47,11 @@ ORDER = [
 ]
 
 # the Batoni oval sits on a flat oxblood field; the wall tile is the picture inside the oval
-BOX = {'catherine-of-siena': (452, 241, 1043, 1009)}
+BOX = {'catherine-of-siena': (425, 150, 1070, 1050)}
+
+# Focal points for the 5:7 arch crop: (x, y) as fractions of the picture, where the face or centre of interest sits.
+# Defaults: x 0.5, y from the saint's page position. No head, hand or halo should be cut by the curve.
+FOCUS = {}
 
 def build():
     art = json.load(open(ROOT / 'data/saints-art.json'))
@@ -61,20 +66,23 @@ def build():
         im = Image.open(src).convert('RGB')
         if sid in BOX: im = im.crop(BOX[sid])
         w, h = im.size
-        focus = 0.3
-        if sid in art and art[sid]['img'] in rel and sid not in BOX:
-            try: focus = float(art[sid]['pos'].split()[1].rstrip('%')) / 100
-            except Exception: pass
-        # keep each tile between 0.8 and 1.35 tall for its width so the wall stays calm
-        ratio = min(max(h / w, 0.8), 1.35)
-        ch = int(round(w * ratio))
-        if ch < h:
-            top = int(round((h - ch) * focus)); im = im.crop((0, top, w, top + ch))
-        elif ch > h:  # very wide picture: crop the sides, keep centre
-            cw = int(round(h / ratio)); left = (w - cw) // 2; im = im.crop((left, 0, left + cw, h))
-        im = im.resize((TILE_W, int(round(TILE_W * im.size[1] / im.size[0]))), Image.LANCZOS)
+        fx, fy = FOCUS.get(rel, FOCUS.get(sid, (0.5, None)))
+        if fy is None:
+            fy = 0.3
+            if sid in art and art[sid]['img'] in rel and sid not in BOX:
+                try: fy = float(art[sid]['pos'].split()[1].rstrip('%')) / 100
+                except Exception: pass
+        # crop to 5:7 (the arch), keeping the focal point inside the window
+        tw = h * 5 / 7
+        if tw <= w:   # wider than the arch: crop the sides around fx
+            cw, ch = int(round(tw)), h
+            left = int(round(min(max(fx * w - cw / 2, 0), w - cw))); top = 0
+        else:         # taller than the arch: crop top and bottom around fy
+            cw, ch = w, int(round(w * 7 / 5))
+            left = 0; top = int(round(min(max(fy * h - ch * 0.38, 0), h - ch)))
+        im = im.crop((left, top, left + cw, top + ch)).resize((TILE_W, int(round(TILE_W * 7 / 5))), Image.LANCZOS)
         name = '%02d-%s.webp' % (n + 1, sid)
-        im.save(OUT / name, 'WEBP', quality=74, method=6)
+        im.save(OUT / name, 'WEBP', quality=76, method=6)
         rows.append({'id': sid, 'img': name, 'w': im.size[0], 'h': im.size[1]})
     (ROOT / 'data/saints-wall.json').write_text(json.dumps({'tiles': rows}, ensure_ascii=False, indent=1) + '\n')
     print(len(rows), 'tiles', sum((OUT / r['img']).stat().st_size for r in rows) // 1024, 'KB')
@@ -84,8 +92,8 @@ def html(rows, names, href, eager=4):
     from html import escape as E
     out = []
     for i, r in enumerate(rows):
-        out.append('<li class="sw-t"><a href="%s" aria-label="%s"><img src="/assets/saint-wall/%s" width="%d" height="%d" alt="" %s decoding="async"><span class="sw-n" aria-hidden="true">%s</span></a></li>' % (
-            E(href(r['id'])), E(names[r['id']]), r['img'], r['w'], r['h'], 'fetchpriority="high"' if i < eager else 'loading="lazy"', E(names[r['id']])))
+        out.append('<li class="sw-t"><a class="sw-arch" href="%s" aria-label="%s"><img src="/assets/saint-wall/%s" width="%d" height="%d" alt="" %s decoding="async"></a><p class="sw-n"><a href="%s" tabindex="-1" aria-hidden="true">%s</a></p></li>' % (
+            E(href(r['id'])), E(names[r['id']]), r['img'], r['w'], r['h'], 'fetchpriority="high"' if i < eager else 'loading="lazy"', E(href(r['id'])), E(names[r['id']])))
     return '<div class="saint-wall-band"><ul class="saint-wall" aria-label="Paintings of the saints">' + ''.join(out) + '</ul></div>'
 
 if __name__ == '__main__':

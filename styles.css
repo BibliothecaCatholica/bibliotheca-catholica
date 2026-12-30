@@ -3062,16 +3062,16 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 }
 @media(max-width:760px){.ch-bar{top:var(--hdr,66px)}}
 
-/* Saints page wall of paintings (Dec 30 2026): large pictures in columns, no captions; a name appears on hover or keyboard focus only. */
-.saint-wall-band{background:#170a0e;margin:var(--s-5,1.5rem) calc(50% - 50vw) 0;padding:14px}
-.saint-wall{list-style:none;margin:0 auto;padding:0;max-width:1180px;column-count:4;column-gap:14px}
-.sw-t{break-inside:avoid;margin:0 0 14px}
-.sw-t a{display:block;position:relative;overflow:hidden;border-radius:3px;background:#1e1015;text-decoration:none;border:0}
-.sw-t img{display:block;width:100%;height:auto}
-.sw-n{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font:600 17px/1.2 var(--serif);color:#f6ecd6;background:linear-gradient(transparent,rgba(23,10,14,.82));opacity:0;transition:opacity .25s}
-@media(hover:hover){.sw-t a:hover .sw-n{opacity:1}}
-.sw-t a:focus-visible{outline:2px solid var(--gold2,#d9b45a);outline-offset:2px}.sw-t a:focus-visible .sw-n{opacity:1}
-@media(max-width:1000px){.saint-wall{column-count:3}}
-@media(max-width:640px){.saint-wall-band{padding:8px}.saint-wall{column-count:2;column-gap:8px}.sw-t{margin-bottom:8px}}
-@media(prefers-reduced-motion:reduce){.sw-n{transition:none}}
-@media(hover:none),(max-width:640px){.sw-t a{overflow:visible;background:none}.sw-t img{border-radius:3px}.sw-n{position:static;display:block;opacity:1;padding:5px 2px 2px;background:none;font:500 15px/1.2 var(--serif);color:#d9c9a8;letter-spacing:.02em}}
+/* Saints page wall of paintings (Dec 30 2026): arched altarpieces in the people gallery's frame (rounded top, thin gold edge, offset hairline), no captions;
+   the saint's name sits under each. Tiles are 5:7 so the arch matches the crop. */
+.saint-wall{list-style:none;margin:var(--s-6,2rem) auto 0;padding:0;max-width:1100px;display:grid;grid-template-columns:repeat(4,1fr);gap:34px 26px}
+.sw-t{margin:0}
+.sw-arch{display:block;aspect-ratio:5/7;border-radius:999px 999px 6px 6px;border:1px solid var(--gold-ink);outline:1px solid var(--line);outline-offset:5px;overflow:hidden;background:#1e1015;text-decoration:none}
+.sw-arch img{display:block;width:100%;height:100%;object-fit:cover}
+.sw-t:hover .sw-arch,.sw-t:focus-within .sw-arch{border-color:var(--rubric);outline-color:var(--rubric)}
+.sw-arch:focus-visible{outline:2px solid var(--gold2,#d9b45a);outline-offset:5px}
+.sw-n{margin:14px 0 0;text-align:center;font:600 19px/1.25 var(--display,var(--serif))}
+.sw-n a{text-decoration:none;color:var(--ink)}
+@media(max-width:1000px){.saint-wall{grid-template-columns:repeat(3,1fr);gap:30px 20px}}
+@media(max-width:640px){.saint-wall{grid-template-columns:repeat(2,1fr);gap:26px 16px}.sw-n{font-size:16px}.sw-arch{outline-offset:3px}}
+.sw-n a{background:none!important;padding-bottom:0!important;text-decoration:none!important}

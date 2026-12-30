@@ -12216,8 +12216,24 @@
       "date": "1928",
       "editions": [
         {
+          "id": "ia-generallyspeakin00ches-r2-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading), corrected",
+          "source": "https://archive.org/details/generallyspeakin00ches",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-30",
+          "note": "First published 1928. Transcribed by Bibliotheca Catholica from the scan of the 1929 printing: running heads and page numbers removed, words rejoined across line breaks, 290 OCR confusions repaired, and 137 paragraphs that keep a word the OCR could not read (99.6% of words read). Not a manual proofread. Corrected edition (November 17, 2026): replaces ia-generallyspeakin00ches. The scanned copy's library stamp was transcribed into the text 20 times, and 161 semicolons were read as the letter j. Second reading (December 17, 2026): re-read from the same scan so that the printed chapter headings are restored; replaces ia-generallyspeakin00ches-r2, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-30): replaces ia-generallyspeakin00ches-r2-ocr2; 347 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Generally Speaking",
+          "text": "data/texts/ia-generallyspeakin00ches-r2-ocr2-r2.txt",
+          "sha256": "c8c7f39194b3dc6210a4e046266bef19f4b5a684fa5c13147b9b0930af1185af",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & Co., 1929) and corrected and corrected"
+        },
+        {
           "id": "ia-generallyspeakin00ches-r2-ocr2",
-          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading)",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/generallyspeakin00ches",
           "language": "English",
           "contributors": [],
@@ -12229,7 +12245,11 @@
           "sourceTitle": "Generally Speaking",
           "text": "data/texts/ia-generallyspeakin00ches-r2-ocr2.txt",
           "sha256": "c51ca58c3fcb3e30aec8ccfc402ea827d9bf90259d63efdb2dee143818cdbfc5",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & Co., 1929) and corrected"
+          "retired": {
+            "date": "2026-12-30",
+            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-generallyspeakin00ches-r2",
@@ -12247,7 +12267,7 @@
           "sha256": "290683ac73ec108ffc0948bfcf5c6ab9e3638b45114c6fb5eb9d805ffe080038",
           "retired": {
             "date": "2026-12-17",
-            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2",
+            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -12267,7 +12287,7 @@
           "sha256": "98895c857d04b76e027c57c6868ee9d06939ea563fcd63665bf6f5fe1d7843b2",
           "retired": {
             "date": "2026-11-17",
-            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2",
+            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2-r2",
             "reason": "The scanned copy's library stamp was transcribed into the text 20 times, and 161 semicolons were read as the letter j. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15222,8 +15242,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-explanationofbal00kink-r3",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected, corrected",
+          "source": "https://archive.org/details/explanationofbal00kink",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "An explanation of the Baltimore catechism of Christian doctrine : for the use of Sunday-school teachers and advanced classes",
+          "text": "data/texts/ia-explanationofbal00kink-r3.txt",
+          "sha256": "8e90697dc4a372e62e265fac7044c0af04c79fefd7f9de62290bf120bacb1285",
+          "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-30): replaces ia-explanationofbal00kink-r2; 1347 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921) and corrected and corrected"
+        },
+        {
           "id": "ia-explanationofbal00kink-r2",
-          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/explanationofbal00kink",
           "language": "English",
           "contributors": [],
@@ -15235,7 +15271,11 @@
           "text": "data/texts/ia-explanationofbal00kink-r2.txt",
           "sha256": "674b1a8953abbffcfa6fdd86ee5af4e8606d9842f1a869abfb07780846e7e794",
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921) and corrected"
+          "retired": {
+            "date": "2026-12-30",
+            "replacedBy": "ia-explanationofbal00kink-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-explanationofbal00kink",
@@ -15253,7 +15293,7 @@
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-explanationofbal00kink-r2",
+            "replacedBy": "ia-explanationofbal00kink-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -17185,6 +17225,63 @@
       ]
     },
     {
+      "id": "lettere-giovanni-dalle-celle",
+      "title": "Lettere del beato Don Giovanni dalle Celle",
+      "author": "Giovanni dalle Celle",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Thirty-three letters of the Vallombrosan monk Giovanni dalle Celle (about 1310 to 1394) and others in his circle, among them Luigi Marsili, Catherine of Siena and Petrarch. The Italian of 1845, with the first English translation we know of beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-24",
+      "date": "1845 (this text from the Rome printing of 1845)",
+      "editions": [
+        {
+          "id": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+          "label": "Transcription of the Internet Archive scan (Rome: Tipografia dei classici sacri, 1845), in Italian",
+          "source": "https://archive.org/details/bub_gb_Y29JAAAAMAAJ",
+          "language": "Italian",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano",
+          "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
+          "sha256": "c8f2720b8399151f980a31002b2a089b8a538168c2edd2f24aec4eb21adf5df3",
+          "note": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano, e d'altri, with the editors' variant notes and the Osservazioni on unusual words (Rome: Tipografia dei classici sacri, 1845). Italian original, read from the Internet Archive scan by the home PC and then corrected: line-end hyphens and a misread apostrophe repaired by script and 76 corrections from the page images, each in the provenance record. A sample of nine random pages read in full against the page images found 11 slips in 1,690 words before those corrections (99.35%); this is a page sample, not a word-list score, and it is not a proofread. Footnote variants sit where the page break fell, sometimes inside the sentence they interrupt; the printed dotted gaps are kept; the editor's preface and Jerome's Latin life of the author (pages 7 to 31) were restored from the scan on December 30, 2026 and checked in full against the page images; the index at the back of the printing is not included. The long runs of dots in Letters XV and XVI (pages 97 to 101) are printed gaps in the book, not lost text; the end of page 101 and the footnotes of pages 97 and 101 that the first read had lost were restored from the page images. A scripted comparison with the archive's text of the same scan found no other lost body text, but about 17 longer editorial footnotes (for example the note on the Cronaca Martiniana on page 123) are missing from this transcription, and the short variant notes are complete only where the PC read kept them.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)"
+        },
+        {
+          "id": "ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from the Lettere of Giovanni dalle Celle (Rome, 1845)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-bub_gb_Y29JAAAAMAAJ-ne (Rome, 1845, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Italian text and Claude Fable 5.2 revised it in a second pass, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names, and length, but no person has reviewed it. No earlier English translation was found: we searched the Internet Archive and the web on Dec 30, 2026; HathiTrust and WorldCat could not be searched from the cloud, and the home PC's searches of both on Dec 24, 2026 found none. The Italian has transcription faults the translation reads through; a few words are marked [unclear].",
+          "sourceTitle": "Letters of Blessed Dom John of the Cells, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)",
+          "translation": {
+            "of": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne-en.txt",
+          "sha256": "7f6fa92266b604e98f720470642e61925eeb09a9e5575c6c07891bb2b21e9ffd"
+        }
+      ]
+    },
+    {
       "id": "hannay-wisdom-of-the-desert",
       "title": "The Wisdom of the Desert",
       "author": "James O. Hannay",
@@ -18111,6 +18208,166 @@
           "sha256": "cdb62a12c231a5f58c686d8897f67269f35de4bdc21d8ac6f88a8ae7f7b52507",
           "note": "Literally translated by the English Dominican Fathers from the latest Leonine edition, First Book (London: Burns Oates & Washbourne Ltd.). The title page prints 1924 and the imprimatur is dated 1923; the library catalogue's 1929 is wrong. Chapters LI and LII are printed as one. Each of the 714 footnotes was tested against two separate machine readings of the page; 19 that neither confirmed keep the first reading, slips and all. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 74,005 words, 99.96% of them known words or checked names by the automatic word check. Our spot check of ten fresh pages found about 99.97% of words right.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, The Summa Contra Gentiles, First Book, literally translated by the English Dominican Fathers (London: Burns Oates & Washbourne, 1924)"
+        }
+      ]
+    },
+    {
+      "id": "faith-of-our-fathers",
+      "title": "The Faith of Our Fathers",
+      "author": "James Gibbons",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Cardinal Gibbons's plain exposition and vindication of the Catholic Church, written for non-Catholics and for Catholics who must answer them: the Church's origin, authority and marks, the Pope, Scripture and tradition, the sacraments, and the common objections. Thirty-one chapters.",
+      "date": "1876 (this printing the 110th edition, after 1917)",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-thefaithofourfathers",
+          "label": "Bibliotheca Catholica edition (New York: P. J. Kenedy & Sons, 110th edition)",
+          "source": "https://archive.org/details/TheFaithOfOurFathers",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Faith of Our Fathers",
+          "text": "data/texts/ia-thefaithofourfathers.txt",
+          "sha256": "b9582898f2b558c43538971c48d7ad73e9cdb04a4793365e86d58617863ecf98",
+          "note": "The One Hundred and Tenth Carefully Revised and Enlarged Edition, with the prefaces of 1876, 1879, 1895 and 1917 (New York: P. J. Kenedy & Sons, printers to the Holy See; copyright 1917 and 1904 John Murphy Company). The title page prints no year of printing; the library catalogue's Baltimore, 1917 is wrong. The printed index is left out for now; see the scan. The scan has a damaged margin on leaves 137 and 138 (printed pages 112 and 113); nine words lost at the edge were supplied from the Project Gutenberg edition of the same book (ebook 27435), each checked against the letters still visible on the page image and logged by page. The comparison tables of the churches and the lists of figures are set one paragraph per printed row. Footnotes are marked [Note: ...]. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 119,173 words, 99.85% of them known words or checked names by the automatic word check. Our final spot check of ten fresh pages found 2 slips in 3,303 words.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from James Gibbons, The Faith of Our Fathers, 110th edition (New York: P. J. Kenedy & Sons, no printing year)"
+        }
+      ]
+    },
+    {
+      "id": "excellence-of-the-rosary",
+      "title": "The Excellence of the Rosary",
+      "author": "M. J. Frings",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Eleven conferences for devotions in honor of the Blessed Virgin, on the Rosary as a whole and on its parts: the Sign of the Cross, the Apostles' Creed, the Glory be, the Our Father and the Hail Mary.",
+      "date": "1912",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-theexcellenceoft00frinuoft",
+          "label": "Bibliotheca Catholica edition (New York: Joseph F. Wagner, 1912)",
+          "source": "https://archive.org/details/theexcellenceoft00frinuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Excellence of the Rosary",
+          "text": "data/texts/ia-theexcellenceoft00frinuoft.txt",
+          "sha256": "5701a79dd2b7f50c3c897100a1ea1a53dd31a4d3df61111d5b84aa718c594f34",
+          "note": "Conferences for sodalities of the Blessed Virgin by the Rev. M. J. Frings (New York: Joseph F. Wagner; copyright 1912; imprimatur of John Cardinal Farley, 19 September 1912). The title page prints no year. The contents give the conferences on the parts of the Rosary their own titles, while the body prints one common heading with the part in brackets; both are left as printed. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 22,570 words, 99.96% of them known words or checked names by the automatic word check. All 75 body pages were read against their page images, and a re-read of eight pages found about 99.9% of words right.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from M. J. Frings, The Excellence of the Rosary (New York: Joseph F. Wagner, 1912)"
+        }
+      ]
+    },
+    {
+      "id": "sacrament-of-friendship",
+      "title": "The Sacrament of Friendship",
+      "author": "Henry C. Schuyler",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Henry Schuyler's book on the Holy Eucharist as the sacrament of Christ's friendship with the soul, in twelve chapters, with the prayer of Saint Thomas Aquinas, Adoro te devote, and a list of illustrations.",
+      "date": "1916",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-sacramentoffrien00schuuoft",
+          "label": "Bibliotheca Catholica edition (Philadelphia: Peter Reilly, 1916)",
+          "source": "https://archive.org/details/sacramentoffrien00schuuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Sacrament of Friendship",
+          "text": "data/texts/ia-sacramentoffrien00schuuoft.txt",
+          "sha256": "7abf370d11e20d73bbbee719f3de6c108725aaff1264b4d9b11fe6d9b86a85ef",
+          "note": "By Henry C. Schuyler, S.T.L. (Philadelphia: Peter Reilly, publisher; copyright 1916; nihil obstat Nevin F. Fisher, imprimatur E. F. Prendergast, Archbishop of Philadelphia, no date printed). Verse is run on as prose lines. The plates are not reproduced; the list of illustrations and the frontispiece caption are kept. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 33,935 words, 99.97% of them known words or checked names by the automatic word check. Every body page was read against its image, and a final spot check found 1 slip in 1,236 words.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Henry C. Schuyler, The Sacrament of Friendship (Philadelphia: Peter Reilly, 1916)"
+        }
+      ]
+    },
+    {
+      "id": "little-book-of-eternal-wisdom",
+      "title": "Little Book of Eternal Wisdom",
+      "author": "Henry Suso",
+      "authorId": "henry-suso",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Blessed Henry Suso's dialogue between the servant and Eternal Wisdom on the sufferings of Christ, the right way to live and die, and a hundred meditations for the hours of the week, with Walter Hilton's Parable of the Pilgrim.",
+      "reviewStatus": "source-checked",
+      "date": "1328 (this printing about 1910)",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-littlebookofeter00seusiala-nb2",
+          "label": "Bibliotheca Catholica edition (Norwood, London: The Angelus Company, about 1910)",
+          "source": "https://archive.org/details/littlebookofeter00seusiala",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "foreword",
+              "name": "C. H. McKenna"
+            },
+            {
+              "role": "additional text",
+              "name": "Walter Hilton"
+            }
+          ],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Little Book of Eternal Wisdom",
+          "text": "data/texts/ia-littlebookofeter00seusiala-nb2.txt",
+          "sha256": "a186d7dbc80fd19737f7599ecd851c651ed3b65894becf21e4880c5d31a0597d",
+          "note": "Published by The Angelus Company, Norwood, London, with the imprimatur of Peter, Bishop of Southwark, dated 14 April 1910; the title page prints no year. The translator is not named; the unsigned translator's note says the English is made from Cardinal Diepenbrock's German text, and the foreword, signed C. H. McKenna, O.P., calls it a new edition of an older translation, so 1910 dates this printing only. Walter Hilton's Parable of the Pilgrim is added. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 45,456 words, 99.95% of them known words or checked names by the automatic word check. A spot check of ten pages found no wrong words or punctuation and two false paragraph breaks in 2,952 words.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Blessed Henry Suso, Little Book of Eternal Wisdom, with Walter Hilton, The Parable of the Pilgrim (Norwood, London: The Angelus Company, about 1910)"
+        }
+      ]
+    },
+    {
+      "id": "plotinus-nature-of-the-soul-mackenna",
+      "title": "On the Nature of the Soul (the Fourth Ennead)",
+      "author": "Plotinus",
+      "category": "Philosophy",
+      "tradition": "Pagan philosopher the Church Fathers read",
+      "description": "Plotinus (about 204 to 270) was a pagan philosopher, not a Church author. The Fourth Ennead is his teaching on the soul: how it is one and many, how it descends into a body, what it remembers, and why it does not die. Augustine, who read the Platonists in Latin, took from this school the idea of a purely spiritual reality, and wrote in the City of God that none come nearer to us than they. Stephen MacKenna's English translation of 1924.",
+      "reviewStatus": "source-checked",
+      "date": "1924",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-onnatureofsoulbe0003plot",
+          "label": "Bibliotheca Catholica edition (London: The Medici Society, 1924), translated by Stephen MacKenna",
+          "source": "https://archive.org/details/onnatureofsoulbe0003plot",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Stephen MacKenna"
+            }
+          ],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Plotinus, On the Nature of the Soul (Ennead IV), tr. MacKenna, vol. III",
+          "text": "data/texts/ia-onnatureofsoulbe0003plot.txt",
+          "sha256": "a5bdd96601c0fbc65d1aacfce0c0cc33fd1ee0717eda1b89e3c52b673523bfce",
+          "note": "Plotinus was a pagan philosopher. He is hosted here because the Fathers read his school and answered it, not because he is a Church author. The words are Stephen MacKenna's English of 1924, the third volume of the Library of Philosophical Translations; the title page of the scan reads London, The Medici Society, Limited, 1924. Transcribed by Bibliotheca Catholica from the Internet Archive scan: library stamps, the title and imprint pages, running heads and stray page numbers removed, words rejoined across line breaks, the Third and Sixth Tractate headings and the section numbers restored from the page images, and six misread words corrected (every change is logged). We read ten pages in full against the page images and found about 99.8% of the words right; the automatic word check scores the text at 99.53%, and the words it could not check are mostly Plotinus's own terms such as partible and impartible. The edition has no Greek text. The translator's dedication, one line of Irish printed in Gaelic type on the page after the title page, is left out because the machine reading of it is garbled and nobody has read it from the page yet. Some section numbers the scan lost are left out. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Plotinus, On the Nature of the Soul (The Fourth Ennead), translated by Stephen MacKenna (London: The Medici Society, 1924; the third volume of the Library of Philosophical Translations)"
         }
       ]
     }

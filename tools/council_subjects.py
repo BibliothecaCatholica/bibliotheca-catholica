@@ -86,6 +86,22 @@ def _sentence(text, phrase):
     return s
 
 
+def _span_to(text, phrase, to):
+    """The words from the start of the sentence that holds `phrase` through the first `to` after it (both in the hosted text), so a
+    creed or a long sentence is quoted whole rather than cut at its first semicolon; None if either is absent."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
+    m = re.search(re.escape(phrase), text, re.I)
+    e = re.search(re.escape(to), text[m.end():], re.I) if m else None
+    if not e:
+        return None
+    a = max(text.rfind('. ', 0, m.start()), text.rfind('? ', 0, m.start()))
+    end = m.end() + e.end()
+    if text[end:end + 1] == '.':
+        end += 1
+    out = text[a + 2 if a >= 0 else 0:end].strip().lstrip('"').lstrip()
+    return out + ('' if text[end:end + 1] in ('', '.', '"') or out.endswith('.') else ' \u2026')
+
+
 def resolve(subjects=None):
     """[(subject, [row...]), ...] and the list of problems. A row is {'council': n, 'order': (n, part index, canon),
     'where', 'what', 'href', 'canons': [(number, quote, href)]}."""
@@ -111,6 +127,20 @@ def resolve(subjects=None):
             href = '/work/' + wid + '/' + d['kind'] + '/' + part + '/'
             n = CI.council_of(wid, d['items'], x) or 99
             where = x['title'] if wid != 'council-of-trent' else 'Council of Trent, ' + x['title']
+            if 'passage' in en:
+                # One passage picked by hand from any hosted work (a creed, a Father, a catechism): the first paragraph of the part
+                # that holds `passage`, linked at its own paragraph anchor (reading-p-N, N = the block number in the hosted text).
+                k = next((i for i in range(x['start'], x['end'] + 1) if en['passage'].lower() in ' '.join(B[i].split()).lower()), None)
+                q = _span_to(B[k], en['passage'], en['to']) if (k is not None and en.get('to')) else (_sentence(B[k], en['passage']) if k is not None else None)
+                if q and B[k].lstrip()[:1].islower() and not q.startswith('\u2026'):
+                    q = '\u2026 ' + q   # the paragraph opens mid-sentence (a page break in the scan), so the quotation does too
+                if not q:
+                    problems.append((s['id'], 'passage %r not in %s' % (en['passage'], part)))
+                    continue
+                rows.append({'order': (n if n != 99 else 0, idx, 0), 'year': en.get('year', 9999), 'where': en.get('where', x['title']),
+                             'what': en.get('what', ''), 'label': en.get('label', ''), 'href': href,
+                             'canons': [('', q, href + '#reading-p-' + str(k))], 'single': True, 'passage': True})
+                continue
             if 'group' in en:
                 sel = [(i, v) for i, v in sorted(found.items()) if en['group'].lower() in v[2].lower()]
                 if not sel:
@@ -135,9 +165,12 @@ def resolve(subjects=None):
                 if not q:
                     problems.append((s['id'], 'phrase %r not in canon %s of %s' % (en['phrase'], num, part)))
                     continue
-                rows.append({'order': (n, idx, num), 'where': where, 'what': 'Canon %d' % num, 'href': href,
+                rows.append({'order': (n, idx, num), 'year': en.get('year', 9999), 'where': where, 'what': 'Canon %d' % num, 'href': href,
                              'canons': [(str(num), q, href + '#' + aid)], 'single': True})
-        rows.sort(key=lambda r: r['order'])
+        rows.sort(key=(lambda r: (r['year'], r['order'])) if s.get('order') == 'date' else (lambda r: r['order']))
+        if s.get('order') == 'date':
+            for r in rows:
+                r['yearLabel'] = 'AD %d' % r['year'] if r['year'] < 9999 else ''
         out.append((s, rows))
     return out, problems
 
@@ -149,8 +182,10 @@ def problems():
 def _row_html(r):
     if r.get('single'):
         n, q, h = r['canons'][0]
-        return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(r['where']) + '</a></p>'
-                '<p class="sg-quote"><a href="' + E(h) + '"><b>Canon ' + E(n) + '.</b> ' + E(q) + '</a></p></li>')
+        lab = r.get('label') or ('Canon ' + n + '.' if n else '')
+        yr = (r['yearLabel'] + ' \u00b7 ') if r.get('yearLabel') else ''
+        return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(yr + r['where']) + '</a></p>'
+                '<p class="sg-quote"><a href="' + E(h) + '">' + ('<b>' + E(lab) + '</b> ' if lab else '') + E(q) + '</a></p></li>')
     cs = ['<li><a href="' + E(h) + '"><b>' + E(n) + '.</b> ' + E(q) + '</a></li>' for n, q, h in r['canons']]
     head, rest = cs[:VISIBLE], cs[VISIBLE:]
     more = ('<details class="sg-more"><summary>Show all ' + str(len(cs)) + '</summary><ol start="' + str(VISIBLE + 1) + '">' + ''.join(rest) + '</ol></details>') if rest else ''
@@ -164,7 +199,8 @@ def body():
     secs = ''
     for s, rows in res:
         if rows:
-            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>'
+            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>' +
+                     ('<p class="sg-desc">' + E(s['note']) + '</p>' if s.get('note') else '') +
                      '<ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></section>')
     return ('<div class="page-head has-art plain-band sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
             '<p class="lede">' + E(LEDE) + '</p><p class="sg-form">Trent\'s canons name an error and then condemn it.</p></div>'

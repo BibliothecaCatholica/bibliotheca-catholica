@@ -45,8 +45,12 @@
     {"id": "images", "title": "Images and relics", "desc": "Canons on holy images and the relics of saints.", "entries": [
       {"work": "disciplinary-decrees-of-the-general-councils", "part": "01-fourth-council-of-constantinople", "canon": 3, "phrase": "holy images"},
       {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 62, "phrase": "relics of saints"}]},
-    {"id": "trinity", "title": "The Trinity", "desc": "Canons on the faith in one God, Father, Son and Holy Spirit.", "entries": [
-      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "Trinity"},
-      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 2, "phrase": "Trinity"}]}
+    {"id": "trinity", "title": "The Trinity", "desc": "The faith in one God, Father, Son and Holy Spirit, from the Creed of Nicaea to the Roman Catechism.", "order": "date", "note": "One teaching in the hosted words, oldest first. Each stop opens at its passage.", "entries": [
+      {"work": "seven-ecumenical-councils", "part": "02-first-nicaea-the-creed", "passage": "We believe in one God", "to": "with the Father", "year": 325, "where": "Council of Nicaea I, the Creed", "label": "The Creed."},
+      {"work": "seven-ecumenical-councils", "part": "17-first-constantinople-the-creed-of-the-150-fathers", "passage": "the Holy Ghost, the Lord and Giver-of-Life", "to": "who spake by the prophets", "year": 381, "where": "Council of Constantinople I, the Creed", "label": "The Creed."},
+      {"work": "on-the-trinity-augustine", "part": "03-book-i", "passage": "of one and the same substance in an indivisible equality", "to": "but one God", "year": 419, "where": "Augustine, On the Trinity, Book I", "label": "A Father."},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "Trinity", "year": 1215},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 2, "phrase": "Trinity", "year": 1215},
+      {"work": "catechism-of-the-council-of-trent", "part": "01-on-the-twelve-articles-of-the-creed", "passage": "the unity of the divine essence, and the distinction of three persons", "year": 1566, "where": "The Roman Catechism, the Creed", "label": "The Catechism."}]}
   ]
 }

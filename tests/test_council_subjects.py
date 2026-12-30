@@ -28,6 +28,19 @@ class CouncilSubjects(unittest.TestCase):
         s = CS._sentence('One. Two is here with the phrase inside it. Three.', 'the phrase')
         self.assertEqual(s, 'Two is here with the phrase inside it.')
 
+    def test_trinity_runs_in_date_order_from_hosted_words(self):
+        res, problems = CS.resolve()
+        self.assertEqual(problems, [])
+        tri = dict((s['id'], rows) for s, rows in res)['trinity']
+        years = [r['year'] for r in tri]
+        self.assertEqual(years, sorted(years))
+        self.assertEqual((years[0], years[-1]), (325, 1566))
+        self.assertGreaterEqual(len({r['href'] for r in tri}), 5)   # five different parts: the creeds, a Father, a council, a catechism
+        self.assertTrue(all('#' in r['canons'][0][2] for r in tri))   # every stop opens at its own passage
+        self.assertIn('of one substance', tri[0]['canons'][0][1])
+        self.assertIn('indivisible equality', next(r for r in tri if r['where'].startswith('Augustine'))['canons'][0][1])
+        self.assertIn('AD 325 \u00b7 Council of Nicaea I', CS.body())
+
     def test_page_links_exist_as_anchors(self):
         body = CS.body()
         self.assertIn('class="sg-row"', body)

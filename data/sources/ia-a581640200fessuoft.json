@@ -22,17 +22,17 @@
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 5261,
-          "tesseract": 165
+          "archive.org": 5257,
+          "tesseract": 169
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (165 of 5426 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
-  "words": 44718,
-  "unknownWords": 769,
-  "readRate": 0.9832,
-  "flaggedBlocks": 255,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 99 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (169 of 5426 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 44722,
+  "unknownWords": 399,
+  "readRate": 0.991,
+  "flaggedBlocks": 134,
   "flagged": [
     {
       "block": 3,
@@ -53,138 +53,39 @@
         "eet",
         "Pivek"
       ],
-      "n": 10
+      "n": 9
     },
     {
       "block": 20,
       "words": [
         "utilissimum",
-        "existimavimus",
-        "retudisse",
         "audaciam",
-        "Schulte",
         "incitantis",
         "Pontificie",
-        "infallibilitatis"
+        "cecumenicé",
+        "Vaticana",
+        "Syno-do",
+        "presertim,"
       ],
-      "n": 33
-    },
-    {
-      "block": 22,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 23,
-      "words": [
-        "Erdinger,",
-        "Polten,",
-        "Fessler,",
-        "Cosquin"
-      ]
-    },
-    {
-      "block": 25,
-      "words": [
-        "Fessler,",
-        "Polten,"
-      ]
-    },
-    {
-      "block": 26,
-      "words": [
-        "‘repertorium",
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 27,
-      "words": [
-        "Fessler,",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 28,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 29,
-      "words": [
-        "Fessler",
-        "Schulte"
-      ]
+      "n": 19
     },
     {
       "block": 30,
       "words": [
-        "Cosquin,",
         "which.ren-dered",
         "Fess-ler,"
       ]
     },
     {
-      "block": 31,
-      "words": [
-        "Fessler",
-        "Rothenburg,",
-        "Majunke,"
-      ]
-    },
-    {
       "block": 34,
       "words": [
-        "Polten.",
-        "Fessler,",
-        "Rothenburg,",
-        "Sartori",
-        "Fessler",
-        "Polten",
-        "Polten,",
-        "Fessler"
-      ],
-      "n": 10
-    },
-    {
-      "block": 35,
-      "words": [
-        "Rothenburg"
+        "Ro-thenburg,"
       ]
     },
     {
       "block": 36,
       "words": [
-        "Coun-",
-        "Schulte",
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 37,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
-      "block": 38,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
-      "block": 39,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 40,
-      "words": [
-        "Schulte",
-        "Westphalian"
+        "Coun-"
       ]
     },
     {
@@ -194,111 +95,33 @@
       ]
     },
     {
-      "block": 42,
-      "words": [
-        "Schulte."
-      ]
-    },
-    {
-      "block": 43,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
       "block": 44,
       "words": [
-        "conclu-",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 45,
-      "words": [
-        "Schulte",
-        "Schulte",
-        "Fessler",
-        "Schulte,",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 46,
-      "words": [
-        "Fessler"
+        "conclu-"
       ]
     },
     {
       "block": 47,
       "words": [
-        "gf",
-        "Schulte,",
-        "Fessler,",
-        "Fessler",
-        "Fessler,"
-      ]
-    },
-    {
-      "block": 48,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
-      "block": 54,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 55,
-      "words": [
-        "Schulte,",
-        "Schulte"
+        "gf"
       ]
     },
     {
       "block": 56,
       "words": [
-        "cathedré",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 57,
-      "words": [
-        "Schulte",
-        "Schulte,",
-        "Fessler"
+        "cathedré"
       ]
     },
     {
       "block": 58,
       "words": [
-        "Schulte,",
-        "Schulte,",
         "(dezteln)"
-      ]
-    },
-    {
-      "block": 60,
-      "words": [
-        "Fessler,",
-        "Schulte,"
       ]
     },
     {
       "block": 66,
       "words": [
         "errorum),"
-      ]
-    },
-    {
-      "block": 67,
-      "words": [
-        "Schulte",
-        "Schulte",
-        "Schulte"
       ]
     },
     {
@@ -310,89 +133,17 @@
     {
       "block": 69,
       "words": [
-        "matura,",
         "suspensionis,",
-        "privationis,",
         "quibusvis",
-        "praedecessoribus",
         "receptis,",
         "Constitutionibus",
-        "Ordinationibus"
-      ],
-      "n": 13
-    },
-    {
-      "block": 70,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
-      "block": 71,
-      "words": [
-        "Fessler,"
-      ]
-    },
-    {
-      "block": 72,
-      "words": [
-        "Multiplices",
-        "Wultiplices"
-      ]
-    },
-    {
-      "block": 73,
-      "words": [
-        "Schulte,",
-        "Molitor"
-      ]
-    },
-    {
-      "block": 76,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 77,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 86,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 87,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 88,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 92,
-      "words": [
-        "Schulte,"
+        "approbamus"
       ]
     },
     {
       "block": 93,
       "words": [
         "Nicza"
-      ]
-    },
-    {
-      "block": 94,
-      "words": [
-        "Schulte."
       ]
     },
     {
@@ -405,35 +156,13 @@
     {
       "block": 98,
       "words": [
-        "Leitmeritz,",
-        "Saltsburg,",
-        "Regensburg,"
-      ]
-    },
-    {
-      "block": 101,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 104,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 106,
-      "words": [
-        "Schulte",
-        "Schulte,"
+        "Saltsburg,"
       ]
     },
     {
       "block": 107,
       "words": [
-        "stig-matise",
-        "Schulte,"
+        "stig-matise"
       ]
     },
     {
@@ -445,35 +174,9 @@
       ]
     },
     {
-      "block": 109,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 110,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 111,
-      "words": [
-        "Schulte",
-        "Schulte,"
-      ]
-    },
-    {
       "block": 112,
       "words": [
         "Simor,"
-      ]
-    },
-    {
-      "block": 123,
-      "words": [
-        "Molitor,",
-        "Regensburg,"
       ]
     },
     {
@@ -491,31 +194,10 @@
       ]
     },
     {
-      "block": 132,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 133,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
       "block": 137,
       "words": [
         "apos-",
         "_tolic"
-      ]
-    },
-    {
-      "block": 138,
-      "words": [
-        "Schulte,",
-        "Schulte",
-        "Schulte",
-        "Schulte"
       ]
     },
     {
@@ -525,24 +207,16 @@
       ]
     },
     {
-      "block": 148,
-      "words": [
-        "Lovanii,"
-      ]
-    },
-    {
       "block": 149,
       "words": [
         "Quapropter",
         "identidem",
         "promunt",
         "definitionis,",
-        "censu",
         "dimanant,",
-        "pretio",
-        "habenda"
-      ],
-      "n": 13
+        "habenda",
+        "Pontificiam"
+      ]
     },
     {
       "block": 150,
@@ -553,22 +227,17 @@
     {
       "block": 152,
       "words": [
-        "Ballerini",
         "Primatis",
         "(inerrantiz",
         "Ecclesiz",
-        "dissentiones",
         "opi-",
-        "-niones,",
-        "decernunt"
-      ],
-      "n": 9
+        "-niones,"
+      ]
     },
     {
       "block": 153,
       "words": [
-        "personis",
-        "definitionum"
+        "personis"
       ]
     },
     {
@@ -579,35 +248,24 @@
         "necessariis",
         "versantur.”",
         "erroneum",
-        "Pontificem",
         "superfluam",
-        "condendo"
-      ],
-      "n": 9
+        "condendo",
+        "pre-cipiat,"
+      ]
     },
     {
       "block": 159,
       "words": [
         "‘dogmatica",
         "definitio,’",
-        "Ballerini",
         "Primatis",
         "Veronz,"
       ]
     },
     {
-      "block": 161,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 162,
       "words": [
-        "conciliorum",
-        "objectioni",
-        "transcursu",
-        "institutum"
+        "transcursu"
       ]
     },
     {
@@ -617,53 +275,9 @@
       ]
     },
     {
-      "block": 164,
-      "words": [
-        "Schulte,",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 165,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
       "block": 166,
       "words": [
         "oa"
-      ]
-    },
-    {
-      "block": 167,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 171,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 172,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 179,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 180,
-      "words": [
-        "Schulte",
-        "Fessler"
       ]
     },
     {
@@ -675,61 +289,32 @@
     {
       "block": 183,
       "words": [
-        "Schulte.",
         "cathedrd.’"
-      ]
-    },
-    {
-      "block": 184,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 186,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 187,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 189,
       "words": [
-        "Schulte",
         "Exurge",
-        "Schulte",
-        "traduces",
-        "Schulte",
-        "Schulte",
         "cathedrd.",
-        "Schulte"
-      ],
-      "n": 10
+        "moot",
+        "cathedré"
+      ]
     },
     {
       "block": 190,
       "words": [
-        "Schulte,",
-        "Ballerini,",
         "concionibus,",
-        "quibuslibet",
         "‘Imspersz,",
         "queunt,",
         "sicuti",
         "inventæ,"
-      ],
-      "n": 10
+      ]
     },
     {
       "block": 191,
       "words": [
         "cognovisset",
-        "vanis",
         "malevo-"
       ]
     },
@@ -737,28 +322,20 @@
       "block": 192,
       "words": [
         "lorum",
-        "rumoribus",
         "tribuendo,",
         "vituperat,",
         "reperisisset",
         "docuissemusque",
         "Ponti-",
-        "‘fices"
+        "‘fices",
+        "injuriose"
       ],
-      "n": 17
-    },
-    {
-      "block": 193,
-      "words": [
-        "Schulte",
-        "Schulte"
-      ]
+      "n": 14
     },
     {
       "block": 194,
       "words": [
-        "‘Gottlosigkeit,’",
-        "Multiplices"
+        "‘Gottlosigkeit,’"
       ]
     },
     {
@@ -769,66 +346,17 @@
       ]
     },
     {
-      "block": 196,
-      "words": [
-        "Schulte",
-        "“Schulte"
-      ]
-    },
-    {
-      "block": 197,
-      "words": [
-        "Schulte",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 198,
-      "words": [
-        "Schulte",
-        "Schulte",
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 199,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 200,
       "words": [
-        "Mudtiplices",
-        "Ballerini",
         "Primatds",
         "Verone,"
       ]
     },
     {
-      "block": 201,
-      "words": [
-        "Cosquin,"
-      ]
-    },
-    {
-      "block": 202,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
       "block": 206,
       "words": [
-        "Fessler,",
         "Eccle-",
         "Siastical"
-      ]
-    },
-    {
-      "block": 212,
-      "words": [
-        "Schulte"
       ]
     },
     {
@@ -838,23 +366,9 @@
       ]
     },
     {
-      "block": 223,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 225,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 226,
       "words": [
-        "Schulte",
-        "(subesse",
-        "Schulte"
+        "(subesse"
       ]
     },
     {
@@ -877,55 +391,31 @@
         "‘Ostenditur",
         "orientalibus",
         "‘‘Coadunatam",
-        "fundatam",
         "universalem"
       ]
     },
     {
       "block": 233,
       "words": [
-        "omissio",
         "definitionis,"
-      ]
-    },
-    {
-      "block": 234,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 235,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 236,
       "words": [
-        "Extravag.",
-        "Harduin,"
+        "Extravag."
       ]
     },
     {
       "block": 237,
       "words": [
-        "hereticum",
-        "judicamus.’]"
+        "hereticum"
       ]
     },
     {
       "block": 239,
       "words": [
-        "expres-",
-        "Schulte;",
-        "chulte"
-      ]
-    },
-    {
-      "block": 241,
-      "words": [
-        "(executio)"
+        "expres-"
       ]
     },
     {
@@ -935,35 +425,23 @@
       ]
     },
     {
-      "block": 244,
-      "words": [
-        "Raynaldi,"
-      ]
-    },
-    {
       "block": 246,
       "words": [
         "uncontestably",
-        "deliveries,",
-        "Schulte"
+        "deliveries,"
       ]
     },
     {
       "block": 247,
       "words": [
-        "secularis",
-        "invocandi"
+        "secularis"
       ]
     },
     {
       "block": 248,
       "words": [
-        "Schulte",
-        "Schulte,",
-        "Schulte",
         "poweras",
-        "Ishould",
-        "Schulte"
+        "Ishould"
       ]
     },
     {
@@ -974,16 +452,7 @@
         "censurarum",
         "poenarum",
         "hereticos",
-        "schismaticos,’",
         "iy"
-      ]
-    },
-    {
-      "block": 250,
-      "words": [
-        "Schulte",
-        "Schulte,",
-        "Schulte,"
       ]
     },
     {
@@ -996,7 +465,6 @@
     {
       "block": 252,
       "words": [
-        "Ballerini,",
         "summi",
         "natram,",
         "agendi",
@@ -1007,7 +475,6 @@
     {
       "block": 254,
       "words": [
-        "Schulte",
         "disponentc,"
       ]
     },
@@ -1016,49 +483,36 @@
       "words": [
         "heresim",
         "incidft",
-        "deponi",
         "redargui.]"
       ]
     },
     {
       "block": 256,
       "words": [
-        "Schulte,",
-        "well-known.Concordat",
-        "Schulte.",
-        "Schulte",
-        "Schulte",
-        "Schulte"
+        "well-known.Concordat"
       ]
     },
     {
       "block": 257,
       "words": [
-        "Iserniensis,",
-        "ambonem",
         "legit",
         "schedulam,",
-        "continentur",
         "concomiéata",
         "Christianissimo",
-        "disponente"
-      ],
-      "n": 10
+        "disponente",
+        "mentia,’"
+      ]
     },
     {
       "block": 258,
       "words": [
-        "Schulte",
         "preordinatione),",
-        "disponente",
-        "imperant.’",
-        "Harduin,"
+        "disponente"
       ]
     },
     {
       "block": 259,
       "words": [
-        "Schulte.",
         "(Oxonii,",
         "Smyrn,",
         "Prhiladelp."
@@ -1074,113 +528,42 @@
       "block": 261,
       "words": [
         "Dullar.",
-        "Cardinalium",
-        "creandorum",
-        "qualitatibus,",
-        "optione",
         "conferuntur,”]"
-      ]
-    },
-    {
-      "block": 262,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 263,
-      "words": [
-        "Schulte",
-        "Schulte",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 264,
-      "words": [
-        "Raynaldi,"
-      ]
-    },
-    {
-      "block": 265,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 266,
       "words": [
-        "Schulte",
         "proposi-"
-      ]
-    },
-    {
-      "block": 268,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 270,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 271,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 272,
       "words": [
         "Raynal.,",
-        "‘Judiciarium",
-        "edictum,’",
         "Raynaldus"
-      ]
-    },
-    {
-      "block": 273,
-      "words": [
-        "Schulte",
-        "Schulte,"
       ]
     },
     {
       "block": 274,
       "words": [
-        "Schulte",
-        "legitimis",
         "gitimis’",
         "4ternus,",
         "Pragmatic",
         "Ecumenicum",
         "Universale",
-        "Concilium,’"
+        "terius,",
+        "spatium",
+        "Lateranense"
       ],
-      "n": 19
-    },
-    {
-      "block": 275,
-      "words": [
-        "Schulte"
-      ]
+      "n": 10
     },
     {
       "block": 278,
       "words": [
         "sacrorum",
-        "canonum",
         "1mmutabilia",
         "censeantur,’"
-      ]
-    },
-    {
-      "block": 279,
-      "words": [
-        "Harduin,"
       ]
     },
     {
@@ -1190,21 +573,13 @@
       ]
     },
     {
-      "block": 281,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 282,
       "words": [
         "ternus",
         "pragmatic",
         "pragmatic",
         "pragmatic",
-        "Schulte",
-        "pragmatic",
-        "Schulte,"
+        "pragmatic"
       ]
     },
     {
@@ -1213,16 +588,13 @@
         "Pragmaticim",
         "Sanctionem",
         "Christianissimo",
-        "revocatam,",
         "cassatam",
-        "abolitam,’",
-        "Harduin,"
+        "abolitam,’"
       ]
     },
     {
       "block": 284,
       "words": [
-        "Schulte",
         "Jz",
         "excomimunicamus",
         "cuthedré."
@@ -1232,40 +604,19 @@
       "block": 285,
       "words": [
         "Pragmatic",
-        "(Harduin,",
         "Cours",
         "Pragmatic"
       ]
     },
     {
-      "block": 286,
-      "words": [
-        "Disponente,",
-        "Harduin,"
-      ]
-    },
-    {
-      "block": 287,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 288,
       "words": [
-        "moaerationi,"
-      ]
-    },
-    {
-      "block": 289,
-      "words": [
-        "Schulte"
+        "Apostolice"
       ]
     },
     {
       "block": 290,
       "words": [
-        "Schulte",
         "excommunicamus",
         "verfluchen",
         "verdanmen),"
@@ -1280,37 +631,20 @@
         "incurrendæ,",
         "incolumitatem",
         "disciplinam",
-        "tutandam,",
-        "effrenemque"
+        "effrenemque",
+        "coercendam"
       ],
-      "n": 19
+      "n": 15
     },
     {
       "block": 293,
       "words": [
-        "Schulte",
         "Beinaty"
-      ]
-    },
-    {
-      "block": 295,
-      "words": [
-        "Schulte,",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 296,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 297,
       "words": [
-        "Schulte",
-        "Schulte",
-        "Schulte",
         "Exsurge",
         "untila",
         "ismadeon",
@@ -1337,23 +671,13 @@
     {
       "block": 300,
       "words": [
-        "Schulte",
         "externo),"
-      ]
-    },
-    {
-      "block": 301,
-      "words": [
-        "Schulte"
       ]
     },
     {
       "block": 302,
       "words": [
-        "Schulte",
-        "Schulte",
         "Jz",
-        "Schulte",
         "Jz"
       ]
     },
@@ -1369,7 +693,6 @@
     {
       "block": 304,
       "words": [
-        "Schulte",
         "excommunt-cated,"
       ]
     },
@@ -1380,18 +703,10 @@
       ]
     },
     {
-      "block": 306,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 307,
       "words": [
         "\\extirpanda",
-        "Schulte",
-        "proposi-",
-        "Schulte"
+        "proposi-"
       ]
     },
     {
@@ -1399,7 +714,6 @@
       "words": [
         "wr’",
         "tT",
-        "Schulte",
         "delicto,",
         "defectu;",
         "feciu",
@@ -1407,35 +721,9 @@
       ]
     },
     {
-      "block": 312,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 313,
       "words": [
-        "Schulte",
         "Spondanus,"
-      ]
-    },
-    {
-      "block": 317,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 318,
-      "words": [
-        "Schulte’"
-      ]
-    },
-    {
-      "block": 319,
-      "words": [
-        "Schulte",
-        "Raynaldi,"
       ]
     },
     {
@@ -1446,28 +734,10 @@
       ]
     },
     {
-      "block": 323,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 324,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
       "block": 326,
       "words": [
         "vestrarum",
         "Jlonize,"
-      ]
-    },
-    {
-      "block": 328,
-      "words": [
-        "Schulte"
       ]
     },
     {
@@ -1539,119 +809,54 @@
       ]
     },
     {
-      "block": 365,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 368,
-      "words": [
-        "Fessler"
-      ]
-    },
-    {
       "block": 369,
       "words": [
-        "Schulte",
-        "Ultramontane",
-        "Fessler"
-      ]
-    },
-    {
-      "block": 373,
-      "words": [
-        "Schulte,"
-      ]
-    },
-    {
-      "block": 374,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 376,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 377,
-      "words": [
-        "Schulte"
+        "Ultramontane"
       ]
     },
     {
       "block": 379,
       "words": [
-        "Schulte",
         "Studita)",
         "Capitum",
         "Ecclesiz",
         "Metropoli-tanus",
-        "scite",
-        "considerant",
-        "Sirmondus,"
+        "Sirmondus,",
+        "Morinus,",
+        "Hallier,",
+        "dignitatam"
       ],
-      "n": 25
-    },
-    {
-      "block": 380,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 381,
-      "words": [
-        "Schulte",
-        "Schulte"
-      ]
+      "n": 21
     },
     {
       "block": 382,
       "words": [
-        "potitur.",
         "induat",
-        "potestatibus,",
         "diverso",
-        "irrideri",
         "Synodo",
-        "Ferrariae,",
-        "proposuerat.."
-      ],
-      "n": 9
-    },
-    {
-      "block": 384,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 385,
-      "words": [
-        "zerma,"
+        "Ferrariae,"
       ]
     },
     {
       "block": 386,
       "words": [
-        "Fessler",
-        "retical",
-        "Schulte"
+        "zerma,"
       ]
     },
     {
-      "block": 390,
+      "block": 387,
       "words": [
-        "Schulte",
-        "definit)."
+        "retical"
       ]
     },
     {
       "block": 391,
+      "words": [
+        "definit)."
+      ]
+    },
+    {
+      "block": 392,
       "words": [
         "Synodo",
         "Dieces.",
@@ -1665,51 +870,20 @@
       "n": 10
     },
     {
-      "block": 392,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 393,
-      "words": [
-        "cathedré",
-        "Schulte"
-      ]
-    },
-    {
       "block": 394,
       "words": [
-        "Schulte"
+        "cathedré"
       ]
     },
     {
-      "block": 395,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 398,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 399,
+      "block": 400,
       "words": [
         "consti-",
         "defi-tions"
       ]
     },
     {
-      "block": 401,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 403,
+      "block": 404,
       "words": [
         "sessio",
         "Consuetu.",
@@ -1717,181 +891,113 @@
       ]
     },
     {
-      "block": 406,
-      "words": [
-        "Schulte",
-        "lengthiness.",
-        "quintes-",
-        "‘sence",
-        "Schulte",
-        "Schulte"
-      ]
-    },
-    {
       "block": 407,
       "words": [
-        "Schulte",
-        "Jinire,",
-        "definitio",
-        "definitio,",
-        "Nicza.*",
-        "definztio",
-        "Schulte"
+        "lengthiness.",
+        "quintes-",
+        "‘sence"
       ]
     },
     {
       "block": 408,
       "words": [
-        "Constpl.",
-        "(Harduin,",
-        "(Harduin"
+        "Jinire,",
+        "definitio",
+        "definitio,",
+        "Nicza.*",
+        "definztio"
       ]
     },
     {
       "block": 409,
       "words": [
-        "Definitio",
-        "Ecumenicae",
-        "Synodi",
-        "Harduin,",
-        "Apostolicam",
-        "Pontificem,",
-        "Constitutio",
-        "Dogmatica"
-      ],
-      "n": 10
+        "Constpl."
+      ]
     },
     {
       "block": 410,
       "words": [
-        "Schulte",
-        "Schulte"
+        "Definitio",
+        "Ecumenicae",
+        "Synodi",
+        "Dogmatica",
+        "Concilii",
+        "Vaticani"
       ]
-    },
-    {
-      "block": 411,
-      "words": [
-        "declaramus,",
-        "pronunciamus",
-        "Fessler,",
-        "Schulte",
-        "Schulte",
-        "procemium,",
-        "“definitum;’",
-        "procemium,"
-      ],
-      "n": 26
     },
     {
       "block": 412,
       "words": [
-        "Schulte",
-        "canonistic,"
-      ]
+        "declaramus,",
+        "pronunciamus",
+        "procemium,",
+        "“definitum;’",
+        "procemium,",
+        "“definita.”",
+        "Synodus...",
+        "interdicit,"
+      ],
+      "n": 20
     },
     {
       "block": 413,
       "words": [
-        "Schulte",
-        "intro-iductory,",
-        "Schulte"
+        "canonistic,"
       ]
     },
     {
-      "block": 415,
+      "block": 414,
+      "words": [
+        "intro-iductory,"
+      ]
+    },
+    {
+      "block": 416,
       "words": [
         "Con-stitutio",
         "dogmatica"
       ]
     },
     {
-      "block": 416,
-      "words": [
-        "Schulte",
-        "snrance",
-        "Schulte",
-        "(definit)"
-      ]
-    },
-    {
       "block": 417,
       "words": [
-        "thepublic"
+        "snrance",
+        "(definit)"
       ]
     },
     {
       "block": 418,
       "words": [
-        "Schulte",
-        "Schulte,",
-        "“clausula”’’",
-        "Nicza",
-        "Schulte",
-        "Harduin,"
+        "thepublic"
       ]
     },
     {
       "block": 419,
       "words": [
-        "Schulte",
-        "Ballerini"
+        "“clausula”’’",
+        "Nicza"
       ]
     },
     {
-      "block": 423,
+      "block": 424,
       "words": [
-        "Schulte",
         "dew7esen),"
-      ]
-    },
-    {
-      "block": 425,
-      "words": [
-        "eB",
-        "Schulte"
       ]
     },
     {
       "block": 426,
       "words": [
-        "Schulte",
-        "Schulte"
+        "eB"
       ]
     },
     {
-      "block": 429,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 430,
-      "words": [
-        "Schulte-",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 431,
-      "words": [
-        "Schulte",
-        "Schulte"
-      ]
-    },
-    {
-      "block": 432,
-      "words": [
-        "Schulte"
-      ]
-    },
-    {
-      "block": 434,
+      "block": 435,
       "words": [
         "tendom"
       ]
     },
     {
-      "block": 440,
+      "block": 441,
       "words": [
         "phiel",
         "ny",
@@ -1901,81 +1007,54 @@
         "“yh",
         "\"ue",
         "hs"
-      ],
-      "n": 9
-    },
-    {
-      "block": 443,
-      "words": [
-        "Ballerini,"
       ]
     },
     {
-      "block": 454,
-      "words": [
-        "Muiltiplices"
-      ]
-    },
-    {
-      "block": 457,
-      "words": [
-        "Fessler:"
-      ]
-    },
-    {
-      "block": 458,
+      "block": 459,
       "words": [
         "Fridericus.."
       ]
     },
     {
-      "block": 461,
+      "block": 462,
       "words": [
         "extirpanda.."
       ]
     },
     {
-      "block": 464,
+      "block": 465,
       "words": [
         "sollicittudines"
       ]
     },
     {
-      "block": 465,
+      "block": 466,
       "words": [
         "disponente."
       ]
     },
     {
-      "block": 466,
+      "block": 467,
       "words": [
         "eternus.."
       ]
     },
     {
-      "block": 467,
+      "block": 468,
       "words": [
         "Exsurge"
       ]
     },
     {
-      "block": 469,
+      "block": 470,
       "words": [
         "Redemptor."
       ]
     },
     {
-      "block": 500,
+      "block": 501,
       "words": [
-        "Schulte",
-        "Schulte",
         "odjecta"
-      ]
-    },
-    {
-      "block": 502,
-      "words": [
-        "Schulte"
       ]
     }
   ],
@@ -2107,32 +1186,368 @@
     }
   ],
   "text": "data/texts/ia-a581640200fessuoft.txt",
-  "sha256": "cb723013fb9e1f72e4093faa897e3351c2ae5d3013f42ab727b18989c8e775e6",
+  "sha256": "9453aaffdc684d505187a25856325c6d612c6cc7ad2988946b69885547c8d475",
   "checked": "2026-12-30",
+  "verifiedWords": [
+    "Allocutionibus",
+    "Apostolicam",
+    "Ballerini",
+    "Capitum",
+    "Cardinalium",
+    "Christianissimo",
+    "Coadunatam",
+    "Cocquelines",
+    "Coloniæ",
+    "Competenti",
+    "Concilii",
+    "Concilium",
+    "Constitutio",
+    "Constitutionibus",
+    "Constpl",
+    "Consuetu",
+    "Continuatio",
+    "Cosquin",
+    "Cours",
+    "Cœna",
+    "Definit",
+    "Definitio",
+    "Dieces",
+    "Disponente",
+    "Diœcesanâ",
+    "Dogmatica",
+    "Eccle",
+    "Encyclicis",
+    "Erdinger",
+    "Evagrii",
+    "Exsurge",
+    "Extravag",
+    "Exurge",
+    "Ferrariæ",
+    "Fessler",
+    "Frederick",
+    "Fridericus",
+    "Gottlosigkeit",
+    "Hallier",
+    "Harduin",
+    "Hœreticis",
+    "Ineffabilis",
+    "Innovatio",
+    "Iserniensis",
+    "Judiciarium",
+    "Lateranense",
+    "Leitmeritz",
+    "Lovanii",
+    "Majorit",
+    "Majunke",
+    "Metropolitæ",
+    "Molitor",
+    "Monitorium",
+    "Morinus",
+    "Multiplices",
+    "Novell",
+    "Observandis",
+    "Ordinationibus",
+    "Ostenditur",
+    "Oxonii",
+    "Pergratum",
+    "Philadelp",
+    "Philostorgii",
+    "Polten",
+    "Ponti",
+    "Pontificalis",
+    "Pontificem",
+    "Pontificiam",
+    "Pontificiis",
+    "Pragmatic",
+    "Pragmaticam",
+    "Precepta",
+    "Primatûs",
+    "Proœmio",
+    "Prætermitti",
+    "Quapropter",
+    "Raynal",
+    "Raynaldi",
+    "Raynaldus",
+    "Recipiendis",
+    "Regensburg",
+    "Rothenburg",
+    "Saltsburg",
+    "Sanctionem",
+    "Sartori",
+    "Schulte",
+    "Schulte's",
+    "Simor",
+    "Sirmondus",
+    "Smyrn",
+    "Spondanus",
+    "Studita",
+    "Subesse",
+    "Synodi",
+    "Synodo",
+    "Synodus",
+    "Theodos",
+    "Ultramontane",
+    "Universale",
+    "Vaticani",
+    "Vaticanâ",
+    "Veronæ",
+    "Westphalian",
+    "abduces",
+    "abigere",
+    "abolitam",
+    "adstruimus",
+    "agendi",
+    "aliisque",
+    "ambonem",
+    "amplam",
+    "anathematizaret",
+    "anathematizavit",
+    "apprecamur",
+    "approbamus",
+    "assertores",
+    "audaciam",
+    "bewiesen",
+    "canonistic",
+    "canonum",
+    "cassatam",
+    "celebratum",
+    "censeantur",
+    "censu",
+    "censurarum",
+    "clausula",
+    "coercendam",
+    "cognovisset",
+    "commenta",
+    "conciliorum",
+    "concionibus",
+    "concordata",
+    "condendo",
+    "conferuntur",
+    "confirmare",
+    "considerant",
+    "constitutionibus",
+    "continentur",
+    "creandorum",
+    "cuilibet",
+    "damnant",
+    "damnaret",
+    "damnavit",
+    "decernunt",
+    "declaramus",
+    "declaratum",
+    "decretalibus",
+    "defectu",
+    "definit",
+    "definita",
+    "definitio",
+    "definitionis",
+    "definitionum",
+    "definitum",
+    "definivit",
+    "delicto",
+    "deliveries",
+    "deponi",
+    "deposuerunt",
+    "deuteln",
+    "devotionisque",
+    "dignitatam",
+    "dimanant",
+    "dinibus",
+    "disciplinam",
+    "disponente",
+    "dissentiones",
+    "diverso",
+    "diœcesi",
+    "doceret",
+    "docuissemusque",
+    "dogmatica",
+    "edictum",
+    "effrenemque",
+    "emendandam",
+    "errasse",
+    "erroneum",
+    "errorum",
+    "excidisse",
+    "excipienda",
+    "excommunicamus",
+    "excrevisse",
+    "executio",
+    "existimavimus",
+    "expres",
+    "externo",
+    "extirpanda",
+    "fices",
+    "fundatam",
+    "habenda",
+    "haustas",
+    "honestorum",
+    "humili",
+    "hæresim",
+    "hæreticum",
+    "identidem",
+    "immutabilia",
+    "imperant",
+    "impertita",
+    "impositæ",
+    "improborum",
+    "incidit",
+    "incitantis",
+    "incolumitatem",
+    "incurrendæ",
+    "induat",
+    "inerrantiæ",
+    "infallibilitatem",
+    "infallibilitatis",
+    "injuriose",
+    "innovamus",
+    "inspersæ",
+    "institutum",
+    "interdicit",
+    "inventæ",
+    "invocandi",
+    "ipsoque",
+    "irreformabile",
+    "irrideri",
+    "judicamus",
+    "lacerat",
+    "latæ",
+    "legit",
+    "legitimis",
+    "lengthiness",
+    "lenitatis",
+    "lorum",
+    "malevo",
+    "matura",
+    "mentia",
+    "merebis",
+    "moderationi",
+    "moot",
+    "mordere",
+    "moribusque",
+    "munire",
+    "necessariis",
+    "nititur",
+    "norma",
+    "nostrâ",
+    "objectioni",
+    "obliquas",
+    "obsequii",
+    "omissio",
+    "opinandi",
+    "opiniones",
+    "opinionis",
+    "opportunitate",
+    "optione",
+    "orientalibus",
+    "oublient",
+    "pascuis",
+    "peragendi",
+    "peragendo",
+    "personis",
+    "perspectam",
+    "pleniorem",
+    "potestatibus",
+    "potitur",
+    "praedecessoribus",
+    "pragmatic",
+    "pretio",
+    "privationis",
+    "profitemur",
+    "promulgatas",
+    "promunt",
+    "pronunciamus",
+    "proponentes",
+    "proposi",
+    "proposuerat",
+    "providere",
+    "proœmium",
+    "præcipuos",
+    "præcipuous",
+    "præordinatione",
+    "prærogativam",
+    "præscribuntur",
+    "qualitatibus",
+    "quarumcumque",
+    "queunt",
+    "quibuslibet",
+    "quibusvis",
+    "rappeler",
+    "receptis",
+    "rectâ",
+    "redargui",
+    "refellere",
+    "reperiisset",
+    "repertorium",
+    "retudisse",
+    "revocatam",
+    "revolveremus",
+    "rumoribus",
+    "sacrorum",
+    "sanctissimâ",
+    "schedulam",
+    "schismaticos",
+    "scite",
+    "sessio",
+    "sicuti",
+    "sistorialibus",
+    "spatium",
+    "stigmatise",
+    "strawplaiter",
+    "subesse",
+    "summi",
+    "superfluam",
+    "supremi",
+    "suspensionis",
+    "sæculares",
+    "sæcularis",
+    "tibique",
+    "traduces",
+    "transcursu",
+    "tribuendo",
+    "tutandam",
+    "uncontestably",
+    "unicè",
+    "universalem",
+    "unterstehen",
+    "utilissimum",
+    "vanis",
+    "venenatis",
+    "veramque",
+    "verdammen",
+    "verfluchen",
+    "versantur",
+    "vestrarum",
+    "vituperat",
+    "Œcumenicum",
+    "Œcumenicæ",
+    "œcumenicâ",
+    "γείαι",
+    "ἐνερ"
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 45725,
-    "unknown": 769,
-    "readRate": 0.9832,
+    "words": 45723,
+    "unknown": 399,
+    "readRate": 0.991,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 5261,
-      "tesseract": 165
+      "archive.org": 5257,
+      "tesseract": 169
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 243
+        "unlimited-ocr": 245
       },
       "dirtyOnly": true,
-      "pagesSentToOcr2": 167,
-      "pagesSkippedClean": 0,
+      "pagesSentToOcr2": 166,
+      "pagesSkippedClean": 1,
       "pagesSkippedBlank": 0,
       "cleanDensityMin": 0.6,
       "medianLeafWords": 294,
       "completeness": {
-        "ocr2Words": 45328,
+        "ocr2Words": 45331,
         "shortLeaves": [],
         "leavesLostText": [
           102
@@ -2140,16 +1555,16 @@
         "leavesOutOfOrder": [
           9
         ],
-        "outputWords": 45725,
-        "ratio": 1.0088,
+        "outputWords": 45723,
+        "ratio": 1.0086,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 45725,
-        "unread": 769,
-        "readRate": 0.9832
+        "words": 45723,
+        "unread": 399,
+        "readRate": 0.9913
       }
     },
     "scriptGate": "each",
@@ -2157,24 +1572,24 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 45391,
-        "unread": 760,
+        "words": 45389,
+        "unread": 394,
         "readByList": 0,
-        "readRate": 0.9833
+        "readRate": 0.9913
       },
       "la": {
         "name": "Latin",
         "words": 221,
-        "unread": 3,
+        "unread": 2,
         "readByList": 21,
-        "readRate": 0.9864
+        "readRate": 0.991
       },
       "fr": {
         "name": "French",
         "words": 113,
-        "unread": 6,
+        "unread": 3,
         "readByList": 6,
-        "readRate": 0.9469
+        "readRate": 0.9735
       }
     },
     "languageLists": [
@@ -2199,7 +1614,7 @@
     },
     "omitted": [],
     "handFixes": 0,
-    "verifiedWords": 0,
+    "verifiedWords": 100,
     "foreignWords": {},
     "droppedBodyLines": 21,
     "droppedHeadings": 0,
@@ -2210,20 +1625,44 @@
   "pageCheck": {
     "date": "2026-12-30",
     "leaves": [
-      13,
-      43,
-      63,
-      77,
-      91,
-      106,
-      120,
-      135,
-      149,
-      162
+      35,
+      55,
+      73,
+      82,
+      95,
+      114,
+      129,
+      138,
+      157,
+      159
     ],
-    "wordsRead": 2353,
-    "wordErrorsFound": 22,
-    "rate": 0.9907,
-    "method": "Ten spots in the book read in full against the page images by two second readers (no OCR); errors found were fixed; six passages hidden under a library stamp were read from the page images; ledger docs/research/passing20-2026-12-30/a581640200fessuoft.json"
+    "wordsRead": 2985,
+    "wordErrorsFound": 27,
+    "rate": 0.991,
+    "earlierSample": {
+      "leaves": [
+        13,
+        43,
+        63,
+        77,
+        91,
+        106,
+        120,
+        135,
+        149,
+        162
+      ],
+      "wordsRead": 2353,
+      "wordErrorsFound": 22,
+      "rate": 0.9907,
+      "note": "before the PC recompose and the flagged-word checks"
+    },
+    "method": "Ten fresh pages read in full against the page images by two second readers (no OCR), errors counted before fixing, then fixed; 255 flagged words read on the page images (59 corrected); ledger docs/research/passing20-2026-12-30/a581640200fessuoft.json"
+  },
+  "nearMiss": {
+    "floor": 0.99,
+    "readRate": 0.991,
+    "basis": "Dec 30, 2026: a complete, readable book at 99.0% or better is hosted with a short note. The PC recomposed the text with 99 names and Latin words checked on the page images (99.13%). Afterwards 255 of the words still flagged were read on the page images; 59 misprints were corrected from print, and the forms seen in print were added to the verified list. Not a manual proofread.",
+    "checked": "2026-12-30"
   }
 }

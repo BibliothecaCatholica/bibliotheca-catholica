@@ -1,348 +1,367 @@
 {
- "title": "The True and the False Infallibility of the Popes (Fessler, 1875)",
- "scan": "a581640200fessuoft",
- "sourceRecord": "data/sources/ia-a581640200fessuoft.json",
- "pageCheck": {
-  "date": "2026-12-30",
-  "leaves": [
-   13,
-   43,
-   63,
-   77,
-   91,
-   106,
-   120,
-   135,
-   149,
-   162
-  ],
-  "wordsRead": 2353,
-  "wordErrorsFound": 22,
-  "rate": 0.9907,
-  "method": "Ten spots in the book read in full against the page images by two second readers (no OCR); errors found were fixed; six passages hidden under a library stamp were read from the page images; ledger docs/research/passing20-2026-12-30/a581640200fessuoft.json"
- },
- "pageReadReports": [
-  {
-   "front": {
-    "delete": [
-     "-——-—- <ep ——-—",
-     "j TA",
-     "DEC 1 8",
-     "a: 2",
-     "os. MARY",
-     "“ COLLEGE LIBRARY",
-     "ay “Ae - Pi thsets yi = are ote o oh <r} «& ia)y we] main’? * 4 git er > Wri d eet ot ae Pivek eed WED ea ‘ in oe",
-     "(the stray fragment \"THE\" ending the contents line is a bleed-through ghost of the title; the real title block follows)"
+  "title": "The True and the False Infallibility of the Popes (Fessler, 1875)",
+  "scan": "a581640200fessuoft",
+  "sourceRecord": "data/sources/ia-a581640200fessuoft.json",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      35,
+      55,
+      73,
+      82,
+      95,
+      114,
+      129,
+      138,
+      157,
+      159
     ],
-    "fix": [
-     {
-      "hosted": "- J. TRUE AND FALSE INFALLIBILITY.—FESSLER.",
-      "printed": "I. TRUE AND FALSE INFALLIBILITY.—FESSLER."
-     },
-     {
-      "hosted": "IL Mr. GLADSTONE’S EXPOSTULATION UNRAVELLED. = —BIsHop ULLATHORNE.",
-      "printed": "II. MR. GLADSTONE’S EXPOSTULATION UNRAVELLED. —BISHOP ULLATHORNE. (stray '=' and '|')"
-     },
-     {
-      "hosted": "| Ul. o TO A DIVINE TEACHER. pre an) x a > oe —BisHop VAUGHAN.",
-      "printed": "III. SUBMISSION TO A DIVINE TEACHER. —BISHOP VAUGHAN. (word SUBMISSION lost)"
-     },
-     {
-      "hosted": "Bear eekpus FOR THE PEOPLE. | r ee. ) iD i Ly “a ^ N ia",
-      "printed": "IV. SYLLABUS FOR THE PEOPLE."
-     },
-     {
-      "hosted": "INFALLIBILITY OF |THE POPES.",
-      "printed": "INFALLIBILITY OF THE POPES."
-     },
-     {
-      "hosted": "Polten,in Austria",
-      "printed": "Polten, in Austria"
-     },
-     {
-      "hosted": "Pope Pius |X.",
-      "printed": "Pope Pius IX."
-     },
-     {
-      "hosted": "Pope, Pius IX. (Extract heading)",
-      "printed": "Pope Pius IX. (no comma)"
-     },
-     {
-      "hosted": "seculares",
-      "printed": "saeculares"
-     },
-     {
-      "hosted": "Pontificie",
-      "printed": "Pontificiae"
-     },
-     {
-      "hosted": "ab cecumenicé Vaticana Syno-do definite",
-      "printed": "ab oecumenicâ Vaticanâ Synodo definitae"
-     },
-     {
-      "hosted": "in rect& sententia",
-      "printed": "in rectâ sententiâ"
-     },
-     {
-      "hosted": "sanctissima religione nostra",
-      "printed": "sanctissimâ religione nostrâ"
-     }
-    ],
-    "note": "Hosted front ends 'and We pray'; printed continues 'that you' then leaf 12 'may receive a rich reward...'. Handwritten shelf marks '262.13 F425' and '4786' and a blue '4786' stamp exist on leaves 9 and 13 (hosted only shows 'no' before THIS on the intro page; see intro leaf 13). Leaf order: leaves 1-6 covers/blank (St. Mary's College Library stamp on leaf 2), 8 contents, 9 title, 11 Brief p.1, 12 Brief p.2, 13 Translator's Introduction p.1. No imprimatur/dedication page. Printed page = leaf - 12 for body."
-   },
-   "pages": [
-    {
-     "leaf": 13,
-     "printed_page": "intro p.1",
-     "words": 209,
-     "word_errors": [
-      {
-       "printed": "VII.",
-       "hosted": "VIL."
-      },
-      {
-       "printed": "(blue stamp 4786, not text)",
-       "hosted": "no (stray word before THIS)"
-      },
-      {
-       "printed": "(absent)",
-       "hosted": "aes (extra word before 'of mumpsimus')"
-      }
-     ],
-     "mark_errors": [
-      "re- ‘mained stray quote",
-      "Bulls and. Papal stray period"
-     ],
-     "structure": [
-      "TRANSLATOR'S INTRODUCTION heading and stamp 4786 run into the first paragraph as 'no'; heading handled before the window"
-     ]
+    "wordsRead": 2985,
+    "wordErrorsFound": 27,
+    "rate": 0.991,
+    "earlierSample": {
+      "leaves": [
+        13,
+        43,
+        63,
+        77,
+        91,
+        106,
+        120,
+        135,
+        149,
+        162
+      ],
+      "wordsRead": 2353,
+      "wordErrorsFound": 22,
+      "rate": 0.9907,
+      "note": "before the PC recompose and the flagged-word checks"
     },
-    {
-     "leaf": 14,
-     "printed_page": "intro p.2",
-     "words": 280,
-     "word_errors": [],
-     "mark_errors": [
-      "of -the False stray hyphen",
-      "by. those stray period"
-     ],
-     "structure": []
-    },
-    {
-     "leaf": 43,
-     "printed_page": 31,
-     "words": 296,
-     "note": "compared stretch from 'non placet' to 'by discoursing' = whole page",
-     "word_errors": [],
-     "mark_errors": [],
-     "structure": []
-    },
-    {
-     "leaf": 63,
-     "printed_page": 51,
-     "words": 285,
-     "note": "compared stretch '8. It can hardly' to 'mislead them in their inquiries' (page ends 'and mis-')",
-     "word_errors": [
-      {
-       "printed": "viz.",
-       "hosted": "vie."
-      }
-     ],
-     "mark_errors": [
-      "the | Council stray bar",
-      "'which is _ under' stray underscores (several)",
-      "drawn. from stray period",
-      "‘sure stray quote"
-     ],
-     "structure": []
-    },
-    {
-     "leaf": 77,
-     "printed_page": 65,
-     "words": 257,
-     "note": "compared stretch from 'On our part' (window begins 'he fact.'; first 3 body lines of page not in window) to 'Papal utterance on'; footnote 12 words",
-     "word_errors": [
-      {
-       "printed": "(absent)",
-       "hosted": "4 (extra, before footnote)"
-      }
-     ],
-     "mark_errors": [
-      "ex cathedra accent printed cathedrâ, hosted plain"
-     ],
-     "structure": [
-      "Footnote 'Such an appeal to the Pope is not, then, so absurd as Dr.' is merged mid-sentence into the body after 'Papal utterance on' (hosted '4 * Such an appeal...'); the footnote continues on next page"
-     ]
-    },
-    {
-     "leaf": 91,
-     "printed_page": 79,
-     "words": 53,
-     "note": "compared stretch 'Now, then,' to 'which he' only (window begins mid-page 'ter.'; earlier part of page not in window)",
-     "word_errors": [
-      {
-       "printed": "(absent)",
-       "hosted": "nm (extra, after 'which he')"
-      },
-      {
-       "printed": "(absent)",
-       "hosted": "a5 (extra, after footnote)"
-      }
-     ],
-     "mark_errors": [
-      "answer.. They are double period"
-     ],
-     "structure": [
-      "Footnote '* See no. 9 (1), (3), and (4), for an explanation of these two terms.' merged mid-sentence into body; footnote word errors: printed 'See' hosted 'Seg'; printed '9' hosted 'g'"
-     ]
-    }
-   ]
+    "method": "Ten fresh pages read in full against the page images by two second readers (no OCR), errors counted before fixing, then fixed; 255 flagged words read on the page images (59 corrected); ledger docs/research/passing20-2026-12-30/a581640200fessuoft.json"
   },
-  {
-   "pages": [
+  "pageReadReports": [
     {
-     "entry": 5,
-     "printed_page": 94,
-     "leaf": 106,
-     "note": "entry window text is on printed p.94 (leaf 106), not p.84; words counted from 'of the third chapter' to end of body text",
-     "words": 193,
-     "word_errors": [
-      {
-       "printed": "ex",
-       "hosted": "cr"
-      }
-     ],
-     "mark_errors": [
-      "hosted 'tom. ii, p. 314' printed 'tom. ii. p. 314)'"
-     ],
-     "structure": [
-      "footnote (St. Ignatius, Epist. ad Magnes...) merged inline into body paragraph before 'organization of the College'; footnote text itself garbled (Epist. ad Trall. hosted 'Es. ad 7va//', Philadelp. hosted 'Prhiladelp.', stray '=e.' at end); not counted"
-     ]
+      "front": {
+        "delete": [
+          "-——-—- <ep ——-—",
+          "j TA",
+          "DEC 1 8",
+          "a: 2",
+          "os. MARY",
+          "“ COLLEGE LIBRARY",
+          "ay “Ae - Pi thsets yi = are ote o oh <r} «& ia)y we] main’? * 4 git er > Wri d eet ot ae Pivek eed WED ea ‘ in oe",
+          "(the stray fragment \"THE\" ending the contents line is a bleed-through ghost of the title; the real title block follows)"
+        ],
+        "fix": [
+          {
+            "hosted": "- J. TRUE AND FALSE INFALLIBILITY.—FESSLER.",
+            "printed": "I. TRUE AND FALSE INFALLIBILITY.—FESSLER."
+          },
+          {
+            "hosted": "IL Mr. GLADSTONE’S EXPOSTULATION UNRAVELLED. = —BIsHop ULLATHORNE.",
+            "printed": "II. MR. GLADSTONE’S EXPOSTULATION UNRAVELLED. —BISHOP ULLATHORNE. (stray '=' and '|')"
+          },
+          {
+            "hosted": "| Ul. o TO A DIVINE TEACHER. pre an) x a > oe —BisHop VAUGHAN.",
+            "printed": "III. SUBMISSION TO A DIVINE TEACHER. —BISHOP VAUGHAN. (word SUBMISSION lost)"
+          },
+          {
+            "hosted": "Bear eekpus FOR THE PEOPLE. | r ee. ) iD i Ly “a ^ N ia",
+            "printed": "IV. SYLLABUS FOR THE PEOPLE."
+          },
+          {
+            "hosted": "INFALLIBILITY OF |THE POPES.",
+            "printed": "INFALLIBILITY OF THE POPES."
+          },
+          {
+            "hosted": "Polten,in Austria",
+            "printed": "Polten, in Austria"
+          },
+          {
+            "hosted": "Pope Pius |X.",
+            "printed": "Pope Pius IX."
+          },
+          {
+            "hosted": "Pope, Pius IX. (Extract heading)",
+            "printed": "Pope Pius IX. (no comma)"
+          },
+          {
+            "hosted": "seculares",
+            "printed": "saeculares"
+          },
+          {
+            "hosted": "Pontificie",
+            "printed": "Pontificiae"
+          },
+          {
+            "hosted": "ab cecumenicé Vaticana Syno-do definite",
+            "printed": "ab oecumenicâ Vaticanâ Synodo definitae"
+          },
+          {
+            "hosted": "in rect& sententia",
+            "printed": "in rectâ sententiâ"
+          },
+          {
+            "hosted": "sanctissima religione nostra",
+            "printed": "sanctissimâ religione nostrâ"
+          }
+        ],
+        "note": "Hosted front ends 'and We pray'; printed continues 'that you' then leaf 12 'may receive a rich reward...'. Handwritten shelf marks '262.13 F425' and '4786' and a blue '4786' stamp exist on leaves 9 and 13 (hosted only shows 'no' before THIS on the intro page; see intro leaf 13). Leaf order: leaves 1-6 covers/blank (St. Mary's College Library stamp on leaf 2), 8 contents, 9 title, 11 Brief p.1, 12 Brief p.2, 13 Translator's Introduction p.1. No imprimatur/dedication page. Printed page = leaf - 12 for body."
+      },
+      "pages": [
+        {
+          "leaf": 13,
+          "printed_page": "intro p.1",
+          "words": 209,
+          "word_errors": [
+            {
+              "printed": "VII.",
+              "hosted": "VIL."
+            },
+            {
+              "printed": "(blue stamp 4786, not text)",
+              "hosted": "no (stray word before THIS)"
+            },
+            {
+              "printed": "(absent)",
+              "hosted": "aes (extra word before 'of mumpsimus')"
+            }
+          ],
+          "mark_errors": [
+            "re- ‘mained stray quote",
+            "Bulls and. Papal stray period"
+          ],
+          "structure": [
+            "TRANSLATOR'S INTRODUCTION heading and stamp 4786 run into the first paragraph as 'no'; heading handled before the window"
+          ]
+        },
+        {
+          "leaf": 14,
+          "printed_page": "intro p.2",
+          "words": 280,
+          "word_errors": [],
+          "mark_errors": [
+            "of -the False stray hyphen",
+            "by. those stray period"
+          ],
+          "structure": []
+        },
+        {
+          "leaf": 43,
+          "printed_page": 31,
+          "words": 296,
+          "note": "compared stretch from 'non placet' to 'by discoursing' = whole page",
+          "word_errors": [],
+          "mark_errors": [],
+          "structure": []
+        },
+        {
+          "leaf": 63,
+          "printed_page": 51,
+          "words": 285,
+          "note": "compared stretch '8. It can hardly' to 'mislead them in their inquiries' (page ends 'and mis-')",
+          "word_errors": [
+            {
+              "printed": "viz.",
+              "hosted": "vie."
+            }
+          ],
+          "mark_errors": [
+            "the | Council stray bar",
+            "'which is _ under' stray underscores (several)",
+            "drawn. from stray period",
+            "‘sure stray quote"
+          ],
+          "structure": []
+        },
+        {
+          "leaf": 77,
+          "printed_page": 65,
+          "words": 257,
+          "note": "compared stretch from 'On our part' (window begins 'he fact.'; first 3 body lines of page not in window) to 'Papal utterance on'; footnote 12 words",
+          "word_errors": [
+            {
+              "printed": "(absent)",
+              "hosted": "4 (extra, before footnote)"
+            }
+          ],
+          "mark_errors": [
+            "ex cathedra accent printed cathedrâ, hosted plain"
+          ],
+          "structure": [
+            "Footnote 'Such an appeal to the Pope is not, then, so absurd as Dr.' is merged mid-sentence into the body after 'Papal utterance on' (hosted '4 * Such an appeal...'); the footnote continues on next page"
+          ]
+        },
+        {
+          "leaf": 91,
+          "printed_page": 79,
+          "words": 53,
+          "note": "compared stretch 'Now, then,' to 'which he' only (window begins mid-page 'ter.'; earlier part of page not in window)",
+          "word_errors": [
+            {
+              "printed": "(absent)",
+              "hosted": "nm (extra, after 'which he')"
+            },
+            {
+              "printed": "(absent)",
+              "hosted": "a5 (extra, after footnote)"
+            }
+          ],
+          "mark_errors": [
+            "answer.. They are double period"
+          ],
+          "structure": [
+            "Footnote '* See no. 9 (1), (3), and (4), for an explanation of these two terms.' merged mid-sentence into body; footnote word errors: printed 'See' hosted 'Seg'; printed '9' hosted 'g'"
+          ]
+        }
+      ]
     },
     {
-     "entry": 6,
-     "printed_page": 108,
-     "leaf": 120,
-     "note": "window text is on printed p.108 (leaf 120); words counted from 'of the Pope is expressed' to 'the propositions'",
-     "words": 263,
-     "word_errors": [
-      {
-       "printed": "until",
-       "hosted": "untila"
-      },
-      {
-       "printed": "a",
-       "hosted": "untila"
-      },
-      {
-       "printed": "is",
-       "hosted": "ismadeon"
-      },
-      {
-       "printed": "made",
-       "hosted": "ismadeon"
-      },
-      {
-       "printed": "on",
-       "hosted": "ismadeon"
-      },
-      {
-       "printed": "the",
-       "hosted": "thesubject"
-      },
-      {
-       "printed": "subject",
-       "hosted": "thesubject"
-      },
-      {
-       "printed": "to",
-       "hosted": "t"
-      },
-      {
-       "printed": "propositions",
-       "hosted": "prow positions"
-      }
-     ],
-     "mark_errors": [
-      "stray ')' in 'arranged and) sent'"
-     ],
-     "structure": [
-      "footnote on Syllabus title hosted as a [Note] block but heavily garbled (e.g. 'przcipuos nostra zetatis', 'Cor sistorialibus', trailing 'ad'); not counted"
-     ]
-    },
-    {
-     "entry": 7,
-     "printed_page": 123,
-     "leaf": 135,
-     "note": "window starts at end of p.122 ('s side any law'); stretch on p.123 compared from 'into ever so many sects' (hosted 'split asunder' at line end of p.122 matches) to 'raised above all others,' where window ends; footnote at foot not in window",
-     "words": 200,
-     "word_errors": [],
-     "mark_errors": [
-      "stray ';' after \"proper sphere.'\"",
-      "hosted 'all, -and' stray dash (spacing/dash, ignorable)"
-     ],
-     "structure": []
-    },
-    {
-     "entry": 8,
-     "printed_page": 137,
-     "leaf": 149,
-     "note": "window text starts mid-page 137 ('Schulte really believes') and runs to foot; page 136 (leaf 148) is not the window page",
-     "words": 59,
-     "word_errors": [
-      {
-       "printed": "tutions",
-       "hosted": "Bon"
-      },
-      {
-       "printed": "is",
-       "hosted": "isa"
-      },
-      {
-       "printed": "a",
-       "hosted": "isa"
-      },
-      {
-       "printed": "definitions",
-       "hosted": "defi-tions"
-      }
-     ],
-     "mark_errors": [
-      "stray '-' after 'foundation.'"
-     ],
-     "structure": [
-      "hosted window runs on to later pages with intervening [Note] blocks; page 137 itself has no footnote"
-     ]
-    },
-    {
-     "entry": 9,
-     "printed_page": 150,
-     "leaf": 162,
-     "note": "window text from 'fide. Having proved' to end of page body",
-     "words": 258,
-     "word_errors": [
-      {
-       "printed": "is",
-       "hosted": "isa"
-      },
-      {
-       "printed": "a",
-       "hosted": "isa"
-      }
-     ],
-     "mark_errors": [
-      "stray '.' in 'ousting. an expression'",
-      "'has-its' hyphen for space",
-      "hosted 'untruth,' printed 'untruth.'",
-      "'Pope.t' for 'Pope.†'"
-     ],
-     "structure": [
-      "two footnotes (* Plenitudo potestatis; † Walter's Ecclesiastical Law) merged into one [Note] block with stray ': j +' and '—:'; footnote text not counted"
-     ]
+      "pages": [
+        {
+          "entry": 5,
+          "printed_page": 94,
+          "leaf": 106,
+          "note": "entry window text is on printed p.94 (leaf 106), not p.84; words counted from 'of the third chapter' to end of body text",
+          "words": 193,
+          "word_errors": [
+            {
+              "printed": "ex",
+              "hosted": "cr"
+            }
+          ],
+          "mark_errors": [
+            "hosted 'tom. ii, p. 314' printed 'tom. ii. p. 314)'"
+          ],
+          "structure": [
+            "footnote (St. Ignatius, Epist. ad Magnes...) merged inline into body paragraph before 'organization of the College'; footnote text itself garbled (Epist. ad Trall. hosted 'Es. ad 7va//', Philadelp. hosted 'Prhiladelp.', stray '=e.' at end); not counted"
+          ]
+        },
+        {
+          "entry": 6,
+          "printed_page": 108,
+          "leaf": 120,
+          "note": "window text is on printed p.108 (leaf 120); words counted from 'of the Pope is expressed' to 'the propositions'",
+          "words": 263,
+          "word_errors": [
+            {
+              "printed": "until",
+              "hosted": "untila"
+            },
+            {
+              "printed": "a",
+              "hosted": "untila"
+            },
+            {
+              "printed": "is",
+              "hosted": "ismadeon"
+            },
+            {
+              "printed": "made",
+              "hosted": "ismadeon"
+            },
+            {
+              "printed": "on",
+              "hosted": "ismadeon"
+            },
+            {
+              "printed": "the",
+              "hosted": "thesubject"
+            },
+            {
+              "printed": "subject",
+              "hosted": "thesubject"
+            },
+            {
+              "printed": "to",
+              "hosted": "t"
+            },
+            {
+              "printed": "propositions",
+              "hosted": "prow positions"
+            }
+          ],
+          "mark_errors": [
+            "stray ')' in 'arranged and) sent'"
+          ],
+          "structure": [
+            "footnote on Syllabus title hosted as a [Note] block but heavily garbled (e.g. 'przcipuos nostra zetatis', 'Cor sistorialibus', trailing 'ad'); not counted"
+          ]
+        },
+        {
+          "entry": 7,
+          "printed_page": 123,
+          "leaf": 135,
+          "note": "window starts at end of p.122 ('s side any law'); stretch on p.123 compared from 'into ever so many sects' (hosted 'split asunder' at line end of p.122 matches) to 'raised above all others,' where window ends; footnote at foot not in window",
+          "words": 200,
+          "word_errors": [],
+          "mark_errors": [
+            "stray ';' after \"proper sphere.'\"",
+            "hosted 'all, -and' stray dash (spacing/dash, ignorable)"
+          ],
+          "structure": []
+        },
+        {
+          "entry": 8,
+          "printed_page": 137,
+          "leaf": 149,
+          "note": "window text starts mid-page 137 ('Schulte really believes') and runs to foot; page 136 (leaf 148) is not the window page",
+          "words": 59,
+          "word_errors": [
+            {
+              "printed": "tutions",
+              "hosted": "Bon"
+            },
+            {
+              "printed": "is",
+              "hosted": "isa"
+            },
+            {
+              "printed": "a",
+              "hosted": "isa"
+            },
+            {
+              "printed": "definitions",
+              "hosted": "defi-tions"
+            }
+          ],
+          "mark_errors": [
+            "stray '-' after 'foundation.'"
+          ],
+          "structure": [
+            "hosted window runs on to later pages with intervening [Note] blocks; page 137 itself has no footnote"
+          ]
+        },
+        {
+          "entry": 9,
+          "printed_page": 150,
+          "leaf": 162,
+          "note": "window text from 'fide. Having proved' to end of page body",
+          "words": 258,
+          "word_errors": [
+            {
+              "printed": "is",
+              "hosted": "isa"
+            },
+            {
+              "printed": "a",
+              "hosted": "isa"
+            }
+          ],
+          "mark_errors": [
+            "stray '.' in 'ousting. an expression'",
+            "'has-its' hyphen for space",
+            "hosted 'untruth,' printed 'untruth.'",
+            "'Pope.t' for 'Pope.†'"
+          ],
+          "structure": [
+            "two footnotes (* Plenitudo potestatis; † Walter's Ecclesiastical Law) merged into one [Note] block with stray ': j +' and '—:'; footnote text not counted"
+          ]
+        }
+      ]
     }
-   ]
-  }
- ],
- "damagedPassages": "/mnt/project-files/readthrough/batch14/damaged-passages.md",
- "composedBy": "tools/transcribe_scan.py on the home PC (98.32%); Dec 19 text (98.41%) kept as second witness on local/reads-2026-12-30"
+  ],
+  "damagedPassages": "/mnt/project-files/readthrough/batch14/damaged-passages.md",
+  "composedBy": "tools/transcribe_scan.py on the home PC (98.32%); Dec 19 text (98.41%) kept as second witness on local/reads-2026-12-30",
+  "recompose": "PC recompose of Dec 30 (commit 592cd315 on local/reads-2026-12-30), 99.13% with 99 names and Latin words verified; rescored here at 99.1% after 255 flagged forms were read on the page images (fessler-checks/flag-q*-report.json); 59 misprints corrected from print."
 }

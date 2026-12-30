@@ -63,3 +63,6 @@ Leaf 64 table; leaf 328 figures.
 - Final sample: 2 differences in 3,303 words on 10 fresh random pages (final-pass.md).
 - Leaf 138: "to rule [It]aly, who resided". The page has lost the first letters at the inner margin and shows "aly,", which Tesseract also reads; the other engine guessed "only". The bracket marks the letters we supplied.
 - Still as read at the damaged margin of leaves 137 and 138: '"or Christianity', "w*:", "w t buried", "in t catacombs", "temp; of worship", "a=.aric", "merous hordes", "devas-ed". Worth a line in the edition note.
+
+## Dec 30 evening: damaged margin repaired
+Leaves 137 and 138 (printed pages 112 and 113): nine words supplied from the Project Gutenberg edition (ebook 27435) after checking each against the letters still visible on the page image: for, were, the, were, temples, Italy, numerous, devastated, Alaric. Nothing is left bracketed.

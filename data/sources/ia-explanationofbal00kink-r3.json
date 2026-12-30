@@ -3794,7 +3794,7 @@
     }
   ],
   "text": "data/texts/ia-explanationofbal00kink-r3.txt",
-  "sha256": "d6e404b06bc74d6fbcce7d86eeb87c656d2298e1c6ed75cb74919357db781794",
+  "sha256": "8e90697dc4a372e62e265fac7044c0af04c79fefd7f9de62290bf120bacb1285",
   "checked": "2026-12-30",
   "handFixes": [
     {
@@ -4051,7 +4051,7 @@
       "pages": "381-393"
     }
   ],
-  "bytes": 713803,
+  "bytes": 713758,
   "correctedFrom": {
     "edition": "ia-explanationofbal00kink-r2",
     "text": "data/texts/ia-explanationofbal00kink-r2.txt",
@@ -4059,7 +4059,7 @@
     "note": "The earlier edition, kept unchanged as the retired edition."
   },
   "pageCorrections": {
-    "count": 1219,
+    "count": 1347,
     "date": "2026-12-30",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-explanationofbal00kink-r2.json."
   }

@@ -3063,12 +3063,12 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 @media(max-width:760px){.ch-bar{top:var(--hdr,66px)}}
 
 /* Church Documents page: a full-width painting on black, then the title and the passages (Dec 30, 2026) */
-.cd-hero{margin:0 0 0 calc(50% - 50vw);width:100vw;max-width:none;background:#000;position:relative}
+.cd-hero{padding-top:22px;margin:0 0 0 calc(50% - 50vw);width:100vw;max-width:none;background:var(--ox)}
 .cd-hero picture,.cd-hero img{display:block;width:100%;height:auto}
-.cd-hero img{max-height:78vh;object-fit:contain;margin:0 auto}
-.cd-hero .art-credit{margin:0;padding:6px var(--pad,16px) 9px;text-align:right;font:italic 13px/1.4 var(--serif);color:#d9c9ac;background:#000}
-.cd-hero .art-credit a{color:#f0dfc4}
+.cd-hero img{margin:0 auto;mix-blend-mode:lighten}
+.cd-hero.cd-a img{width:auto;max-width:100%;max-height:84vh}
+@media(max-width:720px){.cd-hero img{width:100%!important;max-height:none!important}}
 main:has(.cd-hero){padding-top:0}
-main .page-head.has-art.cd-head{min-height:0;text-align:center;padding-top:28px;padding-bottom:30px}
+main .page-head.has-art.cd-head{display:block;min-height:0;text-align:center;padding:28px 20px 30px}
 main .page-head.has-art.cd-head>*{max-width:none;margin-left:0;margin-right:0;padding-left:0;text-align:center;transform:none}
 main .page-head.has-art.cd-head h1{font-size:clamp(40px,5vw,68px)}

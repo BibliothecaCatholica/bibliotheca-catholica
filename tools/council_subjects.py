@@ -218,6 +218,7 @@ def body():
 # --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
 PAGE_TITLE = 'The Trinity'
 PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, each linked to its place in our hosted text.'
+VARIANT = 'a'
 PAGE_CREDIT = 'Hendrik van Balen, The Trinity, about 1620. The Cleveland Museum of Art (1996.26). CC0.'
 PAGE_ALT = 'The Trinity by Hendrik van Balen: God the Father in gold and red holds the dead Christ, with the dove in a burst of light above and angels bearing the instruments of the Passion.'
 
@@ -233,11 +234,13 @@ def page_problems():
 def page_body():
     res, prob = resolve([page_data()])
     s, rows = res[0]
-    pic = ('<figure class="cd-hero"><picture>'
+    v = VARIANT
+    dims = (2160, 2600, (640, 1000, 1400))
+    ss = ', '.join('/assets/hero/church-trinity-%s-%d.webp %dw' % (v, w, w) for w in dims[2])
+    pic = ('<figure class="cd-hero cd-' + v + '"><picture>'
            '<source media="(max-width: 720px)" srcset="/assets/hero/church-trinity-phone-640.webp 640w, /assets/hero/church-trinity-phone-1000.webp 1000w, /assets/hero/church-trinity-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
-           '<img src="/assets/hero/church-trinity-1400.webp" srcset="/assets/hero/church-trinity-640.webp 640w, /assets/hero/church-trinity-1000.webp 1000w, '
-           '/assets/hero/church-trinity-1400.webp 1400w, /assets/hero/church-trinity-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" decoding="async" alt="' + E(PAGE_ALT) + '">'
-           '</picture><figcaption class="art-credit">' + E(PAGE_CREDIT) + ' <a href="/credits/">Image credits</a></figcaption></figure>')
+           '<img src="/assets/hero/church-trinity-%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
+           '</picture></figure>') % (v, ss, dims[0], dims[1], E(PAGE_ALT))
     return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1></div>'
             '<div class="sg-body"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
 

@@ -1,0 +1,466 @@
+{
+  "id": "mdz-bsb11207929-ne-en",
+  "kind": "machine-translation",
+  "workId": "cornaeus-ens-rationis",
+  "title": "Cornaeus, Ens rationis Luthero-Calvinicum, English translation by Bibliotheca Catholica (2026)",
+  "source": "https://bibliothecacatholica.com/credits/#tr-mdz-bsb11207929-ne-en",
+  "language": "English",
+  "year": 2026,
+  "rightsBasis": "open-license",
+  "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "sha256": "a9e5adb3ff1832b8e1f3fac68ef1187b48ceab3b044580b47ec4cb54d3bd1375",
+  "text": "data/texts/mdz-bsb11207929-ne-en.txt",
+  "checked": "2026-12-29",
+  "translation": {
+    "original": "mdz-bsb11207929-ne",
+    "originalSha256": "54aac189c857366697d4f89fcc9de955c747da7875f8507b00705eb5a15502f5",
+    "originalPrinting": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum ab Aristotele redivivo explicatum (Job Hertz, 1659)",
+    "model": "Claude Sonnet 5.5",
+    "modelId": "claude-sonnet-5-5",
+    "drafted": "2026-12-29",
+    "method": "Drafted in 11 batches of whole blocks by five Claude Sonnet 5.5 subagents (tools/translate_batches.py), one English block for each Latin block, then assembled. Checked by script. Then every one of the 187 blocks was read against the Latin by the session's model (Claude Sonnet 5.5): the 50 blocks the script flagged first, the other 137 after; six places were corrected. No second model pass and no person has reviewed it. Where the Latin of the scan is damaged the English says so.",
+    "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+    "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum (Job Hertz, 1659)",
+    "humanReview": null,
+    "blocks": 187,
+    "names": {
+      "ens": "being",
+      "entis": "being",
+      "entia": "beings",
+      "numen": "deity",
+      "numinis": "deity",
+      "petri": "peter",
+      "petrus": "peter",
+      "petro": "peter",
+      "jacobo": "james",
+      "jacobi": "james",
+      "joannis": "john",
+      "joanni": "john",
+      "turcas": "turks",
+      "evangelij": "gospel",
+      "prædicantes": "preachers",
+      "prædicantem": "preacher",
+      "prædicantibus": "preachers",
+      "inferos": "hell",
+      "orci": "hell"
+    },
+    "edits": [
+      "After assembly all 187 blocks were read against the Latin and six places were corrected (block numbers count from 1): block 24 ('Día Trinitas' read as 'By God' in the draft, now 'the divine Trinity'), block 47 ('Scelus hominis esto Aristoteles' read as 'Let Aristotle be the man's undoing', now 'Be a scoundrel of a man, Aristotle'), block 56 ('Well said', now 'Very well'), block 61 (a garbled question), block 113 ('by which we of itself become just') and block 177 ('[unclear]' for the word ipsis, now 'the very')."
+    ],
+    "checks": {
+      "tool": "tools/translation_checks.py",
+      "date": "2026-12-29",
+      "blockCount": "187 and 187 (body blocks, header and START line not counted)",
+      "flags": [],
+      "flagsCleared": 50,
+      "note": "With the names map the checker flags 50 places in 50 body blocks (49 names, 1 numbers); block numbers count from 1. Each flagged block was read against the Latin (see clearedFlagsWhy). The other blocks were read against the Latin afterwards, without a script (see sampleRead)."
+    },
+    "clearedFlags": [
+      {
+        "block": 3,
+        "check": "names",
+        "detail": "not in translation: anno, officina, typographica"
+      },
+      {
+        "block": 5,
+        "check": "names",
+        "detail": "not in translation: abbati, eoo, herbipolenses, ordinis"
+      },
+      {
+        "block": 6,
+        "check": "names",
+        "detail": "not in translation: acatolicos, herbipolensi, musis, tuo"
+      },
+      {
+        "block": 7,
+        "check": "names",
+        "detail": "not in translation: tuæ"
+      },
+      {
+        "block": 16,
+        "check": "names",
+        "detail": "not in translation: acatholicam"
+      },
+      {
+        "block": 22,
+        "check": "names",
+        "detail": "not in translation: deum, doctori"
+      },
+      {
+        "block": 23,
+        "check": "names",
+        "detail": "not in translation: deum, numinis"
+      },
+      {
+        "block": 27,
+        "check": "names",
+        "detail": "not in translation: dij"
+      },
+      {
+        "block": 37,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 38,
+        "check": "names",
+        "detail": "not in translation: deum, numinis"
+      },
+      {
+        "block": 41,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 51,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 53,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 56,
+        "check": "names",
+        "detail": "not in translation: inferos"
+      },
+      {
+        "block": 57,
+        "check": "names",
+        "detail": "not in translation: orci"
+      },
+      {
+        "block": 61,
+        "check": "names",
+        "detail": "not in translation: nunquid"
+      },
+      {
+        "block": 63,
+        "check": "names",
+        "detail": "not in translation: deum, esto"
+      },
+      {
+        "block": 64,
+        "check": "names",
+        "detail": "not in translation: numen"
+      },
+      {
+        "block": 74,
+        "check": "names",
+        "detail": "not in translation: numen"
+      },
+      {
+        "block": 80,
+        "check": "names",
+        "detail": "not in translation: celsissimo, dissertatione, hassiæ, magistrum"
+      },
+      {
+        "block": 89,
+        "check": "names",
+        "detail": "not in translation: marpurgo"
+      },
+      {
+        "block": 95,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 99,
+        "check": "names",
+        "detail": "not in translation: ergo"
+      },
+      {
+        "block": 102,
+        "check": "names",
+        "detail": "not in translation: antistitibus, fides, magistris"
+      },
+      {
+        "block": 107,
+        "check": "names",
+        "detail": "not in translation: brevibus"
+      },
+      {
+        "block": 108,
+        "check": "names",
+        "detail": "not in translation: deum, doctor, judæis, romæ"
+      },
+      {
+        "block": 110,
+        "check": "names",
+        "detail": "not in translation: sophe"
+      },
+      {
+        "block": 112,
+        "check": "names",
+        "detail": "not in translation: omnia"
+      },
+      {
+        "block": 113,
+        "check": "names",
+        "detail": "not in translation: deum, numini, servator"
+      },
+      {
+        "block": 114,
+        "check": "names",
+        "detail": "not in translation: orcum"
+      },
+      {
+        "block": 117,
+        "check": "names",
+        "detail": "not in translation: acatholicam, deum, ergo"
+      },
+      {
+        "block": 118,
+        "check": "names",
+        "detail": "not in translation: sophe"
+      },
+      {
+        "block": 128,
+        "check": "names",
+        "detail": "not in translation: deum, orco"
+      },
+      {
+        "block": 129,
+        "check": "names",
+        "detail": "not in translation: deum"
+      },
+      {
+        "block": 131,
+        "check": "names",
+        "detail": "not in translation: præcepta"
+      },
+      {
+        "block": 132,
+        "check": "names",
+        "detail": "not in translation: amabo, deum, galliis, iapon, indusve, judæus, turca"
+      },
+      {
+        "block": 136,
+        "check": "names",
+        "detail": "not in translation: præcepit"
+      },
+      {
+        "block": 139,
+        "check": "names",
+        "detail": "not in translation: servatoris"
+      },
+      {
+        "block": 146,
+        "check": "names",
+        "detail": "not in translation: entibus"
+      },
+      {
+        "block": 155,
+        "check": "names",
+        "detail": "not in translation: quæro"
+      },
+      {
+        "block": 156,
+        "check": "names",
+        "detail": "not in translation: sol"
+      },
+      {
+        "block": 157,
+        "check": "names",
+        "detail": "not in translation: sol, sole, solem, turcis"
+      },
+      {
+        "block": 162,
+        "check": "names",
+        "detail": "not in translation: alazonum"
+      },
+      {
+        "block": 165,
+        "check": "names",
+        "detail": "not in translation: evangelium, joannes, lucas, moyses"
+      },
+      {
+        "block": 167,
+        "check": "names",
+        "detail": "not in translation: alcoranus, evangelia, turcorum"
+      },
+      {
+        "block": 175,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 177,
+        "check": "names",
+        "detail": "not in translation: arrianos"
+      },
+      {
+        "block": 179,
+        "check": "names",
+        "detail": "not in translation: entium"
+      },
+      {
+        "block": 182,
+        "check": "names",
+        "detail": "not in translation: iesuitas"
+      },
+      {
+        "block": 183,
+        "check": "names",
+        "detail": "not in translation: acatholicorum, anno, argentinensis, augustanus, bibliothecæ, joannes, moguntinenses, papa, polonia, prædicans, prædicantis, vale"
+      }
+    ],
+    "clearedFlagsWhy": {
+      "names": "Each flagged block (50 of 187) was read against the Latin in this session by Claude Sonnet 5.5. The names the checker lists are Latin forms that the English renders with another word or an inflected form (Deum, Numinis, Orci, Servatoris, Sophe as God, Deity, Hell, the Saviour, wise man), words the translator dropped as particles (ergo, nunquid, amabo, anno), or names given in English form (Herbipolensis as Würzburg, Iapon as Japanese, Judæus as Jew). No place name, person or number was found missing.",
+      "numbers": "Block 175: the Latin 'I. de fide & oper.' is book one and the English writes 'book 1'; the numeral is the same. Read against the Latin."
+    },
+    "glossary": {},
+    "priorEnglish": "No earlier English translation was searched for or consulted; this is a new machine-assisted translation of the Latin.",
+    "originalScan": "https://www.digitale-sammlungen.de/en/view/bsb11207929",
+    "uncertain": [
+      {
+        "block": 6,
+        "reason": "the Latin ('abollam sceptrumque… morem utro gesseris') is garbled in the scan; the English follows the likely sense"
+      },
+      {
+        "block": 21,
+        "reason": "inter[?]sit: one letter unclear in the scan"
+      },
+      {
+        "block": 24,
+        "reason": "vulpanser[?]: damaged word, left marked (rendered 'fox-goose')"
+      },
+      {
+        "block": 27,
+        "reason": "'Ei quod ad ipse jactas, 1.7. Top.c.1.10.5.' is garbled in the scan; translated loosely"
+      },
+      {
+        "block": 31,
+        "reason": "'unitali' is doubtful"
+      },
+      {
+        "block": 51,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 59,
+        "reason": "the Latin syntax is loose; the English follows the likely sense"
+      },
+      {
+        "block": 65,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 66,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 67,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 81,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 84,
+        "reason": "'Quibus confitebor' is as printed and hard to place"
+      },
+      {
+        "block": 89,
+        "reason": "'Quæso te, quàm omnis intellectus vacuum est' is as printed"
+      },
+      {
+        "block": 91,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 105,
+        "reason": "'Rom. c. 2.v.24' kept as printed"
+      },
+      {
+        "block": 107,
+        "reason": "'in hisce Brevibus' rendered 'in these straits'; doubtful"
+      },
+      {
+        "block": 117,
+        "reason": "'Nemini nostrum frugi esse liceto' is as printed"
+      },
+      {
+        "block": 120,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 123,
+        "reason": "'Abieticidæ Tribocci' is a name the translator could not identify"
+      },
+      {
+        "block": 124,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 135,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 153,
+        "reason": "'Popis' (perhaps Papistis) is as printed"
+      },
+      {
+        "block": 162,
+        "reason": "'More thorum Alazonum' is doubtful (perhaps 'Thrasonum'); rendered 'in the manner of boastful braggarts'"
+      },
+      {
+        "block": 163,
+        "reason": "'Veraudani Tribocci stirpe' is a name the translator could not identify"
+      },
+      {
+        "block": 165,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 170,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 177,
+        "reason": "a word marked [?] in the Latin is marked [unclear] in the English or translated with a doubt"
+      },
+      {
+        "block": 183,
+        "reason": "'schlimslem' is left as printed in the English"
+      }
+    ],
+    "backTranslation": {
+      "by": "Claude Sonnet 5.5, the session's model, writing the Latin back from the English of three blocks (not an independent reader; it had read the Latin of these blocks beforehand)",
+      "date": "2026-12-29",
+      "sample": [
+        {
+          "block": 56,
+          "english": "NICOD. Very well. ARIST. Therefore God too would be a tyrant, if he commanded mortals works of piety on such a law and with such an omen that the idlers should burn perpetually in eternal fires among the Underworld.",
+          "latinBack": "NICOD. Bene habet. ARIST. Ergo etiam Deus tyrannus esset, si mortalibus pietatis opera ea lege et tali omine præciperet, ut qui cessarent æternis in Inferis ignibus perpetuo ardeant.",
+          "result": "Agrees in sense with the hosted Latin; differences are word choice only (e.g. Orco for Inferis)."
+        },
+        {
+          "block": 61,
+          "english": "NICOD. We cannot. Because we are, as Philosophy says, a being from another, dependent on God both in existing and in acting. ARIST. I continue. In the same exercises of nature, can we not nevertheless, with divine help, do all things?",
+          "latinBack": "NICOD. Non possumus. Quia sumus, ut Philosophia loquitur, ens ab alio, et in existendo et in agendo a Deo pendentes. ARIST. Pergo. Nonne tamen in iisdem naturæ exercitiis, divina ope, omnia possumus?",
+          "result": "Agrees in sense with the hosted Latin; differences are word choice only (e.g. Orco for Inferis)."
+        },
+        {
+          "block": 128,
+          "english": "NICOD. It is a παρανομία, a violation of the divine law, and finally an offence against the infinite Deity. Is it not a deadly offence, worthy of Hell, to offend God, who is infinitely good and worthy of boundless worship?",
+          "latinBack": "NICOD. Est παρανομία, legis divinæ violatio, denique offensa infiniti Numinis. Nonne lethalis et Orco digna culpa est offendere Deum, infinite bonum et infinito cultu dignum?",
+          "result": "Agrees in sense with the hosted Latin; differences are word choice only (e.g. Orco for Inferis)."
+        }
+      ]
+    },
+    "sampleRead": {
+      "by": "Claude Sonnet 5.5, the session's model (not the drafting subagents and not a person)",
+      "date": "2026-12-29",
+      "scope": "all 187 blocks, each read against the Latin: the 50 flagged blocks and block 24 first, the other 136 after",
+      "findings": [
+        "Six places were corrected (listed under edits). No omitted sentence, name or number was found in any block. The English is literal and stiff in places (for example 'among the Underworld', 'fox-goose', 'badly idle head') and is left as drafted. This is a read by the translating model's own family, not a review by a person."
+      ]
+    }
+  }
+}

@@ -19,6 +19,16 @@ def scan_ok(edition, source, scan):
     first = source.get('firstPublicationYear')
     return pd_by_date(scan.get('year')) or bool(first and pd_by_date(first) and first <= int(scan.get('year') or 0))
 
+# Scan hosts (2026-12-29): the Internet Archive, and the Bavarian State Library's Munich Digitisation Centre for identifiers
+# 'mdz-bsb<number>' (the first such edition is Cornaeus, mdz-bsb11207929-ne).
+SCAN_HOSTS = ('https://archive.org/details/', 'https://www.digitale-sammlungen.de/en/view/bsb')
+
+
+def scan_url(identifier):
+    if identifier.startswith('mdz-bsb'):
+        return 'https://www.digitale-sammlungen.de/en/view/' + identifier[len('mdz-'):]
+    return 'https://archive.org/details/' + identifier
+
 ROOT = Path(__file__).resolve().parents[1]
 
 def validate(catalog):
@@ -111,13 +121,13 @@ def validate(catalog):
                 if source.get('kind') == 'ocr-transcription':
                     # Supplement to the Summa (2026-11-09): our transcription of Internet Archive scans of printings
                     # public domain in the US by date; the source record names every scan, its imprint year, and its OCR file's SHA-256
-                    assert edition['source'].startswith('https://archive.org/details/'), edition['id']
+                    assert edition['source'].startswith(SCAN_HOSTS), edition['id']
                     assert b'*** END OF THE TRANSCRIPTION ***' in raw and source['sha256'] == edition['sha256'], edition['id']
                     assert source['title'] == edition['sourceTitle'] and edition['rights'].startswith('Public domain in the USA.')
                     scans = source['volumes'] + ([source['substitutePages']] if source.get('substitutePages') else [])
                     assert edition['source'] in [v['url'] for v in scans], edition['id']
                     for v in scans:
-                        assert v['url'] == 'https://archive.org/details/' + v['identifier'], v['identifier']
+                        assert v['url'] == scan_url(v['identifier']), v['identifier']
                         assert scan_ok(edition, source, v), v['identifier']
                         assert re.fullmatch(r'[0-9a-f]{64}', v['ocrSha256']), v['identifier']
                     continue

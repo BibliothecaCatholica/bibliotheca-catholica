@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-sinnersguide00luis",
+   "url": "https://bibliothecacatholica.com/downloads/epub/sinners-guide-ia-sinnersguide00luis.76cb7e72abb2.epub"
+  },
+  "fringe": false,
+  "slug": "sinners-guide-ia-sinnersguide00luis.76cb7e72abb2",
+  "title": "The Sinner's Guide",
+  "author": "Louis of Granada",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-sinnersguide00luis (data/library.json)",
+  "readGate": "hosted",
+  "workId": "sinners-guide",
+  "editionId": "ia-sinnersguide00luis",
+  "hostedEditionId": "ia-sinnersguide00luis",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/sinners-guide-ia-sinnersguide00luis.76cb7e72abb2.epub",
+    "bytes": 824521,
+    "sha256": "76cb7e72abb2a5d46a7e29ede506e9043fbc4be5fc1187f71e680af34dca387a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/sinners-guide-ia-sinnersguide00luis.76cb7e72abb2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/sinners-guide-ia-sinnersguide00luis.76cb7e72abb2.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 824521,
+     "sha256": "76cb7e72abb2a5d46a7e29ede506e9043fbc4be5fc1187f71e680af34dca387a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 789,
+  "batch": "batch-1"
+ },
+ "seq": 838
+}

@@ -282,8 +282,21 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
                   ('glories-of-divine-grace', 'ia-gloriesdivinegra00scheuoft'),
+                  ('manual-of-catholic-theology-vol-1', 'ia-manualofcatholic01scheiala'),
                   # Hand-made map (December 28, 2026): A Voyage to the World of Cartesius (ia-daniel-cartesius-1692-ne), 9 parts.
                   ('daniel-voyage-to-the-world-of-cartesius', 'ia-daniel-cartesius-1692-ne'),
+                  # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.
+                  ('cornaeus-ens-rationis', 'mdz-bsb11207929-ne'),
+                  # auto_map draft (December 29, 2026): Treatise on Purgatory (ia-thetreatiseonpurgatory), 19 parts.
+                  ('treatise-on-purgatory', 'ia-thetreatiseonpurgatory'),
+                  # auto_map draft (December 29, 2026): Manual for Interior Souls (ia-manualforinterio00grouiala), 65 parts.
+                  ('manual-for-interior-souls', 'ia-manualforinterio00grouiala'),
+                  # auto_map draft (December 29, 2026): The Art of Dying Well (ia-theartofdyingwel00belluoft), 16 parts.
+                  ('art-of-dying-well', 'ia-theartofdyingwel00belluoft'),
+                  # auto_map draft (December 29, 2026): The Dolorous Passion of Our Lord Jesus Christ (ia-thedolorouspassion), 70 parts.
+                  ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
+                  # auto_map draft (December 29, 2026): The Sinner's Guide (ia-sinnersguide00luis), 49 parts.
+                  ('sinners-guide', 'ia-sinnersguide00luis'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

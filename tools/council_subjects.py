@@ -228,6 +228,7 @@ def body():
 
 
 # --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
+LATIN_MIN = 5   # the switch appears only when at least this many passages have their Latin (Micah via the coordinator, Dec 30: a switch that works for one in six would feel broken)
 PAGE_TITLE = 'The Trinity'
 PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, each linked to its place in our hosted text.'
 VARIANT = 'a'
@@ -254,7 +255,7 @@ def page_body():
            '<img src="/assets/hero/church-trinity-%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
            '</picture></figure>') % (v, ss, dims[0], dims[1], E(PAGE_ALT))
     toggle = ('<div class="cd-toggle" role="group" aria-label="Language"><button type="button" data-cd="en" aria-pressed="true">English</button>'
-              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if any(r.get('latin') for r in rows) else ''
+              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if sum(1 for r in rows if r.get('latin')) >= LATIN_MIN else ''
     return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1>' + toggle + '</div>'
             '<div class="sg-body cd-page"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
 

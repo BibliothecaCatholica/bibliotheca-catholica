@@ -401,8 +401,14 @@ def page_set(stem, names):
     return {} if found == '_jp2.zip' else {'images': found[1:4], 'archive': found[5:]}
 
 
+class NotCached(Exception):
+    """BIB_NO_FETCH is set and this scan's archive reading is not in the cache: a report run lists the book and goes on."""
+
+
 def fetch(ia, cache):
     p = Path(cache) / f'{ia}_djvu.xml'
+    if not p.exists() and os.environ.get('BIB_NO_FETCH'):
+        raise NotCached(ia)  # a trial run over cached reads must never go to the network
     if not p.exists():
         meta = json.loads(get(f'https://archive.org/metadata/{ia}'))
         assert not meta['metadata'].get('access-restricted-item'), f'{ia}: lending-only scan'
@@ -1378,6 +1384,88 @@ def lost_words(leaf_words, output_key, window=30, trigrams=None):
     return max((there[i:i + window].count(False) for i in range(max(1, len(there) - window + 1))), default=0)
 
 
+PAGE_GAP = 70  # words: the longest stretch of one leaf's reading that may be absent from the output unexplained
+PAGE_GAP_LOST = 60  # of those, how many must be absent (running heads and a stray margin word do not make a passage)
+
+
+def loop_run(words, longest_period=40):
+    """The longest stretch of words that only repeats itself: w[i] == w[i + p] without a break, for some period p up to
+    `longest_period` ("I I I I", "the first of the first of", or one sentence over and over: OCR-2 gave a sentence of
+    Bonaventure 529 times). A genealogy ("which was the son of Amos, which was the son of
+    Naum") breaks at every name, so it is no loop."""
+    best = 0
+    for p in range(1, longest_period + 1):
+        run = 0
+        for i in range(len(words) - p):
+            run = run + 1 if words[i] == words[i + p] else 0
+            if run > best:
+                best = run
+    return best
+
+
+def counting_run(words):
+    """The longest run of bare numbers in a row (OCR-2 on a preface page, December 30, 2026: "637 638 639 640 ..." for 700 words)."""
+    best = run = 0
+    for w in words:
+        run = run + 1 if w.isdigit() else 0
+        best = max(best, run)
+    return best
+
+
+LOOP_RUN = 40  # words of pure repetition, or of bare numbers in a row, that make a reading (or the output) a loop
+
+
+def looping(words, least=LOOP_RUN):
+    """True when a reading holds a loop: `least` words or more that only repeat themselves, or that many bare numbers in a row
+    (OCR-2 on December 29, 2026: "I" 3,632 times; "S. M. W. K. R. Y." 663 times). Twenty "Amen"s are not a loop."""
+    return len(words) > least and (loop_run(words) >= least or counting_run(words) >= least)
+
+
+def page_faults(e, readings, out):
+    """Leaves that must fail the read gate whatever the book's average (December 30, 2026: Scheeben's Manual, volume 2, was
+    scheduled with all of printed page 232 absent, and 633 pages in books that passed had a looped or empty OCR-2 reading).
+    readings: {engine: [(leaf, words_key of that engine's reading)]}. A leaf is at fault when
+      'missing': an engine read a passage there, PAGE_GAP words long, of which PAGE_GAP_LOST or more are not in the output;
+      'loop': the output itself holds a loop (the looped reading was used). Its leaf is the first whose reading loops, or -1.
+    A reading that holds a loop is never a witness for 'missing', and a looped reading alone is no fault: tried on the PC over
+    495 books on December 30, 2026, such leaves were blank pages and plates the engine had filled with repetition, while the
+    output was sound. Bare numbers are not counted as lost words. Leaves the spec explains are left out: blankLeaves, omitted
+    leaves, and acceptedPageFaults (checked on the page image: an index, an advertisement, a table). No check is made where
+    the text is cut on purpose (startsWith, endsWith, canonsOnly), as in completeness()."""
+    if any(e.get(k) for k in ('startsWith', 'endsWith', 'canonsOnly')):
+        return []
+    skip = set(e.get('blankLeaves', [])) | set(e.get('acceptedPageFaults', []))
+    for o in e.get('omitted', []):
+        if isinstance(o, dict) and isinstance(o.get('leaves'), list) and len(o['leaves']) == 2:
+            skip.update(range(o['leaves'][0], o['leaves'][1] + 1))
+    out_words = words_key(' '.join(out))
+    trigrams = {a + b + c for a, b, c in zip(out_words, out_words[1:], out_words[2:])}
+    by_leaf = collections.defaultdict(dict)
+    for engine, leaves in readings.items():
+        for leaf, words in leaves or []:
+            by_leaf[leaf][engine] = words
+    faults = []
+    for leaf in sorted(by_leaf):
+        if leaf in skip:
+            continue
+        loops = {k for k, w in by_leaf[leaf].items() if looping(w)}
+        sound = {k: w for k, w in by_leaf[leaf].items() if k not in loops}
+        hit = None
+        for engine, w in sorted(sound.items()):
+            w = [x for x in w if not x.isdigit()]  # page, verse and note numbers are not the passage
+            if len(w) >= PAGE_GAP_LOST:
+                lost = lost_words(w, '', window=PAGE_GAP, trigrams=trigrams)
+                if lost >= PAGE_GAP_LOST:
+                    hit = {'leaf': leaf, 'kind': 'missing', 'engine': engine, 'words': lost}
+                    break
+        if hit:
+            faults.append(hit)
+    if loop_run(out_words) >= LOOP_RUN:  # numbers in a row are not judged in the output: an index or a table has them
+        first = next((leaf for leaf in sorted(by_leaf) if any(looping(w) for w in by_leaf[leaf].values())), -1)
+        faults.append({'leaf': first, 'kind': 'loop', 'engine': 'output', 'words': loop_run(out_words)})
+    return faults
+
+
 def completeness(e, words, report, out=()):
     """Report only, never part of the gate: how the output's word count compares with what OCR-2 read on the scored pages.
     Text cut on purpose (startsWith, endsWith, canonsOnly) makes the comparison meaningless, so none is made then."""
@@ -1458,6 +1546,9 @@ def build(e, cache, V, unlimited=None, dirty_only=False):
         assert any(x <= leaf <= y for x, y in leaf_ranges(e)), (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
         k = leaf_pos(e, leaf)
         raw_pages[k] = (raw_pages[k][0], [])
+    # the archive's own reading of each leaf, before any other engine has a say: the witness for page_faults()
+    arch_leaves = [(e.get('firstLeaf', 0) + i, words_key(' '.join(l['text'] for l in ls))) for i, (_, ls) in enumerate(raw_pages)] \
+        if not e.get('leafRanges') else []
     stamps_found = {'dropped': [], 'cut': []}
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign | read_set(e)  # a hand fix's Greek or Hebrew reading was checked on the image
@@ -1657,6 +1748,12 @@ def build(e, cache, V, unlimited=None, dirty_only=False):
         if bad:  # the first 8 unread words are listed; n counts them all (a cap here once hid unread words)
             flagged.append({'block': len(out) - 1, 'words': bad[:8], **({'n': len(bad)} if len(bad) > 8 else {})})
     words = sum(count_words(p) for p in out)
+    faults = page_faults(e, {'archive': arch_leaves, 'ocr2': (info.get('thirdOcr') or {}).get('completeness', {}).get('leafText', [])}, out)
+    if faults:
+        info['pageFaults'] = faults
+        print(f"WARNING {e['edition']}: {len(faults)} leaves fail the page check (an engine read a passage that the output does not "
+              f"have, or an engine's reading is a loop): {[(f['leaf'], f['kind'], f['engine']) for f in faults][:30]}. Check each against "
+              f"the scan; a leaf that is right as it stands is listed in the spec key acceptedPageFaults.", file=sys.stderr)
     if info.get('thirdOcr'):
         completeness(e, words, info['thirdOcr']['completeness'], out)
     unknown = sum(f.get('n', len(f['words'])) for f in flagged)
@@ -1799,7 +1896,12 @@ def gate_passes(readRate, scripts, gate=0.995, mode=None):
 def read_gate_record(e, words, unknown, info):
     """How the score was made, printed and saved with it so it can be reproduced (owner, November 22, 2026)."""
     so = info.get('secondOcr')
-    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': read_rate(words, unknown),
+    faults = info.get('pageFaults') or []
+    # BIB_PAGE_FAULTS=report keeps the old score beside the list (for a trial run over cached reads); by default a faulty leaf fails the book
+    fail = bool(faults) and os.environ.get('BIB_PAGE_FAULTS') != 'report'
+    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': 0.0 if fail else read_rate(words, unknown),
+            **({'wordReadRate': read_rate(words, unknown), 'failedOn': 'pageFaults'} if fail else {}),
+            **({'pageFaults': faults} if faults else {}),
             **({'tooFewWords': True} if words < MIN_SCORED_WORDS else {}),
             'scorer': 'tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)',
             'engine': ('archive.org djvu.xml OCR' + (f", with {so['engine']} ({so['langs']}, image scale {so['scale']}) chosen per "

@@ -297,6 +297,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
                   # auto_map draft (December 29, 2026): The Sinner's Guide (ia-sinnersguide00luis), 49 parts.
                   ('sinners-guide', 'ia-sinnersguide00luis'),
+                  # hand-made map (December 30, 2026): Vatican II (pl-mbuinga-vatican-ii), 12 parts.
+                  ('vatican-ii-mbuinga', 'pl-mbuinga-vatican-ii'),
+                  # hand-made map (December 30, 2026): Dante and Aquinas (up-ryan-dante-and-aquinas), 11 parts.
+                  ('dante-and-aquinas-ryan', 'up-ryan-dante-and-aquinas'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

@@ -331,6 +331,8 @@ PART_D={
     'manual-of-catholic-theology-vol-1':{'about':"The first volume of Wilhelm and Scannell's English Manual, built on Scheeben's Dogmatik: the sources of theological knowledge, God, and creation and the supernatural order, with Cardinal Manning's preface."},
     'dolorous-passion-emmerich':{'about':'Our edition, transcribed from the scan of the 1862 Burns and Lambert printing: sixty-six chapters in nine meditations, with the preface and introductions.'},
     'sinners-guide':{'about':'Our edition, transcribed from the scan of the 1885 Boston printing: forty-eight chapters.'},
+    'vatican-ii-mbuinga':{'about':"Mbuinga's study of Vatican II in French: its preparation, the council itself, its reception, a critical assessment and the path of reform and synodality under Pope Francis, in an introduction, six chapters and a conclusion, with Klaus Schatz's preface and the bibliography."},
+    'dante-and-aquinas-ryan':{'about':"Ryan's study of nature and grace in Dante and Aquinas, revised by John Took: a foreword, preface and introduction, four chapters, three appendices and the bibliography."},
     'mirror-of-perfection':{'about':'Our edition, transcribed from the scan of the Burns and Oates printing of Constance, Countess De La Warr\'s translation, with Father Cuthbert\'s introduction. Thirteen chapters. The preface, translator\'s note, and contents stay in the reader. No words were changed.'},
     'minor-works-of-st-teresa':{'about':'Our edition, transcribed from the scan of the 1913 Thomas Baker printing of the Stanbrook Benedictines\' translation. The poems, the sixteen exclamations, and the conceptions of the love of God, each piece with its own page. The maxims, the papers from her breviary, the account of her last days, and the canonisation stay in the reader after the last page. No words were changed.'},
     'confessions-of-a-convert':{'about':'Our edition, transcribed from the scan of the 1913 Longmans printing (new impression) of Robert Hugh Benson\'s account of his conversion. The book numbers its sections but prints no chapter titles, so the eight pages are labelled by chapter number: each opens where the numbering of sections starts again. A blank line was added after the section sign that opens chapters two to eight, so that it can serve as a heading; no words were changed.'},
@@ -429,7 +431,7 @@ def build():
         src=json.loads((ROOT/('data/sources/'+e['id']+'.json')).read_text())
         # Gutenberg editions, or (2026-11-09, The Incredulity of Father Brown) a public-domain text with a provenance record
         # 2026-12-11 (owner decision): hosted scan transcriptions that passed the 99.5% read gate (kind ocr-transcription) get chapter pages too
-        assert 'gutenberg.org' in e['source'] or src.get('kind') in ('public-domain-text','ocr-transcription'),(wid,'chapter pages need a Gutenberg or provenance-checked edition')
+        assert 'gutenberg.org' in e['source'] or src.get('kind') in ('public-domain-text','ocr-transcription','open-access-book'),(wid,'chapter pages need a Gutenberg or provenance-checked edition')
         assert not w.get('authorId') or w['authorId'] not in flags.get('hubAuthors',[]),wid
         raw=(ROOT/e['text']).read_bytes();assert hashlib.sha256(raw).hexdigest()==e['sha256'],(wid,'text changed')
         B=split_text(raw.decode('utf-8'))

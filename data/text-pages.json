@@ -154415,6 +154415,406 @@
     "front": [],
     "em": []
    }
+  },
+  "vatican-ii-mbuinga": {
+   "partD": {
+    "about": "Mbuinga's study of Vatican II in French: its preparation, the council itself, its reception, a critical assessment and the path of reform and synodality under Pope Francis, in an introduction, six chapters and a conclusion, with Klaus Schatz's preface and the bibliography.",
+    "words": 173467,
+    "minutes": 754
+   },
+   "edition": "pl-mbuinga-vatican-ii",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "dc07732c2ebc918221d428c26a4ab8889651c2263350127cdda145824a07c239",
+   "blocks": 2699,
+   "items": [
+    {
+     "slug": "01-remerciements",
+     "num": "Remerciements",
+     "title": "Remerciements",
+     "heading": 28,
+     "start": 29,
+     "end": 35,
+     "section": 0,
+     "words": 405,
+     "firstWords": "À tous ceux qui nous ont apporté leur aide, nous adressons nos"
+    },
+    {
+     "slug": "02-preface-de-klaus-schatz-s-j",
+     "num": "Préface",
+     "title": "Préface de Klaus Schatz, S.J.",
+     "heading": 36,
+     "start": 38,
+     "end": 41,
+     "section": 1,
+     "words": 399,
+     "firstWords": "Six décennies nous séparent aujourd’hui de Vatican II. Cela signifie d’abord que",
+     "titleBlocks": [
+      37
+     ]
+    },
+    {
+     "slug": "03-abreviations",
+     "num": "Abréviations",
+     "title": "Abréviations",
+     "heading": 42,
+     "start": 43,
+     "end": 43,
+     "section": 1,
+     "words": 12,
+     "firstWords": "Les seize documents du Concile Vatican II et leur date de promulgation"
+    },
+    {
+     "slug": "04-vatican-ii-un-heritage-a-valoriser",
+     "num": "Introduction",
+     "title": "Vatican II, un héritage à valoriser",
+     "heading": 44,
+     "start": 45,
+     "end": 141,
+     "section": 1,
+     "words": 7293,
+     "firstWords": "Annoncé en 1959 par le pape JeanXXIII, le concile œcuménique VaticanII (1962-1965)"
+    },
+    {
+     "slug": "05-problematique-comment-aborder-vatican-ii",
+     "num": "1",
+     "title": "Problématique : comment aborder Vatican II",
+     "heading": 142,
+     "start": 143,
+     "end": 268,
+     "section": 4,
+     "words": 8080,
+     "firstWords": "Le concile Vatican II est un phénomène complexe à aborder dans le"
+    },
+    {
+     "slug": "06-antecedents-de-vatican-ii",
+     "num": "2",
+     "title": "Antécédents de Vatican II",
+     "heading": 269,
+     "start": 270,
+     "end": 498,
+     "section": 7,
+     "words": 18107,
+     "firstWords": "Le concile Vatican II ne peut se comprendre comme un aérolithe, il"
+    },
+    {
+     "slug": "07-celebration-de-vatican-ii",
+     "num": "3",
+     "title": "Célébration de Vatican II",
+     "heading": 499,
+     "start": 500,
+     "end": 1287,
+     "section": 14,
+     "words": 51006,
+     "firstWords": "Lorsque JeanXXIII annonce le 25janvier 1959 la convocation d’un concile œcuménique de"
+    },
+    {
+     "slug": "08-receptions-de-vatican-ii",
+     "num": "4",
+     "title": "Réceptions de Vatican II",
+     "heading": 1288,
+     "start": 1289,
+     "end": 1918,
+     "section": 36,
+     "words": 48748,
+     "firstWords": "Ce chapitre s’intéresse à la réception du concile dans les quatre décennies"
+    },
+    {
+     "slug": "09-bilan-critique-vatican-ii-un-concile-inacheve",
+     "num": "5",
+     "title": "Bilan critique : Vatican II, un concile inachevé ?",
+     "heading": 1919,
+     "start": 1920,
+     "end": 2072,
+     "section": 54,
+     "words": 12811,
+     "firstWords": "Les trois chapitres précédents se sont penchés sur la préparation, la célébration"
+    },
+    {
+     "slug": "10-questionnements-et-recherche-dun-nouveau-souffle",
+     "num": "6",
+     "title": "Questionnements et recherche d’un nouveau souffle avec le pape François",
+     "heading": 2073,
+     "start": 2074,
+     "end": 2316,
+     "section": 59,
+     "words": 17485,
+     "firstWords": "Ce dernier chapitre jette un regard sur l’aujourd’hui de l’Église catholique au"
+    },
+    {
+     "slug": "11-reception-conciliaire-et-synodalite",
+     "num": "Conclusion",
+     "title": "Réception conciliaire et synodalité",
+     "heading": 2317,
+     "start": 2318,
+     "end": 2330,
+     "section": 66,
+     "words": 1443,
+     "firstWords": "En parcourant les décennies qui ont précédé et suivi le concile VaticanII,"
+    },
+    {
+     "slug": "12-bibliographie",
+     "num": "Bibliographie",
+     "title": "Bibliographie",
+     "heading": 2331,
+     "start": 2332,
+     "end": 2697,
+     "section": 66,
+     "words": 7678,
+     "firstWords": "Acerbi, A. (1981). La réception de Vatican II dans un contexte historique"
+    }
+   ],
+   "structure": {
+    "sha256": "dc07732c2ebc918221d428c26a4ab8889651c2263350127cdda145824a07c239",
+    "source": "data/structured/vatican-ii-mbuinga-pl-mbuinga-vatican-ii.json",
+    "roles": [
+     [
+      28,
+      "chapter"
+     ],
+     [
+      36,
+      "chapter"
+     ],
+     [
+      37,
+      "heading"
+     ],
+     [
+      42,
+      "chapter"
+     ],
+     [
+      44,
+      "chapter"
+     ],
+     [
+      142,
+      "chapter"
+     ],
+     [
+      269,
+      "chapter"
+     ],
+     [
+      499,
+      "chapter"
+     ],
+     [
+      1288,
+      "chapter"
+     ],
+     [
+      1919,
+      "chapter"
+     ],
+     [
+      2073,
+      "chapter"
+     ],
+     [
+      2317,
+      "chapter"
+     ],
+     [
+      2331,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "dante-and-aquinas-ryan": {
+   "partD": {
+    "about": "Ryan's study of nature and grace in Dante and Aquinas, revised by John Took: a foreword, preface and introduction, four chapters, three appendices and the bibliography.",
+    "words": 76506,
+    "minutes": 333
+   },
+   "edition": "up-ryan-dante-and-aquinas",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "c008ce7a92edd5f3256a603219b41b9563ab915ba2b6161cf055ebae826a2612",
+   "blocks": 972,
+   "items": [
+    {
+     "slug": "01-foreword",
+     "num": "Foreword",
+     "title": "Foreword",
+     "heading": 31,
+     "start": 32,
+     "end": 35,
+     "section": 0,
+     "words": 297,
+     "firstWords": "In his Introduction to the book Dante and Aquinas: A Study in"
+    },
+    {
+     "slug": "02-preface",
+     "num": "Preface",
+     "title": "Preface",
+     "heading": 36,
+     "start": 37,
+     "end": 51,
+     "section": 1,
+     "words": 2688,
+     "firstWords": "Professor Christopher Ryan’s book on Dante and Aquinas remained incomplete at the"
+    },
+    {
+     "slug": "03-introduction",
+     "num": "Introduction",
+     "title": "Introduction",
+     "heading": 52,
+     "start": 53,
+     "end": 65,
+     "section": 1,
+     "words": 2048,
+     "firstWords": "We have often been shown how Dante followed Aquinas; it would be"
+    },
+    {
+     "slug": "04-morality-and-merit",
+     "num": "1",
+     "title": "Morality and Merit",
+     "heading": 66,
+     "start": 67,
+     "end": 201,
+     "section": 1,
+     "words": 17048,
+     "firstWords": "e non voglio che dubbi, ma sia certo, che ricever la grazia"
+    },
+    {
+     "slug": "05-faith-and-facticity",
+     "num": "2",
+     "title": "Faith and Facticity",
+     "heading": 202,
+     "start": 203,
+     "end": 284,
+     "section": 5,
+     "words": 9548,
+     "firstWords": "E io: “Per filosofici argomenti e per autorità che quinci scende cotale"
+    },
+    {
+     "slug": "06-desire-and-destiny",
+     "num": "3",
+     "title": "Desire and Destiny",
+     "heading": 285,
+     "start": 286,
+     "end": 371,
+     "section": 8,
+     "words": 8879,
+     "firstWords": "ed ènne dolce così fatto scemo, perché il ben nostro in questo"
+    },
+    {
+     "slug": "07-the-augustinian-dimension-narratives-of-successi",
+     "num": "4",
+     "title": "The Augustinian Dimension: Narratives of Succession and Secession",
+     "heading": 372,
+     "start": 373,
+     "end": 527,
+     "section": 10,
+     "words": 17760,
+     "firstWords": "E perché meno ammiri la parola, guarda il calor del sol che"
+    },
+    {
+     "slug": "08-appendix-a-some-disputed-texts-in-the-commedia",
+     "num": "A",
+     "title": "Appendix A: Some Disputed Texts in the Commedia",
+     "heading": 528,
+     "start": 529,
+     "end": 582,
+     "section": 15,
+     "words": 6106,
+     "firstWords": "1. Purg. XXII.55-99: Statius and the dynamics of conversion. 2. Par. IV.124-32:"
+    },
+    {
+     "slug": "09-appendix-b-cruces-in-aquinas",
+     "num": "B",
+     "title": "Appendix B: Cruces in Aquinas",
+     "heading": 583,
+     "start": 584,
+     "end": 617,
+     "section": 16,
+     "words": 3903,
+     "firstWords": "1. Divine intervention in the process of deliberation. 2. The fundamental option"
+    },
+    {
+     "slug": "10-appendix-c-dante-on-acquisition",
+     "num": "C",
+     "title": "Appendix C: Dante on Acquisition",
+     "heading": 618,
+     "start": 619,
+     "end": 636,
+     "section": 17,
+     "words": 1481,
+     "firstWords": "Chapter 1 above turned on a sense in Dante of the coalescence"
+    },
+    {
+     "slug": "11-bibliography",
+     "num": "Bibliography",
+     "title": "Bibliography",
+     "heading": 637,
+     "start": 638,
+     "end": 970,
+     "section": 18,
+     "words": 6748,
+     "firstWords": "PRIMARY WORKS"
+    }
+   ],
+   "structure": {
+    "sha256": "c008ce7a92edd5f3256a603219b41b9563ab915ba2b6161cf055ebae826a2612",
+    "source": "data/structured/dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.json",
+    "roles": [
+     [
+      31,
+      "chapter"
+     ],
+     [
+      36,
+      "chapter"
+     ],
+     [
+      52,
+      "chapter"
+     ],
+     [
+      66,
+      "chapter"
+     ],
+     [
+      202,
+      "chapter"
+     ],
+     [
+      285,
+      "chapter"
+     ],
+     [
+      372,
+      "chapter"
+     ],
+     [
+      528,
+      "chapter"
+     ],
+     [
+      583,
+      "chapter"
+     ],
+     [
+      618,
+      "chapter"
+     ],
+     [
+      637,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

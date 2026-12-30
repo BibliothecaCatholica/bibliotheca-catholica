@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "up-ryan-dante-and-aquinas",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.5e6d5411d536.epub"
+  },
+  "fringe": false,
+  "slug": "dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.5e6d5411d536",
+  "title": "Dante and Aquinas: A Study of Nature and Grace in the Comedy",
+  "author": "Christopher Ryan",
+  "year": 2013,
+  "rightsBasis": "open-license",
+  "rightsEvidence": "the hosted edition up-ryan-dante-and-aquinas (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dante-and-aquinas-ryan",
+  "editionId": "up-ryan-dante-and-aquinas",
+  "hostedEditionId": "up-ryan-dante-and-aquinas",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.5e6d5411d536.epub",
+    "bytes": 534769,
+    "sha256": "5e6d5411d536768222fe336207efb0a5c130bebd241ff7cca51d0c42e32fef1d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.5e6d5411d536.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dante-and-aquinas-ryan-up-ryan-dante-and-aquinas.5e6d5411d536.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 790,
+  "batch": "batch-1"
+ },
+ "seq": 839
+}

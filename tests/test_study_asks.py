@@ -124,23 +124,12 @@ class StudyAskTests(unittest.TestCase):
         self.assertNotIn(MAG, html[:html.index('<main')])
         self.assertNotIn(MAG, html[html.index('<footer'):])
 
-    def test_ask_buttons_beside_vatican_links_on_church_documents(self):
+    def test_church_documents_lists_no_outside_links_and_no_ask_buttons(self):
+        # Micah, Dec 30: outside links belong on Resources; Church Documents shows the teachings, the councils and what we host
         m = main_of(read_page('magisterium/index.html'))
-        self.assertIn(SP.ask_button(), m)
-        # every vatican.va resource on this page has an Ask button in the same list item
-        # only the Church Documents resource list, not the suggested questions
-        res = re.search(r'<ul>(.*?)</ul>\s*(?:<aside class="study-partner"|<p class="disclosure)', m, re.S)
-        self.assertTrue(res)
-        items = re.findall(r'<li>.*?</li>', res.group(1), re.S)
-        vat = [li for li in items if 'href="https://www.vatican.va' in li or 'href="https://vatican.va' in li]
-        self.assertGreaterEqual(len(vat), 8)
-        for li in vat:
-            self.assertIn('class="study-ask-btn"', li)
-            self.assertIn(MAG, li)
-            self.assertIn('rel="noopener sponsored"', li)
-        # other section resource lists do not get the buttons
-        scripture = main_of(read_page('scripture/index.html'))
-        self.assertNotIn('class="study-ask-btn"', scripture)
+        self.assertNotIn('href="https://www.vatican.va', m)
+        self.assertNotIn(SP.ask_button(), m)
+        self.assertIn('class="cd-hosted"', m)
 
     def test_site_copy_exports_and_no_hardcoded_url_in_sources(self):
         sc = (ROOT / 'data' / 'site-copy.js').read_text(encoding='utf-8')

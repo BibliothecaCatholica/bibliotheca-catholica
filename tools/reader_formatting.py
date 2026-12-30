@@ -245,7 +245,7 @@ def reading_block(edition, text, index, anchor=False, direct=False):
                                'ch-named' if role == 'chapter' and NAMED.match(text) else '',
                                # a block that opens with an editorial mark such as "[Page 53]" gets no drop cap (Trent, 2026-11-20)
                                # so does a block that opens with a display quotation mark: the drop cap would take the mark alone
-                               'lead-mark' if (text.startswith('[Page ') or 0 in marks) and not role else '',
+                               'lead-mark' if (text.startswith('[Page ') or re.match(r'\[\d+\]',text) or 0 in marks) and not role else '',
                                'numbered' if 0 in marks and len(marks[0]) > 2 and not role else '') if x)
     if verse:
         starts = verse['lineStarts'] + [len(text)]

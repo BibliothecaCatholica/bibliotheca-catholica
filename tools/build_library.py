@@ -20,13 +20,16 @@ def scan_ok(edition, source, scan):
     return pd_by_date(scan.get('year')) or bool(first and pd_by_date(first) and first <= int(scan.get('year') or 0))
 
 # Scan hosts (2026-12-29): the Internet Archive, and the Bavarian State Library's Munich Digitisation Centre for identifiers
-# 'mdz-bsb<number>' (the first such edition is Cornaeus, mdz-bsb11207929-ne).
-SCAN_HOSTS = ('https://archive.org/details/', 'https://www.digitale-sammlungen.de/en/view/bsb')
+# 'mdz-bsb<number>' (the first such edition is Cornaeus, mdz-bsb11207929-ne). Dec 30, 2026: the Herzog August Bibliothek
+# Wolfenbüttel digital library (images CC BY-SA 3.0 DE, credit required) for identifiers 'hab-<shelfmark>' (Cusa, hab-413-theol-2f).
+SCAN_HOSTS = ('https://archive.org/details/', 'https://www.digitale-sammlungen.de/en/view/bsb', 'https://diglib.hab.de/drucke/')
 
 
 def scan_url(identifier):
     if identifier.startswith('mdz-bsb'):
         return 'https://www.digitale-sammlungen.de/en/view/' + identifier[len('mdz-'):]
+    if identifier.startswith('hab-'):
+        return 'https://diglib.hab.de/drucke/' + identifier[len('hab-'):] + '/start.htm'
     return 'https://archive.org/details/' + identifier
 
 ROOT = Path(__file__).resolve().parents[1]

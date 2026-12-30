@@ -18841,6 +18841,63 @@
           "sha256": "331e0b3aa0c0155dc6e24feb7f033ddd80f1921c970bf320bcb78caff0ad27ca"
         }
       ]
+    },
+    {
+      "id": "cusa-de-pace-fidei",
+      "title": "De pace fidei",
+      "author": "Nicholas of Cusa",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Nicholas of Cusa's dialogue of 1453, written after the fall of Constantinople: in a vision, the wise men of every nation come before the Word of God, and Peter and Paul lead them to see one faith behind the many rites. The Latin of the Basel Opera of 1565, with a new English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "1453 (this text from the Basel printing of 1565)",
+      "editions": [
+        {
+          "id": "hab-413-theol-2f-de-pace-fidei-ne",
+          "label": "Transcription of the Wolfenbüttel scan (Basel, 1565), in Latin",
+          "source": "https://diglib.hab.de/drucke/413-theol-2f/start.htm",
+          "language": "Latin",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "De pace fidei",
+          "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne.txt",
+          "sha256": "ba4d00625132f32f4184e7336e82bd51a0db96d0c89d83e322e7c3f6f519dcb9",
+          "note": "Nicholas of Cusa, De pace fidei, from the Basel Opera of 1565 (Herzog August Bibliothek Wolfenbüttel, images 00962 to 00979), read by the Lector engine and corrected against the page images by four rounds of readers; a fresh reader's blind sample of two pages (1,186 words) found one wrong word, corrected. Abbreviations are written out and the long s modernised; margin notes appear as [Margin: ...]. Not a manual proofread: a few misreadings will remain, and fifteen places of unclear ink are left as they stand. Images credited to the Herzog August Bibliothek Wolfenbüttel (CC BY-SA 3.0 DE).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Nicholas of Cusa, De pace fidei (Basel, 1565; images: Herzog August Bibliothek Wolfenbüttel)"
+        },
+        {
+          "id": "hab-413-theol-2f-de-pace-fidei-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-hab-413-theol-2f-de-pace-fidei-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as hab-413-theol-2f-de-pace-fidei-ne (Basel, 1565, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin alone, one English block for each Latin block; it was checked by script for block count, numerals, names and length, and a fresh reader compared 24 random blocks with the Latin (one serious departure corrected), but no person has reviewed it. Modern English translations exist (Dolan 1962, Hopkins) and are under copyright; this one was made without consulting them and does not claim to be the first.",
+          "sourceTitle": "On the Peace of Faith, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+          "translation": {
+            "of": "hab-413-theol-2f-de-pace-fidei-ne",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne-en.txt",
+          "sha256": "cdd6222249e8a8b4f6870671f53437efe731ad870adca0df0a9ca993b5031e3d"
+        }
+      ]
     }
   ],
   "series": [

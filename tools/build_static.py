@@ -552,6 +552,18 @@ def verse_run(html):
     hit=VERSE_P.findall(html)
     if len(plain)<6 or len(hit)<len(plain)*0.8: return html
     return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn">'+m.group(2)+'</span> '+m.group(3)+'</span>',html)
+def page_check_text(e):
+    """One plain line from a recorded page check (edition.pageCheck: pages read in full, words in them, slips found).
+    Only where a real check is recorded; the read score is never used. Mirror: pageCheckLine() in scripts/library.js."""
+    c=e.get('pageCheck')
+    if not c or not c.get('words'):return ''
+    pct=round((1-c['slips']/c['words'])*100,2)
+    return ('Page check: '+str(c['pages'])+' pages read in full against the scan, '+str(c['slips'])+(' slip' if c['slips']==1 else ' slips')
+            +' in '+format(c['words'],',')+' words ('+format(pct,'.2f')+'% right). Not a full proofread.')
+def page_check_html(e):
+    t=page_check_text(e)
+    return '<br><span class="ed-check small">'+E(t)+'</span>' if t else ''
+
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -1071,7 +1083,7 @@ def main():
                    lambda w:dict({'@type':'Person','name':w['author']},**({'url':SITE+'author/'+w['authorId']+'/'} if w.get('authorId') in auth_ids else {})))
     SUMMA=summa_pages(out,lib) if (ROOT/'data/summa.json').exists() else None
     for w in lib['works']:
-        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>'
+        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+page_check_html(e)+'</li>'
         live_eds=[e for e in w['editions'] if not e.get('retired')];ret_eds=[e for e in w['editions'] if e.get('retired')]
         eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier '+('edition' if len(ret_eds)==1 else 'editions')+', kept for reference</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')
@@ -1292,7 +1304,7 @@ def main():
     # Museum Editions preview (tools/museum_editions.py, data/museum-editions.json): static pages only
     mlibw={w['id']:w for w in lib['works']}
     if museum_editions.load():
-        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from an open-access museum painting, a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
+        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from a museum painting (one exception is noted), a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
         for m in museum_editions.load():
             mw=mlibw[m['workId']]
             ah=m['art']['holder'].split(',')[0]
@@ -1300,6 +1312,7 @@ def main():
                 mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover, a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+            if m['art'].get('unsourced'):mdesc=mw['title']+' by '+mw['author']+': the same text with a cover picture whose artist is unknown, a museum plate, a title page, and a free printable card.'
             out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():

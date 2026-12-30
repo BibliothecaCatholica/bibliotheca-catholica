@@ -47,11 +47,11 @@ ORDER = [
 ]
 
 # the Batoni oval sits on a flat oxblood field; the wall tile is the picture inside the oval
-BOX = {'catherine-of-siena': (425, 150, 1070, 1050)}
+BOX = {'catherine-of-siena': (470, 215, 1035, 930)}
 
 # Focal points for the 5:7 arch crop: (x, y) as fractions of the picture, where the face or centre of interest sits.
 # Defaults: x 0.5, y from the saint's page position. No head, hand or halo should be cut by the curve.
-FOCUS = {}
+FOCUS = {'michael-the-archangel': (0.40, None)}
 
 def build():
     art = json.load(open(ROOT / 'data/saints-art.json'))

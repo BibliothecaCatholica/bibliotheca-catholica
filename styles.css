@@ -3074,3 +3074,4 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 @media(max-width:1000px){.saint-wall{column-count:3}}
 @media(max-width:640px){.saint-wall-band{padding:8px}.saint-wall{column-count:2;column-gap:8px}.sw-t{margin-bottom:8px}}
 @media(prefers-reduced-motion:reduce){.sw-n{transition:none}}
+@media(hover:none),(max-width:640px){.sw-t a{overflow:visible;background:none}.sw-t img{border-radius:3px}.sw-n{position:static;display:block;opacity:1;padding:5px 2px 2px;background:none;font:500 15px/1.2 var(--serif);color:#d9c9a8;letter-spacing:.02em}}

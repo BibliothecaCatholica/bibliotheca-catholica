@@ -73,7 +73,7 @@ class Inventory(unittest.TestCase):
 
     def test_every_listed_item_has_a_clean_basis(self):
         for it in MANIFEST['items']:
-            self.assertIn(it['rightsBasis'], ('pd-date', 'pd-nonrenewal', 'open-license')  # open-license: a modern book under its own CC license (source kind open-access-book), it['slug'])
+            self.assertIn(it['rightsBasis'], ('pd-date', 'pd-nonrenewal', 'open-license'), it['slug'])  # open-license: a modern open-access book
             if it['rightsBasis'] == 'pd-date' and it['year']:
                 self.assertTrue(pd_by_date(it['year']), it['slug'])
             if it['rightsBasis'] == 'pd-nonrenewal':

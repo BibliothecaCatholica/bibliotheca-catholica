@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a591995600mannuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manning-sin-and-its-consequences-ia-a591995600mannuoft.eb3ee197eadb.epub"
+  },
+  "fringe": false,
+  "slug": "manning-sin-and-its-consequences-ia-a591995600mannuoft.eb3ee197eadb",
+  "title": "Sin and Its Consequences",
+  "author": "Henry Edward Manning",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a591995600mannuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manning-sin-and-its-consequences",
+  "editionId": "ia-a591995600mannuoft",
+  "hostedEditionId": "ia-a591995600mannuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manning-sin-and-its-consequences-ia-a591995600mannuoft.eb3ee197eadb.epub",
+    "bytes": 362379,
+    "sha256": "eb3ee197eadbe00cc83032a0222de374b7c3d3f97071134e9c20e78bde846d9c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manning-sin-and-its-consequences-ia-a591995600mannuoft.eb3ee197eadb.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manning-sin-and-its-consequences-ia-a591995600mannuoft.eb3ee197eadb.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 362379,
+     "sha256": "eb3ee197eadbe00cc83032a0222de374b7c3d3f97071134e9c20e78bde846d9c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 792,
+  "batch": "batch-1"
+ },
+ "seq": 841
+}

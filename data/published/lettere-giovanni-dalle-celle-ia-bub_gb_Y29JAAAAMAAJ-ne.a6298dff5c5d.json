@@ -27,7 +27,13 @@
     "contentType": "application/epub+zip",
     "cacheControl": "public, max-age=31536000, immutable",
     "url": "https://files.bibliothecacatholica.com/epub/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.a6298dff5c5d.epub",
-    "upload": null
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 311256,
+     "sha256": "a6298dff5c5de4bdf4f83721a8c9fd858c3beeee5da4d39c5efd2517b8e52441",
+     "verified": true
+    }
    }
   ],
   "tier": 2,
@@ -35,5 +41,5 @@
   "priority": 793,
   "batch": "batch-1"
  },
- "seq": 842
+ "seq": 867
 }

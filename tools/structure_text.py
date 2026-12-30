@@ -314,6 +314,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('sacrament-of-friendship', 'ia-sacramentoffrien00schuuoft'),
                   # Hand-made map (December 30, 2026): Little Book of Eternal Wisdom (ia-littlebookofeter00seusiala-nb2).
                   ('little-book-of-eternal-wisdom', 'ia-littlebookofeter00seusiala-nb2'),
+                  # auto_map draft (December 30, 2026): The Secret of Mary (ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort), 22 parts, set by hand from the printed headings.
+                  ('the-secret-of-mary-montfort', 'ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

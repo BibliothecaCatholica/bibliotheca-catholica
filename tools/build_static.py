@@ -59,8 +59,8 @@ def oxford(xs):
 INTRO={
  'library':'This is the reading room of Bibliotheca Catholica. Each work below opens a page with its source editions, translators, and rights notes; works marked “Read here” can be read on this site, with contents, search, highlights, and notes saved in your browser.',
  'authors':'Browse Catholic authors in chronological order, from the Apostolic Fathers to contemporary writers. Each name opens an author page with dates, a short biography, the author’s works online, and any editions in the reading room. Use the search box at the top to find an author or a title quickly.',
- 'doctors':'The Church has named these saints Doctors of the Church for the eminence of their teaching and the holiness of their lives. Each name opens the author page, with dates, a short biography, and links to read their works free online.',
- 'timeline':'The timeline places saints and Catholic writers by century, so you can see who wrote when and follow each name to its author page and reading editions.',
+ 'doctors':'The Church has named these saints Doctors of the Church for the eminence of their teaching and the holiness of their lives.',
+ 'timeline':'Saints and Catholic writers by century.',
  'editions':'Each guide below answers one question: which edition or translation of a Catholic classic to read. Guides list the recommended translations, free editions, and print copies, with a short note on why each pick is recommended.',
  'reading':'Reading lists are curated paths through the library. Pick a list, start with its first book, and follow the links to edition guides and free texts.',
  'saints':'This guide lists every saint in the pilot collection, with feast days labelled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
@@ -1228,7 +1228,7 @@ def main():
         for md in SC.ALL_DAYS:
             t,dc,body,CAL_N[md]=SC.day_page(md,SC.merged_day(md,CAL,saints,s_href),a)
             out['saints/calendar/'+md]=(t,fit([dc,'One list of the saints kept on this day, with short facts and a note where calendars disagree.'],DESC_EXTRA),crumb_html(('Saints & Hagiography','saints/'),(SC.fmt_day(md),''))+body,[crumbs(('Saints & Hagiography','saints/'),(SC.fmt_day(md),'saints/calendar/'+md+'/'))])
-        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
+        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Saints, blesseds, and feasts for every day of the year.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
         out['saints/calendar']=('Saints calendar · Bibliotheca Catholica','The full-year saints calendar at Bibliotheca Catholica: every day of the year, with short facts and a note wherever calendars disagree.',crumb_html(('Saints & Hagiography','saints/'),('Calendar',''))+cal_body,[crumbs(('Saints & Hagiography','saints/'),('Calendar','saints/calendar/'))])
     for k,(t,d) in SECTIONS.items():
         extra=''

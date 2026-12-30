@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thefaithofourfathers",
+   "url": "https://bibliothecacatholica.com/downloads/epub/faith-of-our-fathers-ia-thefaithofourfathers.74a43751e653.epub"
+  },
+  "fringe": false,
+  "slug": "faith-of-our-fathers-ia-thefaithofourfathers.74a43751e653",
+  "title": "The Faith of Our Fathers",
+  "author": "James Gibbons",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thefaithofourfathers (data/library.json)",
+  "readGate": "hosted",
+  "workId": "faith-of-our-fathers",
+  "editionId": "ia-thefaithofourfathers",
+  "hostedEditionId": "ia-thefaithofourfathers",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/faith-of-our-fathers-ia-thefaithofourfathers.74a43751e653.epub",
+    "bytes": 775756,
+    "sha256": "74a43751e653c6a5246ad4e85a5386aa5a2f8f80c0bac953a307290a6d3fa220",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/faith-of-our-fathers-ia-thefaithofourfathers.74a43751e653.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/faith-of-our-fathers-ia-thefaithofourfathers.74a43751e653.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 805,
+  "batch": "batch-1"
+ },
+ "seq": 854
+}

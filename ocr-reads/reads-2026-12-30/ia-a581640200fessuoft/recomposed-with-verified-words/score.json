@@ -1,0 +1,103 @@
+{
+ "edition": "ia-a581640200fessuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 45723,
+  "unknown": 399,
+  "readRate": 0.9913,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5257,
+   "tesseract": 169
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 245
+   },
+   "dirtyOnly": true,
+   "pagesSentToOcr2": 166,
+   "pagesSkippedClean": 1,
+   "pagesSkippedBlank": 0,
+   "cleanDensityMin": 0.6,
+   "medianLeafWords": 294,
+   "completeness": {
+    "ocr2Words": 45331,
+    "shortLeaves": [],
+    "leavesLostText": [
+     102
+    ],
+    "leavesOutOfOrder": [
+     9
+    ],
+    "outputWords": 45723,
+    "ratio": 1.0086,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 45723,
+    "unread": 399,
+    "readRate": 0.9913
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 45389,
+    "unread": 394,
+    "readByList": 0,
+    "readRate": 0.9913
+   },
+   "la": {
+    "name": "Latin",
+    "words": 221,
+    "unread": 2,
+    "readByList": 21,
+    "readRate": 0.991
+   },
+   "fr": {
+    "name": "French",
+    "words": 113,
+    "unread": 3,
+    "readByList": 6,
+    "readRate": 0.9735
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   7,
+   173
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 100,
+  "foreignWords": {},
+  "droppedBodyLines": 21,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-30"
+ },
+ "words": 45723,
+ "unknownWords": 399,
+ "readRate": 0.9913
+}

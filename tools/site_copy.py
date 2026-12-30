@@ -260,16 +260,14 @@ def art_figure(key):
     if key in PAINTED_ART:
         if key in PAINTED_TALL:
             return ('<figure class="page-art painted tall"><img src="/assets/hero/' + f + '-757.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f
-                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                    '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>')  # no caption on a painting; its credit is on /credits/ (owner, December 30, 2026)
         wide = key in PAINTED_WIDE
         sizes = PAINTED_SIZES.get(key) or ((640, 1000, 1400, 2000) if wide else (640, 1000, 1400))
         srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
         mid = 1000 if 1000 in sizes else sizes[-1]
         return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset
                 + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 54vw') + '" width="' + str(w)
-                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>')  # no caption on a painting; its credit is on /credits/ (owner, December 30, 2026)
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
@@ -297,8 +295,7 @@ def author_art_figure(aid, A=None):
     srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
     mid = 1000 if 1000 in sizes else sizes[-1]
     return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset + '" sizes="(max-width: 900px) 100vw, 54vw" width="' + str(A['width'])
-            + '" height="' + str(A['height']) + '" style="--op:' + A['crop'] + ';--opm:' + A['cropMobile'] + '" fetchpriority="high" decoding="async" alt="' + E(A['alt']) + '"></figure>'
-            '<p class="art-credit painted-credit">' + E(A['credit']) + ' <a href="/credits/#' + A['creditId'] + '">Image credits</a></p>')
+            + '" height="' + str(A['height']) + '" style="--op:' + A['crop'] + ';--opm:' + A['cropMobile'] + '" fetchpriority="high" decoding="async" alt="' + E(A['alt']) + '"></figure>')
 def with_art(key, html_):
     """Puts a section's painting (or a plain band, for PLAIN_BAND keys) into its first .page-head; the same rule as withPageArt() in app.js."""
     if key in PLAIN_BAND:

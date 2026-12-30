@@ -27,7 +27,13 @@
     "contentType": "application/epub+zip",
     "cacheControl": "public, max-age=31536000, immutable",
     "url": "https://files.bibliothecacatholica.com/epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2-r2.7f87bae3afc1.epub",
-    "upload": null
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 452651,
+     "sha256": "7f87bae3afc18d63868ed92ab7c48c76b642c33fd80c6c90e0b2b918059f7c31",
+     "verified": true
+    }
    }
   ],
   "tier": 2,
@@ -35,5 +41,5 @@
   "priority": 790,
   "batch": "batch-1"
  },
- "seq": 839
+ "seq": 866
 }

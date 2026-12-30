@@ -28,8 +28,8 @@ NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
 # Profiles we can verify belong to the project: the GitHub organization (this repo) and
 # X (@BiblioCatholica), whose profile links back to bibliothecacatholica.com (checked 2026-11-03).
 SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com']
-HOME_TITLE='Bibliotheca Catholica · a library of libraries'
-HOME_DESC='A free Catholic reading room and curated resource index. Read classic texts online, compare editions, and explore saints, Church documents, and source texts.'
+HOME_TITLE='Bibliotheca Catholica · a free Catholic library'
+HOME_DESC='A free Catholic library: our own editions of classic books to read and keep, the saints, prayers and Church teaching. Free, with no ads, open to everyone.'
 DESC_MIN,DESC_MAX=120,160
 def fit(parts,extra=(),hi=DESC_MAX,lo=150):
     """Join sentences into a meta description of at most `hi` characters: the core `parts` first, then

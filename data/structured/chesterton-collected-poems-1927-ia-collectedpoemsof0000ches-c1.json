@@ -5,63 +5,63 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-collectedpoemsof0000ches-c1.txt",
-  "sha256": "213addcd9670a5912bdc41bafe2dd73de04c68052c838042e33918f68b8d8f01",
-  "blocks": 4835,
+  "sha256": "3a2a6728caa3cb0c25662dd1b0710064ea0ff334a0436524c0bcedbd009ed335",
+  "blocks": 4834,
   "bodyStart": 5,
-  "bodyEnd": 4833
+  "bodyEnd": 4832
  },
  "source": "chapter map (tools/text_pages.py), 6 books",
  "blocks": [
   {
-   "block": 32,
+   "block": 31,
    "role": "chapter"
   },
   {
-   "block": 33,
+   "block": 32,
    "role": "heading"
+  },
+  {
+   "block": 607,
+   "role": "chapter"
   },
   {
    "block": 608,
-   "role": "chapter"
+   "role": "heading"
   },
   {
-   "block": 609,
-   "role": "heading"
+   "block": 1201,
+   "role": "chapter"
   },
   {
    "block": 1202,
-   "role": "chapter"
+   "role": "heading"
   },
   {
-   "block": 1203,
-   "role": "heading"
+   "block": 2370,
+   "role": "chapter"
   },
   {
    "block": 2371,
-   "role": "chapter"
-  },
-  {
-   "block": 2372,
    "role": "heading"
   },
   {
-   "block": 2607,
+   "block": 2606,
    "role": "chapter"
+  },
+  {
+   "block": 2607,
+   "role": "heading"
   },
   {
    "block": 2608,
    "role": "heading"
   },
   {
-   "block": 2609,
-   "role": "heading"
-  },
-  {
-   "block": 3843,
+   "block": 3842,
    "role": "chapter"
   },
   {
-   "block": 3844,
+   "block": 3843,
    "role": "heading"
   }
  ],
@@ -69,49 +69,49 @@
   {
    "num": "I",
    "title": "Book One: New Poems",
-   "heading": 32,
-   "start": 34,
-   "end": 607,
+   "heading": 31,
+   "start": 33,
+   "end": 606,
    "words": 9198
   },
   {
    "num": "II",
    "title": "Book Two: The Ballad of St. Barbara",
-   "heading": 608,
-   "start": 610,
-   "end": 1201,
+   "heading": 607,
+   "start": 609,
+   "end": 1200,
    "words": 9257
   },
   {
    "num": "III",
    "title": "Book Three: Poems",
-   "heading": 1202,
-   "start": 1204,
-   "end": 2370,
+   "heading": 1201,
+   "start": 1203,
+   "end": 2369,
    "words": 17048
   },
   {
    "num": "IV",
    "title": "Book Four: Wine, Water and Song",
-   "heading": 2371,
-   "start": 2373,
-   "end": 2606,
+   "heading": 2370,
+   "start": 2372,
+   "end": 2605,
    "words": 3546
   },
   {
    "num": "V",
    "title": "Book Five: The Ballad of the White Horse",
-   "heading": 2607,
-   "start": 2610,
-   "end": 3842,
+   "heading": 2606,
+   "start": 2609,
+   "end": 3841,
    "words": 16900
   },
   {
    "num": "VI",
    "title": "Book Six: The Wild Knight",
-   "heading": 3843,
-   "start": 3845,
-   "end": 4833,
+   "heading": 3842,
+   "start": 3844,
+   "end": 4832,
    "words": 13874
   }
  ],

@@ -27,7 +27,13 @@
     "contentType": "application/epub+zip",
     "cacheControl": "public, max-age=31536000, immutable",
     "url": "https://files.bibliothecacatholica.com/epub/cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06.epub",
-    "upload": null
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 124119,
+     "sha256": "6b65bf2cda062693ee52efa151fd4bb4c92524bded3dfe18b8b54778412e05ec",
+     "verified": true
+    }
    }
   ],
   "tier": 2,
@@ -35,5 +41,5 @@
   "priority": 821,
   "batch": "batch-1"
  },
- "seq": 874
+ "seq": 885
 }

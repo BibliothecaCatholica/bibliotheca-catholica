@@ -27,7 +27,13 @@
     "contentType": "application/epub+zip",
     "cacheControl": "public, max-age=31536000, immutable",
     "url": "https://files.bibliothecacatholica.com/epub/disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.4f4bdc885f64.epub",
-    "upload": null
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 433785,
+     "sha256": "4f4bdc885f64aefc90286a5352efda7599381b281f1e99a4603f948150ebd7b1",
+     "verified": true
+    }
    }
   ],
   "tier": 2,
@@ -35,5 +41,5 @@
   "priority": 791,
   "batch": "batch-1"
  },
- "seq": 872
+ "seq": 884
 }

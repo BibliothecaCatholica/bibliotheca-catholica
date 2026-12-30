@@ -137,7 +137,7 @@
   function shelfCover(b){var w=b.work_id&&work(b.work_id),e=hosted(w);return e?'<a class="shelf-cv" href="#/read/'+w.id+'/'+e.id+'" tabindex="-1" aria-hidden="true"><img class="shelf-cover" src="/assets/covers/'+esc(e.id)+'.webp" width="96" height="144" loading="lazy" decoding="async" alt="" onerror="this.parentNode.className+=\' gone\'"></a>':'<span class="shelf-cv shelf-nocover" aria-hidden="true"></span>'}
   function shelfItem(b){return '<li class="shelf-item">'+shelfCover(b)+'<div class="shelf-main"><div class="shelf-t"><b>'+esc(b.title)+'</b>'+(b.fiction?' <span class="saint-flag f-fiction">Novel</span>':'')+'<span class="saint-meta">'+esc(b.author)+'</span></div>'+
       '<dl class="shelf-dl">'+(b.edition?'<dt>Edition</dt><dd>'+esc(b.edition)+'</dd>':'')+'<dt>Imprint</dt><dd>'+esc(b.imprint)+'</dd><dt>Translator or editor</dt><dd>'+esc(b.translator_editor)+'</dd><dt>Rights</dt><dd>'+esc(b.public_domain)+': '+esc(b.evidence)+' (checked '+esc(b.checked)+')</dd></dl>'+
-      '<div class="shelf-a">'+bookLink(b)+ext(b.url,b.source)+'</div></div></li>'}
+      '<div class="shelf-a">'+bookLink(b)+'<span class="muted">'+esc(b.source)+'</span></div></div></li>'}
   function books(render){var h=crumbs()+head('Sancti · bibliotheca','The hagiography shelf','Public-domain lives of the saints, with the edition, imprint, translator, and rights evidence for each. Books hosted in the reading room open here; the rest link to their scans. Baring-Gould was an Anglican priest, and the Golden Legend is a medieval collection of legends: read both with that in mind.');
     D.shelf_groups.forEach(function(g){var L=D.shelf.filter(function(b){return b.group===g[0]});if(!L.length)return;h+='<section class="shelf-g"><h2>'+esc(g[1])+'</h2><ul class="shelf">'+L.map(shelfItem).join('')+'</ul></section>'});
     h+=(window.SITE_COPY||{}).acta||'';
@@ -150,7 +150,7 @@
     '<h2>Corrections</h2><p>Corrections are welcome: <a href="mailto:micahwatson@bibliothecacatholica.com?subject=Saints%20correction">tell us ✉</a>.</p></div>','saints');document.title='Saints: sources and method · Bibliotheca Catholica'}
   var MONTH_VOLS=[['butler-lives-january-march',[1,2,3]],['butler-lives-july',[7]],['baring-gould-lives-january',[1]],['baring-gould-lives-february',[2]],['baring-gould-lives-march',[3]]];
   function livesBlock(s,ht){var h=ht||'h3',out=[];(s.lives_about||[]).forEach(function(bid){var b=D.shelf.find(function(x){return x.id===bid});if(!b)return;var w=b.work_id&&work(b.work_id),e=hosted(w);
-      out.push('<li>'+(e?'<a href="#/read/'+w.id+'/'+e.id+'">'+esc(b.title)+'</a> <span class="k read">Read here</span>':'<a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.title)+'</a>')+' <span class="muted">'+esc(b.author)+', '+esc(b.imprint_date)+'</span></li>')});
+      out.push('<li>'+(e?'<a href="#/read/'+w.id+'/'+e.id+'">'+esc(b.title)+'</a> <span class="k read">Read here</span>':esc(b.title))+' <span class="muted">'+esc(b.author)+', '+esc(b.imprint_date)+'</span></li>')});
     var seen={};(s.lives_about||[]).forEach(function(bid){var b=D.shelf.find(function(x){return x.id===bid});if(b&&b.work_id)seen[b.work_id]=1});(s.reading_room_works||[]).forEach(function(id){seen[id]=1});
     (s.works_about||[]).forEach(function(id){var w=work(id);if(!w||seen[id])return;seen[id]=1;var e=hosted(w);
       out.push('<li><a href="'+(e?'#/read/'+w.id+'/'+e.id:'#/work/'+w.id)+'">'+esc(w.title)+'</a>'+(e?' <span class="k read">Read here</span>':'')+((D.novels||[]).indexOf(id)>=0?' <span class="saint-flag f-fiction">Novel</span>':'')+' <span class="muted">'+esc(w.author)+'</span></li>')});
@@ -170,7 +170,7 @@
     return '<p class="saint-statusline">'+statusChip(s)+' <span class="small muted">'+(st.value==='archangel'?'An archangel, not a human saint. ':'')+src+'.'+(st.note?' '+esc(st.note):'')+(st.review?' Under review: '+esc(st.review):'')+'</span></p>'}
   function histBox(s){var h=s.historicity;if(!h)return '';var gen=h.flag==='angel'?'':' Being removed from the General Roman Calendar is not the same as being declared “not a saint”.';
     return '<aside class="saint-hist" role="note"><b>'+esc(FLAGL[h.flag]||h.flag)+'.</b> '+esc(h.note)+gen+' <a href="'+esc(h.source_url)+'" target="_blank" rel="noopener">Source</a> · <a href="#/saints/legend">About saints of legend</a></aside>'}
-  function linkChips(s){var L=[];if(s.catholic_encyclopedia)L.push(ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'));
+  function linkChips(s){return '';var L=[];if(s.catholic_encyclopedia)L.push(ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'));
     var vn=((s.feasts||{}).vatican_news||[])[0];if(vn)L.push(ext(vn.source_url,'Vatican News'));
     if(s.catholicsaints&&s.catholicsaints.url){L.push(ext(s.catholicsaints.url,'CatholicSaints.Info'));if(s.catholicsaints.wayback_url)L.push(ext(s.catholicsaints.wayback_url,'CatholicSaints.Info (archived copy)'))}
     if(s.wikipedia)L.push(ext(s.wikipedia,'Wikipedia'));L.push(ext(s.wikidata,'Wikidata '+s.qid));return '<div class="au-key saint-links">'+L.join('')+'</div>'}
@@ -274,7 +274,7 @@
   /* Saint panel on a writer's author page (tier 1). Returns HTML or ''. */
   function authorPanel(aid){if(!D)return '';var s=D.byId[aid];if(!s||s.tier!==1)return '';
     return '<section class="saint-panel" aria-label="Saint"><div class="eyebrow">Saint · <a href="#/saints">Saints &amp; Hagiography</a></div>'+statusLine(s)+histBox(s)+factsBlock(s)+bioBlock(s,'h2')+wordsBlock(s)+feastBlock(s)+
-      '<div class="au-key saint-links">'+(s.catholic_encyclopedia?ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'):'')+(((s.feasts||{}).vatican_news||[])[0]?ext(s.feasts.vatican_news[0].source_url,'Vatican News'):'')+(s.catholicsaints&&s.catholicsaints.url?ext(s.catholicsaints.url,'CatholicSaints.Info')+(s.catholicsaints.wayback_url?ext(s.catholicsaints.wayback_url,'CatholicSaints.Info (archived copy)'):''):'')+'</div>'+cardBlock(s,'h2')+sharedBlock(s)+livesBlock(s,'h2')+'</section>'}
+      cardBlock(s,'h2')+sharedBlock(s)+livesBlock(s,'h2')+'</section>'}
   function todayLine(){if(!D)return '';var md=mdOf(),t=onDay(D,md),cl=calLine(D,md);if(!t.vn.length)return cl?'<p class="hodie-saints"><span class="k">Saints today</span> '+cl+'</p>':'';
     return '<p class="hodie-saints"><span class="k">On this feast day</span> '+t.vn.map(function(s){return '<a href="'+href(s)+'">'+esc(s.name)+'</a>'}).join(', ')+' <span class="small muted">(as listed by Vatican News)</span> · '+(cl||'<a href="'+dayHref(D,md)+'">Saints’ calendar</a>')+'</p>'}
   function searchRows(norm){if(!D)return [];return D.saints.map(function(s){var f=(s.feasts.vatican_news||[]).map(function(v){return fmtDate(v.date)}).join(', ');

@@ -120,7 +120,7 @@ def edition_page(m, w):
             '<p class="museum-small">' + small + '</p></div></div>'
             + about_html(m)
             + '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(pa['alt']) + '" loading="lazy" decoding="async">'
-            '<figcaption><cite>' + E(pa['title']) + '</cite>, ' + E(pa['artist']) + ', ' + E(pa['date']) + '.<br>' + E(pa.get('credit') or pa['holder']) + ' (' + E(pa['accession']) + '). ' + E(pa['license'].split(' (')[0]) + '.' + corrected_note(pa) + '</figcaption></figure></section>'
+            '<figcaption><cite>' + E(pa['title']) + '</cite>, ' + E(pa['artist']) + ', ' + E(pa['date']) + '.<br>' + E(pa.get('credit') or pa['holder']) + ' (' + E(pa['accession']) + '). ' + E(pa['license'].split(' (')[0]) + '.' + unlink(corrected_note(pa)) + '</figcaption></figure></section>'
             '<section class="museum-title-sec" aria-labelledby="mt-h"><h2 id="mt-h" class="sr-only">Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica \u00b7 Museum edition</p>'
             '<p class="mt-title">' + E(main) + '</p>' + ('<p class="mt-sub">' + E(sub) + '</p>' if sub else '') + '<p class="mt-mark" aria-hidden="true">\u2720</p><p class="mt-author">' + E(w['author']) + '</p>'
             + ('<div class="mt-notes">' + notes + '</div>' if notes else '') + '</div></section>'

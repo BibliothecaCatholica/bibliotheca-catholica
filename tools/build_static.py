@@ -981,7 +981,7 @@ def main():
         seen=set(x.get('reading_room_works') or []);li=[]
         for b in SD['shelf']:
             if x['id'] in (b.get('about') or []):
-                seen.add(b.get('work_id'));li.append('<li>'+(a('/work/'+b['work_id']+'/',b['title']) if b.get('work_id') in libw else a(b['url'],b['title'],True))+'</li>')
+                seen.add(b.get('work_id'));li.append('<li>'+(a('/work/'+b['work_id']+'/',b['title']) if b.get('work_id') in libw else E(b['title']))+'</li>')
         for wid in x.get('works_about') or []:
             if wid in libw and wid not in seen:
                 seen.add(wid);li.append('<li>'+a('/work/'+wid+'/',libw[wid]['title'])+(' (novel)' if wid in (SD.get('novels') or []) else '')+', '+E(libw[wid]['author'])+'</li>')
@@ -1265,10 +1265,10 @@ def main():
         ws=s_about(x)
         body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))
         if x['id'] not in SAINT_ART:body=body.replace('<div class="page-head">','<div class="page-head has-art plain-band">',1)  # the simple saint look opens on the plain band; painted saints keep their own page
-        body+=profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
+        body+=profile_extra(x)+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
         d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw],[libw[w]['title'] for w in x.get('works_about',[]) if w in libw])
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[j for j in (saint_ld(x),crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))) if j])
-    sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
+    sh=''.join('<li>'+E(b['title'])+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
     out['saints/books']=('The hagiography shelf · Saints · Bibliotheca Catholica','Public-domain lives of the saints, with editions and rights checked: Butler, Baring-Gould, the Golden Legend, the Little Flowers of St. Francis, and more.',head('Saints & Hagiography','The hagiography shelf','Public-domain lives of the saints, each with its edition, imprint, and rights evidence.')+'<ul>'+sh+'</ul>'+site_copy.acta_source()+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('The hagiography shelf','saints/books/'))])
     out['saints/about']=('Saints: sources and method · Bibliotheca Catholica','Where the Bibliotheca Catholica saints guide gets its facts, how feast dates are labelled by source, and what the CatholicSaints.Info links mean.',head('Saints & Hagiography','Sources & method','Every fact links its source. Feast dates are labelled by where they come from: Vatican News “Saint of the day”, the General Roman Calendar where it has been checked against the Missal, and other calendars recorded in Wikidata.')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('Sources & method','saints/about/'))])
     if CAL is not None:

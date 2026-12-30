@@ -97,6 +97,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-45811 | A Chesterton Calendar | 83% | map | yes | yes | yes |
 | pg-22112-r2 | A Child's Book of Saints | 97% | map | yes | yes | yes |
 | ia-manualofcatholic01scheiala | A Manual of Catholic Theology, Volume I | 0% | map | yes | yes | yes |
+| ia-manualofcatholic02scheiala | A Manual of Catholic Theology, Volume II | 0% | map | yes | yes | yes |
 | pg-2015-r2 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | ia-shilling191600chesuoft-c1 | A Shilling for My Thoughts | 0% | map | yes | yes | yes |
 | pg-20897-r2 | A Short History of England | 97% | map | yes | yes | yes |

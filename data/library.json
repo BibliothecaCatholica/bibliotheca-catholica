@@ -9619,20 +9619,25 @@
       "authorId": null,
       "category": "Spiritual life",
       "tradition": "Catholic tradition",
-      "description": "Lenten meditations on the Passion, with a harmony of the Gospel accounts, by the Jesuit archbishop of Bombay. Read at the Internet Archive.",
+      "description": "Lenten meditations on the Passion by the Jesuit Archbishop of Bombay: a harmony of the four Gospel accounts, then fifty-two meditations from the Last Supper to the burial.",
       "reviewStatus": "source-checked",
-      "date": "1918 (this impression 1927)",
+      "date": "1918 (this impression 1936)",
       "editions": [
         {
           "id": "ia-thecrownofsorrow00gooduoft",
-          "label": "Internet Archive scan (London: Burns Oates & Washbourne, third impression, 1927)",
+          "label": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, fifth impression, 1936)",
           "source": "https://archive.org/details/thecrownofsorrow00gooduoft",
           "language": "English",
           "contributors": [],
-          "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
-          "checked": "2026-10-25",
-          "note": "First published 1918; this scan is the third impression, 1927.",
-          "access": "full-text"
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Crown Of Sorrow",
+          "text": "data/texts/ia-thecrownofsorrow00gooduoft.txt",
+          "sha256": "69d057db07aa94523a7e44ae6e78272e68c54df25cbc72ed18c630783048b7b3",
+          "note": "First published 1918, with the imprimatur of 16 May 1918; our copy is the fifth impression of 1936 (impressions of 1921, 1927 and 1932 are listed on its back title page), a plain reprint with no new preface, added chapter or revision, checked against its first pages. The title page prints no year. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 39,864 words, 99.98% of them known words or checked names by the automatic word check. Two spot checks of ten pages each found no slips.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Alban Goodier, The Crown of Sorrow (London: Burns Oates & Washbourne, fifth impression, 1936)"
         }
       ]
     },
@@ -18174,6 +18179,7 @@
               "name": "J. G. W."
             }
           ],
+          "pageCheck": {"pages": 10, "words": 2838, "slips": 4, "date": "2026-12", "record": "docs/research/top10-2026-12-28/ia-manualforinterio00grouiala/notes.md"},
           "checked": "2026-12-29",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
@@ -18209,6 +18215,7 @@
               "name": "John Dalton"
             }
           ],
+          "pageCheck": {"pages": 10, "words": 2340, "slips": 13, "date": "2026-12", "record": "docs/research/top10-2026-12-28/ia-theartofdyingwel00belluoft/notes.md"},
           "checked": "2026-12-29",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
@@ -18322,6 +18329,45 @@
       ]
     },
     {
+      "id": "manual-of-catholic-theology-vol-2",
+      "title": "A Manual of Catholic Theology, Volume II",
+      "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+      "authorId": "matthias-joseph-scheeben",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "The English adaptation of Scheeben's Dogmatik by Wilhelm and Scannell, volume two: the Fall, Redemption, grace, the Church and the sacraments, and the last things.",
+      "reviewStatus": "source-checked",
+      "date": "1908 (first edition 1890)",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-manualofcatholic02scheiala",
+          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner & Co., 1908)",
+          "source": "https://archive.org/details/manualofcatholic02scheiala",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "Joseph Wilhelm",
+              "role": "author"
+            },
+            {
+              "name": "Thomas B. Scannell",
+              "role": "author"
+            }
+          ],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "A manual of Catholic theology; based on Scheeben's \"Dogmatik,\" vol. 2",
+          "text": "data/texts/ia-manualofcatholic02scheiala.txt",
+          "sha256": "98163c0ac1ab4823ec0b2b3efe31df9931f48bac78ad47d37a0251dfeccb5847",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the third, revised edition (1908; imprimatur of 1898). Every page was read twice (Tesseract on the page images and the Internet Archive's own OCR) and the two readings were compared across the whole book; about 3,200 places where they differed were settled by looking at whole lines of the page images, and about 1,300 names, Latin and Greek forms the word list did not know were checked against the page images. The short side-notes printed in the margin beside the text were left out on purpose (a few of their words may still sit in a sentence). A last page-by-page check of ten pages spread across the book found 35 small slips in 3,945 words, so 99.1% of words and marks are right: mostly small Greek words and accents read as Latin letters, a few wrong full stops and commas, a few missing short words and a few margin-note words left in sentences. They will be fixed later. 203,202 words, 99.93% of them recognised by the automatic word check. The covers, colour card and library stamps of the scan are not part of the text. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A Manual of Catholic Theology, Based on Scheeben's “Dogmatik,” by Joseph Wilhelm and Thomas B. Scannell, Vol. II: The Fall, Redemption, Grace, the Church and the Sacraments, the Last Things, third edition, revised (London: Kegan Paul, Trench, Trübner & Co., 1908)"
+        }
+      ]
+    },
+    {
       "id": "dolorous-passion-emmerich",
       "title": "The Dolorous Passion of Our Lord Jesus Christ",
       "author": "Anne Catherine Emmerich",
@@ -18343,6 +18389,7 @@
               "name": "Abbé de Cazalès"
             }
           ],
+          "pageCheck": {"pages": 10, "words": 3458, "slips": 15, "date": "2026-12", "record": "docs/research/top10-2026-12-28/ia-thedolorouspassion/notes.md"},
           "checked": "2026-12-29",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
@@ -18373,6 +18420,7 @@
           "source": "https://archive.org/details/sinnersguide00luis",
           "language": "English",
           "contributors": [],
+          "pageCheck": {"pages": 10, "words": 2761, "slips": 17, "date": "2026-12", "record": "docs/research/top10-2026-12-28/ia-sinnersguide00luis/notes.md"},
           "checked": "2026-12-29",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
@@ -18385,6 +18433,76 @@
         }
       ],
       "authorId": "louis-of-granada"
+    },
+    {
+      "id": "visits-to-the-most-holy-sacrament",
+      "title": "Visits to the Most Holy Sacrament",
+      "author": "Alphonsus Liguori",
+      "authorId": "alphonsus-liguori",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Alphonsus Liguori's best-loved little book of Eucharistic devotion: a short visit to Jesus in the Blessed Sacrament and another to the Blessed Virgin for each day of the month, with acts of spiritual communion, rules for frequent communion, a meditation for each day of the week, and Leonard of Port Maurice's method of hearing Mass.",
+      "date": "1745 (this printing about 1870)",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-visitstothemosth00liguuoft",
+          "label": "Bibliotheca Catholica edition (New York: The Catholic Publication Society, about 1870)",
+          "source": "https://archive.org/details/visitstothemosth00liguuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "A Catholic clergyman"
+            }
+          ],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Visits to the Most Holy Sacrament",
+          "text": "data/texts/ia-visitstothemosth00liguuoft.txt",
+          "sha256": "0f313f8ae9beedd358b594ea9ad9e2131af0060b8ac41b11b68ef38c656d1dac",
+          "note": "Translated from the Italian by a Catholic clergyman, who is not named (New York: The Catholic Publication Society, 9 Warren Street), published with the approbation of Archbishop Eccleston. No year is printed on the title page; about 1870 is the library catalogue's date. The printing's own misprints are kept. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 62,868 words, 99.90% of them known words or checked names by the automatic word check. Our spot check of twelve fresh pages found about 99.3% of words and punctuation right (about 99.8% of words alone), a little under our usual 99.5%, so stray marks and punctuation slips remain.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Alphonsus Liguori, Visits to the Most Holy Sacrament, translated from the Italian by a Catholic clergyman (New York: The Catholic Publication Society, about 1870)"
+        }
+      ]
+    },
+    {
+      "id": "summa-contra-gentiles-book-1",
+      "title": "Summa Contra Gentiles, Book I",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "The first book of Aquinas's Summa Contra Gentiles, written to show unbelievers by reason what can be known of God: that God exists, and that he is eternal, simple, perfect, good, one, all-knowing and all-willing, in one hundred and two chapters. In the English Dominican Fathers' literal translation.",
+      "date": "1259–1265 (this translation 1924)",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-summacontragenti01thomuoft",
+          "label": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, 1924)",
+          "source": "https://archive.org/details/summacontragenti01thomuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English Dominican Fathers"
+            }
+          ],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Summa contra Gentiles, First Book",
+          "text": "data/texts/ia-summacontragenti01thomuoft.txt",
+          "sha256": "cdb62a12c231a5f58c686d8897f67269f35de4bdc21d8ac6f88a8ae7f7b52507",
+          "note": "Literally translated by the English Dominican Fathers from the latest Leonine edition, First Book (London: Burns Oates & Washbourne Ltd.). The title page prints 1924 and the imprimatur is dated 1923; the library catalogue's 1929 is wrong. Chapters LI and LII are printed as one. Each of the 714 footnotes was tested against two separate machine readings of the page; 19 that neither confirmed keep the first reading, slips and all. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 74,005 words, 99.96% of them known words or checked names by the automatic word check. Our spot check of ten fresh pages found about 99.97% of words right.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, The Summa Contra Gentiles, First Book, literally translated by the English Dominican Fathers (London: Burns Oates & Washbourne, 1924)"
+        }
+      ]
     }
   ],
   "series": [

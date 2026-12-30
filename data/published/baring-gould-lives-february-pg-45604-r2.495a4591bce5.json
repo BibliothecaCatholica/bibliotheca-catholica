@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-45604-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-february-pg-45604-r2.495a4591bce5.epub"
+  },
+  "fringe": false,
+  "slug": "baring-gould-lives-february-pg-45604-r2.495a4591bce5",
+  "title": "The Lives of the Saints: February",
+  "author": "Sabine Baring-Gould",
+  "year": 1897,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-45604-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "baring-gould-lives-february",
+  "editionId": "pg-45604-r2",
+  "hostedEditionId": "pg-45604-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/baring-gould-lives-february-pg-45604-r2.495a4591bce5.epub",
+    "bytes": 1313310,
+    "sha256": "495a4591bce53654b5b7113d5c0ff6b61f996de2f70d975072c1ce888305ab86",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/baring-gould-lives-february-pg-45604-r2.495a4591bce5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-february-pg-45604-r2.495a4591bce5.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 1313310,
+     "sha256": "495a4591bce53654b5b7113d5c0ff6b61f996de2f70d975072c1ce888305ab86",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 799,
+  "batch": "batch-1"
+ },
+ "seq": 848
+}

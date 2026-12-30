@@ -141,7 +141,18 @@ def resolve(subjects=None):
                 if not q:
                     problems.append((s['id'], 'passage %r not in %s' % (en['passage'], part)))
                     continue
-                rows.append({'order': (n if n != 99 else 0, idx, 0), 'year': en.get('year', 9999), 'yearText': en.get('yearText', ''), 'where': en.get('where', x['title']),
+                la = None
+                if en.get('latin'):
+                    # the Latin of the same sentence, from a hosted Latin text (data/parallel/texts/...), start to end
+                    L = en['latin']
+                    LB = ' '.join((ROOT / L['file']).read_text(encoding='utf-8').split('\n\n')[L['block']].split())
+                    a = LB.find(L['from'])
+                    b = LB.find(L['to'], a) if a >= 0 else -1
+                    if a < 0 or b < 0:
+                        problems.append((s['id'], 'Latin %r not in %s block %d' % (L['from'], L['file'], L['block'])))
+                    else:
+                        la = LB[a:b + len(L['to'])]
+                rows.append({'latin': la, 'order': (n if n != 99 else 0, idx, 0), 'year': en.get('year', 9999), 'yearText': en.get('yearText', ''), 'where': en.get('where', x['title']),
                              'what': en.get('what', ''), 'label': en.get('label', ''), 'href': href,
                              'canons': [('', q, href + '#reading-p-' + str(k))], 'single': True, 'passage': True})
                 continue
@@ -188,8 +199,9 @@ def _row_html(r):
         n, q, h = r['canons'][0]
         lab = r.get('label') or ('Canon ' + n + '.' if n else '')
         yr = (r['yearLabel'] + ' \u00b7 ') if r.get('yearLabel') else ''
-        return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(yr + r['where']) + '</a></p>'
-                '<p class="sg-quote"><a href="' + E(h) + '">' + ('<b>' + E(lab) + '</b> ' if lab else '') + E(q) + '</a></p></li>')
+        la = ('<p class="sg-latin" lang="la"><a href="' + E(h) + '">' + E(r['latin']) + '</a></p>') if r.get('latin') else ''
+        return ('<li class="sg-row' + (' has-la' if la else '') + '"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(yr + r['where']) + '</a></p>'
+                '<p class="sg-quote"><a href="' + E(h) + '">' + ('<b>' + E(lab) + '</b> ' if lab else '') + E(q) + '</a></p>' + la + '</li>')
     cs = ['<li><a href="' + E(h) + '"><b>' + E(n) + '.</b> ' + E(q) + '</a></li>' for n, q, h in r['canons']]
     head, rest = cs[:VISIBLE], cs[VISIBLE:]
     more = ('<details class="sg-more"><summary>Show all ' + str(len(cs)) + '</summary><ol start="' + str(VISIBLE + 1) + '">' + ''.join(rest) + '</ol></details>') if rest else ''
@@ -241,8 +253,10 @@ def page_body():
            '<source media="(max-width: 720px)" srcset="/assets/hero/church-trinity-phone-640.webp 640w, /assets/hero/church-trinity-phone-1000.webp 1000w, /assets/hero/church-trinity-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
            '<img src="/assets/hero/church-trinity-%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
            '</picture></figure>') % (v, ss, dims[0], dims[1], E(PAGE_ALT))
-    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1></div>'
-            '<div class="sg-body"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
+    toggle = ('<div class="cd-toggle" role="group" aria-label="Language"><button type="button" data-cd="en" aria-pressed="true">English</button>'
+              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if any(r.get('latin') for r in rows) else ''
+    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1>' + toggle + '</div>'
+            '<div class="sg-body cd-page"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
 
 
 if __name__ == '__main__':

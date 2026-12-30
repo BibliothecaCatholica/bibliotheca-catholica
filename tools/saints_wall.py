@@ -13,7 +13,7 @@ TILE_W = 520
 ORDER = [
  ('francis-of-assisi','assets/saint-art/francis-rubens.webp'),
  ('augustine-of-hippo','assets/saint-art/augustine-pianca.webp'),
- ('teresa-of-avila','assets/saint-art/teresa-ribera.webp'),
+ ('teresa-of-avila','assets/saint-wall/sources/gerard-teresa.webp'),
  ('joan-of-arc','assets/saint-wall/src/bastien-lepage-joan.webp'),
  ('michael-the-archangel','assets/prayer-cards/michael-reni.webp'),
  ('mary-magdalene','assets/saint-art/mary-magdalene-la-tour.webp'),

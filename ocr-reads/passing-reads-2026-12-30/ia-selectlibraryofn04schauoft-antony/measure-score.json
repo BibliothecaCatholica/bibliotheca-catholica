@@ -1,0 +1,219 @@
+{
+ "edition": "ia-selectlibraryofn04schauoft-antony",
+ "ia": "selectlibraryofn04schauoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 31464,
+  "unknown": 98,
+  "readRate": 0.9969,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3526,
+   "tesseract": 134
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 44
+   },
+   "completeness": {
+    "ocr2Words": 31357,
+    "shortLeaves": [],
+    "leavesLostText": [
+     293,
+     298,
+     299,
+     301,
+     302,
+     303,
+     305,
+     309
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 31464,
+    "ratio": 1.0034,
+    "leavesMissingRuns": [
+     301
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 31449,
+    "unread": 97,
+    "readRate": 0.9969
+   },
+   "grc": {
+    "words": 15,
+    "unread": 1,
+    "unreadForms": {
+     "μοναχούς": 1
+    },
+    "readRate": 0.9333
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 31429,
+    "unread": 96,
+    "readByList": 0,
+    "readRate": 0.9969
+   },
+   "de": {
+    "name": "German",
+    "words": 9,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8889
+   },
+   "la": {
+    "name": "Latin",
+    "words": 6,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 6,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   284,
+   317
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 73,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-30"
+ },
+ "unreadForms": {
+  "Tabennae": 3,
+  "Eich": 2,
+  "Müórnchtum": 1,
+  "ZeZz5": 1,
+  "fiMvaiiKov": 1,
+  "St'ou": 1,
+  "vofiodealav": 1,
+  "fv": 1,
+  "nXtia-fuiTt": 1,
+  "SiTjyriatas": 1,
+  "exclusit": 1,
+  "Zeii-iafeln": 1,
+  "lovaxa'l": 1,
+  "Philse": 1,
+  "ji-ovi": 1,
+  "Unter-suchungen": 1,
+  "μοναχούς": 1,
+  "ri<uva6r]-~vc": 1,
+  "tribuendum": 1,
+  "ubc": 1,
+  "tij": 1,
+  "rav": 1,
+  "o\\a>v": 1,
+  "npovtuav": 1,
+  "iavr&v": 1,
+  "oVK": 1,
+  "Ivm": 1,
+  "p.ii6ohoyov<Tiv": 1,
+  "ro": 1,
+  "bà": 1,
+  "ris": 1,
+  "mpovolas": 1,
+  "ÓiBákovros": 1,
+  "mrarpós": 1,
+  "Aig": 1,
+  "BXémovres": 1,
+  "mávra": 1,
+  "rae": 1,
+  "mpovoig": 1,
+  "yap": 1,
+  "aiiToU": 1,
+  "p-rjTt": 1,
+  "tapurp-ivriv": 1,
+  "irapa": 1,
+  "T^t": 1,
+  "Upovoias": 1,
+  "KplOUf": 1,
+  "wpoXafl": 1,
+  "dvftf": 1,
+  "narijp": 1,
+  "Yk": 1,
+  "t&v": 1,
+  "irdvTmv": 1,
+  "TrjU": 1,
+  "irpovoiav?ro«»iTa": 1,
+  "jyiv": 1,
+  "avpa": 1,
+  "ayveiovrn": 1,
+  "ignauise": 1,
+  "civitatum": 1,
+  "iUastrstion": 1,
+  "severall": 1,
+  "word-ior-worj": 1,
+  "Tla^Bttmv": 1,
+  "Eichhom": 1,
+  "atTK-ii<j": 1,
+  "xa": 1,
+  "purpos": 1,
+  "uncials": 1,
+  "vn-oirta^u": 1,
+  "Fayüm": 1,
+  "armlet": 1,
+  "SjoDxli": 1,
+  "flr«pa": 1,
+  "érépwv": 1,
+  "juai'Teub^ej'o": 1,
+  "Trpo-yiyt'wffxwi": 1,
+  "coTOKoc": 1,
+  "iiove-trrripiov": 1,
+  "sg": 1,
+  "Bucolia": 1,
+  "Colziin": 1,
+  "tj": 1,
+  "I^ycus": 1,
+  "X^i^ro^opos": 1,
+  "Cbrist*bearing": 1,
+  "Pluedr": 1,
+  "Pbaidrus": 1,
+  "Ent": 1,
+  "toknow": 1,
+  "Zmcyc": 1,
+  "solyebat": 1,
+  "Maxi-miano": 1,
+  "loiter": 1,
+  "Chsereu": 1
+ }
+}

@@ -9619,20 +9619,25 @@
       "authorId": null,
       "category": "Spiritual life",
       "tradition": "Catholic tradition",
-      "description": "Lenten meditations on the Passion, with a harmony of the Gospel accounts, by the Jesuit archbishop of Bombay. Read at the Internet Archive.",
+      "description": "Lenten meditations on the Passion by the Jesuit Archbishop of Bombay: a harmony of the four Gospel accounts, then fifty-two meditations from the Last Supper to the burial.",
       "reviewStatus": "source-checked",
-      "date": "1918 (this impression 1927)",
+      "date": "1918 (this impression 1936)",
       "editions": [
         {
           "id": "ia-thecrownofsorrow00gooduoft",
-          "label": "Internet Archive scan (London: Burns Oates & Washbourne, third impression, 1927)",
+          "label": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, fifth impression, 1936)",
           "source": "https://archive.org/details/thecrownofsorrow00gooduoft",
           "language": "English",
           "contributors": [],
-          "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
-          "checked": "2026-10-25",
-          "note": "First published 1918; this scan is the third impression, 1927.",
-          "access": "full-text"
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Crown Of Sorrow",
+          "text": "data/texts/ia-thecrownofsorrow00gooduoft.txt",
+          "sha256": "69d057db07aa94523a7e44ae6e78272e68c54df25cbc72ed18c630783048b7b3",
+          "note": "First published 1918, with the imprimatur of 16 May 1918; our copy is the fifth impression of 1936 (impressions of 1921, 1927 and 1932 are listed on its back title page), a plain reprint with no new preface, added chapter or revision, checked against its first pages. The title page prints no year. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired. The text was then compared with the page images of the same scan and corrected where they differed; every change is logged by page. 39,864 words, 99.98% of them known words or checked names by the automatic word check. Two spot checks of ten pages each found no slips.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Alban Goodier, The Crown of Sorrow (London: Burns Oates & Washbourne, fifth impression, 1936)"
         }
       ]
     },

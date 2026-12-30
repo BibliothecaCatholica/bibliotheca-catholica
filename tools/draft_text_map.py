@@ -36,7 +36,7 @@ WORDNUM = {w: i + 1 for i, w in enumerate('one two three four five six seven eig
 
 
 # a word made only of Roman-numeral letters is a numeral in a heading, except these English or Latin words and abbreviations
-ROMAN = re.compile(r'^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$')
+ROMAN_WORD = re.compile(r'^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$')
 ROMAN_NOT_NUMBERS = {'mix', 'mil', 'dim', 'mid', 'mm', 'di', 'lid', 'mild', 'did'}
 
 
@@ -47,7 +47,7 @@ def title_case(s):
     out = []
     for i, w in enumerate(s.lower().split()):
         bare = re.sub(r'[^a-z]', '', w)
-        if len(bare) >= 2 and bare not in ROMAN_NOT_NUMBERS and ROMAN.match(bare.upper()):  # PSALM VIII keeps its capitals: Psalm VIII
+        if len(bare) >= 2 and bare not in ROMAN_NOT_NUMBERS and ROMAN_WORD.match(bare.upper()):  # PSALM VIII keeps its capitals: Psalm VIII
             out.append(w.upper())
             continue
         out.append(w if i and w in SMALL else w[:1].upper() + w[1:])

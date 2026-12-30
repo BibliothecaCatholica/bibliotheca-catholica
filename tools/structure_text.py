@@ -301,6 +301,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('summa-contra-gentiles-book-1', 'ia-summacontragenti01thomuoft'),
                   # Hand-split map (December 30, 2026): Visits to the Most Holy Sacrament (ia-visitstothemosth00liguuoft), 90 parts, each of the 31 visits and 31 visits to the Blessed Virgin its own part.
                   ('visits-to-the-most-holy-sacrament', 'ia-visitstothemosth00liguuoft'),
+                  # Hand-made map (December 30, 2026): The Crown of Sorrow (ia-thecrownofsorrow00gooduoft), the Harmony and 52 meditations.
+                  ('crown-of-sorrow', 'ia-thecrownofsorrow00gooduoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

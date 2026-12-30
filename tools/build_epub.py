@@ -48,6 +48,7 @@ DISPLAY_CSS = """em.u .us{display:none}
 .pn{font-weight:bold}
 sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
 """
+SUBHEAD_CSS = ".reading-subhead,.reading-subhead2,.reading-subhead3{text-indent:0;font-weight:bold;margin:1.6em 0 .5em;page-break-after:avoid}.reading-subhead{font-size:1.25em}.reading-subhead2{font-size:1.1em}.reading-subhead3{font-style:italic;font-weight:normal}"
 NOTE_LINK_CSS = "a.fnref,a.fnback{color:inherit;text-decoration:none}a.fnback{font-variant-numeric:lining-nums}"  # only books with linked notes (open-access books)
 CSS = """body{font-family:serif;line-height:1.55;margin:0 1em}
 h1,h2{font-weight:normal;text-align:center;line-height:1.25}
@@ -296,7 +297,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         put('META-INF/container.xml', container)
         put('OEBPS/content.opf', opf)
         put('OEBPS/nav.xhtml', navdoc)
-        put('OEBPS/style.css', CSS + (NOTE_LINK_CSS if (e.get('autoLayout') or {}).get('fn') else ''))
+        put('OEBPS/style.css', CSS + (NOTE_LINK_CSS if (e.get('autoLayout') or {}).get('fn') else '') + (SUBHEAD_CSS if 'subhead' in ((e.get('autoLayout') or {}).get('kinds') or {}) else ''))
         put('OEBPS/cover.jpg', cover, store=True)
         for did, fn, t, doc, ids in docs:
             put('OEBPS/' + fn, doc)

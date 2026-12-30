@@ -101,6 +101,9 @@ def clean(t):
     return True
 
 
+HEADINGS = []  # (level, text) of every sub-heading (h2 to h6), in reading order
+
+
 def blocks_of(data, verse):
     root = html.fromstring(data) if not data.lstrip().startswith(b'<?xml') else etree.fromstring(data, etree.HTMLParser())
     body = root.find('.//body')
@@ -130,6 +133,8 @@ def blocks_of(data, verse):
                 t = text_of(n)
             if not t:
                 return
+            if tag in ('h2', 'h3', 'h4', 'h5', 'h6'):
+                HEADINGS.append((int(tag[1]), t))
             if any(c.startswith(v) and 'ref' not in c for c in cls.split() for v in verse):
                 run.append(t)
             else:
@@ -150,6 +155,7 @@ def main():
     ap.add_argument('--header', required=True)
     ap.add_argument('--skip', nargs='*', default=[])
     ap.add_argument('--verse', nargs='*', default=[])
+    ap.add_argument('--headings', help='write the sub-headings (level, text) to this JSON file')
     a = ap.parse_args()
     z = zipfile.ZipFile(a.epub)
     opf_path = re.search(r'full-path=["\']([^"\']+)["\']', z.read('META-INF/container.xml').decode()).group(1)
@@ -167,6 +173,9 @@ def main():
     header = open(a.header, encoding='utf-8').read().strip()
     txt = header + '\n\n*** START OF THE HOSTED TEXT: ' + a.title + ' ***\n\n' + '\n\n'.join(all_blocks) + '\n\n*** END OF THE HOSTED TEXT: ' + a.title + ' ***\n'
     open(a.out, 'w', encoding='utf-8', newline='\n').write(txt)
+    if a.headings:
+        import json
+        open(a.headings, 'w', encoding='utf-8').write(json.dumps(HEADINGS, ensure_ascii=False, indent=0) + '\n')
     print(len(all_blocks), 'blocks', len(txt.split()), 'words', hashlib.sha256(txt.encode()).hexdigest())
 
 if __name__ == '__main__':

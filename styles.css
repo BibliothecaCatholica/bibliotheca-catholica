@@ -2180,6 +2180,11 @@ details.tl-century:before{top:23px}
 .reading-text p.reading-note a.fnback{color:var(--rubric);text-decoration:none;font-variant-numeric:lining-nums;padding:.25em .3em .25em 0}
 .reading-text p.reading-note a.fnback:hover,.reading-text p.reading-note a.fnback:focus-visible{text-decoration:underline}
 .reading-text p:not(.reading-note)+p.reading-note{margin-top:1.8em}
+.reading-text p.reading-subhead,.reading-text p.reading-subhead2,.reading-text p.reading-subhead3{white-space:normal;text-indent:0;line-height:1.3;color:var(--ink);margin:2em 0 .6em;break-after:avoid}
+.reading-text p.reading-subhead{font-size:1.28em;font-weight:600;margin-top:2.4em}
+.reading-text p.reading-subhead2{font-size:1.12em;font-weight:600}
+.reading-text p.reading-subhead3{font-style:italic;font-weight:500}
+.reading-text p:is(.reading-subhead,.reading-subhead2,.reading-subhead3)+p{text-indent:0}
 .reading-text p[id^="reading-p-"]{scroll-margin-top:5.5rem}
 .reading-text.orig-breaks .pn{color:inherit;font-weight:inherit}
 .reading-text.orig-breaks sup.nc{font-size:inherit;vertical-align:baseline;color:inherit;padding:0}

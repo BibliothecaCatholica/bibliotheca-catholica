@@ -232,6 +232,42 @@ def open_access_book(e):
     return p.exists() and json.loads(p.read_text()).get('kind') == 'open-access-book'
 
 
+def note_continuations(B, s, t):
+    """Blocks that carry a note on after its first paragraph: the long blocks right after a "[n] text" block that are followed by the
+    next "[n] text" block (a run that ends in anything else is body text)."""
+    out, i = set(), s
+    while i < t:
+        if NOTE_OPEN.match(B[i]):
+            j = i + 1
+            while j < t and not NOTE_OPEN.match(B[j]) and len(B[j]) >= 80 and not B[j].startswith('***'):
+                j += 1
+            if j < t and j > i + 1 and NOTE_OPEN.match(B[j]):
+                out.update(range(i + 1, j))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def heading_kinds(e, B, s, t):
+    """{block: kind} for the sub-headings the publisher's EPUB marks (data/sources/open-access/<id>.headings.json, written by
+    tools/open_access_epub.py --headings): the heading's level picks subhead, subhead2 or subhead3. Matched to the TXT from the end
+    backwards, word for word, so a heading that the book's own contents list repeats is found in the text and not in the list."""
+    p = ROOT / 'data/sources/open-access' / (e['id'] + '.headings.json')
+    if not p.exists():
+        return {}
+    out, at = {}, t - 1
+    for level, text in reversed(json.loads(p.read_text())):
+        j = at
+        while j >= s and B[j].replace('_', '') != text:
+            j -= 1
+        if j < s:
+            continue  # not found: leave it as a paragraph
+        out[j] = 'subhead' + ('' if level <= 2 else '2' if level == 3 else '3')
+        at = j - 1
+    return out
+
+
 def note_links(B, s, t):
     """[[call block, start, end, note block]] for each "[n]" call in running text that has its "[n] text" note block later in the
     same book (notes follow their chapter and the numbers start again in the next one). A call or a note with no partner stays plain."""
@@ -300,10 +336,14 @@ def edition_layout(w, e, recs):
     share = len(reflow) / multi if multi else 0.0
     kinds, flowed, unflowed = {}, set(reflow), {}
     oa = open_access_book(e)
+    note_more = note_continuations(B, s, t) if oa else set()
+    heads = heading_kinds(e, B, s, t) if oa else {}
     for i in range(s, t):
         k = '' if i in verified else block_kind(B[i], RB[i][1])
-        if oa and not k and i not in verified and NOTE_OPEN.match(B[i]):
-            k = 'note'  # a long scholarly note is still a note
+        if i in heads and i not in verified:
+            k = heads[i]
+        if oa and k != 'break' and not k.startswith('subhead') and i not in verified and (NOTE_OPEN.match(B[i]) or i in note_more):
+            k = 'note'  # a long scholarly note, and the paragraphs that carry it on, are still notes
         if i in arguments:
             if k:
                 unflowed[str(i)] = k  # what the block is where the screen-only layout is left out

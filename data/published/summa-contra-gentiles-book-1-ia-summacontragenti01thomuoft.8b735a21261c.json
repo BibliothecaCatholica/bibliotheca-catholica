@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-summacontragenti01thomuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/summa-contra-gentiles-book-1-ia-summacontragenti01thomuoft.8b735a21261c.epub"
+  },
+  "fringe": false,
+  "slug": "summa-contra-gentiles-book-1-ia-summacontragenti01thomuoft.8b735a21261c",
+  "title": "Summa Contra Gentiles, Book I",
+  "author": "Thomas Aquinas",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-summacontragenti01thomuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "summa-contra-gentiles-book-1",
+  "editionId": "ia-summacontragenti01thomuoft",
+  "hostedEditionId": "ia-summacontragenti01thomuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/summa-contra-gentiles-book-1-ia-summacontragenti01thomuoft.8b735a21261c.epub",
+    "bytes": 571486,
+    "sha256": "8b735a21261c86fc78491ac59ad701fbf577feaf58b2b994adcf12900432db6e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/summa-contra-gentiles-book-1-ia-summacontragenti01thomuoft.8b735a21261c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/summa-contra-gentiles-book-1-ia-summacontragenti01thomuoft.8b735a21261c.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 571486,
+     "sha256": "8b735a21261c86fc78491ac59ad701fbf577feaf58b2b994adcf12900432db6e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 793,
+  "batch": "batch-1"
+ },
+ "seq": 842
+}

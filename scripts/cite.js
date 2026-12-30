@@ -184,7 +184,7 @@ function spotBox(){
   +'<label>What they should say<textarea name="fix" rows="3" maxlength="1200" required></textarea></label>'
   +'<label class="spot-opt">If you would like an answer, how to reach you (optional)<input name="contact" maxlength="200" autocomplete="off"></label>'
   +'<input class="spot-trap" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
-  +'<p class="small spot-keep">We keep only what is on this form, to fix the text, and delete it after 180 days. No account, cookie or address is stored.</p>'
+  +'<p class="small spot-keep">We keep only what you type here, the page and the time, to fix the text, and delete it after 180 days. No account needed, no cookies.</p>'
   +'<p class="spot-status small" role="status"></p><div class="spot-acts"><button type="submit" class="btn">Send</button><button type="button" class="spot-x">Close</button></div></form>';
  m.addEventListener('click',function(ev){if(ev.target===m||ev.target.classList.contains('spot-x'))spotClose()});
  m.addEventListener('keydown',function(ev){if(ev.key==='Escape')spotClose()});

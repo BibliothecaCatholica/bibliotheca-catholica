@@ -10,7 +10,7 @@ hosted word changes. A hidden field catches form-filling bots; add a Cloudflare 
 
 **Setup still to do (after Micah approves):** create the KV namespace, bind it as `MISTAKES` on the Pages project, add the rate rule, and
 add to the privacy page: "If you send a report from a text, we keep what you typed on the form, the page it came from, and the time,
-for up to 180 days to correct the text. We do not store your address or set a cookie."
+for up to 180 days to correct the text. We do not set cookies or ask you to make an account."
 
 # Page-check line
 

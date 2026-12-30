@@ -1,0 +1,39 @@
+{
+  "r2": {
+    "source": {
+      "kind": "epub",
+      "id": "pg-2792",
+      "url": "https://bibliothecacatholica.com/downloads/epub/pellico-my-prisons-pg-2792.9657a3b1a583.epub"
+    },
+    "fringe": false,
+    "slug": "pellico-my-prisons-pg-2792.9657a3b1a583",
+    "title": "My Ten Years' Imprisonment",
+    "author": "Silvio Pellico",
+    "year": null,
+    "rightsBasis": "pd-date",
+    "rightsEvidence": "the hosted edition pg-2792 (data/library.json)",
+    "readGate": "hosted",
+    "workId": "pellico-my-prisons",
+    "editionId": "pg-2792",
+    "hostedEditionId": "pg-2792",
+    "files": [
+      {
+        "kind": "epub",
+        "key": "epub/pellico-my-prisons-pg-2792.9657a3b1a583.epub",
+        "bytes": 516854,
+        "sha256": "9657a3b1a583209e16e87dd8bd2def242e82bce649202adebe749111623130c9",
+        "sourceUrl": null,
+        "localPath": "downloads/epub/pellico-my-prisons-pg-2792.9657a3b1a583.epub",
+        "contentType": "application/epub+zip",
+        "cacheControl": "public, max-age=31536000, immutable",
+        "url": "https://files.bibliothecacatholica.com/epub/pellico-my-prisons-pg-2792.9657a3b1a583.epub",
+        "upload": null
+      }
+    ],
+    "tier": 2,
+    "priorityReason": "already built from a hosted text; moves the file out of git",
+    "priority": 791,
+    "batch": "batch-1"
+  },
+  "seq": 855
+}

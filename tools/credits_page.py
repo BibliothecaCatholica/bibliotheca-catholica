@@ -45,6 +45,11 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
+    {'id': 'art-platina-tailpiece', 'used': 'Chapter endings on the reading pages', 'href': '/library/', 'title': 'Tailpiece (woodcut ornament)',
+     'artist': 'Printer\u2019s ornament in Bartolomeo Platina, Historia B. Platinae de vitis pontificum Romanorum', 'date': '1600',
+     'museum': 'From page 590 of the 1600 printing',
+     'license': 'Public domain (a printed ornament more than four hundred years old).',
+     'note': 'Traced to a vector drawing and recoloured oxblood and gold; the knotwork itself is unchanged.'},
     {'id': 'art-about', 'used': 'About', 'href': '/about/', 'title': 'Venice: The Dogana and San Giorgio Maggiore',
      'artist': 'Joseph Mallord William Turner (1775 to 1851)', 'date': '1834',
      'museum': 'National Gallery of Art, Washington (accession 1942.9.85), Widener Collection',

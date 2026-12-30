@@ -3254,3 +3254,9 @@ body main .about-btns a{background:#fff!important;padding:12px 22px!important;li
 body main .about-links a,body main .about-legal a{padding:0!important}
 .rr-plans{margin:8px 0 28px;font:16px/1.6 var(--serif);color:var(--muted)}
 body main .rr-plans a{background:none!important;text-decoration:none;font-weight:600}
+/* Chapter ending (December 30, 2026, Micah: "I love that"): the 1600 Platina knotwork tailpiece under the last line of each chapter on the reading pages. Decorative: a background image, so screen readers never meet it. */
+article.reading-text::after{content:"";display:block;width:180px;max-width:60%;aspect-ratio:3199/1395;margin:2.4em auto .6em;background:url(/assets/ornaments/platina-oxblood.svg) center/contain no-repeat}
+[data-theme=dark] article.reading-text::after{background-image:url(/assets/ornaments/platina-gold.svg)}
+@media print{article.reading-text::after{display:none}}
+/* Underlines only inside running sentences (December 30, 2026, Micah: "I hate how much content is underlined"): download and offline bars, edition and credit lines, metadata, link rows and name lists read by colour alone. The Reading Room's "See all" links keep theirs. */
+body main :is(.buy-tan,.bk-buy,.bk-links,.bk-take,.bk-parts,.ed-sum,.ed-acts,.sg-n,.listen,.au-credit,.wiki-credit,.au-quotes,.guide-paths,.find-tries,.notfound-ways,.rites-more,.rmap-disclaimer,.councils-link,.saint-statusline,.saint-today-l,.disclosure,.work-saint,.crumbs,dd,li) a{background:none!important;background-image:none!important;text-decoration:none!important;padding-bottom:0}

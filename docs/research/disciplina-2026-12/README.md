@@ -12,3 +12,6 @@ Scan: Internet Archive `disciplinadeglis00cava` (Milan: G. Silvestri, 1838; leaf
 - No earlier English translation was found (Internet Archive and web); HathiTrust and WorldCat could not be searched from the cloud.
 
 Working files (readings, scripts, final block list): `/mnt/project-files/translations/first-time-in-english/disciplina/restore-2026-12-30/`.
+
+## Word-level pass (Dec 30, evening)
+Every word difference between our model-read pages and the archive's text where both sides are real words (254), plus every word of ours found nowhere in the archive text (91), 344 items on 122 pages, were settled by a separate reader on the page images: 339 matched ours, two were fixed (ucciselo p184, ruggire p209), two were already right in the final text (conscienzia p98, vadia p158) and one was left (cale p232). About 25 pages were only partly re-inspected (the reader ran out of image views), and 'cale' on p232 is ambiguous in the worn type. 409 same-length differences where the archive's token is a non-word close to ours were counted, not looked at. Results: wordpass-results.json.

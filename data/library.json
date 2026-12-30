@@ -18726,6 +18726,120 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Henry Edward Manning, The Four Great Evils of the Day, second edition (London: Burns, Oates, and Company, 1871)"
         }
       ]
+    },
+    {
+      "id": "disciplina-degli-spirituali",
+      "title": "Disciplina degli spirituali",
+      "author": "Domenico Cavalca",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Fra Domenico Cavalca's Disciplina degli spirituali (about 1342) with his Trattato delle trenta stoltizie: how those who seem spiritual go wrong, and the thirty follies of the spiritual battle, with thirty sonnets. The Italian of 1838, with the first English translation we know of beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "1838 (this text from the Milan printing of 1838)",
+      "editions": [
+        {
+          "id": "ia-disciplinadeglis00cava-ne",
+          "label": "Transcription of the Internet Archive scan (Milan: Giovanni Silvestri, 1838), in Italian",
+          "source": "https://archive.org/details/disciplinadeglis00cava",
+          "language": "Italian",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Disciplina degli spirituali col trattato delle trenta stoltizie",
+          "text": "data/texts/ia-disciplinadeglis00cava-ne.txt",
+          "sha256": "980b2c131852eaa1e49b2c27c4d05adce04f9a1d8bcf4ca6922c9e0277d60d4b",
+          "note": "Disciplina degli spirituali col trattato delle trenta stoltizie di Fra Domenico Cavalca (Milan: Giovanni Silvestri, 1838, from Bottari's text). The first read lost large parts of the book; the prologue and early chapters, eight whole pages, the end of page 31 and page 32, the Trattato and the sonnets were re-read from the page images by model readers and put in order, and the text was compared with the archive's text of the same scan. A sample of nine random pages read in full found 10 slips in 2,309 words (99.57%); the Trattato, the sonnets and the first 21 pages were not in the sample. This is a page sample, not a word-list score, and it is not a proofread. Footnotes of variant readings, Bottari's dedication and letter, and the index at the back are not included.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Disciplina degli spirituali col trattato delle trenta stoltizie (Milan: Giovanni Silvestri, 1838)"
+        },
+        {
+          "id": "ia-disciplinadeglis00cava-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from the Disciplina degli spirituali (Milan, 1838)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-disciplinadeglis00cava-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-disciplinadeglis00cava-ne (Milan, 1838, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model drafted it from the hosted Italian and a second model pass revised it, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names and length, and a fresh reader compared 30 random blocks with the Italian, but no person has reviewed it. No earlier English translation was found (Internet Archive and web searched on Dec 30, 2026; HathiTrust and WorldCat could not be searched from the cloud). The sonnets are line for line without rhyme.",
+          "sourceTitle": "Discipline of the Spiritual, with the Treatise on the Thirty Follies, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Disciplina degli spirituali col trattato delle trenta stoltizie (Milan: Giovanni Silvestri, 1838)",
+          "translation": {
+            "of": "ia-disciplinadeglis00cava-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-disciplinadeglis00cava-ne-en.txt",
+          "sha256": "331e0b3aa0c0155dc6e24feb7f033ddd80f1921c970bf320bcb78caff0ad27ca"
+        }
+      ]
+    },
+    {
+      "id": "cusa-de-pace-fidei",
+      "title": "De pace fidei",
+      "author": "Nicholas of Cusa",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Nicholas of Cusa's dialogue of 1453, written after the fall of Constantinople: in a vision, the wise men of every nation come before the Word of God, and Peter and Paul lead them to see one faith behind the many rites. The Latin of the Basel Opera of 1565, with a new English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "1453 (this text from the Basel printing of 1565)",
+      "editions": [
+        {
+          "id": "hab-413-theol-2f-de-pace-fidei-ne",
+          "label": "Transcription of the Wolfenbüttel scan (Basel, 1565), in Latin",
+          "source": "https://diglib.hab.de/drucke/413-theol-2f/start.htm",
+          "language": "Latin",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "De pace fidei",
+          "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne.txt",
+          "sha256": "e78f9aaf8017f289bcfec21b1f12cf79e72d9d13d54d91687830eb339f4ab3d7",
+          "note": "Nicholas of Cusa, De pace fidei, from the Basel Opera of 1565 (Herzog August Bibliothek Wolfenbüttel, images 00962 to 00979), read by the Lector engine and corrected against the page images by four rounds of readers; a fresh reader's blind sample of two pages (1,186 words) found one wrong word, corrected. Abbreviations are written out and the long s modernised; margin notes appear as [Margin: ...]. Not a manual proofread: a few misreadings will remain, and fifteen places of unclear ink are left as they stand. Images credited to the Herzog August Bibliothek Wolfenbüttel (CC BY-SA 3.0 DE).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Nicholas of Cusa, De pace fidei (Basel, 1565; images: Herzog August Bibliothek Wolfenbüttel)"
+        },
+        {
+          "id": "hab-413-theol-2f-de-pace-fidei-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-hab-413-theol-2f-de-pace-fidei-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as hab-413-theol-2f-de-pace-fidei-ne (Basel, 1565, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin alone, one English block for each Latin block; it was checked by script for block count, numerals, names and length, and a fresh reader compared 24 random blocks with the Latin (one serious departure corrected), but no person has reviewed it. Modern English translations exist (Dolan 1962, Hopkins) and are under copyright; this one was made without consulting them and does not claim to be the first.",
+          "sourceTitle": "On the Peace of Faith, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+          "translation": {
+            "of": "hab-413-theol-2f-de-pace-fidei-ne",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne-en.txt",
+          "sha256": "758f22d1258e587fa2309dbf997caf64ffd11ddb56aeb350a88b1b36e98cfea0"
+        }
+      ]
     }
   ],
   "guided": [

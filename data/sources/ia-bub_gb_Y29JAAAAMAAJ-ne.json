@@ -1,0 +1,44 @@
+{
+ "id": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+ "kind": "ocr-transcription",
+ "title": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano",
+ "author": "Giovanni dalle Celle",
+ "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "bub_gb_Y29JAAAAMAAJ",
+   "url": "https://archive.org/details/bub_gb_Y29JAAAAMAAJ",
+   "year": 1845,
+   "publisher": "Roma : Tipografia dei classici sacri",
+   "ocr": "bub_gb_Y29JAAAAMAAJ_djvu.txt",
+   "ocrSha256": "44162a1100b597f9e62cfb30d5c0d6f11e1d8db90d4f865801d3aa9e9ddb568c",
+   "leaves": [
+    0,
+    291
+   ],
+   "ocrNote": "The checksum is of archive.org's full text of this scan as served by its /stream page (the text inside the page's pre element, 298,199 characters), fetched on December 30, 2026 because the download hosts are not reachable from the cloud. It was used as a second reading to compare with the home PC's read; the hosted text is the home PC's own read, corrected."
+  }
+ ],
+ "method": "Home-PC read of the Internet Archive scan (December 24, 2026; OCR with line-level second readings). Compared on December 30, 2026 word by word with the archive's own text for the same scan; places where the two differ and the weak places (Letters XVI and XXVII, the Petrarch letter) were looked at on the page images, and nine random pages (63, 86, 87, 100, 103, 113, 123, 212, 229) were read in full against the text. Corrections (docs/research/dalle-celle-2026-12/italian-corrections-log-2026-12-30.csv): printed 'l read as l' before a consonant (22), line-end hyphens rejoined (about 50), and a few page-image fixes; the end of page 101 (about 85 words) and the footnotes of pages 97 and 101, which the first read had replaced by dots, were restored from the page images. No wording was taken from another edition. Not a manual proofread.",
+ "words": 55021,
+ "unknownWords": 0,
+ "readRate": 0.9935,
+ "flaggedBlocks": 0,
+ "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
+ "sha256": "e23a378e961e687f4c3daec06f6fe896721fafc77914e3377c7351f791bad88a",
+ "checked": "2026-12-30",
+ "hostedText": {
+  "basis": "The home-PC read of December 24, 2026 with the 76 logged corrections of December 30 (docs/research/dalle-celle-2026-12/italian-corrections-log-2026-12-30.csv); it has not been rescored by word list."
+ },
+ "readGate": {
+  "gate": 0.995,
+  "scoring": "page sample read in full against the page images (nine random pages, 1,690 words, 11 slips before the corrections, 99.35%); not a word-list score",
+  "words": 1690,
+  "unread": 11,
+  "readRate": 0.9935,
+  "scorer": "Claude, reading page images, Dec 30 2026",
+  "note": "Below the 99.5% gate and above the 99.0% floor the owner allowed on Dec 23, 2026 (short honest note with it). Measured before the corrections were applied. Some correction rules (the 'l apostrophe, line-end hyphens) were first noticed on pages of this sample, so the rate is the raw read, not the corrected text."
+ },
+ "note": "Giovanni dalle Celle's letters (Rome: Tipografia dei classici sacri, 1845): thirty-three letters, with the editors' variant notes and the Osservazioni on unusual words. The preface and index of the printing are not included. Footnote variants sit where the page break fell; long runs of dots in Letters XV and XVI (pages 97 to 101) are printed gaps. A scripted comparison with the archive's text of the same scan found no other lost body text, but about 17 longer editorial footnotes (for example the note on the Cronaca Martiniana on page 123) are missing from this transcription, and the short variant notes are complete only where the PC read kept them."
+}

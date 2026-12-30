@@ -9699,10 +9699,12 @@ WORKS = {
    ('48-the-vigilance-and-care-necessary-in-the-practice-of', 'XLVII', 'The Vigilance and Care Necessary in the Practice of Virtue', ('CHAPTER XLVII.', 'THE VIGILANCE AND CARE NECESSARY IN THE PRACTICE OF VIRTUE.'), 'SINCE the rule of life which we have proposed', 'Phil. i. 10. ‖ Epist. 25.]'),
    ('49-the-courage-necessary-in-the-practice-of-virtue', 'XLVIII', 'The Courage Necessary in the Practice of Virtue', ('CHAPTER XLVIII.', 'THE COURAGE NECESSARY IN THE PRACTICE OF VIRTUE.'), 'Section I.', '38. † St. Luke ix. 23.]'),
   ]),
- # Hand-made map (December 30, 2026): Lettere del beato Don Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), 33 letters and the Osservazioni.
+ # Hand-made map (December 30, 2026): Lettere del beato Don Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), the editor's preface, Jerome's Latin life, 33 letters and the Osservazioni.
  'lettere-giovanni-dalle-celle': dict(edition='ia-bub_gb_Y29JAAAAMAAJ-ne', kind='ch', noun='Part', nouns='Parts',
   start_after='*** START OF THE TRANSCRIPTION ***',
   parts=[
+   ('00-prefazione', 'Preface', 'The editor\'s preface (Prefazione)', 'PREFAZIONE', 'A fare una più corretta edizione delle', 'Boccaccio, e mi faccia ragione.'),
+   ('00-girolamo-vita', 'Life', 'Jerome of Vallombrosa: the Latin life of the author', ('HIERONYMI MONACHI VALLIS UMBROSAE', 'DE BEATO IOANNE EREMITA CELLARUM'), 'Hanc, quam diximus Cellarum', 'Domitilla sua sanctissima, feliciter evolavit.'),
    ('01-lettera-i', 'I', 'Lettera I', 'LETTERA I.', 'D. Giovanni, dalle Celle di Vallembrosa, a Guido', 'dolore. Giovanni tuo nelle Celle.'),
    ('02-lettera-ii', 'II', 'Lettera II', 'LETTERA II.', 'Don Giovanni detto, a Donato Coreggiaio; del fru', 'e, acciocchè gli rendesse idanari.'),
    ('03-lettera-iii', 'III', 'Lettera III', 'LETTERA III.', 'Don Giovanni a Guido ; nella quale commenda la s', '(1) - in -'),

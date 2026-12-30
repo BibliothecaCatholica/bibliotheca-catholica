@@ -929,6 +929,12 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 /* contrast: site-wide palette tokens in styles.css (--muted, --gold-ink, --on-rubric) keep reader text at >=4.5:1 in both modes */
 @media print{main,body.notes-open.in-reader main{padding:0!important}}
 @media(min-width:1100px) and (max-width:1439px){body.notes-open.in-reader .reader-shell{display:block}body.notes-open.in-reader .reader-side{display:none}}
+/* The Listen card never covers the text (audit 22, December 30, 2026): while it is open on a wide window the page keeps clear of it, as for My notes. */
+@media(min-width:1000px){body.in-reader:has(.listen-dock.open) main{padding-right:384px}}
+/* The bar is a full-width band centred on the text column; the 384px the page gives up shifts that centre by 192px, so the band is
+   put back at the left edge and ends where the card or drawer begins (audit 20, December 30, 2026). */
+@media(min-width:1000px){body.in-reader:is(.notes-open,:has(.listen-dock.open)) .reader-banner{width:calc(100vw - 384px);margin-left:calc(50% - 50vw + 192px)}}
+@media(min-width:1100px) and (max-width:1439px){body.in-reader:has(.listen-dock.open) .reader-shell{display:block}body.in-reader:has(.listen-dock.open) .reader-side{display:none}}
 /* mobile: let the site header scroll away in the reader so only the one-line chip stays pinned */
 @media(max-width:760px){body.in-reader .topbar{position:relative}body.in-reader{--tb-h:0px}body.in-reader .reader-banner{top:env(safe-area-inset-top)}body.in-reader .reading-text p{scroll-margin-top:70px}}
 
@@ -2471,6 +2477,13 @@ body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav .nav-sub a:hover,body:no
 }
 /* over a painting: clear at the top of the page, with a small neutral shadow behind the words only (never a tint); the flat bar returns as the page scrolls */
 body:not(.in-reader):has(.home-hero,.page-art.painted){--clear:1}
+/* Narrow laptops (audit 1, December 30, 2026): between 901px and 1180px the six menu words and the brand must still fit one header row. */
+@media(min-width:901px) and (max-width:1180px){
+  body:not(.zz-none):not(:has(.zz-none)) .topbar{column-gap:18px;padding:0 24px}
+  body:not(.zz-none):not(:has(.zz-none)) .topbar .brand-name{font-size:22px}
+  body:not(.zz-none):not(:has(.zz-none)) .topbar .nav-row{gap:16px;flex-wrap:nowrap}
+  body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav a.nav-gl{font-size:13px;letter-spacing:.09em;white-space:nowrap}
+}
 body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
 body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
 body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar .iconbtn{background:rgba(0,0,0,.35)}

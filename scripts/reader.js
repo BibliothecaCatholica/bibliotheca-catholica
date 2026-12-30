@@ -146,7 +146,7 @@ function download(name,text,type){var b=new Blob([text],{type:type||'text/plain'
 
 // ---------- Continue reading ----------
 // A saved place names its chapter when it knows it (r.label), and a place saved from a static chapter page opens that page (r.href).
-function crHref(r,pr){return r.href&&/^\/work\/[a-z0-9-]+\/ch\//.test(r.href)?esc(r.href):'#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)}
+function crHref(r,pr){return r.href&&/^\/work\/[a-z0-9-]+\/ch\//.test(r.href)?esc(r.href):'#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)+(Number.isInteger(r.a)&&r.a>=0?'/'+r.a:'')}
 function crPos(r,pr){return esc(r.label?r.label:'Section '+pr.section+' of '+pr.total)+' · '+pr.percent+'%'}
 function chapterAt(ctx){var hs=ctx.headings||[],lo=ctx.page*ctx.size,t='';hs.forEach(function(h){if(h.index<=lo)t=h.title});return t.replace(/\s+/g,' ').trim().slice(0,90)}
 function recentList(){return (lsGet(RECENT_KEY,[])||[]).filter(function(r){return r&&findWE(r.w,r.e)})}
@@ -179,7 +179,7 @@ function enhance(ctx){
  var w=ctx.w,e=ctx.e,pr=progress(ctx.page,ctx.total);
  R={w:w,e:e,blocks:ctx.blocks,size:ctx.size,total:ctx.total,page:ctx.page,base:ctx.base,headings:ctx.headings||[],article:article,root:null,items:loadItems(w.id,e.id)};
  // Recent list (Continue reading)
- var rec=lsGet(RECENT_KEY,[]);lsSet(RECENT_KEY,recentUpsert(rec,{w:w.id,e:e.id,p:ctx.page,n:ctx.total,t:Date.now(),title:w.title,author:w.author,label:chapterAt(ctx)},RECENT_MAX));
+ var rec=lsGet(RECENT_KEY,[]);lsSet(RECENT_KEY,recentUpsert(rec,{w:w.id,e:e.id,p:ctx.page,n:ctx.total,t:Date.now(),title:w.title,author:w.author,label:chapterAt(ctx),a:ctx.anchor!=null&&isFinite(ctx.anchor)?Number(ctx.anchor):undefined},RECENT_MAX));
  // Layout: sidebar + main column
  var shell=document.createElement('div');shell.className='reader-shell';
  var side=document.createElement('aside');side.className='reader-side';side.id='reader-side';side.setAttribute('aria-labelledby','rs-h');side.tabIndex=-1;
@@ -231,11 +231,32 @@ function enhance(ctx){
  // Focus requests (Go to from the notes panel) and anchors
  var want=null;try{want=sessionStorage.getItem('bc-hl-focus');sessionStorage.removeItem('bc-hl-focus')}catch(err){}
  if(want){var m=article.querySelector('mark[data-id="'+want+'"]');if(m)setTimeout(function(){flash(m)},60)}
- else if(ctx.anchor!=null){var t=document.getElementById('reading-p-'+Number(ctx.anchor));if(t)setTimeout(function(){t.scrollIntoView({block:'start'})},30)}
+ else if(ctx.anchor!=null){var t=document.getElementById('reading-p-'+Number(ctx.anchor));if(t)settleScroll(function(){t.scrollIntoView({block:'start'})})}
+ else settleScroll(function(){window.scrollTo(0,0)});
+ watchPlace(e);
  if(UI.panelOpen&&UI.panelFor===e.id)showPanel(false);else hidePanel(false);
 }
 // Calm reader (December 28, 2026): one slim bar holds the title, Contents, Aa, Find and Listen; Notes, Offline, Print, the
 // theme, the edition's page and the site menu live in one small menu. Display only: the same buttons and panels, moved.
+// Arriving in a section (audit 21 and 24, December 30, 2026): the page grows as fonts and the cover load, so a single jump can land
+// on the wrong chapter. Jump now, again as the layout settles, and stop the moment the reader scrolls, taps or types.
+function settleScroll(go){
+ var moved=false,stop=function(){moved=true};
+ ['wheel','touchstart','keydown','mousedown'].forEach(function(t){window.addEventListener(t,stop,{once:true,passive:true})});
+ setTimeout(go,30);[250,700,1500,3000].forEach(function(ms){setTimeout(function(){if(!moved)go()},ms)});
+}
+// Continue reading remembers the paragraph at the top of the window, not only the section.
+var PLACE_T=0;
+function watchPlace(e){
+ if(window.__bcPlace)window.removeEventListener('scroll',window.__bcPlace);
+ window.__bcPlace=function(){clearTimeout(PLACE_T);PLACE_T=setTimeout(function(){
+  if(!R||R.e.id!==e.id)return;var ps=paraEls(),a=null;
+  for(var i=0;i<ps.length;i++){var r=ps[i].getBoundingClientRect();if(r.bottom>110){a=Number(ps[i].id.slice(10));break}}
+  if(a==null||!isFinite(a))return;var rec=lsGet(RECENT_KEY,[]);
+  rec.forEach(function(x){if(x&&x.w===R.w.id&&x.e===e.id)x.a=a});lsSet(RECENT_KEY,rec);
+ },500)};
+ window.addEventListener('scroll',window.__bcPlace,{passive:true});
+}
 function calmBar(banner,w,e,head){
  var acts=banner.querySelector('.rb-actions');if(!acts)return;
  var more=document.createElement('details');more.className='rb-more';

@@ -156,6 +156,9 @@ function nearMatches(count,n){
 function verify(man,P,list,want){
  var byBook={},order=[];list.forEach(function(h){if(!byBook[h.k]){byBook[h.k]=[];order.push(h.k)}byBook[h.k].push(h)});
  var found=[];
+ /* Exact candidates (every searched word present): read first the books where they are densest per paragraph, so a line
+    from a famous book is not crowded out by the editions that merely come first in the index (audit 9, December 30, 2026). */
+ if(list.length&&list[0].c==null)order.sort(function(a,b){return (byBook[b].length/(man.eds[b].n||1))-(byBook[a].length/(man.eds[a].n||1))||a-b});
  return order.slice(0,MAXBOOKS).reduce(function(chain,k){
   return chain.then(function(){
    if(found.length>=want)return;

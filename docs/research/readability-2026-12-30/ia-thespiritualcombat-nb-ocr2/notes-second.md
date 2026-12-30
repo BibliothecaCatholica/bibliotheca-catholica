@@ -70,3 +70,6 @@ Limits: 2,200 of about 69,000 words. Zero in that many does not show zero; the 9
 - Leaves 208 and 224: the removed marks (before "Thee", after "or") show as small ticks on the page; judged to be blemishes.
 - Curly and straight quotes are still mixed in a few places (not counted).
 - The header above START still says "By Lorenzo Scupoli" (title page: Laurence) and describes only the earlier cleaning.
+
+## Leaves 126 and 127 (printed pp. 108, 109), added Dec 30
+Our scan of these pages is destroyed or blotted. The archive.org text of another scan of the same 1875 Rivingtons printing (spiritualcombat02scupgoog) was lined up with our text from "And now, through the Goodness of God only" to "Keep firm and recollected within yourself": every word agrees (differences are only that scan's own OCR noise such as "evety", "ieam", "dehghling"). So the text of both pages is supported by a second scan's reading, though not viewed on a page image by us.

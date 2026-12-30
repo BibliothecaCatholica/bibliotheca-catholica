@@ -936,6 +936,92 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 @media(min-width:1000px){body.in-reader:is(.notes-open,:has(.listen-dock.open)) .reader-banner{width:calc(100vw - 384px);margin-left:calc(50% - 50vw + 192px)}}
 /* A paragraph reached from a search, the quote finder or a contents link is marked (audit 16, December 30, 2026). */
 .reading-text p[id^="reading-p-"]:target{background:var(--hl-yellow);border-radius:.2em;box-shadow:-10px 0 0 var(--hl-yellow)}
+
+/* Compact footer (owner-approved December 30, 2026): one row of links, one tagline, one fine-print line. */
+.footer .footer-mini{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;padding:36px 20px 40px;text-align:center;color:var(--on-ox-soft,#e6d5c6);max-width:1100px;margin:0 auto}
+.footer .footer-mini .orn{flex:1 1 100%;color:#c9a24d;font-size:20px;margin-bottom:8px}
+.footer .footer-mini .footer-newsletter{flex:1 1 100%;margin:0 0 10px}
+.footer .footer-mini .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;flex:1 1 100%}
+.footer .footer-mini .footer-links a{color:#f4d58a;font:500 12px/1.9 var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:0}
+.footer .footer-mini .footer-links a:hover{color:#fff}
+.footer .footer-mini .footer-tag{flex:1 1 100%;margin:6px 0 0;font:16px/1.5 var(--serif);color:#e6d5c6}
+.footer .footer-more{max-width:1100px;margin:0 auto;padding:0 20px 36px;text-align:center}
+.footer .footer-more>summary{display:inline-block;cursor:pointer;list-style:none;color:#c9b8a8;font:500 12px/1.9 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.footer .footer-more>summary::-webkit-details-marker{display:none}
+.footer .footer-more[open]>summary{margin-bottom:20px}
+.footer .footer-more .footer-groups{text-align:left}
+.footer .footer-lower{border-top:0;padding-top:0}
+.footer .footer-mini .footer-fine{flex:1 1 100%;max-width:60em;margin:6px auto 0;font:13px/1.6 var(--serif);color:#c9b8a8}
+.footer .footer-mini .footer-fine a{color:#e6d5c6;text-decoration:none;border-bottom:0}
+
+/* Reading room (owner-approved December 30, 2026): search, subject chips, shelves of covers. The "See all" links keep their underline. */
+.lib-cat.rr-room{display:block}
+.rr-room .shelf.guided,.rr-room .recent-added{margin-top:var(--s-7)}
+.rr-room [hidden]{display:none!important}
+.rr-room .recent-added,.rr-room .shelf,.lib-res .shelf{max-width:1100px}
+.rr-room .lf-count{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rr-room .lf-h,.rr-room .lf-clear[hidden]{display:none!important}
+.rr-room .lib-facets{position:static;max-height:none;overflow:visible;padding:0;margin:0 0 var(--s-6);gap:14px;max-width:1100px}
+.rr-room .lib-facets input[type=search]{max-width:420px;border-radius:6px}
+.rr-room .lf-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rr-room .rr-more-opts{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.rr-room .rr-more-opts .lf-l{position:static;width:auto;height:auto;clip:auto;overflow:visible;color:var(--muted)}
+.rr-room .rr-more-opts select{width:auto;min-height:40px}
+.rr-chips.lf-set{flex-direction:row;flex-wrap:wrap;gap:10px;margin:2px 0 0;padding:6px 2px 8px}
+.rr-chips .lf-c{min-height:0;padding:0}
+.rr-chips .lf-c input{position:absolute;opacity:0;width:1px;height:1px}
+.rr-chips .lf-c span{display:inline-flex;align-items:center;line-height:1.2;padding:11px 16px;border:1px solid var(--field);border-radius:999px;font:600 13px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:transparent}
+.rr-chips .lf-c input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rr-chips .lf-c input:focus-visible+span{outline:2px solid var(--focus);outline-offset:2px}
+.cg-grid{list-style:none;margin:var(--s-4) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 22px;max-width:1100px}
+.cg-item a{display:block;color:var(--ink);text-decoration:none}
+.cg-cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;box-shadow:0 8px 22px rgba(30,10,15,.22);background:var(--bg2)}
+.cg-t{display:block;margin-top:12px;font:600 17px/1.25 var(--serif)}
+.cg-by{display:block;margin-top:3px;font:italic 15px/1.3 var(--serif);color:var(--muted)}
+.cg-item a:hover .cg-t{color:var(--rubric)}
+.lib-res .shelf h2,.recent-added h2{font:500 30px/1.1 var(--display);margin:0}
+.see-all{margin:var(--s-4) 0 0;font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.see-all a{text-decoration:underline;text-underline-offset:3px;color:var(--rubric)}
+@media(max-width:1100px){.cg-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.cg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+ .rr-chips.lf-set{flex-wrap:nowrap;overflow-x:auto;padding:8px 14px 12px;margin:0 -14px;scrollbar-width:none}.rr-chips .lf-c{flex:0 0 auto}.rr-chips .lf-c span{white-space:nowrap}}
+
+/* Book page (owner-approved December 30, 2026): Read, Contents, one row to listen, download or keep, one folded About this edition.
+   Links here carry no underlines; a link is marked by colour, weight, or a pill outline. */
+main .bk-contents,main .bk-take,main .bk-about,main .work-about,main .work-excerpt,main .work-saint,main .series-list,main h2.series-title{max-width:1100px;margin-left:auto;margin-right:auto}
+.bk-contents h2,.bk-take h2{font:600 15px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin:44px 0 18px}
+.bk-contents h3{font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:22px 0 6px}
+.bk-contents ol.text-parts{columns:2;column-gap:56px;list-style:none;padding:0;margin:0;max-width:880px}
+.bk-contents ol.text-parts li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);font:500 19px/1.35 var(--serif)}
+.bk-contents ol.text-parts a,.bk-contents ol.text-parts a:hover{color:var(--ink);text-decoration:none;border:0}
+.bk-contents ol.text-parts a:hover{color:var(--rubric)}
+.bk-clip:not(.bk-open) .bk-x{display:none}
+.bk-more{margin:18px 0 0;border:1px solid var(--field);background:transparent;color:var(--ink);border-radius:999px;padding:10px 20px;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.bk-more:hover{background:var(--ink);color:var(--bg)}
+.bk-pills{display:flex;flex-wrap:wrap;gap:10px}
+.bk-pills a,.bk-off .off-link,.bk-off button{border:1px solid var(--field);background:var(--card);border-radius:999px;padding:10px 20px;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none;cursor:pointer}
+.bk-pills a:hover,.bk-off .off-link:hover,.bk-off button:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+.bk-off{margin:14px 0 0}
+.bk-off .off-status{display:inline;margin:0 12px 0 0;font:15px/1.5 var(--serif);color:var(--muted)}
+.bk-parts{margin:14px 0 0}
+.bk-buy{margin:22px 0 0;font:17px/1.6 var(--serif);color:var(--ink2)}
+.bk-buy a,.bk-disc a{color:var(--rubric);font-weight:600;text-decoration:none;border:0}
+.bk-disc{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.bk-about{margin:44px auto 20px;border-top:1px solid var(--line);padding-top:14px}
+.bk-about>summary{cursor:pointer;font:600 15px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);list-style:none}
+.bk-about>summary::-webkit-details-marker{display:none}
+.bk-about>summary::after{content:'+';float:right;font-size:20px;line-height:.8}
+.bk-about[open]>summary::after{content:'\2212'}
+.bk-about p{font:17px/1.6 var(--serif);max-width:42em;color:var(--ink2)}
+.bk-about .rows{list-style:none;padding:0;margin:14px 0 0}
+.bk-about .ed-row{padding:10px 0;border-bottom:1px solid var(--line)}
+.bk-about a{text-decoration:none;color:var(--rubric);font-weight:600}
+@media(max-width:700px){
+ .bk-contents ol.text-parts{columns:1}
+ main .page-head.work-head.bk-head:not(.has-art){align-items:center;text-align:center}
+ main .page-head.work-head.bk-head:not(.has-art) .work-cover{align-self:center;margin:8px auto 20px}
+ main .page-head.work-head.bk-head .work-cta{justify-content:center}
+}
 @media(min-width:1100px) and (max-width:1439px){body.in-reader:has(.listen-dock.open) .reader-shell{display:block}body.in-reader:has(.listen-dock.open) .reader-side{display:none}}
 /* mobile: let the site header scroll away in the reader so only the one-line chip stays pinned */
 @media(max-width:760px){body.in-reader .topbar{position:relative}body.in-reader{--tb-h:0px}body.in-reader .reader-banner{top:env(safe-area-inset-top)}body.in-reader .reading-text p{scroll-margin-top:70px}}

@@ -18505,6 +18505,18 @@
       ]
     }
   ],
+  "guided": [
+    {"id": "start", "title": "Start here", "workIds": ["orthodoxy", "confessions", "story-of-a-soul", "introduction-to-the-devout-life", "imitation-of-christ"], "from": "reading/start"},
+    {"id": "spiritual", "title": "Spiritual classics", "workIds": ["imitation-of-christ", "introduction-to-the-devout-life", "story-of-a-soul", "interior-castle", "dark-night-of-the-soul", "ascent-of-mount-carmel", "spiritual-combat", "abandonment", "revelations-divine-love"], "from": "reading/spiritual"},
+    {"id": "apologetics", "title": "Reasons for the faith", "workIds": ["apostolic-fathers", "everlasting-man", "orthodoxy", "development-doctrine"], "from": "reading/apologetics"},
+    {"id": "chesterton", "title": "Chesterton", "workIds": ["orthodoxy", "everlasting-man", "innocence-father-brown", "man-thursday", "chesterton-francis"], "from": "reading/chesterton"},
+    {"id": "philosophy", "title": "Faith and reason", "workIds": ["summa-theologiae", "grammar-assent", "idea-university", "city-of-god", "development-doctrine"], "from": "reading/philosophy"},
+    {"id": "saints", "title": "Lives of the saints", "workIds": ["confessions", "story-of-a-soul", "chesterton-francis", "life-of-teresa", "apologia"], "from": "reading/saints"},
+    {"id": "christmas", "title": "Christmas", "workIds": ["gospel-of-luke-douay-rheims", "gospel-of-john-douay-rheims", "gospel-of-matthew-douay-rheims", "john-1-douay-rheims", "everlasting-man", "poems-1915", "anselm-proslogium-monologium-cur-deus-homo", "legends-of-the-madonna"], "ranges": [["2026-12-25", "2027-01-10"]], "from": "reading/christmas"},
+    {"id": "lent", "title": "Lent", "workIds": ["prophecy-of-joel-douay-rheims", "book-of-psalms-douay-rheims", "imitation-of-christ", "confessions", "spiritual-combat", "seven-words-bellarmine", "dolorous-passion-emmerich", "dark-night-of-the-soul", "anselm-proslogium-monologium-cur-deus-homo", "revelations-divine-love", "friendship-of-christ", "lamentations-of-jeremias-douay-rheims", "gospel-of-john-douay-rheims"], "ranges": [["2027-02-10", "2027-03-27"]], "from": "reading/lent"},
+    {"id": "easter", "title": "Easter", "workIds": ["gospel-of-john-douay-rheims", "acts-douay-rheims", "corinthians-1-douay-rheims", "peter-1-douay-rheims", "apocalypse-douay-rheims", "city-of-god", "divine-comedy", "hopkins-poems"], "ranges": [["2027-03-28", "2027-05-16"]], "from": "reading/easter"},
+    {"id": "ordinary-time", "title": "Ordinary Time", "workIds": ["gospel-of-mark-douay-rheims", "introduction-to-the-devout-life", "story-of-a-soul", "abandonment", "way-of-perfection", "friendship-of-christ", "book-of-psalms-douay-rheims", "orthodoxy"], "ranges": [["2027-01-11", "2027-02-09"], ["2027-05-17", "2027-11-27"]], "from": "reading/ordinary-time"}
+  ],
   "series": [
     {
       "id": "father-brown",

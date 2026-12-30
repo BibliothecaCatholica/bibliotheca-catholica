@@ -25,11 +25,10 @@ test('Recently added groups one author\'s additions on one day into one row',()=
  for(let i=1;i<authors.length;i++)assert.ok(!(authors[i]===authors[i-1]&&six[i].works[0].added===six[i-1].works[0].added));
  assert.equal(G.reduce((n,g)=>n+g.works.length,0),R.length,'no title is lost');
 });
-test('All works heading and a one-click Hosted here only toggle that drives the existing filter',()=>{
- assert.ok(LIB.includes('<h2 class="lib-all-h">All works in the reading room</h2>'));
- assert.ok(LIB.includes('<button type="button" id="library-hosted" class="btn ghost" aria-pressed="false">Hosted here only</button>'));
+test('Reading room shows hosted books only (owner, December 30, 2026) and keeps its filter event names',()=>{
+ assert.ok(LIB.includes('id="library-readable" type="checkbox" checked'),'hosted books only, always');
+ assert.ok(!LIB.includes('id="library-hosted"'),'no Hosted here only button');
  assert.ok(LIB.includes("filter_name:'Read on this site'"),'the same filter_use event and name as before');
- assert.match(LIB,/hb\.addEventListener\('click',function\(\)\{r\.checked=!r\.checked;hsync\(\);draw\(\);r\.dispatchEvent\(new Event\('change'\)\)\}\)/);
 });
 test('Copy buttons are buttons added by the app, with no analytics',()=>{
  const f=fn(APP,'copyQs');assert.ok(f.includes("b.type='button'")&&f.includes('navigator.clipboard'));assert.ok(!/track\(|gtag|BCAnalytics/.test(fn(APP,'copyText')));assert.ok(!/track\(|gtag|BCAnalytics/.test(f));

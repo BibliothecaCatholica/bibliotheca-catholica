@@ -29,7 +29,7 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 118 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (64 of 4978 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
-  "words": 32358,
+  "words": 32155,
   "unknownWords": 46,
   "readRate": 0.9986,
   "flaggedBlocks": 36,
@@ -361,7 +361,7 @@
     }
   ],
   "text": "data/texts/ia-blessededmundcam00guin.txt",
-  "sha256": "d3fc0136daaff81a0257d78821cb6dae1325005d7003f6cfa6596dc6921db84d",
+  "sha256": "7e3144e7437c7edc7073161ce0d097c90bad47de2e5bde8a3549bc51f00c6858",
   "checked": "2026-12-28",
   "verifiedWords": [
     "Academico",

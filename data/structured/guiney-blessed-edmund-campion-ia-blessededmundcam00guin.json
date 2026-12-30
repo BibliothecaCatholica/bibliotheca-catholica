@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-blessededmundcam00guin.txt",
-  "sha256": "d3fc0136daaff81a0257d78821cb6dae1325005d7003f6cfa6596dc6921db84d",
-  "blocks": 158,
+  "sha256": "7e3144e7437c7edc7073161ce0d097c90bad47de2e5bde8a3549bc51f00c6858",
+  "blocks": 157,
   "bodyStart": 5,
-  "bodyEnd": 156
+  "bodyEnd": 155
  },
  "source": "chapter map (tools/text_pages.py), 14 chapters",
  "blocks": [
@@ -73,23 +73,19 @@
    "role": "chapter"
   },
   {
-   "block": 96,
-   "role": "heading"
-  },
-  {
-   "block": 103,
+   "block": 102,
    "role": "chapter"
   },
   {
-   "block": 115,
+   "block": 114,
    "role": "chapter"
   },
   {
-   "block": 123,
+   "block": 122,
    "role": "chapter"
   },
   {
-   "block": 140,
+   "block": 139,
    "role": "chapter"
   }
  ],
@@ -108,7 +104,7 @@
    "heading": 21,
    "start": 23,
    "end": 30,
-   "words": 2225
+   "words": 2216
   },
   {
    "num": "II",
@@ -116,7 +112,7 @@
    "heading": 31,
    "start": 33,
    "end": 41,
-   "words": 2179
+   "words": 2172
   },
   {
    "num": "III",
@@ -124,7 +120,7 @@
    "heading": 42,
    "start": 43,
    "end": 50,
-   "words": 2269
+   "words": 2255
   },
   {
    "num": "IV",
@@ -132,7 +128,7 @@
    "heading": 51,
    "start": 52,
    "end": 58,
-   "words": 2312
+   "words": 2308
   },
   {
    "num": "V",
@@ -140,7 +136,7 @@
    "heading": 59,
    "start": 61,
    "end": 65,
-   "words": 1907
+   "words": 1897
   },
   {
    "num": "VI",
@@ -148,7 +144,7 @@
    "heading": 66,
    "start": 68,
    "end": 75,
-   "words": 1851
+   "words": 1832
   },
   {
    "num": "VII",
@@ -156,7 +152,7 @@
    "heading": 76,
    "start": 78,
    "end": 85,
-   "words": 2239
+   "words": 2220
   },
   {
    "num": "VIII",
@@ -164,47 +160,47 @@
    "heading": 86,
    "start": 87,
    "end": 94,
-   "words": 2100
+   "words": 2086
   },
   {
    "num": "IX",
    "title": "Skirmishing: The English Counties, 1580",
    "heading": 95,
-   "start": 97,
-   "end": 102,
-   "words": 2047
+   "start": 96,
+   "end": 101,
+   "words": 2032
   },
   {
    "num": "X",
    "title": "Many Labours and a Book, 1580",
-   "heading": 103,
-   "start": 104,
-   "end": 114,
-   "words": 2976
+   "heading": 102,
+   "start": 103,
+   "end": 113,
+   "words": 2954
   },
   {
    "num": "XI",
    "title": "At Lyford Grange, and After, 1581",
-   "heading": 115,
-   "start": 116,
-   "end": 122,
-   "words": 2203
+   "heading": 114,
+   "start": 115,
+   "end": 121,
+   "words": 2193
   },
   {
    "num": "XII",
    "title": "The Thick of the Fray, 1581",
-   "heading": 123,
-   "start": 124,
-   "end": 139,
-   "words": 4455
+   "heading": 122,
+   "start": 123,
+   "end": 138,
+   "words": 4418
   },
   {
    "num": "XIII",
    "title": "Victory: December 1, 1581",
-   "heading": 140,
-   "start": 141,
-   "end": 156,
-   "words": 3227
+   "heading": 139,
+   "start": 140,
+   "end": 155,
+   "words": 3205
   }
  ],
  "presentation": null,

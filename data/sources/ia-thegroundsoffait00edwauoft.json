@@ -29,7 +29,7 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 2819 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
-  "words": 23367,
+  "words": 23305,
   "unknownWords": 18,
   "readRate": 0.9992,
   "flaggedBlocks": 16,
@@ -181,7 +181,7 @@
     }
   ],
   "text": "data/texts/ia-thegroundsoffait00edwauoft.txt",
-  "sha256": "3606d3adf6dc893b096a154361606d92864b7dedccd52aeb6a62329ee32241ea",
+  "sha256": "5ec39251b29dd4c36ca55133748a2e6640caa5b0161aa584b0197a36cd4f6e60",
   "checked": "2026-12-28",
   "readGate": {
     "gate": 0.995,

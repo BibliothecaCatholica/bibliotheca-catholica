@@ -29,7 +29,7 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (5 of 2581 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
-  "words": 13801,
+  "words": 13735,
   "unknownWords": 13,
   "readRate": 0.999,
   "flaggedBlocks": 9,
@@ -105,7 +105,7 @@
     }
   ],
   "text": "data/texts/ia-onunionwithgod00albeuoft.txt",
-  "sha256": "b89fd10bac08048053e43625d4c0fcaa2bd5e319970a82196e7b1105d058bf60",
+  "sha256": "edab9e5f89e82737431f490e51009a2d9ca03362e1f0600288c9248da7521d75",
   "checked": "2026-12-28",
   "readGate": {
     "gate": 0.995,

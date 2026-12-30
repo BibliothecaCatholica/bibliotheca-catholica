@@ -15,7 +15,7 @@
     if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)&&q){e.preventDefault();q.focus()}});
   document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.nav-sub a'),g=a&&a.closest('.nav-g');if(g)g.classList.add('nav-shut')});
+  document.addEventListener('click',function(e){var sk=e.target.closest&&e.target.closest('a.skip');if(sk){var m=document.getElementById('main');if(m){e.preventDefault();if(!m.hasAttribute('tabindex'))m.setAttribute('tabindex','-1');m.focus({preventScroll:true});m.scrollIntoView({block:'start'})}return}var a=e.target.closest&&e.target.closest('.nav-sub a'),g=a&&a.closest('.nav-g');if(g)g.classList.add('nav-shut')});
   /* Seasonal blocks in the shared footer: the same rule as BCSeason() in scripts/boot.js, which /study/ does not load. */
   (function(){var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
    Array.prototype.forEach.call(document.querySelectorAll('[data-show-until],[data-show-from]'),function(e){var u=e.getAttribute('data-show-until'),f=e.getAttribute('data-show-from');

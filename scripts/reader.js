@@ -254,12 +254,13 @@ function verseNumbers(article){
  if(ps.length<6)return false;
  var re=/^(\d{1,3})(\s)/,hit=ps.filter(function(p){var t=p.firstChild;return t&&t.nodeType===3&&re.test(t.nodeValue)});
  if(hit.length<ps.length*0.8)return false;
+ var seenV={};
  hit.forEach(function(p){var t=p.firstChild,m=t.nodeValue.match(re),sp=document.createElement('span'),rest=t.nodeValue.slice(m[0].length),w1=(rest.match(/^[^\s]+/)||[''])[0];
-  sp.className='vn';sp.textContent=m[1];
+  sp.className='vn';sp.textContent=m[1];if(!seenV[m[1]]&&!document.getElementById('v'+m[1])){seenV[m[1]]=1;sp.id='v'+m[1]}
   // the number and the first word of its verse never part at a line end: both sit in one no-wrap span
   var vw=document.createElement('span');vw.className='vw';vw.appendChild(sp);vw.appendChild(document.createTextNode(m[2]+w1));t.nodeValue=rest.slice(w1.length);p.insertBefore(vw,t);p.className=(p.className?p.className+' ':'')+'reading-vs'});
  article.classList.add('has-verses');
- article.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
+ article.addEventListener('click',function(ev){if(article.dataset.verseWired)return;var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var cp=v.closest&&v.closest('p'),b=cp&&cp.querySelector('.pmark');if(b)b.click()});
  return true;
 }
 // Title page (December 28, 2026): the short lines at the head of a text (author, translator, date) before its first chapter or

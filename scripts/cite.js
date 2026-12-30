@@ -168,23 +168,52 @@ function decorate(article,ctx){
   b.addEventListener('click',function(ev){ev.preventDefault();var info=ctx.info(n);if(info&&!info.quote)info.quote=qText;if(info&&info.para==null)info.para=n;open(b,info)});p.appendChild(b);
  });
 }
+var verseTimer=null;
+function showVerseToast(msg){
+ if(typeof document==='undefined'||!document.body)return;
+ var t=document.getElementById('bc-verse-toast');
+ if(!t){t=document.createElement('div');t.id='bc-verse-toast';t.className='verse-toast';t.setAttribute('role','status');t.setAttribute('aria-live','polite');document.body.appendChild(t)}
+ t.textContent=msg;t.hidden=false;t.classList.add('on');
+ clearTimeout(verseTimer);verseTimer=setTimeout(function(){t.classList.remove('on');t.hidden=true},2400);
+}
+function markVerse(art,p){
+ if(!art)return;
+ Array.prototype.forEach.call(art.querySelectorAll('p.v-target'),function(x){if(x!==p)x.classList.remove('v-target')});
+ if(p)p.classList.add('v-target');
+}
+function copyVerse(v,url,hash){
+ if(!v)return;
+ var vnum=(v.textContent||'').trim(),p=v.closest?v.closest('p'):v.parentNode,art=v.closest?v.closest('article.reading-text'):null;
+ if(!vnum)return;
+ markVerse(art,p);
+ if(hash&&typeof history!=='undefined'&&history.replaceState){try{history.replaceState(history.state,'',hash)}catch(e){}}
+ copy(url).then(function(){showVerseToast('Link to verse '+vnum+' copied.')},function(){showVerseToast('Verse link: '+url)});
+}
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
 function staticPage(){
  var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset;
  /* the contents column travels with the reader (CSS sticky); it opens with the current chapter in view */
  var toc=document.querySelector('.ch-toc'),here=toc&&toc.querySelector('a[aria-current="page"]');
  if(here&&toc.scrollHeight>toc.clientHeight){var tr=toc.getBoundingClientRect(),hr=here.getBoundingClientRect();toc.scrollTop+=hr.top-tr.top-toc.clientHeight/3}
- art.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
+ art.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;ev.preventDefault();var n=(v.textContent||'').trim();if(!n)return;var h=location.pathname+'#v'+n;copyVerse(v,SITE+h,h)});
+ if(/^#v\d+$/.test(location.hash||'')){var vt=document.getElementById(location.hash.slice(1));if(vt)markVerse(art,vt.closest&&vt.closest('p'))}
  var tr=d.citeTranslators?d.citeTranslators.split('|'):[];
  decorate(art,{info:function(n){return {author:d.citeAuthor,title:d.citeTitle,translators:tr,part:d.citePart,edition:d.citeEdition,url:SITE+location.pathname+'#reading-p-'+n}}});
 }
 /* The reader (scripts/library.js read()): the same controls on the section shown. */
 function reader(article,w,e){
  var T=(root.TEXT_PAGES||{})[w.id],parts=T&&T.edition===e.id?T.i:[],kind=T&&T.k==='story'?'story':'ch',noun=T&&T.k==='story'?'Story':'Chapter';
+ if(article&&!article.dataset.verseWired){
+  article.dataset.verseWired='1';
+  article.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;ev.preventDefault();var vn=(v.textContent||'').trim(),p=v.closest&&v.closest('p[id^="reading-p-"]'),pn=p?Number(p.id.slice(10)):0;
+   var x=(parts||[]).filter(function(pt){return pn>=pt[3]&&pn<=pt[4]})[0];
+   var url=x?SITE+'/work/'+w.id+'/'+kind+'/'+x[0]+'/#v'+vn:paragraphUrl(w.id,e.id,pn,parts,kind);
+   copyVerse(v,url,null)});
+ }
  decorate(article,{info:function(n){var x=parts.filter(function(p){return n>=p[3]&&n<=p[4]})[0];
   return {author:w.author,title:w.title,translators:translators(e.contributors),part:partLabel(x,noun),edition:e.editionCredit||e.label,url:paragraphUrl(w.id,e.id,n,parts,kind)}}});
 }
-var api={citation:citation,citationMLA:citationMLA,quoteWithCitation:quoteWithCitation,renderQuoteCard:renderQuoteCard,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage};
+var api={citation:citation,citationMLA:citationMLA,quoteWithCitation:quoteWithCitation,renderQuoteCard:renderQuoteCard,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage,copyVerse:copyVerse};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BCCite=api;
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',staticPage);else staticPage()}

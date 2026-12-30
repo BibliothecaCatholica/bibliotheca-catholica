@@ -76,7 +76,7 @@ def edition_page(m, w):
             '<div class="museum-grid"><div>' + cover_html(m, w) + '<p class="museum-cap">' + credit_line(m) + '</p></div>'
             '<div class="museum-text">' + quote
             + '<p>' + E(a.get('fit', '')) + '</p>'
-            + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> \u00b7 <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a> \u00b7 <a href="#keepsake" class="museum-jump">Printable card</a></p>'
+            + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> \u00b7 <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a> \u00b7 <a href="/museum-editions/' + E(wid) + '/#keepsake" class="museum-jump">Printable card</a></p>'
             '<p class="museum-small">Museum images are open-access works. The museum does not endorse this site. Credits are on the <a href="/credits/#museum-' + E(wid) + '">credits page</a>.</p></div></div>'
             + about_html(m)
             + '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'

@@ -93,10 +93,9 @@ class AffiliateLinkTests(unittest.TestCase):
 
     def test_exactly_one_disclosure_line_per_page(self):
         # rule 7: every page with an affiliate link has the one-line disclosure exactly once; pages without one have none
-        study = (ROOT / 'study/index.html').read_text(encoding='utf-8')
         aff = r'href="https://(?:bookshop\.org/a/|lddy\.no/|www\.magisterium\.com/)'
         n = 0
-        for name, html in dict(self.pages, **{'study/index.html': study}).items():
+        for name, html in self.pages.items():
             m = main_of(html)
             if name == 'disclosure/index.html':
                 continue
@@ -223,8 +222,7 @@ class AffiliateLinkTests(unittest.TestCase):
         # pages in study_partner.placement_files() only. Advent plan pages stay off the list for the freeze.
         import sys; sys.path.insert(0, str(ROOT / 'tools')); import study_partner as SP
         self.assertEqual(SP.partner(), ('Magisterium AI', MAG))  # read from partners.magisterium in data/affiliates.js
-        study = (ROOT / 'study/index.html').read_text(encoding='utf-8')
-        allp = dict(self.pages, **{'study/index.html': study})
+        allp = dict(self.pages)  # the Study Desk page is gone (December 30, 2026)
         hits = {n for n, h in allp.items() if MAG in h}
         self.assertEqual(hits, SP.placement_files())
         self.assertIn('index.html', hits)  # home Ask block, 21 November 2026
@@ -235,7 +233,7 @@ class AffiliateLinkTests(unittest.TestCase):
             self.assertNotIn(MAG, html[html.index('<footer'):], name + ': footer')
             if '/ch/' in name or '/story/' in name or re.match(r'^summa/[^/]+/index\.html$', name) or name.startswith('reading/advent'):
                 self.assertNotIn(MAG, html, name)
-        after = {'magisterium': '</ul>', 'councils': 'class="council-note', 'summa': 'class="dl-row"', 'study': 'id="scans"'}
+        after = {'magisterium': '</ul>', 'councils': 'class="council-note', 'summa': 'class="dl-row"'}
         for r in SP.PANEL_ROUTES:
             m = main_of(allp[r + '/index.html'])
             self.assertEqual(m.count('class="study-partner"'), 1, r)  # one panel, no repeats
@@ -281,7 +279,7 @@ class AffiliateLinkTests(unittest.TestCase):
         para = para[:para.index('</p>')]
         self.assertIn('Those links appear on these pages:', para)
         self.assertIn('The referral does not appear on author pages, chapter or reading pages, or in the header or footer.', para)
-        for href in ('/', '/scripture/', '/resources/', '/magisterium/', '/councils/', '/summa/', '/study/',
+        for href in ('/', '/scripture/', '/resources/', '/magisterium/', '/councils/', '/summa/',
                      '/saints/', '/saints/calendar/', '/doctors/', '/prayers/', '/about/magisterium-ai/',
                      '/work/confessions/', '/work/orthodoxy/'):
             self.assertIn('href="' + href + '"', para, href)

@@ -126,6 +126,9 @@ function listen(list,compact){if(!list||!list.length)return '';
 function authorWorks(id){var works=C.works.filter(function(w){return w.authorId===id});return works.length?'<h2>Selected works &amp; reading editions</h2>'+cards(works):''}
 // The same words as library_counts() in tools/build_static.py; hosted = editions with a text, not retired (tools/hosted_counts.py)
 /* Guided shelves (owner, December 30, 2026): our strongest reading lists, hosted books only, in reading order (data/library.json "guided"). */
+/* Daily reading plans (they keep their own addresses and the Pray menu): one quiet line, only while a plan is in season or begins within 30 days (December 30, 2026) */
+var DAILY_PLANS=[{id:'advent-2026',title:'Advent with the Fathers',start:'2026-11-29',end:'2026-12-24',dates:'Nov 29 to Dec 24'}];
+function dailyPlansLine(){var d=new Date(),t=d.toISOString().slice(0,10),soon=new Date(d.getTime()+30*864e5).toISOString().slice(0,10);var L=DAILY_PLANS.filter(function(p){return t<=p.end&&p.start<=soon});return L.length?'<p class="rr-plans">Daily readings: '+L.map(function(p){return '<a href="/reading/'+p.id+'/">'+esc(p.title)+'</a>, '+p.dates}).join(' · ')+'</p>':''}
 function guidedShelves(){var by={};C.works.forEach(function(w){by[w.id]=w});var today=new Date().toISOString().slice(0,10);return (C.guided||[]).filter(function(g){return !g.ranges||g.ranges.some(function(r){return today>=r[0]&&today<=r[1]})}).sort(function(a,b){return (b.ranges?1:0)-(a.ranges?1:0)}).map(function(g){var L=g.workIds.map(function(id){return by[id]}).filter(Boolean);return L.length?'<section class="shelf guided"><h2>'+esc(g.title)+' <span class="shelf-n">'+L.length+'</span></h2>'+cgrid(L)+'</section>':''}).join('')}
 function hostedWorks(){return C.works.filter(function(w){return w.editions.some(function(e){return e.text&&!e.retired})})}
 function libraryCounts(){var h=0;C.works.forEach(function(w){w.editions.forEach(function(e){if(e.text&&!e.retired)h++})});return C.works.length+' works in the catalog, with '+h+' editions to read on this site.'}
@@ -153,7 +156,7 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
   +'<label class="lf-l" for="library-sort">Sort</label><select id="library-sort"><option value="curated">Curated</option><option value="title">Title A to Z</option><option value="author">Author A to Z</option></select></div>'
   +'<button type="button" id="library-clear" class="btn ghost lf-clear" hidden>Clear filters</button>'
   +'<label class="lf-c lf-h" hidden><input id="library-readable" type="checkbox" checked> <span>Hosted here only</span></label></form>'
-  +'<div class="lib-res"><div id="library-recent">'+recentlyAdded()+'</div><div id="library-guided">'+guidedShelves()+'</div><p id="library-count" class="lf-count" role="status"></p><div id="library-results"></div></div></div>','library');
+  +'<div class="lib-res"><div id="library-recent">'+recentlyAdded()+'</div><div id="library-guided">'+guidedShelves()+dailyPlansLine()+'</div><p id="library-count" class="lf-count" role="status"></p><div id="library-results"></div></div></div>','library');
  var q=document.getElementById('library-query'),ts=document.getElementById('library-topic'),r=document.getElementById('library-readable'),f=document.getElementById('library-format'),s=document.getElementById('library-sort');
  // Design refresh (owner's pick, November 17, 2026: faceted catalogue): Subject is a radio set with counts; t mirrors a select's value
  var t={get value(){var c=ts.querySelector('input:checked');return c?c.value:''},set value(v){Array.prototype.forEach.call(ts.querySelectorAll('input'),function(i){i.checked=i.value===(v||'')})},addEventListener:function(n,fn){ts.addEventListener(n,fn)}};

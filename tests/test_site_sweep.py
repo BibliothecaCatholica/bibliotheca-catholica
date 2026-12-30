@@ -29,7 +29,7 @@ class Sweep(unittest.TestCase):
 
     def test_bare_guides_route_is_not_left_loading(self):
         self.assertIn("function guidePage(k){if(!k){location.replace('#/reading');return}", (ROOT / 'app.js').read_text())
-        self.assertIn('/guides/ /reading/ 301', (ROOT / '_redirects').read_text())
+        self.assertIn('/guides/ /library/ 301', (ROOT / '_redirects').read_text())
 
 
 if __name__ == '__main__':

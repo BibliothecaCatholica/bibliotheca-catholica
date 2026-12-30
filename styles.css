@@ -3252,3 +3252,5 @@ main .about-legal a{color:var(--muted);font-weight:600;text-decoration:none}
 body main :is(.about-links,.about-legal,.about-btns) a{background:none!important;background-image:none!important;text-decoration:none!important}
 body main .about-btns a{background:#fff!important;padding:12px 22px!important;line-height:1.2;display:inline-block}
 body main .about-links a,body main .about-legal a{padding:0!important}
+.rr-plans{margin:8px 0 28px;font:16px/1.6 var(--serif);color:var(--muted)}
+body main .rr-plans a{background:none!important;text-decoration:none;font-weight:600}

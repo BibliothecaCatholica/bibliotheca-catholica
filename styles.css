@@ -3313,3 +3313,5 @@ main .page-head.has-art.cd-head h1{font-size:clamp(40px,5vw,68px)}
 @media(max-width:899px){.cd-la .sg-row.has-la .sg-latin{margin-top:.7rem;padding-top:.7rem;border-top:1px dotted var(--line,#e4dccf)}}
 main .sg-body .sg-latin a{border-bottom:0!important;background-image:none!important;text-decoration:none!important;color:inherit;display:block}
 main .sg-body .sg-latin a:hover{color:var(--rubric,#8b1e2d)}
+/* Latin text keeps the letters our text has (December 30, 2026): EB Garamond's Latin language forms draw every u as v (qvam, regvm) on lang="la". Turn that one feature off wherever the language is marked Latin (reader, chapter pages, Latin beside English, prayers); the lang marking stays. */
+:lang(la),[lang|="la"]{font-feature-settings:"kern" 1,"liga" 1,"onum" 1,"locl" 0;font-language-override:normal}

@@ -17570,6 +17570,63 @@
       ]
     },
     {
+      "id": "lettere-giovanni-dalle-celle",
+      "title": "Lettere del beato Don Giovanni dalle Celle",
+      "author": "Giovanni dalle Celle",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Thirty-three letters of the Vallombrosan monk Giovanni dalle Celle (about 1310 to 1394) and others in his circle, among them Luigi Marsili, Catherine of Siena and Petrarch. The Italian of 1845, with the first English translation we know of beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-24",
+      "date": "1845 (this text from the Rome printing of 1845)",
+      "editions": [
+        {
+          "id": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+          "label": "Transcription of the Internet Archive scan (Rome: Tipografia dei classici sacri, 1845), in Italian",
+          "source": "https://archive.org/details/bub_gb_Y29JAAAAMAAJ",
+          "language": "Italian",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano",
+          "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
+          "sha256": "ff36a86fa6681e92dd19571e682729abc432bf68460a8e4d3db7b78cf1f3f5cc",
+          "note": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano, e d'altri, with the editors' variant notes and the Osservazioni on unusual words (Rome: Tipografia dei classici sacri, 1845). Italian original, read from the Internet Archive scan by the home PC and then corrected: line-end hyphens and a misread apostrophe repaired by script and 76 corrections from the page images, each in the provenance record. A sample of nine random pages read in full against the page images found 11 slips in 1,690 words before those corrections (99.35%); this is a page sample, not a word-list score, and it is not a proofread. Footnote variants sit where the page break fell, sometimes inside the sentence they interrupt; the printed dotted gaps are kept; the preface and index of the printing are not included. The end of Letter XVI may be lost where the scan read stops at a long run of dots.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)"
+        },
+        {
+          "id": "ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from the Lettere of Giovanni dalle Celle (Rome, 1845)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-bub_gb_Y29JAAAAMAAJ-ne (Rome, 1845, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Italian text and Claude Fable 5.2 revised it in a second pass, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names, and length, but no person has reviewed it. No earlier English translation was found in our searches (Internet Archive, the web, and the home PC's HathiTrust and WorldCat searches of Dec 24). The Italian has transcription faults the translation reads through; a few words are marked [unclear].",
+          "sourceTitle": "Letters of Blessed Dom John of the Cells, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)",
+          "translation": {
+            "of": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne-en.txt",
+          "sha256": "ea4e2f4b981f0a35cd087169ec7d75fdc769706c60ab95c79549d338e7a38492"
+        }
+      ]
+    },
+    {
       "id": "hannay-wisdom-of-the-desert",
       "title": "The Wisdom of the Desert",
       "author": "James O. Hannay",

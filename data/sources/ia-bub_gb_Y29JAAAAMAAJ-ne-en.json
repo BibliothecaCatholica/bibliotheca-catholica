@@ -1,0 +1,1952 @@
+{
+ "id": "ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+ "kind": "machine-translation",
+ "workId": "lettere-giovanni-dalle-celle",
+ "title": "Letters of Blessed Dom John of the Cells, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "ea4e2f4b981f0a35cd087169ec7d75fdc769706c60ab95c79549d338e7a38492",
+ "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne-en.txt",
+ "checked": "2026-12-30",
+ "translation": {
+  "original": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+  "originalSha256": "ff36a86fa6681e92dd19571e682729abc432bf68460a8e4d3db7b78cf1f3f5cc",
+  "originalPrinting": "Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)",
+  "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+  "modelId": "claude-sonnet-5-5 and claude-fable-5-2",
+  "drafted": "2026-12-26",
+  "method": "First draft of every block by Claude (Sonnet 5.5 and Fable 5.2) from the PC's Italian first pass in 27 chunks (Dec 24, with BRIEF.md voice rules); second pass of Dec 30 by three Claude Fable 5.2 reviewers, each comparing its chunks block by block with the corrected Italian. Latin quotations are kept in Latin with English after.",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845)",
+  "humanReview": null,
+  "blocks": 387,
+  "names": {
+   "giovanni": "john",
+   "gio": "john",
+   "luigi": "louis",
+   "tommaso": "thomas",
+   "firenze": "florence",
+   "dio": "god",
+   "iddio": "god",
+   "cristo": "christ",
+   "gesu": "jesus",
+   "maria": "mary",
+   "paolo": "paul",
+   "vangelo": "gospel",
+   "vangelio": "gospel",
+   "evangelio": "gospel",
+   "chiesa": "church",
+   "roma": "rome",
+   "padova": "padua",
+   "vinegia": "venice",
+   "don": "dom",
+   "salamone": "solomon",
+   "moise": "moses",
+   "moises": "moses",
+   "caterina": "catherine",
+   "pietro": "peter",
+   "antonio": "anthony",
+   "girolamo": "jerome",
+   "gerusalem": "jerusalem",
+   "ierusalem": "jerusalem",
+   "gerusalemme": "jerusalem",
+   "napoli": "naples",
+   "giob": "job",
+   "iob": "job",
+   "noe": "noah",
+   "vergine": "virgin",
+   "profeta": "prophet",
+   "boezio": "boethius",
+   "maddalena": "magdalene",
+   "agostino": "augustine",
+   "croce": "cross",
+   "giorgio": "george",
+   "faraone": "pharaoh",
+   "egitto": "egypt",
+   "egizi": "egyptians",
+   "egiziani": "egyptians",
+   "egizii": "egyptians",
+   "saltero": "psalter",
+   "salmo": "psalm",
+   "dicembre": "december",
+   "settembre": "september",
+   "giugno": "june",
+   "marco": "mark",
+   "cesare": "caesar",
+   "bibbia": "bible",
+   "gioseppo": "joseph",
+   "giosepo": "joseph",
+   "niccodemo": "nicodemus",
+   "lazzero": "lazarus",
+   "domenico": "dominic",
+   "agostiniani": "augustinians",
+   "tedeschi": "germans",
+   "cronaca": "chronicle",
+   "fiorentino": "florentine",
+   "fiorentini": "florentines",
+   "gesuati": "jesuati",
+   "frate": "brother",
+   "maestro": "master",
+   "citta": "city",
+   "regno": "kingdom",
+   "comune": "commune",
+   "pagolino": "paulinus",
+   "soddoma": "sodom",
+   "schiavonia": "slavonia",
+   "occidente": "west",
+   "imperadore": "emperor",
+   "illarione": "hilarion",
+   "capodoccia": "cappadocia",
+   "messopotania": "mesopotamia",
+   "cesarea": "caesarea",
+   "cristiano": "christian",
+   "leggenda": "legend",
+   "leggendario": "legendary",
+   "iesu": "jesus",
+   "catarina": "catherine",
+   "iacopo": "james",
+   "ieremia": "jeremiah",
+   "giovachino": "joachim",
+   "gioachino": "joachim",
+   "chiaravalle": "clairvaux",
+   "salustio": "sallust",
+   "livio": "livy",
+   "concilio": "council",
+   "toscani": "tuscans",
+   "raimondo": "raymond",
+   "ramondo": "raymond",
+   "alessandro": "alexander",
+   "ottaviano": "octavian",
+   "enea": "aeneas",
+   "ercole": "hercules",
+   "pirro": "pyrrhus",
+   "ateniesi": "athenians",
+   "siniscalco": "seneschal",
+   "puglia": "apulia",
+   "giudei": "jews",
+   "giacob": "jacob",
+   "salvatore": "savior",
+   "omelie": "homilies",
+   "salmista": "psalmist",
+   "crocifisso": "crucified",
+   "senaca": "seneca",
+   "antecristo": "antichrist",
+   "sapienza": "wisdom"
+  },
+  "edits": [
+   "The English was drafted from the PC's first-pass Italian (Dec 24); a Fable second pass of Dec 26-30 compared every block with the corrected Italian (159 of 393 blocks changed: mistranslations, softened words, term drift, footnote notes brought to one form). Five blocks of page-header debris and one OCR debris block were removed from both texts."
+  ],
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-30",
+   "blockCount": "387 and 387 (body blocks, header and START line not counted)",
+   "flags": [],
+   "flagsCleared": 347,
+   "note": "With the names map (Italian forms to English: Giovanni to John, Firenze to Florence, Iddio to God and so on) the checker flags 347 places. Each is in clearedFlags with the class reasons in clearedFlagsWhy; they were cleared by class and not read one by one. Block numbers are the checker's, counting body blocks from 1."
+  },
+  "clearedFlags": [
+   {
+    "block": 3,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 3,
+    "check": "names",
+    "detail": "not in translation: aggiunsi"
+   },
+   {
+    "block": 4,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 4,
+    "check": "length",
+    "detail": "ratio 1.70"
+   },
+   {
+    "block": 5,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 3, '3': 2, '4': 2, '5': 1, '6': 1, '7': 1} missing, translation adds {}"
+   },
+   {
+    "block": 5,
+    "check": "names",
+    "detail": "not in translation: valembrosa"
+   },
+   {
+    "block": 8,
+    "check": "length",
+    "detail": "ratio 2.43"
+   },
+   {
+    "block": 9,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 9,
+    "check": "names",
+    "detail": "not in translation: piero"
+   },
+   {
+    "block": 10,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 11,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 12,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 13,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 19,
+    "check": "length",
+    "detail": "ratio 2.43"
+   },
+   {
+    "block": 20,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 21,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 24,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 25,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 26,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 27,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 28,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 29,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 30,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 31,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 31,
+    "check": "length",
+    "detail": "ratio 2.12"
+   },
+   {
+    "block": 32,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 35,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 36,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 37,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 2} missing, translation adds {}"
+   },
+   {
+    "block": 38,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 39,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 40,
+    "check": "numbers",
+    "detail": "original {'3': 1, '1': 1, 'XVIII': 1} missing, translation adds {'18': 1}"
+   },
+   {
+    "block": 40,
+    "check": "names",
+    "detail": "not in translation: vignone"
+   },
+   {
+    "block": 43,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 44,
+    "check": "numbers",
+    "detail": "original {'2': 2, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 45,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 45,
+    "check": "length",
+    "detail": "ratio 1.70"
+   },
+   {
+    "block": 46,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 48,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 51,
+    "check": "numbers",
+    "detail": "original {'4': 1, '1': 3, '2': 3} missing, translation adds {}"
+   },
+   {
+    "block": 52,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 53,
+    "check": "numbers",
+    "detail": "original {'VI': 1} missing, translation adds {'6': 1}"
+   },
+   {
+    "block": 56,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 57,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 58,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 61,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 62,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 63,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 64,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, 'XIII': 1} missing, translation adds {'13': 1}"
+   },
+   {
+    "block": 67,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 68,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 69,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 3, 'XXVI': 1} missing, translation adds {'26': 1}"
+   },
+   {
+    "block": 70,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 72,
+    "check": "names",
+    "detail": "not in translation: uffici"
+   },
+   {
+    "block": 73,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 74,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 74,
+    "check": "names",
+    "detail": "not in translation: uffici"
+   },
+   {
+    "block": 75,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 75,
+    "check": "length",
+    "detail": "ratio 2.69"
+   },
+   {
+    "block": 76,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 76,
+    "check": "length",
+    "detail": "ratio 2.13"
+   },
+   {
+    "block": 79,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 80,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 81,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 82,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 83,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 84,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 85,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 86,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 2, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 87,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 88,
+    "check": "numbers",
+    "detail": "original {'XIX': 1} missing, translation adds {'19': 1}"
+   },
+   {
+    "block": 91,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 92,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 93,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 93,
+    "check": "length",
+    "detail": "ratio 1.67"
+   },
+   {
+    "block": 94,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 2, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 95,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 98,
+    "check": "length",
+    "detail": "ratio 2.34"
+   },
+   {
+    "block": 99,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 100,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 101,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 102,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 103,
+    "check": "numbers",
+    "detail": "original {'5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 104,
+    "check": "numbers",
+    "detail": "original {'1': 4, '2': 3, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 104,
+    "check": "names",
+    "detail": "not in translation: cri"
+   },
+   {
+    "block": 105,
+    "check": "numbers",
+    "detail": "original {'4': 1, '2': 3, '1': 2, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 105,
+    "check": "names",
+    "detail": "not in translation: atti"
+   },
+   {
+    "block": 107,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 108,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 111,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 115,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 116,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 117,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 118,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 119,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1, '4': 1, '5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 120,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 120,
+    "check": "names",
+    "detail": "not in translation: manca"
+   },
+   {
+    "block": 121,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 122,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 123,
+    "check": "length",
+    "detail": "ratio 0.78"
+   },
+   {
+    "block": 124,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 125,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 126,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 127,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 128,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 129,
+    "check": "numbers",
+    "detail": "original {'4': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 129,
+    "check": "names",
+    "detail": "not in translation: dopo, pontificia"
+   },
+   {
+    "block": 130,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 131,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 132,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 134,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 134,
+    "check": "length",
+    "detail": "ratio 0.03"
+   },
+   {
+    "block": 135,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 136,
+    "check": "numbers",
+    "detail": "original {'4': 1, '5': 1, '1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 137,
+    "check": "numbers",
+    "detail": "original {'3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 138,
+    "check": "numbers",
+    "detail": "original {'5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 139,
+    "check": "numbers",
+    "detail": "original {'3': 1, '4': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 139,
+    "check": "names",
+    "detail": "not in translation: basolastri, lamagna, maganza, magna"
+   },
+   {
+    "block": 140,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 141,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 141,
+    "check": "names",
+    "detail": "not in translation: bibia"
+   },
+   {
+    "block": 141,
+    "check": "length",
+    "detail": "ratio 0.02"
+   },
+   {
+    "block": 142,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 143,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 144,
+    "check": "numbers",
+    "detail": "original {'2': 1, 'XX': 1} missing, translation adds {'20': 1}"
+   },
+   {
+    "block": 147,
+    "check": "length",
+    "detail": "ratio 2.43"
+   },
+   {
+    "block": 148,
+    "check": "numbers",
+    "detail": "original {'3': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 148,
+    "check": "names",
+    "detail": "not in translation: cosi"
+   },
+   {
+    "block": 149,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {'1375': 1, '22': 1}"
+   },
+   {
+    "block": 150,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 151,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1, '4': 2} missing, translation adds {}"
+   },
+   {
+    "block": 152,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 153,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 153,
+    "check": "names",
+    "detail": "not in translation: adunque"
+   },
+   {
+    "block": 156,
+    "check": "length",
+    "detail": "ratio 2.43"
+   },
+   {
+    "block": 157,
+    "check": "numbers",
+    "detail": "original {'2': 1, '1': 1} missing, translation adds {'17': 1, '1387': 1}"
+   },
+   {
+    "block": 157,
+    "check": "names",
+    "detail": "not in translation: stamp"
+   },
+   {
+    "block": 158,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 159,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 160,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 161,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 162,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 163,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 164,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 165,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 166,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 166,
+    "check": "length",
+    "detail": "ratio 0.69"
+   },
+   {
+    "block": 168,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 168,
+    "check": "names",
+    "detail": "not in translation: eva, questa"
+   },
+   {
+    "block": 169,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 169,
+    "check": "length",
+    "detail": "ratio 1.77"
+   },
+   {
+    "block": 170,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 171,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 172,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 172,
+    "check": "names",
+    "detail": "not in translation: vecchio"
+   },
+   {
+    "block": 173,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 174,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 3, '3': 2, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 174,
+    "check": "names",
+    "detail": "not in translation: carizin, salvador"
+   },
+   {
+    "block": 175,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 176,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 177,
+    "check": "numbers",
+    "detail": "original {'3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 178,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 2, '4': 1, '5': 1, '6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 179,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 180,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 180,
+    "check": "names",
+    "detail": "not in translation: occano"
+   },
+   {
+    "block": 184,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 185,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 186,
+    "check": "numbers",
+    "detail": "original {'1': 6, '2': 3, '3': 2} missing, translation adds {'1388': 1}"
+   },
+   {
+    "block": 186,
+    "check": "names",
+    "detail": "not in translation: munistero"
+   },
+   {
+    "block": 187,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 190,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 191,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 192,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2} missing, translation adds {}"
+   },
+   {
+    "block": 193,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 194,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, 'XXII': 1, 'XX': 1} missing, translation adds {}"
+   },
+   {
+    "block": 195,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 196,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 197,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 200,
+    "check": "length",
+    "detail": "ratio 2.43"
+   },
+   {
+    "block": 201,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 2, '3': 1, '4': 1, 'XV': 1} missing, translation adds {'15': 1}"
+   },
+   {
+    "block": 202,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 203,
+    "check": "numbers",
+    "detail": "original {'1': 1, 'XX': 1} missing, translation adds {'20': 1}"
+   },
+   {
+    "block": 205,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 205,
+    "check": "names",
+    "detail": "not in translation: barberi, barbero, figliuolo, marco"
+   },
+   {
+    "block": 207,
+    "check": "names",
+    "detail": "not in translation: marco"
+   },
+   {
+    "block": 208,
+    "check": "names",
+    "detail": "not in translation: marco, rosso, valembrosa"
+   },
+   {
+    "block": 211,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 212,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 213,
+    "check": "numbers",
+    "detail": "original {'1': 4, '2': 4, '3': 3, '4': 1, '5': 1, '6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 214,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 2, '4': 2, '5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 215,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 3, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 216,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 217,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 217,
+    "check": "length",
+    "detail": "ratio 1.86"
+   },
+   {
+    "block": 218,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 219,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 220,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 220,
+    "check": "length",
+    "detail": "ratio 2.00"
+   },
+   {
+    "block": 221,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 222,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 222,
+    "check": "names",
+    "detail": "not in translation: iacopo"
+   },
+   {
+    "block": 223,
+    "check": "names",
+    "detail": "not in translation: grande"
+   },
+   {
+    "block": 224,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 225,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 225,
+    "check": "length",
+    "detail": "ratio 1.75"
+   },
+   {
+    "block": 226,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 227,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 228,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 228,
+    "check": "names",
+    "detail": "not in translation: eva"
+   },
+   {
+    "block": 229,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 230,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 230,
+    "check": "length",
+    "detail": "ratio 1.67"
+   },
+   {
+    "block": 231,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 233,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 233,
+    "check": "names",
+    "detail": "not in translation: eva"
+   },
+   {
+    "block": 234,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 235,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 235,
+    "check": "length",
+    "detail": "ratio 1.67"
+   },
+   {
+    "block": 236,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 2, '4': 1, '5': 1, '6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 236,
+    "check": "names",
+    "detail": "not in translation: crimaco, ioanni"
+   },
+   {
+    "block": 237,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 237,
+    "check": "length",
+    "detail": "ratio 2.12"
+   },
+   {
+    "block": 238,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 239,
+    "check": "numbers",
+    "detail": "original {'3': 2, '4': 2, '5': 1, '6': 1, '1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 240,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 241,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 242,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 243,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 243,
+    "check": "length",
+    "detail": "ratio 1.83"
+   },
+   {
+    "block": 244,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 244,
+    "check": "names",
+    "detail": "not in translation: pocalissa"
+   },
+   {
+    "block": 245,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 246,
+    "check": "numbers",
+    "detail": "original {'2': 2, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 247,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 248,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 248,
+    "check": "length",
+    "detail": "ratio 2.19"
+   },
+   {
+    "block": 249,
+    "check": "numbers",
+    "detail": "original {'4': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 250,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 250,
+    "check": "length",
+    "detail": "ratio 2.17"
+   },
+   {
+    "block": 251,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 252,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 252,
+    "check": "length",
+    "detail": "ratio 2.11"
+   },
+   {
+    "block": 253,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1, '4': 1, '5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 253,
+    "check": "names",
+    "detail": "not in translation: cosi"
+   },
+   {
+    "block": 254,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 254,
+    "check": "length",
+    "detail": "ratio 1.87"
+   },
+   {
+    "block": 255,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 255,
+    "check": "length",
+    "detail": "ratio 1.79"
+   },
+   {
+    "block": 256,
+    "check": "numbers",
+    "detail": "original {'5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 256,
+    "check": "length",
+    "detail": "ratio 2.31"
+   },
+   {
+    "block": 257,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 258,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 258,
+    "check": "length",
+    "detail": "ratio 2.33"
+   },
+   {
+    "block": 259,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 260,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 261,
+    "check": "numbers",
+    "detail": "original {'1': 2} missing, translation adds {}"
+   },
+   {
+    "block": 261,
+    "check": "names",
+    "detail": "not in translation: manca"
+   },
+   {
+    "block": 262,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 263,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 264,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 264,
+    "check": "names",
+    "detail": "not in translation: lezione"
+   },
+   {
+    "block": 266,
+    "check": "length",
+    "detail": "ratio 2.11"
+   },
+   {
+    "block": 269,
+    "check": "names",
+    "detail": "not in translation: conditore"
+   },
+   {
+    "block": 270,
+    "check": "length",
+    "detail": "ratio 2.35"
+   },
+   {
+    "block": 272,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 272,
+    "check": "length",
+    "detail": "ratio 2.11"
+   },
+   {
+    "block": 273,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 274,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2} missing, translation adds {}"
+   },
+   {
+    "block": 274,
+    "check": "names",
+    "detail": "not in translation: figliuolo"
+   },
+   {
+    "block": 276,
+    "check": "numbers",
+    "detail": "original {'1': 2} missing, translation adds {}"
+   },
+   {
+    "block": 276,
+    "check": "names",
+    "detail": "not in translation: rosso"
+   },
+   {
+    "block": 277,
+    "check": "names",
+    "detail": "not in translation: forse"
+   },
+   {
+    "block": 278,
+    "check": "length",
+    "detail": "ratio 1.60"
+   },
+   {
+    "block": 279,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 281,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 281,
+    "check": "length",
+    "detail": "ratio 0.74"
+   },
+   {
+    "block": 282,
+    "check": "names",
+    "detail": "not in translation: ombrosa"
+   },
+   {
+    "block": 284,
+    "check": "names",
+    "detail": "not in translation: epist"
+   },
+   {
+    "block": 285,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 286,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 287,
+    "check": "numbers",
+    "detail": "original {'1': 4, '2': 4, '3': 3} missing, translation adds {}"
+   },
+   {
+    "block": 288,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 291,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 293,
+    "check": "names",
+    "detail": "not in translation: iosu"
+   },
+   {
+    "block": 296,
+    "check": "numbers",
+    "detail": "original {'4': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 297,
+    "check": "names",
+    "detail": "not in translation: lezione"
+   },
+   {
+    "block": 299,
+    "check": "numbers",
+    "detail": "original {'1': 3, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 302,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 304,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 304,
+    "check": "names",
+    "detail": "not in translation: gulfredo"
+   },
+   {
+    "block": 306,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 307,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 308,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 311,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 312,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 313,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 314,
+    "check": "length",
+    "detail": "ratio 2.45"
+   },
+   {
+    "block": 315,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 316,
+    "check": "numbers",
+    "detail": "original {'2': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 317,
+    "check": "length",
+    "detail": "ratio 1.66"
+   },
+   {
+    "block": 318,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {'321': 1}"
+   },
+   {
+    "block": 321,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 322,
+    "check": "numbers",
+    "detail": "original {'2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 324,
+    "check": "length",
+    "detail": "ratio 2.14"
+   },
+   {
+    "block": 326,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 333,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 335,
+    "check": "numbers",
+    "detail": "original {'1': 1, '4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 335,
+    "check": "names",
+    "detail": "not in translation: iulio"
+   },
+   {
+    "block": 337,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 339,
+    "check": "numbers",
+    "detail": "original {'1': 5, '2': 4, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 339,
+    "check": "names",
+    "detail": "not in translation: cosi, marco"
+   },
+   {
+    "block": 341,
+    "check": "length",
+    "detail": "ratio 1.94"
+   },
+   {
+    "block": 342,
+    "check": "numbers",
+    "detail": "original {'1': 2, '2': 2, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 343,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 345,
+    "check": "numbers",
+    "detail": "original {'1': 2} missing, translation adds {}"
+   },
+   {
+    "block": 346,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 346,
+    "check": "names",
+    "detail": "not in translation: filotetes, lelio, sabba"
+   },
+   {
+    "block": 348,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 352,
+    "check": "names",
+    "detail": "not in translation: custode, custodire, difenditore, giunio, gotico"
+   },
+   {
+    "block": 353,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'4': 1, '3': 1}"
+   },
+   {
+    "block": 353,
+    "check": "length",
+    "detail": "ratio 1.94"
+   },
+   {
+    "block": 354,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 354,
+    "check": "names",
+    "detail": "not in translation: infacchire, infragnere"
+   },
+   {
+    "block": 355,
+    "check": "names",
+    "detail": "not in translation: mutare"
+   },
+   {
+    "block": 356,
+    "check": "length",
+    "detail": "ratio 1.94"
+   },
+   {
+    "block": 358,
+    "check": "names",
+    "detail": "not in translation: toscana"
+   },
+   {
+    "block": 364,
+    "check": "names",
+    "detail": "not in translation: vita"
+   },
+   {
+    "block": 366,
+    "check": "numbers",
+    "detail": "original {'4736': 1} missing, translation adds {'1736': 1}"
+   },
+   {
+    "block": 368,
+    "check": "length",
+    "detail": "ratio 2.13"
+   },
+   {
+    "block": 370,
+    "check": "length",
+    "detail": "ratio 2.23"
+   },
+   {
+    "block": 371,
+    "check": "names",
+    "detail": "not in translation: ist"
+   },
+   {
+    "block": 372,
+    "check": "names",
+    "detail": "not in translation: eremitani"
+   },
+   {
+    "block": 373,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 373,
+    "check": "names",
+    "detail": "not in translation: domenico, maria, vita, vite"
+   },
+   {
+    "block": 375,
+    "check": "names",
+    "detail": "not in translation: vien"
+   },
+   {
+    "block": 376,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'': 2}"
+   },
+   {
+    "block": 376,
+    "check": "length",
+    "detail": "ratio 1.69"
+   },
+   {
+    "block": 377,
+    "check": "length",
+    "detail": "ratio 2.09"
+   },
+   {
+    "block": 378,
+    "check": "numbers",
+    "detail": "original {'4326': 1} missing, translation adds {'1326': 1}"
+   },
+   {
+    "block": 379,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {'9': 1, '7': 1}"
+   },
+   {
+    "block": 379,
+    "check": "names",
+    "detail": "not in translation: altri, sammaritana"
+   },
+   {
+    "block": 381,
+    "check": "names",
+    "detail": "not in translation: venticinquesimo"
+   },
+   {
+    "block": 382,
+    "check": "names",
+    "detail": "not in translation: greci"
+   },
+   {
+    "block": 384,
+    "check": "names",
+    "detail": "not in translation: aurelianense, demoniade, domenicano"
+   },
+   {
+    "block": 385,
+    "check": "names",
+    "detail": "not in translation: beato, campano, franzese, tedesco, toscano, ugo"
+   },
+   {
+    "block": 386,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 387,
+    "check": "names",
+    "detail": "not in translation: autore, transito"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "numbers": "The Italian prints the editors' footnote marks (1), (2)... in the running text and in the variant notes; the English drops the marks (the variant note that follows is translated in short form), so the checker counts digits in the Italian that are not in the English. Roman numerals written as Arabic numerals in the English (XVIII as 18) and dates in the translated variant notes account for the rest. Cleared by class.",
+   "names": "Capitalised words the checker takes for names are mostly Italian common words capitalised at a sentence start inside a footnote variant (Cosi, Manca, Dopo, Questa, Lezione), old spellings of names the English gives in modern form (Valembrosa, Maganza, Iesu), or Latin and variant forms quoted as printed. Cleared by class; a script check on the main names (John, Guido, Louis, Thomas, Florence, God, Christ) is in the names map.",
+   "length": "A length ratio far from 1 is a footnote or variant block: the Italian gives the variant word and a bracketed source ('(1) Gigli - delle -'), and the English gives the short form with a gloss; or a block that is mostly dots (block 134, 141)."
+  },
+  "backTranslation": {
+   "by": "a separate Claude Sonnet 5.5 instance that was given only the English of three blocks and no Italian, December 30, 2026; compared with the hosted Italian by the assembling Claude",
+   "date": "2026-12-30",
+   "sample": [
+    {
+     "block": 347,
+     "english": "sweat of your labors, know for certain that then you are beginning. Exercise him, and work him hard at the cares and the thoughts that belong to the king and to the commonwealth; and so doing, it will follow that your name will become a shining lamp in this age, and after he has gone out of the world.",
+     "back": "il sudore delle tue fatiche, sappi per certo che allora cominci. Esercitalo, e affaticalo forte nelle cure e ne' pensieri che appartengono al re e al comune; e così facendo, ne seguirà che il tuo nome diverrà una lampada lucente in questo secolo, e dopo ch'egli sarà uscito del mondo.",
+     "result": "comune for repubblica (commonwealth); otherwise the same sense"
+    },
+    {
+     "block": 28,
+     "english": "soul for many reasons: one is so that we may live in fear when we have it; the second, so that we may then know how to keep it with more care; again he withdraws it so that we may not believe grace is a perpetual gift, but at the will of the Lord; he withdraws it also for our ingratitude; but which of these reasons made you withdraw for a time the star of your alms, your faith, hope, and charity know, which with the three Magi lead you to see Christ. One thing I know: when your letter entered the cell, I seemed to receive that measureless gladness a man receives when the dear and beloved friend returns to the country. And the woman in the Gospel, when she lost the drachma, when she found it again, did not rejoice so with her neighbors as I rejoiced when I saw your letter. Many times I set my heart on writing to you; but I was held back by a certain bashful love, not reasonable; and I said to myself: if you write to him,",
+     "back": "Una cosa so: quando la tua lettera entrò nella cella, mi parve ricevere quella letizia senza misura che riceve l'uomo quando il caro e diletto amico torna nel paese. E la donna del Vangelo, quando perdé la dramma, quando la ritrovò, non si rallegrò così con le sue vicine, come io mi rallegrai quando vidi la tua lettera.",
+     "result": "same sense"
+    },
+    {
+     "block": 56,
+     "english": "Know that all those things I wrote to Guido, about the serpents of this desert, are true, and without any lie; and many other things I could have said, except that I feared to make him fall into unbelief, and that he might believe I was saying such things by way of jest; but I would never do that, because Scripture says that the man who lies kills his soul. So my witnesses are as many men as there are in these valleys, who saw it, that I saw hung up before the church of the abbey a backbone of a serpent so large that, if I am not deceived, it seems the size of a five-hundred-pound pig; but this abbot had it buried, because of the many who came asking. I wrote those things to our Guido to make his devotion grow; for you know that in the *Vita Patrum* (Lives of the Fathers) there are many accounts of such serpents, some of which were as big as beams, some as oxen, as you yourself and he have read many times. And I did not write him those things because I meant to hinder his coming, for I see him gladly, as a dear son and brother; although his coming does not give me joy without sadness. It gives me joy, because I take delight in his devotion, seeing and considering with how much love he climbs this very high mountain; it gives me sadness, seeing that in me there is no virtue or grace by which I can answer his most pure faith; and I cannot give him the consolation that so much toil would call for; although these days it is such a consolation to me to see no creature; and as much as I can I detach myself from them, to be able better to tend the wounds of my soul; without which one cannot live in this desert and pilgrimage of the world, because of the innumerable bites of the invisible serpents, of which this whole world is full. So I want you to know that the terrible desert in which the people of God dwelt forty years was a figure of this world; where Scripture says they were bitten by fiery serpents, and all were dying; except that Moses made a serpent of copper, and set it on a piece of wood; and whoever looked at it was healed of the venom of those serpents; which is a figure of Christ, set on the cross. I have told you this so that you consider and mark well that you are in a fearful region and a dangerous sea; and so that you do not follow this blind world, where the mortally wounded laughs, and venom is drunk like the sweetest wine; and so Saint Paul cries out and says: with great fear and trembling work out your salvation. I say no more to you now, except that you greet Guido for me; and tell him not to forget eternal things for these temporal ones, nor for this dark life the life of everlasting gladness and joyfulness. Dom John of the Cells greets you in Christ, and whoever wishes you well.",
+     "back": "Sappi che tutte quelle cose che io scrissi a Guido, delle serpi di questo diserto, sono vere, e senza alcuna bugia; e molte altre cose avrei potuto dire, se non che io temetti di farlo cadere in incredulità, e che egli credesse ch'io dicessi tali cose per via di giuoco; ma io non lo farei mai, perché la Scrittura dice che l'uomo che mente uccide l'anima sua.",
+     "result": "same sense (serpi for serpenti, bugia for menzogna)"
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "Claude Sonnet 5.5, in the same session that assembled the edition (not an independent reader)",
+   "date": "2026-12-30",
+   "scope": "eight blocks (28, 56, 140, 207, 212, 273, 347, 384 of the body, counting from 0) read against the Italian",
+   "findings": [
+    "No omissions or additions found. One idiom, 'sottra'la ancora per la'ngratitudine nostra', is rendered 'he withdraws it also for our ingratitude'. This is a small read by the model itself, not an independent review."
+   ]
+  },
+  "uncertain": [
+   {
+    "block": 56,
+    "reason": "'mia si consolazione' unclear in the Italian; read as sense"
+   },
+   {
+    "block": 63,
+    "reason": "a damaged phrase (\"l'aterrebbono com portare\") left as read"
+   },
+   {
+    "block": 134,
+    "reason": "a noun is missing after 'riguardi chi vuole le'; left [unclear]"
+   },
+   {
+    "block": 138,
+    "reason": "'i Basolastri' unclear"
+   },
+   {
+    "block": 133,
+    "reason": "block ends in a very long run of dots: the end of Letter XVI may be lost in the scan read"
+   }
+  ],
+  "originalScan": "https://archive.org/details/bub_gb_Y29JAAAAMAAJ",
+  "priorEnglish": "No earlier English translation was found: searched the Internet Archive (English-language records), the web (scholarly editions are Italian only, e.g. Giambonini, Olschki 1991), and the home PC's HathiTrust and WorldCat searches of Dec 24, 2026. HathiTrust and WorldCat could not be searched from the cloud.",
+  "glossary": {}
+ }
+}

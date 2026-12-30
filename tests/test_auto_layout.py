@@ -56,7 +56,12 @@ class AutoLayout(unittest.TestCase):
             for k, (w, e) in EDITIONS.items():
                 if w['id'] == wid:
                     self.assertIn(k, REPORT['excluded'])
-                    self.assertFalse((ROOT / 'data/auto-layout' / (k + '.json')).exists(), k)
+                    f = ROOT / 'data/auto-layout' / (k + '.json')
+                    if f.exists():  # a verse work keeps every line: its file holds italics and hidden marks only
+                        lay = json.loads(f.read_text())
+                        self.assertTrue(lay['emOnly'], k)
+                        self.assertEqual(lay['reflow'], [], k)
+                        self.assertLessEqual(set(lay.get('kinds', {})), {'mark'}, k)
         self.assertNotIn('underHalf', REPORT)  # the 50% cut-off was dropped (owner, November 14); coverage is listed
         on = set(REPORT['editions'])
         self.assertEqual(on | set(REPORT['excluded']), set(EDITIONS))
@@ -98,7 +103,7 @@ const jobs=JSON.parse(fs.readFileSync(0,'utf8'));
 process.stdout.write(JSON.stringify(jobs.map(j=>j.blocks.map((b,i)=>c.render(j.edition,b,i,true)))));
 """
         jobs = []
-        for k in sorted(REPORT['editions']):
+        for k in sorted(p.stem for p in (ROOT / 'data/auto-layout').glob('*.json') if p.stem != 'report'):
             w, e = EDITIONS[k]
             jobs.append({'edition': with_auto_layout(with_structure(e)), 'blocks': blocks(e)})
         out = subprocess.run(['node', '-e', js], cwd=ROOT, input=json.dumps(jobs), text=True, capture_output=True, check=True)
@@ -149,6 +154,34 @@ class HangingProse(unittest.TestCase):
         out = without_screen_only({'autoLayout': layout})['autoLayout']
         self.assertEqual((out['reflow'], out['kinds']), ([[3, 3], [5, 5]], {'caps': [[4, 4]]}))
 
+
+
+    def test_bold_and_picture_marks_are_hidden_not_removed(self):
+        # December 30, 2026 (site audit 13 and 51): "=Edited by the=" and "[Illustration]" showed raw in the reader
+        self.assertEqual(A.bold_spans('=Edited by the= Rev. Marcus Dods'), [(0, 15, 'b')])
+        self.assertEqual(A.bold_spans('=_Vol. I._='), [(0, 1, 'h'), (10, 11, 'h')])
+        for left_alone in ('a = b', '"onskilful" = unskilful, = rude', 'x=1 and y=2', '=one= and =two', '==='):
+            self.assertEqual(A.bold_spans(left_alone), [], left_alone)
+        B = ['[Illustration]', 'Before [Illustration: The Bark of Peter.] after', '[Illustration: JOHN HENRY NEWMAN', 'From a drawing]',
+             '[Illustration: see [1] below]', '[Illustration: never closed']
+        spans, bare = A.picture_spans(B, 0, len(B))
+        self.assertEqual(bare, [0])
+        self.assertEqual(spans, {0: [(0, 14, 'h')], 1: [(7, 22, 'h'), (40, 41, 'h')], 2: [(0, 15, 'h')], 3: [(14, 15, 'h')]})
+        w, e = EDITIONS['pg-45304-45305-r2']
+        e = with_auto_layout(e)
+        i, s, t, k = next(m for m in e['autoLayout']['marks'] if m[3] == 'b')
+        block = blocks(e)[i]
+        out = reading_block(e, block, i)
+        self.assertIn('<em class="u b"><span class="us">=</span><b>', out)
+        self.assertEqual(''.join(Text(out).parts), block)
+        w, e = next(v for k2, v in EDITIONS.items() if v[0]['id'] == 'dream-gerontius' and (ROOT / 'data/auto-layout' / (k2 + '.json')).exists())
+        e = with_auto_layout(e)
+        self.assertTrue(e['autoLayout']['emOnly'])
+        i = e['autoLayout']['kinds']['mark'][0][0]
+        out = reading_block(e, blocks(e)[i], i)
+        self.assertEqual(out, '<p class="reading-mark"><em class="u"><span class="us">[Illustration]</span></em></p>')
+        css = (ROOT / 'styles.css').read_text()
+        self.assertIn('.reading-text p.reading-mark{height:0;margin:0;padding:0;overflow:hidden}', css)
 
 if __name__ == '__main__':
     unittest.main()

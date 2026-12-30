@@ -612,7 +612,7 @@ def part_pages(out,lib,by_html,author_ld):
               +edition_details('<p class="small text-edition">Text: '+E(w['title'])+', '+E(e['label'])+'. '+E(d.get('editionLine') or e.get('note',''))+'</p>',
                   '<p class="small">Source: '+E(w['author']+'. '+w['title']+'. '+e['label']+'.')+' '+text_source(e)+' '+a('/rights/','How rights are checked')+'.</p>',
                   (formatting_note(e) if any(lo <= x['end'] and hi >= x['start'] for lo,hi in e.get('readerFormatting',{}).get('proseRanges',[])) else ''),
-                  ('<p class="small text-auto-layout">'+E(AUTO_LABEL)+'</p>' if e.get('autoLayout') else ''),
+                  ('<p class="small text-auto-layout">'+E(e['autoLayout'].get('label') or AUTO_LABEL)+'</p>' if e.get('autoLayout') else ''),
                   '<p class="small">The reading room adds highlights, notes, find in work, and saved places. This page shows the same hosted text in one piece.</p>')
               +'<p>'+a('/work/'+wid+'/',w['title'])+' · '+a('/library/','The reading room')+'</p></div></div>')
             what='“'+x['title']+',” '+part_label(d,x,True)+(part_of(d,x) if d['kind']=='ch' else '')+' in '+w['title']+' by '+w['author']+'.'

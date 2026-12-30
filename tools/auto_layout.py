@@ -17,11 +17,14 @@ The rule, for each blank-line block of the TXT body (between the START and END m
   * Where a pinned Gutenberg HTML exists for the edition (data/sources/gutenberg-html/), a block reflows only if the
     HTML also marks it as an ordinary paragraph (a <p> without line breaks).
   * Paired _underscores_ inside one block render as emphasis (a block whose underscores do not pair cleanly gets none).
+  * Project Gutenberg's =bold= pairs show in bold with the signs hidden, and its "[Illustration]" placeholders are
+    hidden (a caption stays); see bold_spans() and picture_spans(). The characters stay in the page, as the underscores do.
   * Scan-verified formatting (readerFormatting in data/library.json, Orthodoxy Chapter IV) takes precedence: those
     blocks are left to it.
   * Excluded by name: Divine Comedy, The Ballad of the White Horse, Poems of Gerard Manley Hopkins, The Dream of
     Gerontius, The Legends of Saint Patrick. Every other edition is on; its coverage (share of multi-line blocks
-    reflowed) is listed in the report. Known verse the rule misreads is kept by block (KEEP).
+    reflowed) is listed in the report. Known verse the rule misreads is kept by block (KEEP). An excluded work
+    still gets its italics and hidden marks, and nothing else (em_only_layout()).
 
 Output: data/auto-layout/<edition>.json (bound to the TXT's SHA-256) for each edition that is on, and
 data/auto-layout/report.json (counts per edition, exclusions, the spot-check sample). Part of `npm run build`.
@@ -173,6 +176,98 @@ def underscore_spans(text):
     return spans
 
 
+PICTURE = re.compile(r'\[Illustration(?::\s*)?')
+BOLD = re.compile(r'(?<![=\w])=(?=[^\s=])([^=]{1,200}?)(?<=[^\s=])=(?![=\w])')
+EM_ONLY_LABEL = 'Automatic layout: _underscored_ words are shown in italics and picture placeholders are hidden. The text is unchanged.'
+
+
+def bold_spans(text):
+    """Project Gutenberg's =bold= marks in one block (December 30, 2026): [(start, end, kind)]. 'b' shows the words in
+    bold with both equals signs hidden; where the words carry _underscores_ of their own, only the two signs are hidden
+    ('h') and the italics stand. A block with an odd number of equals signs, or one sign that is not part of a clean
+    pair, is left exactly as it is."""
+    n = text.count('=')
+    if not n or n % 2:
+        return []
+    found = list(BOLD.finditer(text))
+    if 2 * len(found) != n:
+        return []
+    out = []
+    for m in found:
+        if '_' in m.group(1):
+            out += [(m.start(), m.start() + 1, 'h'), (m.end() - 1, m.end(), 'h')]
+        else:
+            out.append((m.start(), m.end(), 'b'))
+    return out
+
+
+def picture_spans(B, s, t):
+    """Project Gutenberg's picture placeholders (December 30, 2026): {block: [(start, end, 'h')]} hides "[Illustration]"
+    whole, and the "[Illustration: " and the closing "]" around a caption, which stays. A caption may run over several
+    blocks (at most six); a placeholder that never closes, or that holds another bracket, is left as it is. Second
+    value: the blocks that are nothing but a bare placeholder."""
+    spans, bare = {}, []
+    for i in range(s, t):
+        b = B[i]
+        for m in PICTURE.finditer(b):
+            close, nxt = b.find(']', m.end()), b.find('[', m.end())
+            if close >= 0 and (nxt < 0 or nxt > close):
+                if close == m.end():
+                    spans.setdefault(i, []).append((m.start(), close + 1, 'h'))
+                    if m.start() == 0 and close + 1 == len(b):
+                        bare.append(i)
+                else:
+                    spans.setdefault(i, []).extend([(m.start(), m.end(), 'h'), (close, close + 1, 'h')])
+            elif close < 0 and nxt < 0:
+                for j in range(i + 1, min(i + 7, t)):
+                    if '[' in B[j]:
+                        break
+                    if ']' in B[j]:
+                        if B[j].count(']') == 1 and B[j].endswith(']'):
+                            spans.setdefault(i, []).append((m.start(), m.end(), 'h'))
+                            if m.start() == 0 and m.end() == len(b):
+                                bare.append(i)
+                            spans.setdefault(j, []).append((len(B[j]) - 1, len(B[j]), 'h'))
+                        break
+    return spans, bare
+
+
+def display_marks(e, B, s, t, skip=()):
+    """[[block, start, end, kind]] for the layout file's 'marks', and the bare-placeholder blocks."""
+    pics, bare = picture_spans(B, s, t)
+    out = []
+    for i in range(s, t):
+        if i in skip:
+            continue
+        got = list(pics.get(i, []))
+        if e['id'].startswith(('pg-', 'fp-')):  # our own transcriptions carry no =bold= marks; a stray = there is the scan's
+            got += bold_spans(B[i])
+        out += [[i, a, b, k] for a, b, k in sorted(got)]
+    return out, [i for i in bare if i not in skip]
+
+
+def em_only_layout(w, e):
+    """A verse work (EXCLUDE) keeps every line as the file has it. Its layout file, written only where there is
+    something to show, carries nothing but the italics and the hidden marks: no reflow, no kinds but 'mark', no
+    display quotation marks."""
+    raw = (ROOT / e['text']).read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == e['sha256'], e['id'] + ': TXT changed'
+    B = [b for b, r in raw_blocks(raw.decode('utf-8-sig'))]
+    s = next((i + 1 for i, b in enumerate(B) if START.search(b)), 0)
+    t = next((i for i, b in enumerate(B) if END.search(b)), len(B))
+    f = e.get('readerFormatting')
+    if f and f.get('sha256') == e['sha256']:
+        return None
+    em = [[i, a, b] for i in range(s, t) for a, b in underscore_spans(B[i])]
+    marks, bare = display_marks(e, B, s, t)
+    if not em and not marks:
+        return None
+    return {'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'emOnly': True, 'label': EM_ONLY_LABEL,
+            'body': [s, t - 1], 'reflow': [], 'em': em, **({'marks': marks} if marks else {}),
+            **({'kinds': {'mark': ranges_of(bare)}} if bare else {}),
+            'stats': {'emphasisSpans': len(em), 'marks': len(marks)}}
+
+
 def fold(s):
     s = unicodedata.normalize('NFKD', html.unescape(s))
     s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
@@ -263,6 +358,7 @@ def edition_layout(w, e, recs):
             kept.append(i)
             reasons[d] = reasons.get(d, 0) + 1
     em = [[i, a, b] for i in range(s, t) if i not in verified for a, b in underscore_spans(B[i])]
+    marks, bare = display_marks(e, B, s, t, verified)
     ranges = []
     for i in reflow:
         if ranges and ranges[-1][1] == i - 1:
@@ -279,6 +375,8 @@ def edition_layout(w, e, recs):
             k = 'argument'
         if not k and i in flowed and i not in screen and set_in(RB[i][1]):
             k = 'quote'
+        if i in bare:
+            k = 'mark'  # a bare picture placeholder: the reader closes the gap it would leave (styles.css)
         if not k and screen and i not in verified and HEADING.match(B[i]):
             k = 'summary'  # a chapter's italic heading: no drop cap on its number (styles.css)
         if k:
@@ -291,7 +389,8 @@ def edition_layout(w, e, recs):
     return {
         **({'structure': st} if st else {}),  # roles and italics from data/structured/ for editions without chapter pages
         'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'wrapWidth': width, 'threshold': width - MARGIN,
-        'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'kinds': kinds} if kinds else {}),
+        'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'marks': marks} if marks else {}),
+        **({'kinds': kinds} if kinds else {}),
         **({'screenOnly': screen} if screen else {}),
         **({'unflowedKinds': unflowed} if unflowed else {}),
         'stats': {'multiLineBlocks': multi, 'reflowed': len(reflow), 'kept': len(kept), 'share': round(share, 3),
@@ -314,6 +413,9 @@ def build(write=True):
                 continue
             if w['id'] in EXCLUDE:
                 report['excluded'][e['id']] = EXCLUDE[w['id']]
+                lay = em_only_layout(w, e)
+                if lay:
+                    files[e['id']] = lay
                 continue
             lay, reflow = edition_layout(w, e, recs)
             st = lay['stats']

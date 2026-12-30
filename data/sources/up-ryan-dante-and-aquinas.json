@@ -1,0 +1,54 @@
+{
+  "id": "up-ryan-dante-and-aquinas",
+  "kind": "open-access-book",
+  "title": "DANTE AND AQUINAS",
+  "fullTitle": "Dante and Aquinas: A Study of Nature and Grace in the Comedy",
+  "author": "Christopher Ryan",
+  "contributors": [
+    {
+      "role": "reviser and introduction",
+      "name": "John Took"
+    }
+  ],
+  "publisher": "Ubiquity Press Ltd., London, with University College London Arts and Humanities Publications",
+  "year": 2013,
+  "language": "English",
+  "doi": "10.5334/bad",
+  "isbn": {
+    "epub": "978-1-909188-07-5",
+    "pdf": "978-1-909188-11-2"
+  },
+  "sourcePage": "https://www.ubiquitypress.com/site/books/10.5334/bad/",
+  "sourceUrl": "https://doi.org/10.5334/bad",
+  "sourceFileSha256": "35e70932dda23ff757453c232862d43e166733a1a389150412745835cd0f2311",
+  "sourceFile": "The publisher's free open-access EPUB (ISBN 978-1-909188-07-5), downloaded by the owner on 2026-12-30 and kept unchanged at data/sources/open-access/up-ryan-dante-and-aquinas.epub. Its PDF edition (ISBN 978-1-909188-11-2) was read for the licence page only.",
+  "rightsBasis": "open-license",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/legalcode",
+  "rights": "Open license: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Text © 2013 The Estate of Christopher Ryan and John Took; published by Ubiquity Press. The Singleton translations of the Commedia quoted in it are used by permission and are not covered by this license. Outside the U.S., check local copyright rules.",
+  "rightsEvidence": "The book's own imprint page (in both the publisher's EPUB and PDF) states: Text © The Estate of Christopher Ryan and John Took 2013, and This work is licensed under the Creative Commons Attribution 3.0 Unported License ... This licence allows for copying any part of the work for personal and commercial use, providing author attribution is clearly stated. The publisher's web pages say CC BY 4.0 for the same book; the licence printed in the book governs this file, so it is credited as CC BY 3.0. Third-party material: the book prints one permission notice, in the first note of chapter 1 (quoted in the source record as singletonNotice); it states no scope and is carried word for word. The cover illustration is credited to John Took and is not used.",
+  "thirdPartyMaterial": {
+    "singletonNotice": "Translations (occasionally amended) from the Commedia are from The Divine Comedy, trans. C. S. Singleton, second printing (Princeton, NJ: Princeton University Press, 1970-) by permission.",
+    "scope": "The notice states no scope. It is carried word for word, in the text and in the edition credit, and the Singleton passages are not covered by the open license.",
+    "coverIllustration": "Credited to John Took in the imprint; not used. This edition has its own cover."
+  },
+  "checked": "2026-12-30",
+  "sha256": "c008ce7a92edd5f3256a603219b41b9563ab915ba2b6161cf055ebae826a2612",
+  "extraction": {
+    "tool": "tools/open_access_epub.py",
+    "method": "Text taken from the EPUB's own XHTML in reading order: headings and paragraphs as blocks, note calls as [n], the notes kept after each chapter with their numbers, lines of verse set as one block with line breaks. No OCR, no wording changes. Italics, links, fonts and images are not carried; the EPUB's embedded commercial fonts (Cochin, Palatino) and cover picture are not used.",
+    "includes": [
+      "Title page and imprint with the licence",
+      "Foreword by Henrietta Ryan",
+      "Preface",
+      "Introduction",
+      "Chapters 1 to 4 with notes",
+      "Appendices A to C",
+      "Bibliography"
+    ],
+    "omits": [
+      "Cover picture",
+      "Embedded fonts and styles"
+    ]
+  }
+}

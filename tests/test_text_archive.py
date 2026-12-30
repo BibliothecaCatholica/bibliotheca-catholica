@@ -34,6 +34,10 @@ class TextArchiveTests(unittest.TestCase):
                     else:
                         self.assertEqual(nonrenewal_problems(record.get('nonRenewal')), [])
                     self.assertEqual(record['sha256'], entry['sha256'])
+                elif record.get('kind') == 'open-access-book':  # a modern open-access book under its own license (CC BY)
+                    self.assertTrue(record['rights'].startswith('Open license: CC BY'))
+                    self.assertEqual(record['sha256'], entry['sha256'])
+                    self.assertTrue(record['licenseUrl'].startswith('https://creativecommons.org/licenses/'))
                 elif record.get('kind') == 'public-domain-text':  # On Christian Doctrine from CCEL NPNF1-02
                     self.assertTrue(record['rights'].startswith(('Public domain in the USA.', 'Open license', 'Permission granted')))
                     self.assertEqual(record['sha256'], entry['sha256'])

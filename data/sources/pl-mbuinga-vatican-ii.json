@@ -1,0 +1,56 @@
+{
+  "id": "pl-mbuinga-vatican-ii",
+  "kind": "open-access-book",
+  "title": "Vatican II: Questionnement et valorisation du Concile pour une Église synodale",
+  "author": "Willy-Pierre Mbuinga Mayunda",
+  "contributors": [
+    {
+      "role": "preface",
+      "name": "Klaus Schatz, S.J."
+    }
+  ],
+  "publisher": "Peter Lang Group AG, Lausanne",
+  "year": 2024,
+  "language": "French",
+  "doi": "10.3726/b21484",
+  "isbn": {
+    "print": "978-3-0343-4816-4",
+    "pdf": "978-3-0343-4817-1",
+    "epub": "978-3-0343-4818-8"
+  },
+  "sourcePage": "https://www.peterlang.com/document/1471541",
+  "sourceUrl": "https://www.peterlang.com/free_download?document_id=1471541&product_form=ebook&publication_type=epub",
+  "sourceFileSha256": "53cdcb509e6182e116c4a334dc702b8411cf50c0524bb7fb113bbb2269e6e103",
+  "sourceFile": "The publisher's free Open Access EPUB (ISBN 978-3-0343-4818-8), retrieved 2026-12-30 and kept unchanged at data/sources/open-access/pl-mbuinga-vatican-ii.epub.",
+  "rightsBasis": "open-license",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). © 2024 Willy-Pierre Mbuinga Mayunda; published by Peter Lang. Outside the U.S., check local copyright rules.",
+  "rightsEvidence": "The book's own copyright page (also in the publisher's PDF) states: Open Access: Cette oeuvre est mise à disposition selon les termes de la Licence internet CC-BY 4.0, followed by © 2024 Willy-Pierre Mbuinga Mayunda. The publisher's page lists the book as Open Access, CC-BY. The page states no separate rights for Klaus Schatz's preface. The EPUB's metadata line (dc:rights) reads All rights reserved, which contradicts the copyright page inside it and looks like a template default; the copyright page governs and the publisher offers the file as a free download.",
+  "checked": "2026-12-30",
+  "sha256": "dc07732c2ebc918221d428c26a4ab8889651c2263350127cdda145824a07c239",
+  "extraction": {
+    "tool": "tools/open_access_epub.py",
+    "method": "Text taken from the EPUB's own XHTML in reading order: headings and paragraphs as blocks, note calls as [n], the publisher's notes kept at the end of each chapter with their numbers. No OCR, no wording changes. Page-break markers, italics, links and images are not carried.",
+    "includes": [
+      "Copyright page",
+      "Dedication",
+      "About the author",
+      "About the book",
+      "Sommaire",
+      "Remerciements",
+      "Préface by Klaus Schatz, S.J.",
+      "Abréviations",
+      "Introduction",
+      "Chapters 1 to 5",
+      "Conclusion",
+      "Bibliographie"
+    ],
+    "omits": [
+      "Cover, half-title and title pages (the header names the book)",
+      "The closing table of contents, which repeats the Sommaire",
+      "The cover picture and the publisher's logos"
+    ]
+  },
+  "language_note": "French original. No English translation exists or is planned (owner decision, 2026-12-30)."
+}

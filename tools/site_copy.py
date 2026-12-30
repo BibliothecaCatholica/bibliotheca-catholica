@@ -17,7 +17,6 @@ SECTION_LINKS=[
  ('/doctors/','Doctors of the Church','the saints honored for eminent teaching'),
  ('/timeline/','Timeline','saints and writers through the centuries'),
  ('/editions/','Editions & Translations','which translation of each classic to read or buy'),
- ('/reading/','Reading Lists','curated paths for beginners, apologetics, spiritual classics, and more'),
  ('/reading/advent-2026/','Advent with the Fathers','a daily reading plan for Advent 2026, November 29 to December 24'),
  ('/scripture/','Sacred Scripture','Bibles, commentaries, and daily readings'),
  ('/magisterium/','Church Documents','catechisms, councils, encyclicals, and canon law'),
@@ -315,7 +314,7 @@ def home_hero():
     return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'
      '<h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
      '<p class="hero-trans">'+E(HERO_LINE)+'</p>'
-     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div>'
+     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a></div></div>'
      '<figure class="hero-orb">'+HERO_IMG+'</figure>'
      '<p class="hero-credit">'+HERO_CREDIT+'</p></div></section>')
 def home_dates(d):

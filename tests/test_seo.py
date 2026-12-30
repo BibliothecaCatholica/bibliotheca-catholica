@@ -55,7 +55,7 @@ class SEO(unittest.TestCase):
         words=len(' '.join(p.text).split());self.assertGreaterEqual(words,120)
         s=(ROOT/'index.html').read_text();main=s[s.index('<main'):s.index('</main>')];page=main+s[s.index('<footer'):]
         self.assertNotIn('class="loading"',main)
-        for href in('/library/','/authors/','/reading/'):self.assertIn('href="'+href+'"',main,href)  # December 9, 2026: Saints and About are reached through the header and footer
+        for href in('/library/','/authors/'):self.assertIn('href="'+href+'"',main,href)  # December 9, 2026: Saints and About are reached through the header and footer
         for href in('/editions/','/policy/#privacy','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
         self.assertIn('href="/saints/"',s[s.index('<header'):s.index('</header>')])
     def test_home_never_features_flagged_titles(self):
@@ -89,7 +89,7 @@ class SEO(unittest.TestCase):
             pat=r'"(Review|AggregateRating)"' if r in faq_guides else r'"(Review|AggregateRating|FAQPage)"'
             for x in p.ld:self.assertNotRegex(x,pat,r)
     def test_index_pages_have_intro_text(self):
-        for k in('authors','library','editions','reading','saints','doctors','timeline'):
+        for k in('authors','library','editions','saints','doctors','timeline'):
             s=(ROOT/k/'index.html').read_text();self.assertIn('class="section-intro"',s,k)
     def test_about_page(self):
         s=(ROOT/'about/index.html').read_text();main=s[s.index('<main'):s.index('</main>')]

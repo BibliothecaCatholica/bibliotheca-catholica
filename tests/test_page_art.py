@@ -10,7 +10,6 @@ class PageArt(unittest.TestCase):
         credits = (ROOT / 'credits/index.html').read_text()
         for rel, key, who, src in (('doctors/index.html', 'doctors', 'Simon Vouet', 'nga.gov'),
                                    ('saints/index.html', 'saints', 'Giovanni Baglione', 'artic.edu'),
-                                   ('reading/index.html', 'reading', 'Caravaggio', 'The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg'),
                                    ('councils/index.html', 'councils', 'Orazio Borgianni', 'rijksmuseum.nl')):
             html = (ROOT / rel).read_text()
             self.assertIn('<figure class="page-art painted', html, rel)

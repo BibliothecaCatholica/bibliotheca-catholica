@@ -20,7 +20,7 @@ class GeoSEO(unittest.TestCase):
         txt = p.read_text(encoding='utf-8')
         self.assertNotIn('\u2014', txt, 'No em-dashes in llms-full.txt')
         self.assertNotIn('\u2013', txt, 'No en-dashes in llms-full.txt')
-        for heading in ('## Guides', '## Hosted Works', '## Summa Theologiae', '## Ecumenical Councils', '## Reading Lists', '## Edition Guides'):
+        for heading in ('## Guides', '## Hosted Works', '## Summa Theologiae', '## Ecumenical Councils', '## Edition Guides'):
             self.assertIn(heading, txt)
         self.assertIn(SITE + 'work/confessions/', txt)
         self.assertIn('Pusey', txt)

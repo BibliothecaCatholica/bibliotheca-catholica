@@ -12,8 +12,7 @@ class Counts(unittest.TestCase):
     def test_home_about_and_library_state_the_same_hosted_count(self):
         c=hosted_counts.count()
         # December 21, 2026: /about/ names what each number counts (hosted editions, the works they belong to, catalog records)
-        self.assertIn('holds %d hosted editions of '%c['hosted'],text('about/index.html'))
-        self.assertIn('a catalog of %d work records and '%c['works'],text('about/index.html'))
+        # December 30, 2026: the About page no longer carries counts (four short parts); the reading room states them
         self.assertIn('%d works in the catalog, with %d editions to read on this site.'%(c['works'],c['hosted']),text('library/index.html'))
         lib=(ROOT/'scripts/library.js').read_text()
         self.assertIn("' works in the catalog, with '+h+' editions to read on this site.'",lib)  # the same words in the app

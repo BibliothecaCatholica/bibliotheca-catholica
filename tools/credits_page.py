@@ -13,7 +13,7 @@ Nothing is deleted from data/ or from the build output: what left a page is here
   * Wikipedia excerpts (anchor `wiki-<author id>`): article link, "shortened", and CC BY-SA 4.0 with its link, for
     every author page that shows an excerpt. Those pages show only a "Text credit" link.
   * Paintings: the pictures shown at the top of a page, one entry each in the PAINTINGS list below (anchor = the entry's `id`).
-  * The home page painting (anchor `home-engraving`); its credit line also stays on the home page.
+  * The home page painting (anchor `home-engraving`); its credit is here only, with no caption on the home page.
 """
 import html
 import json
@@ -45,11 +45,26 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
-    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'Saint Matthew and the angel',
-     'artist': 'Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism (not credited to any painter)',
+    {'id': 'art-footer-ornament', 'used': 'Footer, every page', 'href': '/', 'title': 'Footer ornament (gold flourish and cross)',
+     'artist': 'Original Bibliotheca Catholica image, made with AI (not credited to any artist)',
      'date': '2026', 'museum': 'Not a museum work',
      'license': 'Our own image, shown under the site\u2019s licences.',
-     'note': 'The dark ground was lifted to the site\u2019s oxblood and the edges fade into the page.'},
+     'note': 'Cut out from its dark ground and set in the site\u2019s gold.'},
+    {'id': 'art-platina-tailpiece', 'used': 'Chapter endings on the reading pages', 'href': '/library/', 'title': 'Tailpiece (woodcut ornament)',
+     'artist': 'Printer\u2019s ornament in Bartolomeo Platina, Historia B. Platinae de vitis pontificum Romanorum', 'date': '1600',
+     'museum': 'From page 590 of the 1600 printing',
+     'license': 'Public domain (a printed ornament more than four hundred years old).',
+     'note': 'Traced to a vector drawing and recoloured oxblood and gold; the knotwork itself is unchanged.'},
+    {'id': 'art-about', 'used': 'About', 'href': '/about/', 'title': 'Venice: The Dogana and San Giorgio Maggiore',
+     'artist': 'Joseph Mallord William Turner (1775 to 1851)', 'date': '1834',
+     'museum': 'National Gallery of Art, Washington (accession 1942.9.85), Widener Collection',
+     'license': 'CC0 (National Gallery of Art Open Access).', 'source': 'https://www.nga.gov/collection/art-object-page.1224.html',
+     'note': 'Shown across the full width of the page, cropped to a band and resized; true color, no retouching.'},
+    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'The Martyrdom of Saint James',
+     'artist': 'Giovanni Battista Piazzetta (1682 to 1754)', 'date': '1722',
+     'museum': 'San Stae, Venice',
+     'license': 'Public domain. Photograph via Wikimedia Commons.',
+     'note': 'Resized only, in true colour, on the site\u2019s oxblood ground; no retouching.'},
     {'id': 'art-library', 'used': 'Reading room', 'href': '/library/', 'title': 'Saint John the Baptist Preaching',
      'artist': 'Mattia Preti (1613 to 1699)', 'date': 'about 1650',
      'museum': 'The Metropolitan Museum of Art, New York (accession 2005.477), gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005',

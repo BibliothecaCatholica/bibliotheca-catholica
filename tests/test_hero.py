@@ -18,7 +18,9 @@ class Hero(unittest.TestCase):
         html = (ROOT / 'work/confessions/index.html').read_text()
         self.assertIn('class="page-head work-head has-cover has-art"', html)
         self.assertIn('work-confessions-champaigne-1600.webp 1600w', html)
-        self.assertIn('Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art.', html)
+        # December 30, 2026: no captions under paintings; the credit lives on the credits page
+        self.assertNotIn('Los Angeles County Museum of Art.', html)
+        self.assertIn('Champaigne', (ROOT / 'credits/index.html').read_text())
 
     def test_records_and_files(self):
         self.assertIn('public domain', H['home']['license'])
@@ -43,7 +45,7 @@ class Hero(unittest.TestCase):
         main = home[home.index('<main'):home.index('</main>')]
         self.assertIn('src="/assets/hero/home-james-1000.webp"', main)
         self.assertIn('alt="Painting: the executioner', main)
-        self.assertIn('Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain.', main)
+        self.assertNotIn('Public domain. Photograph via Wikimedia Commons.', main)  # December 30, 2026: credit on /credits/ only
 
     def test_saints_first_gallery(self):
         # design refresh (owner's pick, November 17, 2026): each home portrait names a hosted book by that person to begin with
@@ -59,7 +61,6 @@ class Hero(unittest.TestCase):
             w = lib[work]
             self.assertEqual(w['authorId'], person)
             self.assertTrue(any(e.get('text') for e in w['editions']), work)
-        self.assertIn('class="hero-credit"', main)
         self.assertEqual(main.count('fetchpriority="high"'), 1)
 
 

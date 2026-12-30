@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 E=html.escape
 PATHS=[
- ('Read the Fathers','Compare a readable text with a scanned edition and follow its Scripture references.','/study/','Open the study desk'),
+ ('Read the Fathers','Compare a readable text with a scanned edition and follow its Scripture references.','/search/','Open search'),
  ('Find a saint','Browse sourced names and calendar dates, then follow writings and biographies.','/saints/','Explore the saints'),
  ('Lives of the saints','Read Butler here, or compare historical collections and their editions.','/saints/books/','Browse the hagiography shelf'),
  ('Understand patron saints','A historical reference article from the Catholic Encyclopedia. Historical liturgical rules may differ from current practice.','https://www.newadvent.org/cathen/11562a.htm','Read at New Advent'),

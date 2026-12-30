@@ -257,7 +257,7 @@ def day_page(md,entries,a):
     """(title, description core, body, count) for /saints/calendar/<md>/ from merged_day() entries."""
     attach_readings(md,entries)
     total=len(entries);day=fmt_day(md)
-    lede=(str(total)+(' saint, blessed, or feast' if total==1 else ' saints, blessed, and feasts')+' kept on '+day+', with short facts.') if total else 'No saints are listed for '+day+' yet.'
+    lede=(str(total)+(' saint, blessed, or feast' if total==1 else ' saints, blessed, and feasts')+'.') if total else 'No saints are listed for '+day+' yet.'
     h='<div class="page-head"><div class="eyebrow">Sancti · '+E(MONTHS[int(md[:2])-1])+'</div><h1>'+E('Saints of '+day)+'</h1><p class="lede">'+E(lede)+'</p></div>'
     for t,label in TYPES:
         L=sorted((x for x in entries if x['type']==t),key=lambda x:(0 if x.get('href') else 1,key(x['name'])))
@@ -277,7 +277,7 @@ def day_page(md,entries,a):
     return 'Saints of '+day+' · Saints · Bibliotheca Catholica',desc_core,h,total
 def months_html(n,a):
     """The whole year as month lists of day links (static /saints/ page); `n` is counts()."""
-    out='<h2>The full-year calendar</h2><p>Every day of the year, with the saints, blessed, and feasts kept on it ('+format(sum(n.values()),',')+' entries in all), short facts, and a note wherever calendars disagree.</p>'
+    out='<h2>The full-year calendar</h2><p>'+format(sum(n.values()),',')+' entries across every day of the year.</p>'
     for m in range(1,13):
         days=[x for x in ALL_DAYS if int(x[:2])==m]
         out+='<h3>'+E(MONTHS[m-1])+'</h3><p class="cal-month">'+' '.join(a('/saints/calendar/'+x+'/',str(int(x[3:]))) for x in days)+'</p>'

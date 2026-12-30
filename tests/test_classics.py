@@ -87,7 +87,7 @@ class Classics(unittest.TestCase):
     def test_page_is_built_with_art_and_credit(self):
         page = (ROOT / 'classics/index.html').read_text()
         self.assertIn('<figure class="page-art painted">', page)
-        self.assertIn('Aristotle with a Bust of Homer, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0. Shadows lightened.', page)
+        self.assertNotIn('The Metropolitan Museum of Art (61.198)', page)  # December 30, 2026: no captions under paintings; the credit is on /credits/
         self.assertIn('id="art-classics"', (ROOT / 'credits/index.html').read_text())
         self.assertIn('/classics/', (ROOT / 'library/index.html').read_text())
 

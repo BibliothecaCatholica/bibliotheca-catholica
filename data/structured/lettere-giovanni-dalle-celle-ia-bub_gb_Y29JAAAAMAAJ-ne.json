@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
-  "sha256": "ff36a86fa6681e92dd19571e682729abc432bf68460a8e4d3db7b78cf1f3f5cc",
-  "blocks": 393,
+  "sha256": "e23a378e961e687f4c3daec06f6fe896721fafc77914e3377c7351f791bad88a",
+  "blocks": 395,
   "bodyStart": 5,
-  "bodyEnd": 391
+  "bodyEnd": 393
  },
  "source": "chapter map (tools/text_pages.py), 34 parts",
  "blocks": [
@@ -77,31 +77,27 @@
    "role": "chapter"
   },
   {
-   "block": 149,
+   "block": 151,
    "role": "chapter"
   },
   {
-   "block": 158,
+   "block": 160,
    "role": "chapter"
   },
   {
-   "block": 170,
+   "block": 172,
    "role": "chapter"
   },
   {
-   "block": 186,
+   "block": 188,
    "role": "chapter"
   },
   {
-   "block": 192,
+   "block": 194,
    "role": "chapter"
   },
   {
-   "block": 202,
-   "role": "chapter"
-  },
-  {
-   "block": 208,
+   "block": 204,
    "role": "chapter"
   },
   {
@@ -109,43 +105,47 @@
    "role": "chapter"
   },
   {
-   "block": 213,
+   "block": 212,
    "role": "chapter"
   },
   {
-   "block": 271,
+   "block": 215,
    "role": "chapter"
   },
   {
-   "block": 275,
+   "block": 273,
    "role": "chapter"
   },
   {
-   "block": 285,
+   "block": 277,
    "role": "chapter"
   },
   {
-   "block": 294,
+   "block": 287,
    "role": "chapter"
   },
   {
-   "block": 304,
+   "block": 296,
    "role": "chapter"
   },
   {
-   "block": 309,
+   "block": 306,
    "role": "chapter"
   },
   {
-   "block": 313,
+   "block": 311,
    "role": "chapter"
   },
   {
-   "block": 335,
+   "block": 315,
    "role": "chapter"
   },
   {
-   "block": 354,
+   "block": 337,
+   "role": "chapter"
+  },
+  {
+   "block": 356,
    "role": "chapter"
   }
  ],
@@ -275,151 +275,151 @@
    "title": "Lettera XVI",
    "heading": 116,
    "start": 117,
-   "end": 148,
-   "words": 17702
+   "end": 150,
+   "words": 2439
   },
   {
    "num": "XVII",
    "title": "Lettera XVII",
-   "heading": 149,
-   "start": 150,
-   "end": 157,
+   "heading": 151,
+   "start": 152,
+   "end": 159,
    "words": 949
   },
   {
    "num": "XVIII",
    "title": "Lettera XVIII",
-   "heading": 158,
-   "start": 159,
-   "end": 169,
+   "heading": 160,
+   "start": 161,
+   "end": 171,
    "words": 848
   },
   {
    "num": "XIX",
    "title": "Lettera XIX",
-   "heading": 170,
-   "start": 171,
-   "end": 185,
+   "heading": 172,
+   "start": 173,
+   "end": 187,
    "words": 2108
   },
   {
    "num": "XX",
    "title": "Lettera XX",
-   "heading": 186,
-   "start": 187,
-   "end": 191,
+   "heading": 188,
+   "start": 189,
+   "end": 193,
    "words": 906
   },
   {
    "num": "XXI",
    "title": "Lettera XXI",
-   "heading": 192,
-   "start": 193,
-   "end": 201,
+   "heading": 194,
+   "start": 195,
+   "end": 203,
    "words": 950
   },
   {
    "num": "XXII",
    "title": "Lettera XXII",
-   "heading": 202,
-   "start": 203,
-   "end": 207,
+   "heading": 204,
+   "start": 205,
+   "end": 209,
    "words": 728
   },
   {
    "num": "XXIII",
    "title": "Lettera XXIII",
-   "heading": 208,
-   "start": 209,
-   "end": 209,
+   "heading": 210,
+   "start": 211,
+   "end": 211,
    "words": 850
   },
   {
    "num": "XXIV",
    "title": "Lettera XXIV",
-   "heading": 210,
-   "start": 211,
-   "end": 212,
+   "heading": 212,
+   "start": 213,
+   "end": 214,
    "words": 890
   },
   {
    "num": "XXV",
    "title": "Lettera XXV",
-   "heading": 213,
-   "start": 214,
-   "end": 270,
+   "heading": 215,
+   "start": 216,
+   "end": 272,
    "words": 5881
   },
   {
    "num": "XXVI",
    "title": "Lettera XXVI",
-   "heading": 271,
-   "start": 272,
-   "end": 274,
+   "heading": 273,
+   "start": 274,
+   "end": 276,
    "words": 362
   },
   {
    "num": "XXVII",
    "title": "Lettera XXVII",
-   "heading": 275,
-   "start": 276,
-   "end": 284,
+   "heading": 277,
+   "start": 278,
+   "end": 286,
    "words": 1018
   },
   {
    "num": "XXVIII",
    "title": "Lettera XXVIII",
-   "heading": 285,
-   "start": 286,
-   "end": 293,
+   "heading": 287,
+   "start": 288,
+   "end": 295,
    "words": 1192
   },
   {
    "num": "XXIX",
    "title": "Lettera XXIX",
-   "heading": 294,
-   "start": 295,
-   "end": 303,
+   "heading": 296,
+   "start": 297,
+   "end": 305,
    "words": 847
   },
   {
    "num": "XXX",
    "title": "Lettera XXX",
-   "heading": 304,
-   "start": 305,
-   "end": 308,
+   "heading": 306,
+   "start": 307,
+   "end": 310,
    "words": 368
   },
   {
    "num": "XXXI",
    "title": "Lettera XXXI",
-   "heading": 309,
-   "start": 310,
-   "end": 312,
+   "heading": 311,
+   "start": 312,
+   "end": 314,
    "words": 962
   },
   {
    "num": "XXXII",
    "title": "Lettera XXXII",
-   "heading": 313,
-   "start": 314,
-   "end": 334,
+   "heading": 315,
+   "start": 316,
+   "end": 336,
    "words": 1968
   },
   {
    "num": "XXXIII",
    "title": "Lettera XXXIII",
-   "heading": 335,
-   "start": 336,
-   "end": 353,
+   "heading": 337,
+   "start": 338,
+   "end": 355,
    "words": 3854
   },
   {
    "num": "34",
    "title": "Osservazioni: on some less used words",
-   "heading": 354,
-   "start": 355,
-   "end": 391,
+   "heading": 356,
+   "start": 357,
+   "end": 393,
    "words": 2657
   }
  ],

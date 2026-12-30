@@ -9699,4 +9699,18 @@ WORKS = {
    ('48-the-vigilance-and-care-necessary-in-the-practice-of', 'XLVII', 'The Vigilance and Care Necessary in the Practice of Virtue', ('CHAPTER XLVII.', 'THE VIGILANCE AND CARE NECESSARY IN THE PRACTICE OF VIRTUE.'), 'SINCE the rule of life which we have proposed', 'Phil. i. 10. ‖ Epist. 25.]'),
    ('49-the-courage-necessary-in-the-practice-of-virtue', 'XLVIII', 'The Courage Necessary in the Practice of Virtue', ('CHAPTER XLVIII.', 'THE COURAGE NECESSARY IN THE PRACTICE OF VIRTUE.'), 'Section I.', '38. † St. Luke ix. 23.]'),
   ]),
+ 'plotinus-nature-of-the-soul-mackenna': dict(edition='ia-onnatureofsoulbe0003plot', kind='ch', noun='Tractate', nouns='Tractates',
+  start_after='THE FOURTH ENNEAD',
+  parts=[
+   ('01-on-the-essence-of-the-soul-i', 'I', 'Tractate I: On the Essence of the Soul (I)', ('FIRST TRACTATE', 'On the Essence of the Soul (I)'), 'In the Intellectual Kosmos dwells Authentic Essence, with the Intellectual-Principle', 'as being effective in every part.'),
+   ('02-on-the-essence-of-the-soul-ii', 'II', 'Tractate II: On the Essence of the Soul (II)', ('SECOND TRACTATE', 'On the Essence of the Soul (II)'), 'In our attempt to elucidate the Essence of the soul,', 'many; the Supreme is exclusively one.'),
+   ('03-problems-of-the-soul-i', 'III', 'Tractate III: Problems of the Soul (I)', ('THIRD TRACTATE', 'Problems of the Soul (I)'), 'The soul: what dubious questions concerning it admit of solution,', 'which the combatants are the wise.'),
+   ('04-problems-of-the-soul-ii', 'IV', 'Tractate IV: Problems of the Soul (II)', ('FOURTH TRACTATE', 'Problems of the Soul (II)'), 'What, then, will be the Soul’s discourse, what its memories', 'he shall be weakly no longer.'),
+   ('05-problems-of-the-soul-iii', 'V', 'Tractate V: Problems of the Soul (III)', ('FIFTH TRACTATE', 'Problems of the Soul (III)', '(Also entitled ON Sight)'), 'We undertook to discuss the question whether sight is possible', 'a thesis cancels its own propositions.'),
+   ('06-perception-and-memory', 'VI', 'Tractate VI: Perception and Memory', ('SIXTH TRACTATE', 'Perception and Memory'), 'Perceptions are no imprints, we have said, are not to', 'those to whom it is corporeal.'),
+   ('07-the-immortality-of-the-soul', 'VII', 'Tractate VII: The Immortality of the Soul', ('SEVENTH TRACTATE', 'The Immortality of the Soul'), 'Whether every human being is immortal or we are wholly', 'too, have not ceased to be.'),
+   ('08-the-souls-descent-into-body', 'VIII', 'Tractate VIII: The Soul’s Descent Into Body', ('EIGHTH TRACTATE', 'The Soul’s Descent Into Body'), '1.', 'but holds its own even way.'),
+   ('09-are-all-souls-one', 'IX', 'Tractate IX: Are all Souls One?', ('NINTH TRACTATE', 'Are all Souls One?'), '1.', 'all stands out clear and separate.'),
+   ('10-acknowledgement', 'Acknowledgement', 'Acknowledgement', 'ACKNOWLEDGEMENT', 'The translator desires to acknowledge the generous help afforded him', 'of the rendering as a whole.'),
+  ]),
 }

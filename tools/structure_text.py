@@ -250,6 +250,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
                   ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft-r2'),
                   ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
+                  ('plotinus-nature-of-the-soul-mackenna', 'ia-onnatureofsoulbe0003plot'),
                   ('hannay-wisdom-of-the-desert', 'ia-wisdomofdesert00birmrich'),
                   ('roper-life-of-sir-thomas-more', 'ia-lifeofsirthomasm00ropeuoft'),
                   ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-onnatureofsoulbe0003plot",
+   "url": "https://bibliothecacatholica.com/downloads/epub/plotinus-nature-of-the-soul-mackenna-ia-onnatureofsoulbe0003plot.2e597ac37019.epub"
+  },
+  "fringe": false,
+  "slug": "plotinus-nature-of-the-soul-mackenna-ia-onnatureofsoulbe0003plot.2e597ac37019",
+  "title": "On the Nature of the Soul (the Fourth Ennead)",
+  "author": "Plotinus",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-onnatureofsoulbe0003plot (data/library.json)",
+  "readGate": "hosted",
+  "workId": "plotinus-nature-of-the-soul-mackenna",
+  "editionId": "ia-onnatureofsoulbe0003plot",
+  "hostedEditionId": "ia-onnatureofsoulbe0003plot",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/plotinus-nature-of-the-soul-mackenna-ia-onnatureofsoulbe0003plot.2e597ac37019.epub",
+    "bytes": 404592,
+    "sha256": "2e597ac37019819aef0e647700164023b91a579add3e2f364bb0f3ccd633be9c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/plotinus-nature-of-the-soul-mackenna-ia-onnatureofsoulbe0003plot.2e597ac37019.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/plotinus-nature-of-the-soul-mackenna-ia-onnatureofsoulbe0003plot.2e597ac37019.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 404592,
+     "sha256": "2e597ac37019819aef0e647700164023b91a579add3e2f364bb0f3ccd633be9c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 790,
+  "batch": "batch-1"
+ },
+ "seq": 839
+}

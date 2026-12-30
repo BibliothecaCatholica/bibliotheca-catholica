@@ -1,0 +1,1335 @@
+{
+ "id": "ia-onnatureofsoulbe0003plot",
+ "kind": "ocr-transcription",
+ "title": "Plotinus, On the Nature of the Soul (Ennead IV), tr. MacKenna, vol. III",
+ "author": "Plotinus",
+ "rights": "Public domain in the USA. First published 1924; the scanned printing is of 1924.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "onnatureofsoulbe0003plot",
+   "url": "https://archive.org/details/onnatureofsoulbe0003plot",
+   "year": 1924,
+   "publisher": "London : The Medici Society, Limited",
+   "ocr": "onnatureofsoulbe0003plot_djvu.xml",
+   "ocrSha256": "81070b0e0e2d38bbee05366506ce54a6d38cae9b57c1c4d0f974340332d59aa0",
+   "leaves": [
+    0,
+    177
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 5691,
+     "tesseract": 9
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (9 of 5700 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 59003,
+ "unknownWords": 276,
+ "readRate": 0.9953,
+ "flaggedBlocks": 187,
+ "flagged": [
+  {
+   "block": 6,
+   "words": [
+    "partible"
+   ]
+  },
+  {
+   "block": 10,
+   "words": [
+    "partible",
+    "impartible",
+    "partibility;"
+   ]
+  },
+  {
+   "block": 13,
+   "words": [
+    "entelechy,"
+   ]
+  },
+  {
+   "block": 17,
+   "words": [
+    "impartible;"
+   ]
+  },
+  {
+   "block": 18,
+   "words": [
+    "partibility."
+   ]
+  },
+  {
+   "block": 19,
+   "words": [
+    "outgo",
+    "partible;"
+   ]
+  },
+  {
+   "block": 21,
+   "words": [
+    "impartible,",
+    "entrant"
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "partible"
+   ]
+  },
+  {
+   "block": 35,
+   "words": [
+    "allocating"
+   ]
+  },
+  {
+   "block": 37,
+   "words": [
+    "ensouled;"
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "impartible.",
+    "impartible"
+   ]
+  },
+  {
+   "block": 40,
+   "words": [
+    "impartible,"
+   ]
+  },
+  {
+   "block": 47,
+   "words": [
+    "intellection."
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "ensouled,",
+    "unensouled,”",
+    "unensouled."
+   ]
+  },
+  {
+   "block": 51,
+   "words": [
+    "kosmic",
+    "ensouled"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "entireties;"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "(kosmic"
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "entrant"
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "Uniate,"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "Philebus"
+   ]
+  },
+  {
+   "block": 101,
+   "words": [
+    "Phaedrus,"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "entrained",
+    "kosmic"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "Kosmic"
+   ]
+  },
+  {
+   "block": 104,
+   "words": [
+    "entrant"
+   ]
+  },
+  {
+   "block": 108,
+   "words": [
+    "Uniate",
+    "perfectionment"
+   ]
+  },
+  {
+   "block": 114,
+   "words": [
+    "vegeta"
+   ]
+  },
+  {
+   "block": 115,
+   "words": [
+    "ensouled",
+    "ensouling"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "metensomatosis—",
+    "metensomatosis,",
+    "habitacle"
+   ]
+  },
+  {
+   "block": 121,
+   "words": [
+    "ensoulment/’",
+    "unensouled,"
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "ensouled,"
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "egression",
+    "kosmic"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "(kosmic)"
+   ]
+  },
+  {
+   "block": 132,
+   "words": [
+    "outgo"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "perdurably",
+    "kosmic"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 145,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "Ineluctable,",
+    "Kosmic"
+   ]
+  },
+  {
+   "block": 153,
+   "words": [
+    "ensoul.",
+    "Hephaistos",
+    "Epimetheus,"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "sequents",
+    "unshakeably"
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "descendent"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "sequents:"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "ensouled,"
+   ]
+  },
+  {
+   "block": 174,
+   "words": [
+    "forthright"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Daimones)"
+   ]
+  },
+  {
+   "block": 178,
+   "words": [
+    "sequent"
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "partible,"
+   ]
+  },
+  {
+   "block": 182,
+   "words": [
+    "participant"
+   ]
+  },
+  {
+   "block": 183,
+   "words": [
+    "conjoint",
+    "participant"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "unensouled."
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "ensouled,",
+    "perdurable."
+   ]
+  },
+  {
+   "block": 217,
+   "words": [
+    "Reason-Prin-ciple",
+    "allocated"
+   ]
+  },
+  {
+   "block": 219,
+   "words": [
+    "allocated"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "ineluctable,"
+   ]
+  },
+  {
+   "block": 231,
+   "words": [
+    "sequent;",
+    "intellection"
+   ]
+  },
+  {
+   "block": 232,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 234,
+   "words": [
+    "self-intellections",
+    "intellections",
+    "Intellection)"
+   ]
+  },
+  {
+   "block": 236,
+   "words": [
+    "Anamnesis)"
+   ]
+  },
+  {
+   "block": 237,
+   "words": [
+    "Couplement,"
+   ]
+  },
+  {
+   "block": 238,
+   "words": [
+    "Couplement;"
+   ]
+  },
+  {
+   "block": 240,
+   "words": [
+    "Couplement"
+   ]
+  },
+  {
+   "block": 241,
+   "words": [
+    "Couplement,"
+   ]
+  },
+  {
+   "block": 242,
+   "words": [
+    "Couplement,",
+    "Couplement"
+   ]
+  },
+  {
+   "block": 243,
+   "words": [
+    "Couplement"
+   ]
+  },
+  {
+   "block": 267,
+   "words": [
+    "percipient"
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "intellection;",
+    "intellection",
+    "intellection",
+    "intellection",
+    "intellections",
+    "sense-percept"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "intellec-tion"
+   ]
+  },
+  {
+   "block": 304,
+   "words": [
+    "intellection"
+   ]
+  },
+  {
+   "block": 305,
+   "words": [
+    "self-intellection",
+    "intellection",
+    "intellection,"
+   ]
+  },
+  {
+   "block": 312,
+   "words": [
+    "upbears"
+   ]
+  },
+  {
+   "block": 336,
+   "words": [
+    "adminis-tration—to"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "ensouled"
+   ]
+  },
+  {
+   "block": 344,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 359,
+   "words": [
+    "cithara"
+   ]
+  },
+  {
+   "block": 365,
+   "words": [
+    "communicator,",
+    "intellection,",
+    "intellection"
+   ]
+  },
+  {
+   "block": 366,
+   "words": [
+    "intellection"
+   ]
+  },
+  {
+   "block": 383,
+   "words": [
+    "conjoint"
+   ]
+  },
+  {
+   "block": 392,
+   "words": [
+    "Conjoint"
+   ]
+  },
+  {
+   "block": 393,
+   "words": [
+    "compost",
+    "demotic"
+   ]
+  },
+  {
+   "block": 396,
+   "words": [
+    "vegetive",
+    "conjoint,"
+   ]
+  },
+  {
+   "block": 399,
+   "words": [
+    "inapt"
+   ]
+  },
+  {
+   "block": 420,
+   "words": [
+    "ensoulment)"
+   ]
+  },
+  {
+   "block": 425,
+   "words": [
+    "conjoint,"
+   ]
+  },
+  {
+   "block": 427,
+   "words": [
+    "intellection:"
+   ]
+  },
+  {
+   "block": 440,
+   "words": [
+    "percipient"
+   ]
+  },
+  {
+   "block": 442,
+   "words": [
+    "ensouled"
+   ]
+  },
+  {
+   "block": 450,
+   "words": [
+    "enlinking,",
+    "enlinkment:"
+   ]
+  },
+  {
+   "block": 459,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 462,
+   "words": [
+    "ensouled,"
+   ]
+  },
+  {
+   "block": 468,
+   "words": [
+    "percipient"
+   ]
+  },
+  {
+   "block": 470,
+   "words": [
+    "Conjoint"
+   ]
+  },
+  {
+   "block": 490,
+   "words": [
+    "entrant"
+   ]
+  },
+  {
+   "block": 493,
+   "words": [
+    "sperm"
+   ]
+  },
+  {
+   "block": 504,
+   "words": [
+    "kosmic"
+   ]
+  },
+  {
+   "block": 512,
+   "words": [
+    "temple-strippers,"
+   ]
+  },
+  {
+   "block": 515,
+   "words": [
+    "participant"
+   ]
+  },
+  {
+   "block": 517,
+   "words": [
+    "talon,"
+   ]
+  },
+  {
+   "block": 523,
+   "words": [
+    "executant"
+   ]
+  },
+  {
+   "block": 539,
+   "words": [
+    "causative"
+   ]
+  },
+  {
+   "block": 541,
+   "words": [
+    "contributory"
+   ]
+  },
+  {
+   "block": 545,
+   "words": [
+    "groupments,",
+    "groupment",
+    "groupment"
+   ]
+  },
+  {
+   "block": 549,
+   "words": [
+    "untellably"
+   ]
+  },
+  {
+   "block": 551,
+   "words": [
+    "ensouled"
+   ]
+  },
+  {
+   "block": 554,
+   "words": [
+    "ensouled",
+    "productivity"
+   ]
+  },
+  {
+   "block": 555,
+   "words": [
+    "propagative"
+   ]
+  },
+  {
+   "block": 558,
+   "words": [
+    "contributory"
+   ]
+  },
+  {
+   "block": 560,
+   "words": [
+    "participant."
+   ]
+  },
+  {
+   "block": 562,
+   "words": [
+    "(Spermatic",
+    "spermatic",
+    "reasonless)"
+   ]
+  },
+  {
+   "block": 563,
+   "words": [
+    "automatism."
+   ]
+  },
+  {
+   "block": 564,
+   "words": [
+    "sequent"
+   ]
+  },
+  {
+   "block": 570,
+   "words": [
+    "mage",
+    "ensorcellations"
+   ]
+  },
+  {
+   "block": 571,
+   "words": [
+    "mage",
+    "standground,"
+   ]
+  },
+  {
+   "block": 572,
+   "words": [
+    "reasonless"
+   ]
+  },
+  {
+   "block": 577,
+   "words": [
+    "purvey",
+    "purveys",
+    "purveys",
+    "ineluctable"
+   ]
+  },
+  {
+   "block": 578,
+   "words": [
+    "impassivity."
+   ]
+  },
+  {
+   "block": 581,
+   "words": [
+    "philtre-spells?"
+   ]
+  },
+  {
+   "block": 582,
+   "words": [
+    "Philtre-Love,"
+   ]
+  },
+  {
+   "block": 584,
+   "words": [
+    "Daimones,"
+   ]
+  },
+  {
+   "block": 585,
+   "words": [
+    "Erechtheus",
+    "philtre."
+   ]
+  },
+  {
+   "block": 595,
+   "words": [
+    "daemonic",
+    "purvey"
+   ]
+  },
+  {
+   "block": 615,
+   "words": [
+    "intervenient"
+   ]
+  },
+  {
+   "block": 616,
+   "words": [
+    "intervenient,",
+    "intervenient"
+   ]
+  },
+  {
+   "block": 617,
+   "words": [
+    "amenability"
+   ]
+  },
+  {
+   "block": 619,
+   "words": [
+    "upthrust",
+    "propulsion;"
+   ]
+  },
+  {
+   "block": 621,
+   "words": [
+    "outstreaming"
+   ]
+  },
+  {
+   "block": 630,
+   "words": [
+    "intervenient."
+   ]
+  },
+  {
+   "block": 631,
+   "words": [
+    "intervenient:",
+    "intervenient,"
+   ]
+  },
+  {
+   "block": 633,
+   "words": [
+    "intervenient",
+    "ensouled,"
+   ]
+  },
+  {
+   "block": 635,
+   "words": [
+    "intervenient;",
+    "intervenient"
+   ]
+  },
+  {
+   "block": 638,
+   "words": [
+    "intervenient,"
+   ]
+  },
+  {
+   "block": 640,
+   "words": [
+    "intervenient)",
+    "percipient",
+    "tussle:",
+    "intervenient."
+   ]
+  },
+  {
+   "block": 641,
+   "words": [
+    "intervenient;",
+    "intervenient"
+   ]
+  },
+  {
+   "block": 642,
+   "words": [
+    "intervenient"
+   ]
+  },
+  {
+   "block": 645,
+   "words": [
+    "intervenient",
+    "intervenient,"
+   ]
+  },
+  {
+   "block": 646,
+   "words": [
+    "intervenient"
+   ]
+  },
+  {
+   "block": 667,
+   "words": [
+    "wellspring"
+   ]
+  },
+  {
+   "block": 681,
+   "words": [
+    "percipients"
+   ]
+  },
+  {
+   "block": 689,
+   "words": [
+    "causative"
+   ]
+  },
+  {
+   "block": 710,
+   "words": [
+    "latency"
+   ]
+  },
+  {
+   "block": 717,
+   "words": [
+    "memorised"
+   ]
+  },
+  {
+   "block": 722,
+   "words": [
+    "readied"
+   ]
+  },
+  {
+   "block": 748,
+   "words": [
+    "conjoint"
+   ]
+  },
+  {
+   "block": 763,
+   "words": [
+    "participant"
+   ]
+  },
+  {
+   "block": 771,
+   "words": [
+    "sperm"
+   ]
+  },
+  {
+   "block": 774,
+   "words": [
+    "percipient"
+   ]
+  },
+  {
+   "block": 777,
+   "words": [
+    "sense-impres-sions"
+   ]
+  },
+  {
+   "block": 780,
+   "words": [
+    "partless"
+   ]
+  },
+  {
+   "block": 783,
+   "words": [
+    "inter-venient"
+   ]
+  },
+  {
+   "block": 792,
+   "words": [
+    "intellection",
+    "intellection",
+    "intellection",
+    "intellections",
+    "partless",
+    "partless",
+    "intellections",
+    "intellection"
+   ],
+   "n": 9
+  },
+  {
+   "block": 793,
+   "words": [
+    "partless",
+    "partless"
+   ]
+  },
+  {
+   "block": 794,
+   "words": [
+    "(Sophrosyne),"
+   ]
+  },
+  {
+   "block": 795,
+   "words": [
+    "perdurable:"
+   ]
+  },
+  {
+   "block": 797,
+   "words": [
+    "intellection,"
+   ]
+  },
+  {
+   "block": 802,
+   "words": [
+    "permeation",
+    "admixing."
+   ]
+  },
+  {
+   "block": 803,
+   "words": [
+    "admixing"
+   ]
+  },
+  {
+   "block": 808,
+   "words": [
+    "intellection"
+   ]
+  },
+  {
+   "block": 809,
+   "words": [
+    "actualised",
+    "actualisation"
+   ]
+  },
+  {
+   "block": 816,
+   "words": [
+    "ensouled,"
+   ]
+  },
+  {
+   "block": 818,
+   "words": [
+    "Entelechy,"
+   ]
+  },
+  {
+   "block": 819,
+   "words": [
+    "Conjoint",
+    "ensouled"
+   ]
+  },
+  {
+   "block": 820,
+   "words": [
+    "injected",
+    "Entelechy",
+    "Emtelechy,",
+    "Entelechy-Soul)",
+    "intellection",
+    "Entelechy"
+   ]
+  },
+  {
+   "block": 821,
+   "words": [
+    "msut",
+    "Entelechy",
+    "Entelechy."
+   ]
+  },
+  {
+   "block": 822,
+   "words": [
+    "Entelechy",
+    "Entelechy."
+   ]
+  },
+  {
+   "block": 823,
+   "words": [
+    "Entelechy",
+    "partwise",
+    "partible"
+   ]
+  },
+  {
+   "block": 824,
+   "words": [
+    "Entelechy",
+    "metasomatosis."
+   ]
+  },
+  {
+   "block": 830,
+   "words": [
+    "perdurable."
+   ]
+  },
+  {
+   "block": 838,
+   "words": [
+    "intellection"
+   ]
+  },
+  {
+   "block": 852,
+   "words": [
+    "intellection"
+   ]
+  },
+  {
+   "block": 854,
+   "words": [
+    "groupment,"
+   ]
+  },
+  {
+   "block": 862,
+   "words": [
+    "accruement,",
+    "Intellectual-Prin-ciple,",
+    "penetrant"
+   ]
+  },
+  {
+   "block": 873,
+   "words": [
+    "self-encentered;",
+    "intellection"
+   ]
+  },
+  {
+   "block": 879,
+   "words": [
+    "enchainment,"
+   ]
+  },
+  {
+   "block": 880,
+   "words": [
+    "Phaidros"
+   ]
+  },
+  {
+   "block": 887,
+   "words": [
+    "deedless"
+   ]
+  },
+  {
+   "block": 894,
+   "words": [
+    "impassivity"
+   ]
+  },
+  {
+   "block": 895,
+   "words": [
+    "Intellection,"
+   ]
+  },
+  {
+   "block": 897,
+   "words": [
+    "intellection:"
+   ]
+  },
+  {
+   "block": 898,
+   "words": [
+    "intellection;"
+   ]
+  },
+  {
+   "block": 900,
+   "words": [
+    "worldful"
+   ]
+  },
+  {
+   "block": 902,
+   "words": [
+    "encavemment,"
+   ]
+  },
+  {
+   "block": 907,
+   "words": [
+    "Empedoclean"
+   ]
+  },
+  {
+   "block": 910,
+   "words": [
+    "Tolma),",
+    "daimons."
+   ]
+  },
+  {
+   "block": 914,
+   "words": [
+    "indis-cemibly"
+   ]
+  },
+  {
+   "block": 926,
+   "words": [
+    "ministrance",
+    "labourless"
+   ]
+  },
+  {
+   "block": 946,
+   "words": [
+    "participant"
+   ]
+  },
+  {
+   "block": 964,
+   "words": [
+    "Conjoint."
+   ]
+  },
+  {
+   "block": 973,
+   "words": [
+    "divagation."
+   ]
+  }
+ ],
+ "corrections": 4,
+ "correctionList": [
+  {
+   "ocr": "traction",
+   "reading": "fraction"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "traction",
+   "reading": "fraction"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  }
+ ],
+ "text": "data/texts/ia-onnatureofsoulbe0003plot.txt",
+ "sha256": "a5bdd96601c0fbc65d1aacfce0c0cc33fd1ee0717eda1b89e3c52b673523bfce",
+ "checked": "2026-12-28",
+ "readGate": {
+  "gate": 0.995,
+  "words": 59003,
+  "unknown": 276,
+  "readRate": 0.9953,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5691,
+   "tesseract": 9
+  },
+  "scripts": {
+   "latin": {
+    "words": 59003,
+    "unread": 276,
+    "readRate": 0.9953
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 59003,
+    "unread": 276,
+    "readByList": 0,
+    "readRate": 0.9953
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt"
+  ],
+  "leavesScored": [
+   0,
+   177
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-28"
+ },
+ "note": "classics cl-plo3: 1924. Classics shelf, group 1. PC order: behind Aristotle and Plato. English side first; the facing Latin/Greek is kept for the Reading/Academic parallel view later.",
+ "cleaned": {
+  "log": "docs/research/plotinus-soul-2026-12/ia-onnatureofsoulbe0003plot.cleanlog.json",
+  "date": "2026-12-30",
+  "note": "Front matter, library stamps, running heads and stray page numbers cut; section numbers, 6 words and the missing Third and Sixth Tractate headings corrected or restored from the page images; 13 page-turn joins; ten pages read in full against the scan."
+ }
+}

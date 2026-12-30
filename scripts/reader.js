@@ -231,7 +231,7 @@ function enhance(ctx){
  // Focus requests (Go to from the notes panel) and anchors
  var want=null;try{want=sessionStorage.getItem('bc-hl-focus');sessionStorage.removeItem('bc-hl-focus')}catch(err){}
  if(want){var m=article.querySelector('mark[data-id="'+want+'"]');if(m)setTimeout(function(){flash(m)},60)}
- else if(ctx.anchor!=null){var t=document.getElementById('reading-p-'+Number(ctx.anchor));if(t)settleScroll(function(){t.scrollIntoView({block:'start'})})}
+ else if(ctx.anchor!=null){var t=document.getElementById('reading-p-'+Number(ctx.anchor));if(t){settleScroll(function(){t.scrollIntoView({block:'start'})});t.classList.add('hl-flash');setTimeout(function(){t.classList.remove('hl-flash')},2600)}}
  else settleScroll(function(){window.scrollTo(0,0)});
  watchPlace(e);
  if(UI.panelOpen&&UI.panelFor===e.id)showPanel(false);else hidePanel(false);

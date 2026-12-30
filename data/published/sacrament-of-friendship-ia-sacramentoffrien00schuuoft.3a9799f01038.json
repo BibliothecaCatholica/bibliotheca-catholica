@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-sacramentoffrien00schuuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/sacrament-of-friendship-ia-sacramentoffrien00schuuoft.3a9799f01038.epub"
+  },
+  "fringe": false,
+  "slug": "sacrament-of-friendship-ia-sacramentoffrien00schuuoft.3a9799f01038",
+  "title": "The Sacrament of Friendship",
+  "author": "Henry C. Schuyler",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-sacramentoffrien00schuuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "sacrament-of-friendship",
+  "editionId": "ia-sacramentoffrien00schuuoft",
+  "hostedEditionId": "ia-sacramentoffrien00schuuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/sacrament-of-friendship-ia-sacramentoffrien00schuuoft.3a9799f01038.epub",
+    "bytes": 250504,
+    "sha256": "3a9799f01038aff7d8ee653d17775278d34ba5e944f6fbf1e52f410dcf497e40",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/sacrament-of-friendship-ia-sacramentoffrien00schuuoft.3a9799f01038.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/sacrament-of-friendship-ia-sacramentoffrien00schuuoft.3a9799f01038.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 250504,
+     "sha256": "3a9799f01038aff7d8ee653d17775278d34ba5e944f6fbf1e52f410dcf497e40",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 813,
+  "batch": "batch-1"
+ },
+ "seq": 863
+}

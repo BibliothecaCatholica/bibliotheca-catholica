@@ -3061,3 +3061,16 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
  .ch-layout>.ch-toc{position:sticky;top:calc(var(--hdr,78px) + 48px);align-self:start;max-height:calc(100vh - var(--hdr,78px) - 60px);overflow:auto;padding-top:20px;scrollbar-width:thin;overscroll-behavior:contain}
 }
 @media(max-width:760px){.ch-bar{top:var(--hdr,66px)}}
+
+/* Saints page wall of paintings (Dec 30 2026): large pictures in columns, no captions; a name appears on hover or keyboard focus only. */
+.saint-wall-band{background:#170a0e;margin:var(--s-5,1.5rem) calc(50% - 50vw) 0;padding:14px}
+.saint-wall{list-style:none;margin:0 auto;padding:0;max-width:1180px;column-count:4;column-gap:14px}
+.sw-t{break-inside:avoid;margin:0 0 14px}
+.sw-t a{display:block;position:relative;overflow:hidden;border-radius:3px;background:#1e1015;text-decoration:none;border:0}
+.sw-t img{display:block;width:100%;height:auto}
+.sw-n{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font:600 17px/1.2 var(--serif);color:#f6ecd6;background:linear-gradient(transparent,rgba(23,10,14,.82));opacity:0;transition:opacity .25s}
+@media(hover:hover){.sw-t a:hover .sw-n{opacity:1}}
+.sw-t a:focus-visible{outline:2px solid var(--gold2,#d9b45a);outline-offset:2px}.sw-t a:focus-visible .sw-n{opacity:1}
+@media(max-width:1000px){.saint-wall{column-count:3}}
+@media(max-width:640px){.saint-wall-band{padding:8px}.saint-wall{column-count:2;column-gap:8px}.sw-t{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){.sw-n{transition:none}}

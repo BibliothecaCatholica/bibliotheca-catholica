@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='528fb2fb1d';
+  var VER='365d144895';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -90,9 +90,9 @@
       ['#/saints/about','i','Sources & method','Where every date and status comes from, calendars explained, and our rights rules.','']];
     /* Polish pass 7 (December 10, 2026): one line of ways in (no captions) and four saints to begin with; the full list is A to Z. */
     h+='<p class="saint-ways-row" aria-label="Ways into the saints">'+tiles.map(function(x){return '<a href="'+x[0]+'">'+esc(x[2])+'</a>'}).join(' · ')+'</p>';
-    /* Polish pass 8: the saints with large public-domain portraits (assets/home-portraits, 600 px or more) are the featured gallery. */
-    var begin=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman','bede-the-venerable','catherine-of-siena'].map(function(i){return D.byId[i]}).filter(Boolean);
-    h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-gallery">'+begin.map(function(s){return '<li><a class="sg-arch" href="'+href(s)+'" aria-hidden="true" tabindex="-1"><img src="/assets/home-portraits/'+s.id+'.webp" width="600" height="840" loading="lazy" decoding="async" alt=""></a><p class="sg-n"><a href="'+href(s)+'">'+esc(s.name)+'</a></p><p class="sg-d">'+esc(years(s))+'</p></li>'}).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
+    /* Dec 30 2026 (Micah: "almost like being inside a church"): the saints with paintings are a wall of large pictures, no captions
+       (credits are on the credits page). A name shows on hover or focus only. Tiles are 520 px wide and lazy, so the page stays light on phones. */
+    h+='<div class="saint-wall-band"><ul class="saint-wall" aria-label="Paintings of the saints">'+(D.wall||[]).map(function(t,i){var s=D.byId[t.id];if(!s)return '';return '<li class="sw-t"><a href="'+href(s)+'" aria-label="'+esc(s.name)+'"><img src="/assets/saint-wall/'+t.img+'" width="'+t.w+'" height="'+t.h+'" alt=""'+(i<4?' fetchpriority="high"':' loading="lazy"')+' decoding="async"><span class="sw-n" aria-hidden="true">'+esc(s.name)+'</span></a></li>'}).join('')+'</ul></div><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
     render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
   /* Patron index: every patronage line on a saint page (from the saints calendar facts), grouped A to Z by what it is for. */

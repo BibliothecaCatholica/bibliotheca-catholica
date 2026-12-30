@@ -168,6 +168,41 @@ function decorate(article,ctx){
   b.addEventListener('click',function(ev){ev.preventDefault();var info=ctx.info(n);if(info&&!info.quote)info.quote=qText;if(info&&info.para==null)info.para=n;open(b,info)});p.appendChild(b);
  });
 }
+/* "Spotted a mistake?" (December 30, 2026): a small form that needs no account. It opens already holding the book, the part, the
+   edition, the page address and the words the reader had selected, so the reader only types the correction. It sends exactly those
+   fields, plus a contact line only if the reader types one, to /api/mistake (functions/api/mistake.js). No cookie, no address stored. */
+var SPOT={sel:'',box:null};
+function spotWatch(article){
+ if(!document.addEventListener)return;
+ document.addEventListener('selectionchange',function(){var s=document.getSelection&&document.getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;
+  var n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentNode);if(n&&article.contains(n))SPOT.sel=s.toString().replace(/\s+/g,' ').trim().slice(0,600)})}
+function spotBox(){
+ if(SPOT.box)return SPOT.box;
+ var m=document.createElement('div');m.className='spot-box';m.hidden=true;m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-labelledby','spot-h');
+ m.innerHTML='<form class="spot-card" novalidate><h2 id="spot-h">Spotted a mistake?</h2><p class="spot-where small"></p>'
+  +'<label>The words as they stand<textarea name="words" rows="2" maxlength="600"></textarea></label>'
+  +'<label>What they should say<textarea name="fix" rows="3" maxlength="1200" required></textarea></label>'
+  +'<label class="spot-opt">If you would like an answer, how to reach you (optional)<input name="contact" maxlength="200" autocomplete="off"></label>'
+  +'<input class="spot-trap" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
+  +'<p class="small spot-keep">We keep only what is on this form, to fix the text, and delete it after 180 days. No account, cookie or address is stored.</p>'
+  +'<p class="spot-status small" role="status"></p><div class="spot-acts"><button type="submit" class="btn">Send</button><button type="button" class="spot-x">Close</button></div></form>';
+ m.addEventListener('click',function(ev){if(ev.target===m||ev.target.classList.contains('spot-x'))spotClose()});
+ m.addEventListener('keydown',function(ev){if(ev.key==='Escape')spotClose()});
+ m.querySelector('form').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target,st=f.querySelector('.spot-status'),I=SPOT.info||{};
+  if(!f.fix.value.trim()){st.textContent='Please say what the words should be.';f.fix.focus();return}
+  var b=f.querySelector('button[type=submit]');b.disabled=true;st.textContent='Sending\u2026';
+  fetch('/api/mistake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({work:I.workId||'',edition:I.editionId||'',title:I.title||'',part:I.part||'',label:I.edition||'',url:I.url||'',words:f.words.value,fix:f.fix.value,contact:f.contact.value,site:f.site.value})})
+   .then(function(r){if(!r.ok)throw 0;f.fix.value='';st.textContent='Thank you. A person will check the page against the scan before anything changes.';b.disabled=false})
+   .catch(function(){st.textContent='That did not send. Please try again in a little while.';b.disabled=false})});
+ document.body.appendChild(m);SPOT.box=m;return m;
+}
+function spotClose(){var m=SPOT.box;if(!m||m.hidden)return;m.hidden=true;if(SPOT.from&&document.body.contains(SPOT.from))SPOT.from.focus()}
+function spot(info,from,words){
+ var m=spotBox(),f=m.querySelector('form');SPOT.info=info;SPOT.from=from||null;
+ m.querySelector('.spot-where').textContent=[info.title,info.part].filter(Boolean).join(' \u00b7 ');
+ f.words.value=words||SPOT.sel||'';f.fix.value='';f.querySelector('.spot-status').textContent='';f.querySelector('button[type=submit]').disabled=false;
+ m.hidden=false;(f.words.value?f.fix:f.words).focus({preventScroll:true});
+}
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
 function staticPage(){
  var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset;
@@ -175,6 +210,10 @@ function staticPage(){
  var toc=document.querySelector('.ch-toc'),here=toc&&toc.querySelector('a[aria-current="page"]');
  if(here&&toc.scrollHeight>toc.clientHeight){var tr=toc.getBoundingClientRect(),hr=here.getBoundingClientRect();toc.scrollTop+=hr.top-tr.top-toc.clientHeight/3}
  art.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
+ spotWatch(art);
+ var inf={workId:d.citeWork,editionId:d.citeEditionId||'',author:d.citeAuthor,title:d.citeTitle,part:d.citePart,edition:d.citeEdition,url:SITE+location.pathname};
+ if(!document.querySelector('.spot-line')){var q=document.createElement('p');q.className='spot-line small';q.innerHTML='<button type="button" class="spot-open">Spotted a mistake?</button>';
+  art.parentNode.insertBefore(q,art.nextSibling);q.firstChild.addEventListener('click',function(){spot(inf,q.firstChild)})}
  var tr=d.citeTranslators?d.citeTranslators.split('|'):[];
  decorate(art,{info:function(n){return {author:d.citeAuthor,title:d.citeTitle,translators:tr,part:d.citePart,edition:d.citeEdition,url:SITE+location.pathname+'#reading-p-'+n}}});
 }
@@ -184,7 +223,7 @@ function reader(article,w,e){
  decorate(article,{info:function(n){var x=parts.filter(function(p){return n>=p[3]&&n<=p[4]})[0];
   return {author:w.author,title:w.title,translators:translators(e.contributors),part:partLabel(x,noun),edition:e.editionCredit||e.label,url:paragraphUrl(w.id,e.id,n,parts,kind)}}});
 }
-var api={citation:citation,citationMLA:citationMLA,quoteWithCitation:quoteWithCitation,renderQuoteCard:renderQuoteCard,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage};
+var api={citation:citation,citationMLA:citationMLA,quoteWithCitation:quoteWithCitation,renderQuoteCard:renderQuoteCard,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage,spot:spot,spotWatch:spotWatch};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BCCite=api;
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',staticPage);else staticPage()}

@@ -136,6 +136,8 @@ def resolve(subjects=None):
                 q = _span_to(B[k], en['passage'], en['to'], en.get('exact')) if (k is not None and en.get('to')) else (_sentence(B[k], en['passage']) if k is not None else None)
                 if q and B[k].lstrip()[:1].islower() and not q.startswith('\u2026'):
                     q = '\u2026 ' + q   # the paragraph opens mid-sentence (a page break in the scan), so the quotation does too
+                for a, b in en.get('fix', []):
+                    q = q.replace(a, b) if q else q   # a line-break hyphen the printing does not have (checked on the page image)
                 if not q:
                     problems.append((s['id'], 'passage %r not in %s' % (en['passage'], part)))
                     continue
@@ -209,7 +211,35 @@ def body():
             '<div class="sg-body"><nav class="sg-nav" aria-label="Subjects">' + nav + '</nav>' + secs +
             '<p class="small sg-note">Quoted words are the hosted text. Subjects are chosen by hand; a canon that is not listed may still touch the subject. '
             'The Second Vatican Council is linked on <a href="/councils/">the councils page</a>, not hosted here. '
+            '<a href="/magisterium/trinity/">The Trinity, in its own page</a> '
             '<a href="/councils/">All twenty-one councils</a></p></div>')
+
+
+# --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
+PAGE_TITLE = 'The Trinity'
+PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, each linked to its place in our hosted text.'
+PAGE_CREDIT = 'Hendrik van Balen, The Trinity, about 1620. The Cleveland Museum of Art (1996.26). CC0.'
+PAGE_ALT = 'The Trinity by Hendrik van Balen: God the Father in gold and red holds the dead Christ, with the dove in a burst of light above and angels bearing the instruments of the Passion.'
+
+
+def page_data(page='trinity'):
+    return json.loads((ROOT / 'data/church-documents.json').read_text(encoding='utf-8'))['pages'][page]
+
+
+def page_problems():
+    return resolve([page_data()])[1]
+
+
+def page_body():
+    res, prob = resolve([page_data()])
+    s, rows = res[0]
+    pic = ('<figure class="cd-hero"><picture>'
+           '<source media="(max-width: 720px)" srcset="/assets/hero/church-trinity-phone-640.webp 640w, /assets/hero/church-trinity-phone-1000.webp 1000w, /assets/hero/church-trinity-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
+           '<img src="/assets/hero/church-trinity-1400.webp" srcset="/assets/hero/church-trinity-640.webp 640w, /assets/hero/church-trinity-1000.webp 1000w, '
+           '/assets/hero/church-trinity-1400.webp 1400w, /assets/hero/church-trinity-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" decoding="async" alt="' + E(PAGE_ALT) + '">'
+           '</picture><figcaption class="art-credit">' + E(PAGE_CREDIT) + ' <a href="/credits/">Image credits</a></figcaption></figure>')
+    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1></div>'
+            '<div class="sg-body"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
 
 
 if __name__ == '__main__':

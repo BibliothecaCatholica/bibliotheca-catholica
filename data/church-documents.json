@@ -1,0 +1,12 @@
+{
+  "note": "Church Documents, one page per teaching. Each stop quotes the hosted words only; nothing is summarised.",
+  "pages": {
+    "trinity": {"id": "trinity", "title": "The Trinity", "desc": "The faith in one God, Father, Son and Holy Spirit, from the Creed of Nicaea to the Roman Catechism.", "order": "date", "entries": [
+      {"work": "seven-ecumenical-councils", "part": "02-first-nicaea-the-creed", "passage": "We believe in one God", "to": "with the Father", "fix": [["consub-stantialem", "consubstantialem"]], "year": 325, "where": "Council of Nicaea I, the Creed"},
+      {"work": "seven-ecumenical-councils", "part": "17-first-constantinople-the-creed-of-the-150-fathers", "passage": "the Holy Ghost, the Lord and Giver-of-Life", "to": "who spake by the prophets", "year": 381, "where": "Council of Constantinople I, the Creed"},
+      {"work": "on-the-trinity-augustine", "part": "07-book-v", "passage": "For as the Father is God, and the Son is God", "to": "but one God", "year": 399, "yearText": "AD 399 to 419", "where": "Augustine, On the Trinity, Book V"},
+      {"work": "seven-ecumenical-councils", "part": "41-second-constantinople-the-sentence-and-capitula", "passage": "If anyone shall not confess that the nature or essence", "to": "let him be anathema", "exact": true, "year": 553, "where": "Council of Constantinople II, the Capitula"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "passage": "We firmly believe and openly confess", "to": "always without beginning and end", "year": 1215, "where": "Fourth Lateran Council, canon 1"},
+      {"work": "catechism-of-the-council-of-trent", "part": "01-on-the-twelve-articles-of-the-creed", "passage": "But in the one substance of the Divinity", "to": "trinity of one substance", "year": 1566, "where": "The Roman Catechism, the Creed"}]}
+  }
+}

@@ -1292,7 +1292,7 @@ def main():
     # Museum Editions preview (tools/museum_editions.py, data/museum-editions.json): static pages only
     mlibw={w['id']:w for w in lib['works']}
     if museum_editions.load():
-        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from an open-access museum painting, a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
+        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from a museum painting (one exception is noted), a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
         for m in museum_editions.load():
             mw=mlibw[m['workId']]
             ah=m['art']['holder'].split(',')[0]
@@ -1300,6 +1300,7 @@ def main():
                 mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover, a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+            if m['art'].get('unsourced'):mdesc=mw['title']+' by '+mw['author']+': the same text with a cover picture whose artist is unknown, a museum plate, a title page, and a free printable card.'
             out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():

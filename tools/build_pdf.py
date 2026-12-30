@@ -124,6 +124,8 @@ def build(edition, out_dir, full_notice=False):
         b = re.sub(r'<p class="reading-heading">(\s*contents\s*)</p>', r'<p class="reading-heading toc-head">\1</p>', b, flags=re.I)
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
+    if 'class="fnref"' in ''.join(parts):  # linked notes (open-access books): the link keeps the text's colour
+        css += 'a.fnref,a.fnback{color:inherit;text-decoration:none}'
     if edition in VERSE:
         css += 'p{white-space:pre-line;text-align:left;hyphens:manual}'
     head = '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (lang_code(ed) or 'en', E(title), css)

@@ -516,7 +516,7 @@ def long_date(iso):
     import datetime;d=datetime.date.fromisoformat(iso);return MONTHS[d.month-1]+' '+str(d.day)+', '+str(d.year)
 def part_toc(wid,w,d,k):
     n=len(d['items']);x=d['items'][k]
-    li=''.join('<li><a href="/'+part_path(wid,d,y)+'/"'+(' aria-current="page"' if j==k else '')+'>'+('<span class="ch-toc-n">'+E(y['num'])+'</span>' if d['kind']=='ch' else '')+E(y['title'])+'</a></li>' for j,y in enumerate(d['items']))
+    li=''.join('<li><a href="/'+part_path(wid,d,y)+'/"'+(' aria-current="page"' if j==k else '')+'>'+('<span class="ch-toc-n">'+(E(y['num']) if toc_label(y['num'],y['title'])!=y['title'] and not y['title'].lower().startswith(y['num'].lower()+' ') and not y['title'].lower().startswith('appendix '+y['num'].lower()) else '')+'</span>' if d['kind']=='ch' else '')+E(y['title'])+'</a></li>' for j,y in enumerate(d['items']))
     return ('<nav class="ch-toc" aria-label="'+E(d['nouns'])+' of '+E(w['title'])+'"><p class="ch-toc-bk">'+a('/work/'+wid+'/',w['title'])+'</p><p class="ch-toc-by">'+E(w['author'])+'</p>'
             '<details class="ch-toc-d" open><summary>Contents</summary><ol>'+li+'</ol></details>'
             '<script>if(matchMedia("(max-width: 860px)").matches)document.currentScript.previousElementSibling.open=false</script>'

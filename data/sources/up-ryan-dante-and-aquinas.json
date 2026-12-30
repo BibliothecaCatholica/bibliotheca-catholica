@@ -33,10 +33,10 @@
     "coverIllustration": "Credited to John Took in the imprint; not used. This edition has its own cover."
   },
   "checked": "2026-12-30",
-  "sha256": "c008ce7a92edd5f3256a603219b41b9563ab915ba2b6161cf055ebae826a2612",
+  "sha256": "6ee8cc4b9230e6b10a434b0fd47f75fee0642377c0a5351963b3498a2960ce58",
   "extraction": {
     "tool": "tools/open_access_epub.py",
-    "method": "Text taken from the EPUB's own XHTML in reading order: headings and paragraphs as blocks, note calls as [n], the notes kept after each chapter with their numbers, lines of verse set as one block with line breaks. No OCR, no wording changes. Italics, links, fonts and images are not carried; the EPUB's embedded commercial fonts (Cochin, Palatino) and cover picture are not used.",
+    "method": "Text taken from the EPUB's own XHTML in reading order: headings and paragraphs as blocks, note calls as [n], the notes kept after each chapter with their numbers, lines of verse set as one block with line breaks. No OCR, no wording changes. Italics are kept as the library's _underscore_ marks (shown as italics; a block whose own text has underscores, such as a web address, keeps none); links, fonts and images are not carried; the EPUB's embedded commercial fonts (Cochin, Palatino) and cover picture are not used.",
     "includes": [
       "Title page and imprint with the licence",
       "Foreword by Henrietta Ryan",

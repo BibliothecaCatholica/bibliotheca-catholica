@@ -2175,6 +2175,12 @@ details.tl-century:before{top:23px}
 .reading-text sup.nc{font-size:.62em;line-height:0;vertical-align:super;color:var(--rubric);font-variant-numeric:lining-nums;letter-spacing:0;padding-inline-start:.08em}
 .reading-text sup.nc.sym{font-size:inherit;vertical-align:baseline;line-height:inherit;padding:0}
 .reading-text p.reading-note sup.nc{color:inherit}
+.reading-text a.fnref{color:inherit;text-decoration:none;padding:.3em .18em;margin:-.3em -.1em}
+.reading-text a.fnref:hover,.reading-text a.fnref:focus-visible{color:var(--rubric);text-decoration:underline}
+.reading-text p.reading-note a.fnback{color:var(--rubric);text-decoration:none;font-variant-numeric:lining-nums;padding:.25em .3em .25em 0}
+.reading-text p.reading-note a.fnback:hover,.reading-text p.reading-note a.fnback:focus-visible{text-decoration:underline}
+.reading-text p:not(.reading-note)+p.reading-note{margin-top:1.8em}
+.reading-text p[id^="reading-p-"]{scroll-margin-top:5.5rem}
 .reading-text.orig-breaks .pn{color:inherit;font-weight:inherit}
 .reading-text.orig-breaks sup.nc{font-size:inherit;vertical-align:baseline;color:inherit;padding:0}
 @media print{.reading-text .pn,.reading-text sup.nc{color:#000}}

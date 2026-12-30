@@ -4,7 +4,7 @@ Usage: python3 tools/open_access_epub.py EPUB OUT.txt --title TITLE --header HEA
 
 Blocks follow the EPUB's reading order: headings and paragraphs become blank-line separated blocks; a note call
 becomes "[n]" and each note keeps its number as "[n] text"; consecutive paragraphs whose class starts with a --verse prefix (and has no "ref" in it) form one block
-with a line break between lines. Page-break markers, italics, links, fonts and images are dropped; the words are never
+with a line break between lines. Italics become the library's _underscore_ marks (shown as italics, never as underscores). Page-break markers, links, fonts and images are dropped; the words are never
 changed. Cover pages (a file named cover*) are skipped.
 """
 import argparse
@@ -15,6 +15,8 @@ from urllib.parse import unquote
 from lxml import etree, html
 
 BLOCKS = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'blockquote', 'li'}
+ITALIC_CLASSES = ('up-italic-bodytext', 'italic', 'bolditalic')
+OPEN, CLOSE = '\ue000', '\ue001'  # italic start and end while the text is built
 
 
 def local(el):
@@ -23,6 +25,7 @@ def local(el):
 
 def text_of(el, skip_first_anchor=False):
     out = []
+    state = {'ital': False, 'head': local(el) in ('h1', 'h2', 'h3', 'h4', 'h5')}
 
     def walk(n):
         tag = local(n)
@@ -37,6 +40,13 @@ def text_of(el, skip_first_anchor=False):
             return
         if tag == 'br':
             out.append(' ')
+        elif (tag in ('i', 'em') or any(c in ITALIC_CLASSES for c in cls.split())) and not state['ital'] and not state['head']:
+            state['ital'] = True
+            out.append(OPEN + (n.text or ''))
+            for c in n:
+                walk(c)
+            out.append(CLOSE)
+            state['ital'] = False
         else:
             out.append(n.text or '')
             for c in n:
@@ -45,7 +55,50 @@ def text_of(el, skip_first_anchor=False):
     out.append(el.text or '')
     for c in el:
         walk(c)
-    return re.sub(r'[ \t\r\n\u00a0]+', ' ', ''.join(out)).replace('\u00a0', ' ').strip()
+    return italics(re.sub(r'[ \t\r\n\u00a0]+', ' ', ''.join(out)).strip()).strip()
+
+
+def italics(t):
+    """Turn the italic start and end marks into the library's _underscore_ italics. A mark pair is dropped when it would not
+    read back cleanly (an empty span, or a letter touching it), so a block never shows a stray underscore; spaces move outside."""
+    if OPEN not in t:
+        return t
+    plain = t.replace(OPEN, '').replace(CLOSE, '')
+    if '_' in plain:  # an address or a name with its own underscores: leave the whole block plain
+        return plain
+    t = re.sub(CLOSE + OPEN, '', t)  # two italic runs that touch are one
+    t = re.sub(OPEN + r'(\s*)' + CLOSE, r'\1', t)
+    t = re.sub(OPEN + r'(\s+)', r'\1' + OPEN, t)
+    t = re.sub(r'(\s+)' + CLOSE, CLOSE + r'\1', t)
+    out, i = [], 0
+    for m in re.finditer(OPEN + '([^' + OPEN + CLOSE + ']*)' + CLOSE, t):
+        a, b = m.start(), m.end()
+        before = t[a - 1] if a else ' '
+        after = t[b] if b < len(t) else ' '
+        inner = m.group(1)
+        ok = inner.strip() and not before.isalnum() and not after.isalnum() and '_' not in inner
+        out.append(t[i:a] + ('_' + inner + '_' if ok else inner))
+        i = b
+    res = (''.join(out) + t[i:]).replace(OPEN, '').replace(CLOSE, '')
+    return res if clean(res) else plain
+
+
+def clean(t):
+    """True when the underscores pair the way the reader's italics rule (tools/auto_layout.py underscore_spans) reads them."""
+    if '_' not in t:
+        return True
+    if '__' in t:
+        return False
+    marks = [m.start() for m in re.finditer('_', t)]
+    if len(marks) % 2:
+        return False
+    for a, b in zip(marks[::2], marks[1::2]):
+        before = t[a - 1] if a else ' '
+        after = t[b + 1] if b + 1 < len(t) else ' '
+        inner = t[a + 1:b]
+        if before.isalnum() or after.isalnum() or not inner.strip() or inner[0].isspace() or inner[-1].isspace():
+            return False
+    return True
 
 
 def blocks_of(data, verse):

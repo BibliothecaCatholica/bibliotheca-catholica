@@ -9701,7 +9701,7 @@ WORKS = {
   ]),
  # hand-made map (December 30, 2026): Vatican II (pl-mbuinga-vatican-ii), 12 parts.
  'vatican-ii-mbuinga': dict(edition='pl-mbuinga-vatican-ii', kind='ch', noun='Part', nouns='Parts',
-  start_after='To grasp the full significance of life is the actor’s duty; to interpret it his problem; and to express it his dedication. James Dean « À travers l’histoire, nous entrons en dialogue avec le passé, cherchons à l’exorciser pour le célébrer en vue de glorifier le présent et de baliser le chemin pour un avenir radieux. » W.-P. Mbuinga Mayunda',
+  start_after='_To grasp the full significance of life is the actor’s duty;_ _to interpret it his problem;_ _and to express it his dedication._ James Dean _« À travers l’histoire, nous entrons en dialogue avec le passé,_ _cherchons à l’exorciser pour le célébrer_ _en vue de glorifier le présent et_ _de baliser le chemin pour un avenir radieux. »_ _W.-P. Mbuinga Mayunda_',
   parts=[
    ('01-remerciements', 'Remerciements', 'Remerciements', 'Remerciements', 'À tous ceux qui nous ont apporté leur aide,', 'à Bernard de Chartres (XIIesiècle).'),
    ('02-preface-de-klaus-schatz-s-j', 'Préface', 'Préface de Klaus Schatz, S.J.', ('Préface', 'Prof. Dr. Klaus Schatz S.J.'), 'Six décennies nous séparent aujourd’hui de Vatican II. Cela', 'jour de l’Ascension de Notre-Seigneur'),

@@ -413,8 +413,8 @@ def items_for(wid,spec,B):
         while stop>h and (re.fullmatch(r'[IVXLC]+\.?',B[stop]) or NB[stop] in div):stop-=1  # a numeral or a division printed above the next heading
         body=list(range(h+n,stop+1))
         assert body,(wid,slug,'empty part')
-        assert NB[body[0]].startswith(norm(first)),(wid,slug,'first words do not match',B[body[0]][:80])
-        assert NB[body[-1]].endswith(norm(last)),(wid,slug,'last words do not match',B[body[-1]][-80:])
+        assert NB[body[0]].replace('_','').startswith(norm(first).replace('_','')),(wid,slug,'first words do not match',B[body[0]][:80])
+        assert NB[body[-1]].replace('_','').endswith(norm(last).replace('_','')),(wid,slug,'last words do not match',B[body[-1]][-80:])
         before=[i for i in range(prev_end+1,h) if NB[i] in div] if prev_end is not None and div else []
         items.append(dict(slug=slug,num=num,title=title,**({'group':bk[slug]} if slug in bk else {}),heading=h,start=body[0],end=body[-1],section=h//SIZE,
                           words=sum(words(B[i]) for i in body),firstWords=' '.join(re.sub(r'[_]','',B[body[0]]).split()[:12]),

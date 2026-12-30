@@ -222,6 +222,34 @@ def html_ordinary(rec):
     return ordinary
 
 
+NOTE_OPEN = re.compile(r'^\[(\d{1,3})\] \S')
+NOTE_CALL = re.compile(r'\[(\d{1,3})\]')
+
+
+def open_access_book(e):
+    """True for a modern book under its own open license (source kind open-access-book): its notes are linked."""
+    p = ROOT / 'data/sources' / (e['id'] + '.json')
+    return p.exists() and json.loads(p.read_text()).get('kind') == 'open-access-book'
+
+
+def note_links(B, s, t):
+    """[[call block, start, end, note block]] for each "[n]" call in running text that has its "[n] text" note block later in the
+    same book (notes follow their chapter and the numbers start again in the next one). A call or a note with no partner stays plain."""
+    pending, out = {}, []
+    for i in range(s, t):
+        m = NOTE_OPEN.match(B[i])
+        if m:
+            q = pending.get(m.group(1))
+            if q:
+                c = q.pop(0)
+                out.append([c[0], c[1], c[2], i])
+            continue
+        for m in NOTE_CALL.finditer(B[i]):
+            if m.start() > 0:
+                pending.setdefault(m.group(1), []).append((i, m.start(), m.end()))
+    return out
+
+
 def edition_layout(w, e, recs):
     raw = (ROOT / e['text']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == e['sha256'], e['id'] + ': TXT changed'
@@ -271,8 +299,11 @@ def edition_layout(w, e, recs):
             ranges.append([i, i])
     share = len(reflow) / multi if multi else 0.0
     kinds, flowed, unflowed = {}, set(reflow), {}
+    oa = open_access_book(e)
     for i in range(s, t):
         k = '' if i in verified else block_kind(B[i], RB[i][1])
+        if oa and not k and i not in verified and NOTE_OPEN.match(B[i]):
+            k = 'note'  # a long scholarly note is still a note
         if i in arguments:
             if k:
                 unflowed[str(i)] = k  # what the block is where the screen-only layout is left out
@@ -288,10 +319,12 @@ def edition_layout(w, e, recs):
     kinds = {k: ranges_of(v) for k, v in sorted(kinds.items())}
     from reader_formatting import structure_for
     st = structure_for(e)
+    fn = note_links(B, s, t) if oa else []  # linked notes: only for the modern open-access books
     return {
         **({'structure': st} if st else {}),  # roles and italics from data/structured/ for editions without chapter pages
         'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'wrapWidth': width, 'threshold': width - MARGIN,
         'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'kinds': kinds} if kinds else {}),
+        **({'fn': fn} if fn else {}),
         **({'screenOnly': screen} if screen else {}),
         **({'unflowedKinds': unflowed} if unflowed else {}),
         'stats': {'multiLineBlocks': multi, 'reflowed': len(reflow), 'kept': len(kept), 'share': round(share, 3),

@@ -285,15 +285,20 @@ function renderReadingBlock(e,p,i,anchor){
  // Display-only kinds from the file's own marks (tools/auto_layout.py block_kind): a class only, where nothing else names the block.
  var kind='';if(auto&&!st&&!v&&a.kinds)Object.keys(a.kinds).sort().some(function(k){if(a.kinds[k].some(function(r){return i>=r[0]&&i<=r[1]})){kind=k;return true}return false});
  var TM=auto&&!v&&!vem.length&&!(st&&(st[1]==='contents'||st[1]==='chapter'))?typoMarks(p):null;
+ // Linked notes (modern open-access books; auto-layout fn): a call goes to its note, the note's number back to the text. Mirror: reading_block().
+ var fnh=function(b){return e.fnBase?e.fnBase+'/'+Math.floor(b/35)+'/'+b:'#reading-p-'+b},back=null;
+ if(auto&&a.fn&&a.fn.length){if(!a._fnt){var fc={},fnn={};a.fn.forEach(function(x){(fc[x[0]]=fc[x[0]]||[]).push([x[1],x[2],x[3]]);if(fnn[x[3]]==null)fnn[x[3]]=x[0]});a._fnt=[fc,fnn]}
+  (a._fnt[0][i]||[]).forEach(function(x){if(TM&&TM[x[0]]&&TM[x[0]][2]==='s'&&TM[x[0]][0]===x[1]-x[0])TM[x[0]][3]=fnh(x[2])});if(a._fnt[1][i]!=null)back=fnh(a._fnt[1][i])}
  var cls=[st?'reading-'+st[1]:'',v?'reading-verse':prose?'reading-prose':'',kind?'reading-'+kind:'',st&&st[1]==='chapter'&&/^_?(chapter|book|part|discourse|lecture)\b/i.test(p)?'ch-named':'',(p.slice(0,6)==='[Page '||TM&&TM[0])&&!st?'lead-mark':'',TM&&TM[0]&&TM[0][2]&&!st?'numbered':''].filter(Boolean).join(' '),content;
  // Display-only quotation marks and dashes (December 20, 2026): the file's own characters stay in the page (class tqs, zero size on screen).
- function tesc(a,b){if(!TM)return esc(p.slice(a,b));var out='',at=a;Object.keys(TM).map(Number).sort(function(x,y){return x-y}).forEach(function(k){var m=TM[k];if(k<a||k+m[0]>b)return;var inner=esc(p.slice(k,k+m[0]));out+=esc(p.slice(at,k))+(m[2]==='n'?'<span class="pn">'+inner+'</span>':m[2]==='s'?'<sup class="nc'+(m[0]===1?' sym':'')+'">'+inner+'</sup>':'<span class="tq" data-t="'+m[1]+'"><span class="tqs">'+inner+'</span></span>');at=k+m[0]});return out+esc(p.slice(at,b))}
+ function tesc(a,b){if(!TM)return esc(p.slice(a,b));var out='',at=a;Object.keys(TM).map(Number).sort(function(x,y){return x-y}).forEach(function(k){var m=TM[k];if(k<a||k+m[0]>b)return;var inner=esc(p.slice(k,k+m[0]));out+=esc(p.slice(at,k))+(m[2]==='n'?'<span class="pn">'+inner+'</span>':m[2]==='s'?'<sup class="nc'+(m[0]===1?' sym':'')+'">'+(m[3]?'<a class="fnref" href="'+esc(m[3])+'" title="Go to the note">'+inner+'</a>':inner)+'</sup>':'<span class="tq" data-t="'+m[1]+'"><span class="tqs">'+inner+'</span></span>');at=k+m[0]});return out+esc(p.slice(at,b))}
  function ems(spans,marked){var at=0,out='';spans.forEach(function(x){var m=marked==null?x[2]:marked;out+=tesc(at,x[0])+(m?'<em class="u"><span class="us">_</span>'+tesc(x[0]+1,x[1]-1)+'<span class="us">_</span></em>':'<em>'+tesc(x[0],x[1])+'</em>');at=x[1]});return out+tesc(at,p.length)}
  if(v){var starts=v.lineStarts.concat([p.length]);content=v.lineStarts.map(function(x,k){return '<span class="verse-line">'+esc(p.slice(x,starts[k+1]))+'</span>'}).join('')}
  else if(st&&st[1]==='chapter'&&/^[IVXLC]+\.? \S/.test(p)){var sp1=p.indexOf(' ');content='<span class="ch-n">'+esc(p.slice(0,sp1))+'</span> <span class="ch-t">'+esc(p.slice(sp1+1))+'</span>'}
  else if(vem.length)content=ems(vem,false);
  else if(auto||sem.length){var sp=(auto?a.em.filter(function(x){return x[0]===i}).map(function(x){return [x[1],x[2],true]}):[]).concat(sem).sort(function(x,y){return x[0]-y[0]||x[1]-y[1]}),at2=0;content=ems(sp.filter(function(x){if(x[0]<at2)return false;at2=x[1];return true}),null)}
  else content=esc(p);
+ if(back){var bm=/^\[\d{1,3}\]/.exec(p);if(bm&&content.indexOf(esc(bm[0]))===0)content='<a class="fnback" href="'+esc(back)+'" title="Back to the text">'+esc(bm[0])+'</a>'+content.slice(esc(bm[0]).length)}
  return '<p'+(anchor?' id="reading-p-'+i+'"':'')+(cls?' class="'+cls+'"':'')+'>'+content+'</p>';
 }
 // Mirror of typo_marks() in tools/reader_formatting.py: {offset:[length,glyph]} for a straight quotation mark or apostrophe whose
@@ -346,7 +351,7 @@ function read(render,id,editionId,part,anchor){
  var layout=fetch('/data/auto-layout/'+encodeURIComponent(e.id)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
  // Parallel text (Latin beside English): data/parallel/<edition>.json from tools/parallel_text.py, bound to the TXT checksum.
  var parl=fetch('/data/parallel/'+encodeURIComponent(e.id)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
- Promise.all([fetchReadingText(e),layout,parl]).then(function(got){var raw=got[0],lay=got[1],PAR=got[2];if(lay&&lay.sha256===e.sha256)e=Object.assign({},e,{autoLayout:lay});if(!(PAR&&(PAR.v===2||PAR.v===3)&&PAR.sha256===e.sha256&&PAR.latin&&PAR.pairs))PAR=null;
+ Promise.all([fetchReadingText(e),layout,parl]).then(function(got){var raw=got[0],lay=got[1],PAR=got[2];if(lay&&lay.sha256===e.sha256)e=Object.assign({},e,{autoLayout:lay,fnBase:'#/read/'+w.id+'/'+e.id});if(!(PAR&&(PAR.v===2||PAR.v===3)&&PAR.sha256===e.sha256&&PAR.latin&&PAR.pairs))PAR=null;
   if(location.hash!==requestedHash)return;
   var blocks=splitText(raw),size=35,total=Math.ceil(blocks.length/size),saved=null;
   var startAt=blocks.findIndex(function(p){return /\*\*\* ?START OF (THE |THIS )?PROJECT GUTENBERG/i.test(p)});

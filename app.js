@@ -384,13 +384,13 @@ function auIntro(a,era,ng,no){if(a.intro)return a.intro;
   var roles=(a.tags||[]).filter(function(t){return AU_ROLE.hasOwnProperty(t)}).map(function(t){return AU_ROLE[t]}).slice(0,3);
   var s=a.name+yrs+' appears in our authors list'+(era?' under '+era:'')+(roles.length?', as '+(/^[aeiou]/i.test(roles[0])?'an':'a')+' '+auOxford(roles):'')+'.';
   var pl=function(n,one,many){return n+' '+(n===1?one:many)},parts=[];
-  if(ng)parts.push(pl(ng,'edition guide','edition guides'));if(no)parts.push(pl(no,'work','works')+' to read at outside sources');
-  return s+' '+(parts.length?'This page lists '+auOxford(parts)+'.':'This page links outside sources about '+a.name+'.')}
+  if(ng)parts.push(pl(ng,'edition guide','edition guides'));
+  return s+(parts.length?' This page lists '+auOxford(parts)+'.':'')}
 /* hub books[] (tools/import_modern_authors.py): link-only, rights badge, ISBN as text; no Bookshop button (disabled hook,
    tools/author_pages.py RESEARCH_BOOKSHOP_BUTTONS) */
 function auBooks(a){if(!a.books||!a.books.length)return '';var X={status:'link_only',evidence:'In copyright in the United States: we link to it and host nothing.',checked:'2026-11-03'};
-  return '<section class="au-sel"><h2>Selected books</h2><p class="small">These books are in copyright. Each title links to its publisher or library record; we host none of them.</p><ul class="au-books">'+a.books.map(function(b){var m=[b.pub,b.y?String(b.y):''].filter(Boolean).join(', ');
-  return '<li data-isbn="'+esc(b.isbn)+'">'+(b.url?'<a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.t)+'</a>':esc(b.t))+(m?' ('+esc(m)+')':'')+(b.note?', '+esc(b.note):'')+'. <span class="small">ISBN '+esc(b.isbn)+'</span>'+RT.badge(X)+'</li>'}).join('')+'</ul></section>'}
+  return '<section class="au-sel"><h2>Selected books</h2><p class="small">These books are in copyright; we host none of them.</p><ul class="au-books">'+a.books.map(function(b){var m=[b.pub,b.y?String(b.y):''].filter(Boolean).join(', ');
+  return '<li data-isbn="'+esc(b.isbn)+'">'+esc(b.t)+(m?' ('+esc(m)+')':'')+(b.note?', '+esc(b.note):'')+'. <span class="small">ISBN '+esc(b.isbn)+'</span>'+RT.badge(X)+'</li>'}).join('')+'</ul></section>'}
 function author(id,tab){
   var a=auResolve(id);if(!a)return notfound();
   if(a.folded){location.replace('/authors/');return}  /* folded into the Authors page, December 31, 2026 */
@@ -434,39 +434,19 @@ function auBuild(){var C=CUR_AU;if(!C||!$('#au-tabs'))return;var a=C.a;var X=((w
   var DR=a.doctor&&window.DOCTORS_DATA?window.DOCTORS_DATA.doctors[a.id]:null;
   // feast
   var fe=DR?[DR.feast]:(X.feast||[]);if(C_SAINT[a.id]&&!DR)fe=[];if(fe.length)$('#au-feast').innerHTML='<span class="k">Feast</span> '+esc(fe.join(' · '))+(DR?'':' <span class="small muted" title="From Wikidata; calendars differ">(Wikidata'+(fe.length>1?'; calendars differ':'')+')</span>');
-  if(X.ce){var k=$('#au-key');if(k&&!/cathen/.test(k.innerHTML))k.insertAdjacentHTML('beforeend','<a class="chip" href="'+esc(X.ce)+'" target="_blank" rel="noopener">Catholic Encyclopedia</a>')}
   var ai=$('#au-intro');if(ai&&!a.intro)ai.textContent=auIntro(a,ERA[a.era]?ERA[a.era].label:'',GD?GD.editions.filter(function(w){return w.aid===a.id}).length:0,a.works.filter(function(w){return w.url}).length);
   auWorks(a,X,DR);auComm(a,X,DR);auBuy(a);auRel(a,X);
   C.built=true;var want=C.want;var el=$('#tab-'+want);if(!el||el.hidden){want=['works','commentaries'].filter(function(t){return !$('#tab-'+t).hidden})[0]}auShow(want)}
 function auWorks(a,X,DR){var p=$('#tp-works'),n=window.LIBRARY_DATA.works.filter(function(w){return w.authorId===a.id}).length,h=window.BCLibrary.authorWorks(a.id);
   if(DR){h+='<div id="au-free"></div>';n+=DR.works.length}
-  if(a.works.length){n+=a.works.length;h+='<h2>Works to read online (New Advent)</h2><ul class="works">'+a.works.map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.title)+'</a></li>'}).join('')+'</ul>'}
-  var rd=a.links.filter(function(l){return l.kind==='read'}).map(function(l){return {k:'read',t:l.label,u:l.url}});
-  if(X.ws)rd.push({k:'read',t:'Author page on Wikisource',u:X.ws});
-  var more=a.links.filter(function(l){return l.kind==='search'}).map(function(l){return {k:'search',t:l.label,u:l.url}});
-  if(X.wq)more.push({k:'about',kl:'quotes',t:'Quotations on Wikiquote',u:X.wq});
-  if(a.qid)more.push({k:'about',kl:'data',t:'Wikidata item '+a.qid,u:'https://www.wikidata.org/wiki/'+a.qid});
-  n+=rd.length;
-  if(rd.length)h+='<h2>Read free online</h2>'+auLinkList(rd);
-  if(X.own){n+=X.own.length;h+='<h2>Writing &amp; media by '+esc(a.name)+'</h2>'+auLinkList(X.own.map(function(o){return {k:o.k==='substack'?'read':'site',kl:o.k,t:o.t,u:o.u,n:o.n}}))}
-  if(more.length)h+='<h2>Search &amp; data</h2>'+auLinkList(more);
-  p.innerHTML=h||'<div class="empty">No free texts are linked yet.</div>';auCount('works',n);auDedupe();
+  /* no outside lists here (December 30, 2026, owner: outside links live on Resources only): only the books we host */
+  p.innerHTML=h||'<div class="empty">We do not host a book by this author yet.</div>';auCount('works',n);auDedupe();
   if(DR)readFree(a)}
 var WOF={k:'podcast',t:'Way of the Fathers (Catholic Culture podcast)',u:'https://www.catholicculture.org/commentary/category/way-fathers/',n:'A podcast on the Fathers and Doctors of the Church.'};
-function auComm(a,X,DR){var p=$('#tp-commentaries'),n=0,h='';var cm=(X.comm||[]).slice();
-  var feat=cm.filter(function(c){return c.feat});cm=cm.filter(function(c){return !c.feat});
-  if(feat.length){n+=feat.length;h+=feat.map(function(c){return '<a class="au-feat" href="'+esc(c.u)+'" target="_blank" rel="noopener"><span class="eyebrow">Featured column</span><b>'+esc(c.t)+'</b><span>'+esc(c.n)+'</span></a>'}).join('')}
-  if(a.doctor||/apostolic|ante-nicene|post-nicene|desert/.test(a.era))cm.push(WOF);
-  if(cm.length){n+=cm.length;h+='<h2>Commentary, podcasts &amp; Substacks</h2>'+auLinkList(cm.map(function(c){return {k:c.k==='substack'?'read':(c.k==='society'?'site':'about'),kl:c.k,t:c.t,u:c.u,n:c.n}}))}
-  if(X.studies){n+=X.studies.length;h+='<h2>Studies &amp; biographies by authors in our library</h2>'+auLinkList(X.studies.filter(function(s){return AID[s[0]]}).map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+', '+s[1],u:'#/author/'+s[0],int:1}}))}
-  var ref=[];if(X.ce)ref.push({k:'about',kl:'1913',t:'Catholic Encyclopedia article',u:X.ce,n:'The 1913 Catholic Encyclopedia at New Advent.'});
-  if(X.sep)ref.push({k:'about',kl:'SEP',t:'Stanford Encyclopedia of Philosophy',u:X.sep});if(X.iep)ref.push({k:'about',kl:'IEP',t:'Internet Encyclopedia of Philosophy',u:X.iep});
-  var wiki=a.links.filter(function(l){return /wikipedia\.org/.test(l.url)})[0];if(wiki)ref.push({k:'about',kl:'bio',t:'Biography on Wikipedia',u:wiki.url});
-  a.links.filter(function(l){return l.kind==='about'&&!/wikipedia|cathen/.test(l.url)}).forEach(function(l){ref.push({k:'about',t:l.label,u:l.url})});
-  if(ref.length){n+=ref.length;h+='<h2>Reference articles</h2>'+auLinkList(ref)}
-  var mail='mailto:micahwatson@bibliothecacatholica.com?subject='+encodeURIComponent('Commentary on '+a.name);
-  h+=(n?'<div class="au-cta small-cta">':'<div class="au-cta"><h2>Commentaries coming soon.</h2>')+'<p>'+(n?'Want to write about '+esc(a.name)+'? ':'Want to write one? ')+'We are looking for writers to contribute original commentary on '+esc(a.name)+(n?'.':', from short introductions to close readings.')+'</p><a class="btn'+(n?' ghost':'')+'" href="'+mail+'">Write a commentary ✉</a></div>';
-  p.innerHTML=h;auCount('commentaries',n,true)}
+function auComm(a,X,DR){var p=$('#tp-commentaries'),n=0,h='';
+  /* only studies by authors in our own library; no outside commentary, podcast, Substack or reference lists (December 30, 2026) */
+  if(X.studies){var st=X.studies.filter(function(s){return AID[s[0]]});n+=st.length;if(st.length)h+='<h2>Studies &amp; biographies by authors in our library</h2>'+auLinkList(st.map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+', '+s[1],u:'#/author/'+s[0],int:1}}))}
+  p.innerHTML=h;auCount('commentaries',n,false)}
 /* Affiliate preview (2026-11-09): authors of classic Catholic works also get "Browse TAN Books" (data/print-editions.js, the same HTML
    as their static page, with its own disclosure). */
 function auBuy(a){var p=$('#tp-buy');var L=GD?GD.editions.filter(function(w){return w.aid===a.id}):[];var T=((window.PRINT_EDITIONS||{}).authors||{})[a.id];

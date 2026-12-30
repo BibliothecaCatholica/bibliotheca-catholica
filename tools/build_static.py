@@ -485,13 +485,12 @@ def related_authors(out,lib,ra_badge):
         mine=[libw[x] for x in ra['workIds']]
         li=''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+(' · '+a('/#/read/'+w['id']+'/'+next(e['id'] for e in w['editions'] if e.get('text')),'Read here') if any(e.get('text') for e in w['editions']) else ' (full text at the source)')+'</li>' for w in mine)
         note=ra_note_html(ra,libw,False)
-        other=''.join('<li>'+a(x['url'],x['title'],True)+(' ('+str(x['year'])+')' if x.get('year') else '')+'</li>' for x in ra.get('otherWorks',[]))
+        other=''  # no outside works (December 30, 2026)
         body=(crumb_html(('Related Christian writers','related/'),(ra['name'],''))
           +'<div class="page-head"><div class="eyebrow">Related Christian writer</div><h1>'+E(ra['name']+yrs)+'</h1><p class="lede">'+E(ra['bio'])+'</p></div>'
           +'<p>'+ra_badge(ra)+'</p>'+note
           +'<p class="small">Bibliotheca Catholica lists some writers outside the Catholic communion whose books are read alongside the Catholic tradition. Listing is not endorsement; see the '+a('/policy/','Fidelity & Editorial Policy')+'.</p>'
           +'<h2>In our library</h2><ul>'+li+'</ul>'+(('<h2>Other works online</h2><ul>'+other+'</ul>') if other else '')
-          +'<h2>More sources</h2><ul>'+''.join('<li>'+a(x['url'],x['label'],True)+'</li>' for x in ra['sources'])+'</ul>'
           +'<h2>At a glance</h2><p>'+E('Born '+str(ra['born'])+', died '+str(ra['died'])+'. '+ra['badge']+': '+ra['tradition']+'. Sources checked '+ra['checked']+'.')+'</p>'
           +study_partner.contextual_cta('text_inline',prompt_kind='author',subject=ra['name'])
           +'<p>'+a('/related/','Related Christian writers')+' · '+a('/library/','The reading room')+'</p>')
@@ -1043,14 +1042,14 @@ def main():
             wt=urllib.parse.unquote(wk.split('/wiki/')[1]).replace('_',' ') if wk else au['name']
             wiki_block=('<blockquote class="extract"><p>'+E(au['extract']+('…' if len(au['extract'])>=595 else ''))+'</p></blockquote>'
               '<p class="small wiki-credit"><a href="/credits/#wiki-'+E(au['id'])+'" aria-label="Text credit: Wikipedia excerpt, CC BY-SA 4.0">Text credit</a></p>')  # rule 11: the full attribution is on /credits/
-        works=''.join('<li>'+a(w['url'],w['title'],True)+'</li>' for w in au.get('works') or [] if w.get('url'))
+        works=''  # no outside works list (December 30, 2026): only the books we host
         mine=[w for w in lib['works'] if w.get('authorId')==au['id']]
         iso_link=''
         au_guides=[e for e in guide['editions'] if e.get('aid')==au['id']]
         if au_guides:iso_link=('<h2>Edition guides</h2><ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in au_guides)+'</ul>')+iso_link
         official=[]
         if au['id'] not in hosted_auth:
-            wiki_block=''  # no Wikipedia excerpt; the Wikipedia link stays in More sources
+            wiki_block=''  # no Wikipedia excerpt; no outside links
             n_online=sum(1 for w in au.get('works') or [] if w.get('url'))
             intro='<p class="au-intro">'+E(AP.intro(au,eras.get(au.get('era'),''),len(au_guides),n_online))+'</p>'
             lib_html=('<h2>In our library (read at the source)</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else ''
@@ -1066,7 +1065,7 @@ def main():
                     li.append('<li>'+a('/editions/'+e['id']+'/',e['t'])+(': '+E(e['why']) if e.get('why') else '')+('<div class="buy">'+''.join(btn)+'</div>' if btn else '')+'</li>')
                 gd_html='<h2>Edition guides</h2><ul>'+''.join(li)+'</ul>'+(DISCL if buys else '')
             official=AP.official(au,AX.get(au['id'],{}))
-            of_html=('<h2>Official site, talks, and podcasts</h2><ul>'+''.join('<li>'+a(u,t,True)+'</li>' for t,u,k in official)+'</ul>') if official else ''
+            of_html=''  # no outside links on author pages
             body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+intro+AP.books_html(au,E,a)+lib_html+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+gd_html+of_html+'<p>'+a('/authors/','All authors')+'</p>'
         else:
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+AUTHOR_NOTES.get(au['id'],'')+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
@@ -1084,8 +1083,7 @@ def main():
         if nv:facts.append('Also known as '+nv+'.')
         # never isidore.co folder listings or raw files (rights rule 10): book pages and outside sites only
         shown={u for t,u,k in official}
-        more=[a(l['url'],l['label'],True) for l in au.get('links') or [] if l.get('url') and l['url'] not in shown and not re.search(r'isidore\.co/(CalibreLibrary/|get/|calibre/get)',l['url'])]
-        if au.get('qid'):more.append(a('https://www.wikidata.org/wiki/'+au['qid'],'Wikidata '+au['qid'],True))
+        more=[]  # no More sources list (December 30, 2026)
         extra=('<h2>At a glance</h2><p>'+E(' '.join(facts))+'</p>' if facts else '')+(('<h2>More sources</h2><ul>'+''.join('<li>'+x+'</li>' for x in more)+'</ul>') if more else '')
         body=body.replace('<p>'+a('/authors/','All authors')+'</p>',extra+study_partner.contextual_cta('text_inline',prompt_kind='author',subject=au['name'])+'<p>'+a('/authors/','All authors')+' · '+a('/timeline/','Timeline')+(' · '+a('/doctors/','Doctors of the Church') if au.get('doctor') else '')+'</p>')
         body=crumb_html(('Authors','authors/'),(au['name'],''))+once_each(body)

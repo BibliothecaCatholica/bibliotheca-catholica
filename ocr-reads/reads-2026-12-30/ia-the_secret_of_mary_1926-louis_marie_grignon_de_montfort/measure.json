@@ -1,0 +1,142 @@
+{
+ "edition": "ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort",
+ "ia": "the_secret_of_mary_1926-louis_marie_grignon_de_montfort",
+ "readGate": {
+  "gate": 0.995,
+  "words": 15124,
+  "unknown": 48,
+  "readRate": 0.9968,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2015,
+   "tesseract": 23
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 19
+   },
+   "dirtyOnly": true,
+   "pagesSentToOcr2": 30,
+   "pagesSkippedClean": 3,
+   "pagesSkippedBlank": 1,
+   "cleanDensityMin": 0.6,
+   "medianLeafWords": 480,
+   "completeness": {
+    "ocr2Words": 15037,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 15124,
+    "ratio": 1.0058,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 15124,
+    "unread": 48,
+    "readRate": 0.9968
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 15105,
+    "unread": 48,
+    "readByList": 0,
+    "readRate": 0.9968
+   },
+   "la": {
+    "name": "Latin",
+    "words": 18,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "it": {
+    "name": "Italian",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   33
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "blankLeaves": [
+   1
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-30"
+ },
+ "unreadForms": {
+  "Grignon": 14,
+  "erelbeneseneaetenesNenaarat": 1,
+  "ees": 1,
+  "aaehlnctershaactl": 1,
+  "actos": 1,
+  "arettned": 1,
+  "resansiarethlensancMeedaactfln": 1,
+  "Sik": 1,
+  "ee": 1,
+  "Bacheleraie": 1,
+  "Montfort-sur-Meu": 1,
+  "Elei": 1,
+  "Deput": 1,
+  "Dublinen": 1,
+  "Vannutelli": 1,
+  "Lehmkuhl": 1,
+  "condense": 1,
+  "Haereditare": 1,
+  "wholeheartedly": 1,
+  "credidi": 1,
+  "pervenis.—(Inter-floris": 1,
+  "moceat": 1,
+  "effluant2": 1,
+  "Langeac": 1,
+  "credideris": 1,
+  "Abrahae": 1,
+  "vocabatur": 1,
+  "parturio": 1,
+  "formetur": 1,
+  "perience": 1,
+  "Lallement": 1,
+  "nourishest": 1,
+  "protectest": 1,
+  "capiat": 1,
+  "confraternityfor": 1
+ }
+}

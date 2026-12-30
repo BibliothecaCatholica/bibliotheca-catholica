@@ -188,12 +188,14 @@ function editionReadLabel(edition){
 function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1].replace(/^[(\[“"]+/,'');if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
 // Design pass (owner-approved 2026-11-12, docs/DESIGN.md): one summary line per edition (edition, source, rights);
 // the full note, checked date, and rights evidence sit behind "Source and rights details" on the same page.
+// A recorded page check, in one plain line (mirror: page_check_text() in tools/build_static.py). Only where a real check is on record.
+function pageCheckLine(e){var c=e&&e.pageCheck;if(!c||!c.words)return '';var pct=(Math.round((1-c.slips/c.words)*10000)/100).toFixed(2);return 'Page check: '+c.pages+' pages read in full against the scan, '+c.slips+(c.slips===1?' slip':' slips')+' in '+c.words.toLocaleString('en-US')+' words ('+pct+'% right). Not a full proofread.'}
 function editionRow(w,e,primary){
  var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(c.name)}).join(' · ');
  var acts=[];
  if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');acts.push(link(e.source,'Source edition'))}
  else acts.push(extLink(e.source,'Read full text at source',w.id));
- return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p>'+(e.retired?'<p class="small muted">'+esc(e.retired.reason)+'</p>':'')+'<p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
+ return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p>'+(pageCheckLine(e)?'<p class="ed-check small">'+esc(pageCheckLine(e))+'</p>':'')+(e.retired?'<p class="small muted">'+esc(e.retired.reason)+'</p>':'')+'<p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
 }
 function way(label,body,id){return body?'<li class="way"'+(id?' id="'+id+'"':'')+'><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>':''}
 function workAbout(w){

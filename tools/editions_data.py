@@ -52,7 +52,7 @@ dict(id='summa',t='Summa Theologiae',a='St. Thomas Aquinas',aid='thomas-aquinas'
   P('Latin–English','The Aquinas Institute bilingual Summa','Aquinas Institute / Emmaus Academic','aquinasinst','','Facing Latin and English in hardcover volumes; check aquinasinstitute.org for the set.'),
   P('Where to start','Peter Kreeft, A Summa of the Summa','Ignatius Press','ignatius','9780898703009','The essential philosophical articles with Kreeft’s footnotes: the best way in.')],
  alt='Edward Feser’s Aquinas: A Beginner’s Guide (Oneworld) is the clearest introduction to Thomas’s thought.',
- free=[['New Advent (Dominican translation)',NA+'summa/'],['Corpus Thomisticum (Latin)','https://www.corpusthomisticum.org/'],['isidore.co Aquinas collection','https://isidore.co/aquinas/']]),
+ free=[['New Advent (Dominican translation)',NA+'summa/'],['Corpus Thomisticum (Latin)','https://www.corpusthomisticum.org/']]),
 dict(id='rule',t='The Rule of St. Benedict',a='St. Benedict of Nursia',aid='benedict-of-nursia',cat='Spiritual Classics',orig='c. 530',
  why='The rule that formed Western monasticism and, through it, Europe.',
  picks=[P('Best overall','RB 1980, ed. Timothy Fry, OSB','Liturgical Press','liturgical','9780814612729','The standard English text, short and clear.')],
@@ -385,9 +385,7 @@ for work in W:
 
 # Additional free reading editions verified during the collection audit.
 for work in W:
-    if work['id'] == 'spiritualcombat':
-        work['free'] = [('EPUB edition: St. Isidore library', 'https://isidore.co/calibre/legacy/book/8123/CalibreLibrary')]
-    elif work['id'] == 'truedevotion':
+    if work['id'] == 'truedevotion':
         work['free'] = [('Read PDF: Montfort Missionaries', 'https://www.montfort.org/content/uploads/pdf/PDF_EN_26_1.pdf')]
     elif work['id'] == 'bible':
         work['free'].append(('Knox Bible: New Advent', 'https://www.newadvent.org/bible/'))

@@ -145,16 +145,20 @@ function announce(msg){var s=document.getElementById('bc-live');if(!s){s=documen
 function download(name,text,type){var b=new Blob([text],{type:type||'text/plain'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(u);a.remove()},500)}
 
 // ---------- Continue reading ----------
+// A saved place names its chapter when it knows it (r.label), and a place saved from a static chapter page opens that page (r.href).
+function crHref(r,pr){return r.href&&/^\/work\/[a-z0-9-]+\/ch\//.test(r.href)?esc(r.href):'#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)}
+function crPos(r,pr){return esc(r.label?r.label:'Section '+pr.section+' of '+pr.total)+' · '+pr.percent+'%'}
+function chapterAt(ctx){var hs=ctx.headings||[],lo=ctx.page*ctx.size,t='';hs.forEach(function(h){if(h.index<=lo)t=h.title});return t.replace(/\s+/g,' ').trim().slice(0,90)}
 function recentList(){return (lsGet(RECENT_KEY,[])||[]).filter(function(r){return r&&findWE(r.w,r.e)})}
 function resumeCard(r,x){
- var pr=progress(r.p,r.n),he=(x.w.editions||[]).filter(function(y){return y.text&&!y.retired})[0]||x.e,href='#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1);
- return '<a class="cr-lead" href="'+href+'" aria-label="Return to '+esc(x.w.title)+', section '+pr.section+' of '+pr.total+'"><img class="cr-lead-art" src="/assets/covers/'+esc(he.id)+'.webp" alt="" width="200" height="300" decoding="async" onerror="this.parentNode.className+=\' no-art\';this.remove()"><span class="cr-lead-text"><b>'+esc(x.w.title)+'</b><span class="cr-lead-by">'+esc(x.w.author)+'</span><span class="cr-pos">Section '+pr.section+' of '+pr.total+' · '+pr.percent+'%</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span><span class="cr-lead-go">Return to your page</span></span></a>';
+ var pr=progress(r.p,r.n),he=(x.w.editions||[]).filter(function(y){return y.text&&!y.retired})[0]||x.e,href=crHref(r,pr);
+ return '<a class="cr-lead" href="'+href+'" aria-label="Return to '+esc(x.w.title)+(r.label?', '+esc(r.label):', section '+pr.section+' of '+pr.total)+'"><img class="cr-lead-art" src="/assets/covers/'+esc(he.id)+'.webp" alt="" width="200" height="300" decoding="async" onerror="this.parentNode.className+=\' no-art\';this.remove()"><span class="cr-lead-text"><b>'+esc(x.w.title)+'</b><span class="cr-lead-by">'+esc(x.w.author)+'</span><span class="cr-pos">'+crPos(r,pr)+'</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span><span class="cr-lead-go">Return to your page</span></span></a>';
 }
 function continueRow(mode){
  var L=recentList().slice(0,6),lead='';if(!L.length)return '';
  if(mode==='home'){lead=resumeCard(L[0],findWE(L[0].w,L[0].e));L=L.slice(1)}
  var list=L.length?'<ul class="cr-list">'+L.map(function(r){var x=findWE(r.w,r.e),pr=progress(r.p,r.n);
-  return '<li><a href="#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)+'"><b>'+esc(x.w.title)+'</b><span>'+esc(x.w.author)+'</span><span class="cr-pos">Section '+pr.section+' of '+pr.total+' · '+pr.percent+'%</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span></a><button type="button" class="cr-x" data-bc-remove-recent="'+esc(r.w+'|'+r.e)+'" aria-label="Remove '+esc(x.w.title)+' from Continue reading">×</button></li>'}).join('')+'</ul>':'';
+  return '<li><a href="'+crHref(r,pr)+'"><b>'+esc(x.w.title)+'</b><span>'+esc(x.w.author)+'</span><span class="cr-pos">'+crPos(r,pr)+'</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span></a><button type="button" class="cr-x" data-bc-remove-recent="'+esc(r.w+'|'+r.e)+'" aria-label="Remove '+esc(x.w.title)+' from Continue reading">×</button></li>'}).join('')+'</ul>':'';
  return '<section class="continue-reading'+(lead?' has-lead':'')+'" aria-labelledby="cr-h"><div class="cr-head"><div><div class="eyebrow">'+(lead?'Welcome back':'Your reading')+'</div><h2 id="cr-h">Continue reading</h2></div><button type="button" class="btn ghost cr-clear" data-bc-clear-recent>Clear list</button></div>'+lead+list+'<p class="small cr-note">Saved only in this browser. Nothing leaves this device.</p></section>';
 }
 document.addEventListener('click',function(ev){
@@ -175,7 +179,7 @@ function enhance(ctx){
  var w=ctx.w,e=ctx.e,pr=progress(ctx.page,ctx.total);
  R={w:w,e:e,blocks:ctx.blocks,size:ctx.size,total:ctx.total,page:ctx.page,base:ctx.base,headings:ctx.headings||[],article:article,root:null,items:loadItems(w.id,e.id)};
  // Recent list (Continue reading)
- var rec=lsGet(RECENT_KEY,[]);lsSet(RECENT_KEY,recentUpsert(rec,{w:w.id,e:e.id,p:ctx.page,n:ctx.total,t:Date.now(),title:w.title,author:w.author},RECENT_MAX));
+ var rec=lsGet(RECENT_KEY,[]);lsSet(RECENT_KEY,recentUpsert(rec,{w:w.id,e:e.id,p:ctx.page,n:ctx.total,t:Date.now(),title:w.title,author:w.author,label:chapterAt(ctx)},RECENT_MAX));
  // Layout: sidebar + main column
  var shell=document.createElement('div');shell.className='reader-shell';
  var side=document.createElement('aside');side.className='reader-side';side.id='reader-side';side.setAttribute('aria-labelledby','rs-h');side.tabIndex=-1;
@@ -510,9 +514,9 @@ function placeKept(){
  if(old)old.remove();if(!m||!head)return;
  var wid=m[1],hit=(lsGet(RECENT_KEY,[])||[]).filter(function(x){return x&&x.w===wid&&x.p>0&&x.n>1})[0];if(!hit)return;
  var pr=progress(hit.p,hit.n),base='#/read/'+esc(hit.w)+'/'+esc(hit.e)+'/';
- head.insertAdjacentHTML('afterend','<section class="place-kept" aria-labelledby="pk-h"><p class="pk-k" id="pk-h">Your place is kept</p><p class="pk-t">Section '+pr.section+' of '+pr.total+'</p>'+
+ head.insertAdjacentHTML('afterend','<section class="place-kept" aria-labelledby="pk-h"><p class="pk-k" id="pk-h">Your place is kept</p><p class="pk-t">'+(hit.label?esc(hit.label):'Section '+pr.section+' of '+pr.total)+'</p>'+
   '<span class="pk-bar" role="progressbar" aria-label="Progress through this book" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span>'+
-  '<p class="pk-act"><a class="btn gold" href="'+base+(pr.section-1)+'">Continue at section '+pr.section+'</a><a class="pk-again" href="'+base+'0">Start again from the beginning</a></p></section>');
+  '<p class="pk-act"><a class="btn gold" href="'+crHref(hit,pr)+'">'+(hit.label?'Continue reading':'Continue at section '+pr.section)+'</a><a class="pk-again" href="'+base+'0">Start again from the beginning</a></p></section>');
 }
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',placeKept);else placeKept()}
 W.BCReader.placeKept=placeKept;W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-yearechrists00rickuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ye-are-christs-rickaby-ia-yearechrists00rickuoft.27b6948e5721.epub"
+  },
+  "fringe": false,
+  "slug": "ye-are-christs-rickaby-ia-yearechrists00rickuoft.27b6948e5721",
+  "title": "Ye Are Christ's: Eighty-four Considerations for Boys",
+  "author": "Joseph Rickaby",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-yearechrists00rickuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ye-are-christs-rickaby",
+  "editionId": "ia-yearechrists00rickuoft",
+  "hostedEditionId": "ia-yearechrists00rickuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ye-are-christs-rickaby-ia-yearechrists00rickuoft.27b6948e5721.epub",
+    "bytes": 370264,
+    "sha256": "27b6948e5721239abbbccde6043b002ce897d10b0ad9c640405896a97dbe41d8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ye-are-christs-rickaby-ia-yearechrists00rickuoft.27b6948e5721.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ye-are-christs-rickaby-ia-yearechrists00rickuoft.27b6948e5721.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 370264,
+     "sha256": "27b6948e5721239abbbccde6043b002ce897d10b0ad9c640405896a97dbe41d8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 793,
+  "batch": "batch-1"
+ },
+ "seq": 842
+}

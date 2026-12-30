@@ -1,0 +1,222 @@
+{
+ "title": "Ye Are Christ's (Rickaby, third edition 1909)",
+ "scan": "yearechrists00rickuoft",
+ "work": null,
+ "sourceRecord": "data/sources/ia-yearechrists00rickuoft.json",
+ "pageCheck": {
+  "date": "2026-12-30",
+  "leaves": [
+   26,
+   37,
+   47,
+   67,
+   82,
+   108,
+   116,
+   133,
+   157,
+   168
+  ],
+  "wordsRead": 2346,
+  "wordErrorsFound": 6,
+  "rate": 0.9974,
+  "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/yearechrists00rickuoft.json"
+ },
+ "pageReadReport": {
+  "front": {
+   "delete": [],
+   "fix": [
+    {
+     "hosted": "Censor Deputatus..",
+     "printed": "Censor Deputatus."
+    },
+    {
+     "hosted": "BY JOSEPH RICKABY, S.J,",
+     "printed": "BY JOSEPH RICKABY, S.J."
+    },
+    {
+     "hosted": "(i COR, iii. 23).",
+     "printed": "(1 Cor. iii. 23)."
+    },
+    {
+     "hosted": "rigidi C atones",
+     "printed": "rigidi Catones"
+    },
+    {
+     "hosted": "(title page ends at 'NEW YORK, CINCINNATI, CHICAGO: BENZIGER BROTHERS')",
+     "printed": "adds a final line: 1909"
+    }
+   ],
+   "notes": [
+    "Title page (leaf 9) prints the year 1909; hosted front omits it. Imprimatur page (leaf 8) prints 'Imprimatur: HERBERTUS CARDINALIS VAUGHAN. 19 Martii, 1903.' and a library date stamp 'OCT -5 1954' which is NOT in the hosted text (good). Half-title (leaf 7) 'YE ARE CHRIST'S (1 Cor. iii. 23).' precedes it; hosted keeps the title block once, after the imprimatur. Preface leaf 12 prints: 'These Considerations are written for boys, not for rigidi Catones of severe mien and dreadful aspect.' (rigidi Catones in italics). Leaves 1-6 are cover, library plate, stamps, blanks; none of that is in hosted front. No dedication, no contents leaf among leaves 1-14 viewed (7-12 content; 1-6 and 11, 13 blank/other)."
+   ]
+  },
+  "pages": [
+   {
+    "leaf": 26,
+    "compared_leaf": 29,
+    "printed_page": 13,
+    "words": 307,
+    "word_errors": [],
+    "mark_errors": [
+     "hosted 'Matt, xxiii. 27' printed 'Matt. xxiii. 27'"
+    ],
+    "structure": [
+     "Leaf 26 itself is p.10; the hosted window did not cover it, the window text is p.13 (leaf 29). Compared leaf 29 from 'But does not this text show' to 'One benefit of a little'."
+    ]
+   },
+   {
+    "leaf": 37,
+    "compared_leaf": 41,
+    "printed_page": 25,
+    "words": 224,
+    "word_errors": [
+     {
+      "printed": "I (am doing another boy harm)",
+      "hosted": "1"
+     }
+    ],
+    "mark_errors": [
+     "hosted '1 Lord, I am grateful' printed with opening single quote ' Lord",
+     "hosted 'see- me' printed 'see-me' with a stray mid-dot"
+    ],
+    "structure": [
+     "Hosted window text for leaf 37 is p.24-25 (leaf 41). Footnote on p.24 ('Words of Father Alfred Weld...') is merged into the paragraph mid-sentence ('and, as 1 Words of Father ... holy priest. a means thereto') (footnote seen only via hosted text, p.24 image not viewed). Page 25 ends with a heading 'XV.— VOCATION.' that is correctly separate."
+    ]
+   },
+   {
+    "leaf": 47,
+    "compared_leaf": 51,
+    "printed_page": 35,
+    "words": 306,
+    "word_errors": [
+     {
+      "printed": "clad",
+      "hosted": "chid"
+     },
+     {
+      "printed": "whom",
+      "hosted": "who in"
+     }
+    ],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.34-35 (leaf 51); compared from 'then you had pointed out' to 'readily when' (page continues beyond window)."
+    ]
+   },
+   {
+    "leaf": 67,
+    "compared_leaf": 72,
+    "printed_page": 56,
+    "words": 163,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.55-56 (leaf 72); compared p.56 from 'journey,' to 'vilify and r' (rest of page outside window)."
+    ]
+   },
+   {
+    "leaf": 82,
+    "compared_leaf": 87,
+    "printed_page": 71,
+    "words": 289,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.70-71 (leaf 87); chapter heading 'XL.— HUMAN RESPECT.' correctly separate."
+    ]
+   },
+   {
+    "leaf": 108,
+    "compared_leaf": 114,
+    "printed_page": 98,
+    "words": 202,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.97-98 (leaf 114); compared p.98 from 'difficult to name' to 'they dare' (rest of page beyond window). Heading 'LIII.— IMAGINATION AND THE SPIRIT OF IMPROVEMENT.' is split across two lines in hosted (p.97, not viewed)."
+    ]
+   },
+   {
+    "leaf": 116,
+    "compared_leaf": 122,
+    "printed_page": 106,
+    "words": 308,
+    "word_errors": [
+     {
+      "printed": "(absent; desolation hyphenated at line end)",
+      "hosted": "extra 'tion' in 'desolation tion are'"
+     },
+     {
+      "printed": "(absent)",
+      "hosted": "extra 'tion' in 'Desolation tion is full'"
+     }
+    ],
+    "mark_errors": [
+     "hosted 'have, their consolation' has a stray comma",
+     "hosted omits the asterisk footnote mark after 'Creator' (Rom. i. 25) (no footnote text visible on this page)"
+    ],
+    "structure": [
+     "Hosted window text is p.105-106 (leaf 122); compared p.106 from 'spiritual desolation sin.' to 'and duty a'. Heading 'LVII.— SPIRITUAL DESOLATION.' is p.105 (not viewed)."
+    ]
+   },
+   {
+    "leaf": 133,
+    "compared_leaf": 140,
+    "printed_page": 124,
+    "words": 231,
+    "word_errors": [
+     {
+      "printed": "1 (1 John, ii. 16.)",
+      "hosted": "\\"
+     }
+    ],
+    "mark_errors": [
+     "hosted 'Gen, iii. 6' printed 'Gen. iii. 6'"
+    ],
+    "structure": [
+     "Hosted window text is p.123-124 (leaf 140); compared p.124 from heading to 'Knowledge of evil is not bad'.",
+     "Heading 'LXVI.— THE CUPIDITY OF CURIOSITY.' correctly separate.",
+     "Hosted breaks a paragraph after 'innocence.\"' ; printed it continues 'It is called by St. John' in the same paragraph.",
+     "The three verse lines (From a morn... / From a boy... / From a wife...) are printed as separate indented lines; hosted runs them into the paragraph 'delivered — From a morn ... Latine.'"
+    ]
+   },
+   {
+    "leaf": 157,
+    "compared_leaf": 165,
+    "printed_page": 149,
+    "words": 114,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.148-149 (leaf 165); compared p.149 from 'the Saints. He did' to 'age, but'. Heading 'LXXVII.— LOST BEARINGS.' (p.148, not viewed)."
+    ]
+   },
+   {
+    "leaf": 168,
+    "compared_leaf": 176,
+    "printed_page": 160,
+    "words": 202,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Hosted window text is p.159-160 (leaf 176); compared p.160 from 'converted if' to 'in the fo'."
+    ]
+   }
+  ],
+  "totals": {
+   "words": 2346,
+   "word_errors": 6,
+   "note": "hosted windows did not align with the requested leaves (offset +3 to +8 leaves); compared_leaf is the leaf that actually carries the window text."
+  }
+ },
+ "gapCheck": [
+  "ours 49565 archive 51337 archive words covered 0.968",
+  "GAP at archive word 51006, 316 words: index a abdication 140 actual grace 61 62 aloysius st 108 anglicans 102 athletics 65 138 b blessed sacrament 154 boys 6 9 15 16"
+ ],
+ "beautyCheck": [
+  "data/texts/ia-yearechrists00rickuoft.txt: 49373 words, no must-fix finding",
+  "  4 space inside quotation marks                             99  (20.1 per 10,000 words)  e.g. e for sin.\" They are the words of Plat |  in youth.\" The sense of this quotatio",
+  "  6 notes in the old \"[Note: ...]\" box form (not linked)      1  (0.2 per 10,000 words)  e.g. 4 note paragraphs"
+ ]
+}

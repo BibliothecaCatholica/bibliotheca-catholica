@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-mysticalknowledg00loui",
+   "url": "https://bibliothecacatholica.com/downloads/epub/mystical-knowledge-of-god-louismet-ia-mysticalknowledg00loui.2660cd09daf5.epub"
+  },
+  "fringe": false,
+  "slug": "mystical-knowledge-of-god-louismet-ia-mysticalknowledg00loui.2660cd09daf5",
+  "title": "The Mystical Knowledge of God",
+  "author": "Savinien Louismet",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-mysticalknowledg00loui (data/library.json)",
+  "readGate": "hosted",
+  "workId": "mystical-knowledge-of-god-louismet",
+  "editionId": "ia-mysticalknowledg00loui",
+  "hostedEditionId": "ia-mysticalknowledg00loui",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/mystical-knowledge-of-god-louismet-ia-mysticalknowledg00loui.2660cd09daf5.epub",
+    "bytes": 120209,
+    "sha256": "2660cd09daf575112837367f1bb9b705a248d4805cf52fc96d4dd78e7b2e360b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/mystical-knowledge-of-god-louismet-ia-mysticalknowledg00loui.2660cd09daf5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/mystical-knowledge-of-god-louismet-ia-mysticalknowledg00loui.2660cd09daf5.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 120209,
+     "sha256": "2660cd09daf575112837367f1bb9b705a248d4805cf52fc96d4dd78e7b2e360b",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 790,
+  "batch": "batch-1"
+ },
+ "seq": 839
+}

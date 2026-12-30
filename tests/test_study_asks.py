@@ -76,7 +76,7 @@ class StudyAskTests(unittest.TestCase):
         # Micah, Dec 30: outside links belong on Resources; Church Documents shows the teachings, the councils and what we host
         m = main_of(read_page('magisterium/index.html'))
         self.assertNotIn('href="https://www.vatican.va', m)
-        self.assertNotIn(SP.ask_button(), m)
+        self.assertNotIn('Ask Magisterium AI', m)
         self.assertIn('class="cd-hosted"', m)
 
     # test_ask_buttons_beside_vatican_links_on_church_documents removed (owner, Dec 30, 2026: Magisterium AI only on the quote finder, Resources and the home page)

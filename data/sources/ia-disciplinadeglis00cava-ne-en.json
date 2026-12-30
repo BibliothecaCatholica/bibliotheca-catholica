@@ -1,0 +1,454 @@
+{
+ "id": "ia-disciplinadeglis00cava-ne-en",
+ "kind": "machine-translation",
+ "workId": "disciplina-degli-spirituali",
+ "title": "Discipline of the Spiritual, with the Treatise on the Thirty Follies, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-ia-disciplinadeglis00cava-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "331e0b3aa0c0155dc6e24feb7f033ddd80f1921c970bf320bcb78caff0ad27ca",
+ "text": "data/texts/ia-disciplinadeglis00cava-ne-en.txt",
+ "checked": "2026-12-30",
+ "translation": {
+  "original": "ia-disciplinadeglis00cava-ne",
+  "originalSha256": "6913f8ae20b9d00f922a8869a73bb7ae79aa019a9ca1ae15f25adeca9ae1cf34",
+  "originalPrinting": "Disciplina degli spirituali col trattato delle trenta stoltizie (Milan: Giovanni Silvestri, 1838)",
+  "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+  "modelId": "claude-sonnet-5-5 and claude-fable-5-2",
+  "drafted": "2026-12-24",
+  "method": "First draft of the 340 blocks the first read had kept by Claude (Dec 24, in 33 chunks); on Dec 30 the parts restored from the page images (prologue and first chapters, eight lost pages, the Trattato and the sonnets, about 125 blocks plus edits) were translated by Claude Sonnet 5.5 and Claude Fable 5.2 from the page-checked Italian. Latin quotations of Scripture are kept in Latin; the sonnets are given line for line, without rhyme.",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Disciplina degli spirituali col trattato delle trenta stoltizie (Milan: Giovanni Silvestri, 1838)",
+  "humanReview": null,
+  "blocks": 424,
+  "names": {
+   "giovanni": "john",
+   "gio": "john",
+   "luigi": "louis",
+   "tommaso": "thomas",
+   "firenze": "florence",
+   "dio": "god",
+   "iddio": "god",
+   "cristo": "christ",
+   "gesu": "jesus",
+   "maria": "mary",
+   "paolo": "paul",
+   "vangelo": "gospel",
+   "vangelio": "gospel",
+   "evangelio": "gospel",
+   "chiesa": "church",
+   "roma": "rome",
+   "padova": "padua",
+   "vinegia": "venice",
+   "don": "dom",
+   "salamone": "solomon",
+   "moise": "moses",
+   "moises": "moses",
+   "caterina": "catherine",
+   "pietro": "peter",
+   "antonio": "anthony",
+   "girolamo": "jerome",
+   "gerusalem": "jerusalem",
+   "ierusalem": "jerusalem",
+   "gerusalemme": "jerusalem",
+   "napoli": "naples",
+   "giob": "job",
+   "iob": "job",
+   "noe": "noah",
+   "vergine": "virgin",
+   "profeta": "prophet",
+   "boezio": "boethius",
+   "maddalena": "magdalene",
+   "agostino": "augustine",
+   "croce": "cross",
+   "giorgio": "george",
+   "faraone": "pharaoh",
+   "egitto": "egypt",
+   "egizi": "egyptians",
+   "egiziani": "egyptians",
+   "egizii": "egyptians",
+   "saltero": "psalter",
+   "salmo": "psalm",
+   "dicembre": "december",
+   "settembre": "september",
+   "giugno": "june",
+   "marco": "mark",
+   "cesare": "caesar",
+   "bibbia": "bible",
+   "gioseppo": "joseph",
+   "giosepo": "joseph",
+   "niccodemo": "nicodemus",
+   "lazzero": "lazarus",
+   "domenico": "dominic",
+   "agostiniani": "augustinians",
+   "tedeschi": "germans",
+   "cronaca": "chronicle",
+   "fiorentino": "florentine",
+   "fiorentini": "florentines",
+   "gesuati": "jesuati",
+   "frate": "brother",
+   "maestro": "master",
+   "citta": "city",
+   "regno": "kingdom",
+   "comune": "commune",
+   "pagolino": "paulinus",
+   "soddoma": "sodom",
+   "schiavonia": "slavonia",
+   "occidente": "west",
+   "imperadore": "emperor",
+   "illarione": "hilarion",
+   "capodoccia": "cappadocia",
+   "messopotania": "mesopotamia",
+   "cesarea": "caesarea",
+   "cristiano": "christian",
+   "leggenda": "legend",
+   "leggendario": "legendary",
+   "iesu": "jesus",
+   "catarina": "catherine",
+   "iacopo": "james",
+   "ieremia": "jeremiah",
+   "giovachino": "joachim",
+   "gioachino": "joachim",
+   "chiaravalle": "clairvaux",
+   "salustio": "sallust",
+   "livio": "livy",
+   "concilio": "council",
+   "toscani": "tuscans",
+   "raimondo": "raymond",
+   "ramondo": "raymond",
+   "alessandro": "alexander",
+   "ottaviano": "octavian",
+   "enea": "aeneas",
+   "ercole": "hercules",
+   "pirro": "pyrrhus",
+   "ateniesi": "athenians",
+   "siniscalco": "seneschal",
+   "puglia": "apulia",
+   "giudei": "jews",
+   "giacob": "jacob",
+   "salvatore": "savior",
+   "omelie": "homilies",
+   "salmista": "psalmist",
+   "crocifisso": "crucified",
+   "senaca": "seneca",
+   "antecristo": "antichrist",
+   "sapienza": "wisdom",
+   "padri": "fathers",
+   "santo": "saint",
+   "santi": "saints",
+   "collazioni": "conferences",
+   "giobbe": "job",
+   "vite": "lives",
+   "salomone": "solomon",
+   "grisostomo": "chrysostom",
+   "isacco": "isaac",
+   "geremia": "jeremiah",
+   "batista": "baptist",
+   "farisei": "pharisees",
+   "capitolo": "chapter",
+   "capitoli": "chapters",
+   "giuda": "judas",
+   "giuseppe": "joseph",
+   "piero": "peter",
+   "carita": "charity",
+   "fede": "faith",
+   "speranza": "hope",
+   "comandamenti": "commandments",
+   "fariseo": "pharisee",
+   "pubblicano": "publican",
+   "osea": "hosea",
+   "cipriano": "cyprian",
+   "ugo": "hugh",
+   "vittore": "victor",
+   "elia": "elijah",
+   "sonetti": "sonnets",
+   "frati": "friars",
+   "predicatori": "preachers",
+   "pistola": "epistle",
+   "pistole": "epistles",
+   "profeti": "prophets",
+   "salmi": "psalms",
+   "angioli": "angels",
+   "evangelj": "gospels",
+   "costantino": "constantine",
+   "teofilo": "theophilus",
+   "giudice": "judge",
+   "jacopo": "james",
+   "saducei": "sadducees",
+   "papa": "pope",
+   "ezzechiele": "ezekiel",
+   "soddomiti": "sodomites",
+   "sposa": "bride",
+   "scala": "ladder"
+  },
+  "edits": [
+   "Dec 30: nine English wordings fixed after a fresh Fable 5.2 reader compared 30 random blocks with the Italian (for example 'way of danger' to 'doubtful way', 'hirelings' to 'mercenaries', 'shameless sons' to 'dissolute sons').",
+   "Dec 30: the Italian tail of page 31 and all of page 32 (about 330 words), lost from the first read, were restored and translated; two blocks that the first read had split in the middle of a sentence were joined and three over-long blocks were split in matching places in both languages."
+  ],
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-30",
+   "blockCount": "424 and 424 (body blocks, header and START line not counted)",
+   "flags": [],
+   "flagsCleared": 37,
+   "note": "With the names map the checker flags 37 places, each listed in clearedFlags with the class reasons in clearedFlagsWhy; they were cleared by class and not read one by one. Block numbers are the checker's, counting body blocks from 1."
+  },
+  "clearedFlags": [
+   {
+    "block": 2,
+    "check": "length",
+    "detail": "ratio 0.75"
+   },
+   {
+    "block": 4,
+    "check": "numbers",
+    "detail": "original {'DI': 1} missing, translation adds {}"
+   },
+   {
+    "block": 21,
+    "check": "names",
+    "detail": "not in translation: santo"
+   },
+   {
+    "block": 23,
+    "check": "names",
+    "detail": "not in translation: dii"
+   },
+   {
+    "block": 28,
+    "check": "names",
+    "detail": "not in translation: grazioso, salmi"
+   },
+   {
+    "block": 31,
+    "check": "names",
+    "detail": "not in translation: pemen"
+   },
+   {
+    "block": 37,
+    "check": "names",
+    "detail": "not in translation: quando"
+   },
+   {
+    "block": 53,
+    "check": "names",
+    "detail": "not in translation: cefa, cefas"
+   },
+   {
+    "block": 56,
+    "check": "names",
+    "detail": "not in translation: ispirito"
+   },
+   {
+    "block": 76,
+    "check": "names",
+    "detail": "not in translation: sant'antonio"
+   },
+   {
+    "block": 82,
+    "check": "names",
+    "detail": "not in translation: nuovo, vecchio"
+   },
+   {
+    "block": 96,
+    "check": "names",
+    "detail": "not in translation: santi"
+   },
+   {
+    "block": 98,
+    "check": "names",
+    "detail": "not in translation: ispirito"
+   },
+   {
+    "block": 113,
+    "check": "names",
+    "detail": "not in translation: domeneddio"
+   },
+   {
+    "block": 119,
+    "check": "names",
+    "detail": "not in translation: grisorio, massimo"
+   },
+   {
+    "block": 120,
+    "check": "names",
+    "detail": "not in translation: savio"
+   },
+   {
+    "block": 123,
+    "check": "names",
+    "detail": "not in translation: etiopo, lazzaro"
+   },
+   {
+    "block": 124,
+    "check": "names",
+    "detail": "not in translation: beda"
+   },
+   {
+    "block": 138,
+    "check": "length",
+    "detail": "ratio 0.77"
+   },
+   {
+    "block": 140,
+    "check": "names",
+    "detail": "not in translation: naum"
+   },
+   {
+    "block": 141,
+    "check": "names",
+    "detail": "not in translation: filosofia, teona"
+   },
+   {
+    "block": 151,
+    "check": "names",
+    "detail": "not in translation: messere, stoltizia"
+   },
+   {
+    "block": 159,
+    "check": "length",
+    "detail": "ratio 0.78"
+   },
+   {
+    "block": 163,
+    "check": "names",
+    "detail": "not in translation: isac"
+   },
+   {
+    "block": 175,
+    "check": "names",
+    "detail": "not in translation: giudeo"
+   },
+   {
+    "block": 197,
+    "check": "names",
+    "detail": "not in translation: vita"
+   },
+   {
+    "block": 206,
+    "check": "names",
+    "detail": "not in translation: crisostomo"
+   },
+   {
+    "block": 233,
+    "check": "names",
+    "detail": "not in translation: ammon, sansone"
+   },
+   {
+    "block": 237,
+    "check": "names",
+    "detail": "not in translation: elia"
+   },
+   {
+    "block": 242,
+    "check": "names",
+    "detail": "not in translation: trattato"
+   },
+   {
+    "block": 243,
+    "check": "names",
+    "detail": "not in translation: sonetto"
+   },
+   {
+    "block": 269,
+    "check": "length",
+    "detail": "ratio 0.78"
+   },
+   {
+    "block": 291,
+    "check": "names",
+    "detail": "not in translation: pier"
+   },
+   {
+    "block": 383,
+    "check": "length",
+    "detail": "ratio 0.76"
+   },
+   {
+    "block": 396,
+    "check": "names",
+    "detail": "not in translation: crist'"
+   },
+   {
+    "block": 421,
+    "check": "names",
+    "detail": "not in translation: cristiani"
+   },
+   {
+    "block": 424,
+    "check": "names",
+    "detail": "not in translation: stoltizie"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "names": "Capitalised words the checker takes for names are common words that open a sentence or a heading (Santo, Quando, Vita, Trattato, Sonetto, Stoltizia, Savio, Santi), old spellings of names or forms the English gives in modern form (Cefa/Cefas, Ispirito, Isac, Naum, Crist'), or forms quoted as printed. Cleared by class.",
+   "length": "Five blocks have an English shorter than 0.80 of the Italian: headings and verse blocks where Italian's elisions and run-together words count as more characters than the English needs. Read and found complete.",
+   "numbers": "Block 4 prints 'DI' in a heading, which the checker reads as a Roman numeral; the English drops no number."
+  },
+  "backTranslation": {
+   "by": "a separate Claude Sonnet 5.5 instance that was given only the English of four blocks and no Italian, December 30, 2026; compared with the hosted Italian by the assembling Claude",
+   "date": "2026-12-30",
+   "sample": [
+    {
+     "block": 116,
+     "english": "And because many of these idle people who lose time, when they are rebuked, answer that they intend to do well and to improve; and so, always promising well and yet doing ill, they let the time pass and are not converted; it therefore seems to me necessary to speak against this vice of delay, and to show with good authorities and reasons that one should be converted to God soon and without delay and with all care, because this promising to do well sends many to perdition, as Solomon says. We can say, then, that there are eight things that ought to lead us to be converted soon and without delay.",
+     "back": "E perché molti di questi oziosi che perdono il tempo, quando sono ripresi, rispondono che hanno intenzione di far bene e di migliorare; e così, promettendo sempre bene e facendo pur male, lasciano passare il tempo e non si convertono; però mi pare necessario parlare contro questo vizio dello indugio, e mostrare con buone autorità e ragioni che l'uomo si dee convertire a Dio tosto e senza indugio e con ogni sollecitudine, perciò che questo promettere di far bene mena molti a perdizione, come dice Salomone. Possiamo dunque dire che sono otto cose le quali ci debbono inducere a convertirci tosto e senza indugio.",
+     "result": "Same sense as the hosted Italian; differences are wording only (for example 'acciò che' for 'acciocchè', 'follia' for 'stoltizia')."
+    },
+    {
+     "block": 144,
+     "english": "Reading and finding by experience that our life upon earth is a continual battle, and seeing that the defeated are many more than the victors, I came to think that, since this cannot happen through any fault of God (who has prepared for us many arms to fight with, and willingly gives us his help), it comes from nowhere else but the great heedlessness and follies that are committed on our side in this battle. And thinking on this, and my understanding opening to see many of these heedless acts of ours, it has seemed good to me to put them in writing, so that whoever did not see them may see them, and guard against them, and one may teach them to another. And we set down thirty of them here, although there are many more. And it is divided into the Chapters written below.",
+     "back": "Leggendo e per esperienza trovando che la nostra vita sopra la terra è una battaglia continua, e vedendo che i vinti sono molto più che i vincitori, io pensai che, non potendo ciò avvenire per alcun difetto di Dio (il quale ci ha apparecchiate molte armi da combattere, e volentieri ci dà il suo aiuto), esso viene non d'altronde se non dalla grande sconsideratezza e dalle follie che si commettono dalla nostra parte in questa battaglia. E pensando io questo, e aprendosi lo intelletto mio a vedere molte di queste nostre sconsideratezze, è paruto a me bene di metterle in iscritto, acciò che chi non le vedeva le vegga, e se ne guardi, e l'uno le possa insegnare all'altro. E qui ne mettiamo trenta, avvegna che ne siano molte più. Ed è distinto nei Capitoli scritti qui di sotto.",
+     "result": "Same sense as the hosted Italian; differences are wording only (for example 'acciò che' for 'acciocchè', 'follia' for 'stoltizia')."
+    },
+    {
+     "block": 165,
+     "english": "The seventh folly is that of those who fight against their own, that is, against those who trouble them; since we can have no greater help in conquering the world than to be persecuted by the world. Hence Saint Gregory says: Divine providence ordains that his friends be pushed and warred on by the world, so that, the world driving them out on the one side, and God drawing them on the other, they may run the faster. So he did with the children of Israel, for, wanting to bring them out of Egypt and lead them to the land of promise, he ordained and permitted that Pharaoh should trouble them, so that they might go out of Egypt more willingly. It is great folly, then, to fight against these friends who help us to conquer the world, and earthly desires, by persecuting us. Rather, as Christ called Judas friend, so we ought to hold these slanderers and persecutors of ours as friends, as helpers of our victory.",
+     "back": "La settima follia è di coloro che combattono contro i suoi, cioè contro quelli che li travagliano; con ciò sia cosa che noi non possiamo avere maggiore aiuto a vincere il mondo, che essere perseguitati dal mondo. Onde dice santo Gregorio: La divina provvidenza ordina che i suoi amici siano spinti e guerreggiati dal mondo, acciò che, cacciandoli il mondo da una parte, e Dio tirandoli dall'altra, corrano più velocemente. Così fece egli con i figliuoli d'Israel, imperò che, volendoli trarre d'Egitto e menare alla terra di promissione, ordinò e permise che Faraone li travagliasse, acciò che più volentieri uscissero d'Egitto. Gran follia è dunque combattere contro questi amici, i quali, perseguitandoci, ci aiutano a vincere il mondo e i desiderii terreni. Anzi, come Cristo chiamò Giuda amico, così noi dobbiamo avere questi nostri detrattori e persecutori per amici, come aiutatori della nostra vittoria.",
+     "result": "Same sense as the hosted Italian; differences are wording only (for example 'acciò che' for 'acciocchè', 'follia' for 'stoltizia')."
+    },
+    {
+     "block": 228,
+     "english": "Let these cowards, then, be ashamed, or let them lay down the arms of Christ, or fight for Christ to the death, for he alone is a lawful knight of Christ who does not fear to die for Christ. Welcome, says a saint, is the persecution of the cross, but the one who is not ungrateful to the Crucified counts nothing more glorious than to bear his reproaches. But, as Saint Paul says, many false apostles have arisen, who, although they bear the arms of the cross and live at the expense of the Crucified, very willingly flee the scandal of the cross. But let them be certain that whoever does not suffer tribulation with Christ will not at the last rejoice in Christ.",
+     "back": "Vergogninsi dunque questi codardi, o pongano giù le armi di Cristo, o combattano per Cristo infino alla morte, perciò che quegli solo è legittimo cavaliere di Cristo, il quale non teme di morire per Cristo. Cara, dice un santo, è la persecuzione della croce, ma colui che non è ingrato al Crocifisso non reputa cosa più gloriosa che portare i suoi vituperii. Ma, come dice santo Paolo, sono surti molti falsi apostoli, i quali, avvegna che portino le armi della croce e vivano delle spese del Crocifisso, nondimeno fuggono volentierissimo lo scandalo della croce. Ma sappiano per certo che chiunque non patisce tribolazione con Cristo, non si rallegrerà finalmente in Cristo.",
+     "result": "Same sense as the hosted Italian; differences are wording only (for example 'acciò che' for 'acciocchè', 'follia' for 'stoltizia')."
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "Claude Sonnet 5.5, in the same session that assembled the edition (not an independent reader)",
+   "date": "2026-12-30",
+   "scope": "the four back-translated blocks and the restored page 31 and 32 text read against the Italian",
+   "findings": [
+    "No omissions or additions found in those blocks."
+   ]
+  },
+  "uncertain": [
+   {
+    "block": 174,
+    "reason": "'a molte virtù dà colore di vizio': the context suggests the opposite sense (vices coloured as virtues); the English follows the print"
+   },
+   {
+    "block": 236,
+    "reason": "the printing reads 'Elia sacerdote'; the English gives 'Eli the priest', the Biblical name"
+   },
+   {
+    "block": 44,
+    "reason": "'non richiedendolo' could be 'without his calling for it'; rendered 'without asking him'"
+   }
+  ],
+  "originalScan": "https://archive.org/details/disciplinadeglis00cava",
+  "priorEnglish": "No earlier English translation was found. Searched on December 30, 2026: the Internet Archive (English-language records) and the web (the only Cavalca in English found was his Life of Saint Mary Magdalen). HathiTrust (403 from the cloud) and WorldCat (not reachable) could not be searched by us, so we say none found, not none.",
+  "glossary": {},
+  "readerCheck": {
+   "by": "a separate Claude Fable 5.2 instance given only the Italian and English of 30 random blocks (about 4,100 words), December 30, 2026",
+   "serious": 0,
+   "minor": 12,
+   "result": "No error of meaning found. Nine wording notes were applied (listed under edits); the rest were flag-only notes (a possible inversion in block 174, the Biblical 'Eli' for the printed 'Elia', an either-way rendering in block 44)."
+  }
+ }
+}

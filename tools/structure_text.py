@@ -281,6 +281,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
                   # Hand-made map (December 30, 2026): Lettere di Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), 33 letters and the Osservazioni.
                   ('lettere-giovanni-dalle-celle', 'ia-bub_gb_Y29JAAAAMAAJ-ne'),
+                  # Hand-made map (December 30, 2026): Cavalca's Disciplina degli spirituali (ia-disciplinadeglis00cava-ne), 88 parts.
+                  ('disciplina-degli-spirituali', 'ia-disciplinadeglis00cava-ne'),
                   # auto_map draft (December 28, 2026): Letters to a Sceptic on Religious Matters (ia-letterstoascepti00balmuoft-ne), 25 parts.
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.

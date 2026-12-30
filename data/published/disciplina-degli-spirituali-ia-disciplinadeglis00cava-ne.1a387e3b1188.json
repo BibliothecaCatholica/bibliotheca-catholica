@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-disciplinadeglis00cava-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.1a387e3b1188.epub"
+  },
+  "fringe": false,
+  "slug": "disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.1a387e3b1188",
+  "title": "Disciplina degli spirituali",
+  "author": "Domenico Cavalca",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-disciplinadeglis00cava-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "disciplina-degli-spirituali",
+  "editionId": "ia-disciplinadeglis00cava-ne",
+  "hostedEditionId": "ia-disciplinadeglis00cava-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.1a387e3b1188.epub",
+    "bytes": 433785,
+    "sha256": "1a387e3b1188b67100f2fdb5707d8dcca97d6b77f275a296bb980fcaa185a4bd",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.1a387e3b1188.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/disciplina-degli-spirituali-ia-disciplinadeglis00cava-ne.1a387e3b1188.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 790,
+  "batch": "batch-1"
+ },
+ "seq": 839
+}

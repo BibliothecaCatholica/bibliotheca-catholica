@@ -599,6 +599,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'lettere-giovanni-dalle-celle', 'original': 'ia-bub_gb_Y29JAAAAMAAJ-ne', 'lang': 'it',
         'la_label': 'Tipografia dei classici sacri, Roma, 1845',
     },
+    'ia-disciplinadeglis00cava-ne-en': {
+        'kind': 'translation', 'work': 'disciplina-degli-spirituali', 'original': 'ia-disciplinadeglis00cava-ne', 'lang': 'it',
+        'la_label': 'Giovanni Silvestri, Milan, 1838',
+    },
 }
 
 

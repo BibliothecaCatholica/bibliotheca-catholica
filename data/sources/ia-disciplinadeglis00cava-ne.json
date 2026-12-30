@@ -1,0 +1,44 @@
+{
+ "id": "ia-disciplinadeglis00cava-ne",
+ "kind": "ocr-transcription",
+ "title": "Disciplina degli spirituali col trattato delle trenta stoltizie",
+ "author": "Domenico Cavalca",
+ "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "disciplinadeglis00cava",
+   "url": "https://archive.org/details/disciplinadeglis00cava",
+   "year": 1838,
+   "publisher": "Milano : G. Silvestri",
+   "ocr": "disciplinadeglis00cava_djvu.txt",
+   "ocrSha256": "ff9ff757963bfc32d85628a19c2c5b38710de9506baaf72231e1565af6baebf6",
+   "leaves": [
+    0,
+    300
+   ],
+   "ocrNote": "The checksum is of archive.org's full text of this scan as served by its /stream page (the text inside the page's pre element, 453,384 characters), fetched on December 30, 2026 because the download hosts are not reachable from the cloud. It was used as a second reading to compare with the text; the hosted text is not that OCR."
+  }
+ ],
+ "method": "The first read (home PC, December 24, 2026) lost large parts of the book (a count of the pages gave about 77% of the words on ten pages). On December 30, 2026 the missing and disordered parts were re-read from the page images by model readers (Claude Sonnet 5.5 and Claude Fable 5.2): the prologue and the first chapters (printed pages 1 to 21), eight whole pages lost from the first read (27, 33, 39, 75, 97, 120, 127, 159), the end of page 31 and page 32, the whole Trattato (pages 171 to 225, rebuilt in order) and the thirty sonnets (pages 226 to 255). The rest comes from the first read. Pages typed from the images were then compared with the archive's own text of the same scan: where the archive had a real word that differed, the difference was looked at on the page image (89 places; all matched the page readings except two on page 206, which were fixed); where the archive's word was not a word (OCR noise) the difference was not looked at one by one. No wording was taken from another edition. Not a manual proofread.",
+ "words": 56228,
+ "unknownWords": 0,
+ "readRate": 0.9957,
+ "flaggedBlocks": 0,
+ "text": "data/texts/ia-disciplinadeglis00cava-ne.txt",
+ "sha256": "6913f8ae20b9d00f922a8869a73bb7ae79aa019a9ca1ae15f25adeca9ae1cf34",
+ "checked": "2026-12-30",
+ "hostedText": {
+  "basis": "The home-PC read of December 24, 2026, with the parts listed under method re-read from the page images on December 30, 2026 by model readers, compared with the archive's text, and the blocks put in order; it has not been rescored by word list."
+ },
+ "readGate": {
+  "gate": 0.995,
+  "scoring": "page sample read in full against the page images (nine random pages, 70, 73, 82, 129, 130, 145, 146, 148 and 151; 2,309 words, 10 slips, 99.57%); not a word-list score",
+  "words": 2309,
+  "unread": 10,
+  "readRate": 0.9957,
+  "scorer": "Claude, reading page images, Dec 30 2026",
+  "note": "At or above the 99.5% gate. The sample was drawn from the chapters (printed pages 70 to 151); the Trattato (pages 171 to 225), the sonnets (226 to 255) and the first twenty-one pages were rebuilt from page readings by the same method and were not in the sample."
+ },
+ "note": "Fra Domenico Cavalca's Disciplina degli spirituali with the Trattato delle trenta stoltizie, from Bottari's text as printed in Milan by Giovanni Silvestri in 1838: the prologue, twenty-five chapters, the Trattato on the thirty follies and thirty sonnets. Not included: the printed footnotes of variant readings, Bottari's dedication (printed 1757 for his Rome edition) and letter to the reader, and the index and advertisements at the back. Footnote marks are removed from the running text. The printing's twentieth folly is headed XXI by a slip, here XX. The printing's 'j' is kept. A scripted comparison with the archive's text of the same scan found no other lost body text longer than 18 words."
+}

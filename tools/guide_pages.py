@@ -156,7 +156,7 @@ def verify_quotes_html():
      '<tr><td>4. Read surrounding context</td><td><a href="/authors/">Author pages</a> and <a href="/reading/advent-2026/">Advent with the Fathers</a></td><td>Verify the Father’s argument is not taken out of context</td></tr>'
      '</tbody></table>'
      '<h2>How should you use Bibliotheca Catholica and Magisterium AI together?</h2>'
-     '<p>Treat Bibliotheca Catholica as your primary-source library and Magisterium AI as your research layer on top of it. Use our <a href="/study/">Study desk</a> to search hosted passages and generate citations, and use <a href="/summa/">Summa Theologiae</a> or <a href="/doctors/">Doctors of the Church</a> pages to trace how later theology cites earlier Fathers.</p>'
+     '<p>Treat Bibliotheca Catholica as your primary-source library and Magisterium AI as your research layer on top of it. Use our <a href="/search-texts/">passage search</a> to find hosted passages and the <a href="/cite/">citation tool</a> to cite them, and use <a href="/summa/">Summa Theologiae</a> or <a href="/doctors/">Doctors of the Church</a> pages to trace how later theology cites earlier Fathers.</p>'
      '<h2>What should you do if a quote cannot be found in the original work?</h2>'
      '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, look in the <a href="/editions/">edition guides</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
@@ -184,7 +184,7 @@ def misattributed_augustine_html():
      '<ol>'
      '<li>Search for the exact phrase inside the <a href="/library/">reading room</a> or <a href="/search/">Library Search</a>.</li>'
      '<li>Confirm the surrounding paragraph so a Father’s objection or rhetorical question is not mistaken for his conclusion.</li>'
-     '<li>Cite the translator, edition, and chapter using <a href="/study/">Study Desk</a> and verify source records in <a href="/credits/">Sources and credits</a>.</li>'
+     '<li>Cite the translator, edition, and chapter using our <a href="/cite/">citation tool</a> and verify source records in <a href="/credits/">Sources and credits</a>.</li>'
      '</ol>'
      '</section></div>')
 def aquinas_eucharist_html():
@@ -345,7 +345,7 @@ def homeschool_companion_html():
      '<ul>'
      '<li>Browse writers chronologically on the <a href="/timeline/">Timeline of Saints and Writers</a>.</li>'
      '<li>Look up other editions in the <a href="/editions/">edition guides</a>, each with its rights badge on the work’s page.</li>'
-     '<li>Generate citations and check provenance records on <a href="/study/">Study Desk</a> and <a href="/credits/">Sources and credits</a>.</li>'
+     '<li>Generate citations and check provenance records with our <a href="/cite/">citation tool</a> and <a href="/credits/">Sources and credits</a>.</li>'
      '<li>Move EPUBs onto family e-readers with <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
      '</ul>'
      '</section></div>')
@@ -813,7 +813,7 @@ def obsidian_study_workflow_html():
      '<li>Click the small paragraph button next to any passage to copy a deep link, Chicago or MLA citation, verified quote, or a clean parchment <strong>PNG quote card</strong>.</li>'
      '<li>Search words or exact phrases across every hosted edition in <a href="/search-texts/">Search inside the texts</a>.</li>'
      '<li>Compare parallel Latin and English on supported works such as <a href="/work/jerome-isaiah-prologue/">St. Jerome’s Commentary on Isaiah, Prologue</a>.</li>'
-     '<li>Reuse our CC0 bibliographic catalogs from the <a href="/data/">Open Data hub</a>, or pair primary texts with <a href="/study/">Study tools</a>.</li>'
+     '<li>Reuse our CC0 bibliographic catalogs from the <a href="/data/">Open Data hub</a>, or pair primary texts with our <a href="/search-texts/">passage search</a>.</li>'
      '</ul>'
      '</section></div>')
 
@@ -1526,6 +1526,8 @@ QUOTE_GUIDES=('misattributed-st-augustine-quotes','misattributed-thomas-aquinas-
 def _quote_help(slug):
     """A quiet note at the end of each quote-audit page (December 22, 2026): where a reader who has a quote to check wants a finding aid.
     One disclosure line, the independence line, and a link to the verification workflow; the referral link carries the click-tracking attributes."""
+    # Off since December 30, 2026 (owner): Magisterium AI only on the quote finder, Resources and the home page.
+    return ''
     return ('<aside class="notice quote-help" aria-label="Tracing a quote">'
      '<p><b>Have a different quote to check?</b> '+_mag_link('Magisterium AI','guide_end','quote_audit_'+slug)+' can suggest the author, work, and chapter a line may come from, with citations. '
      'Treat that as a lead, then confirm the wording in a text you can read, using <a href="/guides/verify-church-father-quotes-with-ai/">our verification steps</a> and <a href="/search-texts/">search inside the texts</a>.</p>'

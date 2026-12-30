@@ -2,7 +2,7 @@
 
 [Open the library](https://bibliothecacatholica.com) · [Report a problem or correction](https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml) · [Browse the source code](https://github.com/BibliothecaCatholica/bibliotheca-catholica)
 
-Bibliotheca Catholica is a free Catholic **reading room and curated resource index**, a library of libraries. It helps readers find classic texts, compare editions, follow sourced links to original documents, and discover authors, saints, reference works, and media. Coverage is selective, not exhaustive; inclusion is not endorsement.
+Bibliotheca Catholica is a free Catholic **library**: our own editions of classic books to read and keep, with the saints, prayers and Church teaching beside them. Coverage is selective, not exhaustive; inclusion is not endorsement.
 
 ## Contributor starting point
 
@@ -12,7 +12,7 @@ Cloudflare Pages deploys `main` to https://bibliothecacatholica.com and gives ev
 
 ## What readers will find
 
-- **The reading room** is the selected collection: 380 individual work records, including 334 hosted reading editions. A *work* is the title; an *edition* is a particular translation, printing, or source copy. Some works have a text to read here; others point to an external text, scan, or bibliographic reference. The reader provides contents navigation, text search, display controls, saved place, notes, and source/download links.
+- **The reading room** is the selected collection: 367 individual work records, including 334 hosted reading editions. A *work* is the title; an *edition* is a particular translation, printing, or source copy. Some works have a text to read here; others point to an external text, scan, or bibliographic reference. The reader provides contents navigation, text search, display controls, saved place, notes, and source/download links.
 - **Saints & Hagiography** has sourced profiles, a calendar, and the hagiography shelf at [/saints/](https://bibliothecacatholica.com/saints/).
 - **Authors, Saints, Timeline, Editions & Translations, and Reading Lists** connect people, writings, editions, and paths through the collection. An author or saint page can point to a work without claiming that the work is hosted here.
 - **Rites & Liturgy** ([/rites/](https://bibliothecacatholica.com/rites/)) offers sourced pages for 24 Churches sui iuris and seven Latin rites and uses, with an interactive map and visible source and uncertainty notes.

@@ -43,6 +43,8 @@ One kind of hosted text is ours: an English translation made for this site from 
 
 Our credit on an edition (the line in its colophon, EPUB, PDF footer, and credited text download) is a request to keep it when you share or host the edition, not a license term; the hosted texts stay free of any license of ours. Our own translations are CC BY 4.0, as above.
 
+A hosted edition's rights rest on its text, not always on the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. Dates for a work, its translation and a digital release are distinct, and each source edition keeps its own notices and credits. In the reader, sections divide a source into manageable reading lengths; they are navigation aids, not editorial chapters or scholarly paragraph numbers. For every hosted text we keep the original file and its SHA-256 checksum, so anyone can check that the words have not been changed.
+
 ## 5. Third-party material
 
 - **Wikipedia.** Author excerpts are shortened from the English Wikipedia article named and linked beside them (shown only on the pages of authors with a hosted work), and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They are stored in the `extract` field of `data/catholic-hub.json` and `data/authors-detail.js`. They are carved out of the AGPL and of CC0, and are not part of the open data.
@@ -59,3 +61,5 @@ Questions or rights concerns: see https://bibliothecacatholica.com/rights/ and h
 ## 6. Name and identity
 
 None of the licenses above covers the name "Bibliotheca Catholica", the site's logo and wordmark, or its overall look. You may describe your work as based on Bibliotheca Catholica, with a link, but a copy or fork offered to the public must use a different name and must not present itself as this site or as affiliated with it.
+
+Bibliotheca Catholica (bibliothecacatholica.com) is an independent project. It is not affiliated with IntraText’s “Bibliotheca Catholica” collection (intratext.com) or with Minha Biblioteca Católica (bibliotecacatolica.com.br), and it does not speak for them.

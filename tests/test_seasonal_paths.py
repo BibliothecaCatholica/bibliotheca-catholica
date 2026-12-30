@@ -73,21 +73,5 @@ class Paths(unittest.TestCase):
     def test_two_matches_fail_the_build(self):
         twice=[fake('a','Lent and Holy Week','Herbert Thurston'),fake('b','Lent and Holy Week','Herbert Thurston')]
         with self.assertRaises(AssertionError):SP.build(SP.hosted_works()+twice)
-class Pages(unittest.TestCase):
-    def test_each_season_has_a_page_in_the_sitemap_linked_from_reading_lists(self):
-        sm=(ROOT/'sitemap.xml').read_text();index=(ROOT/'reading/index.html').read_text(encoding='utf-8')
-        titles=set()
-        for L in SEASONS:
-            h=(ROOT/'reading'/L['id']/'index.html').read_text(encoding='utf-8');m=h[h.find('<main'):h.find('</main>')]
-            self.assertIn('<loc>https://bibliothecacatholica.com/reading/%s/</loc>'%L['id'],sm)
-            self.assertIn('href="/reading/%s/"'%L['id'],index)
-            self.assertIn('<h1>'+L['t']+'</h1>',m);self.assertIn('class="season-when"',m)
-            for i in L['items']:self.assertIn('href="/work/%s/"'%i['workIds'][0],m)
-            for o in SEASONS:
-                if o is not L:self.assertIn('href="/reading/%s/"'%o['id'],m)
-            titles.add(re.search(r'<title>(.*?)</title>',h).group(1))
-            self.assertLessEqual(len(re.search(r'<meta name="description" content="([^"]*)"',h).group(1)),160)
-        self.assertEqual(len(titles),5)
-    def test_work_pages_link_back_to_their_season(self):
-        self.assertIn('href="/reading/lent/"',(ROOT/'work/spiritual-combat/index.html').read_text(encoding='utf-8'))
+# The season pages and the Reading Lists hub left on December 30, 2026 (guided shelves in the reading room, old addresses redirect).
 if __name__=='__main__':unittest.main()

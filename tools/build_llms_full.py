@@ -194,18 +194,6 @@ def build(root: Path = ROOT) -> Path:
 
     lines.extend([
         '',
-        '## Reading Lists',
-        '',
-    ])
-    for lst in guide_data.get('lists', []):
-        lid = lst.get('id')
-        lt = _clean(lst.get('t'))
-        ld = _first_sentence(lst.get('d'))
-        if lid and lt:
-            lines.append(f'- [{lt}]({SITE}/reading/{lid}/)' + (f': {ld}' if ld else ''))
-
-    lines.extend([
-        '',
         '## Edition Guides',
         '',
     ])

@@ -36,7 +36,6 @@ dict(id='spiritual',t='Spiritual Classics',sub='The books the saints read',ic='�
  I('exercises','The Ignatian method of prayer and discernment.'),
  I('spiritualcombat','Practical warfare against the self.'),
  I('caussade','God’s will in the present moment.'),
- I('presence','Prayer among the pots and pans.'),
  I('cloud','Contemplation beyond concepts.'),
  I('julian','“All shall be well, and all manner of thing shall be well.”'),
  I('faustina','Jesus, I trust in You.')]),
@@ -157,13 +156,7 @@ L.extend([
        ('sacrosanctum-concilium','The council’s constitution on the sacred liturgy.'),
        ('deus-caritas-est','Benedict XVI on Christian love and charitable service.'),
        ('fides-ratio','John Paul II on the relationship of faith and reason.'),
-       ('rerum-novarum','Leo XIII on workers, property, and the social question.')]]),
- dict(id='related-christian', t='Related Christian Voices', sub='C. S. Lewis in conversation with Catholic readers', ic='✒', audience='Christian apologetics and literature',
-      start='Lewis was Anglican. Begin with Mere Christianity for apologetics or The Screwtape Letters for imaginative moral reflection. Open the labeled excerpt or limited preview for each title, then check a library for a complete copy.',
-      items=[dict(workIds=[w], b=b) for w,b in [
-       ('lewis-mere-christianity','An account of shared Christian belief; read alongside Catholic sources when questions of doctrine arise.'),
-       ('lewis-screwtape-letters','A fictional treatment of temptation and the habits of the spiritual life.'),
-       ('lewis-abolition-man','A short argument about education, value, and human nature.')]])
+       ('rerum-novarum','Leo XIII on workers, property, and the social question.')]])
 ])
 
 # Reading paths for the liturgical seasons (tools/seasonal_paths.py): hosted texts only, in calendar order.

@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='e41d44ff79';
+  var VER='2990682dac';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -75,7 +75,7 @@
       return '<div class="pc-block-row"><div class="pc-face pc-front"><img src="/assets/prayer-cards/'+esc(c.id)+'.webp" width="900" height="1260" alt="'+esc(c.alt)+'" decoding="async" loading="lazy"><span class="pc-cap">'+esc(c.caption||('SAINT '+c.name.toUpperCase()))+'</span></div>'+
       '<div class="pc-block-text"><p class="pc-kind">'+esc(c.kind)+'</p>'+(c.long?'<p class="pc-text">'+esc(c.title)+'</p><p class="pc-attr">'+esc(c.attribution)+'</p>':(L.length===1?'<p class="pc-text">\u201c'+esc(L[0])+'\u201d</p>':'<p class="pc-text pc-verse">'+L.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</p>'))+'<p class="pc-source">'+esc(c.source)+'</p><p><a href="/prayer-cards/#'+esc(c.id)+'">'+(c.long?'Read the prayer and print the card':'See and print the card')+'</a></p></div></div>'}).join('')+'</section>'}
   function landing(render){var md=mdOf(),t=onDay(D,md),n={1:0,2:0,3:0};D.saints.forEach(function(s){n[s.tier]++});
-    var h=(root.withPageArt||function(k,x){return x})('saints',head('Sancti · the saints','Saints & Hagiography','A small, sourced guide to '+D.saints.length+' saints: the writers already in the library, the saints people look up most, and a few famous figures of legend. Every fact links to its source, and the old lives of the saints are on the hagiography shelf.'))+searchBox();
+    var h=(root.withPageArt||function(k,x){return x})('saints',head('Sancti · the saints','Saints & Hagiography','Short, sourced lives of the saints, and the books that tell them.'))+searchBox();
     // Design part 2 fix: today is one plain line, or a short list with portraits; the Vatican News caveat lives on the calendar page.
     // Pray audit (2026-11-30): the Today line is the home page's (SAINTS_TODAY, dateless until BCTodayLine in app.js fills in the
     // reader's date and that day's celebration from data/study/calendar.json); the Vatican News list follows it.
@@ -90,11 +90,11 @@
       ['#/saints/about','i','Sources & method','Where every date and status comes from, calendars explained, and our rights rules.','']];
     /* Polish pass 7 (December 10, 2026): one line of ways in (no captions) and four saints to begin with; the full list is A to Z. */
     h+='<p class="saint-ways-row" aria-label="Ways into the saints">'+tiles.map(function(x){return '<a href="'+x[0]+'">'+esc(x[2])+'</a>'}).join(' · ')+'</p>';
-    /* Polish pass 8: the saints with large public-domain portraits (assets/home-portraits, 600 px or more) are the featured gallery. */
-    var begin=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman','bede-the-venerable','catherine-of-siena'].map(function(i){return D.byId[i]}).filter(Boolean);
-    h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-gallery">'+begin.map(function(s){return '<li><a class="sg-arch" href="'+href(s)+'" aria-hidden="true" tabindex="-1"><img src="/assets/home-portraits/'+s.id+'.webp" width="600" height="840" loading="lazy" decoding="async" alt=""></a><p class="sg-n"><a href="'+href(s)+'">'+esc(s.name)+'</a></p><p class="sg-d">'+esc(years(s))+'</p></li>'}).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
+    /* Dec 30 2026 (Micah: "almost like being inside a church"): the saints with paintings are a wall of large pictures, no captions
+       (credits are on the credits page). A name shows on hover or focus only. Tiles are 520 px wide and lazy, so the page stays light on phones. */
+    h+='<ul class="saint-wall" aria-label="Paintings of the saints">'+(D.wall||[]).map(function(t,i){var s=D.byId[t.id];if(!s)return '';return '<li class="sw-t"><a class="sw-arch" href="'+href(s)+'" aria-label="'+esc(s.name)+'"><img src="/assets/saint-wall/'+t.img+'" width="'+t.w+'" height="'+t.h+'" alt=""'+(i<4?' fetchpriority="high"':' loading="lazy"')+' decoding="async"></a><p class="sw-n"><a href="'+href(s)+'" tabindex="-1" aria-hidden="true">'+esc(s.name)+'</a></p></li>'}).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
-    render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
+    render(h,'saints');wireSearch();/* credits live on the credits page (Micah, Dec 30) */Array.prototype.forEach.call(document.querySelectorAll('main .page-head .art-credit'),function(c){c.remove()});if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
   /* Patron index: every patronage line on a saint page (from the saints calendar facts), grouped A to Z by what it is for. */
   function patrons(render,letter){var M={};D.saints.forEach(function(s){((s.pf||{}).patron||[]).forEach(function(t){var k=t.toLowerCase();(M[k]=M[k]||{t:t,s:[]}).s.push(s)})});
     var key2=function(t){return t.toLowerCase().replace(/^(against|for|of)\s+/,'')},items=Object.keys(M).map(function(k){return M[k]}).sort(function(a,b){return key2(a.t).localeCompare(key2(b.t))||a.t.localeCompare(b.t)});

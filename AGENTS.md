@@ -1,6 +1,6 @@
 # Contributor instructions
 
-Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
+Bibliotheca Catholica is a static, free Catholic library: our own editions of books to read and keep, the saints, prayers and Church teaching. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
 Internal handoff and planning notes are kept privately outside this repository: `CENTRAL.md` (handoff) and `HOLDS.md` (parked work) now live in the private `BibliothecaCatholica/bibliotheca-ops` repository, under `site-notes/` at the same names (moved December 17, 2026), together with cross-channel assignments, review and approval scope, and private editorial and approval records. If your session cannot read that repository, this file and `docs/` are enough to work from: do not fail or stall on the missing files, and put your handoff in the pull request description instead. Do not treat a dated implementation note as a current task or fresh approval.
 

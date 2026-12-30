@@ -3087,3 +3087,11 @@ main:has(.ch-bar) .crumbs{padding-top:16px}
 .ed-more .ed-alt{font-size:16px;color:var(--muted)}
 .ed-back a{color:var(--rubric)}
 @media(max-width:900px){.ed-row{grid-template-columns:1fr auto;gap:2px 14px}.ed-row-a{grid-column:1}.ed-row-w{grid-column:1/-1;font-size:15px}.ed-row .ed-tag{grid-row:1;grid-column:2}.ed-museum{grid-template-columns:1fr}.ed-own{padding:16px}}
+
+/* Chapter pages (December 29, 2026): the chapter bar sits under the site header instead of on top of it, and the contents
+   column travels with the reader, scrolling inside itself when it is long. */
+.ch-bar{top:var(--hdr,78px);z-index:29}
+@media(min-width:861px){
+ .ch-layout>.ch-toc{position:sticky;top:calc(var(--hdr,78px) + 48px);align-self:start;max-height:calc(100vh - var(--hdr,78px) - 60px);overflow:auto;padding-top:20px;scrollbar-width:thin;overscroll-behavior:contain}
+}
+@media(max-width:760px){.ch-bar{top:var(--hdr,66px)}}

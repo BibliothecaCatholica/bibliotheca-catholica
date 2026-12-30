@@ -587,6 +587,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne', 'lang': 'fr',
         'la_label': 'Gaume et Cie, Paris, 1888',
     },
+    'mdz-bsb11207929-ne-en': {
+        'kind': 'translation', 'work': 'cornaeus-ens-rationis', 'original': 'mdz-bsb11207929-ne', 'lang': 'la',
+        'la_label': 'Job Hertz, 1659',
+    },
     'ia-lebienheureuxray00corm-ne-en': {
         'kind': 'translation', 'work': 'le-bienheureux-raymond-de-capoue', 'original': 'ia-lebienheureuxray00corm-ne', 'lang': 'fr',
         'la_label': 'Imprimerie Vaticane, Rome, 1899',

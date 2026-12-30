@@ -1,0 +1,8841 @@
+{
+ "edition": "mdz-bsb11207929-ne",
+ "date": "2026-12-29",
+ "note": "leaf = image number in the Bavarian State Library scan (0 to 35). 'changes' are the page readers' corrections of the working text (an automatic repair of the first reading), each with the old text, the new text and what it rests on ('image' = read off the page; tesseractAgrees = Tesseract's reading matched the new text). 'secondReader' lists every case where the blind second reader's reading was not identical to the first reader's, with the three readings; the form kept in the text is the one printed in the edition. 'verifyRead' lists words the Latin lists did not know that the second reader did not confirm as written.",
+ "readers": {
+  "pageReaders": "Claude Sonnet 5.5: four subagents (leaves 4 to 35) and the session's model (leaves 0, 2, 3)",
+  "secondReaders": "Claude Sonnet 5.5: two subagents, each item read once, blind to the first reading"
+ },
+ "changes": [
+  {
+   "leaf": 0,
+   "old": "LUTHERO-Calv ini cum",
+   "new": "LUTHERO-CALVINICUM",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 0,
+   "old": "Arifotele",
+   "new": "Aristotele",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 0,
+   "old": "Aut ore R.P. Melchi ore CORNEO & Societ. JESU.",
+   "new": "Autore R.P. MELCHIORE CORNÆO è Societ. JESU.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 0,
+   "old": "fOB1",
+   "new": "JOBI",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 0,
+   "old": "Anno M. DC, LIX.",
+   "new": "Anno M. DC. LIX.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 2,
+   "old": "RE- LIGIOSISSIMO",
+   "new": "RELIGIOSISSIMO",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "Monafterij",
+   "new": "Monasterij",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "Herbipolences",
+   "new": "Herbipolenses",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "Universitat is",
+   "new": "Universitatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "Irum est",
+   "new": "Mirum est",
+   "basis": "drop capital M missed by the engines",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "plerisq,",
+   "new": "plerisque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "nobis disces ionem",
+   "new": "nobis discessionem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "ea dicant ac statuant, qua quis rectius chimoras",
+   "new": "ea dicant ac statuant, quæ quis rectiùs chimæras",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "machimenta, quam",
+   "new": "machimenta, quàm",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "solidag,",
+   "new": "solidaque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "recta rationis",
+   "new": "rectæ rationis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 2,
+   "old": "cum per brevi",
+   "new": "cum perbrevi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "commentatiumculla demonfirare",
+   "new": "commentatiuncula demonstrare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "certo perfusus",
+   "new": "certò persuasus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "Magistricum",
+   "new": "Magnificum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "earre",
+   "new": "ea re",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "feceptrumque",
+   "new": "sceptrumque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "ac Duis",
+   "new": "ac Musis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "laudatis simus",
+   "new": "laudatissimae",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "perspectis simus",
+   "new": "perspectissimae",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "Certes si",
+   "new": "Certè si",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "profer tim",
+   "new": "praesertim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "nungquam",
+   "new": "nunquam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "Religiosis simæ",
+   "new": "Religiosissimæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "Dominationis Tua",
+   "new": "Dominationis Tuæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "quam iteratis",
+   "new": "quàm iteratis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "una cum",
+   "new": "unà cum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "Herbipolensis",
+   "new": "Herbipolensi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 3,
+   "old": "nostra fuit",
+   "new": "nostræ fuit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "ENS RATIONIS LUTHERO-Calv ini cum ab Ariftofele redivivo",
+   "new": "ENS RATIONIS LUTHERO-CALVINICUM ab Aristotele redivivo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Ico de Mus. Quàm fauftim",
+   "new": "NICODEMUS. Quàm faustim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "falvemea",
+   "new": "salve mea",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Ari sto teles. Ettu vicissim falvosfis.",
+   "new": "ARISTOTELES. Et tu vicissim salvos sis.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "tu Ariftoteles es",
+   "new": "tu Aristoteles es",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Exin feris récenter redhix",
+   "new": "Ex inferis recenter redux",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "filicceffit",
+   "new": "si licessit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "No-lim",
+   "new": "Nolim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "fine arbitris arcane",
+   "new": "sine arbitris arcanè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "dcinde",
+   "new": "deinde",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Ut-labet",
+   "new": "Ut lubet",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 4,
+   "old": "Miror Ariftoteles",
+   "new": "Miror Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Papiltas",
+   "new": "Papistas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "mirror",
+   "new": "miror",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 4,
+   "old": "Oporte batte",
+   "new": "Oportebat te",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "in feyllam religionis praecipit affem",
+   "new": "in scyllam religionis præcipitassem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "abiffem",
+   "new": "abissem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "amer iti a",
+   "new": "amentiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "rap idà",
+   "new": "rapidâ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Vin'tibi dicam verbo cum",
+   "new": "Vin' tibi dicam verbo? cum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "confituiffem",
+   "new": "constituissem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "doctrina ventis",
+   "new": "doctrinæ ventis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "raependam",
+   "new": "rapiendam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Vin' clare dicam",
+   "new": "Vin' clarè dicam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 4,
+   "old": "abs-que",
+   "new": "absque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "herem.",
+   "new": "fierem.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 4,
+   "old": "Quin' adeo",
+   "new": "Quin adeo",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 4,
+   "old": "\n\nN1-",
+   "new": "",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "Ariftoteles? ARIST.",
+   "new": "Aristoteles? ARIST.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "veltram",
+   "new": "vestram",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "solida rationis",
+   "new": "solidæ rationis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "male feriatae",
+   "new": "maleferiatæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "infaultos",
+   "new": "infaustos",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "febri entis",
+   "new": "febrientis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "monftrofas",
+   "new": "monstrosas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "ficitios",
+   "new": "fictitios",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "sem et",
+   "new": "semet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "Enti arationis",
+   "new": "Entia rationis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "fubifitentiam",
+   "new": "subsistentiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "NICOD, Mitiora Ariftoteles",
+   "new": "NICOD. Mitiora Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "polit iam",
+   "new": "politiam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "rationis enti a inter",
+   "new": "rationis entia inter",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "vestra articulos",
+   "new": "vestræ articulos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "divina supra",
+   "new": "divinæ supra",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "quandoq; esse possunt, contra essen non",
+   "new": "quandoque esse possunt, contra esse non",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "Quàm vereor Ariftoteles, nè humana tephilofophia, divina sapi enti a nimium quàm adversa adhucum",
+   "new": "Quàm vereor Aristoteles, nè humana te philosophia, divinæ sapientiæ nimium quàm adversa adhuc dum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "nostra ex putare",
+   "new": "nostræ exputare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "dogma Academia",
+   "new": "dogma Academi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "nefsiam",
+   "new": "nesciam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "interfit",
+   "new": "intersit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "Exi is",
+   "new": "Exiis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "vaum",
+   "new": "vanum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "philosophiae tuæ",
+   "new": "philosophiæ tuæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "Colofs.",
+   "new": "Coloss.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "sultam",
+   "new": "stultam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "busus",
+   "new": "hujus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 5,
+   "old": "sultitiam prae dicationis",
+   "new": "stultitiam prædicationis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "sutique sultitiam",
+   "new": "sutique stultitiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "for et",
+   "new": "foret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "Quæ sultis sunt",
+   "new": "Quæ stulti sunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 5,
+   "old": "philosophia tuæ, ab bona",
+   "new": "philosophiæ tuæ, absona",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "rationis enti a esse",
+   "new": "rationis entia esse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "tibi Ariftoteles",
+   "new": "tibi Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "luminine",
+   "new": "lumini ne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "prafidas",
+   "new": "præfidas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "potius, siti videris",
+   "new": "potius, si tibi videris",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "faculo",
+   "new": "sæculo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "stultus sias",
+   "new": "stultus fias",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "bujus",
+   "new": "hujus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "praedicationis appellent Apostolus",
+   "new": "prædicationis appellet Apostolus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "coplexus",
+   "new": "complexus",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "possit a,",
+   "new": "posita,",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 6,
+   "old": "philosophiae naturalis",
+   "new": "philosophiæ naturalis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "ad mis meum",
+   "new": "admisi meum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "hypostafin",
+   "new": "hypostasin",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "reali sime",
+   "new": "realissime",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "speceibus Euchari ficis",
+   "new": "speciebus Eucharisticis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "praesentiae",
+   "new": "præsentiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "μν",
+   "new": "ὕλην",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 6,
+   "old": "qua Numinis revelantis aut ori tat e",
+   "new": "quæ Numinis revelantis autoritate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "ali ora",
+   "new": "altiora",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 6,
+   "old": "præcenti a corporis dividi indi vidi a",
+   "new": "præsentia corporis dividui indivisa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "pro clud isti",
+   "new": "procudisti",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 6,
+   "old": "chimæra quam",
+   "new": "chimæra quàm",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "frationem",
+   "new": "si rationem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "tibieft",
+   "new": "tibi est",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 6,
+   "old": "ijs, qua",
+   "new": "ijs, quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "Antipapitarum",
+   "new": "Antipapistarum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "statum entis",
+   "new": "statim entis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "si der arcana",
+   "new": "fidei arcana",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "perpiciue",
+   "new": "perspicuè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 6,
+   "old": "istiusmodi in medium afferre, qua ad",
+   "new": "istiusmodi in medium afferre, quæ ad",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "nihilofion?",
+   "new": "nihilo, non?",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Prosus",
+   "new": "Prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "hac equidem",
+   "new": "hæc equidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "nonfunt",
+   "new": "non sunt",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "enti a fidei",
+   "new": "entia fidei",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "qua intellectus",
+   "new": "quæ intellectus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "adhucum",
+   "new": "adhucdum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "dice fis",
+   "new": "dicesis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Nefcin'",
+   "new": "Nescin'",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Quare aliter",
+   "new": "Qua realiter",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "argualicet",
+   "new": "arguat licet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Anti trinitarius",
+   "new": "Antitrinitarius",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "distin- &a personæ",
+   "new": "distinctæ personæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "periculose arietabit",
+   "new": "periculosè arietabit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Atqui persona litas divina",
+   "new": "Atqui personalitas divina",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "potest persona litas multiplicari",
+   "new": "potest personalitas multiplicari",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Atqui persona litas est trina",
+   "new": "Atqui personalitas est trina",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "nostra dogma",
+   "new": "nostræ dogma",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Què ergo infidelis philosopho ad eum uti dixi modum arguaentia",
+   "new": "Quî ergo infideli philosopho ad eum uti dixi modum argutanti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "exi dens",
+   "new": "evidens",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Major proposito",
+   "new": "Major propositio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "Tria dos",
+   "new": "Triados",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "aestatum",
+   "new": "effatum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "singularibus, in communicabilibus",
+   "new": "singularibus, incommunicabilibus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "singulari, in communicabili",
+   "new": "singulari, incommunicabili",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "venicbat",
+   "new": "veniebat",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "lo qui",
+   "new": "loqui",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "neq; in",
+   "new": "neque in",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "fopliffites quis piam contendere",
+   "new": "sophistes quispiam contenderet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "realiter in re & sunt idem",
+   "new": "realiter inter se & sunt idem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "A tqui",
+   "new": "Atqui",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "prosus absone ex codem",
+   "new": "prorsus absonè ex eodem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 7,
+   "old": "At qui pater",
+   "new": "Atqui pater",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 7,
+   "old": "Ergo pater",
+   "new": "Ergo",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "Tam tu dic mil hi",
+   "new": "Iam tu dic mihi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Philosophia meæ",
+   "new": "Philosophiæ meæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Qua sunt eadem",
+   "new": "Quæ sunt eadem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "personatum",
+   "new": "personarum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "realierundem",
+   "new": "realiter earundem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "sifhomines",
+   "new": "si homines",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "quo tujam",
+   "new": "quo tu jam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "intelligere, tent",
+   "new": "intelligerent",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "philosophiam ca non recte",
+   "new": "philosophia mea non rectè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "eiusque",
+   "new": "ejusque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "unit ali",
+   "new": "unitali",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "tertion non",
+   "new": "tertio non",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "infinitis sima",
+   "new": "infinitissima",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "quae simul",
+   "new": "quæ simul",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "exclusi vem, & praetereat amen",
+   "new": "exclusivam, & præterea tamen",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "summam secunditatem",
+   "new": "summam fæcunditatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Nam secunditas requiri e",
+   "new": "Nam fæcunditas requirit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "produce tam",
+   "new": "productam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Ari sto teles, pro",
+   "new": "Aristoteles, pro",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Ari sto teles, aut",
+   "new": "Aristoteles, aut",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "siti et Philosophia",
+   "new": "si tibi ex Philosophia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Quia essentia rerum",
+   "new": "Quia essentiæ rerum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "immutabilis &",
+   "new": "immutabiles &",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "in creatum creatum",
+   "new": "increatum creatum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "immortalem mortale",
+   "new": "immortale mortale",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "innensum",
+   "new": "immensum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "hac contradictoria",
+   "new": "hæc contradictoria",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "praedicata",
+   "new": "prædicata",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "id que",
+   "new": "idque",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "philosophiata abnuenda",
+   "new": "philosophia tua abnuenda",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 8,
+   "old": "luminis naturali perpiciue",
+   "new": "lumini naturali perspicuè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Si tuphi-lofophus aut femi effes",
+   "new": "Si tu philosophus aut semi esses",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "immutables & necessaria",
+   "new": "immutabiles & necessariæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Essentia rerum uti",
+   "new": "Essentiæ rerum uti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "immutatae",
+   "new": "immutatæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "Eutychos haresfiarcha",
+   "new": "Eutyches hæresiarcha",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 8,
+   "old": "non ortodoxus",
+   "new": "non orthodoxus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "in variate",
+   "new": "invariatæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "NICOD, Deus",
+   "new": "NICOD. Deus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "diverti tat e",
+   "new": "diversitate",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 9,
+   "old": "hypostafisive",
+   "new": "hypostasi sive",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "tres una",
+   "new": "res una",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "qua inter nulla",
+   "new": "quæ inter nulla",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "indistincti o",
+   "new": "indistinctio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "fistalbus",
+   "new": "fit albus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 9,
+   "old": "hac sit accidens",
+   "new": "hæc sit accidens",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "hac interire",
+   "new": "hæc interire",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "adhucum",
+   "new": "adhucdum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "persis tentent e. Sed intercedintiter",
+   "new": "persistente. Sed intercedit inter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "cuin sunt",
+   "new": "cui insunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "Unde est licet",
+   "new": "Unde etsi liceat",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 9,
+   "old": "paties",
+   "new": "paries",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "subjecit",
+   "new": "subjecti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "qua revera à parte",
+   "new": "quæ revera à parte",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "qua non est",
+   "new": "quæ non est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "permutaem divina & humanæ natura",
+   "new": "mutuam divinæ & humanæ naturæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "dictum:",
+   "new": "dictu:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "qua repugnat",
+   "new": "quæ repugnat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "qua revera in Christo",
+   "new": "quæ revera in Christo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "Cap in hoc",
+   "new": "Capin' hoc",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 9,
+   "old": "Aegre adi nodum",
+   "new": "Aegre admodum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "com odires internoftros",
+   "new": "modi res inter nostros",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "fapiuntq;",
+   "new": "sapiuntque",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "afophum",
+   "new": "asophum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "fit gultatus",
+   "new": "sit gustatus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "practicata illa implicat ori a, qua ante attuleram, nec dum",
+   "new": "prædicata illa implicatoria, quæ ante attuleram, necdum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "Effeneceffarium",
+   "new": "Esse necessarium",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 9,
+   "old": "hac uni eidemq; Christo Deo, homini simul ter",
+   "new": "hæc uni eidemque Christo Deo, homini simulter",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "hac contradictione",
+   "new": "hæc contradicentia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "codem sensu",
+   "new": "eodem sensu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "externus",
+   "new": "æternus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 9,
+   "old": "ficutte eun dem",
+   "new": "sicut te eundem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "contradicti orum, ita",
+   "new": "contradictorium, ita",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "contradicti orum. Nunc",
+   "new": "contradictorium. Nunc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "De tum",
+   "new": "Deum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "allu bet",
+   "new": "allubet",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "produc iti o",
+   "new": "productio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "iibi",
+   "new": "tibi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "At neque",
+   "new": "Ast neque",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "genuini parentis, lex usque",
+   "new": "gemini parentis, sexusque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "interticu conjuntam",
+   "new": "interitu conjunctam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "prosus",
+   "new": "prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "divisibili ter",
+   "new": "divisibiliter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "imp enet rata",
+   "new": "impenetratæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "prajacentemateria",
+   "new": "præjacente materia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "facundo",
+   "new": "fæcundo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "e duci",
+   "new": "educi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "indivise & penetrate",
+   "new": "indivisè & penetratè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "agno icere",
+   "new": "agnoscere",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "materia ortu",
+   "new": "materiæ ortu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "prima materia",
+   "new": "primæ materiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "accepti?",
+   "new": "accepit?",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 10,
+   "old": "Fides qua rationi",
+   "new": "Fides quæ rationi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "Antum ergo",
+   "new": "Tantum ergo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 10,
+   "old": "discurs lumine",
+   "new": "discursus lumine",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "rev elaenti",
+   "new": "revelanti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "vellct",
+   "new": "vellet",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "credis fide",
+   "new": "credi fide",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Aergo",
+   "new": "Ergo",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "noltri",
+   "new": "nostri",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "idem met",
+   "new": "idemmet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Prosus ita",
+   "new": "Prorsus ita",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "Furcas ac haereticos in pugnamus",
+   "new": "Turcas ac hæreticos inpugnamus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "ad ver faetear",
+   "new": "adversaretur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "fana loqueris",
+   "new": "sana loqueris",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "famus.",
+   "new": "sumus.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Luthero-Calpinica est luminin naturalis recta rationi",
+   "new": "Luthero-Calvinica est lumini naturali & rectæ rationi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "qua luminin naturali ac rationis discriminis est adversa, etiam veritatis est adversa, etiam in animum admitit debet",
+   "new": "quæ lumini naturali ac rationis discrimini est adversa, etiam veritati est adversa nec à quoquam in animum admitti debet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Luthero-Calv inic a luminin naturali ac rationis dicam inis",
+   "new": "Luthero-Calvinica lumini naturali ac rationis dictamini",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "veritatis adversa, & a semine in animum admitit debet",
+   "new": "veritati adversa, & à nemine in animum admitti debet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "evidentes & atemetipso",
+   "new": "evidens & à temetipso",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "hui quam falsa",
+   "new": "hui quàm falsa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "is phe met",
+   "new": "ipsemet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Ari sto teles, aut quod dicis spere praffato",
+   "new": "Aristoteles, aut quod dicis opere præstato",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Luthero-Calv ini cum; Homo in bene operando",
+   "new": "Luthero-Calvinicum; Homo in benè operando",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "improperacreanimus",
+   "new": "improperare animus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "pertemporis",
+   "new": "per temporis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Calv inici para digma est",
+   "new": "Calvinici paradigma esto",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "responde fis",
+   "new": "responde sis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "aut qua demum",
+   "new": "aut quà demum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 11,
+   "old": "be-\n\nstiam",
+   "new": "be-",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Aetiam",
+   "new": "stiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "chimæ rae, homo non homo ?",
+   "new": "chimæra, homo non homo?",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "homo no liber",
+   "new": "homo non liber",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "abnormi ter",
+   "new": "abnormiter",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "diffi- sear",
+   "new": "diffi- tear",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "omniprofus ex",
+   "new": "omni prorsus ex",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "homitis",
+   "new": "hominis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "de- boere",
+   "new": "de- bere",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "nostrum eounquam",
+   "new": "nostrum eousquam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "adstruc- rect",
+   "new": "adstruc- ret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "in omniprofus",
+   "new": "in omni prorsus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Absit neraes",
+   "new": "Absit nefas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Fatenur",
+   "new": "Fatemur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "abstiquere",
+   "new": "abstinere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "nona gere",
+   "new": "non agere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Aftin operibus picta tis",
+   "new": "Ast in operibus pietatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "afferimus",
+   "new": "asserimus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "afferere",
+   "new": "asserere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Potes tine",
+   "new": "Potestne",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Prosus caret",
+   "new": "Prorsus caret",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Cuer ergo",
+   "new": "Cur ergo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "ad pictatem",
+   "new": "ad pietatem",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Quia minimum, Deumà pecca- cinax a prorsus inmunem",
+   "new": "Quia nimirum, Deum à pecca- ti noxa prorsus immunem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "ullà fac dari anquam",
+   "new": "ullà fædari unquam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "salutares su- dei, speci",
+   "new": "salutares fi- dei, spei",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "insufarum",
+   "new": "infusarum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Dei ipsum natura",
+   "new": "Dei ipsius natura",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Scilicer, hoc posterius non à te dicit antum, sed valide",
+   "new": "Scilicet, hoc posterius non à te dici tantum, sed validè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "mora Audi tantum",
+   "new": "mora. Audi tantùm",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Papa! ut",
+   "new": "Papæ! ut",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Deus fit tyrannus",
+   "new": "Deus sit tyrannus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "praecipiat, qua ab",
+   "new": "præcipiat, quæ ab",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "fisi plicia",
+   "new": "si supplicia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "commineur",
+   "new": "comminetur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "prorius non",
+   "new": "prorsus non",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "A page",
+   "new": "Apage",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "nobis strius",
+   "new": "nobis struis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "A MIST.",
+   "new": "ARIST.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "pana atrocissima",
+   "new": "pæna atrocissimæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "ca im- perita ret, quae",
+   "new": "ea im- peritaret, quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "forat",
+   "new": "foret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "mill ionem au- rcorum",
+   "new": "millionem au- reorum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "aurex furca",
+   "new": "aut ex furca",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "Benèhaber",
+   "new": "Benè habet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Aer- go",
+   "new": "Er- go",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 12,
+   "old": "for et,",
+   "new": "foret,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "praeciperet",
+   "new": "præciperet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "picta tis, calege",
+   "new": "pietatis, ea lege",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "celfatores, aeternis",
+   "new": "cessatores, æternis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "incendiis",
+   "new": "incendijs",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "conflagren- sur",
+   "new": "conflagren- tur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Perg aporò",
+   "new": "Pergo porrò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 12,
+   "old": "Atqui perte",
+   "new": "Atqui per te",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "Calv ini cum",
+   "new": "Calvinicum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "Nicod. Savi ter concludis Ariftoteles",
+   "new": "NICOD. Sæviter concludis Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "Nicod. Non est prosus",
+   "new": "NICOD. Non est prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "gratia coelestis",
+   "new": "gratiæ cœlestis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "gratia, utique",
+   "new": "gratiæ, utique",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "Calv ini &",
+   "new": "Calvini &",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "ab enter",
+   "new": "ab ente",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "auxilio gratia credere",
+   "new": "auxilio gratiæ credere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "stupide &",
+   "new": "stupidè &",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "una nectere",
+   "new": "unà nectere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "Vide Ariftoteles",
+   "new": "Vide Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "inijsem natura",
+   "new": "in ijsdem naturæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "libertas ita constitit",
+   "new": "libertas ita consistit",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "auxilio gratiae",
+   "new": "auxilio gratiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "libera constitit",
+   "new": "libera consistit",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "hifce",
+   "new": "hisce",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "Nicod. Alia",
+   "new": "NICOD. Alia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "ean dem",
+   "new": "eandem",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "violata rei",
+   "new": "violatæ rei",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "laudabili ter",
+   "new": "laudabiliter",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "opina zio ne libertatem eius dem",
+   "new": "opinatione libertatem ejusdem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "minime obstante",
+   "new": "minimè obstante",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "si doctrina vestra est, fine",
+   "new": "si doctrina vestra est, sine",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 13,
+   "old": "Et fine ope",
+   "new": "Et sine ope",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 13,
+   "old": "eliciendo, fine auxilio",
+   "new": "eliciendo, sine auxilio",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 14,
+   "old": "Calv ini cum. Nicod. Gulam",
+   "new": "Calvinicum. NICOD. Gulam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "dementia hujus aut oribus",
+   "new": "dementiæ hujus autoribus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "estto",
+   "new": "esto",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 14,
+   "old": "externæ pænaæ praecipit",
+   "new": "æternæ pænæ præcipit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "fragmenta",
+   "new": "figmenta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "Ne minem homiæ n. n,",
+   "new": "Neminem hominem[?],",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "laudabili ter",
+   "new": "laudabiliter",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 14,
+   "old": "ipf peciem",
+   "new": "ip[?] speciem",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "à pecco ren non",
+   "new": "à pecore non",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "verarelig, c. 14.",
+   "new": "vera relig. c. 14.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "voluntarium: c. hoc",
+   "new": "voluntarium: & hoc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "pauci: as",
+   "new": "paucitas[?]",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "difentiat",
+   "new": "dissentiat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "proficribere",
+   "new": "proscribere",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 14,
+   "old": "A RIST.",
+   "new": "ARIST.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "tuife",
+   "new": "tui se",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "navi amoliendi",
+   "new": "nævi amoliendi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "adequè",
+   "new": "adæquè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "Taedet",
+   "new": "Tædet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "manifestaria",
+   "new": "manifestariæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "belligerantui",
+   "new": "belligerant tui",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "fatigant",
+   "new": "satagunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "fuazione",
+   "new": "suasione",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "insania plenum",
+   "new": "insaniæ plenum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "supra natura vim",
+   "new": "supra naturæ vim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "paetaenda",
+   "new": "patranda",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "Saenè",
+   "new": "Sanè",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 14,
+   "old": "hortarctur",
+   "new": "hortaretur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "poffè existimet",
+   "new": "posse existimet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "Malè fit Luthero, malè fit Calvino",
+   "new": "Malè sit Luthero, malè sit Calvino",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "Pecus fit",
+   "new": "Pecus sit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "labem fine libertate",
+   "new": "labem sine libertate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "fit peccatum, finon fit",
+   "new": "sit peccatum, si non sit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "liberum non fit",
+   "new": "liberum non sit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 14,
+   "old": "etiam fine libertate",
+   "new": "etiam sine libertate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "posibilia",
+   "new": "possibilia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Aquis actions moraliter bonæ, etiam uti vestit dicent",
+   "new": "Atqui actiones moraliter bonæ, etiam uti vestri docent",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Posibilies",
+   "new": "Possibiles",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "Non plus ha quam",
+   "new": "Non plus hæ quàm",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Aftuc",
+   "new": "Istuc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Ostendomanifestò",
+   "new": "Ostendo manifestò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "gratiae indebitæ",
+   "new": "gratiæ indebitæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "propheretæ, linguis",
+   "new": "prophetare, linguis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "propheretæ cum",
+   "new": "prophetare cum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "adæque sine",
+   "new": "adæquè sine",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "super naturæ &",
+   "new": "supernaturali &",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "impossibles",
+   "new": "impossibiles",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "disputatæ assertæ",
+   "new": "disparitatem afferto",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "quam assertam",
+   "new": "quam afferam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "diligentum",
+   "new": "diligendum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "quam si illos",
+   "new": "quàm si illos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "insanunt",
+   "new": "insaniunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "velum,",
+   "new": "velim,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Calv ini cum: Fides sola salvi sica.",
+   "new": "Calvinicum: Fides sola salvifica.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "A RIST. Quid",
+   "new": "ARIST. Quid",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "Calv inic a, in qua tanto-perae",
+   "new": "Calvinica, in qua tantopere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "salvi sica & justificante",
+   "new": "salvifica & justificante",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "solida & christiana rationis",
+   "new": "solidæ & christianæ rationis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Ari sto teles. Non",
+   "new": "Aristoteles. Non",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Ari sto teles. Dicimus",
+   "new": "Aristoteles. Dicimus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Apostolo o,",
+   "new": "Apostolo,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Nicod. Lutherus noster cam Jacobi e piftolampro sacra non admitit",
+   "new": "NICOD. Lutherus noster eam Jacobi epistolam pro sacra non admittit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Differ tat ione quadam coram Celfiffuno Principe Ernecto, Haffia Land- gravi o,",
+   "new": "Dissertatione quadam coram Celsissimo Principe Ernesto, Hassiæ Land- gravio,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "a vobis recipi",
+   "new": "à vobis recipi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "lic arguo",
+   "new": "sic arguo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "falvisca",
+   "new": "salvifica",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "sem et ipsa",
+   "new": "semet ipsa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Luthero Calv inic a, est",
+   "new": "Luthero Calvinica, est",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "oestra",
+   "new": "vestra",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "Luthero-Calv inic a est",
+   "new": "Luthero-Calvinica est",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 15,
+   "old": "Nicod. Hic",
+   "new": "NICOD. Hic",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "non tae-",
+   "new": "non ta-",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "diligere, fine auxilio",
+   "new": "diligere, sine auxilio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "de sola fine operibus",
+   "new": "de sola sine operibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 15,
+   "old": "quæ fine operibus",
+   "new": "quæ sine operibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "quim c. 2.",
+   "new": "qui in c. 2.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "Fides fine & ante",
+   "new": "Fides sine & ante",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "misi sit fine nullis",
+   "new": "nisi sit sine nullis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Nicod. Non sum ego",
+   "new": "NICOD. Non sum ego",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "baptifimum fulcepi",
+   "new": "baptismum suscepi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "docti fimo",
+   "new": "doctissimo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "inquit, fine charitate",
+   "new": "inquit, sine charitate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Nicod. Non sum Augustini",
+   "new": "NICOD. Non sum Augustini",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Annonet iam",
+   "new": "An non etiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Attu ab utroque hic difentis. Nicod. Absitne",
+   "new": "Ast tu ab utroque hic dissentis. NICOD. Absit ne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Nicod. Utriusque",
+   "new": "NICOD. Utriusque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "fui c. scribit",
+   "new": "sui c. scribit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "credu erunt",
+   "new": "crediderunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "confiebantur",
+   "new": "confitebantur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "læstifera",
+   "new": "læthifera",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "longe alia",
+   "new": "longè alia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "potuere fine fide facere? Non sane.",
+   "new": "potuere sine fide facere? Non sanè.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "daemonia",
+   "new": "dæmonia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "discedi e à me",
+   "new": "discedite à me",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "nungquam",
+   "new": "nunquam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "inquitatem",
+   "new": "iniquitatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "ore o dignis",
+   "new": "orco dignis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "telfe Christo",
+   "new": "teste Christo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "poſſit, eſt Eens rationis Luthero-Calv ini cum",
+   "new": "possit, est Ens rationis Luthero-Calvinicum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "etſi a Luthero & Augustino ſis",
+   "new": "etsi à Luthero & Augustino sis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "ſentire",
+   "new": "sentire",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Eens rationis.",
+   "new": "Ens rationis.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "hac Christi Domini præſertim aut oritas. Aſt quid ſi cum noſtratibus",
+   "new": "hæc Christi Domini præsertim autoritas. Ast quid si cum nostratibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "hoſſe",
+   "new": "hosce",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "ſuis numeris",
+   "new": "suis numeris",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "habuſſe",
+   "new": "habuisse",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "ſeddebilem, mancam & ſminime ſalysſicam",
+   "new": "sed debilem, mancam & minimè salvificam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Eſtireponas",
+   "new": "Etsi reponas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "ſuerit fidei illius deſſetu oſitas",
+   "new": "fuerit fidei illius defectuositas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "confit erit",
+   "new": "constiterit",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "opinio natis penſu",
+   "new": "opinationis penu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Fides illorum ſuit ſides",
+   "new": "Fides illorum fuit fides",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "Eſtſi de perfectione sermo eſt, proseſtò ſuit",
+   "new": "Etsi de perfectione sermo est, profectò fuit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Luthero-Calv inic a fide",
+   "new": "Luthero-Calvinica fide",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "Ariftoteles. Ne",
+   "new": "Aristoteles. Ne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "uti eſt",
+   "new": "uti est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "eſtis, Lutherani & Calvinifte",
+   "new": "estis, Lutherani & Calvinistæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "præſtat",
+   "new": "præstat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "caco demo nas",
+   "new": "cacodæmonas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "faccelfere",
+   "new": "facessere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "reſtituat",
+   "new": "restituat",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 16,
+   "old": "Atqui affitalia",
+   "new": "Atqui isti talia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 16,
+   "old": "veſtrum",
+   "new": "vestrum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "cette,",
+   "new": "teste,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "perfectio rem",
+   "new": "perfectiorem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "habuere, quam vos",
+   "new": "habuere, quàm vos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Nicod. Secundum",
+   "new": "NICOD. Secundùm",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "operam in iniquitatem",
+   "new": "operamini iniquitatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "abonis",
+   "new": "à bonis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "prodeste",
+   "new": "prodesse",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "quæm omnis",
+   "new": "quàm omnis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "baptifimate",
+   "new": "baptismate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "verè aetu",
+   "new": "verè actu",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "quæm absonum",
+   "new": "quàm absonum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "hæ Chimæra sunt",
+   "new": "hæ Chimæræ sunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "alium stertentibus",
+   "new": "altum stertentibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Nicod. Ignosce fis",
+   "new": "NICOD. Ignosce sis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "in pexisse",
+   "new": "inspexisse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "consentance",
+   "new": "consentaneè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "confueffe",
+   "new": "consuesse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "prosus fidei",
+   "new": "prorsus fidei",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Quicharitarem",
+   "new": "Qui charitatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Papista.",
+   "new": "Papistæ.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "agnoquent, non esse fine fide",
+   "new": "agnoscunt, non esse sine fide",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "toles",
+   "new": "tolles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Ergo graphiam",
+   "new": "Ergo gratiam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "Eonom veniunt, si Papistis credas, si qui decedunt in gratia",
+   "new": "Eo non veniunt, si Papistis credas, nisi qui decedunt in gratia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Ergonullinisfi quin charitate. Ergo nulli nisfi quin fide",
+   "new": "Ergo nulli nisi qui in charitate. Ergo nulli nisi qui in fide",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Ubirectè",
+   "new": "Ubi rectè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "ftupidaignorationeteneri",
+   "new": "stupida ignoratione teneri",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "machineur",
+   "new": "machinetur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Papista de habitu",
+   "new": "Papistæ de habitu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "idilie",
+   "new": "id ille",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "imp eritè",
+   "new": "imperitè",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "ultra &",
+   "new": "ultro &",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "Praedicantibus",
+   "new": "Prædicantibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "Pet avius",
+   "new": "Petavius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "recondita prorpus litera tura & judici per quàm limitati homo",
+   "new": "reconditæ prorsus literaturæ & judicij per quàm limati homo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "hereticos",
+   "new": "hæreticos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "quantum vis forte",
+   "new": "quantumvis fortè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "nisfuitosum ac male cobarens",
+   "new": "nisi vitiosum ac malè cohærens",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "megaxoliosus",
+   "new": "παραλογισμοὺς[?]",
+   "basis": "unclear",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 17,
+   "old": "different iones",
+   "new": "dissertationes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "femef",
+   "new": "semel",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 17,
+   "old": "diserte loquitur",
+   "new": "disertè loquitur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "extera sæpe",
+   "new": "cætera sæpe",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "postit sive infelicitas, sive oscitantia",
+   "new": "possit sive infælicitas, sivè oscitantia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Existi mem vero",
+   "new": "Existimem verò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "quam quod falso patrocinari ultra",
+   "new": "quàm quod falsò patrocinari ultro",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "exactate",
+   "new": "cæcitate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Mitamus hæc, fplacet, & ad fidei nostra actum",
+   "new": "NICOD. Mittamus hæc, si placet, & ad fidei nostræ actum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "in eouti",
+   "new": "in eo uti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. None quidem",
+   "new": "NICOD. Non equidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Non possum? Tui dicis",
+   "new": "Non possim? Tu dicis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "solis simum",
+   "new": "solissimum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Ast tuillius",
+   "new": "Ast tu illius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "non] impingas",
+   "new": "non impingas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "mili peccatori",
+   "new": "mihi peccatori",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Credas",
+   "new": "NICOD. Credas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Christum",
+   "new": "NICOD. Christum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Ita, ajo",
+   "new": "NICOD. Ita, ajo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "fecisse fatis",
+   "new": "fecisse satis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "machus",
+   "new": "mæchus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "flagitio faem",
+   "new": "flagitiosam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "Ergo hac non est",
+   "new": "Ergo hæc non est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Insuper",
+   "new": "NICOD. Insuper",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Ast id salsum",
+   "new": "Ast id falsum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "adhucum",
+   "new": "adhucdum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "febri enti",
+   "new": "febrienti",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "eum a febri",
+   "new": "eum à febri",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "saenè fupidum",
+   "new": "sanè stupidum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Etnifi reapse jam fit",
+   "new": "Et nisi reapse jam sit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Calvinista loquuntur",
+   "new": "Calvinistæ loquuntur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "credere fit necesse",
+   "new": "credere sit necesse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "favus",
+   "new": "salvus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Fieri e quidem",
+   "new": "Fieri equidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Tuergo",
+   "new": "Tu ergo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Calv ini cum",
+   "new": "Calvinicum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 18,
+   "old": "veltra",
+   "new": "vestræ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Ex prone",
+   "new": "Expromè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "fidei nostra justificantis",
+   "new": "fidei nostræ justificantis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "perdite ini fite ret",
+   "new": "perditè insisteret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "firmi sime",
+   "new": "firmissimè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Ergo haec non est",
+   "new": "Ergo hæc non est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "praecedit",
+   "new": "præcedit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 18,
+   "old": "Nicod. Ne",
+   "new": "NICOD. Ne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "ita pro perè, Ariftoteles",
+   "new": "ita properè, Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "est fatis",
+   "new": "est satis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "quomodo libet",
+   "new": "quomodolibet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "cas fiducialiter apprechendere",
+   "new": "eas fiducialiter apprehendere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "fiducia lis",
+   "new": "fiducialis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Nicod. Credo",
+   "new": "NICOD. Credo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "juflitiam parit, sed fiduciam & fpeim comites necessario adfic cit",
+   "new": "justitiam parit, sed fiduciam & spem comites necessariò adsciscit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "folaeft",
+   "new": "sola est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "fiduciam & fpeim necessario comitem",
+   "new": "fiduciam & spem necessariò comitem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "sola, et Ens",
+   "new": "sola, est Ens",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "justitia compos",
+   "new": "justitiæ compos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "baptifimo tingi reme ret",
+   "new": "baptismo tingi renueret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "fynaxinritu",
+   "new": "synaxin ritu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Nicod. Putem",
+   "new": "NICOD. Putem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "sed una etiam",
+   "new": "sed unà etiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "fultentatam",
+   "new": "sustentatam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 19,
+   "old": "&ut Apostolus",
+   "new": "& ut Apostolus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 19,
+   "old": "aequius videtur, affentui",
+   "new": "æquius videtur, assentii[?]",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "disterè",
+   "new": "disertè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "justitiae esse",
+   "new": "justitiæ esse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "chimaricis",
+   "new": "chimæricis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Ecclefsia",
+   "new": "Ecclesia",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 19,
+   "old": "vetutis",
+   "new": "vetustis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 19,
+   "old": "tibiumus",
+   "new": "tribuimus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "unilli",
+   "new": "uni illi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "praesertim",
+   "new": "præsertim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "nifiumus",
+   "new": "nisi unus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Nicod. Non equidem",
+   "new": "NICOD. Non equidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Nicod. Ex pluribus",
+   "new": "NICOD. Ex pluribus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "excludae",
+   "new": "exclusa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Mofaticæ",
+   "new": "Mosaicæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "quae ante",
+   "new": "quæ ante",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "gratia, supernaturalia",
+   "new": "gratiæ, supernaturalia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "fine dubio",
+   "new": "sine dubio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "ad qua rotis",
+   "new": "ad quæ totis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "pænientia esto pus",
+   "new": "pœnitentia est opus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "ipsement",
+   "new": "ipsemet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 19,
+   "old": "Nisi pænientiam",
+   "new": "Nisi pœnitentiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "proribus",
+   "new": "prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "tulich hæres",
+   "new": "tu hic hæres",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Nicod. Multò",
+   "new": "NICOD. Multò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Nicod. In ca- dein",
+   "new": "NICOD. In ea- dem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Infficiat, inquit, gratus, per gratiam ipsum",
+   "new": "Justificati, inquit, gratis, per gratiam ipsius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Apoltolus emphaifin",
+   "new": "Apostolus emphasin",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "fine uello op- re",
+   "new": "sine ullo ope- re",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "requirecerur",
+   "new": "requireretur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Non fat capio",
+   "new": "Non sat capio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Ignosce fis dicto",
+   "new": "Ignosce sis dicto",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "quod fit congrua ad eam rein dis politi o",
+   "new": "quod sit congrua ad eam rem dispositio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Sed ex clu dic tantum",
+   "new": "Sed excludit tantùm",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 20,
+   "old": "po- teft,",
+   "new": "po- test,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "antecet & eam condignè prom cerri queat",
+   "new": "anteceat & eam condignè promereri queat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "ex actualis gratia auxilio",
+   "new": "ex actualis gratiæ auxilio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "quæ justitia inox secura",
+   "new": "quæ justitiæ mox securæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "justificati fumus gratis, ergo fine ullo",
+   "new": "justificati sumus gratis, ergo sine ullo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "justificati fumus. Et",
+   "new": "justificati sumus. Et",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "fis tibi mectipfi",
+   "new": "sis tibimetipsi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Nicod. Dico",
+   "new": "NICOD. Dico",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "adftrius",
+   "new": "adstruis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "non fe- chidi",
+   "new": "non se- cludi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "fpen & chaeïtatem",
+   "new": "spem & charitatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Nicod. Siderafti",
+   "new": "NICOD. Siderasti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "hucusquesperpecta suisse",
+   "new": "hucusque perspecta fuisse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "tero gog",
+   "new": "te rogo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "hifce",
+   "new": "hisce",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "doccre",
+   "new": "docere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Mofaicae",
+   "new": "Mosaicæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "a gratia licet auxilio protectam",
+   "new": "à gratiæ licet auxilio profectam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "& fine operibus",
+   "new": "& sine operibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "opc- ribus",
+   "new": "ope- ribus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "qua congrue",
+   "new": "quæ congruè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "sed qua condigni tat e",
+   "new": "sed quæ condignitate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "qucant",
+   "new": "queant",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Roma, fideles",
+   "new": "Romæ, fideles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "baptifimum adspiraraent",
+   "new": "baptismum adspirarent",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "in vicem",
+   "new": "invicem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "Mofaicam observantia",
+   "new": "Mosaicam observantiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "praescriptum recte",
+   "new": "præscriptum rectè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 20,
+   "old": "justitia Christianæ ad scribi",
+   "new": "justitiæ Christianæ adscribi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Atac compefciut",
+   "new": "dit ac compescuit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "feelerum",
+   "new": "scelerum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 21,
+   "old": "Deigratuitò",
+   "new": "Dei gratuitò",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 21,
+   "old": "fanè crediderant",
+   "new": "sanè crediderant",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "baptifima susceperant",
+   "new": "baptisma susceperant",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "fuistoto",
+   "new": "suis toto",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "fspem",
+   "new": "spem",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 21,
+   "old": "fine dubio",
+   "new": "sine dubio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "hac agendo",
+   "new": "hæc agendo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "gratia auxilio",
+   "new": "gratiæ auxilio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "quae ex impijs",
+   "new": "quæ ex impijs",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "poflumus",
+   "new": "possumus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "mal iti o stitate",
+   "new": "malitiositate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Nicod. Opera",
+   "new": "NICOD. Opera",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "prosus",
+   "new": "prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "justitiae",
+   "new": "justitiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "non qua merita",
+   "new": "non quæ merita",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "non qua noxarum",
+   "new": "non quæ noxarum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "jurefuo",
+   "new": "juresuo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "ean dem",
+   "new": "eandem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "longe aliter",
+   "new": "longè aliter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "enti a de nobis confit ruere",
+   "new": "entia de nobis construere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "delirae fabulam enta procuatis",
+   "new": "deliræ fabulamenta procudatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Soph.",
+   "new": "Sophe.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "inepti a.",
+   "new": "ineptia.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Calv ini cum",
+   "new": "Calvinicum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 21,
+   "old": "Uæfo",
+   "new": "Quæso",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "crimé",
+   "new": "crimen",
+   "basis": "abbreviation",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "ex fecreare",
+   "new": "exsecreare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "muleam",
+   "new": "muscam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "de onerare",
+   "new": "deonerare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Numinii",
+   "new": "Numini",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 21,
+   "old": "Deum sum",
+   "new": "Deum suum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "Certè salsum",
+   "new": "Certè falsum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 21,
+   "old": "quo potest",
+   "new": "quo",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Po- reftne",
+   "new": "Potestne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "O cerebris febris! &",
+   "new": "O cerebri febris! ô",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Ariftoteles",
+   "new": "Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "justitia bilancem",
+   "new": "justitiæ bilancem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "noxas esse leathales",
+   "new": "noxas esse læthales",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "caeterum",
+   "new": "cæterum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "noxa jam",
+   "new": "noxæ jam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Itaene",
+   "new": "Itane",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 22,
+   "old": "aestimatione",
+   "new": "æstimatione",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "noxa leathales",
+   "new": "noxæ læthales",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "fid icas",
+   "new": "si dicas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "ex putavi",
+   "new": "exputavi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "quime in eas opina cio nes praecipitem",
+   "new": "qui me in eas opinationes præcipitem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "faixis",
+   "new": "faxis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "prænio & poena",
+   "new": "præmio & pœna",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "diabolii funulter",
+   "new": "diaboli simulter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Atqui haec",
+   "new": "Atqui hæc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "lathiferum",
+   "new": "læthiferum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "arcitentur",
+   "new": "arietentur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Aliquid peccatum mortale est opus bonum. Ego",
+   "new": "Aliquod peccatum mortale est opus bonum. Ego",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 22,
+   "old": "Aliquid peccatum mortale est opus bonum, (quia nempe omne",
+   "new": "Aliquod peccatum mortale est opus bonum. (quia nempe",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "quali cite patratur",
+   "new": "quia licitè patratur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "vetium",
+   "new": "vetitum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 23,
+   "old": "vetra egere olim illis",
+   "new": "vestra egere olim illi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Nemini no firmus fragi esse lecero",
+   "new": "Nemini nostrum frugi esse liceto",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "hiconen exclamaffit: ô infantiam",
+   "new": "hic non exclamassit: ô insaniam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "permit",
+   "new": "perimit",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 23,
+   "old": "ut inmuni omnes nos, & quajipannus menstruate, universæ justitiae nostra. Audin' justitiae nostra?",
+   "new": "ut immundi omnes nos, & quasi pannus menstruatæ, universæ justitiæ nostræ. Audin' justitiæ nostræ?",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "ver bata satis",
+   "new": "verba vatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "rectissimum",
+   "new": "rectissimam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "prelaque",
+   "new": "pleraque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "insectabantur",
+   "new": "insectabantur[?]",
+   "basis": "unclear",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 23,
+   "old": "sacra paginae mos",
+   "new": "sacræ paginæ mos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "per pectus, quin eius",
+   "new": "perspectus, qui in eius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "universum enunciat",
+   "new": "universim enunciat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Et Isias",
+   "new": "Et Isaias",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Occurr iti letanti & facienti justiam: in vius suis recordabuntur mi:",
+   "new": "Occurristi lætanti & facienti justitiam: in viis suis recordabuntur tui:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "universum hominibus",
+   "new": "universim hominibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "ipse met",
+   "new": "ipsemet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Ubinaam",
+   "new": "Ubinam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 23,
+   "old": "debitantstra",
+   "new": "debita nostra",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "no xam latthiferam",
+   "new": "noxam læthiferam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "male seria tum",
+   "new": "malè feriatum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "saenè",
+   "new": "sanè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "debita qua condonentur",
+   "new": "debita quæ condonentur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Atqui hac debita",
+   "new": "Atqui hæc debita",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "cucurbita est",
+   "new": "cucurbitæ est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "Abiet ici dae",
+   "new": "Abieticidæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 23,
+   "old": "in teargutiam",
+   "new": "in te argutiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "nus, sed potius",
+   "new": "mus, sed potius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "tuuste",
+   "new": "tuus te",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "veni ale",
+   "new": "veniale",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "Excussitii",
+   "new": "Excussisti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "insana,",
+   "new": "insanæ,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "Agnofcin'ergo vestrates hic a rationi",
+   "new": "Agnoscin' ergo vestrates hic rationi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "Agnosco. Agnosco.",
+   "new": "Agnosco. Agnosco[?].",
+   "basis": "unclear",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 24,
+   "old": "veritatis repugnare",
+   "new": "veritati repugnare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "li beat",
+   "new": "libeat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "Quartum ens rationis Luthero-Calv ini cum:",
+   "new": "Quartum Ens rationis Luthero-Calvinicum:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "A RIST. Non",
+   "new": "ARIST. Non",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "væfanta",
+   "new": "væsana",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "libedo",
+   "new": "lubedo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "id que",
+   "new": "idque",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 24,
+   "old": "omniem enim vero",
+   "new": "omnem enim verò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "fuplicio",
+   "new": "supplicio",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 24,
+   "old": "percufliunculam perfunctoriae",
+   "new": "percussiunculam perfunctoria",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "præstantiffimíabsque",
+   "new": "præstantissimi absque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "nequiffime",
+   "new": "nequissimè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "femilibecam",
+   "new": "semiliberam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "incafta",
+   "new": "incasta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "loe thiferam",
+   "new": "læthiferam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "fustprum",
+   "new": "stuprum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "incæftuosum",
+   "new": "incæstuosum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "deliberataur",
+   "new": "deliberataur[?]",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "lathalis",
+   "new": "læthalis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "infi nitè",
+   "new": "infinitè",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 24,
+   "old": "of-fendere",
+   "new": "offendere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 24,
+   "old": "offen-\n\nD\n\ndat.",
+   "new": "offen-",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 25,
+   "old": "nostra defectuofitas",
+   "new": "nostræ defectuositas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Est magno polia",
+   "new": "Est παρανομία",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "aequitate",
+   "new": "æquitate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "divinae Majestatis",
+   "new": "divinæ Majestatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "veniae facile",
+   "new": "veniæ facile",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "exiguis fit momenti",
+   "new": "exigui sit momenti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "accident,",
+   "new": "accidat,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "quia praeceptum",
+   "new": "quia præceptum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "pænamitiore penetur",
+   "new": "pæna mitiore pensetur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Ego eti vel",
+   "new": "Ego etsi vel",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Enti a rationis & Chimaeras religiosas proced ure, cum ilta sabulamini",
+   "new": "Entia rationis & Chimæras religiosas procudere, cum ista fabulamini",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "consingitis",
+   "new": "confingitis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "crude fem",
+   "new": "crudelem",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 25,
+   "old": "constitutis",
+   "new": "constituitis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 25,
+   "old": "exoogitet",
+   "new": "excogitet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Ens rations Luthero-Calv ini cum, Præcepta Dein non posse à nobis imperii observari",
+   "new": "Ens rationis Luthero-Calvinicum, Præcepta Dei non posse à nobis impleri & observari",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "A Tque hanc quidem inceptiam non minorer",
+   "new": "Atque hanc quidem ineptiam non minore",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "in co, quod doce tat is, præceptae qua",
+   "new": "in eo, quod doceatis, præcepta ea quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "non poise",
+   "new": "non posse",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 25,
+   "old": "ca imponeret, qua præstatu impos ibi lia",
+   "new": "ea imponeret, quæ præstatu impossibilia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "co nomine quod justis suis",
+   "new": "eo nomine quod jussis suis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "fatis, eos dem dirissimis supplicis",
+   "new": "satis, eosdem dirissimis suppliciis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "si ves trado etrina",
+   "new": "si vestra doctrina",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Deus in nobiscum",
+   "new": "Deus ita nobiscum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 25,
+   "old": "concupifceré, qua vestra",
+   "new": "concupiscere, quæ vestrâ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "ad panas",
+   "new": "ad pænas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "fedty rannus",
+   "new": "sed tyrannus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "an lapon quis Indusve paga mus",
+   "new": "an Iapon quis Indusve pagamus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "ficiect, quia non religioni modo sed rationi bellum indis titis",
+   "new": "scilicet, quia non religioni modò sed rationi bellum indixistis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "utpote qua Deum",
+   "new": "utpote quæ Deum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "Nicom. Deua causat agant",
+   "new": "NICOD. De sua causa agant",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 25,
+   "old": "quod dicimus, praecepta",
+   "new": "quod dicimus, præcepta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "fatis putas? Nico.",
+   "new": "satis putas? NICOD.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "propulsando fatis putem.",
+   "new": "propulsando satis putem.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Quero",
+   "new": "Quæro",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "an praecipit nobis",
+   "new": "an præcipit nobis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "P. esponde",
+   "new": "Responde",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Nico. Damoram.",
+   "new": "NICOD. Da moram.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "non praecipit nobis",
+   "new": "non præcipit nobis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "implet ionem",
+   "new": "impletionem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "praeceptum.",
+   "new": "præceptum.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "dis ting tendo",
+   "new": "distinguendo[?]",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "dicis; poſſe nos",
+   "new": "dicis; posse nos",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "dicere: poſſe nos",
+   "new": "dicere: posse nos",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": " praeceptum ",
+   "new": " præceptum ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Atquifie",
+   "new": "Atqui sic",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Calv",
+   "new": "Calvini",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ini ſententia",
+   "new": "sententia",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "Ariftoteles,",
+   "new": "Aristoteles,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſis.",
+   "new": "sis.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Praecepitne",
+   "new": "Præcepitne",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "praeceptorum",
+   "new": "præceptorum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "obſervant iam",
+   "new": "observantiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Poſter ius",
+   "new": "Posterius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "abſtulisti.",
+   "new": "abstulisti.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Praecepit,",
+   "new": "Præcepit,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "praecepit.",
+   "new": "præcepit.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "enimreſtat",
+   "new": "enim restat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Jamte",
+   "new": "Jam te",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": " praecepit ",
+   "new": " præcepit ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſuam",
+   "new": "suam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "non poſſumus. Etiam",
+   "new": "non possumus. Etiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſimp lici ter,",
+   "new": "simpliciter,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Deus praecepit, &",
+   "new": "Deus præcepit, &",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſub",
+   "new": "sub",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "interimnatione",
+   "new": "interminatione",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "pæna",
+   "new": "pænæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "sempiterna praecepit,",
+   "new": "sempiternæ præcepit,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "non poſſumus. Ergo",
+   "new": "non possumus. Ergo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "eſtiniquus",
+   "new": "est iniquus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "ratio is.",
+   "new": "rationis.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "ſupremo",
+   "new": "supremo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "eſttyrannis, ſi",
+   "new": "est tyrannis, si",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ipſius",
+   "new": "ipsius",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "quidem, ſi arbitratui",
+   "new": "quidem, si arbitratui",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "ſaſtu eſt imp oſſibile,",
+   "new": "factu est impossibile,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "caedem prorſus",
+   "new": "eadem prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "eſt impoſſibile.",
+   "new": "est impossibile.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "poteſt lubere imp oſſibile,",
+   "new": "potest lubere impossibile,",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": " ſibi ",
+   "new": " sibi ",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "allubit urum.",
+   "new": "allubiturum.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "non eſt &",
+   "new": "non est &",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "utitur, poteſt ita",
+   "new": "utitur, potest ita",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Nuinen,",
+   "new": "Numen,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſummâ",
+   "new": "summâ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "præſtat",
+   "new": "præstat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſapientiâ.",
+   "new": "sapientiâ.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Et ſi quidem",
+   "new": "Et si quidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "imp oſſibi lia praecip ens",
+   "new": "impossibilia præcipiens",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſupremam",
+   "new": "supremam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ſui",
+   "new": "sui",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "perseſctionem,",
+   "new": "perfectionem,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "non ſoret, at",
+   "new": "non foret, at",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "inceptus",
+   "new": "ineptus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "omnino ſoret, quod",
+   "new": "omnino foret, quod",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "ſruſtrancam",
+   "new": "frustraneam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "neceſſariò",
+   "new": "necessariò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "cariturain",
+   "new": "carituram",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "proſerret.",
+   "new": "proferret.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "minus eſt non",
+   "new": "minus est non",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "Enſrationis,",
+   "new": "Ens rationis,",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "injuſtus",
+   "new": "injustus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "eſt.",
+   "new": "est.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "tecopias",
+   "new": "te copias",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "facra",
+   "new": "sacra",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "ero rem prorſus",
+   "new": "errorem prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "In qum",
+   "new": "Jugum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "quis",
+   "new": "qui",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "juſti",
+   "new": "justi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 26,
+   "old": "perfecēti",
+   "new": "perfecti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Jofix",
+   "new": "Josiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "fer mio nem",
+   "new": "sermonem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 26,
+   "old": "Effent,",
+   "new": "Essent,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "atrimque",
+   "new": "utrimque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "Imp osi fibilium",
+   "new": "Impossibilium",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fruftranea.",
+   "new": "frustranea.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "aedificat",
+   "new": "ædificat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fine",
+   "new": "sine",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "salute aeterna potiri.",
+   "new": "salute æterna potiri.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "Atquifilex",
+   "new": "Atqui si lex",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "haec",
+   "new": "hæc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fil ex",
+   "new": "si lex",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "etiam aeterna nobis",
+   "new": "etiam æterna nobis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fententia,",
+   "new": "sententia,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "Atfacra pagina",
+   "new": "At sacræ paginæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "ultra fateur",
+   "new": "ultro fatetur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "enti is,",
+   "new": "tentatis,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "nostris",
+   "new": "nostri",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "potimus?",
+   "new": "potuimus?",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "univerfim",
+   "new": "universim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "completecbatur",
+   "new": "complectebatur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "ca parte qua",
+   "new": "ea parte quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "circumcifio nem,",
+   "new": "circumcisionem,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "praecipicbat, qua",
+   "new": "præcipiebat, quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "sumpliciter",
+   "new": "simpliciter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "agré",
+   "new": "ægrè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "praestabantur.",
+   "new": "præstabantur.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "exquium",
+   "new": "æquum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "caerimoniolae",
+   "new": "cerimoniosa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "prafertim cumad",
+   "new": "præsertim cum ad",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fit",
+   "new": "sit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "necefsaria.",
+   "new": "necessaria.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "& qua mores",
+   "new": "& quæ mores",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "fateur.",
+   "new": "fatetur.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "Nicod. Aergo omnes",
+   "new": "Nicod. Ergo omnes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "Nicod. Aergo nemo",
+   "new": "Nicod. Ergo nemo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "Claudia",
+   "new": "Clauda",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "venia lia,",
+   "new": "venialia,",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "& prafertim simul",
+   "new": "& præsertim simul",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": "vitarin",
+   "new": "vitari",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "ultra fastentur",
+   "new": "ultro fatentur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 27,
+   "old": "simul ter",
+   "new": "simulter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 27,
+   "old": " Alias",
+   "new": "",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "impofibile",
+   "new": "impossibile",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "simul ter",
+   "new": "simulter",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "impofibilitate",
+   "new": "impossibilitate",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "Impofibilitas",
+   "new": "Impossibilitas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "quadam",
+   "new": "quædam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "permoletta, qua",
+   "new": "permolesta, quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "aesti",
+   "new": "etsi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "haec",
+   "new": "hæc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "N. cod.",
+   "new": "NICOD.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "neficiam.",
+   "new": "nesciam.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "A RIST. Non dum",
+   "new": "ARIST. Nondum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "fatis",
+   "new": "satis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "ver bio nes",
+   "new": "verbiones",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "quae",
+   "new": "quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "quco",
+   "new": "queo",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "praebere.",
+   "new": "præbere.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "de bco",
+   "new": "debeo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "fit,",
+   "new": "sit,",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "Imp eritè",
+   "new": "Imperitè",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "contrare",
+   "new": "constare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "fine",
+   "new": "sine",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "Dei, est tibi",
+   "new": "Dei, etsi tibi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "ind octè",
+   "new": "indoctè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "propudiofum,",
+   "new": "propudiosum,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "Danha werus",
+   "new": "Danhawerus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "hac",
+   "new": "hæc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "evidentia summa,",
+   "new": "evidentiâ summâ,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "physicæ,",
+   "new": "physicâ,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "meta-physicæ.",
+   "new": "metaphysicâ.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": " physicæ ",
+   "new": " physicè ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "metaphysicæ",
+   "new": "metaphysicè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "Danha weri",
+   "new": "Danhaweri",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": "caulam",
+   "new": "causam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "fupore",
+   "new": "stupore",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "evi dem-tiam,",
+   "new": "evidentiam,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 28,
+   "old": "fuficit",
+   "new": "sufficit",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 28,
+   "old": " est ne ",
+   "new": " estne ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Iecutiu tuo",
+   "new": "lectui tuo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "in leyertum ac",
+   "new": "in se verum ac",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "verhum?",
+   "new": "verbum?",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "intrutum",
+   "new": "intrusum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "fidei divina adversetur",
+   "new": "fidei divinæ adversetur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Siid est evi deus",
+   "new": "Si id est evidens",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "tale in fc,",
+   "new": "tale in se,",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "In fe, in fe clarum",
+   "new": "In se, in se clarum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Sof mundi",
+   "new": "Sol mundi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "& fem et eodem",
+   "new": "& semet eodem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "de fe dubitationem de pellat",
+   "new": "de se dubitationem depellat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "verum etiam fem et mentibus",
+   "new": "verum etiam semet mentibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Si in fe perspicuum",
+   "new": "Si in se perspicuum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Deiverbú",
+   "new": "Dei verbum",
+   "basis": "abbreviation",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "mente praediti",
+   "new": "mente præditi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "is tue persuadeamus",
+   "new": "istue persuadeamus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "in fe & perspicue",
+   "new": "in se & perspicue",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "patefcut",
+   "new": "patescunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "ex pli carum apprime",
+   "new": "explicarum[?] apprime",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "At Biblia esse verum",
+   "new": "Ast Biblia esse verum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "cætero quin",
+   "new": "cæteroquin",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "yerè",
+   "new": "verè",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "per sem et calet",
+   "new": "per semet calet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "per sem et lux est, ita per sem et luct & inclarefcit",
+   "new": "per semet lux est, ita per semet lucet & inclarescit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "clarares est",
+   "new": "clara res est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Lux fine dubio",
+   "new": "Lux sine dubio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "Verum vero",
+   "new": "Verùm verò",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "persecta",
+   "new": "perfecta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "pendè exsuperetur",
+   "new": "penè exsuperetur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "ut iere petis",
+   "new": "uti repetis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "dis temperatum",
+   "new": "distemperatum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 29,
+   "old": "ad cum modum",
+   "new": "ad eum modum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 29,
+   "old": "sacra quadam & verenda caligne",
+   "new": "sacra quadam & verenda ca",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "higne amicta",
+   "new": "ligine amicta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "agnos fcin' Apoffoli",
+   "new": "agnoscin' Apostoli",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "intellefui",
+   "new": "intellectui",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "evidentiae",
+   "new": "evidentiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Nicop. Lux pelliton lucem",
+   "new": "NICOD. Lux pellit non lucem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Nicop. Ostende fipotes",
+   "new": "NICOD. Ostende si potes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "de enter rationis",
+   "new": "de ente rationis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Responde fis ad formam argu mentim e,",
+   "new": "Responde sis ad formam argumenti mei.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "mea hac est",
+   "new": "mea hæc est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "perspieuitatis",
+   "new": "perspicuitatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "id que fatali",
+   "new": "idque fatali",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "una confit tere, & revera una sepe confit tit in aere",
+   "new": "unà consistere, & revera unà sæpe consistit in aëre",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Sat in hoc",
+   "new": "Satin' hoc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "nisi fis ex",
+   "new": "nisi sis ex",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "cymmeria sunt tenebra",
+   "new": "cymmeriæ sunt tenebræ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Extenebrafti",
+   "new": "Extenebrasti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Ariftoteles",
+   "new": "Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "omnimode nimio jam",
+   "new": "omnimodè, nimiò jam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "firem ipsam",
+   "new": "si rem ipsam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "ex putes",
+   "new": "exputes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "fecurn fit, hac Biblia",
+   "new": "securum sit, hæc Biblia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "confare debet",
+   "new": "constare debet",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 30,
+   "old": "Unde nam vero hoc tibi confet? & evidenter confet? an tu coram præsens adfu iti",
+   "new": "Undenam verò hoc tibi constet? & evidenter constet? an tu coram præsens adfuisti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "Moyles",
+   "new": "Moyses",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 30,
+   "old": "describe-ret",
+   "new": "describeret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "falli-bili",
+   "new": "fallibili",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "hagiogra-phorum",
+   "new": "hagiographorum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "cala num",
+   "new": "calamum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 30,
+   "old": "hofce",
+   "new": "hosce",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "suppottos",
+   "new": "suppositos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "aetu ari orum faellatos",
+   "new": "actuariorum falsatos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "hoffium ne-quit iam",
+   "new": "hostium nequitiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "decaertatos",
+   "new": "decaertatos[?]",
+   "basis": "unclear",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 30,
+   "old": "ibin egent",
+   "new": "ibi negent",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "deprava menta",
+   "new": "depravamenta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "confitaet:",
+   "new": "constat:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "cumfic minutim",
+   "new": "cum sic minutim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Ariftoteles",
+   "new": "Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "itta perquirere",
+   "new": "ista perquirere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "aut oritas",
+   "new": "autoritas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Hebraeos",
+   "new": "Hebræos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "ex caput",
+   "new": "es caput",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Attoritas",
+   "new": "Autoritas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "auto rata",
+   "new": "autorata",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "quam sape",
+   "new": "quam sæpe",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "ver hi Dei nomen speciolo plane mangoni o, oftentat",
+   "new": "verbi Dei nomen speciosò plane mangonio, ostentat",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Barthoionæi",
+   "new": "Bartholomæi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "qua tamen nemo",
+   "new": "quæ tamen nemo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "legitimo Deus sibi",
+   "new": "legitimo Dei verbo sibi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "gemineus",
+   "new": "gemmeus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 31,
+   "old": "verbidiivinevidentiam",
+   "new": "verbi divini evidentiam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "stipes fis",
+   "new": "stipes sis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Deus verbum. Evidentia hac",
+   "new": "Dei verbum. Evidentia hæc",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "stipteum & stolidum",
+   "new": "stipiteum & stolidum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Hausto phe",
+   "new": "Hau sophe",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Tuverbum",
+   "new": "Tu verbum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 31,
+   "old": "stipteum quidem",
+   "new": "stipiteum quidem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "indignes fero & meritos perfstringo",
+   "new": "indignè fero & meritò perstringo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "vos contingitis",
+   "new": "vos confingitis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "auditumihi",
+   "new": "auditu mihi",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Non quico",
+   "new": "Non queo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "stiptem & stipteum appellaier",
+   "new": "stipitem & stipiteum appellarier",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "evidentia in se, sed",
+   "new": "evidentià in se, sed",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Si did icat, quero",
+   "new": "Si id dicat, quæro",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "illud fit in se",
+   "new": "illud sit in se",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Biblis continetatur",
+   "new": "Biblijs contineatur",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "neceffaerium",
+   "new": "necessarium",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Ubi naem est",
+   "new": "Ubinam est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "auxius",
+   "new": "anxius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "gratiae",
+   "new": "gratiæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Calv ini cum",
+   "new": "Calvinicum",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 31,
+   "old": "caedem",
+   "new": "eadem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "fabrefa cum",
+   "new": "fabrefactum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 31,
+   "old": "Quodnam illud?\n\nS. VII,",
+   "new": "Quodnam illud?",
+   "basis": "signature/catchword/running head",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 32,
+   "old": "S. VII.\n",
+   "new": "§. VII.\n",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Calv ini cum;",
+   "new": "Calvinicum:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Biblia esse clara & perpícuæ.\n\nARIST.",
+   "new": "Biblia esse clara & perspicua.\n\nARIST.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "est est attum: Biblia esse clara & perpícuæ. Non",
+   "new": "est effatum: Biblia esse clara & perspicua. Non",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Ecclesia Christianæ",
+   "new": "Ecclesiæ Christianæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "sacræ pagina sensum",
+   "new": "sacræ paginæ sensum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "cumque rudi oribus",
+   "new": "eumque rudioribus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "difficulatem omnem exhaustit",
+   "new": "difficultatem omnem exhausit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "disiecti",
+   "new": "disiecit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "ipsumit",
+   "new": "ipsimet",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "c. 13. & 16.",
+   "new": "c. 15. & 16.",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 32,
+   "old": "aedificat super",
+   "new": "ædificat super",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "intellec tu",
+   "new": "intellectu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "& 1. 2. de",
+   "new": "& l. 2. de",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 32,
+   "old": "ua obscure quadam",
+   "new": "ita obscurè quædam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "ad edo mand.",
+   "new": "ad edomand.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "neci o plura quam scio",
+   "new": "nescio plura quàm scio",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "etatem",
+   "new": "ætatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "obscurit atibus",
+   "new": "obscuritatibus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Calv inici inoffenlos",
+   "new": "Calvinici inoffensos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "lyneos exactiunt, talpa",
+   "new": "lynces cæcutiunt, talpæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Ariftoteles",
+   "new": "Aristoteles",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "quae aciem",
+   "new": "quæ aciem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "ut in deficiamus",
+   "new": "ut id nesciamus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "Aflerimus",
+   "new": "Asserimus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "qua creditu",
+   "new": "quæ creditu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "quaque scire",
+   "new": "quæque scire",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "per spicum",
+   "new": "perspicum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "aedificatis",
+   "new": "ædificatis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "ab haereticis",
+   "new": "ab hæreticis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "scriptura autoritatem",
+   "new": "scripturæ autoritatem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "fedulò",
+   "new": "sedulò",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "ipsi net scriptura testimonijs",
+   "new": "ipsismet scripturæ testimonijs",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "for et, ediceret",
+   "new": "foret, ediceret",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "mente fana",
+   "new": "mente sana",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "opinioniones",
+   "new": "opiniones",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "itiusmodi",
+   "new": "istiusmodi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 32,
+   "old": "hebetes fumus",
+   "new": "hebetes sumus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "tenebrescent",
+   "new": "tenebrescunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 32,
+   "old": "aquila connivent",
+   "new": "aquilæ connivent",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "soluminodo",
+   "new": "solummodo",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "esse post et.",
+   "new": "esse posset.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "docti fimi quique ab pluribus faculis",
+   "new": "doctissimi quique ab pluribus sæculis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "esse aut, Ens",
+   "new": "esse ait, Ens",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 33,
+   "old": "de genuino sacra paginae sensu, etiam circa ea quae",
+   "new": "de genuino sacræ paginæ sensu, etiam circa ea quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "docti fimi quique hucusque",
+   "new": "doctissimi quique hucusque",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "genuinus sacra paginae sensu, etiam circa ea, quae",
+   "new": "genuinus sacræ paginæ sensus, etiam circa ea, quæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Dicfodes",
+   "new": "Dic sodes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Nes tori anos",
+   "new": "Nestorianos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Macedonia nos",
+   "new": "Macedonianos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "verbis divini",
+   "new": "verbi divini",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "saenè",
+   "new": "sanè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "corum &",
+   "new": "eorum &",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "excellentiæ",
+   "new": "excelluisse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "poste aquam sensum scriptura studioso perveftigafent, & afeinvicem",
+   "new": "posteaquam sensum scripturæ studiosè pervestigassent, & à se invicem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "caupa",
+   "new": "causa",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 33,
+   "old": "effect clara",
+   "new": "esset clara",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Eccquidenim",
+   "new": "Ecquid enim",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "subare",
+   "new": "jubare",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "factoris Practicantes",
+   "new": "fateris Prædicantes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "nundinato res",
+   "new": "nundinatores",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 33,
+   "old": "Resco git",
+   "new": "Res cogit",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Ostavum",
+   "new": "Octavum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Calv ini cum:",
+   "new": "Calvinicum:",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "prefertim Iesuitas salsissime conficta.",
+   "new": "præsertim Iesuitas falsissimè confictæ.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "A RIST.",
+   "new": "ARIST.",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "deijsem",
+   "new": "de ijsdem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "perﬁcita",
+   "new": "perfricta",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "putentiffima",
+   "new": "putentissima",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "prafertim Jesuitas",
+   "new": "præsertim Jesuitas",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "communifcuntur",
+   "new": "comminiscuntur",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 33,
+   "old": "nequis sime & perfidi sime",
+   "new": "nequissimè & perfidissimè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Quas fote",
+   "new": "Quæso te",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Bel lar minus",
+   "new": "Bellarminus",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 33,
+   "old": "ultra factus",
+   "new": "ultro factus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "feclerum",
+   "new": "scelerum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "oppreflus",
+   "new": "oppressus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "da mone",
+   "new": "dæmone",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 33,
+   "old": "Moguntinenles",
+   "new": "Moguntinenses",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "itfanda",
+   "new": "infanda",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "fupremio supplicio affe&ti",
+   "new": "supremo supplicio affecti",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "vefrorum fabulo num",
+   "new": "vestrorum fabulonum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Germaniae",
+   "new": "Germaniæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "sparcunt, obfti poese fcente tam infamaem",
+   "new": "sparserunt, obstupescente tam infanam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Pol onia",
+   "new": "Polonia",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 34,
+   "old": "oppreflus, Vicenna",
+   "new": "oppressus, Viennâ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "opifici o",
+   "new": "opificio",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 34,
+   "old": "sub lati bul ario & per ana grammati fimum defarvato Baruchi Molithoraxifchemate nequiter mentius est",
+   "new": "sub latibulario & per anagrammatismum delarvato Baruchi Molithoræi schemate nequiter mentitus est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "authenticæ",
+   "new": "authenticè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "rep refla",
+   "new": "repressa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "treproducere",
+   "new": "reproducere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Argentinenfis",
+   "new": "Argentinensis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Polipyrogonica",
+   "new": "Polipyrgonicæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "grandior e saltu",
+   "new": "grandiore fastu",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "fædiflimir",
+   "new": "fædissimir",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "quæram",
+   "new": "quænam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Mario-vaellerife toti viciniaæ teftatifimum",
+   "new": "Mario-vallense toti viciniæ testatissimum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "profituus",
+   "new": "prostitutus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "contumcliofum",
+   "new": "contumeliosum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Janfenistæ",
+   "new": "Jansenistæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "falli fimis",
+   "new": "falsissimis",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 34,
+   "old": "sætum",
+   "new": "fartum",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "pænaæ",
+   "new": "pænæ",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Jan feni tam",
+   "new": "Jansenitam",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Danha werus Montaltium, fehlim slem",
+   "new": "Danhawerus Montaltium, schlimslem",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "fauè",
+   "new": "sanè",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "consavero",
+   "new": "conflavero",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "veftris",
+   "new": "vestris",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "onni",
+   "new": "omni",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "licetimimicos",
+   "new": "licet inimicos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "lac celere",
+   "new": "lacessere",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "id que in negotio religionis in causa",
+   "new": "idque in negotio religionis? in causa",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "falviscæm",
+   "new": "salvificam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 34,
+   "old": "qui religionem mendacijs tueri fatigant",
+   "new": "qui religionem mendacijs tueri satagunt",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Ecclefsia",
+   "new": "Ecclesia",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "Indignares est",
+   "new": "Indigna res est",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "projecte fallos",
+   "new": "projectè falsos",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "convitijs salsis",
+   "new": "convitijs falsis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 34,
+   "old": "quam salsis commentis",
+   "new": "quam falsis commentis",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "cacochetes",
+   "new": "cacoethes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "for et æquius",
+   "new": "foret æquius",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "Praedicantes",
+   "new": "Prædicantes",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "fatis esse",
+   "new": "satis esse",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "Calv ini fit arum Ecclefian",
+   "new": "Calvinistarum Ecclesiam",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 35,
+   "old": "polthabeamus",
+   "new": "posthabeamus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "ocepi",
+   "new": "occepi",
+   "basis": "image",
+   "tesseractAgrees": true
+  },
+  {
+   "leaf": 35,
+   "old": "prorlus",
+   "new": "prorsus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "valere justo",
+   "new": "valere jusso",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "ac fyinceræ fidei ac religionem cum militaturus",
+   "new": "ac synceræ fidei ac religioni mecum militaturus",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "Ea dere aliis",
+   "new": "Ea de re aliàs",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 35,
+   "old": "ad pro-mitto, fi",
+   "new": "adpromitto, si",
+   "basis": "image",
+   "tesseractAgrees": false
+  },
+  {
+   "leaf": 11,
+   "old": "Seclus",
+   "new": "Scelus",
+   "basis": "image",
+   "tesseractAgrees": true,
+   "note": "a typing slip in the working text found on checking block 47 of the translation; the page prints Scelus"
+  },
+  {
+   "leaf": 4,
+   "old": "Itaene",
+   "new": "Itane",
+   "basis": "page image (found in the match-neither-reading audit; a typing slip, not in either reading)",
+   "tesseractAgrees": false
+  }
+ ],
+ "secondReader": {
+  "items": 252,
+  "identical": 220,
+  "different": 32,
+  "differences": [
+   {
+    "leaf": 3,
+    "beforeSpot": "tua est &",
+    "afterSpot": "indolis, & perspectis",
+    "firstReader": "laudatissimae",
+    "engine": "laudatis simus",
+    "secondReader": "laudatissimæ"
+   },
+   {
+    "leaf": 3,
+    "beforeSpot": "simus indolis, &",
+    "afterSpot": "jam dudum virtutis.",
+    "firstReader": "perspectissimae",
+    "engine": "perspectis simus",
+    "secondReader": "perspectissimæ"
+   },
+   {
+    "leaf": 3,
+    "beforeSpot": "& in hoc",
+    "afterSpot": "contra Acatolicos suscepto",
+    "firstReader": "praesertim",
+    "engine": "profer tim",
+    "secondReader": "præsertim"
+   },
+   {
+    "leaf": 5,
+    "beforeSpot": "inter & scientiam",
+    "afterSpot": "? Dudum jam",
+    "firstReader": "intersit",
+    "engine": "interfit",
+    "secondReader": "interfit"
+   },
+   {
+    "leaf": 7,
+    "beforeSpot": "tertio, convenient etiam",
+    "afterSpot": ". A tqui",
+    "firstReader": "realiter inter se & sunt idem",
+    "engine": "realiter in re & sunt idem",
+    "secondReader": "realiter inter se"
+   },
+   {
+    "leaf": 9,
+    "beforeSpot": "homo priore modo,",
+    "afterSpot": "identitatem, (id enim",
+    "firstReader": "mutuam divinæ & humanæ naturæ",
+    "engine": "permutaem divina & humanæ natura",
+    "secondReader": "per mutuam divinæ & humanæ naturæ"
+   },
+   {
+    "leaf": 9,
+    "beforeSpot": "in hoc? Nicod.",
+    "afterSpot": "capio, qui istius",
+    "firstReader": "Aegre admodum",
+    "engine": "Aegre adi nodum",
+    "secondReader": "Aegrè admodum"
+   },
+   {
+    "leaf": 12,
+    "beforeSpot": "repugnat. At homini",
+    "afterSpot": ", ac cæterarum",
+    "firstReader": "salutares fi- dei, spei",
+    "engine": "salutares su- dei, speci",
+    "secondReader": "salutares fidei, spei"
+   },
+   {
+    "leaf": 12,
+    "beforeSpot": "in me erit",
+    "afterSpot": ". Ut Deus",
+    "firstReader": "mora. Audi tantùm",
+    "engine": "mora Audi tantum",
+    "secondReader": "mora Audi tantùm"
+   },
+   {
+    "leaf": 12,
+    "beforeSpot": "furca pendere. Nicod.",
+    "afterSpot": ". ARIST. Aer-",
+    "firstReader": "Benè habet",
+    "engine": "Benèhaber",
+    "secondReader": "Benè haber"
+   },
+   {
+    "leaf": 14,
+    "beforeSpot": "peccatum, finon fit",
+    "afterSpot": "quidem manifestum est,",
+    "firstReader": "voluntarium: & hoc",
+    "engine": "voluntarium: c. hoc",
+    "secondReader": "voluntarium:"
+   },
+   {
+    "leaf": 14,
+    "beforeSpot": "illiberalis impetu feruntur.",
+    "afterSpot": ", qui veram",
+    "firstReader": "Pecus sit",
+    "engine": "Pecus fit",
+    "secondReader": "Pecus fit"
+   },
+   {
+    "leaf": 16,
+    "beforeSpot": "justificationem: Fides, ait,",
+    "afterSpot": "etiam minimis operibus,",
+    "firstReader": "nisi sit sine nullis",
+    "engine": "misi sit fine nullis",
+    "secondReader": "nisi sit sine ullis"
+   },
+   {
+    "leaf": 17,
+    "beforeSpot": "à dormientibus &",
+    "afterSpot": "capitibus per somnium",
+    "firstReader": "altum stertentibus",
+    "engine": "alium stertentibus",
+    "secondReader": "altùm stertentibus"
+   },
+   {
+    "leaf": 17,
+    "beforeSpot": "diserte dicit, hereticos",
+    "afterSpot": "ab arte Dialectica",
+    "firstReader": "quantumvis fortè",
+    "engine": "quantum vis forte",
+    "secondReader": "quantumvis forte"
+   },
+   {
+    "leaf": 18,
+    "beforeSpot": "reconditam expromam. ARIST.",
+    "afterSpot": "tamen, sodes. NICOD.",
+    "firstReader": "Expromè",
+    "engine": "Ex prone",
+    "secondReader": "Exprome"
+   },
+   {
+    "leaf": 19,
+    "beforeSpot": "Christi Apostolo ita",
+    "afterSpot": "docenti: videtis quomodo",
+    "firstReader": "disertè",
+    "engine": "disterè",
+    "secondReader": "diserte"
+   },
+   {
+    "leaf": 21,
+    "beforeSpot": "Deum sum omni",
+    "afterSpot": "",
+    "firstReader": "quo",
+    "engine": "quo potest",
+    "secondReader": "quo potest"
+   },
+   {
+    "leaf": 22,
+    "beforeSpot": "geritur & patratur.",
+    "afterSpot": "",
+    "firstReader": "Aliquod peccatum mortale est opus bonum. (quia nempe",
+    "engine": "Aliquid peccatum mortale est opus bonum, (quia nempe omne",
+    "secondReader": "Aliquod peccatum mortale est opus bonum"
+   },
+   {
+    "leaf": 23,
+    "beforeSpot": "non obvius &",
+    "afterSpot": "adita frequenti lectione",
+    "firstReader": "perspectus, qui in eius",
+    "engine": "per pectus, quin eius",
+    "secondReader": "perspectus, qui in ejus"
+   },
+   {
+    "leaf": 25,
+    "beforeSpot": "imperfecta cum deliberatione",
+    "afterSpot": "ut delictum aut",
+    "firstReader": "accidat,",
+    "engine": "accident,",
+    "secondReader": "accidat"
+   },
+   {
+    "leaf": 26,
+    "beforeSpot": "tua Lutheri &",
+    "afterSpot": "ini ſententia apostatares.",
+    "firstReader": "Calvini",
+    "engine": "Calv",
+    "secondReader": "Calv"
+   },
+   {
+    "leaf": 26,
+    "beforeSpot": "& non essent.",
+    "afterSpot": "",
+    "firstReader": "Essent,",
+    "engine": "Effent,",
+    "secondReader": "Essent, ex"
+   },
+   {
+    "leaf": 29,
+    "beforeSpot": "persuadeamus? Certe quæ",
+    "afterSpot": "sunt nota, sola",
+    "firstReader": "in se & perspicue",
+    "engine": "in fe & perspicue",
+    "secondReader": "in se & perspicuè"
+   },
+   {
+    "leaf": 29,
+    "beforeSpot": "caligine sibi adjuncta",
+    "afterSpot": ", ut iere",
+    "firstReader": "penè exsuperetur",
+    "engine": "pendè exsuperetur",
+    "secondReader": "pene exsuperetur"
+   },
+   {
+    "leaf": 30,
+    "beforeSpot": "septem. Potest enim",
+    "afterSpot": ", lux ut",
+    "firstReader": "unà consistere, & revera unà sæpe consistit in aëre",
+    "engine": "una confit tere, & revera una sepe confit tit in aere",
+    "secondReader": "unâ consistere, & revera unâ sæpe consistit in aere"
+   },
+   {
+    "leaf": 32,
+    "beforeSpot": "aut tenebras universas",
+    "afterSpot": ". Quin ipsumit",
+    "firstReader": "disiecit",
+    "engine": "disiecti",
+    "secondReader": "disjecit"
+   },
+   {
+    "leaf": 32,
+    "beforeSpot": "lectionem fedulò incumbunt,",
+    "afterSpot": "impugnatur, & tantum",
+    "firstReader": "ipsismet scripturæ testimonijs",
+    "engine": "ipsi net scriptura testimonijs",
+    "secondReader": "ipsimet scripturæ testimoniis"
+   },
+   {
+    "leaf": 34,
+    "beforeSpot": "in Jesuitas criminationibus",
+    "afterSpot": "producat ? Scilicet",
+    "firstReader": "fartum",
+    "engine": "sætum",
+    "secondReader": "farctum"
+   },
+   {
+    "leaf": 34,
+    "beforeSpot": "non explicant ?",
+    "afterSpot": "? Ego existimo",
+    "firstReader": "qui religionem mendacijs tueri satagunt",
+    "engine": "qui religionem mendacijs tueri fatigant",
+    "secondReader": "qui religionem mendaciis tueri satagunt"
+   },
+   {
+    "leaf": 34,
+    "beforeSpot": "dogmata sua absque",
+    "afterSpot": "non explicant ?",
+    "firstReader": "convitijs falsis",
+    "engine": "convitijs salsis",
+    "secondReader": "convitiis falsis"
+   },
+   {
+    "leaf": 34,
+    "beforeSpot": "magis rationi adversum,",
+    "afterSpot": ", alios, licetimimicos",
+    "firstReader": "quam falsis commentis",
+    "engine": "quam salsis commentis",
+    "secondReader": "quàm falsis commentis"
+   }
+  ]
+ },
+ "verifyRead": {
+  "items": 376,
+  "confirmed": 353,
+  "notConfirmed": 23,
+  "notConfirmedList": [
+   {
+    "item": 14,
+    "leaf": 5,
+    "form": "vulpanferes",
+    "secondReader": "vulpanseres"
+   },
+   {
+    "item": 28,
+    "leaf": 6,
+    "form": "fylvam",
+    "secondReader": "sylvam"
+   },
+   {
+    "item": 31,
+    "leaf": 6,
+    "form": "vulpafer",
+    "secondReader": "vulpaser"
+   },
+   {
+    "item": 38,
+    "leaf": 7,
+    "form": "interfe",
+    "secondReader": "inter"
+   },
+   {
+    "item": 61,
+    "leaf": 9,
+    "form": "eidemque",
+    "secondReader": "eidemq;"
+   },
+   {
+    "item": 75,
+    "leaf": 11,
+    "form": "estio",
+    "secondReader": "esto"
+   },
+   {
+    "item": 81,
+    "leaf": 12,
+    "form": "eousquam",
+    "secondReader": "eounquam"
+   },
+   {
+    "item": 105,
+    "leaf": 14,
+    "form": "ip[?]",
+    "secondReader": "in"
+   },
+   {
+    "item": 106,
+    "leaf": 14,
+    "form": "quilongè",
+    "secondReader": "qui"
+   },
+   {
+    "item": 110,
+    "leaf": 15,
+    "form": "cundem",
+    "secondReader": "eundem"
+   },
+   {
+    "item": 171,
+    "leaf": 19,
+    "form": "assentii[?]",
+    "secondReader": "assentiri"
+   },
+   {
+    "item": 226,
+    "leaf": 24,
+    "form": "deliberataur[?]",
+    "secondReader": "deliberatam"
+   },
+   {
+    "item": 232,
+    "leaf": 25,
+    "form": "machari,",
+    "secondReader": "mæchari"
+   },
+   {
+    "item": 263,
+    "leaf": 29,
+    "form": "sabulosè",
+    "secondReader": "fabulosè"
+   },
+   {
+    "item": 267,
+    "leaf": 29,
+    "form": "explicarum[?]",
+    "secondReader": "explicatum"
+   },
+   {
+    "item": 286,
+    "leaf": 30,
+    "form": "decaertatos[?],",
+    "secondReader": "deartnatos"
+   },
+   {
+    "item": 287,
+    "leaf": 31,
+    "form": "fallitatem",
+    "secondReader": "falsitatem"
+   },
+   {
+    "item": 301,
+    "leaf": 31,
+    "form": "cecte,",
+    "secondReader": "cette"
+   },
+   {
+    "item": 307,
+    "leaf": 32,
+    "form": "gelafcere,",
+    "secondReader": "gelascere"
+   },
+   {
+    "item": 313,
+    "leaf": 32,
+    "form": "perspicum,",
+    "secondReader": "perspicuum"
+   },
+   {
+    "item": 316,
+    "leaf": 32,
+    "form": "ipsimet",
+    "secondReader": "ipsismet"
+   },
+   {
+    "item": 325,
+    "leaf": 33,
+    "form": "Enium",
+    "secondReader": "Entium"
+   },
+   {
+    "item": 366,
+    "leaf": 34,
+    "form": "cft",
+    "secondReader": "est"
+   }
+  ],
+  "changesMade": [
+   [
+    14,
+    "vulpanferes",
+    "vulpanseres"
+   ],
+   [
+    28,
+    "fylvam",
+    "sylvam"
+   ],
+   [
+    75,
+    "estio",
+    "esto"
+   ],
+   [
+    110,
+    "cundem",
+    "eundem"
+   ],
+   [
+    171,
+    "assentii[?]",
+    "assentiri"
+   ],
+   [
+    226,
+    "deliberataur[?]",
+    "deliberatam"
+   ],
+   [
+    232,
+    "machari,",
+    "mæchari"
+   ],
+   [
+    263,
+    "sabulosè",
+    "fabulosè"
+   ],
+   [
+    267,
+    "explicarum[?]",
+    "explicatum"
+   ],
+   [
+    287,
+    "fallitatem",
+    "falsitatem"
+   ],
+   [
+    307,
+    "gelafcere,",
+    "gelascere"
+   ],
+   [
+    313,
+    "perspicum,",
+    "perspicuum"
+   ],
+   [
+    325,
+    "Enium",
+    "Entium"
+   ],
+   [
+    366,
+    "cft",
+    "est"
+   ],
+   [
+    38,
+    "interfe",
+    "inter se"
+   ],
+   [
+    106,
+    "quilongè",
+    "qui longè"
+   ],
+   [
+    316,
+    "ipsimet",
+    "ipsis[?]met"
+   ],
+   [
+    81,
+    "eousquam",
+    "eou[?]quam"
+   ],
+   [
+    31,
+    "vulpafer",
+    "vulpanser[?]"
+   ],
+   [
+    61,
+    "eidemque",
+    "eidemque"
+   ],
+   [
+    301,
+    "cecte,",
+    "cecte[?],"
+   ],
+   [
+    286,
+    "decaertatos[?],",
+    "decaertatos[?],"
+   ]
+  ]
+ }
+}

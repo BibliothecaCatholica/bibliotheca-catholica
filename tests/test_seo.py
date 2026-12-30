@@ -56,7 +56,7 @@ class SEO(unittest.TestCase):
         s=(ROOT/'index.html').read_text();main=s[s.index('<main'):s.index('</main>')];page=main+s[s.index('<footer'):]
         self.assertNotIn('class="loading"',main)
         for href in('/library/','/authors/'):self.assertIn('href="'+href+'"',main,href)  # December 9, 2026: Saints and About are reached through the header and footer
-        for href in('/editions/','/policy/#privacy','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
+        for href in('/editions/','/policy/','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
         self.assertIn('href="/saints/"',s[s.index('<header'):s.index('</header>')])
     def test_home_never_features_flagged_titles(self):
         flags=json.loads((ROOT/'data/editorial-flags.json').read_text())

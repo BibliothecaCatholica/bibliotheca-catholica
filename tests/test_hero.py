@@ -18,7 +18,9 @@ class Hero(unittest.TestCase):
         html = (ROOT / 'work/confessions/index.html').read_text()
         self.assertIn('class="page-head work-head has-cover has-art"', html)
         self.assertIn('work-confessions-champaigne-1600.webp 1600w', html)
-        self.assertIn('Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art.', html)
+        # December 30, 2026: no captions under paintings; the credit lives on the credits page
+        self.assertNotIn('Los Angeles County Museum of Art.', html)
+        self.assertIn('Champaigne', (ROOT / 'credits/index.html').read_text())
 
     def test_records_and_files(self):
         self.assertIn('public domain', H['home']['license'])

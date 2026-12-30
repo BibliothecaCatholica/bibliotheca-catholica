@@ -3233,9 +3233,9 @@ body:not(.in-reader) .footer .footer-lower .footer-credit-line{text-align:center
 body:not(.in-reader) .footer .footer-mini .social-links{max-width:none;width:100%}
 /* About page (December 30, 2026): Turner's Venice full width, then four short parts. No caption; credit on /credits/#art-about. */
 main .page-head.about-head{display:block;padding:0;margin-bottom:0}
-main .page-head.about-head .about-venice{display:block;margin:0;padding:0;line-height:0;width:100%}
+main .page-head.has-art.about-head>.about-venice{display:block;margin:0!important;max-width:none;padding:0;line-height:0;width:100%}
 main .page-head.about-head .about-venice img{display:block;width:100%;height:clamp(240px,46vw,640px);object-fit:cover;object-position:62% 55%;filter:none}
-main .page-head.about-head .about-head-in{max-width:1100px;margin:0 auto;padding:44px 24px 56px}
+main .page-head.has-art.about-head>.about-head-in{max-width:1100px;margin:0 auto!important;padding:44px 24px 56px}
 main .page-head.about-head .about-head-in .lede{max-width:26em}
 main .about-body{max-width:760px;margin:0 auto;padding:56px 0 0}
 main .about-body section{padding:0 0 32px;margin:0 0 32px;border-bottom:1px solid var(--line)}

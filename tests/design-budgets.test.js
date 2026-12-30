@@ -82,7 +82,7 @@ test('navigation: Library, People, Pray (with lists), Resources, Search, Support
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
- for(const p of ['/library/','/saints/','/about/','/credits/','/rights/','/support/','/disclosure/','/takedown/','/policy/#privacy'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/library/','/saints/','/about/','/credits/','/rights/','/support/','/disclosure/','/takedown/','/policy/'])assert.ok(foot.includes('href="'+p+'"'),p);
  for(const w of ['>Contact<','>Report a mistake<'])assert.ok(foot.includes(w),w);
  for(const p of ['/references/','/media/','/libraries/','/substacks/','/projects/'])assert.ok(!foot.includes('href="'+p+'"')&&!nav.includes('href="'+p+'"'),'retired page not linked: '+p);
  assert.ok(!foot.includes('/isidore/'),'no footer link to the Isidore Index');

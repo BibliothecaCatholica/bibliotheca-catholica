@@ -282,7 +282,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
                   ('glories-of-divine-grace', 'ia-gloriesdivinegra00scheuoft'),
-                  ('manual-of-catholic-theology-vol-1', 'ia-manualofcatholic01scheiala'),
+                  ('manual-of-catholic-theology-vol-1', 'ia-manualofcatholic01scheiala'), ('manual-of-catholic-theology-vol-2', 'ia-manualofcatholic02scheiala'),
                   # Hand-made map (December 28, 2026): A Voyage to the World of Cartesius (ia-daniel-cartesius-1692-ne), 9 parts.
                   ('daniel-voyage-to-the-world-of-cartesius', 'ia-daniel-cartesius-1692-ne'),
                   # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.

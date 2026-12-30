@@ -329,6 +329,7 @@ PART_D={
     'manual-for-interior-souls':{'about':"Our edition, transcribed from the scan of the 1890 S. Anselm's Society printing: sixty-three instructions and a short appendix on prayer."},
     'art-of-dying-well':{'about':'Our edition, transcribed from the scan of the Richardson and Son printing: the first of the two parts, sixteen chapters.'},
     'manual-of-catholic-theology-vol-1':{'about':"The first volume of Wilhelm and Scannell's English Manual, built on Scheeben's Dogmatik: the sources of theological knowledge, God, and creation and the supernatural order, with Cardinal Manning's preface."},
+    'manual-of-catholic-theology-vol-2':{'about':"The second volume of Wilhelm and Scannell's English Manual, built on Scheeben's Dogmatik: the Fall, Redemption, Grace, the Church and the Sacraments, and the Last Things."},
     'dolorous-passion-emmerich':{'about':'Our edition, transcribed from the scan of the 1862 Burns and Lambert printing: sixty-six chapters in nine meditations, with the preface and introductions.'},
     'sinners-guide':{'about':'Our edition, transcribed from the scan of the 1885 Boston printing: forty-eight chapters.'},
     'summa-contra-gentiles-book-1':{'about':"Our edition, transcribed from the scan of the 1924 Burns Oates & Washbourne printing: the translator's preface and the book's one hundred and two chapters (LI and LII are printed as one)."},

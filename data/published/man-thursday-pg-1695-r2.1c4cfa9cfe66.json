@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-1695-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/man-thursday-pg-1695-r2.1c4cfa9cfe66.epub"
+  },
+  "fringe": false,
+  "slug": "man-thursday-pg-1695-r2.1c4cfa9cfe66",
+  "title": "The Man Who Was Thursday",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-1695-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "man-thursday",
+  "editionId": "pg-1695-r2",
+  "hostedEditionId": "pg-1695-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/man-thursday-pg-1695-r2.1c4cfa9cfe66.epub",
+    "bytes": 504154,
+    "sha256": "1c4cfa9cfe66b64f12443033d895c595d9e38bbc5eeeab272be59cf52cc75561",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/man-thursday-pg-1695-r2.1c4cfa9cfe66.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/man-thursday-pg-1695-r2.1c4cfa9cfe66.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 504154,
+     "sha256": "1c4cfa9cfe66b64f12443033d895c595d9e38bbc5eeeab272be59cf52cc75561",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 667,
+  "batch": "batch-1"
+ },
+ "seq": 706
+}

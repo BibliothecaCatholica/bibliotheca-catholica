@@ -101,7 +101,7 @@ def html():
         '<li><h2>Our transcription</h2><p>Optical character recognition turns the page images into text. For this book we read every page image again, block by block, with an OCR engine, and kept the engine\u2019s reading. '
         'Running heads, page numbers, and library stamps are removed, footnotes are kept apart as notes after the paragraph they belong to, chapter and stanza numerals are kept as headings, and words split at line ends are rejoined. '
         'Four pages (107, 108, 133, and 134) had no such reading and come from the Internet Archive\u2019s text, and the index is left out with a note. '
-        'No hosted AI model supplies a word of our transcriptions.</p>' + figure() + '</li>'
+        'OCR reads the page. Across our editions an AI model may correct a doubtful word against the page image, and every such change is logged. No AI model writes a word from memory or from another edition.</p>' + figure() + '</li>'
         '<li><h2>The page check</h2><p>We score the text before it is hosted. The score is the share of words that are known words, meaning they appear in our vocabulary built from texts that were proofread, or were checked against the page image. '
         'For this edition it is ' + rate + ' of ' + n(r['words']) + ' words, with ' + str(r['unknownWords']) + ' unknown words flagged in the text. '
         'A book must reach 99.5% to be hosted.</p>'

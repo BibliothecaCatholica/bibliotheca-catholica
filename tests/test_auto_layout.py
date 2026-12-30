@@ -60,7 +60,7 @@ class AutoLayout(unittest.TestCase):
         self.assertNotIn('underHalf', REPORT)  # the 50% cut-off was dropped (owner, November 14); coverage is listed
         on = set(REPORT['editions'])
         self.assertEqual(on | set(REPORT['excluded']), set(EDITIONS))
-        for k in ('pg-38326', 'pg-45305'):  # Bede and City of God XIV-XXII switched on
+        for k in ('pg-38326-r2', 'pg-45305'):  # Bede and City of God XIV-XXII switched on
             self.assertIn(k, on)
         for (ed, i) in A.KEEP:  # known verse keeps the file's own line breaks
             lay = json.loads((ROOT / 'data/auto-layout' / (ed + '.json')).read_text())

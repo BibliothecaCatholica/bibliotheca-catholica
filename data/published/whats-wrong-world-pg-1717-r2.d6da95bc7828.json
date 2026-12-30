@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-1717-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/whats-wrong-world-pg-1717-r2.d6da95bc7828.epub"
+  },
+  "fringe": false,
+  "slug": "whats-wrong-world-pg-1717-r2.d6da95bc7828",
+  "title": "What's Wrong with the World",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-1717-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "whats-wrong-world",
+  "editionId": "pg-1717-r2",
+  "hostedEditionId": "pg-1717-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/whats-wrong-world-pg-1717-r2.d6da95bc7828.epub",
+    "bytes": 582727,
+    "sha256": "d6da95bc7828b6730af66c8bab906830dfaee8c61e947145d4e21da47a9bf70a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/whats-wrong-world-pg-1717-r2.d6da95bc7828.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/whats-wrong-world-pg-1717-r2.d6da95bc7828.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 582727,
+     "sha256": "d6da95bc7828b6730af66c8bab906830dfaee8c61e947145d4e21da47a9bf70a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 681,
+  "batch": "batch-1"
+ },
+ "seq": 720
+}

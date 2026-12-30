@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-12037-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/wild-knight-pg-12037-r2.5f33114e9095.epub"
+  },
+  "fringe": false,
+  "slug": "wild-knight-pg-12037-r2.5f33114e9095",
+  "title": "The Wild Knight and Other Poems",
+  "author": "G. K. Chesterton",
+  "year": 1900,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-12037-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "wild-knight",
+  "editionId": "pg-12037-r2",
+  "hostedEditionId": "pg-12037-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/wild-knight-pg-12037-r2.5f33114e9095.epub",
+    "bytes": 169799,
+    "sha256": "5f33114e9095dfb798834b87563e27253a28c10be4064ebf9d2fb3de1ede7f98",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/wild-knight-pg-12037-r2.5f33114e9095.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/wild-knight-pg-12037-r2.5f33114e9095.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 169799,
+     "sha256": "5f33114e9095dfb798834b87563e27253a28c10be4064ebf9d2fb3de1ede7f98",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 553,
+  "batch": "batch-1"
+ },
+ "seq": 592
+}

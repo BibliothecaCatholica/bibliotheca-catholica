@@ -14,4 +14,4 @@ test('mark as read is stored locally under bc-plan:<id>',()=>{const s=store();as
   P.setRead('advent-2026',[3,1],s);assert.strictEqual(s.m['bc-plan:advent-2026'],'{"v":1,"read":[1,3]}');assert.deepStrictEqual(P.getRead('advent-2026',s),[1,3]);
   assert.match(P.dayHtml(data.days[0],{today:'',read:{1:true}}),/is-read[^>]*>[\s\S]*checked/);
   P.setRead('advent-2026',[],s);assert.ok(!('bc-plan:advent-2026' in s.m));s.setItem('bc-plan:advent-2026','not json');assert.deepStrictEqual(P.getRead('advent-2026',s),[])});
-test('every day links into the reader',()=>{assert.strictEqual(data.days.length,26);data.days.forEach(d=>{const h=P.dayHtml(d,{today:'',read:{}});assert.ok(h.includes('href="'+d.href+'"'));assert.match(d.href,/^#\/read\/[a-z0-9-]+\/pg-\d+\/\d+\/\d+$/)})});
+test('every day links into the reader',()=>{assert.strictEqual(data.days.length,26);data.days.forEach(d=>{const h=P.dayHtml(d,{today:'',read:{}});assert.ok(h.includes('href="'+d.href+'"'));assert.match(d.href,/^#\/read\/[a-z0-9-]+\/pg-\d+(?:-r2)?\/\d+\/\d+$/)})});

@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import classics_page,museum_editions,prayer_cards,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import classics_page,museum_editions,prayer_cards,forgotten_paintings,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 import canon_anchors
@@ -22,6 +22,7 @@ import edition_versions
 import council_intro
 import council_subjects
 from lang_codes import lang_attr
+import edition_credit
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
 # Profiles we can verify belong to the project: the GitHub organization (this repo) and
@@ -177,6 +178,7 @@ def one_disclosure(body):
     def keep(m):
         n[0]+=1;return m.group(0) if n[0]==1 else ''
     return DISCL_RE.sub(keep,body)
+def txt_download(e):return edition_credit.credited_path(e) if edition_credit.kind(e) else e['text']  # the credited copy (tools/assemble_dist.py) where the edition has a credit; the stored text is never edited
 def epub_href(ep):return ep.get('url') or '/'+ep['path']  # R2 copy when recorded (tools/build_epub.py), else the file in downloads/epub/
 EPUBS=json.loads((ROOT/'data/epubs.json').read_text())['epubs'] if (ROOT/'data/epubs.json').exists() else {}  # published EPUBs (tools/build_epub.py --publish)
 from r2_links import R2Links  # noqa: E402  (Round 8, Job B3: links to verified R2 uploads only)
@@ -530,7 +532,7 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
-QUOTE_FINDER_V='20261222-qf1'  # bump when scripts/quote-finder.js changes
+QUOTE_FINDER_V='20261229-qf4'  # bump when scripts/quote-finder.js changes
 TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
@@ -540,6 +542,16 @@ def cite_attrs(w,e,d,x):
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(e.get('editionCredit') or e['label']).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
+VERSE_P=re.compile(r'<p id="reading-p-(\d+)">(\d{1,3}) ([^\s<]*)')
+def verse_run(html):
+    """Calm reader (December 28, 2026): in a part whose paragraphs are almost all one numbered verse each, the leading number is
+    wrapped in <span class="vn"> and the paragraph gets class reading-vs, so CSS runs the verses on as one paragraph. Display
+    only: every character, id and order is kept (the same rule as verseNumbers() in scripts/reader.js)."""
+    ps=re.findall(r'<p [^>]*>',html)
+    plain=[m for m in ps if 'reading-chapter' not in m and 'reading-title' not in m and 'reading-heading' not in m]
+    hit=VERSE_P.findall(html)
+    if len(plain)<6 or len(hit)<len(plain)*0.8: return html
+    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn">'+m.group(2)+'</span> '+m.group(3)+'</span>',html)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -552,7 +564,9 @@ def part_pages(out,lib,by_html,author_ld):
             pd=d.get('partD')
             if pd:  # Part D chapter opener (Orthodoxy pilot): it replaces the page head and buttons above the text
                 numeral=bool(re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']))  # a frame story's label ("Opening frame story") is not a numeral
-                head_html=('<header class="ch-opener"><p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else '')+'<h1>'+E(x['title'])+'</h1>'
+                # a chapter with no title of its own ("Chapter 1") is said once: the heading, not label and numeral as well
+                said=numeral and x['title'].strip().lower()==(d['noun']+' '+x['num']).lower()
+                head_html=('<header class="ch-opener">'+('' if said else '<p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else ''))+'<h1>'+E(x['title'])+'</h1>'
                            +'<p class="ch-orn" aria-hidden="true">❦</p></header>')
             else:
                 head_html=(''+'<div class="page-head has-art plain-band"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
@@ -564,9 +578,15 @@ def part_pages(out,lib,by_html,author_ld):
                 cont=('<a class="ch-next" rel="next" href="/'+part_path(wid,d,nxt)+'/"><span class="ch-next-k">Continue reading</span>'
                       '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
-            body=(crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
+            # calm reader (December 28, 2026): the same slim oxblood bar the reading room has, above the text
+            bar=('<div class="ch-bar" role="navigation" aria-label="This '+E(d['noun'].lower() if d.get('noun') else 'section')+'">'+a('/work/'+wid+'/','\u2039').replace('<a ','<a class="ch-bar-back" aria-label="About '+E(w['title'])+'" ',1)
+                 +'<span class="ch-bar-t">'+E(w['title'])+' <i>\u00b7 '+E(part_label(d,x))+'</i></span>'
+                 +(a('/'+part_path(wid,d,prev)+'/','Previous').replace('<a ','<a class="ch-bar-a" rel="prev" ',1) if prev else '')
+                 +(a('/'+part_path(wid,d,nxt)+'/','Next').replace('<a ','<a class="ch-bar-a" rel="next" ',1) if nxt else '')
+                 +'<a class="ch-bar-a ch-bar-read" href="'+E(reader)+'">Reading room</a></div>')
+            body=(bar+crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
-              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
+              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+verse_run(''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1)))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
                  +'<p class="ch-reader"><a href="'+E(reader)+'">Continue in the reading room</a></p></div>'
@@ -602,6 +622,21 @@ def summa_para(p,flag=None):
     pages=', '.join(str(n) for n in flag['pages'])
     return ('<p class="ocr-flag">'+h+' <span class="small ocr-note">[OCR uncertain: '+E(', '.join(w for w in flag['words'] if w!='article title') or 'heading')
             +'. '+a(flag['scan'],'Check the scan',True)+', image '+E(pages)+'.]</span></p>')
+# Well-known articles and the Summa answer guides, linked from /summa/ so the deep pages are reached by a short path.
+SUMMA_START=((('1','q2','a3'),),(('1','q13','a11'),),(('1','q3','a1'),),(('1','q75','a6'),),(('1-2','q1','a1'),),(('1-2','q2','a8'),),(('1-2','q5','a5'),),(('1-2','q18','a4'),),(('1-2','q49','a1'),),(('1-2','q52','a3'),),(('1-2','q71','a1'),),(('1-2','q91','a2'),),(('1-2','q94','a2'),),(('1-2','q109','a1'),),(('1-2','q114','a1'),),(('2-2','q1','a1'),),(('2-2','q64','a7'),),(('2-2','q40','a1'),),(('2-2','q78','a1'),),(('2-2','q110','a3'),),(('3','q1','a1'),),(('3','q75','a1'),))
+def summa_start_html(S):
+    from answers import summa as _sa
+    idx={P['slug']:P for P in S['parts']};li=[]
+    for ((ps,qs,as_),) in SUMMA_START:
+        P=idx.get(ps)
+        if not P:continue
+        q=next((q for q in P['questions'] if 'q'+str(q['n'])==qs),None)
+        x=next((x for x in q['articles'] if 'a'+str(x['n'])==as_),None) if q else None
+        if x:li.append('<li>'+a('/summa/'+ps+'/'+qs+'/'+as_+'/',x['title'])+' <span class="small">('+P['token']+', q. '+str(q['n'])+', a. '+str(x['n'])+')</span></li>')
+    gl=''.join('<li>'+a('/guides/'+g['slug']+'/',g['question'])+'</li>' for g in _sa.PAGES_LIST)
+    return ('<h2>Well-known articles</h2><ul class="text-parts">'+''.join(li)+'</ul>'
+            +'<h2>Questions answered in Aquinas’s own words</h2><ul class="text-parts">'+gl+'</ul>')
+
 def summa_pages(out,lib):
     S=json.loads((ROOT/'data/summa.json').read_text());w=next(x for x in lib['works'] if x['id']==S['work']);eds={e['id']:e for e in w['editions']}
     by=a('/author/thomas-aquinas/','Thomas Aquinas')
@@ -657,6 +692,7 @@ def summa_pages(out,lib):
           +'<h2>The four parts and the Supplement</h2>'+parts_ul
           +'<p class="small">Aquinas left the Third Part unfinished at question 90, where the Gutenberg files end. The '+a('/summa/supp/','Supplement')+', compiled from his earlier writings after his death, completes it here in '+str(len(SUPP['questions']))+' questions, transcribed from the 1917, 1921, and 1922 printings of the same translation.</p>'
           +'<p class="small">About this text: the English Dominican translation, first printed 1911 to 1925. A sample check on November 9, 2026, compared it with printings from before 1931 at the Internet Archive. The article text matched, and it has no 1947 introduction, synopsis, or index. Where a Gutenberg title says “From the Complete American Edition”, that only records which printing the file came from.</p>'
+          +summa_start_html(S)
           +'<p class="dl-row"><a class="btn" href="/work/'+w['id']+'/">Work page and editions</a> '+a('/editions/summa/','Edition guide')+'</p>'
           +study_partner.panel('summa')  # the landing page only, never question or article pages (rule 7)
           +pg_notice+edition_details(edline(S['parts'][0]),other,tr_notice)+'<p>'+a('/author/thomas-aquinas/','Thomas Aquinas')+' · '+a('/library/','The reading room')+'</p>')
@@ -802,9 +838,9 @@ def reading_actions(w,PE,pd):
     dl=[]
     if e and e['id'] in EPUBS:dl.append('<a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB</a>')
     if e and e['id'] in EPUBS and EPUBS[e['id']].get('pdf'):dl.append('<a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF</a>')
-    if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text</a>')
+    if e:dl.append('<a download href="/'+E(txt_download(e))+'">Plain text</a>')
     # A work published as several books (the Summa, one per part): a line per book, each with its own files. Mirror: work() in scripts/library.js.
-    by_part=[E(EPUBS[x['id']]['part'])+': <a download href="'+E(epub_href(EPUBS[x['id']]))+'">EPUB</a>'+(' · <a download href="'+E(EPUBS[x['id']]['pdf']['url'])+'">PDF</a>' if EPUBS[x['id']].get('pdf') else '')+' · <a download href="/'+E(x['text'])+'">Plain text</a>'
+    by_part=[E(EPUBS[x['id']]['part'])+': <a download href="'+E(epub_href(EPUBS[x['id']]))+'">EPUB</a>'+(' · <a download href="'+E(EPUBS[x['id']]['pdf']['url'])+'">PDF</a>' if EPUBS[x['id']].get('pdf') else '')+' · <a download href="/'+E(txt_download(x))+'">Plain text</a>'
              for x in w['editions'] if x.get('text') and not x.get('retired') and EPUBS.get(x['id'],{}).get('part')] if e and EPUBS.get(e['id'],{}).get('part') else None
     download=('<p>'+('<br>'.join(by_part)+'<br>' if by_part else ' · '.join(dl)+(' · ' if e and e['id'] in EPUBS else ''))+(a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
@@ -1076,6 +1112,7 @@ def main():
         langs=sorted({e['language'] for e in w['editions'] if e.get('language')})
         if langs:book['inLanguage']=langs[0] if len(langs)==1 else langs
         if hosted:book['isAccessibleForFree']=True
+        if live_hosted and edition_credit.kind(live_hosted[0]):book.update(edition_credit.jsonld(w,live_hosted[0]))  # creditText, publisher, isBasedOn, translator: credited editions only
         md=fit([w['title']+' by '+w['author']+':',d.rstrip('.')+'.'],(('Read it free online, with source and rights notes.','Read it free online.') if hosted else ('Editions and sources, with rights notes.','Editions and sources.'),)+DESC_EXTRA)
         if w['id']=='jerome-isaiah-prologue':
             body=body.replace('<h2>Reading editions &amp; sources</h2>',
@@ -1103,7 +1140,7 @@ def main():
             +head('A line from Jerome',quote+'.','From the prologue to the Commentary on Isaiah, in the 1845 Migne Latin text.')
             +'<p>Jerome is writing to Eustochium at the opening of his commentary on Isaiah. After recalling Christ as the power and wisdom of God, he adds:</p>'
             +'<blockquote><p lang="la">'+E(passage)+'</p></blockquote>'
-            # The English words are the hosted translation's own rendering of the last clause (data/texts/cc-pl24-1845-isaiah-prologue-en.txt).
+            # The English words are the hosted translation's own rendering of the last clause (data/texts/cc-pl24-1845-isaiah-prologue-en-r2.txt).
             +'<p>In English, the last clause reads “Ignorance of the Scriptures is ignorance of Christ.” This is from the site’s machine-assisted translation, which no person has reviewed.</p>'
             +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'.</p>'
             +'<p>No English translation published before 1931 is known. An English translation made for this site with a language model, not reviewed by a person, can be '+a('/#/read/'+jw['id']+'/'+jw['editions'][-1]['id'],'read beside the Latin')+'.</p>'
@@ -1267,6 +1304,10 @@ def main():
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():
         out['prayer-cards']=('Prayer cards: pray with the saints · Bibliotheca Catholica','Free printable prayer cards for the saints: a museum painting on the front and a short prayer, copied exactly from a named source, on the back.',prayer_cards.index_page({w['id']:w for w in lib['works']}),[crumbs(('Prayer cards','prayer-cards/'))])
+    # Paintings brought to light (tools/forgotten_paintings.py, data/forgotten-paintings.json): static page only
+    _fpbad=forgotten_paintings.validate()
+    if _fpbad:raise SystemExit('forgotten paintings: '+'; '.join(_fpbad))
+    out['paintings-brought-to-light']=('Paintings brought to light: little-known sacred paintings · Bibliotheca Catholica','Little-known sacred paintings from small churches, private collections and overlooked museums, shown full size with painter, holder and license.',forgotten_paintings.index_page(),[crumbs(('Paintings brought to light','paintings-brought-to-light/'))])
     if saint_prayers.load():
         saint_prayers.validate({w['id']:w for w in lib['works']},{c['id'] for c in prayer_cards.load()})
         out['prayers-of-the-saints']=('Prayers of the saints, by the moment you need them · Bibliotheca Catholica','Prayers of the saints gathered by the moment you need them, each copied exactly from a named printing, with an honest note on whether the saint wrote it.',saint_prayers.index_page(prayer_cards.load()),[crumbs(('Prayers of the saints','prayers-of-the-saints/'))])
@@ -1311,9 +1352,12 @@ def main():
         +'<textarea id="qf-q" name="q" rows="3" maxlength="500" spellcheck="false"></textarea><p><button class="btn" type="submit">Find this line</button></p></form>'
         +'<noscript><p class="callout">The quote finder needs JavaScript. Without it, try '+a('/search-texts/','Search inside the texts')+' and put the line in quotation marks.</p></noscript>'
         +'<p class="result-meta" id="qf-meta" role="status" aria-live="polite"></p><ol class="ts-list qf-list" id="qf-out"></ol>'
+        +'<section id="qf-mag" class="qf-mag" aria-labelledby="qf-mag-h" hidden><h2 id="qf-mag-h" class="qf-mag-h"><a href="https://www.magisterium.com/" target="_blank" rel="noopener">Powered by Magisterium AI</a></h2>'
+        +'<p class="small">Not in the books we host? These passages come from Magisterium AI’s search of Church documents and other Catholic sources, shown here as it returned them. They are not from our editions, and we have not checked them against a book: compare each with the source it names.</p><ol class="ts-list qf-list" id="qf-mag-out"></ol></section>'
+        +'<p class="small" id="qf-priv-note" hidden>If nothing in our books matches your line, even closely, the line (and nothing else) is sent to Magisterium AI’s search to look for other sources. Magisterium AI is a separate service; Bibliotheca Catholica is independent and is not endorsed by it.</p>'
         +'<p class="qf-sharebar"><button class="btn ghost" type="button" id="qf-share" hidden>Copy link to this search</button><span class="small" id="qf-share-st" role="status" aria-live="polite"></span></p>'
         +'<div id="qf-ask" hidden>'+study_partner.contextual_cta('search_helper')+'</div>'
-        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. Nothing you type leaves your browser.</p>'
+        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. <span id="qf-priv">Nothing you type leaves your browser.</span></p>'
         +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it. See also '+a('/quotes/','Quotations checked')+', well-known sayings checked against the books.</p></details>'
         +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script><script defer src="/scripts/cite.js?v='+hashlib.sha256((ROOT/'scripts/cite.js').read_bytes()).hexdigest()[:10]+'"></script><script defer src="/scripts/quote-finder.js?v='+QUOTE_FINDER_V+'"></script>')
     out['quote-finder']=('Quote finder · Bibliotheca Catholica','Paste a quotation and see if it appears word for word in our hosted texts, with the edition and a link to the paragraph. Close matches are marked as such.',

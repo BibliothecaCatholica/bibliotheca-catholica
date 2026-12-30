@@ -109,7 +109,20 @@ function spanText(text,run){
  while((m=re.exec(text))){W(m[0]).forEach(function(){toks.push({s:m.index,e:m.index+m[0].length})})}
  return toks[run.at]&&toks[run.at+run.n-1]?text.slice(toks[run.at].s,toks[run.at+run.n-1].e):text;
 }
-var api={W:W,clean:clean,parse:parse,findRun:findRun,lcs:lcs,bestLcs:bestLcs,modern:modern,judge:judge,show:show,sentences:sentences,sameSaying:sameSaying,CLOSE_MIN:CLOSE_MIN};
+/* "Powered by Magisterium AI": passages from their Search API, via /api/magisterium-search (functions/api/magisterium-search.js).
+   Shown apart from our own results, in their own section, with the words exactly as returned. Never mixed with the books' matches. */
+/* The passage's words are never changed; only its layout is: blank lines start a paragraph, other line breaks (hard wraps) become spaces, and a Markdown heading marker (#) is shown as bold text. */
+function magText(t){
+ return String(t||'').split(/\n\s*\n/).map(function(p){p=p.replace(/\s+/g,' ').trim();if(!p)return '';
+  var h=/^#{1,6}\s+(.*)$/.exec(p);return h?'<strong>'+esc(h[1])+'</strong>':esc(p)}).filter(Boolean).join('<br><br>');
+}
+function magHtml(res){
+ return res.map(function(r){
+  var src=r.source?(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.source)+'</a>':esc(r.source)):(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Open source</a>':'');
+  return '<li class="qf-mag-hit"><blockquote class="qf-passage" tabindex="0">'+magText(r.text)+'</blockquote>'+(src?'<p class="qf-where">'+src+'</p>':'')+'</li>';
+ }).join('');
+}
+var api={W:W,magHtml:magHtml,clean:clean,parse:parse,findRun:findRun,lcs:lcs,bestLcs:bestLcs,modern:modern,judge:judge,show:show,sentences:sentences,sameSaying:sameSaying,CLOSE_MIN:CLOSE_MIN};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BCQuoteFinder=api;
 if(typeof document==='undefined')return;
@@ -185,7 +198,25 @@ function knownRow(item){
  li.innerHTML='<p class="qf-line"><span class="qf-tag qf-tag-exact">A saying we have checked</span></p><p>This line is one of the sayings credited to '+esc(item.name)+': \u201c'+esc(item.saying)+'\u201d <a href="/quotes/'+esc(item.id)+'/">See what the books show</a>.</p>';
  return li;
 }
-function setState(s,msg){$('qf-meta').textContent=msg||'';var a=$('qf-ask');if(a)a.hidden=!(s==='close'||s==='none'||s==='pieces');var sh=$('qf-share');if(sh)sh.hidden=!(s==='exact'||s==='close'||s==='pieces')}
+var MAGON=null;
+/* Is the search switched on (a key is set)? Until it answers yes, the page keeps its old promise: nothing typed leaves the browser. */
+function magOn(){
+ if(!MAGON)MAGON=fetch('/api/magisterium-search?status=1',{headers:{Accept:'application/json'}}).then(function(r){return r.ok}).catch(function(){return false}).then(function(on){
+  if(on){var p=$('qf-priv'),n=$('qf-priv-note');if(p)p.textContent='Your line stays in your browser unless nothing in our books matches it, even closely; then it is sent to Magisterium AI\u2019s search (see the note under the form).';if(n)n.hidden=false}
+  return on});
+ return MAGON;
+}
+function mag(mine){
+ var box=$('qf-mag'),ul=$('qf-mag-out');if(!box||!ul||!mine.q)return;
+ magOn().then(function(on){if(!on||CUR!==mine)return;return fetch('/api/magisterium-search?q='+encodeURIComponent(mine.q.slice(0,500)),{headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw Error('x');return r.json()}).then(function(d){
+  if(CUR!==mine||!d||!d.results||!d.results.length)return;
+  ul.innerHTML=magHtml(d.results);box.hidden=false;
+ })}).catch(function(){});
+}
+function setState(s,msg){$('qf-meta').textContent=msg||'';
+ var mb=$('qf-mag');if(mb&&(s==='busy'||s==='idle'||s==='exact')){mb.hidden=true;$('qf-mag-out').innerHTML=''}
+ if(s==='none'&&CUR)mag(CUR);
+ var a=$('qf-ask');if(a)a.hidden=!(s==='close'||s==='none'||s==='pieces');var sh=$('qf-share');if(sh)sh.hidden=!(s==='exact'||s==='close'||s==='pieces')}
 /* Exact matches of one parsed line, or [] */
 function exactFor(man,P){
  if(P.words.length<4||!P.look.length)return Promise.resolve([]);
@@ -230,6 +261,7 @@ function run(q){
 function none(man){return 'Not found in the '+man.eds.length+' editions hosted here. That does not show the line is genuine or false: it may sit in a book we do not host, be a paraphrase, or be translated differently.'}
 function init(){
  var form=$('qf-form'),input=$('qf-q');if(!form||!input)return;
+ magOn();
  form.addEventListener('submit',function(ev){ev.preventDefault();var q=input.value.trim();history.replaceState(null,'','/quote-finder/'+(q?'?q='+encodeURIComponent(q.slice(0,500)):''));run(q)});
  var sh=$('qf-share');if(sh)sh.addEventListener('click',function(){var u=SITE+'/quote-finder/?q='+encodeURIComponent(input.value.trim().slice(0,500));var st=$('qf-share-st');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){st.textContent=' Link to this search copied.'},function(){st.textContent=' Could not copy. The address bar has the link.'})});
  var q=new URLSearchParams(location.search).get('q');if(q){input.value=q.slice(0,500);run(input.value)}

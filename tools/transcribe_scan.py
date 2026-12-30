@@ -32,6 +32,25 @@ Read-gate process (owner approval, November 22, 2026; docs/PROJECT-RULES.md rule
   * `disclosedUncertain` [{word, leaf, footnote, readings}] (owner approval, December 16, 2026): an unread word counts as read only
     if the hosted text prints an editor's footnote right after it that says the scan is uncertain and quotes the differing
     local-model readings exactly (disclosed_notes()); a word whose footnote is missing or does not match stays unread;
+  * `language` ("fr", or a list such as ["fr", "la"]; codes en la fr de it es pt; December 27, 2026): the languages the book's words may be
+    in. The first is the book's own, read wherever no other language wins; English is not a candidate unless listed, so a French
+    book's "or", "an" or "son" no longer tag a passage English and hide it from the language word lists. Without the key an edition
+    whose id ends in `-ne` takes the languages of its `secondOcr.langs`; any other edition is guessed as before. The same languages let
+    choose_lines() count a word of their lists (and Hunspell) as read when it compares the archive, Tesseract and OCR-2 lines. The
+    record keeps `readGate.language` {allowed, source};
+  * early-modern printing (the spec `year` before 1800, or `orthography: true`; `orthography: false` turns it off; December 27, 2026):
+    LOOKUP ONLY, the text keeps what the page prints. A long s (U+017F) always looks up as s ("thoſe" is read). In these editions f for s
+    is also an OCR confusion (one f, or every f, as s: "fome" is "some", "effe" is "esse"; preferred over other confusions, so "felf" is
+    "self", and never applied to a known word, so "fame" stays), every such repair is recorded in the corrections, and of two lines with the same
+    number of unread words the one needing fewer repairs is chosen ("thoſe" over "thofe"); in French, Italian, Spanish and Latin lookups
+    u/v and i/j positional variants count ("vn", "auec", "ie", "d'vn"). Latin lookups also look through Neo-Latin accents (quàm, verò),
+    æ/œ, ij and the enclitics -que, -ve, -ne (a stem of 3 letters or more that the list has). Hunspell Latin is read from
+    `la/la`, `la_LA/la_LA` or `la_LA/la` under --hunspell if present. The record keeps `readGate.orthography` and the count of tokens with a long s;
+  * `--unlimited-dirty-only` (with --unlimited-ocr; off by default): after the second OCR a leaf whose chosen lines have no unread word
+    and at least 60% of the median words of the non-empty leaves (and every blankLeaves leaf) is not sent to Unlimited-OCR-2; its own word
+    count stands in for OCR-2's in completeness(). The record keeps `thirdOcr.pagesSentToOcr2`, `pagesSkippedClean`, `pagesSkippedBlank`. The
+    graphics card then waits for the second OCR (no read-ahead). Ignored with keepOcr2Only. A leaf that lost a block but kept normal density
+    is not caught by this rule, so use it on clean books;
   * `omitted` [{what, leaves, pages}]: an index, bibliography, or long appendix after the body may be left out, with a
     sentence in the text's header pointing to the full scan; body text, footnotes, and front matter never are;
   * `blankLeaves` [leaf, ...]: leaves checked on the page image to carry no print (show-through from the facing page, a
@@ -93,6 +112,8 @@ SCRIPT_RUN = re.compile(r'[\u0370-\u03FF\u1F00-\u1FFF]{2}|[\u05D0-\u05EA\uFB1D-\
 SCRIPT_GATE = 'each'  # 'each': every script must reach the gate on its own as well as the whole text; 'overall': the whole text only
 SCRIPT_NAMES = {'latin': 'Latin alphabet', 'grc': 'Greek', 'heb': 'Hebrew'}
 HYPHENS = ('-', '\u00ac')  # some OCR reads the line-end hyphen as a not-sign
+# a mark between two letters of one token: not an apostrophe, hyphen, dash, slash, digit, footnote star or sentence punctuation
+INNER_MARK = re.compile(f"[{LETTERS}][^{LETTERS}0-9\\s'\u2019*.,;:!?()\\[\\]\"\u201c\u201d\u2018\u2014\u2013/-]+[{LETTERS}]")
 SUFFIXES = ('s', 'es', 'ed', 'd', 'ing', 'ly', 'er', 'ers', 'ness', 'ism', 'ist', 'ists', 'al', 'ally', 'ation', 'ations')
 PREFIXES = ('un', 're', 'in', 'non', 'over', 'pre', 'mis', 'dis', 'counter')
 
@@ -196,8 +217,36 @@ LANG_CHECK = {}
 LANG_SOURCES = []
 
 
+LONG_S = '\u017f'
+# Early-modern printing (owner request, December 27, 2026). Set per edition by set_orthography(): which spellings of a printing before 1800
+# the lookups tolerate. Lookup only: the diplomatic text is never rewritten (a long s stays in the text; a repair is a recorded correction).
+ORTHO = {'fs': False, 'uvij': False}
+_RIL_CACHE = {}
+
+
+def fold_s(w):
+    """The long s (U+017F, 'thoſe') as the round s, for looking a word up. The text keeps the long s it prints."""
+    return w.replace(LONG_S, 's')
+
+
 def fold_word(w):
-    return unicodedata.normalize('NFC', w).lower().strip("'’")
+    return fold_s(unicodedata.normalize('NFC', w).lower().strip("'’"))
+
+
+def set_orthography(e):
+    """Turn on the early-modern lookups for an edition printed before 1800 (its spec `year`), or when the spec says so with
+    `orthography: true`; `orthography: false` turns them off. They are: the f/s repair, u/v and i/j positional variants for
+    non-English words, and the choice of the engine line with fewer repairs when two lines read equally many words.
+    Returns the settings for the readGate record (or None when off)."""
+    on = e.get('orthography')
+    if on is None:
+        try:
+            on = int(e.get('year') or 0) and int(e['year']) < 1800
+        except (TypeError, ValueError):
+            on = False
+    ORTHO['fs'] = ORTHO['uvij'] = bool(on)
+    _RIL_CACHE.clear()
+    return {'longSFolding': True, 'fsRepair': True, 'uvijVariants': True} if on else None
 
 
 def load_lang_vocab(path, V):
@@ -217,10 +266,12 @@ def load_lang_vocab(path, V):
         used.append(f.name)
     add_script_forms(V)
     LANG_SOURCES.extend(u for u in used if u not in LANG_SOURCES)
+    _RIL_CACHE.clear()
     return used
 
 
-HUNSPELL = {'fr': 'fr_FR/dictionaries/fr', 'de': 'de/de_DE_frami', 'it': 'it_IT/it_IT', 'es': 'es/es_ES', 'pt': 'pt_PT/pt_PT'}
+HUNSPELL = {'fr': 'fr_FR/dictionaries/fr', 'de': 'de/de_DE_frami', 'it': 'it_IT/it_IT', 'es': 'es/es_ES', 'pt': 'pt_PT/pt_PT',
+            'la': ('la/la', 'la_LA/la_LA', 'la_LA/la')}  # Latin: not in LibreOffice's own set; the first of these that exists under BIB_HUNSPELL
 
 
 def _lazy_hunspell(prefix):
@@ -239,20 +290,92 @@ def load_hunspell(root):
     through `spylls` (pure Python). Needs the optional package; returns the languages loaded. Loaded lazily on first lookup per language."""
     import spylls.hunspell  # fail fast if spylls is missing, matching eager behavior
     got = []
-    for lang, rel in HUNSPELL.items():
-        if (Path(root) / (rel + '.dic')).exists():
-            LANG_CHECK[lang] = [_lazy_hunspell(str(Path(root) / rel))]
-            got.append(lang)
+    for lang, rels in HUNSPELL.items():
+        for rel in ([rels] if isinstance(rels, str) else rels):
+            if (Path(root) / (rel + '.dic')).exists():
+                LANG_CHECK[lang] = [_lazy_hunspell(str(Path(root) / rel))]
+                got.append(lang)
+                break
+    _RIL_CACHE.clear()
     LANG_SOURCES.extend(f'hunspell-{x}' for x in got)
     return got
 
 
+ELISIONS = {'d', 'l', 'j', 'm', 'n', 's', 't', 'c', 'qu', 'jusqu', 'lorsqu', 'puisqu', 'quoiqu', 'all', 'dell', 'nell', 'sull', 'dall', 'un', 'quell', 'bell'}
+ENCLITICS = ('que', 've', 'ne')
+UVIJ = {'u': 'v', 'v': 'u', 'i': 'j', 'j': 'i'}
+
+
+def uvij_variants(w, max_positions=5):
+    """Spellings of `w` with its u/v and i/j letters swapped in every combination: a printing before 1800 sets "vn", "auec", "ie",
+    "iamais" where we write "un", "avec", "je", "jamais". Empty when the word has none or too many to try."""
+    idx = [i for i, c in enumerate(w) if c in UVIJ]
+    if not idx or len(idx) > max_positions:
+        return []
+    out = []
+    for mask in range(1, 1 << len(idx)):
+        t = list(w)
+        for b, i in enumerate(idx):
+            if mask >> b & 1:
+                t[i] = UVIJ[t[i]]
+        out.append(''.join(t))
+    return out
+
+
+def _latin_forms(w):
+    """Lookup spellings of a Neo-Latin word: no grave, acute or circumflex accent (quàm, verò, tantùm, rosâ), æ and œ as ae and oe
+    (and the reverse), ij and j as ii and i."""
+    base = unicodedata.normalize('NFC', ''.join(c for c in unicodedata.normalize('NFD', w) if c not in '\u0300\u0301\u0302'))
+    forms = [base]
+    for f in list(forms):
+        for a, b in (('æ', 'ae'), ('œ', 'oe'), ('ae', 'æ'), ('oe', 'œ'), ('ij', 'ii'), ('j', 'i')):
+            if a in f:
+                forms.append(f.replace(a, b))
+    return list(dict.fromkeys(forms))
+
+
+def _list_has(w, lang):
+    return w in LANG_WORDS.get(lang, ()) or any(chk(w) for chk in LANG_CHECK.get(lang, ()))
+
+
 def read_in_language(core, lang):
-    """A word of a passage detected as `lang` that the language's word list or dictionary has."""
+    """A word of a passage detected as `lang` that the language's word list or dictionary has. The long s is folded to s for the
+    lookup. For Latin: Neo-Latin accents, ae/oe, ij and the enclitics -que, -ve and -ne are looked through (a stem of 3 or more letters
+    that the list has). Where the edition is a printing before 1800 (set_orthography): the u/v and i/j variants of the word as well, and an
+    elided French or Italian article ("d'vn" is "d'" and "un"). Nothing here changes the text."""
     if lang == 'en' or (lang not in LANG_WORDS and lang not in LANG_CHECK):
         return False
+    key = (core, lang, ORTHO['uvij'])
+    hit = _RIL_CACHE.get(key)
+    if hit is None:
+        hit = _RIL_CACHE[key] = _read_in_language(core, lang)
+    return hit
+
+
+def _read_in_language(core, lang):
     w = fold_word(core)
-    return w in LANG_WORDS.get(lang, ()) or any(chk(core) or chk(w) for chk in LANG_CHECK.get(lang, ()))
+    if w in LANG_WORDS.get(lang, ()) or any(chk(core) or chk(w) for chk in LANG_CHECK.get(lang, ())):
+        return True
+    forms = [w]
+    if lang == 'la':
+        forms = _latin_forms(w)
+        for x in forms:
+            if _list_has(x, lang):
+                return True
+        for x in forms:  # a stem with an enclitic (populusque, quidve, hominesne)
+            for suf in ENCLITICS:
+                if x.endswith(suf) and len(x) - len(suf) >= 3 and _list_has(x[:-len(suf)], lang):
+                    return True
+    if lang in ('fr', 'it') and re.search(r"['\u2019]", w):  # elision: the article, then the word
+        head, _, tail = w.replace('\u2019', "'").rpartition("'")
+        if head in ELISIONS and tail and any(_list_has(x, lang) for x in [tail] + (uvij_variants(tail) if ORTHO['uvij'] else [])):
+            return True
+    if ORTHO['uvij'] and lang != 'en':
+        for x in forms:
+            for v in uvij_variants(x):
+                if _list_has(v, lang):
+                    return True
+    return False
 
 
 def get(url, tries=6):
@@ -298,7 +421,7 @@ def fetch(ia, cache):
 
 
 def known(w, V, depth=1):
-    w = w.lower().strip("'")
+    w = fold_s(w.lower()).strip("'")  # a long s looks up as s
     if not w or w in V or w.isdigit() or len(w) == 1:
         return True
     if depth and w.endswith("'s") and known(w[:-2], V, 0):
@@ -312,11 +435,23 @@ def known(w, V, depth=1):
 RECUR = collections.Counter()
 
 
-def repair(tok, V):
-    """Return (fixed token, changed?) for one whitespace token; only a unique known repair is accepted."""
+def repair(tok, V, langs=None):
+    """Return (fixed token, changed?) for one whitespace token; only a unique known repair is accepted.
+    `langs` (the non-English languages of the edition or passage) lets a repair land on a word of their lists (a printing's "nifi" is
+    "nisi"), taken only when it is the one candidate. In an early-modern printing (set_orthography) f/s is a confusion too: one f as s,
+    or every f as s ("fome" is "some", "effe" is "esse"); a word that is already known is never touched ("fame" stays)."""
     m = re.match(f"^([^{LETTERS}]*)([{LETTERS}][{LETTERS}0-9'*]*?)([^{LETTERS}]*)$", tok)
     if not m:
-        return tok, None
+        # A mark between two letters ("w^as", "tho>e", "affe&ion"; December 28, 2026). Such a token fits no word pattern and was
+        # passed over as read: 3,806 of them stood in 129 hosted editions. A caret is noise archive.org's OCR sets inside a word:
+        # without its carets the token is repaired when that leaves a known word; any other mark inside a word leaves it unread.
+        if not INNER_MARK.search(tok) or re.match(r'https?:|www\.', tok):
+            return tok, None
+        bare = tok.replace('^', '')
+        mb = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}']*?)[^{LETTERS}]*$", bare)
+        if bare != tok and mb and len(mb.group(1)) > 1 and known(mb.group(1), V):
+            return bare, (tok, bare)
+        return tok, 'unknown'
     pre, core, post = m.groups()
     if known(core, V) or not re.search(r'[a-z]', core):
         return tok, None
@@ -324,18 +459,34 @@ def repair(tok, V):
         return tok, 'unknown'
     plain = core.replace('*', '')
     cands = set()
+    langs = [l for l in (langs or ()) if l != 'en' and (l in LANG_WORDS or l in LANG_CHECK)]
+
+    def common(c):
+        k = fold_s(c.lower())
+        return V.get(k, 0) >= 10 or any(read_in_language(c, l) for l in langs)
+
+    fs = set()
     for a, b in CONFUSIONS:
         i = plain.find(a)
         while i >= 0:
             c = plain[:i] + b + plain[i + len(a):]
-            if c and V.get(c.lower(), 0) >= 10 and c.lower() != plain.lower() and len(c) > 1:  # repair only to a common word
+            if c and common(c) and c.lower() != plain.lower() and len(c) > 1:  # repair only to a common word
                 cands.add(c)
             i = plain.find(a, i + 1)
-    if plain != core and V.get(plain.lower(), 0) >= 10:
+    if ORTHO['fs']:
+        for i, ch in enumerate(plain):
+            if ch == 'f' and common(plain[:i] + 's' + plain[i + 1:]):
+                fs.add(plain[:i] + 's' + plain[i + 1:])
+        if plain.count('f') > 1 and common(plain.replace('f', 's')):  # every f as s: "effe" is "esse", "prefens" is "presens"
+            fs.add(plain.replace('f', 's'))
+        if fs:  # in a long-s printing the f read for s is the usual confusion: "felf" is "self", not "felt"
+            cands = fs
+    if plain != core and common(plain):
         cands.add(plain)
     # Take a repair only when it is far commoner in the library's texts than any other repair (20 times or more).
-    ranked = sorted(cands, key=lambda c: -V.get(c.lower(), 0))
-    if ranked and (len(ranked) == 1 or V.get(ranked[0].lower(), 0) >= 20 * max(1, V.get(ranked[1].lower(), 0))):
+    cnt = lambda c: V.get(fold_s(c.lower()), 0)
+    ranked = sorted(cands, key=lambda c: -cnt(c))
+    if ranked and (len(ranked) == 1 or cnt(ranked[0]) >= 20 * max(1, cnt(ranked[1]))):
         c = ranked[0]
         if (os.environ.get('BIB_ORDER') != '0') and RECUR.get(core.lower(), 0) >= 3 and RECUR.get(c.lower(), 0) < RECUR.get(core.lower(), 0):
             return tok, 'unknown'  # the book spells it this way throughout: kept as printed and flagged, never changed silently
@@ -398,24 +549,48 @@ def tesseract_lines(img, langs, obj_width):
     return out
 
 
-def unread(text, V, verified=frozenset()):
-    """Tokens of a line the scorer would flag: not a known word, not verified, and with no unique repair."""
-    n = 0
+def unread_pair(text, V, verified=frozenset(), langs=None):
+    """(unread tokens, repaired tokens) of a line. A token is unread when it is not a known word, not verified, has no unique
+    repair, and (for an edition in other languages: `langs`) is in none of their word lists or dictionaries; repaired tokens are
+    the ones that would be changed in the text."""
+    n = fixed = 0
+    others = [l for l in (langs or ()) if l != 'en']
     for t in text.split(' '):
         if re.sub(r"^[^\w]+|[^\w]+$", '', t) in verified:
             continue
-        if repair(t, V)[1] == 'unknown':
+        f, ch = repair(t, V, others)
+        if ch == 'unknown':
+            m = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}0-9'*]*?)[^{LETTERS}]*$", t)
+            if m and others and any(read_in_language(m.group(1), l) for l in others):
+                continue  # a word of the edition's own language
             n += 1
-    return n + sum(1 for w in SCRIPT_ANY.findall(text) if not script_read(w, V, verified))
+        elif ch:
+            fixed += 1
+    return n + sum(1 for w in SCRIPT_ANY.findall(text) if not script_read(w, V, verified)), fixed
 
 
-def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract'):
+def unread(text, V, verified=frozenset(), langs=None):
+    """Tokens of a line the scorer would flag: not a known word, not verified, and with no unique repair."""
+    return unread_pair(text, V, verified, langs)[0]
+
+
+def _better(new, old, V, verified, langs):
+    nu, nf = unread_pair(new, V, verified, langs)
+    ou, of = unread_pair(old, V, verified, langs)
+    return nu < ou or (ORTHO['fs'] and nu == ou and nf < of)
+
+
+def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract', langs=None):
     """For each line of the Internet Archive OCR, take the Tesseract reading of the same printed line instead when it has
     strictly fewer unread words and about the same number of words (so no words are dropped or invented); otherwise keep
     the archive.org line, which stays the default and the fallback (November 22, 2026). Lines are matched by their boxes:
     most of the shorter line's height and some of its width must overlap. An engine that reads whole blocks instead
     (Unlimited-OCR-2, whose lines carry `block`) has its blocks cut back into these lines first
-    (ocr.unlimited.postprocess.lines_along); the same word rule then decides each line. Returns (lines, counts)."""
+    (ocr.unlimited.postprocess.lines_along); the same word rule then decides each line. Returns (lines, counts).
+    `langs`: the edition's languages (read_languages.allowed_languages), so that a word of a non-English edition's own word list
+    or dictionary counts as read when the two lines are compared (without it only the English vocabulary does). In an early-modern
+    printing (set_orthography) two lines with the same number of unread words are told apart by the number of repairs they
+    would need: the engine's "thoſe" beats the archive's "thofe", which would have to be repaired."""
     counts = collections.Counter()
     out = []
     along = None
@@ -438,7 +613,7 @@ def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract'):
                 best, best_ov = t, ov
         na = len(a['text'].split())
         if best is not None and best_ov >= 0.5 and abs(len(best['text'].split()) - na) <= max(1, na // 5) \
-                and unread(best['text'], V, verified) < unread(a['text'], V, verified):
+                and _better(best['text'], a['text'], V, verified, langs):
             new_t = re.sub(r'\s+', ' ', best['text'])
             if (os.environ.get('BIB_ORDER') != '0') and out:
                 # the engine's line starts with the whole word whose first half ends the line before ("par" / "particular"
@@ -1006,6 +1181,12 @@ def ocr2_client(endpoint):
     return UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
 
 
+def edition_langs(e):
+    """The non-English languages whose word lists choose_lines() may use for this edition (spec `language`, or secondOcr.langs of a -ne edition)."""
+    allowed, _ = read_languages.allowed_languages(e)
+    return [l for l in (allowed or ()) if l != 'en']
+
+
 def second_ocr(e, objs, raw_pages, cache, V, verified):
     """Re-OCR each leaf's page image with Tesseract and let choose_lines() pick per line (spec `secondOcr`:
     {"engine": "tesseract", "langs": "eng+lat+ita", "scale": 1}). Images and Tesseract output are cached."""
@@ -1017,7 +1198,7 @@ def second_ocr(e, objs, raw_pages, cache, V, verified):
         tess = list(pool.map(lambda o: tesseract_lines(page_image(e['ia'], o, cache, scale), langs, int(o.get('width'))), objs))
     counts = collections.Counter()
     for i, (height, ls) in enumerate(raw_pages):
-        chosen, c = choose_lines(ls, tess[i], V, verified)
+        chosen, c = choose_lines(ls, tess[i], V, verified, langs=edition_langs(e))
         raw_pages[i] = (height, chosen)
         counts += c
     return {'engine': tesseract_version(), 'langs': langs, 'scale': scale, 'lineChoices': dict(counts)}
@@ -1051,7 +1232,7 @@ def _third_ocr_page(task):
                           sum(len(WORD.findall(l['text'])) for _, new in inserts for l in new)
                           - sum(len(WORD.findall(l['text'])) for l in ls) + sum(len(WORD.findall(l['text'])) for l in stay))
                 ls, lines = stay, [l for l in lines if l['block'] not in missing]
-    chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr')
+    chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr', langs=edition_langs(e))
     for at, new in reversed(inserts):  # from the end, so earlier positions stay right
         chosen[at:at] = new
     if os.environ.get('BIB_SUBS'):  # readings from two blind readers of the page crop, applied to the engine's own text (never new words from a model)
@@ -1070,7 +1251,31 @@ def _third_ocr_page(task):
     return height, chosen, c.get('unlimited-ocr', 0), kept_d, there, ltext, is_short, is_lost
 
 
-def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
+CLEAN_DENSITY = 0.6  # a leaf is clean only with at least this share of the edition's median words per non-empty leaf
+
+
+def clean_leaves(e, raw_pages, V, verified):
+    """Leaves the Unlimited-OCR-2 pass can skip (--unlimited-dirty-only): after the second OCR the chosen lines have no unread word in
+    the edition's languages, and the leaf has normal density (CLEAN_DENSITY of the median words of the non-empty leaves), so a page
+    where a block was dropped, or that is short, still goes to OCR-2. Blank leaves (checked on the image) are skipped too.
+    Returns ({index: words}, {index of a blank leaf}, median)."""
+    langs = edition_langs(e)
+    counts = []
+    for i, (_, ls) in enumerate(raw_pages):
+        counts.append(sum(count_words(l['text']) for l in ls))
+    full = sorted(c for c in counts if c)
+    median = statistics.median(full) if full else 0
+    blank = {i for i in range(len(raw_pages)) if e.get('firstLeaf', 0) + i in e.get('blankLeaves', [])}
+    clean = {}
+    for i, (_, ls) in enumerate(raw_pages):
+        if i in blank or not counts[i] or counts[i] < CLEAN_DENSITY * median:
+            continue
+        if sum(unread(l['text'], V, verified, langs) for l in ls) == 0:
+            clean[i] = counts[i]
+    return clean, blank, median
+
+
+def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None, dirty_only=False):
     """Optional third engine, off by default: Baidu's Unlimited-OCR-2 served by SGLang at `endpoint`
     (tools/ocr/unlimited/), chosen per line by the same rule as Tesseract (choose_lines). Runs only when the command line
     gives --unlimited-ocr and --unlimited-endpoint; never in validate, build, or CI. Each leaf's page image is sent as a
@@ -1080,9 +1285,18 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     import multiprocessing
     from concurrent.futures import ProcessPoolExecutor
     client = client or ocr2_client(endpoint)
-    read_pages(e, objs, cache, client)
+    clean, blank, median = {}, set(), 0
+    if dirty_only and e.get('keepOcr2Only'):
+        print(f"WARNING {e['edition']}: --unlimited-dirty-only is ignored: keepOcr2Only needs OCR-2's reading of every leaf.", file=sys.stderr)
+        dirty_only = False
+    if dirty_only:
+        clean, blank, median = clean_leaves(e, raw_pages, V, verified)
+    skip = set(clean) | blank
+    read_pages(e, [o for i, o in enumerate(objs) if i not in skip], cache, client)
     tasks = []
     for i, o in enumerate(objs):
+        if i in skip:
+            continue
         leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
         raw_path = Path(cache) / 'uocr' / e['ia'] / (img.stem + '.txt')
@@ -1099,6 +1313,19 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             results = [_third_ocr_page(t) for t in tasks]
     finally:
         _THIRD_CTX = None
+    if skip:  # a skipped leaf keeps its chosen lines; its own words stand in for OCR-2's count, so it adds no gap to completeness()
+        it = iter(results)
+        full = []
+        for i in range(len(objs)):
+            if i in blank:
+                full.append((raw_pages[i][0], raw_pages[i][1], 0, (0, 0, 0), 0, None, False, False))
+            elif i in clean:
+                height, ls = raw_pages[i]
+                text = ' '.join(l['text'] for l in ls)
+                full.append((height, ls, 0, (0, 0, 0), clean[i], (e.get('firstLeaf', 0) + i, words_key(text)), False, False))
+            else:
+                full.append(next(it))
+        results = full
     counts = collections.Counter()
     kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
     order_bad = []
@@ -1124,7 +1351,9 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             short.append(leaf)
         if is_lost:
             lost_text.append(leaf)
-    return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
+    sent = {'dirtyOnly': True, 'pagesSentToOcr2': len(objs) - len(skip), 'pagesSkippedClean': len(clean), 'pagesSkippedBlank': len(blank),
+            'cleanDensityMin': CLEAN_DENSITY, 'medianLeafWords': median} if dirty_only else {}
+    return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts), **sent,
             **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
             'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leavesLostText': lost_text, 'leafText': leaf_text, 'leavesOutOfOrder': order_bad}}
 
@@ -1218,8 +1447,9 @@ def drop_scan_stamps(lines, found=None):
     return out
 
 
-def build(e, cache, V, unlimited=None):
+def build(e, cache, V, unlimited=None, dirty_only=False):
     xml, meta = fetch(e['ia'], cache)
+    ortho = set_orthography(e)
     root = ET.fromstring(xml)
     allobjs = root.findall('.//OBJECT')
     objs = [o for a, b in leaf_ranges(e) for o in allobjs[a:b + 1]]
@@ -1235,18 +1465,20 @@ def build(e, cache, V, unlimited=None):
     verified |= {norm_word(w) for w in verified if SCRIPT_ANY.search(w)}
     # the graphics card reads ahead while the processor runs Tesseract; third_ocr() then finds the pages cached
     ahead = None
-    if unlimited and e.get('secondOcr'):
+    if unlimited and e.get('secondOcr') and not dirty_only:  # dirty-only waits for the second OCR to say which leaves need the graphics card
         from concurrent.futures import ThreadPoolExecutor
         reader = ThreadPoolExecutor(1)
         ahead = reader.submit(read_pages, e, objs, cache, ocr2_client(unlimited))
         reader.shutdown(wait=False)
-    info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
+    allowed, allowed_src = read_languages.allowed_languages(e)
+    info = {'language': ({'allowed': allowed, 'source': allowed_src} if allowed else None), 'orthography': ortho, 'longSTokens': 0,
+        'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
         'unread': collections.Counter(),
         'languages': collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0, 'forms': collections.Counter()})}
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
         if ahead:
             ahead.result()
-        info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
+        info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited, dirty_only=dirty_only)
     if drop_stamps_on(e):
         # only counted here: they are taken out after body() has judged the page foot, or a footnote's short last line
         # becomes the bottom line and goes as a running foot (Trent, Dolman 1848, December 12, 2026)
@@ -1363,7 +1595,7 @@ def build(e, cache, V, unlimited=None):
     def score_line(line, bad):
         toks = []
         parts = line.split(' ')
-        langs = read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts], default=hint)  # the language of each word, by its neighbours; the spec's ocrHints language where none wins
+        langs = read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts], default=hint, allowed=allowed)  # the language of each word, by its neighbours; the spec's ocrHints language where none wins
         for t, lang in zip(parts, langs):
             stem = re.sub(r"^[^\w]+|[^\w]+$", '', t)
             nwords = len(WORD.findall(t))
@@ -1391,7 +1623,9 @@ def build(e, cache, V, unlimited=None):
                 L['readByList'] += 1
                 toks.append(t)
                 continue  # a word of this passage's language list
-            f, ch = repair(t, V)
+            if LONG_S in t:
+                info['longSTokens'] += 1  # looked up with the long s as s; the text keeps it
+            f, ch = repair(t, V, allowed)
             if isinstance(ch, tuple):
                 corrections.append({'ocr': ch[0], 'reading': ch[1]})
             elif ch == 'unknown':
@@ -1543,6 +1777,15 @@ def language_rates(langs):
     return out
 
 
+MIN_SCORED_WORDS = 200  # fewer words than this is no text to score: a title page at most, or an empty OCR file
+
+
+def read_rate(words, unknown):
+    """The share of words read. A text with almost no words has no rate to speak of and scores 0, never 1: on December 27, 2026 two
+    reads whose archive text was empty at that moment scored 0 unread of 0 words, "100%", and were listed as passing."""
+    return 0.0 if words < MIN_SCORED_WORDS else round(1 - unknown / max(1, words), 4)
+
+
 def gate_passes(readRate, scripts, gate=0.995, mode=None):
     """The read gate (rule 1): the whole text reaches the gate and, in 'each' mode, so does every script in it (a Greek word
     wrong in a hundred must not hide in a 100,000-word book). Returns (passes, why-not list)."""
@@ -1556,7 +1799,8 @@ def gate_passes(readRate, scripts, gate=0.995, mode=None):
 def read_gate_record(e, words, unknown, info):
     """How the score was made, printed and saved with it so it can be reproduced (owner, November 22, 2026)."""
     so = info.get('secondOcr')
-    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': round(1 - unknown / max(1, words), 4),
+    return {'gate': 0.995, 'words': words, 'unknown': unknown, 'readRate': read_rate(words, unknown),
+            **({'tooFewWords': True} if words < MIN_SCORED_WORDS else {}),
             'scorer': 'tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)',
             'engine': ('archive.org djvu.xml OCR' + (f", with {so['engine']} ({so['langs']}, image scale {so['scale']}) chosen per "
                        f"line where it reads more words" if so else '')),
@@ -1567,6 +1811,10 @@ def read_gate_record(e, words, unknown, info):
             **({'languages': language_rates(info['languages'])} if info.get('languages') else {}),
             **({'languageLists': list(LANG_SOURCES)} if LANG_SOURCES else {}),
             **({'ocrHints': e['ocrHints']} if e.get('ocrHints') else {}),
+            **({'language': info['language']} if info.get('language') else {}),
+            **({'orthography': {**info['orthography'], 'longSTokens': info.get('longSTokens', 0),
+                                'note': 'lookup only: the text keeps its long s and its u/v and i/j; every f/s repair is in the corrections'}}
+               if info.get('orthography') else ({'longSTokens': info['longSTokens']} if info.get('longSTokens') else {})),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
             **({'leafRanges': e['leafRanges']} if e.get('leafRanges') else {}),
             **({'scanStamps': info['scanStamps']} if info.get('scanStamps') else {}),
@@ -1593,6 +1841,9 @@ def rescore_record(rec, V, text=None):
         text = (ROOT / rec['text']).read_text(encoding='utf-8')
     body_text = text.split('*** START OF THE TRANSCRIPTION ***', 1)[-1].split(END, 1)[0]
     read = read_set(rec)
+    gate = rec.get('readGate') or {}
+    allowed = (gate.get('language') or {}).get('allowed')
+    set_orthography({'orthography': bool(gate.get('orthography'))})  # the record says whether the early-modern lookups were on
     verified = set(rec.get('verifiedWords', []))
     for lang, d in (rec.get('foreignWords') or {}).items():
         ok = {w for w in d['forms'] if w not in d.get('wrong', [])}
@@ -1610,11 +1861,11 @@ def rescore_record(rec, V, text=None):
     latin_words = 0
     for p in paras:
         parts = p.split(' ')
-        for t, lang in zip(parts, read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts])):
+        for t, lang in zip(parts, read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts], allowed=allowed)):
             n = len(WORD.findall(SCRIPT_ANY.sub(' ', t)))
             latin_words += n
             langs[lang]['words'] += n
-            if re.sub(r"^[^\w]+|[^\w]+$", '', t) in verified or repair(t, V)[1] != 'unknown':
+            if re.sub(r"^[^\w]+|[^\w]+$", '', t) in verified or repair(t, V, allowed)[1] != 'unknown':
                 continue
             m = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}0-9'*]*?)[^{LETTERS}]*$", t)
             if m and read_in_language(m.group(1), lang):
@@ -1634,7 +1885,7 @@ def rescore_record(rec, V, text=None):
     words = latin_words + extra_words
     unknown = rec['unknownWords'] - removed + sum(accent.values()) + extra_unread
     scripts = script_rates({**rep, 'latin': {'words': latin_words}}, unknown - extra_unread)
-    rate = round(1 - unknown / max(1, words), 4)
+    rate = round(1 - unknown / max(1, words), 4) if words else 0.0  # a hosted text that is there; an empty one never passes
     ok, failing = gate_passes(rate, scripts)
     return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts,
             'disclosedWords': dict(disc),
@@ -1659,7 +1910,7 @@ def omitted_sentence(e):
     return f" Left out of this text: {listed}; read them in the full scan at https://archive.org/details/{e['ia']}."
 
 
-def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=None):
+def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=None, dirty_only=False):
     V = vocabulary(cache)
     if lang_vocab:
         load_lang_vocab(lang_vocab, V)
@@ -1669,7 +1920,7 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
         check_omitted(e)
         out_path = ROOT / f"data/texts/{e['edition']}.txt"
         if measure:  # score only: nothing is hosted, and the method and every unread form are saved for review
-            paras, corrections, flagged, words, unknown, meta, xml, info = build(e, cache, V, unlimited)
+            paras, corrections, flagged, words, unknown, meta, xml, info = build(e, cache, V, unlimited, dirty_only)
             rg = read_gate_record(e, words, unknown, info)
             out = Path(measure) / f"{e['edition']}.json"
             out.parent.mkdir(parents=True, exist_ok=True)
@@ -1686,7 +1937,7 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
             assert basis == 'pd-nonrenewal', basis
             assert not nonrenewal_problems(e.get('nonRenewal')), (e['edition'], nonrenewal_problems(e.get('nonRenewal')))
             assert e['nonRenewal']['scan'] == e['ia'], e['edition']
-        paras, corrections, flagged, words, unknown, meta, xml, info = build(e, cache, V, unlimited)
+        paras, corrections, flagged, words, unknown, meta, xml, info = build(e, cache, V, unlimited, dirty_only)
         meta_year = int((re.search(r'\d{4}', str(meta.get('date') or '')) or re.search(r'\d{4}', str(e['year']))).group())  # a catalogue date such as "[190-?]" has no year: use the spec's
         year = int(e['year'])
         publisher = e.get('publisher') or meta.get('publisher')
@@ -1736,7 +1987,7 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
                          'tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, '
                          'paragraphs from the scan, words rejoined across line breaks, the space the printer set before '
                          'punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed.'),
-               'words': words, 'unknownWords': unknown, 'readRate': round(1 - unknown / max(1, words), 4),
+               'words': words, 'unknownWords': unknown, 'readRate': read_rate(words, unknown),
                'flaggedBlocks': len(flagged), 'flagged': flagged, 'corrections': len(corrections),
                'correctionList': corrections, 'text': f"data/texts/{e['edition']}.txt", 'sha256': sha,
                'checked': time.strftime('%Y-%m-%d')}
@@ -1798,9 +2049,12 @@ if __name__ == '__main__':
     ap.add_argument('--sample', action='store_true', help="print each foreignWords language's sample to check on the images")
     ap.add_argument('--unlimited-ocr', action='store_true', help='also try Unlimited-OCR-2 per line (optional; needs --unlimited-endpoint)')
     ap.add_argument('--unlimited-endpoint', metavar='URL', help='a running SGLang server for Unlimited-OCR-2, e.g. http://127.0.0.1:10000')
+    ap.add_argument('--unlimited-dirty-only', action='store_true', help='send only the leaves that still need it to Unlimited-OCR-2: skip a leaf whose chosen lines (after the second OCR) have no unread word and normal density; off by default')
     a = ap.parse_args()
     if bool(a.unlimited_ocr) != bool(a.unlimited_endpoint):
         ap.error('--unlimited-ocr and --unlimited-endpoint go together')
+    if a.unlimited_dirty_only and not a.unlimited_ocr:
+        ap.error('--unlimited-dirty-only needs --unlimited-ocr')
     Path(a.cache).mkdir(parents=True, exist_ok=True)
     if a.rescore:
         V = vocabulary(a.cache)
@@ -1822,4 +2076,4 @@ if __name__ == '__main__':
             for lang, d in (e.get('foreignWords') or {}).items():
                 print(e['edition'], lang, json.dumps(foreign_sample(e['edition'], lang, d['forms']), ensure_ascii=False))
     else:
-        main(a.spec, a.cache, a.measure, a.unlimited_endpoint if a.unlimited_ocr else None, a.lang_vocab, a.hunspell)
+        main(a.spec, a.cache, a.measure, a.unlimited_endpoint if a.unlimited_ocr else None, a.lang_vocab, a.hunspell, a.unlimited_dirty_only)

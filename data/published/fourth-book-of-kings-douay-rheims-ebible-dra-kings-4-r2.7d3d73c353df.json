@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-kings-4-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/fourth-book-of-kings-douay-rheims-ebible-dra-kings-4-r2.7d3d73c353df.epub"
+  },
+  "fringe": false,
+  "slug": "fourth-book-of-kings-douay-rheims-ebible-dra-kings-4-r2.7d3d73c353df",
+  "title": "The Fourth Book of Kings (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-kings-4-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "fourth-book-of-kings-douay-rheims",
+  "editionId": "ebible-dra-kings-4-r2",
+  "hostedEditionId": "ebible-dra-kings-4-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/fourth-book-of-kings-douay-rheims-ebible-dra-kings-4-r2.7d3d73c353df.epub",
+    "bytes": 187409,
+    "sha256": "7d3d73c353dfc40d5311b4c71c6e3f091f6d70f32c13fba5f81aa56e1190d81e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/fourth-book-of-kings-douay-rheims-ebible-dra-kings-4-r2.7d3d73c353df.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/fourth-book-of-kings-douay-rheims-ebible-dra-kings-4-r2.7d3d73c353df.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 187409,
+     "sha256": "7d3d73c353dfc40d5311b4c71c6e3f091f6d70f32c13fba5f81aa56e1190d81e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 565,
+  "batch": "batch-1"
+ },
+ "seq": 604
+}

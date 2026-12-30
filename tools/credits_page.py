@@ -17,11 +17,14 @@ Nothing is deleted from data/ or from the build output: what left a page is here
 """
 import html
 import json
+import sys
 import edition_versions as EV
 import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+import edition_credit  # noqa: E402
 OWNER_ART = json.loads((ROOT / 'data/owner-cover-art.json').read_text())['editions']
 CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 PROVENANCE = 'https://texts.bibliothecacatholica.com/provenance/'
@@ -66,7 +69,7 @@ PAINTINGS = [
      'artist': 'Victor Meirelles (1832 to 1903)', 'date': '1859 to 1861 (Wikimedia Commons gives 1860)',
      'museum': 'Museu Nacional de Belas Artes, Rio de Janeiro',
      'license': 'Public domain. Photograph via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg',
-     'note': 'Trimmed 1% off two dark scan edges and resized; no retouching and no tint.'},
+     'note': 'Trimmed 1% off two dark scan edges and resized; no retouching and no tint. The page band shows a close crop around the altar, the cross and the priest.'},
     {'id': 'art-rites-compare', 'used': 'Compare the rites', 'href': '/rites/compare/', 'title': 'The Foundation of the Trinitarian Order',
      'artist': 'Juan Carre\u00f1o de Miranda (1614 to 1685) and Francisco Rizi', 'date': '1666 (signed and dated on the painting)',
      'museum': 'Mus\u00e9e du Louvre, Paris (RF 1964 36)',
@@ -113,6 +116,11 @@ PAINTINGS = [
      'museum': 'Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation',
      'license': 'Public Domain Mark 1.0.', 'source': 'https://www.rijksmuseum.nl/en/collection/SK-C-1709',
      'note': 'The whole painting, resized from the museum file; no crop and no retouching.'},
+    {'id': 'art-season-advent', 'used': 'Advent season', 'href': '/reading/advent/', 'title': 'The Angel of the Annunciation',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'early eighteenth century', 'museum': 'Offered at Sotheby\u2019s, lot 190; present owner not given',
+     'license': 'Public domain. Photograph from Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg',
+     'note': 'Resized for the page; no retouching.'},
     {'id': 'art-season-christmas', 'used': 'Christmas season', 'href': '/reading/christmas/', 'title': 'The Holy Family with the Infant Saint John',
      'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1710', 'museum': 'Private collection',
      'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
@@ -188,7 +196,7 @@ def basis_line(e):
 
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
-    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
+    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + (' ' + E(edition_credit.reuse_sentence(e)) if e.get('editionCredit') else '') + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
             + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>')
 
 
@@ -308,7 +316,7 @@ ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), 
 
 
 def page_html(lib, hub, hero_credit):
-    import site_copy, museum_editions, prayer_cards
+    import site_copy, museum_editions, prayer_cards, forgotten_paintings
     libw = {w['id']: w for w in lib['works']}
     books = [(w, e) for w in sorted(lib['works'], key=lambda w: (w['title'].lower(), w['id'])) for e in w['editions'] if e.get('text')]
     P = portrait_entries(hub)
@@ -331,5 +339,6 @@ def page_html(lib, hub, hero_credit):
             + '<h2 id="images">Other images</h2><ul class="credit-list">'
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
+            + forgotten_paintings.credit_items()
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'
             + ''.join('<li id="cover-' + k + '">Cover of ' + html.escape(next((w['title'] for w, e in books if e['id'] == k), k)) + ' (' + html.escape(k) + '): ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')

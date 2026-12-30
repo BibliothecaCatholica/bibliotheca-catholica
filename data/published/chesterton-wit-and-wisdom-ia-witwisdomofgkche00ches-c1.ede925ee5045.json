@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-witwisdomofgkche00ches-c1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-wit-and-wisdom-ia-witwisdomofgkche00ches-c1.ede925ee5045.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-wit-and-wisdom-ia-witwisdomofgkche00ches-c1.ede925ee5045",
+  "title": "The Wit and Wisdom of G. K. Chesterton",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-witwisdomofgkche00ches-c1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-wit-and-wisdom",
+  "editionId": "ia-witwisdomofgkche00ches-c1",
+  "hostedEditionId": "ia-witwisdomofgkche00ches-c1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-wit-and-wisdom-ia-witwisdomofgkche00ches-c1.ede925ee5045.epub",
+    "bytes": 155135,
+    "sha256": "ede925ee5045478a6b53f709468da99de6bbf9c3fcd8ce53c1d6a8e16e6de0d4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-wit-and-wisdom-ia-witwisdomofgkche00ches-c1.ede925ee5045.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-wit-and-wisdom-ia-witwisdomofgkche00ches-c1.ede925ee5045.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 155135,
+     "sha256": "ede925ee5045478a6b53f709468da99de6bbf9c3fcd8ce53c1d6a8e16e6de0d4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 543,
+  "batch": "batch-1"
+ },
+ "seq": 582
+}

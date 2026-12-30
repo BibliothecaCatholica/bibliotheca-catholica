@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-nahum",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-nahum-douay-rheims-ebible-dra-nahum.074242b2af72.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-nahum-douay-rheims-ebible-dra-nahum.074242b2af72",
+  "title": "The Prophecy of Nahum (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-nahum (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-nahum-douay-rheims",
+  "editionId": "ebible-dra-nahum",
+  "hostedEditionId": "ebible-dra-nahum",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-nahum-douay-rheims-ebible-dra-nahum.074242b2af72.epub",
+    "bytes": 50862,
+    "sha256": "074242b2af72f1f0f94eb8723631f84ac6e78a1c193d0f4067479e94b728bfc1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-nahum-douay-rheims-ebible-dra-nahum.074242b2af72.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-nahum-douay-rheims-ebible-dra-nahum.074242b2af72.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 50862,
+     "sha256": "074242b2af72f1f0f94eb8723631f84ac6e78a1c193d0f4067479e94b728bfc1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 479,
+  "batch": "batch-1"
+ },
+ "seq": 518
+}

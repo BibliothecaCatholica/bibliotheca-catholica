@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a592027600mannuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/true-story-of-the-vatican-council-ia-a592027600mannuoft.ba7647a9f702.epub"
+  },
+  "fringe": false,
+  "slug": "true-story-of-the-vatican-council-ia-a592027600mannuoft.ba7647a9f702",
+  "title": "The True Story of the Vatican Council",
+  "author": "Henry Edward Manning",
+  "year": 1877,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a592027600mannuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "true-story-of-the-vatican-council",
+  "editionId": "ia-a592027600mannuoft",
+  "hostedEditionId": "ia-a592027600mannuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/true-story-of-the-vatican-council-ia-a592027600mannuoft.ba7647a9f702.epub",
+    "bytes": 354355,
+    "sha256": "ba7647a9f70221b6e2dcdefa4dc34e45f6289ce499dec636bf37d3bad8e43512",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/true-story-of-the-vatican-council-ia-a592027600mannuoft.ba7647a9f702.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/true-story-of-the-vatican-council-ia-a592027600mannuoft.ba7647a9f702.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 354355,
+     "sha256": "ba7647a9f70221b6e2dcdefa4dc34e45f6289ce499dec636bf37d3bad8e43512",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 619,
+  "batch": "batch-1"
+ },
+ "seq": 658
+}

@@ -1,0 +1,1144 @@
+{
+ "id": "ia-wisdomofdesert00birmrich",
+ "kind": "ocr-transcription",
+ "title": "The Wisdom of the Desert",
+ "author": "James O. Hannay",
+ "rights": "Public domain in the USA. First published 1904; the scanned printing is of 1904.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "wisdomofdesert00birmrich",
+   "url": "https://archive.org/details/wisdomofdesert00birmrich",
+   "year": 1904,
+   "publisher": "[London?] : Methuen",
+   "ocr": "wisdomofdesert00birmrich_djvu.xml",
+   "ocrSha256": "31d1a0b0cb72eb8eb658bf18b92c493c5becae1b0ba783358906a13fd4fc5b58",
+   "leaves": [
+    0,
+    283
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 6419,
+     "tesseract": 45
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (45 of 6464 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 49996,
+ "unknownWords": 358,
+ "readRate": 0.9928,
+ "flaggedBlocks": 127,
+ "flagged": [
+  {
+   "block": 4,
+   "words": [
+    "Monchische",
+    "vierten",
+    "funften",
+    "Jahrhunderts",
+    "Beleuchtung",
+    "Vertreter",
+    "Gonner."
+   ]
+  },
+  {
+   "block": 5,
+   "words": [
+    "Bloxham"
+   ]
+  },
+  {
+   "block": 7,
+   "words": [
+    "Zdckler,",
+    "Greifswald,",
+    "Tugendlehre"
+   ]
+  },
+  {
+   "block": 8,
+   "words": [
+    "Apophthegmata."
+   ]
+  },
+  {
+   "block": 34,
+   "words": [
+    "Pimenion"
+   ]
+  },
+  {
+   "block": 36,
+   "words": [
+    "Mariut.",
+    "Pontikus",
+    "Scetic",
+    "Scetic",
+    "Pior,",
+    "Herakleopolis,"
+   ]
+  },
+  {
+   "block": 37,
+   "words": [
+    "Tabennisi,",
+    "Bgoul",
+    "Schnoudi.",
+    "Tannitic",
+    "Menzaleh."
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "Menzaleh",
+    "Menzaleh",
+    "Burlus*",
+    "Diolcos",
+    "Archebius"
+   ]
+  },
+  {
+   "block": 42,
+   "words": [
+    "\"accidie\"",
+    "accidie",
+    "accidie"
+   ]
+  },
+  {
+   "block": 44,
+   "words": [
+    "Scetic",
+    "Rosweyd",
+    "Besarion",
+    "Rosweyd",
+    "Sisois"
+   ]
+  },
+  {
+   "block": 45,
+   "words": [
+    "Rosweyd"
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "accidie;"
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Lybic",
+    "Hammon"
+   ]
+  },
+  {
+   "block": 54,
+   "words": [
+    "eyn;"
+   ]
+  },
+  {
+   "block": 58,
+   "words": [
+    "stigmatise"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "Cellia,"
+   ]
+  },
+  {
+   "block": 64,
+   "words": [
+    "Cellia....",
+    "Natron,",
+    "Terenouthis;",
+    "Amelineau,",
+    "Mazices",
+    "Terenouthis"
+   ]
+  },
+  {
+   "block": 65,
+   "words": [
+    "Scetic",
+    "Libyan",
+    "Natron,",
+    "Cellia",
+    "Scetic"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "Cellia"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "Allois"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "Syncletius,"
+   ]
+  },
+  {
+   "block": 89,
+   "words": [
+    "Allois"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "Encheiridion",
+    "askesis",
+    "Anub"
+   ]
+  },
+  {
+   "block": 130,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "Scetic",
+    "Pimenius,",
+    "Anub.",
+    "Terenuthi.",
+    "Scetic"
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "Anub",
+    "Pimenius",
+    "Anub",
+    "Pimenius",
+    "Anub,"
+   ]
+  },
+  {
+   "block": 142,
+   "words": [
+    "Pimenius"
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "natron."
+   ]
+  },
+  {
+   "block": 152,
+   "words": [
+    "Valjean."
+   ]
+  },
+  {
+   "block": 153,
+   "words": [
+    "Valjean,"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "Poemen"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Poemen",
+    "Poemen"
+   ]
+  },
+  {
+   "block": 165,
+   "words": [
+    "Sisols"
+   ]
+  },
+  {
+   "block": 166,
+   "words": [
+    "Sisois,",
+    "Sisois"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "Poemen"
+   ]
+  },
+  {
+   "block": 173,
+   "words": [
+    "Poeman,"
+   ]
+  },
+  {
+   "block": 184,
+   "words": [
+    "Athlibeus.",
+    "Poemen"
+   ]
+  },
+  {
+   "block": 193,
+   "words": [
+    "Besarion"
+   ]
+  },
+  {
+   "block": 194,
+   "words": [
+    "Anub"
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "Besarion"
+   ]
+  },
+  {
+   "block": 200,
+   "words": [
+    "Besarion"
+   ]
+  },
+  {
+   "block": 202,
+   "words": [
+    "Anub,",
+    "Anub",
+    "Anub"
+   ]
+  },
+  {
+   "block": 259,
+   "words": [
+    "Hyperichius"
+   ]
+  },
+  {
+   "block": 263,
+   "words": [
+    "Motois"
+   ]
+  },
+  {
+   "block": 288,
+   "words": [
+    "combatted,"
+   ]
+  },
+  {
+   "block": 309,
+   "words": [
+    "Nathyra"
+   ]
+  },
+  {
+   "block": 310,
+   "words": [
+    "Nathyra,",
+    "overtax"
+   ]
+  },
+  {
+   "block": 312,
+   "words": [
+    "Agathon"
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "Agathon"
+   ]
+  },
+  {
+   "block": 356,
+   "words": [
+    "Isodore,"
+   ]
+  },
+  {
+   "block": 361,
+   "words": [
+    "Sisois",
+    "Sisois",
+    "Sisois"
+   ]
+  },
+  {
+   "block": 375,
+   "words": [
+    "hungred."
+   ]
+  },
+  {
+   "block": 409,
+   "words": [
+    "rancid,"
+   ]
+  },
+  {
+   "block": 415,
+   "words": [
+    "Scetic"
+   ]
+  },
+  {
+   "block": 423,
+   "words": [
+    "accidie."
+   ]
+  },
+  {
+   "block": 434,
+   "words": [
+    "Besarion."
+   ]
+  },
+  {
+   "block": 496,
+   "words": [
+    "Nisteros'",
+    "Sisois",
+    "Nisteros,"
+   ]
+  },
+  {
+   "block": 500,
+   "words": [
+    "Mathoes:"
+   ]
+  },
+  {
+   "block": 505,
+   "words": [
+    "Nisteros,"
+   ]
+  },
+  {
+   "block": 506,
+   "words": [
+    "Nisteros"
+   ]
+  },
+  {
+   "block": 508,
+   "words": [
+    "Sisois,"
+   ]
+  },
+  {
+   "block": 509,
+   "words": [
+    "Sisois.",
+    "Sisois",
+    "Sisois,"
+   ]
+  },
+  {
+   "block": 528,
+   "words": [
+    "innoculating"
+   ]
+  },
+  {
+   "block": 532,
+   "words": [
+    "accidie.",
+    "accidie"
+   ]
+  },
+  {
+   "block": 562,
+   "words": [
+    "antechamber"
+   ]
+  },
+  {
+   "block": 563,
+   "words": [
+    "Sisois,"
+   ]
+  },
+  {
+   "block": 565,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 582,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 584,
+   "words": [
+    "Hyperichius"
+   ]
+  },
+  {
+   "block": 597,
+   "words": [
+    "unaired"
+   ]
+  },
+  {
+   "block": 645,
+   "words": [
+    "Muthues"
+   ]
+  },
+  {
+   "block": 651,
+   "words": [
+    "Muthues"
+   ]
+  },
+  {
+   "block": 663,
+   "words": [
+    "Schnoudi"
+   ]
+  },
+  {
+   "block": 664,
+   "words": [
+    "Schnoudi",
+    "Schmin",
+    "Schnoudi,",
+    "Schnoudi",
+    "Schnoudi",
+    "Schnoudi,",
+    "Schnoudi,",
+    "Schnoudi"
+   ]
+  },
+  {
+   "block": 674,
+   "words": [
+    "Pammon",
+    "Agathon",
+    "Sisois"
+   ]
+  },
+  {
+   "block": 676,
+   "words": [
+    "Pammon"
+   ]
+  },
+  {
+   "block": 677,
+   "words": [
+    "Agathon^"
+   ]
+  },
+  {
+   "block": 678,
+   "words": [
+    "Agathon"
+   ]
+  },
+  {
+   "block": 679,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 680,
+   "words": [
+    "Sisois"
+   ]
+  },
+  {
+   "block": 690,
+   "words": [
+    "Cassiani,",
+    "Instituta"
+   ]
+  },
+  {
+   "block": 691,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,"
+   ]
+  },
+  {
+   "block": 694,
+   "words": [
+    "Cassiani,"
+   ]
+  },
+  {
+   "block": 695,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Phachasio;"
+   ]
+  },
+  {
+   "block": 697,
+   "words": [
+    "Cassiani,",
+    "Instituta"
+   ]
+  },
+  {
+   "block": 698,
+   "words": [
+    "Seniorum,"
+   ]
+  },
+  {
+   "block": 700,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,"
+   ]
+  },
+  {
+   "block": 703,
+   "words": [
+    "Interprete",
+    "Pelagio,,"
+   ]
+  },
+  {
+   "block": 704,
+   "words": [
+    "Seniorum,"
+   ]
+  },
+  {
+   "block": 705,
+   "words": [
+    "Ih",
+    "Paschasio,",
+    "Apophthegmata",
+    "Pritius),",
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,"
+   ]
+  },
+  {
+   "block": 706,
+   "words": [
+    "yy,,,,",
+    "PaschasiOj",
+    "yy",
+    "yy",
+    "yy",
+    "yy"
+   ]
+  },
+  {
+   "block": 707,
+   "words": [
+    "ie"
+   ]
+  },
+  {
+   "block": 711,
+   "words": [
+    "Seniorum,"
+   ]
+  },
+  {
+   "block": 719,
+   "words": [
+    "Pelagic,"
+   ]
+  },
+  {
+   "block": 724,
+   "words": [
+    "Interprete",
+    "Pascbasio,"
+   ]
+  },
+  {
+   "block": 736,
+   "words": [
+    "luterprete",
+    "Pascbasio,"
+   ]
+  },
+  {
+   "block": 740,
+   "words": [
+    "Seniorum,",
+    "luterprete",
+    "Pelagic,"
+   ]
+  },
+  {
+   "block": 749,
+   "words": [
+    "Rufiiius,"
+   ]
+  },
+  {
+   "block": 750,
+   "words": [
+    "Interprete",
+    "Pelagio,"
+   ]
+  },
+  {
+   "block": 753,
+   "words": [
+    "Joaime,"
+   ]
+  },
+  {
+   "block": 756,
+   "words": [
+    "Paschasio,"
+   ]
+  },
+  {
+   "block": 759,
+   "words": [
+    "Pelagic,"
+   ]
+  },
+  {
+   "block": 762,
+   "words": [
+    "Apopl",
+    "itbegmata"
+   ]
+  },
+  {
+   "block": 764,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagic,",
+    "Pascbasio",
+    "Cassiani,",
+    "Instituta"
+   ]
+  },
+  {
+   "block": 766,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Cassiani,",
+    "Instituta",
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,",
+    "Interprete"
+   ],
+   "n": 10
+  },
+  {
+   "block": 768,
+   "words": [
+    "Cassiani,",
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,",
+    "Interprete",
+    "Pelagio,",
+    "vn.",
+    "Interprete"
+   ],
+   "n": 12
+  },
+  {
+   "block": 770,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,",
+    "Cassiani,",
+    "Seniorum,",
+    "Interprete",
+    "Paschasio",
+    "Seuiorum,"
+   ],
+   "n": 10
+  },
+  {
+   "block": 771,
+   "words": [
+    "yy",
+    "yy",
+    "Interprete",
+    "Pelagio,",
+    "yy",
+    "yy",
+    "yy",
+    "yy"
+   ]
+  },
+  {
+   "block": 772,
+   "words": [
+    "Apoplithegmata"
+   ]
+  },
+  {
+   "block": 775,
+   "words": [
+    "yy",
+    "yy",
+    "yy",
+    "mn",
+    "yy",
+    "yy",
+    "Pelagic",
+    "luterprete,"
+   ]
+  },
+  {
+   "block": 776,
+   "words": [
+    "yy",
+    "yy",
+    "yy",
+    "yy",
+    "Ws",
+    "xil.",
+    "Cassiani,",
+    "Collatioues,"
+   ]
+  },
+  {
+   "block": 777,
+   "words": [
+    "Pelagic",
+    "Interprete,"
+   ]
+  },
+  {
+   "block": 778,
+   "words": [
+    "yy",
+    "yy",
+    "yy",
+    "yy"
+   ]
+  },
+  {
+   "block": 779,
+   "words": [
+    "yy",
+    "yy",
+    "yy",
+    "yy"
+   ]
+  },
+  {
+   "block": 780,
+   "words": [
+    "Apophthegmata"
+   ]
+  },
+  {
+   "block": 782,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagic,",
+    "Paschasio",
+    "Pelagio,",
+    "Cassiani,",
+    "Instituta",
+    "Seniorum,"
+   ],
+   "n": 10
+  },
+  {
+   "block": 784,
+   "words": [
+    "Seniorum,",
+    "Pelagic",
+    "Interprete,",
+    "Paschasio",
+    "Interprete,",
+    "Pelagio",
+    "Interprete,"
+   ]
+  },
+  {
+   "block": 786,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,",
+    "Interprete",
+    "Pelagio,"
+   ]
+  },
+  {
+   "block": 788,
+   "words": [
+    "Seniorum,",
+    "Pelagio",
+    "Interprete,",
+    "Apophthegmata,",
+    "Pritius),",
+    "Seniorum,",
+    "Pelagio",
+    "Interprete,"
+   ],
+   "n": 18
+  },
+  {
+   "block": 790,
+   "words": [
+    "Seniorum,",
+    "Cassiani,",
+    "Instituta",
+    "Seniorum,",
+    "Pelagio",
+    "Interprete,"
+   ]
+  },
+  {
+   "block": 793,
+   "words": [
+    "Apophthegmata",
+    "(Pritius",
+    "Seniorum,",
+    "Paschasio",
+    "Interprete,",
+    "Pelagio",
+    "Pelagio",
+    "Seniorum,"
+   ],
+   "n": 14
+  },
+  {
+   "block": 795,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagio,",
+    "yy",
+    "yy",
+    "Cassiani,",
+    "Seniorum,",
+    "Interprete"
+   ],
+   "n": 18
+  },
+  {
+   "block": 797,
+   "words": [
+    "Seniorum,"
+   ]
+  },
+  {
+   "block": 801,
+   "words": [
+    "Schnoudi",
+    "Amelincan),"
+   ]
+  },
+  {
+   "block": 802,
+   "words": [
+    "Amelincan),"
+   ]
+  },
+  {
+   "block": 804,
+   "words": [
+    "Seniorum,",
+    "Interprete",
+    "Pelagic,"
+   ]
+  }
+ ],
+ "corrections": 4,
+ "correctionList": [
+  {
+   "ocr": "glaclly",
+   "reading": "gladly"
+  },
+  {
+   "ocr": "Rufiuus",
+   "reading": "Rufinus"
+  },
+  {
+   "ocr": "Ammou",
+   "reading": "Ammon"
+  },
+  {
+   "ocr": "Rufiuus",
+   "reading": "Rufinus"
+  }
+ ],
+ "text": "data/texts/ia-wisdomofdesert00birmrich.txt",
+ "sha256": "610f4ee0f37033a692209bb63b73b48e6d27f4b0b1831cb856db7280778cd6b6",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 49996,
+  "unknown": 359,
+  "readRate": 0.9928,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6419,
+   "tesseract": 45
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "completeness": {
+    "ocr2Words": 60775,
+    "shortLeaves": [
+     109,
+     125
+    ],
+    "leavesLostText": [
+     9,
+     75,
+     91,
+     109,
+     125,
+     141,
+     257,
+     266,
+     277
+    ],
+    "leavesOutOfOrder": [
+     277
+    ],
+    "outputWords": 50095,
+    "ratio": 0.8243,
+    "leavesMissingRuns": [
+     91,
+     109,
+     125,
+     277
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 49996,
+    "unread": 359,
+    "readRate": 0.9928
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 49990,
+    "unread": 359,
+    "readByList": 0,
+    "readRate": 0.9928
+   },
+   "la": {
+    "name": "Latin",
+    "words": 5,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "de": {
+    "name": "German",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   283
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-D003: London: Methuen, 1904; confirm on the title page",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9928,
+  "namesCountedAsRead": 0.9986,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 359 unread words, 289 are capitalised names; the rest are mostly Latin, Greek, German or early spellings. Three page turns, the start and the end of the text were checked against the page images by a reader on Dec 23 and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}

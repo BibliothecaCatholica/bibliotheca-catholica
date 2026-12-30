@@ -63,12 +63,11 @@ class Paths(unittest.TestCase):
         before=[i['workIds'][0] for i in next(L for L in SP.build(base) if L['id']=='lent')['items']]
         self.assertNotIn('liguori-passion-and-death',before)
         new=base+[fake('liguori-passion-and-death','The Passion and the Death of Jesus Christ','Alphonsus Liguori'),
-                  fake('emmerich-dolorous-passion','The Dolorous Passion of Our Lord Jesus Christ: From the Meditations of Anne Catherine Emmerich','Anne Catherine Emmerich'),
                   fake('other','The Passion and the Death of Jesus Christ','Someone Else')]
         after=[i['workIds'][0] for i in next(L for L in SP.build(new) if L['id']=='lent')['items']]
         self.assertEqual([x for x in after if x in before],before)
         self.assertEqual(after.index('liguori-passion-and-death'),after.index('seven-words-bellarmine')+1)
-        self.assertLess(after.index('emmerich-dolorous-passion'),after.index('dark-night-of-the-soul'))
+        self.assertLess(after.index('dolorous-passion-emmerich'),after.index('dark-night-of-the-soul'))  # hosted December 29, 2026, so it is in the list before and after
         self.assertNotIn('other',after)
         self.assertNotIn(('lent','The Passion and the Death of Jesus Christ','Liguori'),SP.coming(new))
     def test_two_matches_fail_the_build(self):

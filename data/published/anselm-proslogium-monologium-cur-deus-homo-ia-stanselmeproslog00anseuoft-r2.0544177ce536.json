@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-stanselmeproslog00anseuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft-r2.0544177ce536.epub"
+  },
+  "fringe": false,
+  "slug": "anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft-r2.0544177ce536",
+  "title": "Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo",
+  "author": "Anselm of Canterbury",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-stanselmeproslog00anseuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "anselm-proslogium-monologium-cur-deus-homo",
+  "editionId": "ia-stanselmeproslog00anseuoft-r2",
+  "hostedEditionId": "ia-stanselmeproslog00anseuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft-r2.0544177ce536.epub",
+    "bytes": 757301,
+    "sha256": "0544177ce536e97f22b42123f26822021315dc9a5b904f43100c3305aa8ac2f9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft-r2.0544177ce536.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft-r2.0544177ce536.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 757301,
+     "sha256": "0544177ce536e97f22b42123f26822021315dc9a5b904f43100c3305aa8ac2f9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 715,
+  "batch": "batch-1"
+ },
+ "seq": 754
+}

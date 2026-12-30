@@ -25,7 +25,13 @@
    "titleMain": "Commentary on Isaiah",
    "titleSub": "The Prologue",
    "workNote": "Jerome wrote this prologue about 408 to 410 for the virgin Eustochium, keeping a promise made to her mother, Paula. It holds his line ignoratio Scripturarum, ignoratio Christi est: ignorance of the Scriptures is ignorance of Christ. Ribera shows Jerome with the skull, the crucifix and the pen.",
-   "textSource": "Latin from Migne, Patrologia Latina 24 (1845). The English is a machine-assisted draft, not reviewed by a person; the Latin stands beside it."
+   "textSource": "Latin from Migne, Patrologia Latina 24 (1845). The English is a machine-assisted draft, not reviewed by a person; the Latin stands beside it.",
+   "aboutArt": "An old man in a red cloak holds a skull and a small cross. The painting is Saint Jerome by Jusepe de Ribera, about 1638 to 1640, a painting held by the Cleveland Museum of Art (1961.219).",
+   "aboutText": "The prologue gives the line that Jerome is best known for: “ignorance of the Scriptures is ignorance of Christ” (Commentary on Isaiah, Prologue). He adds a reason, saying that “he who does not know the Scriptures does not know the power of God and his wisdom”.",
+   "aboutQuotes": [
+    "ignorance of the Scriptures is ignorance of Christ",
+    "he who does not know the Scriptures does not know the power of God and his wisdom"
+   ]
   },
   {
    "workId": "ambrose-on-holy-virginity",
@@ -48,7 +54,12 @@
     "fit": "Ambrose of Milan writing, in the dark manner of the Spanish masters."
    },
    "titleMain": "On Holy Virginity",
-   "titleSub": ""
+   "titleSub": "",
+   "aboutArt": "A bishop in a white mitre and robes sits against a dark ground with a book. Francisco de Goya painted Saint Ambrose about 1796 to 1799, and the painting is held by the Cleveland Museum of Art (1969.23).",
+   "aboutText": "Ambrose sets out the case for consecrated life plainly, teaching “holy wedlock is good, but that virginity is better” (On Holy Virginity).",
+   "aboutQuotes": [
+    "holy wedlock is good, but that virginity is better"
+   ]
   },
   {
    "workId": "peter-1-douay-rheims",
@@ -74,7 +85,12 @@
     "alt": "Saint Peter, in an ochre cloak, looks up with clasped hands.",
     "fit": "Peter weeping after the denial, in the dark manner of the Spanish masters."
    },
-   "lineRef": "1 Peter 5:7, Douay-Rheims"
+   "lineRef": "1 Peter 5:7, Douay-Rheims",
+   "aboutArt": "Saint Peter, in an ochre cloak, looks up with clasped hands. The Tears of Saint Peter is an oil on canvas by Jusepe de Ribera, about 1612 to 1613, in The Metropolitan Museum of Art (2012.416).",
+   "aboutText": "Near the close of the letter comes a short word of comfort: “Casting all your care upon him, for he hath care of you.” (1 Peter 5:7).",
+   "aboutQuotes": [
+    "Casting all your care upon him, for he hath care of you."
+   ]
   },
   {
    "workId": "peter-2-douay-rheims",
@@ -83,25 +99,29 @@
    "titleMain": "The Second Epistle of St. Peter",
    "titleSub": "Douay-Rheims",
    "tier": "preview",
-   "line": "a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts",
+   "line": "the laying away of this my tabernacle is at hand, according as our Lord Jesus Christ also hath signified to me",
    "lineLatin": "",
    "note": "",
-   "workNote": "A short letter in Peter's name warning against false teachers and urging growth in grace and in the knowledge of Christ. The painting, from Rubens's studio, shows the aged apostle in profile with the keys.",
+   "workNote": "A short letter in Peter's name warning against false teachers and urging growth in grace and in the knowledge of Christ. Peter writes that his death is near. The painting, by Caravaggio, shows the apostle nailed to the cross, his eyes turned on us.",
    "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
    "art": {
-    "title": "Saint Peter",
-    "artist": "Studio of Peter Paul Rubens",
-    "date": "c. 1616/1618",
-    "medium": "Oil on panel",
-    "holder": "National Gallery of Art, Washington",
-    "credit": "National Gallery of Art, Washington, Timken Collection",
-    "accession": "1960.6.32",
-    "license": "Open access (National Gallery of Art)",
-    "url": "https://www.nga.gov/artworks/46056-saint-peter",
-    "alt": "Saint Peter in profile, white-bearded, wrapped in a golden-yellow mantle and holding the gold and silver keys, on a black ground.",
-    "fit": "Peter as the aged apostle holding the keys: the authority with which he writes his last letter."
+    "title": "The Crucifixion of Saint Peter",
+    "artist": "Caravaggio (Michelangelo Merisi)",
+    "date": "1600 to 1601",
+    "medium": "oil on canvas",
+    "holder": "Santa Maria del Popolo, Rome (Cerasi Chapel)",
+    "accession": "Commons file: Crucifixion of Saint Peter-Caravaggio (c.1600)",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Crucifixion_of_Saint_Peter-Caravaggio_%28c.1600%29.jpg",
+    "alt": "The old white-bearded Saint Peter, nailed to a cross, looks out as three men strain to raise it in hard light.",
+    "fit": "Peter facing his death, as he says in this letter: the laying away of his tabernacle is at hand."
    },
-   "lineRef": "2 Peter 1:19, Douay-Rheims"
+   "lineRef": "2 Peter 1:14, Douay-Rheims",
+   "aboutArt": "The old white-bearded Saint Peter, nailed to a cross, looks out as three men strain to raise it in hard light. Caravaggio (Michelangelo Merisi) made The Crucifixion of Saint Peter in 1600 to 1601 as an oil on canvas, and it hangs in Santa Maria del Popolo, Rome (Cerasi Chapel).",
+   "aboutText": "Peter speaks of his own end in these words: “the laying away of this my tabernacle is at hand” (2 Peter 1:14).",
+   "aboutQuotes": [
+    "the laying away of this my tabernacle is at hand"
+   ]
   },
   {
    "workId": "chesterton-francis",
@@ -128,7 +148,12 @@
     "url": "https://www.nga.gov/collection/art-object-page.118846.html",
     "alt": "Saint Francis in a brown habit prays with a rosary in his clasped hands, a skull in the lower corner.",
     "fit": "Francis at prayer, in the warm dark manner of the Italian Baroque."
-   }
+   },
+   "aboutArt": "Saint Francis in a brown habit prays with a rosary in his clasped hands, with a skull in the lower corner. Bernardo Strozzi's Saint Francis in Prayer, an oil on canvas from about 1620 to 1630, belongs to the National Gallery of Art, Washington (2002.78.1).",
+   "aboutText": "Chesterton quotes Francis on where joy begins: “Blessed is he who expecteth nothing, for he shall enjoy everything.” (Saint Francis of Assisi).",
+   "aboutQuotes": [
+    "Blessed is he who expecteth nothing, for he shall enjoy everything."
+   ]
   },
   {
    "workId": "romans-douay-rheims",
@@ -155,7 +180,12 @@
     "alt": "An older man in a white and gold turban and a dark cloak looks out, a book at his side: Rembrandt as Paul.",
     "fit": "Rembrandt as the apostle Paul, in the dark manner of the Dutch and Spanish masters.",
     "corrected": true
-   }
+   },
+   "aboutArt": "An older man in a white and gold turban and a dark cloak looks out, with a book at his side. Rembrandt van Rijn painted this Self-portrait as the Apostle Paul in 1661, in oil on canvas, and it is in the Rijksmuseum, Amsterdam (SK-A-4050).",
+   "aboutText": "Paul writes of what God does for those who love him: “And we know that to them that love God, all things work together unto good” (Romans 8:28).",
+   "aboutQuotes": [
+    "And we know that to them that love God, all things work together unto good"
+   ]
   },
   {
    "workId": "timothy-2-douay-rheims",
@@ -183,7 +213,12 @@
     "alt": "Paul, bearded and weary, sits at his desk with a pen in his hand and his head on his other hand.",
     "fit": "Paul at his desk with the pen, in the dark manner of Rembrandt.",
     "corrected": true
-   }
+   },
+   "aboutArt": "Paul, bearded and weary, sits at his desk with a pen in one hand and his head resting on the other. The oil on canvas is titled The Apostle Paul and credited to Rembrandt van Rijn (and workshop?), about 1657, in the National Gallery of Art, Washington (1942.9.59).",
+   "aboutText": "Paul looks back on his life with the words “I have fought a good fight, I have finished my course, I have kept the faith.” (2 Timothy 4:7).",
+   "aboutQuotes": [
+    "I have fought a good fight, I have finished my course, I have kept the faith."
+   ]
   },
   {
    "workId": "imitation-of-christ",
@@ -210,7 +245,12 @@
     "alt": "An old man with a grey beard folds his hands in prayer over an open book.",
     "fit": "An old man at prayer over an open book, in the dark manner of Rembrandt.",
     "corrected": true
-   }
+   },
+   "aboutArt": "An old man with a grey beard folds his hands in prayer over an open book. An Elderly Man in Prayer is by Rembrandt van Rijn, dated 1660s or later, and the Cleveland Museum of Art holds it as a painting (1967.16).",
+   "aboutText": "Thomas à Kempis names the aim early: “That is the highest wisdom, to cast the world behind us, and to reach forward to the heavenly kingdom.” (Book I, Chapter I).",
+   "aboutQuotes": [
+    "That is the highest wisdom, to cast the world behind us, and to reach forward to the heavenly kingdom."
+   ]
   },
   {
    "workId": "gospel-of-mark-douay-rheims",
@@ -241,6 +281,11 @@
    "imageSize": [
     1686,
     2190
+   ],
+   "aboutArt": "Saint Mark in a red mantle rests his chin on his hand, with a pen on an open book and a lion beside him, against a dark study. Joachim Wtewael's The Evangelist Saint Mark, oil on canvas, 1610-1615, is held by the Rijksmuseum, Amsterdam (SK-A-1697).",
+   "aboutText": "Mark begins without delay, announcing “The beginning of the gospel of Jesus Christ, the Son of God.” (Mark 1:1).",
+   "aboutQuotes": [
+    "The beginning of the gospel of Jesus Christ, the Son of God."
    ]
   },
   {
@@ -272,6 +317,11 @@
    "imageSize": [
     2947,
     4000
+   ],
+   "aboutArt": "Saint Luke sits with a halo, writing on a tablet, with an ox lying at his feet. Giorgio Vasari painted Saint Luke in oil on panel in 1570-1571, and the National Gallery of Art, Washington, holds it (2012.79.2).",
+   "aboutText": "The evangelist states his method in the opening verses, saying “It seemed good to me also, having diligently attained to all things from the beginning, to write to thee in order, most excellent Theophilus” (Luke 1:3).",
+   "aboutQuotes": [
+    "It seemed good to me also, having diligently attained to all things from the beginning, to write to thee in order, most excellent Theophilus"
    ]
   },
   {
@@ -304,6 +354,11 @@
    "imageSize": [
     1686,
     2974
+   ],
+   "aboutArt": "Saint Francis kneels and embraces the foot of the cross, with Christ crucified above under an eclipsed sun. St Francis Lamenting at the Foot of the Cross is an oil on canvas, c. 1650-c. 1670, listed as possibly a copy after Anthony van Dyck, in the Rijksmuseum, Amsterdam (SK-A-104).",
+   "aboutText": "Bellarmine says the words from the Cross are “burning with love, most useful and efficacious, and in every way worthy to be engraven on the heart of every Christian” (Book I, Chapter I).",
+   "aboutQuotes": [
+    "burning with love, most useful and efficacious, and in every way worthy to be engraven on the heart of every Christian"
    ]
   },
   {
@@ -335,6 +390,11 @@
    "imageSize": [
     3869,
     4874
+   ],
+   "aboutArt": "The prophet Jeremiah, an old man in a grey robe, leans his head on his hand beside a few gold vessels, in deep shadow. Rembrandt van Rijn painted Jeremiah Lamenting the Destruction of Jerusalem in 1630, oil on panel, now in the Rijksmuseum, Amsterdam (SK-A-3276).",
+   "aboutText": "Grief runs through the second verse: “Weeping she hath wept in the night, and her tears are on her cheeks” (Lamentations 1:2).",
+   "aboutQuotes": [
+    "Weeping she hath wept in the night, and her tears are on her cheeks"
    ]
   },
   {
@@ -366,6 +426,11 @@
    "imageSize": [
     3104,
     3710
+   ],
+   "aboutArt": "John raises his arms under a glowing sky, with God the Father above and an eagle at his feet. Saint John the Evangelist on Patmos is by Titian and workshop, c. 1553/1555, oil on canvas, in the National Gallery of Art, Washington (1957.14.6).",
+   "aboutText": "Everything in this Gospel starts from its first verse, “In the beginning was the Word, and the Word was with God, and the Word was God.” (John 1:1).",
+   "aboutQuotes": [
+    "In the beginning was the Word, and the Word was with God, and the Word was God."
    ]
   },
   {
@@ -398,6 +463,12 @@
    "imageSize": [
     2507,
     3400
+   ],
+   "aboutArt": "A saint in a red cloak is borne up through clouds by angels, with a small angel holding a palm below. Sebastiano Ricci's Study for an Apotheosis of a Saint, about 1695, is an oil on canvas in the Cleveland Museum of Art (1980.39).",
+   "aboutText": "In the life of Paul the hermit, Antony sees the death from afar: “he saw amid hosts of angels, amid the choirs of prophets” and “Paul shining white as snow, ascending up on high.” (January 15).",
+   "aboutQuotes": [
+    "he saw amid hosts of angels, amid the choirs of prophets",
+    "Paul shining white as snow, ascending up on high."
    ]
   },
   {
@@ -425,7 +496,12 @@
     "url": "https://commons.wikimedia.org/wiki/Category:Gonzalo_Carrasco",
     "alt": "Job, an old man with a white beard, kneels on straw against a ruined wall, his hands raised and his face turned up under a stormy sunset.",
     "fit": "Job kneeling in prayer, hands raised, under a stormy sunset."
-   }
+   },
+   "aboutArt": "Job, an old man with a white beard, kneels on straw against a ruined wall, his hands raised and his face turned up under a stormy sunset. Job en el estercolero (Job on the Dunghill) is an oil on canvas from 1881 by Gonzalo Carrasco.",
+   "aboutText": "Job speaks plainly to God, asking “I will say to God: Do not condemn me: tell me why thou judgest me so.” (Job 10:2).",
+   "aboutQuotes": [
+    "I will say to God: Do not condemn me: tell me why thou judgest me so."
+   ]
   },
   {
    "workId": "gospel-of-matthew-douay-rheims",
@@ -450,9 +526,15 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg",
     "alt": "Christ sits among kneeling and standing disciples, teaching, while a small angel hovers above.",
     "fit": "The Sermon on the Mount, Matthew 5 to 7.",
-    "credit": "Sold at Sotheby's"
+    "credit": "Sold at Sotheby's",
+    "note": "The cover is after Ricci, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Matthew 5:8, Douay-Rheims"
+   "lineRef": "Matthew 5:8, Douay-Rheims",
+   "aboutArt": "Christ sits among kneeling and standing disciples, teaching, while a small angel hovers above. The Sermon on the Mount, an oil on canvas by Sebastiano Ricci from about 1725, is the subject of this plate.",
+   "aboutText": "Among the beatitudes is this promise: “Blessed are the clean of heart: for they shall see God.” (Matthew 5:8).",
+   "aboutQuotes": [
+    "Blessed are the clean of heart: for they shall see God."
+   ]
   },
   {
    "workId": "acts-douay-rheims",
@@ -479,7 +561,12 @@
     "fit": "Peter freed from prison by the angel, Acts 12.",
     "credit": "Church of San Stae"
    },
-   "lineRef": "Acts 12:7, Douay-Rheims"
+   "lineRef": "Acts 12:7, Douay-Rheims",
+   "aboutArt": "An angel with wide wings bends over Peter, who sits chained in prison and looks up. Sebastiano Ricci painted The Liberation of Saint Peter in 1722 as an oil on canvas, for San Stae, Venice.",
+   "aboutText": "The text tells the moment simply: “And the chains fell off from his hands.” (Acts 12:7).",
+   "aboutQuotes": [
+    "And the chains fell off from his hands."
+   ]
   },
   {
    "workId": "book-of-genesis-douay-rheims",
@@ -508,7 +595,12 @@
     "note": "Photograph by Francesco Bini (Sailko), Wikimedia Commons. The frame is cropped away, the cover shows a detail, the images are resized, glare specks from the gallery lights are retouched out and the tone is lightly brightened. Shared under the same license.",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
    },
-   "lineRef": "Genesis 22:12, Douay-Rheims"
+   "lineRef": "Genesis 22:12, Douay-Rheims",
+   "aboutArt": "Abraham looks up with a knife in his hand while an angel reaches out to stop him and Isaac bows his head. Giovanni Battista Piazzetta's The Sacrifice of Isaac, about 1713 to 1714, oil on canvas, is held by the Museu Nacional d'Art de Catalunya, Barcelona.",
+   "aboutText": "The angel's command reads, “Lay not thy hand upon the boy, neither do thou any thing to him” (Genesis 22:12).",
+   "aboutQuotes": [
+    "Lay not thy hand upon the boy, neither do thou any thing to him"
+   ]
   },
   {
    "workId": "book-of-exodus-douay-rheims",
@@ -536,7 +628,12 @@
     "credit": "Web Gallery of Art",
     "note": "The cover shows a detail, enlarged and lightly sharpened."
    },
-   "lineRef": "Exodus 2:17, Douay-Rheims"
+   "lineRef": "Exodus 2:17, Douay-Rheims",
+   "aboutArt": "Moses swings a staff at shepherds who have driven the daughters of Jethro from the well. Moses Defending the Daughters of Jethro is an oil on canvas by Sebastiano Ricci, made between 1708 and 1711.",
+   "aboutText": "In Madian the story is told in one line, “and Moses arose, and defending the maids, watered their sheep.” (Exodus 2:17).",
+   "aboutQuotes": [
+    "and Moses arose, and defending the maids, watered their sheep."
+   ]
   },
   {
    "workId": "book-of-judges-douay-rheims",
@@ -560,9 +657,15 @@
     "license": "CC0 (The Met Open Access)",
     "url": "https://www.metmuseum.org/art/collection/search/436603",
     "alt": "Samson, his back to us, is overpowered by soldiers while Delilah sits beside him with the shears.",
-    "fit": "Samson betrayed, at the moment his strength is gone."
+    "fit": "Samson betrayed, at the moment his strength is gone.",
+    "note": "The cover is after Guercino, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Judges 16:28, Douay-Rheims"
+   "lineRef": "Judges 16:28, Douay-Rheims",
+   "aboutArt": "Samson, with his back to us, is overpowered by soldiers while Delilah sits beside him with the shears. Guercino (Giovanni Francesco Barbieri) painted Samson Captured by the Philistines in 1619, oil on canvas, and The Metropolitan Museum of Art holds it (1984.459.2).",
+   "aboutText": "Samson prays in his captivity, “O Lord God, remember me, and restore to me now my former strength, O my God” (Judges 16:28).",
+   "aboutQuotes": [
+    "O Lord God, remember me, and restore to me now my former strength, O my God"
+   ]
   },
   {
    "workId": "book-of-tobias-douay-rheims",
@@ -586,9 +689,15 @@
     "license": "CC0 (The Met Open Access)",
     "url": "https://www.metmuseum.org/art/collection/search/437763",
     "alt": "Tobias and the angel Raphael lean over blind Tobit, applying the gall to his eyes.",
-    "fit": "The healing of old Tobit, with the angel beside Tobias."
+    "fit": "The healing of old Tobit, with the angel beside Tobias.",
+    "note": "The cover is after Strozzi, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Tobias 11:15, Douay-Rheims"
+   "lineRef": "Tobias 11:15, Douay-Rheims",
+   "aboutArt": "Tobias and the angel Raphael lean over blind Tobit, applying the gall to his eyes. Bernardo Strozzi made Tobias Curing His Father’s Blindness from 1630 to 1635 in oil on canvas, and it is in The Metropolitan Museum of Art (57.23).",
+   "aboutText": "The cure is told briefly in the book: “And Tobias took hold of it, and drew it from his eyes, and immediately he recovered his sight.” (Tobias 11:15).",
+   "aboutQuotes": [
+    "And Tobias took hold of it, and drew it from his eyes, and immediately he recovered his sight."
+   ]
   },
   {
    "workId": "fourth-book-of-kings-douay-rheims",
@@ -612,9 +721,15 @@
     "license": "CC0 (National Gallery of Art Open Access)",
     "url": "https://www.nga.gov/artworks/41685",
     "alt": "Elijah in white rides a wheel of flame through a glowing sky as Elisha kneels below.",
-    "fit": "Elias taken up before Eliseus."
+    "fit": "Elias taken up before Eliseus.",
+    "note": "The cover is after Angeli, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "4 Kings 2:12, Douay-Rheims"
+   "lineRef": "4 Kings 2:12, Douay-Rheims",
+   "aboutArt": "Elijah in white rides a wheel of flame through a glowing sky as Elisha kneels below. Giuseppe Angeli's Elijah Taken Up in a Chariot of Fire, about 1740 to 1755, oil on canvas, belongs to the National Gallery of Art, Washington (1952.5.70).",
+   "aboutText": "Eliseus cries out as his master departs: “My father, my father, the chariot of Israel, and the driver thereof.” (4 Kings 2:12).",
+   "aboutQuotes": [
+    "My father, my father, the chariot of Israel, and the driver thereof."
+   ]
   },
   {
    "workId": "prophecy-of-daniel-douay-rheims",
@@ -638,9 +753,16 @@
     "license": "CC0 (National Gallery of Art Open Access)",
     "url": "https://www.nga.gov/artworks/50298",
     "alt": "Daniel, hands clasped and eyes raised, sits among lions in a cave.",
-    "fit": "Daniel in the lions’ den."
+    "fit": "Daniel in the lions’ den.",
+    "note": "The cover is after Rubens, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Daniel 6:22, Douay-Rheims"
+   "lineRef": "Daniel 6:22, Douay-Rheims",
+   "aboutArt": "Daniel sits among several lions in a cave, his hands clasped and his eyes lifted upward. Daniel in the Lions’ Den by Peter Paul Rubens, about 1614 to 1616, oil on canvas, National Gallery of Art, Washington, accession 1965.13.1.",
+   "aboutText": "Among the lines of Daniel are “He revealeth deep and hidden things, and knoweth what is in darkness: and light is with him.” (Daniel 2:22) and “For behold our God, whom we worship, is able to save us from the furnace of burning fire” (Daniel 3:17).",
+   "aboutQuotes": [
+    "He revealeth deep and hidden things, and knoweth what is in darkness: and light is with him.",
+    "For behold our God, whom we worship, is able to save us from the furnace of burning fire"
+   ]
   },
   {
    "workId": "prophecy-of-micheas-douay-rheims",
@@ -664,9 +786,15 @@
     "license": "CC0 (National Gallery of Art Open Access)",
     "url": "https://www.nga.gov/artworks/46185",
     "alt": "Mary prays over the newborn Child while shepherds kneel in the dark.",
-    "fit": "The Child born at Bethlehem."
+    "fit": "The Child born at Bethlehem.",
+    "note": "The cover is after Savoldo, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Micheas 5:2, Douay-Rheims"
+   "lineRef": "Micheas 5:2, Douay-Rheims",
+   "aboutArt": "Mary prays over the newborn Child while shepherds kneel around them in the dark. The Adoration of the Shepherds by Giovanni Girolamo Savoldo, 1530s, oil on panel, National Gallery of Art, Washington, accession 1961.9.86.",
+   "aboutText": "A line from Micah looks toward a small place: “art a little one among the thousands of Juda: out of thee shall he come forth unto me that is to be the ruler in Israel” (Micah 5:2).",
+   "aboutQuotes": [
+    "art a little one among the thousands of Juda: out of thee shall he come forth unto me that is to be the ruler in Israel"
+   ]
   },
   {
    "workId": "ecclesiastes-douay-rheims",
@@ -692,7 +820,13 @@
     "alt": "An old man rests his head on his hand beside a skull and an open book.",
     "fit": "An old man meditating on a skull, a meditation on vanity."
    },
-   "lineRef": "Ecclesiastes 1:2, Douay-Rheims"
+   "lineRef": "Ecclesiastes 1:2, Douay-Rheims",
+   "aboutArt": "An old man rests his head on his hand beside a skull and an open book. Saint Jerome by Hendrick ter Brugghen, about 1621, oil on canvas, Cleveland Museum of Art, accession 1977.2.",
+   "aboutText": "Ecclesiastes opens with “Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity.” (Ecclesiastes 1:2) and later adds “Nothing under the sun is new, neither is any man able to say: Behold this is new” (Ecclesiastes 1:10).",
+   "aboutQuotes": [
+    "Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity.",
+    "Nothing under the sun is new, neither is any man able to say: Behold this is new"
+   ]
   },
   {
    "workId": "book-of-wisdom-douay-rheims",
@@ -716,9 +850,15 @@
     "license": "CC0 (National Gallery of Art Open Access)",
     "url": "https://www.nga.gov/artworks/112629",
     "alt": "A bishop in gold vestments bows to the block beneath a stormy sky.",
-    "fit": "The death of a just man in the hand of God."
+    "fit": "The death of a just man in the hand of God.",
+    "note": "The cover is after Preti, made with AI; the plate is the original painting, linked above."
    },
-   "lineRef": "Wisdom 3:1, Douay-Rheims"
+   "lineRef": "Wisdom 3:1, Douay-Rheims",
+   "aboutArt": "A bishop in gold vestments bows toward a block beneath a stormy sky. The Martyrdom of Saint Gennaro by Mattia Preti, about 1685, oil on canvas, National Gallery of Art, Washington, accession 2000.75.1.",
+   "aboutText": "Near the start of the third chapter is this promise: “But the souls of the just are in the hand of God, and the torment of death shall not touch them.” (Wisdom of Solomon 3:1).",
+   "aboutQuotes": [
+    "But the souls of the just are in the hand of God, and the torment of death shall not touch them."
+   ]
   },
   {
    "workId": "corinthians-1-douay-rheims",
@@ -744,7 +884,12 @@
     "alt": "Christ rises over a tomb as an angel in white and armored soldiers reel below.",
     "fit": "Christ the firstfruits of those who sleep."
    },
-   "lineRef": "1 Corinthians 15:20, Douay-Rheims"
+   "lineRef": "1 Corinthians 15:20, Douay-Rheims",
+   "aboutArt": "Christ rises above a tomb while an angel in white and armored soldiers reel below him. The Resurrection by Cecco del Caravaggio (Francesco Buoneri), about 1619 to 1620, oil on canvas, Art Institute of Chicago, accession 1934.390.",
+   "aboutText": "Paul writes of the risen Lord in this way: “But now Christ is risen from the dead, the firstfruits of them that sleep” (1 Corinthians 15:20).",
+   "aboutQuotes": [
+    "But now Christ is risen from the dead, the firstfruits of them that sleep"
+   ]
   },
   {
    "workId": "apocalypse-douay-rheims",
@@ -770,7 +915,12 @@
     "alt": "A woman in rose and blue stands on a crescent moon in a golden sky, with angels beside her.",
     "fit": "The woman clothed with the sun."
    },
-   "lineRef": "Apocalypse 12:1, Douay-Rheims"
+   "lineRef": "Apocalypse 12:1, Douay-Rheims",
+   "aboutArt": "A woman in rose and blue stands on a crescent moon in a golden sky, with angels beside her. The Immaculate Conception by Guido Reni, 1627, oil on canvas, The Metropolitan Museum of Art, accession 59.32.",
+   "aboutText": "In the twelfth chapter the vision reads, “A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars” (Revelation 12:1).",
+   "aboutQuotes": [
+    "A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars"
+   ]
   },
   {
    "workId": "third-book-of-kings-douay-rheims",
@@ -796,7 +946,12 @@
     "alt": "Elijah in blue with a rose mantle rests his head on his hand beside a raven in a rocky cave mouth.",
     "fit": "Elias fed by the raven."
    },
-   "lineRef": "3 Kings 17:6, Douay-Rheims"
+   "lineRef": "3 Kings 17:6, Douay-Rheims",
+   "aboutArt": "Elijah, wearing blue with a rose mantle, rests his head on his hand beside a raven at the mouth of a rocky cave. Elijah Fed by the Raven by Giovanni Girolamo Savoldo, about 1510, oil on panel, National Gallery of Art, Washington, accession 1961.9.35.",
+   "aboutText": "Early in the story the Lord says to Elijah: “And there thou shalt drink of the torrent: and I have commanded the ravens to feed thee there.” (1 Kings 17:4).",
+   "aboutQuotes": [
+    "And there thou shalt drink of the torrent: and I have commanded the ravens to feed thee there."
+   ]
   },
   {
    "workId": "book-of-psalms-douay-rheims",
@@ -823,7 +978,12 @@
     "fit": "David in the Psalms, longing for rest.",
     "corrected": true
    },
-   "lineRef": "Psalm 54:7, Douay-Rheims"
+   "lineRef": "Psalm 54:7, Douay-Rheims",
+   "aboutArt": "King David, in dark robes, sits in profile on a terrace above a mountain landscape. “Oh, that I had wings like a dove” (David) by Frederic Leighton, 1865, oil on canvas, Cleveland Museum of Art, accession 1986.74.",
+   "aboutText": "Psalm 54 gives voice to that longing: “Who will give me wings like a dove, and I will fly and be at rest?” (Psalms 54:7).",
+   "aboutQuotes": [
+    "Who will give me wings like a dove, and I will fly and be at rest?"
+   ]
   },
   {
    "workId": "galatians-douay-rheims",
@@ -849,7 +1009,392 @@
     "alt": "Two apostles in blue and green look out at us, Peter holding keys and Paul a sword and book.",
     "fit": "Peter and Paul together."
    },
-   "lineRef": "Galatians 2:9, Douay-Rheims"
+   "lineRef": "Galatians 2:9, Douay-Rheims",
+   "aboutArt": "Two apostles in blue and green look out toward the viewer, Peter holding keys and Paul holding a sword and a book. Saints Peter and Paul by Bartolomeo Manfredi, 1620s, oil on canvas, The Metropolitan Museum of Art, accession 2023.389.",
+   "aboutText": "From Galatians come two short lines worth keeping: “As it is written: Abraham believed God, and it was reputed to him unto justice.” (Galatians 3:6) and “But when the fulness of the time was come, God sent his Son, made of a woman, made under the law” (Galatians 4:4).",
+   "aboutQuotes": [
+    "As it is written: Abraham believed God, and it was reputed to him unto justice.",
+    "But when the fulness of the time was come, God sent his Son, made of a woman, made under the law"
+   ]
+  },
+  {
+   "workId": "book-of-judith-douay-rheims",
+   "editionId": "ebible-dra-judith",
+   "spineTitle": "The Book of Judith",
+   "titleMain": "The Book of Judith",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "Strengthen me, O Lord God of Israel, and in this hour look on the works of my hands",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "A widow of Bethulia prays for strength, goes out with her maid and saves her people. Gentileschi paints the moment by candlelight, Judith alert and listening, her maid beside her.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Judith and Her Maidservant with the Head of Holofernes",
+    "artist": "Artemisia Gentileschi",
+    "date": "about 1623 to 1625",
+    "medium": "oil on canvas",
+    "holder": "Detroit Institute of Arts",
+    "accession": "Commons file: Artemisia Gentileschi - Judith and Her Maidservant with the Head of Holofernes (Detroit)",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/w/index.php?search=Gentileschi+Judith+and+Her+Maidservant+with+the+Head+of+Holofernes+Detroit&ns6=1",
+    "alt": "Judith in a golden gown holds a sword and raises a hand to shield a candle as her maid kneels beside her.",
+    "fit": "Judith listening in the candlelit tent."
+   },
+   "lineRef": "Judith 13:7, Douay-Rheims",
+   "aboutArt": "Judith, in a golden gown, holds a sword and raises a hand to shield a candle while her maid kneels beside her. Judith and Her Maidservant with the Head of Holofernes by Artemisia Gentileschi, about 1623 to 1625, oil on canvas, Detroit Institute of Arts.",
+   "aboutText": "Her prayer in the book begins, “O Lord God of my father Simeon, who gavest him a sword to execute vengeance against strangers” (Judith 9:2).",
+   "aboutQuotes": [
+    "O Lord God of my father Simeon, who gavest him a sword to execute vengeance against strangers"
+   ]
+  },
+  {
+   "workId": "book-of-deuteronomy-douay-rheims",
+   "editionId": "ebible-dra-deuteronomy",
+   "spineTitle": "The Book of Deuteronomy",
+   "titleMain": "The Book of Deuteronomy",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "Hear, O Israel, the Lord our God is one Lord.",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "Moses’ last words to Israel before the Jordan, repeating the Law. Rembrandt shows him lifting the tablets in both hands.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Moses with the Ten Commandments",
+    "artist": "Rembrandt van Rijn",
+    "date": "1659",
+    "medium": "oil on canvas",
+    "holder": "Gemäldegalerie, Staatliche Museen zu Berlin",
+    "accession": "811",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    "alt": "Moses lifts the stone tablets of the Law overhead in both hands.",
+    "fit": "Moses and the tablets of the Law."
+   },
+   "lineRef": "Deuteronomy 6:4, Douay-Rheims",
+   "aboutArt": "Moses lifts the stone tablets of the Law overhead in both hands. Moses with the Ten Commandments by Rembrandt van Rijn, 1659, oil on canvas, Gemäldegalerie, Staatliche Museen zu Berlin, accession 811.",
+   "aboutText": "Deuteronomy speaks of the tablets directly: “And the Lord gave me two tables of stone written with the finger of God” (Deuteronomy 9:10).",
+   "aboutQuotes": [
+    "And the Lord gave me two tables of stone written with the finger of God"
+   ]
+  },
+  {
+   "workId": "first-book-of-kings-douay-rheims",
+   "editionId": "ebible-dra-kings-1",
+   "spineTitle": "The First Book of Kings",
+   "titleMain": "The First Book of Kings",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "David took his harp, and played with his hand, and Saul was refreshed",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "Samuel, Saul and young David, who plays his harp to calm the troubled king. Rembrandt shows Saul brooding, a spear in his hand, as David plays.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Saul and David",
+    "artist": "Rembrandt van Rijn",
+    "date": "about 1651 to 1658",
+    "medium": "oil on canvas",
+    "holder": "Mauritshuis, The Hague",
+    "accession": "621",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Saul_and_David.jpg",
+    "alt": "King Saul in a gold turban wipes his eye with a curtain while young David plays the harp beside him.",
+    "fit": "David playing for Saul.",
+    "corrected": true,
+    "note": "The cover is after Rembrandt, made with AI; the plate is the original painting, linked above."
+   },
+   "lineRef": "1 Kings 16:23, Douay-Rheims",
+   "aboutArt": "King Saul, in a gold turban, wipes his eye with a curtain while young David plays the harp beside him. Saul and David by Rembrandt van Rijn, about 1651 to 1658, oil on canvas, Mauritshuis, The Hague, accession 621.",
+   "aboutText": "A verse from the first book records, “whensoever the evil spirit from the Lord was upon Saul, David took his harp, and played with his hand, and Saul was refreshed” (1 Samuel 16:23).",
+   "aboutQuotes": [
+    "whensoever the evil spirit from the Lord was upon Saul, David took his harp, and played with his hand, and Saul was refreshed"
+   ]
+  },
+  {
+   "workId": "second-book-of-kings-douay-rheims",
+   "editionId": "ebible-dra-kings-2",
+   "spineTitle": "The Second Book of Kings",
+   "titleMain": "The Second Book of Kings",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "The spirit of the Lord hath spoken by me and his word by my tongue.",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "The reign of David, the psalmist king. Honthorst paints David with his harp, eyes lifted, singing.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "King David Playing the Harp",
+    "artist": "Gerard van Honthorst",
+    "date": "1622",
+    "medium": "oil on canvas",
+    "holder": "Centraal Museum, Utrecht",
+    "accession": "Commons file: Gerard van Honthorst - King David Playing the Harp - Google Art Project",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_King_David_Playing_the_Harp_-_Google_Art_Project.jpg",
+    "alt": "King David in a jeweled turban and ermine looks upward as he plays a harp.",
+    "fit": "David the psalmist at his harp.",
+    "corrected": true
+   },
+   "lineRef": "2 Kings 23:2, Douay-Rheims",
+   "aboutArt": "King David, in a jeweled turban and ermine, looks upward as he plays a harp. King David Playing the Harp by Gerard van Honthorst, 1622, oil on canvas, Centraal Museum, Utrecht.",
+   "aboutText": "Chapter six of this book records, “And David danced with all his might before the Lord: and David was girded with a linen ephod.” (2 Samuel 6:14).",
+   "aboutQuotes": [
+    "And David danced with all his might before the Lord: and David was girded with a linen ephod."
+   ]
+  },
+  {
+   "workId": "first-book-of-paralipomenon-douay-rheims",
+   "editionId": "ebible-dra-paralipomenon-1",
+   "spineTitle": "The First Book of Paralipomenon",
+   "titleMain": "The First Book of Paralipomenon",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "it is better for me to fall into the hands of the Lord, for his mercies are many",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "The chronicle of David’s house, from the genealogies to the preparing of the Temple. De Grebber shows David kneeling in penance while an angel holds the sword.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "King David in Prayer",
+    "artist": "Pieter de Grebber",
+    "date": "about 1635 to 1639",
+    "medium": "oil on canvas",
+    "holder": "Wikimedia Commons",
+    "accession": "Commons file: 5201-king-david-in-prayer-pieter-de-grebber",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:5201-king-david-in-prayer-pieter-de-grebber.jpg",
+    "alt": "King David kneels in prayer in the dark as an angel above him lowers a sword.",
+    "fit": "David in penance.",
+    "note": "The cover is after de Grebber, made with AI; the plate is the original painting, linked above."
+   },
+   "lineRef": "1 Paralipomenon 21:13, Douay-Rheims",
+   "aboutArt": "King David kneels in prayer in the dark while an angel above him lowers a sword. King David in Prayer by Pieter de Grebber, about 1635 to 1639, oil on canvas.",
+   "aboutText": "In the text, David sees “the angel of the Lord standing between heaven and earth, with a drawn sword in his hand, turned against Jerusalem” (1 Chronicles 21:16).",
+   "aboutQuotes": [
+    "the angel of the Lord standing between heaven and earth, with a drawn sword in his hand, turned against Jerusalem"
+   ]
+  },
+  {
+   "workId": "corinthians-2-douay-rheims",
+   "editionId": "ebible-dra-corinthians-2",
+   "spineTitle": "The Second Epistle of St. Paul to the Corinthians",
+   "titleMain": "The Second Epistle of St. Paul to the Corinthians",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "God, who commanded the light to shine out of darkness, hath shined in our hearts",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "Paul writes of his ministry, his sufferings and the light that shines in the heart. Caravaggio paints Saul struck down by the light on the road to Damascus.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Conversion on the Way to Damascus",
+    "artist": "Caravaggio (Michelangelo Merisi)",
+    "date": "1600 to 1601",
+    "medium": "oil on canvas",
+    "holder": "Santa Maria del Popolo, Rome (Cerasi Chapel)",
+    "accession": "Commons file: Conversion on the Way to Damascus-Caravaggio (c.1600-1)",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg",
+    "alt": "Saul lies on his back with arms raised beneath a great horse in a shaft of light.",
+    "fit": "Saul struck by the light."
+   },
+   "lineRef": "2 Corinthians 4:6, Douay-Rheims",
+   "aboutArt": "Saul lies on his back with his arms raised beneath a great horse, in a shaft of light. Conversion on the Way to Damascus by Caravaggio (Michelangelo Merisi), 1600 to 1601, oil on canvas, Santa Maria del Popolo, Rome (Cerasi Chapel).",
+   "aboutText": "Paul speaks of light in this letter: “God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God” (2 Corinthians 4:6).",
+   "aboutQuotes": [
+    "God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God"
+   ]
+  },
+  {
+   "workId": "ephesians-douay-rheims",
+   "editionId": "ebible-dra-ephesians",
+   "spineTitle": "The Epistle to the Ephesians",
+   "titleMain": "The Epistle to the Ephesians",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "I Paul, the prisoner of Jesus Christ, for you Gentiles",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "Paul writes from prison on the mystery of Christ and the unity of the Church. Valentin de Boulogne paints him at his table, pen in hand, in a red mantle.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Saint Paul Writing His Epistles",
+    "artist": "Valentin de Boulogne",
+    "date": "about 1618 to 1620",
+    "medium": "oil on canvas",
+    "holder": "Museum of Fine Arts, Houston",
+    "accession": "BF.1991.4",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+    "alt": "Saint Paul in a red mantle writes at a table covered with books and papers.",
+    "fit": "Paul writing from prison.",
+    "note": "The cover is after Valentin de Boulogne, made with AI; the plate is the original painting, linked above."
+   },
+   "lineRef": "Ephesians 3:1, Douay-Rheims",
+   "aboutArt": "Saint Paul, in a red mantle, writes at a table covered with books and papers. Saint Paul Writing His Epistles by Valentin de Boulogne, about 1618 to 1620, oil on canvas, Museum of Fine Arts, Houston, accession BF.1991.4.",
+   "aboutText": "One verse from the letter reads, “For by grace you are saved through faith, and that not of yourselves, for it is the gift of God” (Ephesians 2:8).",
+   "aboutQuotes": [
+    "For by grace you are saved through faith, and that not of yourselves, for it is the gift of God"
+   ]
+  },
+  {
+   "workId": "thessalonians-1-douay-rheims",
+   "editionId": "ebible-dra-thessalonians-1",
+   "spineTitle": "The First Epistle of St. Paul to the Thessalonians",
+   "titleMain": "The First Epistle of St. Paul to the Thessalonians",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "Always rejoice. Pray without ceasing. In all things give thanks",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "Paul’s earliest letter, to a young church waiting for the Lord’s coming. Batoni paints Paul with the sword and the book, a hand raised.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Saint Paul",
+    "artist": "Pompeo Batoni",
+    "date": "about 1740 to 1743",
+    "medium": "oil on canvas",
+    "holder": "National Trust, Basildon Park",
+    "accession": "266911",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Pompeo_Batoni_%281708-1787%29_-_Saint_Paul_-_266911_-_National_Trust.jpg",
+    "alt": "Saint Paul in a red cloak raises one hand and holds a sword and a book.",
+    "fit": "Paul with the sword and the book.",
+    "note": "The cover is after Batoni, made with AI; the plate is the original painting, linked above."
+   },
+   "lineRef": "1 Thessalonians 5:16-18, Douay-Rheims",
+   "aboutArt": "Saint Paul, in a red cloak, raises one hand and holds a sword and a book. Saint Paul by Pompeo Batoni, about 1740 to 1743, oil on canvas, National Trust, Basildon Park, accession 266911.",
+   "aboutText": "Near the end of the letter the instructions are short: “Wherefore, comfort ye one another with these words.” (1 Thessalonians 4:17) and “For God hath not appointed us unto wrath, but unto the purchasing of salvation by our Lord Jesus Christ” (1 Thessalonians 5:9).",
+   "aboutQuotes": [
+    "Wherefore, comfort ye one another with these words.",
+    "For God hath not appointed us unto wrath, but unto the purchasing of salvation by our Lord Jesus Christ"
+   ]
+  },
+  {
+   "workId": "philemon-douay-rheims",
+   "editionId": "ebible-dra-philemon",
+   "spineTitle": "The Epistle to Philemon",
+   "titleMain": "The Epistle to Philemon",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "Paul an old man, and now a prisoner also of Jesus Christ",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "A short letter from prison asking Philemon to receive his runaway slave Onesimus as a brother. Rembrandt paints the apostle in his cell, pen in hand, light from the window.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Saint Paul in Prison",
+    "artist": "Rembrandt van Rijn",
+    "date": "1627",
+    "medium": "oil on panel",
+    "holder": "Staatsgalerie Stuttgart",
+    "accession": "Commons file: 1627 Rembrandt Paulus im Gefängnis Staatsgalerie Stuttgart",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:1627_Rembrandt_Paulus_im_Gef%C3%A4ngnis_Staatsgalerie_Stuttgart_anagoria.JPG",
+    "alt": "An old Paul sits in a prison cell, a hand to his chin, with an open book on his knee and light at the window.",
+    "fit": "Paul the prisoner, writing."
+   },
+   "lineRef": "Philemon 1:9, Douay-Rheims",
+   "aboutArt": "An old Paul sits in a prison cell with a hand at his chin, an open book on his knee and light at the window. Saint Paul in Prison by Rembrandt van Rijn, 1627, oil on panel, Staatsgalerie Stuttgart.",
+   "aboutText": "Philemon makes its request plainly: “If therefore thou count me a partner, receive him as myself.” (Philemon 1:17).",
+   "aboutQuotes": [
+    "If therefore thou count me a partner, receive him as myself."
+   ]
+  },
+  {
+   "workId": "prophecy-of-osee-douay-rheims",
+   "editionId": "ebible-dra-osee",
+   "spineTitle": "The Prophecy of Osee",
+   "titleMain": "The Prophecy of Osee",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "Return, O Israel, to the Lord thy God",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "A prophet of Israel whose own marriage becomes a picture of God’s faithful love. Rembrandt’s Prodigal Son shows the father’s welcome.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "The Return of the Prodigal Son",
+    "artist": "Rembrandt van Rijn",
+    "date": "about 1668",
+    "medium": "oil on canvas",
+    "holder": "The State Hermitage Museum, Saint Petersburg",
+    "accession": "GE-742",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+    "alt": "An old father in a red cloak lays his hands on the shoulders of his kneeling son.",
+    "fit": "The father’s mercy."
+   },
+   "lineRef": "Osee 14:2, Douay-Rheims",
+   "aboutArt": "An old father in a red cloak lays his hands on the shoulders of his kneeling son. The Return of the Prodigal Son by Rembrandt van Rijn, about 1668, oil on canvas, The State Hermitage Museum, Saint Petersburg, accession GE-742.",
+   "aboutText": "Hosea 11 includes the words “I will draw them with the cords of Adam, with the bands of love” (Hosea 11:4).",
+   "aboutQuotes": [
+    "I will draw them with the cords of Adam, with the bands of love"
+   ]
+  },
+  {
+   "workId": "prophecy-of-joel-douay-rheims",
+   "editionId": "ebible-dra-joel",
+   "spineTitle": "The Prophecy of Joel",
+   "titleMain": "The Prophecy of Joel",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "I will pour out my spirit upon all flesh",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "A prophet of the day of the Lord, who promises that God will pour out his Spirit. Maíno paints Pentecost, the Dove above Mary and the apostles.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Pentecost",
+    "artist": "Juan Bautista Maíno",
+    "date": "1620 to 1625",
+    "medium": "oil on canvas",
+    "holder": "Museo del Prado, Madrid",
+    "accession": "Commons file: Maino Pentecostés, 1620-1625. Museo del Prado",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Maino_Pentecost%C3%A9s%2C_1620-1625._Museo_del_Prado.jpg",
+    "alt": "The Holy Spirit as a dove descends in light over Mary and the apostles.",
+    "fit": "The Spirit poured out at Pentecost."
+   },
+   "lineRef": "Joel 2:28, Douay-Rheims",
+   "aboutArt": "The Holy Spirit, shown as a dove, descends in light over Mary and the apostles. Pentecost by Juan Bautista Maíno, 1620 to 1625, oil on canvas, Museo del Prado, Madrid.",
+   "aboutText": "Joel foretells it this way: “it shall come to pass after this, that I will pour out my spirit upon all flesh” (Joel 2:28).",
+   "aboutQuotes": [
+    "it shall come to pass after this, that I will pour out my spirit upon all flesh"
+   ]
+  },
+  {
+   "workId": "jude-douay-rheims",
+   "editionId": "ebible-dra-jude",
+   "spineTitle": "The Catholic Epistle of St. Jude",
+   "titleMain": "The Catholic Epistle of St. Jude",
+   "titleSub": "Douay-Rheims",
+   "tier": "preview",
+   "line": "contend earnestly for the faith once delivered to the saints",
+   "lineLatin": "",
+   "note": "",
+   "workNote": "A short letter urging believers to hold fast to the faith. Van Dyck paints the apostle Jude Thaddeus, head bowed, with his book.",
+   "textSource": "Douay-Rheims, Challoner revision, from the 1899 American edition as transcribed by eBible.org. Public domain in the USA.",
+   "art": {
+    "title": "Apostle Jude Thaddeus",
+    "artist": "Anthony van Dyck",
+    "date": "17th century",
+    "medium": "oil on canvas",
+    "holder": "Kunsthistorisches Museum, Vienna",
+    "accession": "GG 6809",
+    "license": "Public domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Anthonis_van_Dyck%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Apostel_Judas_Thadd%C3%A4us_-_GG_6809_-_Kunsthistorisches_Museum.jpg",
+    "alt": "The apostle Jude, bearded and thoughtful, looks down holding a book.",
+    "fit": "The apostle Jude."
+   },
+   "lineRef": "Jude 1:3, Douay-Rheims",
+   "aboutArt": "The apostle Jude, bearded and thoughtful, looks down while holding a book. Apostle Jude Thaddeus by Anthony van Dyck, 17th century, oil on canvas, Kunsthistorisches Museum, Vienna, accession GG 6809.",
+   "aboutText": "Jude closes with the words “Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory” (Jude 1:24).",
+   "aboutQuotes": [
+    "Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory"
+   ]
   }
  ]
 }

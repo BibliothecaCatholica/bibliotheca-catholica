@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-lifeofstcolumban0207jona",
+   "url": "https://bibliothecacatholica.com/downloads/epub/jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.fa18ebca74c7.epub"
+  },
+  "fringe": false,
+  "slug": "jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.fa18ebca74c7",
+  "title": "The Life of St. Columban",
+  "author": "Jonas of Bobbio",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-lifeofstcolumban0207jona (data/library.json)",
+  "readGate": "hosted",
+  "workId": "jonas-life-of-st-columban",
+  "editionId": "ia-lifeofstcolumban0207jona",
+  "hostedEditionId": "ia-lifeofstcolumban0207jona",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.fa18ebca74c7.epub",
+    "bytes": 135661,
+    "sha256": "fa18ebca74c722d72526cba7f470e8ed8c27aa7feb7fdea776fef7d25511f16c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.fa18ebca74c7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.fa18ebca74c7.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 135661,
+     "sha256": "fa18ebca74c722d72526cba7f470e8ed8c27aa7feb7fdea776fef7d25511f16c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 533,
+  "batch": "batch-1"
+ },
+ "seq": 572
+}

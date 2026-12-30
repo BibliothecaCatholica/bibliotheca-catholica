@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-53841-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.ba9544fd5c9c.epub"
+  },
+  "fringe": false,
+  "slug": "virgin-saints-and-martyrs-pg-53841-r2.ba9544fd5c9c",
+  "title": "Virgin Saints and Martyrs",
+  "author": "Sabine Baring-Gould",
+  "year": 1901,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-53841-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "virgin-saints-and-martyrs",
+  "editionId": "pg-53841-r2",
+  "hostedEditionId": "pg-53841-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/virgin-saints-and-martyrs-pg-53841-r2.ba9544fd5c9c.epub",
+    "bytes": 595693,
+    "sha256": "ba9544fd5c9c606c724fe6203f668e4b706ddfb9a4380a21a0b5bde46cfa8978",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.ba9544fd5c9c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/virgin-saints-and-martyrs-pg-53841-r2.ba9544fd5c9c.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 595693,
+     "sha256": "ba9544fd5c9c606c724fe6203f668e4b706ddfb9a4380a21a0b5bde46cfa8978",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 687,
+  "batch": "batch-1"
+ },
+ "seq": 726
+}

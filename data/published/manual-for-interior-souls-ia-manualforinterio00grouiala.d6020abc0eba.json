@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-manualforinterio00grouiala",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manual-for-interior-souls-ia-manualforinterio00grouiala.d6020abc0eba.epub"
+  },
+  "fringe": false,
+  "slug": "manual-for-interior-souls-ia-manualforinterio00grouiala.d6020abc0eba",
+  "title": "Manual for Interior Souls",
+  "author": "Jean Nicolas Grou",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-manualforinterio00grouiala (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manual-for-interior-souls",
+  "editionId": "ia-manualforinterio00grouiala",
+  "hostedEditionId": "ia-manualforinterio00grouiala",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manual-for-interior-souls-ia-manualforinterio00grouiala.d6020abc0eba.epub",
+    "bytes": 766096,
+    "sha256": "d6020abc0ebae4bd5276d03ecba7d23f109ccf37bf796eb2af67532c374d8bc4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manual-for-interior-souls-ia-manualforinterio00grouiala.d6020abc0eba.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manual-for-interior-souls-ia-manualforinterio00grouiala.d6020abc0eba.epub",
+    "upload": {
+     "at": "2026-12-29",
+     "batch": "batch-1",
+     "bytes": 766096,
+     "sha256": "d6020abc0ebae4bd5276d03ecba7d23f109ccf37bf796eb2af67532c374d8bc4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 786,
+  "batch": "batch-1"
+ },
+ "seq": 833
+}

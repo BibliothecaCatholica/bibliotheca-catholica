@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-jonas",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-jonas-douay-rheims-ebible-dra-jonas.d3fbfa115231.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-jonas-douay-rheims-ebible-dra-jonas.d3fbfa115231",
+  "title": "The Prophecy of Jonas (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-jonas (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-jonas-douay-rheims",
+  "editionId": "ebible-dra-jonas",
+  "hostedEditionId": "ebible-dra-jonas",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-jonas-douay-rheims-ebible-dra-jonas.d3fbfa115231.epub",
+    "bytes": 51093,
+    "sha256": "d3fbfa115231220595791c3d22b901245764cecadb45d631f8772674a22e44e8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-jonas-douay-rheims-ebible-dra-jonas.d3fbfa115231.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-jonas-douay-rheims-ebible-dra-jonas.d3fbfa115231.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 51093,
+     "sha256": "d3fbfa115231220595791c3d22b901245764cecadb45d631f8772674a22e44e8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 480,
+  "batch": "batch-1"
+ },
+ "seq": 519
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-onchristiandoctr00augu-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/enchiridion-augustine-ia-onchristiandoctr00augu-r2.6b0087a0fd65.epub"
+  },
+  "fringe": false,
+  "slug": "enchiridion-augustine-ia-onchristiandoctr00augu-r2.6b0087a0fd65",
+  "title": "The Enchiridion",
+  "author": "Augustine of Hippo",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-onchristiandoctr00augu-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "enchiridion-augustine",
+  "editionId": "ia-onchristiandoctr00augu-r2",
+  "hostedEditionId": "ia-onchristiandoctr00augu-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/enchiridion-augustine-ia-onchristiandoctr00augu-r2.6b0087a0fd65.epub",
+    "bytes": 240619,
+    "sha256": "6b0087a0fd652238dadb93af1f0e8835c99166e2b1ab85e9b1ae0fa61bd7c6e3",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/enchiridion-augustine-ia-onchristiandoctr00augu-r2.6b0087a0fd65.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/enchiridion-augustine-ia-onchristiandoctr00augu-r2.6b0087a0fd65.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 240619,
+     "sha256": "6b0087a0fd652238dadb93af1f0e8835c99166e2b1ab85e9b1ae0fa61bd7c6e3",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 588,
+  "batch": "batch-1"
+ },
+ "seq": 627
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-samueljohnson00chesuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/samuel-johnson-meynell-ia-samueljohnson00chesuoft.4c652ca91435.epub"
+  },
+  "fringe": false,
+  "slug": "samuel-johnson-meynell-ia-samueljohnson00chesuoft.4c652ca91435",
+  "title": "Samuel Johnson",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-samueljohnson00chesuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "samuel-johnson-meynell",
+  "editionId": "ia-samueljohnson00chesuoft",
+  "hostedEditionId": "ia-samueljohnson00chesuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/samuel-johnson-meynell-ia-samueljohnson00chesuoft.4c652ca91435.epub",
+    "bytes": 530911,
+    "sha256": "4c652ca9143521b7cf7db89a7d64d56d6ba8f746df03feb72c499966bbe0d9f6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/samuel-johnson-meynell-ia-samueljohnson00chesuoft.4c652ca91435.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/samuel-johnson-meynell-ia-samueljohnson00chesuoft.4c652ca91435.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 530911,
+     "sha256": "4c652ca9143521b7cf7db89a7d64d56d6ba8f746df03feb72c499966bbe0d9f6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 669,
+  "batch": "batch-1"
+ },
+ "seq": 708
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-7403-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catherine-letters-pg-7403-r2.11b22d9cf576.epub"
+  },
+  "fringe": false,
+  "slug": "catherine-letters-pg-7403-r2.11b22d9cf576",
+  "title": "Saint Catherine of Siena as Seen in Her Letters",
+  "author": "Catherine of Siena",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-7403-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catherine-letters",
+  "editionId": "pg-7403-r2",
+  "hostedEditionId": "pg-7403-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catherine-letters-pg-7403-r2.11b22d9cf576.epub",
+    "bytes": 876762,
+    "sha256": "11b22d9cf5765addaf9c47e780dfd238c22c802f3459a08ff07ed88769538c04",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catherine-letters-pg-7403-r2.11b22d9cf576.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catherine-letters-pg-7403-r2.11b22d9cf576.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 876762,
+     "sha256": "11b22d9cf5765addaf9c47e780dfd238c22c802f3459a08ff07ed88769538c04",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 727,
+  "batch": "batch-1"
+ },
+ "seq": 766
+}

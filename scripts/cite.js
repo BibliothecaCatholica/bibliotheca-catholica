@@ -171,6 +171,10 @@ function decorate(article,ctx){
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
 function staticPage(){
  var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset;
+ /* the contents column travels with the reader (CSS sticky); it opens with the current chapter in view */
+ var toc=document.querySelector('.ch-toc'),here=toc&&toc.querySelector('a[aria-current="page"]');
+ if(here&&toc.scrollHeight>toc.clientHeight){var tr=toc.getBoundingClientRect(),hr=here.getBoundingClientRect();toc.scrollTop+=hr.top-tr.top-toc.clientHeight/3}
+ art.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
  var tr=d.citeTranslators?d.citeTranslators.split('|'):[];
  decorate(art,{info:function(n){return {author:d.citeAuthor,title:d.citeTitle,translators:tr,part:d.citePart,edition:d.citeEdition,url:SITE+location.pathname+'#reading-p-'+n}}});
 }

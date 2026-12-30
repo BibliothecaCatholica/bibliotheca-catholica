@@ -140,7 +140,7 @@ if __name__ == '__main__':
 class EpubDisplayLayer(unittest.TestCase):
     """The EPUB takes the reader's display layer by default since the batched rebuild of December 20, 2026; BC_EPUB_DISPLAY=0
     turns it off. On, it is byte-identical to the published file."""
-    def build(self, flag, ed='ia-friendshipofchri00bens-nb'):
+    def build(self, flag, ed='ia-friendshipofchri00bens-nb-r2'):
         import os, subprocess, tempfile
         code = ("import sys,json,tempfile,zipfile,re;sys.path.insert(0,'tools');import build_epub as B;from pathlib import Path;"
                 "M=json.load(open('data/epubs.json'))['epubs'];ed=%r;d=Path(tempfile.mkdtemp());r=B.build(M[ed]['work'],ed,d);"

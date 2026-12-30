@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-peter-2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/peter-2-douay-rheims-ebible-dra-peter-2.c53b51151353.epub"
+  },
+  "fringe": false,
+  "slug": "peter-2-douay-rheims-ebible-dra-peter-2.c53b51151353",
+  "title": "The Second Epistle of St. Peter (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-peter-2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "peter-2-douay-rheims",
+  "editionId": "ebible-dra-peter-2",
+  "hostedEditionId": "ebible-dra-peter-2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/peter-2-douay-rheims-ebible-dra-peter-2.c53b51151353.epub",
+    "bytes": 55447,
+    "sha256": "c53b51151353221fec030e9f6130a0d2fe4da2cd5e68edad59e1c4f8cdade3a3",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/peter-2-douay-rheims-ebible-dra-peter-2.c53b51151353.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/peter-2-douay-rheims-ebible-dra-peter-2.c53b51151353.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 55447,
+     "sha256": "c53b51151353221fec030e9f6130a0d2fe4da2cd5e68edad59e1c4f8cdade3a3",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 487,
+  "batch": "batch-1"
+ },
+ "seq": 526
+}

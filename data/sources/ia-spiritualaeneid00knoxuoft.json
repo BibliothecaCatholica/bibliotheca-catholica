@@ -1,0 +1,2518 @@
+{
+ "id": "ia-spiritualaeneid00knoxuoft",
+ "kind": "ocr-transcription",
+ "title": "A Spiritual Aeneid",
+ "author": "Ronald Knox",
+ "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "spiritualaeneid00knoxuoft",
+   "url": "https://archive.org/details/spiritualaeneid00knoxuoft",
+   "year": 1918,
+   "publisher": "London, Longmans",
+   "ocr": "spiritualaeneid00knoxuoft_djvu.xml",
+   "ocrSha256": "1beff7788888c9e08d3828c4b0bcc9b5eaf90d651f27359d1cb124442a2e0caa",
+   "leaves": [
+    0,
+    283
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 8169,
+     "tesseract": 370
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (370 of 8539 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 69980,
+ "unknownWords": 575,
+ "readRate": 0.9918,
+ "flaggedBlocks": 239,
+ "flagged": [
+  {
+   "block": 7,
+   "words": [
+    "Expectabat",
+    "habcntem",
+    "cuius",
+    "conditor"
+   ]
+  },
+  {
+   "block": 16,
+   "words": [
+    "Ebury"
+   ]
+  },
+  {
+   "block": 20,
+   "words": [
+    "Confessio."
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "paterentur",
+    "Auspiciis,",
+    "Trojanam",
+    "colerem."
+   ]
+  },
+  {
+   "block": 26,
+   "words": [
+    "Ausonium,",
+    "quaerere",
+    "Thybrim;"
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "Italiam"
+   ]
+  },
+  {
+   "block": 34,
+   "words": [
+    "daemonological"
+   ]
+  },
+  {
+   "block": 36,
+   "words": [
+    "memorising"
+   ]
+  },
+  {
+   "block": 37,
+   "words": [
+    "Ext",
+    "Bentinck,"
+   ]
+  },
+  {
+   "block": 41,
+   "words": [
+    "referendum"
+   ]
+  },
+  {
+   "block": 42,
+   "words": [
+    "Rupprecht",
+    "Catonic"
+   ]
+  },
+  {
+   "block": 43,
+   "words": [
+    "Berkeleian"
+   ]
+  },
+  {
+   "block": 44,
+   "words": [
+    "Ronnie"
+   ]
+  },
+  {
+   "block": 49,
+   "words": [
+    "Cruttwell,"
+   ]
+  },
+  {
+   "block": 50,
+   "words": [
+    "Manx",
+    "Phenodore"
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Latinize"
+   ]
+  },
+  {
+   "block": 55,
+   "words": [
+    "vocamur:"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "parta",
+    "aequor",
+    "arandum,",
+    "Arva",
+    "Ausoniae",
+    "cedentia",
+    "Quaerenda."
+   ]
+  },
+  {
+   "block": 58,
+   "words": [
+    "Shane"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "osition."
+   ]
+  },
+  {
+   "block": 64,
+   "words": [
+    "parct",
+    "aequus",
+    "Juppiter,",
+    "gurgite",
+    "vasto;"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "Mobraism"
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "Benedic",
+    "Selwyn."
+   ]
+  },
+  {
+   "block": 75,
+   "words": [
+    "litmus"
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "Bowlby,",
+    "Kinnaird",
+    "Walsham"
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "canard."
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "housemasters"
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "verifiable",
+    "Pascendi",
+    "Gregis"
+   ]
+  },
+  {
+   "block": 82,
+   "words": [
+    "Trojaque",
+    "Priamique",
+    "arx"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "moenia",
+    "fessis",
+    "niansuram",
+    "Trojae",
+    "Pergama,",
+    "relliquias",
+    "Danaum"
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "sequimur?",
+    "quove"
+   ]
+  },
+  {
+   "block": 86,
+   "words": [
+    "augurium,",
+    "illabere"
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "Pinchard"
+   ]
+  },
+  {
+   "block": 97,
+   "words": [
+    "Zanzibar",
+    "cassowary,",
+    "Zanzibar,",
+    "furoris"
+   ]
+  },
+  {
+   "block": 99,
+   "words": [
+    "Saevis,",
+    "Trojane^",
+    "periclis",
+    "meritosque",
+    "novamus"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "busiest",
+    "\"beano,\"",
+    "oppidans"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "Ehrenbreitstein",
+    "Arenberg.",
+    "Jesuitenkirche"
+   ]
+  },
+  {
+   "block": 108,
+   "words": [
+    "angustia,",
+    "Cuius",
+    "nece",
+    "Salvemur"
+   ]
+  },
+  {
+   "block": 111,
+   "words": [
+    "Prosit,"
+   ]
+  },
+  {
+   "block": 119,
+   "words": [
+    "scurriUty",
+    "fulsere",
+    "candidi"
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "Clifton,",
+    "Rossall,"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "Devorguilla,"
+   ]
+  },
+  {
+   "block": 127,
+   "words": [
+    "cenaeque"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "Southam,",
+    "Banbury."
+   ]
+  },
+  {
+   "block": 130,
+   "words": [
+    "Hf",
+    "hke.",
+    "Legge,"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Martindale."
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "McTaggart",
+    "Pelion"
+   ]
+  },
+  {
+   "block": 139,
+   "words": [
+    "Defessi",
+    "Aeneadae,",
+    "proxima",
+    "litora.",
+    "Contendunt",
+    "Libyae",
+    "vertuntur"
+   ]
+  },
+  {
+   "block": 140,
+   "words": [
+    "BaUiol"
+   ]
+  },
+  {
+   "block": 141,
+   "words": [
+    "Jowettian"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "oubliettes,"
+   ]
+  },
+  {
+   "block": 146,
+   "words": [
+    "proxima"
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "Rawlinson",
+    "Rossall.",
+    "Rawlinson),"
+   ]
+  },
+  {
+   "block": 150,
+   "words": [
+    "fulminates",
+    "Uniat",
+    "Tolentino.",
+    "Babuino,"
+   ]
+  },
+  {
+   "block": 151,
+   "words": [
+    "Urquhart,"
+   ]
+  },
+  {
+   "block": 153,
+   "words": [
+    "fraternizing"
+   ]
+  },
+  {
+   "block": 154,
+   "words": [
+    "Baslow",
+    "marquees",
+    "fraternizing",
+    "Mirfield"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "partizanship"
+   ]
+  },
+  {
+   "block": 156,
+   "words": [
+    "Rossall",
+    "Rossall"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Caldey,",
+    "Notissima",
+    "fama",
+    "Caldey",
+    "monotonies",
+    "Rawlinson",
+    "quint"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "Caldey",
+    "Caldey;",
+    "Caldey",
+    "dubitable",
+    "Caldey"
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "Shuttleworth)",
+    "Hugessen,",
+    "Mirfield"
+   ]
+  },
+  {
+   "block": 165,
+   "words": [
+    "Maximalist"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "shadowily"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "(experto",
+    "crede)",
+    "Harscamp"
+   ]
+  },
+  {
+   "block": 170,
+   "words": [
+    "inceptae",
+    "niolior",
+    "Pergameamque",
+    "voco,",
+    "cognomine",
+    "gentem",
+    "Hortor",
+    "aicemque"
+   ],
+   "n": 10
+  },
+  {
+   "block": 171,
+   "words": [
+    "Lyme"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "Darwell"
+   ]
+  },
+  {
+   "block": 174,
+   "words": [
+    "patriae"
+   ]
+  },
+  {
+   "block": 175,
+   "words": [
+    "Tiddy,"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Ollard",
+    "Rawlinson",
+    "symposia"
+   ]
+  },
+  {
+   "block": 177,
+   "words": [
+    "WilHams,"
+   ]
+  },
+  {
+   "block": 178,
+   "words": [
+    "Thumbledom,",
+    "unctimonious.\""
+   ]
+  },
+  {
+   "block": 179,
+   "words": [
+    "Marson",
+    "brochure"
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "Buddhe"
+   ]
+  },
+  {
+   "block": 182,
+   "words": [
+    "legalistic"
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "vatum",
+    "ignarae",
+    "modernizing"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "Caldey",
+    "Caldey",
+    "Caldey",
+    "Hickleton,"
+   ]
+  },
+  {
+   "block": 190,
+   "words": [
+    "Pomeroy,",
+    "Caldey"
+   ]
+  },
+  {
+   "block": 192,
+   "words": [
+    "compos,"
+   ]
+  },
+  {
+   "block": 194,
+   "words": [
+    "Karthaginis",
+    "pulchramque",
+    "uxorius",
+    "Exstruis,",
+    "rerumque",
+    "oblite"
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "export"
+   ]
+  },
+  {
+   "block": 201,
+   "words": [
+    "Bursary,",
+    "Fulsere",
+    "candidi"
+   ]
+  },
+  {
+   "block": 203,
+   "words": [
+    "Tanquerey's"
+   ]
+  },
+  {
+   "block": 204,
+   "words": [
+    "Zualdi;"
+   ]
+  },
+  {
+   "block": 205,
+   "words": [
+    "Caldey,",
+    "Baverstock",
+    "Hinton",
+    "Martell"
+   ]
+  },
+  {
+   "block": 206,
+   "words": [
+    "Howell,",
+    "tenterhooks"
+   ]
+  },
+  {
+   "block": 207,
+   "words": [
+    "AngHcan"
+   ]
+  },
+  {
+   "block": 209,
+   "words": [
+    "Rawlinson,"
+   ]
+  },
+  {
+   "block": 210,
+   "words": [
+    "Zimri",
+    "Caldey",
+    "excised"
+   ]
+  },
+  {
+   "block": 211,
+   "words": [
+    "modernizing",
+    "castigatus",
+    "unguem,",
+    "critick",
+    "roar'd,",
+    "temp'ring"
+   ]
+  },
+  {
+   "block": 213,
+   "words": [
+    "Varsity^"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "Rashdall"
+   ]
+  },
+  {
+   "block": 216,
+   "words": [
+    "Caldey,",
+    "landslip"
+   ]
+  },
+  {
+   "block": 218,
+   "words": [
+    "Ronnie"
+   ]
+  },
+  {
+   "block": 220,
+   "words": [
+    "Ilaliam,",
+    "propinquam,",
+    "Vicinosque",
+    "ignare",
+    "invadcic",
+    "longis",
+    "dividit",
+    "invia"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "unda",
+    "supervenit"
+   ]
+  },
+  {
+   "block": 226,
+   "words": [
+    "Stawell,",
+    "Stawell"
+   ]
+  },
+  {
+   "block": 236,
+   "words": [
+    "Inconsulti",
+    "abeunt^",
+    "sedemque",
+    "odere",
+    "Sibyllae."
+   ]
+  },
+  {
+   "block": 241,
+   "words": [
+    "Hnarem,"
+   ]
+  },
+  {
+   "block": 244,
+   "words": [
+    "Hongree,",
+    "Chassoores,"
+   ]
+  },
+  {
+   "block": 246,
+   "words": [
+    "Mahree"
+   ]
+  },
+  {
+   "block": 247,
+   "words": [
+    "Mahree"
+   ]
+  },
+  {
+   "block": 248,
+   "words": [
+    "Faithorn"
+   ]
+  },
+  {
+   "block": 249,
+   "words": [
+    "Wolverton,"
+   ]
+  },
+  {
+   "block": 250,
+   "words": [
+    "Mirfield,",
+    "Spens,"
+   ]
+  },
+  {
+   "block": 251,
+   "words": [
+    "Philbeach"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "vociferans",
+    "strictumque",
+    "coriiscat",
+    "Mucronem,"
+   ]
+  },
+  {
+   "block": 258,
+   "words": [
+    "Mackay's",
+    "Miers,",
+    "Miers'"
+   ]
+  },
+  {
+   "block": 259,
+   "words": [
+    "Bovey",
+    "Bovey",
+    "Middlecot,"
+   ]
+  },
+  {
+   "block": 261,
+   "words": [
+    "standardize",
+    "hallmark",
+    "brochure,"
+   ]
+  },
+  {
+   "block": 263,
+   "words": [
+    "botched",
+    "Hturgical"
+   ]
+  },
+  {
+   "block": 264,
+   "words": [
+    "Procrustean"
+   ]
+  },
+  {
+   "block": 271,
+   "words": [
+    "incepti^",
+    "htcisque:",
+    "suosgue",
+    "Mutatae",
+    "agnosctmt^",
+    "exctissaque"
+   ]
+  },
+  {
+   "block": 272,
+   "words": [
+    "Tavy,"
+   ]
+  },
+  {
+   "block": 273,
+   "words": [
+    "Romanophil"
+   ]
+  },
+  {
+   "block": 275,
+   "words": [
+    "Corringham"
+   ]
+  },
+  {
+   "block": 277,
+   "words": [
+    "quisque",
+    "timebat,",
+    "exitium",
+    "£ulere."
+   ]
+  },
+  {
+   "block": 279,
+   "words": [
+    "Howell",
+    "Howell;",
+    "Mirfield),"
+   ]
+  },
+  {
+   "block": 281,
+   "words": [
+    "Rawlinson."
+   ]
+  },
+  {
+   "block": 282,
+   "words": [
+    "Rawlinson,",
+    "deliveries."
+   ]
+  },
+  {
+   "block": 284,
+   "words": [
+    "pulverize"
+   ]
+  },
+  {
+   "block": 285,
+   "words": [
+    "nee",
+    "taha",
+    "UHxes;"
+   ]
+  },
+  {
+   "block": 291,
+   "words": [
+    "Constitit,",
+    "lacrimans",
+    "\"Achate,",
+    "nomeyique",
+    "decusque",
+    "gessimus"
+   ]
+  },
+  {
+   "block": 292,
+   "words": [
+    "Uganda",
+    "Mombasa",
+    "Zanzibar",
+    "Mombasa"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "Zanzibar,",
+    "Urbi",
+    "Orhi,"
+   ]
+  },
+  {
+   "block": 294,
+   "words": [
+    "Corringham",
+    "Sanday"
+   ]
+  },
+  {
+   "block": 296,
+   "words": [
+    "superque",
+    "excidia,",
+    "captae",
+    "superavimus",
+    "urbi",
+    "SiCy",
+    "affaii"
+   ]
+  },
+  {
+   "block": 297,
+   "words": [
+    "Caldey,"
+   ]
+  },
+  {
+   "block": 298,
+   "words": [
+    "Remo,"
+   ]
+  },
+  {
+   "block": 299,
+   "words": [
+    "Remo"
+   ]
+  },
+  {
+   "block": 301,
+   "words": [
+    "Bebb,"
+   ]
+  },
+  {
+   "block": 302,
+   "words": [
+    "Cranborne",
+    "Miers,",
+    "Ahitophell",
+    "Middlecot,"
+   ]
+  },
+  {
+   "block": 303,
+   "words": [
+    "tetragamy"
+   ]
+  },
+  {
+   "block": 310,
+   "words": [
+    "skit.\""
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "Maturin,",
+    "Maturin",
+    "Martindale.",
+    "Urquhart's",
+    "Raper's;",
+    "Urquhart"
+   ]
+  },
+  {
+   "block": 317,
+   "words": [
+    "moveor;",
+    "speravimus"
+   ]
+  },
+  {
+   "block": 318,
+   "words": [
+    "Stroud.",
+    "casualty"
+   ]
+  },
+  {
+   "block": 320,
+   "words": [
+    "Stroud"
+   ]
+  },
+  {
+   "block": 322,
+   "words": [
+    "internment"
+   ]
+  },
+  {
+   "block": 324,
+   "words": [
+    "Ludlow,",
+    "maximizers"
+   ]
+  },
+  {
+   "block": 327,
+   "words": [
+    "commercia",
+    "tsta"
+   ]
+  },
+  {
+   "block": 329,
+   "words": [
+    "Darwell",
+    "pretermit",
+    "Papalizing"
+   ]
+  },
+  {
+   "block": 330,
+   "words": [
+    "Camberley,",
+    "Frensham,",
+    "Churn,",
+    "Grantham,"
+   ]
+  },
+  {
+   "block": 333,
+   "words": [
+    "licuit",
+    "Italos^",
+    "fataliaqice",
+    "arva."
+   ]
+  },
+  {
+   "block": 334,
+   "words": [
+    "Ansonium,",
+    "quaerere",
+    "Thybrim:"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "Alington,"
+   ]
+  },
+  {
+   "block": 341,
+   "words": [
+    "Alington",
+    "Howell"
+   ]
+  },
+  {
+   "block": 342,
+   "words": [
+    "Alington"
+   ]
+  },
+  {
+   "block": 343,
+   "words": [
+    "Albemarle",
+    "Mackay",
+    "Howell"
+   ]
+  },
+  {
+   "block": 344,
+   "words": [
+    "ophil"
+   ]
+  },
+  {
+   "block": 345,
+   "words": [
+    "Mackay"
+   ]
+  },
+  {
+   "block": 349,
+   "words": [
+    "brochure"
+   ]
+  },
+  {
+   "block": 353,
+   "words": [
+    "barrage"
+   ]
+  },
+  {
+   "block": 356,
+   "words": [
+    "puppesque",
+    "pubesque",
+    "pleno",
+    "siibit",
+    "velo."
+   ]
+  },
+  {
+   "block": 357,
+   "words": [
+    "gressum."
+   ]
+  },
+  {
+   "block": 359,
+   "words": [
+    "ardet",
+    "Ucalegon,"
+   ]
+  },
+  {
+   "block": 361,
+   "words": [
+    "Dardanelles"
+   ]
+  },
+  {
+   "block": 363,
+   "words": [
+    "quafnquam",
+    "meminisse",
+    "horret,"
+   ]
+  },
+  {
+   "block": 364,
+   "words": [
+    "adactum:",
+    "neosacerdos."
+   ]
+  },
+  {
+   "block": 365,
+   "words": [
+    "Howell's"
+   ]
+  },
+  {
+   "block": 366,
+   "words": [
+    "Alington",
+    "Alington,"
+   ]
+  },
+  {
+   "block": 367,
+   "words": [
+    "cojSvenanted"
+   ]
+  },
+  {
+   "block": 368,
+   "words": [
+    "Hickleton;",
+    "ferraiuolo,",
+    "Martindale."
+   ]
+  },
+  {
+   "block": 369,
+   "words": [
+    "Hickleton",
+    "Hickleton,"
+   ]
+  },
+  {
+   "block": 370,
+   "words": [
+    "Martindale"
+   ]
+  },
+  {
+   "block": 371,
+   "words": [
+    "Howell,",
+    "Hickleton"
+   ]
+  },
+  {
+   "block": 374,
+   "words": [
+    "Kington,"
+   ]
+  },
+  {
+   "block": 376,
+   "words": [
+    "Littledale",
+    "Denny",
+    "Darwell"
+   ]
+  },
+  {
+   "block": 377,
+   "words": [
+    "correlate"
+   ]
+  },
+  {
+   "block": 378,
+   "words": [
+    "Hooge",
+    "Suvla"
+   ]
+  },
+  {
+   "block": 379,
+   "words": [
+    "Kington"
+   ]
+  },
+  {
+   "block": 381,
+   "words": [
+    "Martindale)",
+    "Caldey,",
+    "Urquhart,"
+   ]
+  },
+  {
+   "block": 382,
+   "words": [
+    "forkmaii,",
+    "moenia",
+    "surgunt!"
+   ]
+  },
+  {
+   "block": 383,
+   "words": [
+    "Mackay,",
+    "Kilburn,",
+    "Froyle,"
+   ]
+  },
+  {
+   "block": 385,
+   "words": [
+    "Ardet",
+    "dulcesque",
+    "lelinquere",
+    "Attonitus",
+    "monitu."
+   ]
+  },
+  {
+   "block": 386,
+   "words": [
+    "Alington"
+   ]
+  },
+  {
+   "block": 388,
+   "words": [
+    "hektograph;"
+   ]
+  },
+  {
+   "block": 389,
+   "words": [
+    "symposia"
+   ]
+  },
+  {
+   "block": 390,
+   "words": [
+    "pedagogic",
+    "hektograph,",
+    "auditions",
+    "argot,"
+   ]
+  },
+  {
+   "block": 391,
+   "words": [
+    "Martindale",
+    "busiest.",
+    "briefless:",
+    "boneless"
+   ]
+  },
+  {
+   "block": 392,
+   "words": [
+    "Alington",
+    "Celestino",
+    "Salopians,"
+   ]
+  },
+  {
+   "block": 393,
+   "words": [
+    "AHngton",
+    "Alington's"
+   ]
+  },
+  {
+   "block": 394,
+   "words": [
+    "invigilating",
+    "Expecta",
+    "confortetur",
+    "eges/'",
+    "Spera",
+    "bonitatem,",
+    "divitiis",
+    "eius,'*"
+   ]
+  },
+  {
+   "block": 395,
+   "words": [
+    "Lollardy",
+    "Portroyalists,",
+    "Balleine's"
+   ]
+  },
+  {
+   "block": 402,
+   "words": [
+    "inimica",
+    "extre"
+   ]
+  },
+  {
+   "block": 403,
+   "words": [
+    "Martindale"
+   ]
+  },
+  {
+   "block": 404,
+   "words": [
+    "Howell,"
+   ]
+  },
+  {
+   "block": 405,
+   "words": [
+    "Alington,",
+    "Headmastership"
+   ]
+  },
+  {
+   "block": 406,
+   "words": [
+    "orant,",
+    "taedet",
+    "pelagi",
+    "perferre"
+   ]
+  },
+  {
+   "block": 409,
+   "words": [
+    "ullae",
+    "caelum"
+   ]
+  },
+  {
+   "block": 412,
+   "words": [
+    "vatum",
+    "ignarae",
+    "vota",
+    "furentem,",
+    "delubra"
+   ]
+  },
+  {
+   "block": 413,
+   "words": [
+    "Ebury"
+   ]
+  },
+  {
+   "block": 415,
+   "words": [
+    "Howell",
+    "Haggerston),",
+    "Howell's",
+    "Ebury"
+   ]
+  },
+  {
+   "block": 419,
+   "words": [
+    "Shane"
+   ]
+  },
+  {
+   "block": 420,
+   "words": [
+    "Martindale"
+   ]
+  },
+  {
+   "block": 421,
+   "words": [
+    "fatisque",
+    "vocaniia"
+   ]
+  },
+  {
+   "block": 423,
+   "words": [
+    "Juppiter"
+   ]
+  },
+  {
+   "block": 424,
+   "words": [
+    "conversague"
+   ]
+  },
+  {
+   "block": 427,
+   "words": [
+    "Mirfield,"
+   ]
+  },
+  {
+   "block": 428,
+   "words": [
+    "Kut,"
+   ]
+  },
+  {
+   "block": 429,
+   "words": [
+    "footfalls,"
+   ]
+  },
+  {
+   "block": 430,
+   "words": [
+    "AUngtons"
+   ]
+  },
+  {
+   "block": 431,
+   "words": [
+    "Woodchester",
+    "Vauxhall,"
+   ]
+  },
+  {
+   "block": 433,
+   "words": [
+    "Saevo",
+    "scopulo",
+    "revulsus,",
+    "Amissis",
+    "debilis",
+    "Irrisam",
+    "ratem",
+    "Seigestus"
+   ]
+  },
+  {
+   "block": 434,
+   "words": [
+    "subit"
+   ]
+  },
+  {
+   "block": 435,
+   "words": [
+    "(imreclaimably",
+    "Caldey."
+   ]
+  },
+  {
+   "block": 439,
+   "words": [
+    "ultramontane"
+   ]
+  },
+  {
+   "block": 441,
+   "words": [
+    "evaluate",
+    "optantibus",
+    "aetas",
+    "auxiliumque"
+   ]
+  },
+  {
+   "block": 445,
+   "words": [
+    "Martindale"
+   ]
+  },
+  {
+   "block": 446,
+   "words": [
+    "Italiae",
+    "sugientis",
+    "prendimus"
+   ]
+  },
+  {
+   "block": 449,
+   "words": [
+    "laetata",
+    "profectione",
+    "incuhuit"
+   ]
+  },
+  {
+   "block": 452,
+   "words": [
+    "amissos",
+    "Graios"
+   ]
+  },
+  {
+   "block": 458,
+   "words": [
+    "propriae",
+    "Dardadus",
+    "o*'tus;"
+   ]
+  },
+  {
+   "block": 463,
+   "words": [
+    "Lmmotamgue",
+    "conteminere",
+    "regeingue",
+    "foederd",
+    "laxas",
+    "sciret",
+    "jussus",
+    "habenas."
+   ]
+  },
+  {
+   "block": 464,
+   "words": [
+    "tranquilUtatem"
+   ]
+  },
+  {
+   "block": 465,
+   "words": [
+    "parta",
+    "omiiisque"
+   ]
+  },
+  {
+   "block": 466,
+   "words": [
+    "Septenique",
+    "niuro",
+    "circumdedit"
+   ]
+  },
+  {
+   "block": 472,
+   "words": [
+    "partizan",
+    "Ittus",
+    "innocuum,",
+    "auramque",
+    "undamque",
+    "patentem."
+   ]
+  },
+  {
+   "block": 474,
+   "words": [
+    "Eccenovafacio"
+   ]
+  },
+  {
+   "block": 476,
+   "words": [
+    "Abitofhell"
+   ]
+  },
+  {
+   "block": 478,
+   "words": [
+    "Alington,"
+   ]
+  },
+  {
+   "block": 479,
+   "words": [
+    "sq."
+   ]
+  },
+  {
+   "block": 482,
+   "words": [
+    "sq."
+   ]
+  },
+  {
+   "block": 483,
+   "words": [
+    "Baslow,",
+    "Baver",
+    "Beanoes,\""
+   ]
+  },
+  {
+   "block": 486,
+   "words": [
+    "Bowlby,"
+   ]
+  },
+  {
+   "block": 487,
+   "words": [
+    "Buddhe",
+    "Cabrol,",
+    "Caldey"
+   ]
+  },
+  {
+   "block": 489,
+   "words": [
+    "sq."
+   ]
+  },
+  {
+   "block": 494,
+   "words": [
+    "Corringham",
+    "Cranborne,"
+   ]
+  },
+  {
+   "block": 496,
+   "words": [
+    "sq.,",
+    "Faithorn,",
+    "Hickleton,",
+    "Hongree,",
+    "Chassoores,",
+    "Howell,",
+    "Hugessen,"
+   ]
+  },
+  {
+   "block": 500,
+   "words": [
+    "Shane,",
+    "sq.",
+    "Lyme",
+    "Mackay,",
+    "Marson,",
+    "Martindale,",
+    "Maturin,",
+    "Maximizers"
+   ],
+   "n": 11
+  },
+  {
+   "block": 501,
+   "words": [
+    "Mombasa,",
+    "sq."
+   ]
+  },
+  {
+   "block": 502,
+   "words": [
+    "(Stroud),"
+   ]
+  },
+  {
+   "block": 509,
+   "words": [
+    "Quarant'",
+    "Rashdall,",
+    "Rawlinson,"
+   ]
+  },
+  {
+   "block": 511,
+   "words": [
+    "sq."
+   ]
+  },
+  {
+   "block": 512,
+   "words": [
+    "Sanday,",
+    "Remo"
+   ]
+  },
+  {
+   "block": 513,
+   "words": [
+    "Capt.",
+    "Selwyn,",
+    "Shuttleworth,",
+    "Solipsism,",
+    "Virgilianae,",
+    "Spens,",
+    "Stawell,",
+    "Darwell,"
+   ],
+   "n": 9
+  },
+  {
+   "block": 515,
+   "words": [
+    "Tanquerey's",
+    "Tiddy,",
+    "Uganda,",
+    "sq.",
+    "Urquhart,",
+    "Wakeman's",
+    "Zanzibar,"
+   ]
+  },
+  {
+   "block": 516,
+   "words": [
+    "Zimri,",
+    "Zualdi,"
+   ]
+  }
+ ],
+ "corrections": 147,
+ "correctionList": [
+  {
+   "ocr": "hnger",
+   "reading": "linger"
+  },
+  {
+   "ocr": "joiirney",
+   "reading": "journey"
+  },
+  {
+   "ocr": "humihation",
+   "reading": "humiliation"
+  },
+  {
+   "ocr": "behef",
+   "reading": "belief"
+  },
+  {
+   "ocr": "behefs",
+   "reading": "beliefs"
+  },
+  {
+   "ocr": "soimding",
+   "reading": "sounding"
+  },
+  {
+   "ocr": "Blaize",
+   "reading": "Blaze"
+  },
+  {
+   "ocr": "wliich",
+   "reading": "which"
+  },
+  {
+   "ocr": "shpped",
+   "reading": "slipped"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "Enghshmen",
+   "reading": "Englishmen"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "rari",
+   "reading": "ran"
+  },
+  {
+   "ocr": "shpped",
+   "reading": "slipped"
+  },
+  {
+   "ocr": "imderstood",
+   "reading": "understood"
+  },
+  {
+   "ocr": "responsibihty",
+   "reading": "responsibility"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "possibihty",
+   "reading": "possibility"
+  },
+  {
+   "ocr": "behever",
+   "reading": "believer"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "rituahstic",
+   "reading": "ritualistic"
+  },
+  {
+   "ocr": "Himdred",
+   "reading": "Hundred"
+  },
+  {
+   "ocr": "Simday",
+   "reading": "Sunday"
+  },
+  {
+   "ocr": "commimicate",
+   "reading": "communicate"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "imderstood",
+   "reading": "understood"
+  },
+  {
+   "ocr": "imphes",
+   "reading": "implies"
+  },
+  {
+   "ocr": "Sociahsm",
+   "reading": "Socialism"
+  },
+  {
+   "ocr": "pubhc",
+   "reading": "public"
+  },
+  {
+   "ocr": "Rituahsts",
+   "reading": "Ritualists"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "Caird",
+   "reading": "Card"
+  },
+  {
+   "ocr": "hved",
+   "reading": "lived"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "httle",
+   "reading": "little"
+  },
+  {
+   "ocr": "feehng",
+   "reading": "feeling"
+  },
+  {
+   "ocr": "unwiUingly",
+   "reading": "unwillingly"
+  },
+  {
+   "ocr": "Hned",
+   "reading": "Hued"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "hstened",
+   "reading": "listened"
+  },
+  {
+   "ocr": "Imperiahst",
+   "reading": "Imperialist"
+  },
+  {
+   "ocr": "volimteer",
+   "reading": "volunteer"
+  },
+  {
+   "ocr": "fevv",
+   "reading": "few"
+  },
+  {
+   "ocr": "hohday",
+   "reading": "holiday"
+  },
+  {
+   "ocr": "imruly",
+   "reading": "unruly"
+  },
+  {
+   "ocr": "commimity",
+   "reading": "community"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "businesshke",
+   "reading": "businesslike"
+  },
+  {
+   "ocr": "feehngs",
+   "reading": "feelings"
+  },
+  {
+   "ocr": "Scxt",
+   "reading": "Sext"
+  },
+  {
+   "ocr": "imphes",
+   "reading": "implies"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "imsatisfied",
+   "reading": "unsatisfied"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "obhgation",
+   "reading": "obligation"
+  },
+  {
+   "ocr": "evangehcal",
+   "reading": "evangelical"
+  },
+  {
+   "ocr": "tihi",
+   "reading": "tibi"
+  },
+  {
+   "ocr": "estabhshment",
+   "reading": "establishment"
+  },
+  {
+   "ocr": "WiUiam",
+   "reading": "William"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "modem",
+   "reading": "modern"
+  },
+  {
+   "ocr": "infaUible",
+   "reading": "infallible"
+  },
+  {
+   "ocr": "infalhble",
+   "reading": "infallible"
+  },
+  {
+   "ocr": "infaUible",
+   "reading": "infallible"
+  },
+  {
+   "ocr": "hohday",
+   "reading": "holiday"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "famiharly",
+   "reading": "familiarly"
+  },
+  {
+   "ocr": "Ehzabeth",
+   "reading": "Elizabeth"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "Estabhshment",
+   "reading": "Establishment"
+  },
+  {
+   "ocr": "leveUing",
+   "reading": "levelling"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "feehng",
+   "reading": "feeling"
+  },
+  {
+   "ocr": "fimction",
+   "reading": "function"
+  },
+  {
+   "ocr": "unfamihar",
+   "reading": "unfamiliar"
+  },
+  {
+   "ocr": "imcertain",
+   "reading": "uncertain"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "imtrue",
+   "reading": "untrue"
+  },
+  {
+   "ocr": "Modem",
+   "reading": "Modern"
+  },
+  {
+   "ocr": "hmits",
+   "reading": "limits"
+  },
+  {
+   "ocr": "tliink",
+   "reading": "think"
+  },
+  {
+   "ocr": "tcrris",
+   "reading": "terris"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "evangehcal",
+   "reading": "evangelical"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "beheved",
+   "reading": "believed"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "Cathohc",
+   "reading": "Catholic"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "niay",
+   "reading": "may"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "knovv",
+   "reading": "know"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "mihtary",
+   "reading": "military"
+  },
+  {
+   "ocr": "Underbill",
+   "reading": "Underhill"
+  },
+  {
+   "ocr": "obhgatory",
+   "reading": "obligatory"
+  },
+  {
+   "ocr": "rehcs",
+   "reading": "relics"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "imreasonable",
+   "reading": "unreasonable"
+  },
+  {
+   "ocr": "Commimion",
+   "reading": "Communion"
+  },
+  {
+   "ocr": "equihbrium",
+   "reading": "equilibrium"
+  },
+  {
+   "ocr": "commimicated",
+   "reading": "communicated"
+  },
+  {
+   "ocr": "feehngs",
+   "reading": "feelings"
+  },
+  {
+   "ocr": "vvas",
+   "reading": "was"
+  },
+  {
+   "ocr": "commimions",
+   "reading": "communions"
+  },
+  {
+   "ocr": "Anghcan",
+   "reading": "Anglican"
+  },
+  {
+   "ocr": "feehng",
+   "reading": "feeling"
+  },
+  {
+   "ocr": "imcanny",
+   "reading": "uncanny"
+  },
+  {
+   "ocr": "famihar",
+   "reading": "familiar"
+  },
+  {
+   "ocr": "dehghtful",
+   "reading": "delightful"
+  },
+  {
+   "ocr": "Virgihan",
+   "reading": "Virgilian"
+  },
+  {
+   "ocr": "niaria",
+   "reading": "maria"
+  },
+  {
+   "ocr": "hturgical",
+   "reading": "liturgical"
+  },
+  {
+   "ocr": "Jime",
+   "reading": "June"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "abihty",
+   "reading": "ability"
+  },
+  {
+   "ocr": "hohday",
+   "reading": "holiday"
+  },
+  {
+   "ocr": "Parhament",
+   "reading": "Parliament"
+  },
+  {
+   "ocr": "Cathohcism",
+   "reading": "Catholicism"
+  },
+  {
+   "ocr": "beheved",
+   "reading": "believed"
+  },
+  {
+   "ocr": "beheve",
+   "reading": "believe"
+  },
+  {
+   "ocr": "beheve",
+   "reading": "believe"
+  },
+  {
+   "ocr": "biit",
+   "reading": "but"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "niind",
+   "reading": "mind"
+  },
+  {
+   "ocr": "Anghcans",
+   "reading": "Anglicans"
+  },
+  {
+   "ocr": "vvaiting",
+   "reading": "waiting"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "hberty",
+   "reading": "liberty"
+  },
+  {
+   "ocr": "eftect",
+   "reading": "effect"
+  },
+  {
+   "ocr": "Sociahsm",
+   "reading": "Socialism"
+  },
+  {
+   "ocr": "Rehgion",
+   "reading": "Religion"
+  },
+  {
+   "ocr": "imgrateful",
+   "reading": "ungrateful"
+  },
+  {
+   "ocr": "imfettered",
+   "reading": "unfettered"
+  },
+  {
+   "ocr": "Blaize",
+   "reading": "Blaze"
+  }
+ ],
+ "text": "data/texts/ia-spiritualaeneid00knoxuoft.txt",
+ "sha256": "7ae7f4cb68b25aa3b5eea969afc54b5936fadc4712bcfc132fb1e9757dfb65c7",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 69980,
+  "unknown": 575,
+  "readRate": 0.9918,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8169,
+   "tesseract": 370
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 35
+   },
+   "completeness": {
+    "ocr2Words": 70015,
+    "shortLeaves": [
+     263
+    ],
+    "leavesLostText": [
+     0,
+     2,
+     278
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 70026,
+    "ratio": 1.0002,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 69978,
+    "unread": 575,
+    "readRate": 0.9918
+   },
+   "grc": {
+    "words": 2,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 69958,
+    "unread": 573,
+    "readByList": 0,
+    "readRate": 0.9918
+   },
+   "fr": {
+    "name": "French",
+    "words": 9,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8889
+   },
+   "de": {
+    "name": "German",
+    "words": 8,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.875
+   },
+   "la": {
+    "name": "Latin",
+    "words": 3,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   283
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-D004: London: Longmans, Green, 1918; confirm on the title page",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9918,
+  "namesCountedAsRead": 0.9964,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 575 unread words, 322 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}

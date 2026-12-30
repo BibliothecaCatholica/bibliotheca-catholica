@@ -176,8 +176,10 @@ class Pages(unittest.TestCase):
         self.assertIn('<script defer src="/scripts/quote-finder.js?v=', html)
         self.assertIn('window.BC_BOOT="quote-finder"', html)
         self.assertNotRegex(html, '[–—]')
-        # Not live until the owner decides: no Magisterium AI branding claim on this page
-        self.assertNotIn('Powered by Magisterium', html)
+        # Written permission (Dec 24, 2026): the label sits on this page only, linked to magisterium.com, hidden until results exist
+        self.assertIn('<section id="qf-mag" class="qf-mag" aria-labelledby="qf-mag-h" hidden><h2 id="qf-mag-h" class="qf-mag-h"><a href="https://www.magisterium.com/" target="_blank" rel="noopener">Powered by Magisterium AI</a>', html)
+        # The old promise stands until the search is switched on (the script swaps it only after /api/magisterium-search?status=1 says yes)
+        self.assertIn('<span id="qf-priv">Nothing you type leaves your browser.</span>', html)
 
     def test_no_third_party_requests(self):
         for f in ('scripts/text-search.js', 'scripts/cite.js', 'scripts/quote-finder.js'):

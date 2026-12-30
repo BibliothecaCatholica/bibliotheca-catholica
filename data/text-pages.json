@@ -162234,26 +162234,51 @@
   },
   "lettere-giovanni-dalle-celle": {
    "partD": {
-    "about": "Giovanni dalle Celle's letters, in Italian: thirty-three letters, most of them by this Vallombrosan monk to Guido del Palagio and others, with letters of Luigi Marsili, Catherine of Siena's letter to him, and Petrarch's letter to Niccolò Acciaiuoli, followed by the editors' notes on unusual words. Each letter is its own page. The editors' variant notes sit where the page break fell, sometimes inside a sentence; the printed gaps mark words lost to the 1845 editors. Some OCR faults remain, and a very long run of dots near the end of Letter XVI may hide lost text.",
-    "words": 39490,
-    "minutes": 172
+    "about": "Giovanni dalle Celle's letters, in Italian: the editor's preface and a Latin life of the author by Jerome, a monk of Vallombrosa, then thirty-three letters, most of them by this Vallombrosan monk to Guido del Palagio and others, with letters of Luigi Marsili, Catherine of Siena's letter to him, and Petrarch's letter to Niccolò Acciaiuoli, followed by the editors' notes on unusual words. Each letter is its own page. The editors' variant notes sit where the page break fell, sometimes inside a sentence; the printed gaps mark words lost to the 1845 editors. Some OCR faults remain, and a very long run of dots near the end of Letter XVI may hide lost text.",
+    "words": 43464,
+    "minutes": 189
    },
    "edition": "ia-bub_gb_Y29JAAAAMAAJ-ne",
    "kind": "ch",
    "editionLine": "",
    "noun": "Part",
    "nouns": "Parts",
-   "sha256": "e23a378e961e687f4c3daec06f6fe896721fafc77914e3377c7351f791bad88a",
-   "blocks": 395,
+   "sha256": "3269c7771c3cb20e09bcdb3a12f2804b25b20d7c9be61f9dac4b5fc2cb787d14",
+   "blocks": 433,
    "items": [
+    {
+     "slug": "00-prefazione",
+     "num": "Preface",
+     "title": "The editor's preface (Prefazione)",
+     "heading": 5,
+     "start": 6,
+     "end": 38,
+     "section": 0,
+     "words": 3309,
+     "firstWords": "A fare una più corretta edizione delle Lettere di D. Giovanni dalle"
+    },
+    {
+     "slug": "00-girolamo-vita",
+     "num": "Life",
+     "title": "Jerome of Vallombrosa: the Latin life of the author",
+     "heading": 39,
+     "start": 41,
+     "end": 42,
+     "section": 1,
+     "words": 665,
+     "firstWords": "Hanc, quam diximus Cellarum eremum, alter Ioannes nomine incoluit, cuius in primis",
+     "titleBlocks": [
+      40
+     ]
+    },
     {
      "slug": "01-lettera-i",
      "num": "I",
      "title": "Lettera I",
-     "heading": 5,
-     "start": 6,
-     "end": 9,
-     "section": 0,
+     "heading": 43,
+     "start": 44,
+     "end": 47,
+     "section": 1,
      "words": 872,
      "firstWords": "D. Giovanni, dalle Celle di Vallembrosa, a Guido di Messer Tommaso di"
     },
@@ -162261,10 +162286,10 @@
      "slug": "02-lettera-ii",
      "num": "II",
      "title": "Lettera II",
-     "heading": 10,
-     "start": 11,
-     "end": 20,
-     "section": 0,
+     "heading": 48,
+     "start": 49,
+     "end": 58,
+     "section": 1,
      "words": 423,
      "firstWords": "Don Giovanni detto, a Donato Coreggiaio; del frutto, che fa la limosina:"
     },
@@ -162272,10 +162297,10 @@
      "slug": "03-lettera-iii",
      "num": "III",
      "title": "Lettera III",
-     "heading": 21,
-     "start": 22,
-     "end": 25,
-     "section": 0,
+     "heading": 59,
+     "start": 60,
+     "end": 63,
+     "section": 1,
      "words": 283,
      "firstWords": "Don Giovanni a Guido ; nella quale commenda la sua infiammata caritade"
     },
@@ -162283,10 +162308,10 @@
      "slug": "04-lettera-iv",
      "num": "IV",
      "title": "Lettera IV",
-     "heading": 26,
-     "start": 27,
-     "end": 36,
-     "section": 0,
+     "heading": 64,
+     "start": 65,
+     "end": 74,
+     "section": 1,
      "words": 766,
      "firstWords": "Don Giovanni a Guido; e pruovagli, che ogni cosa riguadagnata molto più"
     },
@@ -162294,10 +162319,10 @@
      "slug": "05-lettera-v",
      "num": "V",
      "title": "Lettera V",
-     "heading": 37,
-     "start": 38,
-     "end": 44,
-     "section": 1,
+     "heading": 75,
+     "start": 76,
+     "end": 82,
+     "section": 2,
      "words": 513,
      "firstWords": "Maestro Luigi Marsili, da Parigi a Firenze a Guido; mostrandogli, che la"
     },
@@ -162305,10 +162330,10 @@
      "slug": "06-lettera-vi",
      "num": "VI",
      "title": "Lettera VI",
-     "heading": 45,
-     "start": 46,
-     "end": 52,
-     "section": 1,
+     "heading": 83,
+     "start": 84,
+     "end": 90,
+     "section": 2,
      "words": 534,
      "firstWords": "Don Giovanni a Guido, ringraziandolo altamente della limosina ricevuta: e mostra, che"
     },
@@ -162316,10 +162341,10 @@
      "slug": "07-lettera-vii",
      "num": "VII",
      "title": "Lettera VII",
-     "heading": 53,
-     "start": 54,
-     "end": 57,
-     "section": 1,
+     "heading": 91,
+     "start": 92,
+     "end": 95,
+     "section": 2,
      "words": 909,
      "firstWords": "Maestro Luigi Marsili, da Parigi a Firenze, a Guido, in consolazione de'cittadini,"
     },
@@ -162327,10 +162352,10 @@
      "slug": "08-lettera-viii",
      "num": "VIII",
      "title": "Lettera VIII",
-     "heading": 58,
-     "start": 59,
-     "end": 62,
-     "section": 1,
+     "heading": 96,
+     "start": 97,
+     "end": 100,
+     "section": 2,
      "words": 502,
      "firstWords": "Don Giovanni a Donato Correggiaio; e narragli le cagioni della sua stanza"
     },
@@ -162338,10 +162363,10 @@
      "slug": "09-lettera-ix",
      "num": "IX",
      "title": "Lettera IX",
-     "heading": 63,
-     "start": 64,
-     "end": 68,
-     "section": 1,
+     "heading": 101,
+     "start": 102,
+     "end": 106,
+     "section": 2,
      "words": 327,
      "firstWords": "Don Giovanni a Guido: consolatoria alle infirmità del corpo, ch'avea: confortandolo a"
     },
@@ -162349,10 +162374,10 @@
      "slug": "10-lettera-x",
      "num": "X",
      "title": "Lettera X",
-     "heading": 69,
-     "start": 70,
-     "end": 74,
-     "section": 1,
+     "heading": 107,
+     "start": 108,
+     "end": 112,
+     "section": 3,
      "words": 615,
      "firstWords": "Maestro Luigi a Guido, da Padova e domanda, se noi possiamo giudicare,"
     },
@@ -162360,10 +162385,10 @@
      "slug": "11-lettera-xi",
      "num": "XI",
      "title": "Lettera XI",
-     "heading": 75,
-     "start": 76,
-     "end": 80,
-     "section": 2,
+     "heading": 113,
+     "start": 114,
+     "end": 118,
+     "section": 3,
      "words": 533,
      "firstWords": "Don Giovanni a Guido; e duolsi delle novitadi della Città: e consigliato,"
     },
@@ -162371,10 +162396,10 @@
      "slug": "12-lettera-xii",
      "num": "XII",
      "title": "Lettera XII",
-     "heading": 81,
-     "start": 82,
-     "end": 92,
-     "section": 2,
+     "heading": 119,
+     "start": 120,
+     "end": 130,
+     "section": 3,
      "words": 768,
      "firstWords": "Maestro Luigi a Guido; e insegnali la vera vita del mondo. In"
     },
@@ -162382,10 +162407,10 @@
      "slug": "13-lettera-xiii",
      "num": "XIII",
      "title": "Lettera XIII",
-     "heading": 93,
-     "start": 94,
-     "end": 99,
-     "section": 2,
+     "heading": 131,
+     "start": 132,
+     "end": 137,
+     "section": 3,
      "words": 861,
      "firstWords": "Don Giovanni detto a Guido, ch'era a Vinegia al tempo della moria;"
     },
@@ -162393,10 +162418,10 @@
      "slug": "14-lettera-xiv",
      "num": "XIV",
      "title": "Lettera XIV",
-     "heading": 100,
-     "start": 101,
-     "end": 112,
-     "section": 2,
+     "heading": 138,
+     "start": 139,
+     "end": 150,
+     "section": 3,
      "words": 1684,
      "firstWords": "La predica di Don Giovanni a Guido, e il conforto dell'acquisto del"
     },
@@ -162404,10 +162429,10 @@
      "slug": "15-lettera-xv",
      "num": "XV",
      "title": "Lettera XV",
-     "heading": 113,
-     "start": 114,
-     "end": 115,
-     "section": 3,
+     "heading": 151,
+     "start": 152,
+     "end": 153,
+     "section": 4,
      "words": 123,
      "firstWords": "Maestro Luigi a Guido."
     },
@@ -162415,10 +162440,10 @@
      "slug": "16-lettera-xvi",
      "num": "XVI",
      "title": "Lettera XVI",
-     "heading": 116,
-     "start": 117,
-     "end": 150,
-     "section": 3,
+     "heading": 154,
+     "start": 155,
+     "end": 188,
+     "section": 4,
      "words": 2439,
      "firstWords": "Maestro Luigi, da Parigi, a Guido, a Firenze."
     },
@@ -162426,10 +162451,10 @@
      "slug": "17-lettera-xvii",
      "num": "XVII",
      "title": "Lettera XVII",
-     "heading": 151,
-     "start": 152,
-     "end": 159,
-     "section": 4,
+     "heading": 189,
+     "start": 190,
+     "end": 197,
+     "section": 5,
      "words": 949,
      "firstWords": "Don Giovanni, infiammato d'amore, a Guido; e in somma carità gli mostra,"
     },
@@ -162437,10 +162462,10 @@
      "slug": "18-lettera-xviii",
      "num": "XVIII",
      "title": "Lettera XVIII",
-     "heading": 160,
-     "start": 161,
-     "end": 171,
-     "section": 4,
+     "heading": 198,
+     "start": 199,
+     "end": 209,
+     "section": 5,
      "words": 848,
      "firstWords": "Don Giovanni a Ser Lapo Mazzei, Notaio Fiorentino; e insegna levar su"
     },
@@ -162448,10 +162473,10 @@
      "slug": "19-lettera-xix",
      "num": "XIX",
      "title": "Lettera XIX",
-     "heading": 172,
-     "start": 173,
-     "end": 187,
-     "section": 4,
+     "heading": 210,
+     "start": 211,
+     "end": 225,
+     "section": 6,
      "words": 2108,
      "firstWords": "Lo isconforto, che fa Don Giovanni a' semplici, e sciocchi, i quali,"
     },
@@ -162459,10 +162484,10 @@
      "slug": "20-lettera-xx",
      "num": "XX",
      "title": "Lettera XX",
-     "heading": 188,
-     "start": 189,
-     "end": 193,
-     "section": 5,
+     "heading": 226,
+     "start": 227,
+     "end": 231,
+     "section": 6,
      "words": 906,
      "firstWords": "Don Giovanni a Guido; della morte d'Andrea; suo unigenito figliuolo, a suoi"
     },
@@ -162470,10 +162495,10 @@
      "slug": "21-lettera-xxi",
      "num": "XXI",
      "title": "Lettera XXI",
-     "heading": 194,
-     "start": 195,
-     "end": 203,
-     "section": 5,
+     "heading": 232,
+     "start": 233,
+     "end": 241,
+     "section": 6,
      "words": 950,
      "firstWords": "Risposta di Guido in quella sua avversitate."
     },
@@ -162481,10 +162506,10 @@
      "slug": "22-lettera-xxii",
      "num": "XXII",
      "title": "Lettera XXII",
-     "heading": 204,
-     "start": 205,
-     "end": 209,
-     "section": 5,
+     "heading": 242,
+     "start": 243,
+     "end": 247,
+     "section": 6,
      "words": 728,
      "firstWords": "Don Giovanni a Giorgio di Messer Guccio di Dino Gucci. Nobilissima epistola,"
     },
@@ -162492,10 +162517,10 @@
      "slug": "23-lettera-xxiii",
      "num": "XXIII",
      "title": "Lettera XXIII",
-     "heading": 210,
-     "start": 211,
-     "end": 211,
-     "section": 6,
+     "heading": 248,
+     "start": 249,
+     "end": 249,
+     "section": 7,
      "words": 850,
      "firstWords": "Don Giovanni a Guido. Ricevetti, diletto in Cristo fratello, tre lettere tue"
     },
@@ -162503,10 +162528,10 @@
      "slug": "24-lettera-xxiv",
      "num": "XXIV",
      "title": "Lettera XXIV",
-     "heading": 212,
-     "start": 213,
-     "end": 214,
-     "section": 6,
+     "heading": 250,
+     "start": 251,
+     "end": 252,
+     "section": 7,
      "words": 890,
      "firstWords": "Don Giovanni a Francesco di Marco da Prato."
     },
@@ -162514,10 +162539,10 @@
      "slug": "25-lettera-xxv",
      "num": "XXV",
      "title": "Lettera XXV",
-     "heading": 215,
-     "start": 216,
-     "end": 272,
-     "section": 6,
+     "heading": 253,
+     "start": 254,
+     "end": 310,
+     "section": 7,
      "words": 5881,
      "firstWords": "Don Giovanni dalle Celle a' Gesuati."
     },
@@ -162525,10 +162550,10 @@
      "slug": "26-lettera-xxvi",
      "num": "XXVI",
      "title": "Lettera XXVI",
-     "heading": 273,
-     "start": 274,
-     "end": 276,
-     "section": 7,
+     "heading": 311,
+     "start": 312,
+     "end": 314,
+     "section": 8,
      "words": 362,
      "firstWords": "Lettera, mandata da Don Gio. dalle Celle di Vallombrosa, a Barduccio di"
     },
@@ -162536,10 +162561,10 @@
      "slug": "27-lettera-xxvii",
      "num": "XXVII",
      "title": "Lettera XXVII",
-     "heading": 277,
-     "start": 278,
-     "end": 286,
-     "section": 7,
+     "heading": 315,
+     "start": 316,
+     "end": 324,
+     "section": 9,
      "words": 1018,
      "firstWords": "*Domini Ioannis ad Guidonem, de abate Ioachim, et de natura Vrbani Sexti,"
     },
@@ -162547,10 +162572,10 @@
      "slug": "28-lettera-xxviii",
      "num": "XXVIII",
      "title": "Lettera XXVIII",
-     "heading": 287,
-     "start": 288,
-     "end": 295,
-     "section": 8,
+     "heading": 325,
+     "start": 326,
+     "end": 333,
+     "section": 9,
      "words": 1192,
      "firstWords": "Santa Catarina a Don Giovanni dalle Celle di Valle Ombrosa."
     },
@@ -162558,10 +162583,10 @@
      "slug": "29-lettera-xxix",
      "num": "XXIX",
      "title": "Lettera XXIX",
-     "heading": 296,
-     "start": 297,
-     "end": 305,
-     "section": 8,
+     "heading": 334,
+     "start": 335,
+     "end": 343,
+     "section": 9,
      "words": 847,
      "firstWords": "Santa Catarina a don Giovanni monaco (1) nelle Celle di (2) Vallombrosa,"
     },
@@ -162569,10 +162594,10 @@
      "slug": "30-lettera-xxx",
      "num": "XXX",
      "title": "Lettera XXX",
-     "heading": 306,
-     "start": 307,
-     "end": 310,
-     "section": 8,
+     "heading": 344,
+     "start": 345,
+     "end": 348,
+     "section": 9,
      "words": 368,
      "firstWords": "Comincia la pistola di santo Bernardo mandata al padre ed alla madre"
     },
@@ -162580,10 +162605,10 @@
      "slug": "31-lettera-xxxi",
      "num": "XXXI",
      "title": "Lettera XXXI",
-     "heading": 311,
-     "start": 312,
-     "end": 314,
-     "section": 8,
+     "heading": 349,
+     "start": 350,
+     "end": 352,
+     "section": 9,
      "words": 962,
      "firstWords": "Comincia (2) una pistola di santo Bernardo mandata al padre ed alla"
     },
@@ -162591,10 +162616,10 @@
      "slug": "32-lettera-xxxii",
      "num": "XXXII",
      "title": "Lettera XXXII",
-     "heading": 315,
-     "start": 316,
-     "end": 336,
-     "section": 9,
+     "heading": 353,
+     "start": 354,
+     "end": 374,
+     "section": 10,
      "words": 1968,
      "firstWords": "Una epistola di santo Bernardo ad uno cavaliere, in nella quale gli"
     },
@@ -162602,10 +162627,10 @@
      "slug": "33-lettera-xxxiii",
      "num": "XXXIII",
      "title": "Lettera XXXIII",
-     "heading": 337,
-     "start": 338,
-     "end": 355,
-     "section": 9,
+     "heading": 375,
+     "start": 376,
+     "end": 393,
+     "section": 10,
      "words": 3854,
      "firstWords": "Messer Francesco Petrarca a Messer Nicola Acciaiuoli Siniscalco del regno di Puglia"
     },
@@ -162613,16 +162638,16 @@
      "slug": "34-osservazioni",
      "num": "34",
      "title": "Osservazioni: on some less used words",
-     "heading": 356,
-     "start": 357,
-     "end": 393,
-     "section": 10,
+     "heading": 394,
+     "start": 395,
+     "end": 431,
+     "section": 11,
      "words": 2657,
      "firstWords": "Sopra alcune voci meno usate delle Lettere del B. Don Giovanni dalle"
     }
    ],
    "structure": {
-    "sha256": "e23a378e961e687f4c3daec06f6fe896721fafc77914e3377c7351f791bad88a",
+    "sha256": "3269c7771c3cb20e09bcdb3a12f2804b25b20d7c9be61f9dac4b5fc2cb787d14",
     "source": "data/structured/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.json",
     "roles": [
      [
@@ -162630,39 +162655,27 @@
       "chapter"
      ],
      [
-      10,
+      39,
       "chapter"
      ],
      [
-      21,
+      40,
+      "heading"
+     ],
+     [
+      43,
       "chapter"
      ],
      [
-      26,
+      48,
       "chapter"
      ],
      [
-      37,
+      59,
       "chapter"
      ],
      [
-      45,
-      "chapter"
-     ],
-     [
-      53,
-      "chapter"
-     ],
-     [
-      58,
-      "chapter"
-     ],
-     [
-      63,
-      "chapter"
-     ],
-     [
-      69,
+      64,
       "chapter"
      ],
      [
@@ -162670,15 +162683,23 @@
       "chapter"
      ],
      [
-      81,
+      83,
       "chapter"
      ],
      [
-      93,
+      91,
       "chapter"
      ],
      [
-      100,
+      96,
+      "chapter"
+     ],
+     [
+      101,
+      "chapter"
+     ],
+     [
+      107,
       "chapter"
      ],
      [
@@ -162686,7 +162707,15 @@
       "chapter"
      ],
      [
-      116,
+      119,
+      "chapter"
+     ],
+     [
+      131,
+      "chapter"
+     ],
+     [
+      138,
       "chapter"
      ],
      [
@@ -162694,23 +162723,15 @@
       "chapter"
      ],
      [
-      160,
+      154,
       "chapter"
      ],
      [
-      172,
+      189,
       "chapter"
      ],
      [
-      188,
-      "chapter"
-     ],
-     [
-      194,
-      "chapter"
-     ],
-     [
-      204,
+      198,
       "chapter"
      ],
      [
@@ -162718,31 +162739,27 @@
       "chapter"
      ],
      [
-      212,
+      226,
       "chapter"
      ],
      [
-      215,
+      232,
       "chapter"
      ],
      [
-      273,
+      242,
       "chapter"
      ],
      [
-      277,
+      248,
       "chapter"
      ],
      [
-      287,
+      250,
       "chapter"
      ],
      [
-      296,
-      "chapter"
-     ],
-     [
-      306,
+      253,
       "chapter"
      ],
      [
@@ -162754,11 +162771,31 @@
       "chapter"
      ],
      [
-      337,
+      325,
       "chapter"
      ],
      [
-      356,
+      334,
+      "chapter"
+     ],
+     [
+      344,
+      "chapter"
+     ],
+     [
+      349,
+      "chapter"
+     ],
+     [
+      353,
+      "chapter"
+     ],
+     [
+      375,
+      "chapter"
+     ],
+     [
+      394,
       "chapter"
      ]
     ],

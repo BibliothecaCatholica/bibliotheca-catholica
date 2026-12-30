@@ -26,10 +26,10 @@
  "readRate": 0.9935,
  "flaggedBlocks": 0,
  "text": "data/texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
- "sha256": "e23a378e961e687f4c3daec06f6fe896721fafc77914e3377c7351f791bad88a",
+ "sha256": "3269c7771c3cb20e09bcdb3a12f2804b25b20d7c9be61f9dac4b5fc2cb787d14",
  "checked": "2026-12-30",
  "hostedText": {
-  "basis": "The home-PC read of December 24, 2026 with the 76 logged corrections of December 30 (docs/research/dalle-celle-2026-12/italian-corrections-log-2026-12-30.csv); it has not been rescored by word list."
+  "basis": "The home-PC read of December 24, 2026 with the 76 logged corrections of December 30 (docs/research/dalle-celle-2026-12/italian-corrections-log-2026-12-30.csv); it has not been rescored by word list. The editor's preface and Jerome's Latin life (printed pages 7 to 31, 38 paragraphs) were added later the same day from the archive's text of the scan, all 25 pages checked against the page images; the nine-page sample above did not include them."
  },
  "readGate": {
   "gate": 0.995,
@@ -38,7 +38,7 @@
   "unread": 11,
   "readRate": 0.9935,
   "scorer": "Claude, reading page images, Dec 30 2026",
-  "note": "Below the 99.5% gate and above the 99.0% floor the owner allowed on Dec 23, 2026 (short honest note with it). Measured before the corrections were applied. Some correction rules (the 'l apostrophe, line-end hyphens) were first noticed on pages of this sample, so the rate is the raw read, not the corrected text."
+  "note": "Below the 99.5% gate and above the 99.0% floor the owner allowed on Dec 23, 2026 (short honest note with it). Measured before the corrections were applied. Some correction rules (the 'l apostrophe, line-end hyphens) were first noticed on pages of this sample, so the rate is the raw read, not the corrected text. The preface and Latin life added afterwards are outside this sample; they were read page by page against the images."
  },
- "note": "Giovanni dalle Celle's letters (Rome: Tipografia dei classici sacri, 1845): thirty-three letters, with the editors' variant notes and the Osservazioni on unusual words. The preface and index of the printing are not included. Footnote variants sit where the page break fell; long runs of dots in Letters XV and XVI (pages 97 to 101) are printed gaps. A scripted comparison with the archive's text of the same scan found no other lost body text, but about 17 longer editorial footnotes (for example the note on the Cronaca Martiniana on page 123) are missing from this transcription, and the short variant notes are complete only where the PC read kept them."
+ "note": "Giovanni dalle Celle's letters (Rome: Tipografia dei classici sacri, 1845): thirty-three letters, with the editors' variant notes and the Osservazioni on unusual words. The editor's preface (pages 7 to 25) and Jerome's Latin life of the author (pages 27 to 31) were left out of the first read and restored on December 30, 2026 from the Internet Archive's text of the same scan, checked in full against the page images (about 95 corrections, logged in docs/research/dalle-celle-2026-12/). The index at the back of the printing is not included. Footnote variants sit where the page break fell; long runs of dots in Letters XV and XVI (pages 97 to 101) are printed gaps. A scripted comparison with the archive's text of the same scan found no other lost body text, but about 17 longer editorial footnotes (for example the note on the Cronaca Martiniana on page 123) are missing from this transcription, and the short variant notes are complete only where the PC read kept them."
 }

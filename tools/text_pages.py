@@ -10129,10 +10129,12 @@ WORKS = {
    ('09-are-all-souls-one', 'IX', 'Tractate IX: Are all Souls One?', ('NINTH TRACTATE', 'Are all Souls One?'), '1.', 'all stands out clear and separate.'),
    ('10-acknowledgement', 'Acknowledgement', 'Acknowledgement', 'ACKNOWLEDGEMENT', 'The translator desires to acknowledge the generous help afforded him', 'of the rendering as a whole.'),
   ]),
- # Hand-made map (December 30, 2026): Lettere del beato Don Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), 33 letters and the Osservazioni.
+ # Hand-made map (December 30, 2026): Lettere del beato Don Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), the editor's preface, Jerome's Latin life, 33 letters and the Osservazioni.
  'lettere-giovanni-dalle-celle': dict(edition='ia-bub_gb_Y29JAAAAMAAJ-ne', kind='ch', noun='Part', nouns='Parts',
   start_after='*** START OF THE TRANSCRIPTION ***',
   parts=[
+   ('00-prefazione', 'Preface', 'The editor\'s preface (Prefazione)', 'PREFAZIONE', 'A fare una più corretta edizione delle', 'Boccaccio, e mi faccia ragione.'),
+   ('00-girolamo-vita', 'Life', 'Jerome of Vallombrosa: the Latin life of the author', ('HIERONYMI MONACHI VALLIS UMBROSAE', 'DE BEATO IOANNE EREMITA CELLARUM'), 'Hanc, quam diximus Cellarum', 'Domitilla sua sanctissima, feliciter evolavit.'),
    ('01-lettera-i', 'I', 'Lettera I', 'LETTERA I.', 'D. Giovanni, dalle Celle di Vallembrosa, a Guido', 'dolore. Giovanni tuo nelle Celle.'),
    ('02-lettera-ii', 'II', 'Lettera II', 'LETTERA II.', 'Don Giovanni detto, a Donato Coreggiaio; del fru', 'e, acciocchè gli rendesse idanari.'),
    ('03-lettera-iii', 'III', 'Lettera III', 'LETTERA III.', 'Don Giovanni a Guido ; nella quale commenda la s', '(1) - in -'),

@@ -6,7 +6,6 @@ Writes data/saints-wall.json (ordered list of {id, img, w, h}); run tools/build_
 The credits for every painting live on the credits page, not on the wall."""
 import json, sys
 from pathlib import Path
-from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'assets/saint-wall'
 TILE_W = 520
@@ -54,6 +53,7 @@ BOX = {'catherine-of-siena': (470, 215, 1035, 930)}
 FOCUS = {'michael-the-archangel': (0.40, None)}
 
 def build():
+    from PIL import Image  # only the tile builder needs Pillow; CI imports this module for html()
     art = json.load(open(ROOT / 'data/saints-art.json'))
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob('*.webp'): old.unlink()

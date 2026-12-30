@@ -113,7 +113,7 @@ class Classics(unittest.TestCase):
         a = dict(SHELF[0], readHere={'url': '/work/x/', 'label': 'Read it'})
         self.assertIn('Read here: <a href="/work/x/">Read it</a>', cp.row(a))
         self.assertNotIn('Coming soon', cp.row(a))
-        self.assertIn('Coming soon: ', cp.row(SHELF[0]))
+        self.assertNotIn('Coming soon', cp.row(SHELF[0]))  # no Coming soon lines (Dec 30, 2026)
 
 
 if __name__ == '__main__':

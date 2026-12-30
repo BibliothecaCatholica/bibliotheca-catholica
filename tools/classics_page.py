@@ -19,7 +19,7 @@ def _quote(q):
 def _status(a):
     r=a.get('readHere')
     if r:return '<div class="cl-state">Read here: <a href="'+E(r['url'])+'">'+E(r['label'])+'</a></div>'
-    return '<div class="cl-state">Coming soon: '+E(a['comingSoon'])+'</div>'
+    return ''  # no "Coming soon" lines (Dec 30, 2026): an author without a hosted book shows quotations only
 def row(a):
     return ('<li class="cl-row" id="'+E(a['id'])+'"><div class="cl-who"><h3 class="cl-name">'+E(a['name'])+'</h3><div class="cl-dates">'+E(a['dates'])+'</div></div>'
             '<div class="cl-qs">'+''.join(_quote(q) for q in a['quotes'])+'</div>'

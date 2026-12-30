@@ -25,7 +25,7 @@ CSS = """
 @font-face{font-family:'EB Garamond';font-style:italic;src:url(FONTS/ebgaramond-italic-latin.woff2) format('woff2');font-weight:400 800}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;src:url(FONTS/cormorantgaramond-normal-latin.woff2) format('woff2');font-weight:300 700}
 @font-face{font-family:'Cormorant Garamond';font-style:italic;src:url(FONTS/cormorantgaramond-italic-latin.woff2) format('woff2');font-weight:300 700}
-html{font:10.5pt/1.5 'EB Garamond',Georgia,serif;color:#1d1a17}
+html{font:10.5pt/1.5 'EB Garamond',Georgia,serif;color:#1d1a17;font-feature-settings:"locl" 0;font-language-override:normal}
 body{margin:0}
 p{margin:0 0 .6em;text-align:justify;hyphens:auto;orphans:2;widows:2}
 .cover{height:210mm;width:148mm;margin:0;padding:0}
@@ -122,6 +122,8 @@ def build(edition, out_dir, full_notice=False):
         b = re.sub(r'<section epub:type="(chapter)"', '<section class="chapter"', b)
         b = b.replace(' epub:type="frontmatter"', '').replace(' epub:type="backmatter"', '').replace(' epub:type="appendix"', '')
         b = re.sub(r'<p class="reading-heading">(\s*contents\s*)</p>', r'<p class="reading-heading toc-head">\1</p>', b, flags=re.I)
+        if re.fullmatch(r'\s*(<section[^>]*>\s*</section>\s*)*', b):  # an empty front-matter section printed as a blank page
+            continue
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
     if edition in VERSE:

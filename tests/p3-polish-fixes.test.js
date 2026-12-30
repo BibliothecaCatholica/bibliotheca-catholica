@@ -42,7 +42,6 @@ test('footer is one compact row (owner, December 30, 2026): Support, Contact, Re
  const html=fs.readFileSync('index.html','utf8'),foot=html.slice(html.indexOf('<footer'));
  assert.ok(foot.includes('class="footer-mini"'));
  for(const w of ['>Support<','>Contact<','>Report a mistake<','>Privacy<','>Credits<','>Takedown<'])assert.ok(foot.includes(w),w);
- const study=fs.readFileSync('study/index.html','utf8');assert.ok(study.includes('<footer'));
 });
 
 test('home Today ribbon sits above Saints and authors and wires a liturgical-color dot',()=>{
@@ -93,12 +92,3 @@ test('heading hierarchy avoids h1 -> h3/h4 skips across author panels, saints, a
  assert.ok(fn(TL,'person').includes('<h3>Writings by ')&&!fn(TL,'person').includes('<h4>'));
 });
 
-test('/study/ uses ghost secondary buttons, Pagefind aria-label, and Copy buttons without analytics',()=>{
- const studyHtml=fs.readFileSync('study/index.html','utf8');
- assert.ok(studyHtml.includes('<p id="sp-copy-status" class="sr-only" role="status"></p>'));
- assert.match(STUDY_CSS,/#copy-citation,#download-citation,#open-scan\{background:transparent;color:var\(--rubric\);border:1px solid var\(--rubric\)\}/);
- assert.ok(STUDY_JS.includes("pfInput.setAttribute('aria-label','Search the hosted editions')"));
- assert.ok(STUDY_JS.includes("b.className='sp-copy'")&&STUDY_JS.includes('navigator.clipboard'));
- const copySlice=STUDY_JS.slice(STUDY_JS.indexOf('function copyText('),STUDY_JS.indexOf('try{'));
- assert.ok(!/gtag|BCAnalytics|study_partner_click/.test(copySlice),'Copy button handler fires no analytics');
-});

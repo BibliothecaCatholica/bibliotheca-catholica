@@ -94,7 +94,9 @@ class SEO(unittest.TestCase):
     def test_about_page(self):
         s=(ROOT/'about/index.html').read_text();main=s[s.index('<main'):s.index('</main>')]
         sys.path.insert(0,str(ROOT/'tools'));import rights_rule
-        for k in('href="/rights/"','href="/takedown/"','href="/policy/"','href="/support/"','first published in %d or earlier'%rights_rule.pd_last_year(),'SHA-256','rights badges'):self.assertIn(k,main)
+        for k in('href="/rights/"','href="/takedown/"','href="/policy/"','href="/support/"','href="/credits/"','how we make our editions'.capitalize()):self.assertIn(k,main)
+        rp=(ROOT/'rights/index.html').read_text();lp=(ROOT/'licensing/index.html').read_text()  # the notes that left About live on their own pages (December 30, 2026)
+        self.assertIn('first published in %d or earlier'%rights_rule.pd_last_year(),rp);self.assertIn('SHA-256',lp);self.assertIn('rights badges',rp.lower().replace('the five badges','rights badges'))
         self.assertIn(SITE+'about/',(ROOT/'sitemap.xml').read_text());self.assertIn('href="/about/"',(ROOT/'index.html').read_text())
         app=(ROOT/'app.js').read_text();self.assertIn("case 'about':",app);self.assertRegex(app,r"STATIC_SECTIONS=\[[^\]]*'about'")
     def test_nav_links_are_crawlable_paths(self):

@@ -73,7 +73,7 @@ test('navigation: Library, People, Pray (with lists), Resources, Search, Support
  const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
  assert.deepEqual(labels,['Library','People','Pray','Resources','Search','Support']);assert.ok(!html.includes('nav-more'));
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
- for(const p of ['/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ for(const p of ['/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
  // The Advent plan is in the list only through December 24, 2026 (dated block, tools/site_copy.py); after that it is reached from Reading Lists.
  const adv='<li data-show-until="2026-12-24"><a href="/reading/advent-2026/">';assert.ok(nav.includes(adv)||!nav.includes('/reading/advent-2026/'),'/reading/advent-2026/');
  assert.ok(!nav.includes('/isidore/'),'the Isidore Index is not in the menu');

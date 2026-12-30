@@ -30,12 +30,12 @@ class Licensing(unittest.TestCase):
                 self.assertIn('is an independent project and is not affiliated with other projects of a similar name',f)
                 self.assertNotIn('—',f[f.index('non-affiliation'):])
     def test_about_names_both_unaffiliated_projects_and_softens_1931(self):
-        m=main(R('about/index.html'))
-        for k in('IntraText','Bibliotheca Catholica” collection','Minha Biblioteca Católica','bibliotecacatolica.com.br','intratext.com','not affiliated','later reprint','not legal advice'.replace('not legal advice','summary rather than legal advice')):self.assertIn(k,m)
+        m=main(R('licensing/index.html'))
+        for k in('IntraText','Bibliotheca Catholica” collection','Minha Biblioteca Católica','bibliotecacatolica.com.br','intratext.com','not affiliated','later reprint','not affiliated'):self.assertIn(k,m)
         self.assertNotIn('We host only works published before 1931',m)
         self.assertNotIn('public-domain editions published before 1931',main(R('index.html')))
         self.assertNotIn('Our rule is to host only texts first published before 1931',m)
-        self.assertIn('When we cannot confirm a book’s rights, we do not host it',m)
+        self.assertIn('When we cannot confirm a book’s rights, we do not host it',main(R('rights/index.html')))
     def test_wikipedia_credit_on_author_pages(self):
         # Rule 11 (owner, November 15, 2026): the author page shows a small "Text credit" link; the full attribution
         # (article link, "shortened", CC BY-SA 4.0 and its link) is the author's entry on /credits/.

@@ -550,7 +550,12 @@ def verse_run(html):
     plain=[m for m in ps if 'reading-chapter' not in m and 'reading-title' not in m and 'reading-heading' not in m]
     hit=VERSE_P.findall(html)
     if len(plain)<6 or len(hit)<len(plain)*0.8: return html
-    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn">'+m.group(2)+'</span> '+m.group(3)+'</span>',html)
+    seen=set()
+    def one(m):
+        v=m.group(2);vid='';
+        if v not in seen:seen.add(v);vid=' id="v'+v+'"'  # a verse link (/work/<book>/ch/<chapter>/#v26) lands on its verse; the first of a number only
+        return '<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn"'+vid+'>'+v+'</span> '+m.group(3)+'</span>'
+    return VERSE_P.sub(one,html)
 def page_check_text(e):
     """One plain line from a recorded page check (edition.pageCheck: pages read in full, words in them, slips found).
     Only where a real check is recorded; the read score is never used. Mirror: pageCheckLine() in scripts/library.js."""
@@ -1471,22 +1476,13 @@ def main():
     for route,v in out.items():
         t,d,body=v[:3];body=unhash(body);f=ROOT/route/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(page(tpl,route,t,d,body,noindex=len(v)>4 and v[4],jsonld=v[3] if len(v)>3 else ()))
     man.write_text(''.join(r+'/index.html\n' for r in sorted(out)))
+    # The Study Desk left on December 30, 2026 (verse lookup is in Search, citations on book pages): /study/ redirects to /search/ (_redirects).
     study=ROOT/'study/index.html'
-    if STUDY_TEMPLATE.exists():
-        study.parent.mkdir(parents=True,exist_ok=True)
-        study.write_text(STUDY_TEMPLATE.read_text(encoding='utf-8'),encoding='utf-8')
-    study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
     if study.exists():
-        home=(ROOT/'index.html').read_text()
-        header='<a class="skip" href="#main">Skip to content</a>'+re.search(r'<header class="topbar">.*?</header>',home,re.S).group(0)  # the shared masthead, so /study/ matches every page (December 10, 2026; scripts/chrome.js runs it without app.js)
-        study.write_text(re.sub(r'<!-- site-header:start -->.*?<!-- site-header:end -->',lambda m:'<!-- site-header:start -->'+header+'<!-- site-header:end -->',study.read_text(),flags=re.S))
-        footer=re.search(r'<footer class="footer">.*?</footer>',home,re.S).group(0)
-        build=re.search(r'<meta name="build" content="[^"]*">',home).group(0)
-        study.write_text(re.sub(r'<meta name="build" content="[^"]*">',lambda m:build,study.read_text(),count=1))
-        study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
-        study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
-    # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
-    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
+        study.unlink()
+        try:study.parent.rmdir()
+        except OSError:pass
+    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])])]  # noindex pages stay out
     write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'

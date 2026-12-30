@@ -330,7 +330,7 @@ def support_note():
     return ('<h2 class="sup-h">A tool we recommend</h2><p class="sup-tools">We recommend '+E(name)+', a research tool that answers questions about '
             'Catholic teaching with citations to Church documents, on the '
             '<a href="/magisterium/">Church Documents</a>, <a href="/councils/">Ecumenical Councils</a>, <a href="/summa/">Summa</a>, '
-            '<a href="/study/">Study desk</a>, and <a href="/saints/calendar/">Saints calendar</a> pages, and in short Ask prompts on other section pages. A Pro subscription is paid to '+E(name)+' and is not a donation to the library; '
+            '<a href="/saints/calendar/">Saints calendar</a> pages, and in short Ask prompts on other section pages. A Pro subscription is paid to '+E(name)+' and is not a donation to the library; '
             'if you subscribe through our link, we earn a commission (<a href="/disclosure/">details</a>). '
             'You can donate through PayPal or Buy Me a Coffee, above. '+a_why()+'</p>')
 def a_why():
@@ -347,7 +347,7 @@ def calendar_mention():
 def disclosure_pages_html(a):
     """The /disclosure/ sentence naming every page that carries the link (a(href,label) builds each link)."""
     names=[('/', 'the home page'),('/scripture/','Sacred Scripture'),('/magisterium/','Church Documents'),('/councils/','Ecumenical Councils'),
-           ('/summa/','Summa Theologiae'),('/study/','Study desk'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
+           ('/summa/','Summa Theologiae'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
            ('/prayers/','Prayers & Devotions'),('/resources/','Resources'),(WHY_HREF, WHY_LABEL)]
     links=[a(h,t) for h,t in names]
     guides=a('/guides/magisterium-ai-vs-chatgpt-catholic-research/','Magisterium AI vs. ChatGPT')+', '+a('/guides/verify-church-father-quotes-with-ai/','How to Verify Church Father Quotes with AI')+', and the '+a('/guides/catholic-quote-verification-hub/','quote audits')

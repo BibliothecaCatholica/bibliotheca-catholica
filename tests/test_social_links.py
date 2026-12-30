@@ -32,8 +32,9 @@ class SocialLinks(unittest.TestCase):
         self.assertTrue(all('bsky.app' not in u and 'bluesky' not in u.lower() for u in org[0]['sameAs']))
     def test_newsletter_on_about_and_support(self):
         about=(ROOT/'about/index.html').read_text();m=about[about.find('<main'):about.find('</main>')]
-        self.assertIn('href="%s" target="_blank" rel="noopener">Newsletter</a> on Substack'%NL,m)
-        self.assertIn('href="%s" target="_blank" rel="noopener">X</a>'%X,m)
+        ft=about[about.find('<footer'):]  # December 30, 2026: the follow line is in the footer on every page, not in About's four parts
+        self.assertIn('href="%s" target="_blank" rel="noopener">Substack</a>'%'https://bibliothecacatholica.substack.com/',ft)
+        self.assertIn('>X (@BiblioCatholica)</a>',ft)
         self.assertNotIn('bsky.app',m)
         self.assertNotRegex(m,r'(?i)bluesky')
         app=(ROOT/'app.js').read_text();sup=app[app.index('function support()'):app.index("render(h,'support')}")]

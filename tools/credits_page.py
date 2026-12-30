@@ -45,6 +45,11 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
+    {'id': 'art-about', 'used': 'About', 'href': '/about/', 'title': 'Venice: The Dogana and San Giorgio Maggiore',
+     'artist': 'Joseph Mallord William Turner (1775 to 1851)', 'date': '1834',
+     'museum': 'National Gallery of Art, Washington (accession 1942.9.85), Widener Collection',
+     'license': 'CC0 (National Gallery of Art Open Access).', 'source': 'https://www.nga.gov/collection/art-object-page.1224.html',
+     'note': 'Shown across the full width of the page, cropped to a band and resized; true color, no retouching.'},
     {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'Saint Matthew and the angel',
      'artist': 'Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism (not credited to any painter)',
      'date': '2026', 'museum': 'Not a museum work',

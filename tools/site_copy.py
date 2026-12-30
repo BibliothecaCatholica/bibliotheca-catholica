@@ -360,35 +360,23 @@ def acta_source():
      '<a href="https://actasanctorum.org/rights.html" target="_blank" rel="noopener">Translation license: CC BY-NC 4.0</a>'
      '</p><p class="small muted">Read at source. This modern translation is separate from the public-domain editions on this shelf; its fidelity has not been independently reviewed here.</p></section>')
 def about_page(n):
-    return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
-     '<p class="lede">A free Catholic library of libraries: a selected reading room and a curated resource index, with links to original Church sources and digital libraries. Coverage is selective, not exhaustive.</p></div>'
-     '<section class="panel policy"><h2>What is here</h2>'
-     '<p>The library has three parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
-     'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
-     'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/resources/','Resources')+', point to the Church’s own documents and the few outside places we recommend.</p>'
-     '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
-     '<h2>Where the texts come from</h2>'
-     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
-     +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
-     '<p>How a hosted book is made, and how our editions differ from one another, is shown with a real page on '+a('/guides/how-we-make-our-editions/','How we make our editions')+'.</p>'
-     '<h2>Dates, files, and sections</h2>'
-     '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
-     'Ebook files and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
-     'In the reader, sections divide a source into manageable reading lengths; they are navigation aids, not editorial chapters or scholarly paragraph numbers.</p>'
-     '<h2>Licensing &amp; credits</h2>'
-     '<p>The site’s code is under the GNU Affero General Public License (AGPL), the '+a('/data/','open data')+' is dedicated to the public domain under CC0, and the writing on these pages is under CC BY 4.0. Hosted texts carry no license from us: they are public domain in the United States, and each keeps its source’s notice. Author excerpts from Wikipedia are shortened and shared under CC BY-SA 4.0, and each excerpt, portrait, and hosted book is credited in full on '+a('/credits/','Sources and credits')+'. The details are in our <a href="'+LICENSING_URL+'">licensing note</a>, a summary rather than legal advice.</p>'
-     '<h2>Our name</h2>'
-     '<p>Bibliotheca Catholica (bibliothecacatholica.com) is an independent project. It is not affiliated with IntraText’s “Bibliotheca Catholica” collection (intratext.com) or with Minha Biblioteca Católica (bibliotecacatolica.com.br), and it does not speak for them.</p>'
-     '<h2>Rights badges</h2>'
-     '<p>Every edition carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
-     'A rights holder who wants a text or link removed can follow the '+a('/takedown/','takedown process')+'.</p>'
-     '<h2>Editorial policy</h2>'
-     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
-     '<h2>Goals</h2>'
-     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
-     '<h2>Help the library</h2>'
-     '<p>The library is independent and has no ads. You can '+a('/support/','support the library')+', suggest a correction, or offer commentary from the Support page. To follow the project, see '+'<a href="https://x.com/BiblioCatholica" target="_blank" rel="noopener">X</a>'+' and the '+'<a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>'+' on Substack.</p></section>')
+    """The About page (December 30, 2026, Micah: "I like it! well done"): Turner's Venice full width, then four short parts.
+    The painting has no caption; its credit is on /credits/#art-about. The licensing, rights, privacy, takedown and name notes live on their own pages."""
+    img=lambda w:'/assets/hero/about-venice-'+str(w)+'.webp'
+    return ('<div class="page-head has-art about-head"><figure class="about-venice"><img src="'+img(1400)+'" srcset="'+img(800)+' 800w, '+img(1400)+' 1400w, '+img(2400)+' 2400w" sizes="100vw" width="2400" height="1778" fetchpriority="high" decoding="async" '
+     'alt="Painting: sailing boats and gondolas crowd the Venetian lagoon beneath the white domed church of San Giorgio Maggiore and its pink bell tower, with the Dogana, the old customs house, at the right."></figure>'
+     '<div class="about-head-in"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
+     '<p class="lede">A free Catholic library, open to everyone.</p></div></div>'
+     '<div class="about-body">'
+     '<section><h2>Who we are</h2><p>Bibliotheca Catholica is an independent library of Catholic books, saints, prayers and Church teaching. It has no ads and no accounts. Every book is here to read, and to keep as plain text, with an EPUB and a PDF for nearly all of them.</p></section>'
+     '<section><h2>How we make our editions</h2><p>Each book comes from a named printing, in the public domain or openly licensed. We keep the original file, compare the words with the page scan, show the page checks we have made, and log every correction we make afterward.</p>'
+     '<p class="about-links">'+a('/guides/how-we-make-our-editions/','How we make our editions')+a('/credits/','Credits and corrections')+'</p></section>'
+     '<section><h2>Our faithfulness to the Church’s teaching</h2><p>We intend to be faithful to the Magisterium of the Catholic Church. Listing a book is not an endorsement of everything in it.</p>'
+     '<p class="about-links">'+a('/policy/','Our editorial policy')+'</p></section>'
+     '<section><h2>How to help</h2><p>The library is free. You can support it, tell us about a mistake, or send a correction.</p>'
+     '<p class="about-btns">'+a('/support/','Support the library')+'<a href="https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml" data-spot rel="noopener">Report a mistake</a></p></section>'
+     '</div>'
+     '<p class="about-legal">'+a('/credits/','Credits')+' · '+a('/rights/','Rights')+' · '+a('/takedown/','Takedown')+' · '+a('/policy/','Policy')+'</p>')
 
 # --- Newsletter sign-up (owner-approved preview 2026-11-09). The Substack embed is third-party content, so it is
 # used only on the home page and /reading/advent-2026/ (lazy-loaded, responsive, titled); every other page has the

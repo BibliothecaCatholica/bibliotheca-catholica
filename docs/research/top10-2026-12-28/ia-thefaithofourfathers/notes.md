@@ -55,3 +55,11 @@ Leaf 64 table; leaf 328 figures.
 - Footnote reference numbers inside [Note:] blocks are widely misread (bullets, asterisks, quotes, letters for raised numerals). This is the commonest error left, and many footnote blocks stand between paragraphs away from their page.
 - Wrong catalogue imprint (see above).
 - The scan is a Google Books copy with margin specks and a damaged margin on leaf 137.
+
+## Dec 30: final state for hosting
+- corrected-text.txt is the text to build from. The index is left out (leaves 368 to 377, 29,733 characters, one logged deletion).
+- Suggested line for the edition note: "The printed index is left out for now; see the scan."
+- Imprint for the header: New York, P. J. Kenedy & Sons, One Hundred and Tenth Carefully Revised and Enlarged Edition, no printing year; copyright 1917 John Murphy Company.
+- Final sample: 2 differences in 3,303 words on 10 fresh random pages (final-pass.md).
+- Leaf 138: "to rule [It]aly, who resided". The page has lost the first letters at the inner margin and shows "aly,", which Tesseract also reads; the other engine guessed "only". The bracket marks the letters we supplied.
+- Still as read at the damaged margin of leaves 137 and 138: '"or Christianity', "w*:", "w t buried", "in t catacombs", "temp; of worship", "a=.aric", "merous hordes", "devas-ed". Worth a line in the edition note.

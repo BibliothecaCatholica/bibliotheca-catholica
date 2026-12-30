@@ -1526,6 +1526,8 @@ QUOTE_GUIDES=('misattributed-st-augustine-quotes','misattributed-thomas-aquinas-
 def _quote_help(slug):
     """A quiet note at the end of each quote-audit page (December 22, 2026): where a reader who has a quote to check wants a finding aid.
     One disclosure line, the independence line, and a link to the verification workflow; the referral link carries the click-tracking attributes."""
+    # Off since December 30, 2026 (owner): Magisterium AI only on the quote finder, Resources and the home page.
+    return ''
     return ('<aside class="notice quote-help" aria-label="Tracing a quote">'
      '<p><b>Have a different quote to check?</b> '+_mag_link('Magisterium AI','guide_end','quote_audit_'+slug)+' can suggest the author, work, and chapter a line may come from, with citations. '
      'Treat that as a lead, then confirm the wording in a text you can read, using <a href="/guides/verify-church-father-quotes-with-ai/">our verification steps</a> and <a href="/search-texts/">search inside the texts</a>.</p>'

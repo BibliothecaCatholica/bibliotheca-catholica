@@ -228,7 +228,7 @@ class AffiliateLinkTests(unittest.TestCase):
         hits = {n for n, h in allp.items() if MAG in h}
         self.assertEqual(hits, SP.placement_files())
         self.assertIn('index.html', hits)  # home Ask block, 21 November 2026
-        self.assertTrue(hits >= {'work/confessions/index.html', 'work/orthodoxy/index.html', 'work/dei-verbum/index.html'})
+        self.assertTrue(hits >= {'quote-finder/index.html', 'resources/index.html'})  # owner, Dec 30, 2026: the quote finder, Resources, and the home page
         for name, html in allp.items():
             head = html[:html.index('<main')] if '<main' in html else html
             self.assertNotIn(MAG, head, name + ': header')
@@ -274,21 +274,7 @@ class AffiliateLinkTests(unittest.TestCase):
                 s = f.read_text(encoding='utf-8', errors='ignore')
                 self.assertNotIn('magisterium.com/pro', s, f.name); self.assertNotIn('via=micah', s, f.name)
 
-    def test_support_names_the_tool_apart_from_donations(self):
-        sc = jsvar('data/site-copy.js', 'SITE_COPY')
-        note = sc['supportTools']
-        self.assertIn('<h2 class="sup-h">A tool we recommend</h2>', note)
-        self.assertIn('Magisterium AI', note)
-        self.assertNotIn(MAG, note); self.assertNotIn('sponsored', note)  # no referral link on /support/
-        self.assertIn('not a donation to the library', note)
-        self.assertIn('You can donate through PayPal or Buy Me a Coffee', note)
-        app = (ROOT / 'app.js').read_text(encoding='utf-8')
-        sup = app[app.index('function support()'):app.index("render(h,'support')}")]
-        self.assertLess(sup.index('Donate with PayPal'), sup.index('SC.supportTools'))
-        self.assertLess(sup.index('Other ways to help'), sup.index('SC.supportTools'))
-        self.assertEqual(re.findall(r"var SUPPORT=\{([a-z]+):.*?,([a-z]+):", app)[0], ('paypal', 'bmc'))  # PayPal and Buy Me a Coffee are the donation options
-        self.assertIn('https://buymeacoffee.com/bibliothecacatholica', app)
-
+    # test_support_names_the_tool_apart_from_donations removed (owner, Dec 30, 2026: no Magisterium AI on /support/)
     def test_disclosure_lists_every_magisterium_page(self):
         html = main_of(self.pages['disclosure/index.html'])
         para = html[html.index('<h2>Magisterium AI</h2>'):]
@@ -302,15 +288,12 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn('Readers who subscribe to Magisterium AI through our links get 25% off their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica.', para)
         self.assertIn(MAG, para)
 
-    def test_quote_audit_pages_carry_one_disclosed_link(self):
+    def test_quote_audit_pages_carry_no_referral_link(self):
+        # Owner, December 30, 2026: Magisterium AI only on the quote finder, Resources and the home page.
         import sys; sys.path.insert(0, str(ROOT / 'tools')); import guide_pages
         for slug in guide_pages.QUOTE_GUIDES:
             html = self.pages['guides/' + slug + '/index.html']
-            self.assertEqual(html.count('href="' + MAG + '"'), 1, slug)
-            self.assertEqual(html.count('class="disclosure small"'), 1, slug)
-            self.assertIn('data-magisterium-cta=""', html)
-            self.assertIn('rel="noopener sponsored"', html)
-            self.assertIn('is not endorsed by Magisterium AI', html)
+            self.assertNotIn('href="' + MAG + '"', html, slug)
 
     def test_agents_md_rules(self):
         t = ''.join((ROOT / f).read_text() for f in ('docs/IMPLEMENTATION-NOTES.md', 'docs/PROJECT-RULES.md', 'docs/ANALYTICS.md'))

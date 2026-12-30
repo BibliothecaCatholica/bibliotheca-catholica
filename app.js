@@ -611,7 +611,7 @@ function results(q){
   if(citation)h+='<p id="citation-result"></p>';
   if(!R.length&&!citation&&!nothing)h+=searchSuggest(q)+'<div class="empty">No matches in the collections loaded so far. Try another name or title, switch to Everything, or use an original-source search above.</div>';
   order.forEach(function(g){var L=groups[g];if(!L)return;h+='<section class="sr-group"><div class="cat-title"><h2>'+esc(g==='Author'?'Authors':g==='Saint'?'Saints':g==='Work'?'Works':g)+' <span class="small">('+L.length+')</span></h2></div>'+L.slice(0,60).map(function(e){return '<a class="sr-item" href="'+esc(e.h)+'"'+(e.ext?' target="_blank" rel="'+extRel(e.h)+'"':'')+'><small>'+esc(e.type)+(e.ext?' · '+esc(host(e.h))+'':'')+'</small><br><b>'+hl(e.t,q)+'</b><span>'+hl(e.s.slice(0,220),q)+'</span></a>'}).join('')+'</section>'});
-  render(h+(R.length||citation?(SC.contextualCtas&&SC.contextualCtas.search_helper||''):''),'');
+  render(h,'');  /* no Magisterium AI call on search results since December 30, 2026 (the quote finder keeps it) */
   if(citation){
     var slot=document.getElementById('citation-result');
     var showCitation=function(title){var link=document.createElement('a');link.href=citation.href;link.textContent=title;slot.appendChild(link)};

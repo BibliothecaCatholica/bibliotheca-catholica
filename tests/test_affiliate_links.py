@@ -65,7 +65,7 @@ class AffiliateLinkTests(unittest.TestCase):
             # owner, December 6, 2026: Buy in print is the last row of the "More ways to read" panel, after every free option
             self.assertIn(v['html'].replace('<h2>Buy in print</h2>', ''), html, wid)
             buy = html.index('<h3>Buy in print</h3>')
-            self.assertLess(html.index('<h3>Find in a library</h3>'), buy, wid)
+            self.assertNotIn('<h3>Find in a library</h3>', html, wid)  # owner, December 30, 2026: no outside finders on book pages
             if '>Read here</a>' in html or '>Read</a>' in html:
                 self.assertLess(html.index('class="btn" href="/#/read/'), buy, wid)
         # never on related (non-Catholic) writers' books, Magisterium documents, or reference works

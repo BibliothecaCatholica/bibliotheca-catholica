@@ -856,9 +856,8 @@ def reading_actions(w,PE,pd):
              for x in w['editions'] if x.get('text') and not x.get('retired') and EPUBS.get(x['id'],{}).get('part')] if e and EPUBS.get(e['id'],{}).get('part') else None
     download=('<p>'+('<br>'.join(by_part)+'<br>' if by_part else ' · '.join(dl)+(' · ' if e and e['id'] in EPUBS else ''))+(a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
-    library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library',True)+'</p>'
     buy=PE['works'][w['id']]['html'].replace('<h2>Buy in print</h2>','') if w['id'] in PE['works'] else ''
-    rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
+    rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Buy in print',buy)+'</ul>'
     if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>',''
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
     names=[n for n,v in (('Listen',listen),('download',download),('print copies',buy)) if v]  # the heading names only what is offered, as in work() in scripts/library.js
@@ -1083,7 +1082,7 @@ def main():
                    lambda w:dict({'@type':'Person','name':w['author']},**({'url':SITE+'author/'+w['authorId']+'/'} if w.get('authorId') in auth_ids else {})))
     SUMMA=summa_pages(out,lib) if (ROOT/'data/summa.json').exists() else None
     for w in lib['works']:
-        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+page_check_html(e)+'</li>'
+        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+page_check_html(e)+'</li>'
         live_eds=[e for e in w['editions'] if not e.get('retired')];ret_eds=[e for e in w['editions'] if e.get('retired')]
         eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier '+('edition' if len(ret_eds)==1 else 'editions')+', kept for reference</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')

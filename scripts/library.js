@@ -193,8 +193,8 @@ function pageCheckLine(e){var c=e&&e.pageCheck;if(!c||!c.words)return '';var pct
 function editionRow(w,e,primary){
  var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(c.name)}).join(' · ');
  var acts=[];
- if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');acts.push(link(e.source,'Source edition'))}
- else acts.push(extLink(e.source,'Read full text at source',w.id));
+ if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');}
+ else{}
  return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p>'+(pageCheckLine(e)?'<p class="ed-check small">'+esc(pageCheckLine(e))+'</p>':'')+(e.retired?'<p class="small muted">'+esc(e.retired.reason)+'</p>':'')+'<p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
 }
 function way(label,body,id){return body?'<li class="way"'+(id?' id="'+id+'"':'')+'><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>':''}
@@ -212,7 +212,7 @@ function workAbout(w){
 function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w){render('<h1>Work not found</h1><a href="#/library">Browse the library</a>','library');return}
  var full=w.editions.filter(function(e){return e.access==='full-text'&&!e.retired}),retired=w.editions.filter(function(e){return e.retired}),refs=w.editions.filter(function(e){return e.access==='reference'});
  var hosted=full.find(function(e){return e.text}),ext=!hosted&&full[0];
- var cta=hosted?'<a class="btn" href="#/read/'+w.id+'/'+hosted.id+'">Read here</a>'+(editionReadLabel(hosted)!=='Read here'?' <span class="small muted">'+esc(editionReadLabel(hosted).replace(/^Read translation by/,'Translated by'))+'</span>':''):ext?'<a class="btn" href="'+esc(ext.source)+'" target="_blank" rel="noopener" data-open-text="'+esc(w.id)+'">Read at source</a>':'';
+ var cta=hosted?'<a class="btn" href="#/read/'+w.id+'/'+hosted.id+'">Read here</a>'+(editionReadLabel(hosted)!=='Read here'?' <span class="small muted">'+esc(editionReadLabel(hosted).replace(/^Read translation by/,'Translated by'))+'</span>':''):'';
  if(w.status==='not-yet-available')cta='<p class="small">Not yet available online.</p>';
  var recs=audioFor(w.id);
  // Reading actions (owner-approved design, December 6, 2026): short labels; the full LibriVox title stays in the tooltip.
@@ -227,14 +227,12 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  // A work published as several books (the Summa, one per part): a line per book, each with its own files. Mirror: reading_actions().
  var byPart=ep&&ep.part?w.editions.filter(function(x){return x.text&&!x.retired&&(window.EPUBS[x.id]||{}).part}).map(function(x){var b=window.EPUBS[x.id];return esc(b.part)+': <a download href="'+esc(b.url||'/'+b.path)+'">EPUB</a>'+(b.pdf?' · <a download href="'+esc(b.pdf.url)+'">PDF</a>':'')+' · <a download href="'+esc(creditedTxt(x))+'">Plain text</a>'}):null;
  // Where we host the EPUB ourselves, no outside copies are offered (owner, December 18, 2026: host rather than send readers away).
- if(!ep)opts.forEach(function(o){dl.push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider)+'</a>')});
- var dlRow=dl.length?'<p>'+(byPart?byPart.join('<br>')+'<br>':dl.join(' · ')+(ep||opts.length?' · ':''))+(ep||opts.length?'<a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
+  var dlRow=dl.length?'<p>'+(byPart?byPart.join('<br>')+'<br>':dl.join(' · ')+(ep||opts.length?' · ':''))+(ep||opts.length?'<a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
  var buy=printEditions(w).replace('<h2>Buy in print</h2>','');
  var q=encodeURIComponent(w.title+' '+(w.author||''));
- var libRow='<p><a href="https://search.worldcat.org/search?q='+q+'" target="_blank" rel="noopener">WorldCat</a> · <a href="https://openlibrary.org/search?q='+q+'" target="_blank" rel="noopener">Open Library</a></p>';
- var excerpt=(w.readingLinks||[]).length?w.readingLinks.map(function(item){return '<p>'+link(item.url,item.label)+(item.note?' <span class="small muted">'+esc(item.note)+'</span>':'')+'</p>'}).join(''):'';
+ var excerpt='';
  var others=full.filter(function(e){return e!==hosted&&e!==ext});
- var waysList=way('Excerpt',excerpt)+way('Listen',listenRow,'way-listen')+way('Download',dlRow)+way('Read offline',hosted?'<div class="off-box" data-off-w="'+esc(w.id)+'" data-off-ed="'+esc(hosted.id)+'"></div>':'')+way('Find in a library',libRow)+way('Buy in print',buy);
+ var waysList=way('Excerpt',excerpt)+way('Listen',listenRow,'way-listen')+way('Download',dlRow)+way('Read offline',hosted?'<div class="off-box" data-off-w="'+esc(w.id)+'" data-off-ed="'+esc(hosted.id)+'"></div>':'')+way('Buy in print',buy);
 
  // Part D title page (Orthodoxy pilot): a facts line computed from the hosted text, three choices, and About this edition.
  var PD=hosted&&(window.TEXT_PAGES||{})[w.id]&&window.TEXT_PAGES[w.id].d,titlePage='';

@@ -110,7 +110,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-11505-r2 | All Things Considered | 98% | map | yes | yes | yes |
 | pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 98% | map | yes | yes | yes |
 | pg-35110 | An Essay on the Development of Christian Doctrine | 94% | map | yes | yes | yes |
-| ia-explanationofbal00kink-r2 | An Explanation of the Baltimore Catechism of Christian Doctrine | 0% | map | yes | yes | yes |
+| ia-explanationofbal00kink-r3 | An Explanation of the Baltimore Catechism of Christian Doctrine | 0% | map | yes | yes | yes |
 | pg-19690-r2 | Apologia pro vita sua | 99% | map | yes | yes | yes |
 | pg-22362-r2 | Appreciations and Criticisms of the Works of Charles Dickens | 92% | map | yes | yes | yes |
 | pga-0500731 | C | 96% | map | yes | yes | yes |
@@ -150,7 +150,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-a615268500wiseuoft | Four Lectures on the Offices and Ceremonies of Holy Week | 0% | map | yes | yes | yes |
 | pg-64074-r2 | G. F. Watts | 98% | map | yes | yes | yes |
 | ia-gkcasmcbeingcoll0000gkch | G.K.C. as M.C. | 0% | map | yes | yes | yes |
-| ia-generallyspeakin00ches-r2-ocr2 | Generally Speaking | 0% | map | yes | yes | yes |
+| ia-generallyspeakin00ches-r2-ocr2-r2 | Generally Speaking | 0% | map | yes | yes | yes |
 | pg-19535-r2 | George Bernard Shaw | 89% | map | yes | yes | yes |
 | pg-14706-r2 | Greybeards at Play | 0% | map | yes | yes | yes |
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |

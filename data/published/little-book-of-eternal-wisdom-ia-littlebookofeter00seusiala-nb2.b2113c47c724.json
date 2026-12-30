@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-littlebookofeter00seusiala-nb2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/little-book-of-eternal-wisdom-ia-littlebookofeter00seusiala-nb2.b2113c47c724.epub"
+  },
+  "fringe": false,
+  "slug": "little-book-of-eternal-wisdom-ia-littlebookofeter00seusiala-nb2.b2113c47c724",
+  "title": "Little Book of Eternal Wisdom",
+  "author": "Henry Suso",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-littlebookofeter00seusiala-nb2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "little-book-of-eternal-wisdom",
+  "editionId": "ia-littlebookofeter00seusiala-nb2",
+  "hostedEditionId": "ia-littlebookofeter00seusiala-nb2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/little-book-of-eternal-wisdom-ia-littlebookofeter00seusiala-nb2.b2113c47c724.epub",
+    "bytes": 326592,
+    "sha256": "b2113c47c72418454adebc7546d008b8b249c8adcbe52d3b96998ada4f567063",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/little-book-of-eternal-wisdom-ia-littlebookofeter00seusiala-nb2.b2113c47c724.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/little-book-of-eternal-wisdom-ia-littlebookofeter00seusiala-nb2.b2113c47c724.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 326592,
+     "sha256": "b2113c47c72418454adebc7546d008b8b249c8adcbe52d3b96998ada4f567063",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 807,
+  "batch": "batch-1"
+ },
+ "seq": 856
+}

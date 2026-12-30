@@ -1,0 +1,280 @@
+{
+  "id": "ia-littlebookofeter00seusiala-nb2",
+  "kind": "ocr-transcription",
+  "title": "Little Book of Eternal Wisdom",
+  "author": "Henry Suso",
+  "rights": "Public domain in the USA. Printed about 1910 (imprimatur of 14 April 1910); the title page prints no year.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "littlebookofeter00seusiala",
+      "url": "https://archive.org/details/littlebookofeter00seusiala",
+      "year": 1910,
+      "publisher": "Norwood ; London : Angelus",
+      "ocr": "littlebookofeter00seusiala_djvu.xml",
+      "ocrSha256": "c6d097c69f4bb0914fcede8dcae2251b698271afae20c28d143a031a33a0b58c",
+      "leaves": [
+        0,
+        175
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5579,
+          "tesseract": 37
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (37 of 5616 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 45456,
+  "unknownWords": 23,
+  "readRate": 0.9995,
+  "flaggedBlocks": 18,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "Thurgarton"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Diepenbrock"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "notning"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "allowest",
+        "sorrily"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "garnish"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "continuest",
+        "disarmest"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "derivest",
+        "reciprocation"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "gloat"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "disenthrall",
+        "swervest"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "comeliest",
+        "inscrutably"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "outflowings"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "abiltty"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "forgavest"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "stoodst"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "foundest"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "mhil",
+      "reading": "nihil"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "xIIl",
+      "reading": "xIIi"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    }
+  ],
+  "text": "data/texts/ia-littlebookofeter00seusiala-nb2.txt",
+  "sha256": "04afb35837e150df17fe5fbb87bdf6b186a30d5dc6028a84ac823d0aad947070",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 45456,
+    "unknown": 23,
+    "readRate": 0.9995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5579,
+      "tesseract": 37
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 9
+      },
+      "completeness": {
+        "ocr2Words": 45686,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3,
+          169
+        ],
+        "leavesOutOfOrder": [
+          9
+        ],
+        "outputWords": 45536,
+        "ratio": 0.9967,
+        "leavesMissingRuns": [
+          169
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45536,
+        "unread": 29,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45536,
+        "unread": 29,
+        "readByList": 0,
+        "readRate": 0.9994
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      175
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 31,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "wave 2 #5: Norwood: Angelus Press, 1910; confirm title/copyright page before credit",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-littlebookofeter00seusiala-nb2.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-littlebookofeter00seusiala-nb2.notes.md"
+  }
+}

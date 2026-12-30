@@ -27,9 +27,13 @@ def ext(u,label=None):return '<a href="'+E(u)+'" target="_blank" rel="noopener">
 def srcs(urls):
     urls=[u for u in (urls or []) if u]
     return ' <span class="rsrc">(Source: '+', '.join(ext(u) for u in urls)+')</span>' if urls else ''
-def fact(f,extra=''):
-    if not f:return NYV
-    return (UNV+' ' if f.get('unv') else '')+E(f['v'])+extra+srcs(f['s'])
+DASH='-'
+LEFT=[]  # facts left out of what visitors see because they are unverified (owner, December 30, 2026); build_rites.py writes the list
+def ok(f):return bool(f) and not f.get('unv')
+def left(what,f=None):LEFT.append(what+(': '+str(f.get('v'))[:140] if f else ': not verified'))
+def fact(f,extra='',what='fact'):
+    if not ok(f):left(what,f);return DASH
+    return E(f['v'])+extra+srcs(f['s'])
 def badge(r):
     return '<a class="rights-badge rb-'+r['rights'].replace('_','-')+'" href="/rights/" data-rights="'+r['rights']+'" title="'+E(RLABEL[r['rights']]+'. '+r['evidence']+' Checked '+r['checked']+'. Not legal advice.')+'"><span class="rb-k">Rights:</span> '+E(RLABEL[r['rights']])+'</a>'
 def crumbs(*items):
@@ -73,7 +77,7 @@ def info(D,lid,view):
             if lid.startswith('fam-'):cap=cap.replace(' its own',' their own')
             leg=LEGEND_P
             src=('Source: '+ext(L['psrc'])+', as listed on '+E(L['asof'])+'.') if L.get('psrc') else 'Sources: each Church\'s list on GCatholic, linked from its page below.'
-        else:cap=L.get('pmsg') or 'Present country list not verified.';leg='';src=''
+        else:cap='';leg='';src=''
     else:
         if codes:
             cap='Approximate historical heartland of '+nm+': '+(L['hdesc'] or '')+'.';leg=LEGEND_H
@@ -139,12 +143,12 @@ def landing(D):
     rows=''
     for r in ch:
         L=D['layers'].get(r['id']) or {};n=len(L.get('present') or [])
-        hd=r.get('head');hcell=((UNV+' ' if hd.get('unv') else '')+E(hd['v'])+(' <span class="small">('+E(hd.get('by',''))+(', '+E(hd['asof']) if hd.get('asof') else '')+')</span>' if hd.get('by') else '')) if hd else NYV
+        hd=r.get('head');hcell=(E(hd['v'])+(' <span class="small">('+E(hd.get('by',''))+(', '+E(hd['asof']) if hd.get('asof') else '')+')</span>' if hd.get('by') else '')) if ok(hd) else (left(r['id']+' head',hd) or DASH)
         if r['id']=='latin':cc='Worldwide (not shaded)'
         elif n:cc=str(n)+(' country' if n==1 else ' countries')+' <button type="button" class="rites-show" data-layer="'+r['id']+'" hidden>Show on map</button>'
-        else:cc='Not verified'+(' <button type="button" class="rites-show" data-layer="'+r['id']+'" hidden>Show heartland</button>' if L.get('heartland') else '')
+        else:cc=DASH+(' <button type="button" class="rites-show" data-layer="'+r['id']+'" hidden>Show heartland</button>' if L.get('heartland') else '')
         rows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Tradition (CCEO)">'+E(D['families'][r['family']]['label'] if r['family']!='lat' else 'Not covered by CCEO')+'</td>'
-               '<td data-label="Catechism (CCC 1203)">'+E(r['ccc']['v'])+'</td><td data-label="Status">'+(((UNV+' ') if r['status'].get('unv') else '')+E(r['status']['v']) if r.get('status') else NYV)+'</td>'
+               '<td data-label="Catechism (CCC 1203)">'+E(r['ccc']['v'])+'</td><td data-label="Status">'+(E(r['status']['v']) if ok(r.get('status')) else (left(r['id']+' status',r.get('status')) or DASH))+'</td>'
                '<td data-label="Head">'+hcell+'</td><td data-label="Own jurisdiction in">'+cc+'</td></tr>')
     table=('<div class="table-wrap" role="region" aria-labelledby="rites-t1" tabindex="0"><table class="rites-table"><caption id="rites-t1">The 24 Churches sui iuris</caption><thead><tr><th scope="col">Church</th><th scope="col">Tradition (CCEO can. 28 §2)</th><th scope="col">Catechism (CCC 1203)</th><th scope="col">Canonical status</th><th scope="col">Head</th><th scope="col">Own jurisdiction in</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
            '<p class="small">Heads are as listed on the date shown and are re-checked every six months. Every entry\'s sources are on its page.</p>')
@@ -152,7 +156,7 @@ def landing(D):
     for r in lat:
         L=D['layers'].get(r['id']) or {};n=len(L.get('present') or [])
         where=(E(r['geography']['v']) if r.get('geography') else '')+((' ' if r.get('geography') else '')+'Own jurisdiction in '+', '.join(E(x) for x in names(D,L['present']))+'. <button type="button" class="rites-show" data-layer="'+r['id']+'" hidden>Show on map</button>' if n else '')
-        lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(((UNV+' ') if r['books'].get('unv') else '')+E(r['books']['v']) if r.get('books') else '<span class="small">Not listed</span>')+'</td></tr>')
+        lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(E(r['books']['v']) if ok(r.get('books')) else (left(r['id']+' books',r.get('books')) or DASH))+'</td></tr>')
     ltable=('<div class="table-wrap" role="region" aria-labelledby="rites-t2" tabindex="0"><table class="rites-table"><caption id="rites-t2">Rites and uses within the Latin Church</caption><thead><tr><th scope="col">Rite or use</th><th scope="col">Where</th><th scope="col">Current books</th></tr></thead><tbody>'+lrows+'</tbody></table></div>')
     import site_copy  # the section-header engraving (tools/site_copy.py PAGE_ART)
     import site_copy
@@ -193,28 +197,38 @@ def CARRENO():
     import site_copy  # Carreño's Mass belongs on the Roman Rite page and the comparison page, never on the Eastern Churches (owner, December 30, 2026)
     alt=site_copy.PAGE_ART['rites-compare'][5]
     return ('<figure class="rites-painting"><img src="/assets/hero/rites-carreno-1400.webp" srcset="/assets/hero/rites-carreno-640.webp 640w, /assets/hero/rites-carreno-1000.webp 1000w, /assets/hero/rites-carreno-1400.webp 1400w, /assets/hero/rites-carreno-2000.webp 2000w" sizes="(max-width: 1100px) 100vw, 1100px" width="1400" height="976" loading="lazy" decoding="async" alt="'+E(alt)+'"></figure>')
+def rite_painting(r):
+    """A painting at the top of one Church's page, shown only when data/rites-art.json has an entry for it (the paintings thread supplies the
+    files; no caption, the credit goes on /credits/). Entry: {"<record id>": {"file": "rite-<id>", "widths": [640, 1000, 1400], "w": 1400, "h": 900, "alt": "..."}}.
+    Slots wanted first: armenian, maronite, coptic, byzantine, ethiopian. Nothing renders until an entry exists."""
+    p=Path(__file__).resolve().parents[1]/'data/rites-art.json'
+    if not p.exists():return ''
+    e=json.loads(p.read_text()).get(r['id'])
+    if not e:return ''
+    ws=e['widths'];big=ws[-1]
+    return ('<figure class="rites-painting"><img src="/assets/hero/'+e['file']+'-'+str(big)+'.webp" srcset="'+', '.join('/assets/hero/'+e['file']+'-'+str(w)+'.webp '+str(w)+'w' for w in ws)+'" sizes="(max-width: 1100px) 100vw, 1100px" width="'+str(e['w'])+'" height="'+str(e['h'])+'" fetchpriority="high" decoding="async" alt="'+E(e['alt'])+'"></figure>')
 def record_page(D,r):
     F=D['families'][r['family']];d=rec_desc(r,F);L=D['layers'].get(r['id']);vis=('A Church sui iuris of the '+{'Constantinopolitan (Byzantine)':'Byzantine'}.get(F['label'],F['label'])+' tradition.') if r['kind']=='church' else 'A rite or use within the Latin Church.'
     eb=('Church sui iuris · '+(F['label']+' tradition' if r['family']!='lat' else 'Latin Church')) if r['kind']=='church' else 'Rite or use · Latin Church'
     dl=''
-    def row(k,v):return '<div><dt>'+E(k)+'</dt><dd>'+v+'</dd></div>'
+    def row(k,v):return '' if v==DASH else '<div><dt>'+E(k)+'</dt><dd>'+v+'</dd></div>'
     if r['kind']=='church':
         dl+=row('Tradition (CCEO can. 28 §2)',fact(r['cceo']))+row('Catechism (CCC 1203)',fact(r['ccc']))+row('Canonical status',fact(r.get('status')))
         hd=r.get('head');dl+=row('Head',fact(hd,(' (as listed by '+E(hd['by'])+(' on '+E(hd['asof']) if hd.get('asof') else '')+')') if hd and hd.get('by') else ''))
     else:
         dl+=row('Church','<a href="/rites/latin/">Latin Church</a>')
     if r.get('centre'):dl+=row('Historical centre' if r['kind']=='church' else 'Centre',fact(r['centre'],(' <span class="small">('+E(r['centre']['role'])+')</span>' if r['centre'].get('role') else '')))
-    elif r['kind']=='church':dl+=row('Historical centre',NYV)
+    elif r['kind']=='church':left(r['id']+' historical centre')
     if r['kind']=='church' and r['id']!='latin':dl+=row('Present see',fact(r.get('see'),(' <span class="small">('+E(r['see']['role'])+')</span>' if r.get('see') and r['see'].get('role') else '')))
     if r.get('geography'):dl+=row('Where it is used',fact(r['geography']))
     if r.get('books'):dl+=row('Liturgical books',fact(r['books'],(' <span class="small">'+E(r['books']['note'])+'</span>' if r['books'].get('note') else '')))
     if L:
         pc=L['present']
-        dl+=row('Own jurisdiction in',(E(', '.join(names(D,pc)))+' ('+str(len(pc))+')'+srcs([L['psrc']])+(' <span class="small">As listed on '+E(L['asof'])+'.</span>' if L.get('asof') else '')) if pc else E(L.get('pmsg') or 'Not verified'))
+        dl+=row('Own jurisdiction in',(E(', '.join(names(D,pc)))+' ('+str(len(pc))+')'+srcs([L['psrc']])+(' <span class="small">As listed on '+E(L['asof'])+'.</span>' if L.get('asof') else '')) if pc else DASH)
         if L['heartland']:dl+=row('Approximate historical heartland',E(L['hdesc'])+' ('+E(', '.join(names(D,L['heartland'])))+')'+srcs([L['hsrc']]))
     elif r['id']=='latin':dl+=row('Own jurisdiction in','Worldwide. The Latin Church is not shaded on the map.')
     if r.get('note'):dl+=row('Note',fact(r['note']))
-    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],vis)+(CARRENO() if r['id']=='latin-roman' else '')+'<dl class="rites-facts panel">'+dl+'</dl>'
+    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],vis)+(CARRENO() if r['id']=='latin-roman' else rite_painting(r))+'<dl class="rites-facts panel">'+dl+'</dl>'
     if r.get('status_magisterial'):
         h+='<section class="panel"><h2>Legislation in force</h2><p>The wording follows Traditionis custodes (2021): the liturgical books promulgated by Saint Paul VI and Saint John Paul II are "the unique expression of the lex orandi of the Roman Rite" (art. 1); the diocesan bishop authorizes "the use of the 1962 Roman Missal" (art. 2), "the Missal antecedent to the reform of 1970" (art. 3).</p><ul>'+''.join('<li>'+E(s['v'])+srcs(s['s'])+'</li>' for s in r['status_magisterial'])+'</ul></section>'
     if r.get('sub'):

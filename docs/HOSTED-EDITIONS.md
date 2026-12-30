@@ -188,6 +188,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-stathanasiusonth00athauoft-r3 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
 | ia-stcyprianonlords00cypruoft | On the Lord's Prayer | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
+| ia-onnatureofsoulbe0003plot | On the Nature of the Soul (the Fourth Ennead) | 0% | map | yes | yes | yes |
 | ia-OnThePriesthood-ocr2-r3 | On the Priesthood | 0% | map | yes | yes | yes |
 | ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |

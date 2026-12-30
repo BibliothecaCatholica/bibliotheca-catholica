@@ -10001,4 +10001,14 @@ WORKS = {
    ('52-the-burial', 'LI', 'The Burial', 'LI. — THE BURIAL.', '" And Nicodemus also came, who at first came', 'the sepulchre represented in all time.'),
    ('53-the-guards', 'LII', 'The Guards', 'LII. — THE GUARDS.', '" And the next day which followed the day', 'Brendon & Son, Ltd.'),
   ]),
+ # auto_map draft (December 30, 2026): The True and the False Infallibility of the Popes (ia-a581640200fessuoft), 5 parts.
+ 'true-and-false-infallibility-of-the-popes-fessler': dict(edition='ia-a581640200fessuoft', kind='ch', noun='Chapter', nouns='Chapters',
+  start_after='[Note: * This division, being made for the convenience of English readers, is given in the words of the Translator. It must be borne in mind that the headings of the chapters are all taken from Dr. Schulte’s pamphlet; if not in his own words, at least in their substance.—TRANSLATOR,]',
+  parts=[
+   ('01-exposition-of-the-subject-as-introduction', 'I', 'Exposition of the Subject as Introduction', ('CHAPTER I.', '‘EXPOSITION OF THE SUBJECT AS INTRODUCTION.’'), 'I. THE general exposition of the subject with which', "Infallibility Dogma.'—German-Hungarian Monthly Journal, December 1870."),
+   ('02-the-contents-of-the-definition-of-the-vati-can-council-on', 'II', 'The Contents of the Definition of the Vatican Council', ('CHAPTER II.', '‘THE CONTENTS OF THE DEFINITION OF THE VATI-', 'CAN COUNCIL, ‘‘ON THE INFALLIBLE TEACHING', 'OFFICE OF THE ROMAN PONTIFF.” ’*'), '7, THIS portion of Dr. Schulte’s pamphlet contains a', 'to the domain of civil society.”’'),
+   ('03-doctrinal-propositions-of-the-pope-simple-and-ex-cathedra', 'III', 'Doctrinal Propositions of the Pope, and Acts of Popes in Relation to States', ('CHAPTER III.', '‘DOCTRINAL PROPOSITIONS OF THE POPE, SIMPLE AND', '‘‘ EX CATHEDRA.’’—ACTS OF POPES BEARING UPON', 'THEIR RELATIONS TOWARDS STATES, COUNRIES,', 'PEOPLES, AND INDIVIDUALS.’'), '14. IN this portion of his treatise, Dr. Schulte', 'were violated in favour of heretics.'),
+   ('04-pleas-devised-to-quiet-the-conscience-and-their', 'IV', 'Pleas Devised to Quiet the Conscience, and Their Confutation', ('CHAPTER IV.', '‘PLEAS DEVISED TO QUIET THE CONSCIENCE, AND', 'THEIR CONFUTATION.*.'), '30. IT is in this section of his Pamphlet', 'to the injury of the Church.'),
+   ('05-considerations-on-the-state-law', 'V', 'Considerations on the State Law', ('CHAPTER V.', '‘CONSIDERATIONS ON THE STATE LAW.’'), '35. UNDER this title Dr. Schulte collects together as', 'advance the knowledge of the Truth.'),
+  ]),
 }

@@ -35,7 +35,7 @@ SOURCES={
  'calibre':('calibre User Manual: The graphical user interface','https://manual.calibre-ebook.com/gui.html'),
 }
 def src(*keys):
-    return '<p class="small guide-source">Checked '+CHECKED+' against '+', '.join('<a href="'+E(SOURCES[k][1])+'" target="_blank" rel="noopener">'+E(SOURCES[k][0])+'</a>' for k in keys)+'.</p>'
+    return '<p class="small guide-source">Checked '+CHECKED+' against '+', '.join(E(SOURCES[k][0]) for k in keys)+'.</p>'
 def ol(*steps):return '<ol>'+''.join('<li>'+s+'</li>' for s in steps)+'</ol>'
 def epub_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides</div><h1>Read an EPUB on your device</h1>'
@@ -53,7 +53,7 @@ def epub_html():
        'Wait for the book to arrive in your Kindle library, then open it on your Kindle or in the Kindle app.')+
      '<p class="small">Amazon’s limits: up to 25 attachments and 50 MB per email, and up to 15 approved email addresses.</p>'
      '<h3>In a web browser</h3>'+ol(
-       'Go to <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener">amazon.com/sendtokindle</a> and sign in with your Amazon account.',
+       'Go to amazon.com/sendtokindle and sign in with your Amazon account.',
        'Drag the EPUB onto the page, or select it from your computer. Files can be up to 200 MB.',
        'Make sure “Add to your library” is turned on so the book stays in your Kindle library, then send it.')+
      '<h3>From the Kindle app on a phone or tablet</h3>'+ol(

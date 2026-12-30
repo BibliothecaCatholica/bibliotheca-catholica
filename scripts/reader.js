@@ -236,8 +236,12 @@ function calmBar(banner,w,e,head){
  var acts=banner.querySelector('.rb-actions');if(!acts)return;
  var more=document.createElement('details');more.className='rb-more';
  var links='';Array.prototype.forEach.call(document.querySelectorAll('.topbar .mainnav a.nav-gl[href]'),function(a){var t=(a.textContent||'').trim();if(t)links+='<a href="'+esc(a.getAttribute('href'))+'">'+esc(t)+'</a>'});
- more.innerHTML='<summary class="rb-btn rb-more-sum" aria-label="More: notes, offline, print, theme, site menu" title="More"><span aria-hidden="true">\u22EF</span></summary><div class="rb-menu rb-more-menu"><div class="rb-more-tools"></div><button type="button" data-act="theme">Light or dark</button><a class="rb-more-link" href="/work/'+esc(w.id)+'/">About this edition</a><button type="button" data-act="help">Keyboard shortcuts</button>'+(links?'<nav class="rb-more-site" aria-label="Site menu"><span class="rb-more-h">Site</span>'+links+'</nav>':'')+'</div>';
+ more.innerHTML='<summary class="rb-btn rb-more-sum" aria-label="More: notes, offline, print, theme, site menu" title="More"><span aria-hidden="true">\u22EF</span></summary><div class="rb-menu rb-more-menu"><div class="rb-more-tools"></div><button type="button" data-act="theme">Light or dark</button><a class="rb-more-link" href="/work/'+esc(w.id)+'/">About this edition</a><button type="button" data-act="spot">Spotted a mistake?</button><button type="button" data-act="help">Keyboard shortcuts</button>'+(links?'<nav class="rb-more-site" aria-label="Site menu"><span class="rb-more-h">Site</span>'+links+'</nav>':'')+'</div>';
  var tools=more.querySelector('.rb-more-tools');
+ var sp=more.querySelector('[data-act="spot"]');if(sp)sp.addEventListener('click',function(){more.removeAttribute('open');if(!window.BCCite||!BCCite.spot)return;var art=document.getElementById('reading-text');
+  BCCite.spotWatch&&!sp.dataset.w&&(sp.dataset.w='1',art&&BCCite.spotWatch(art));
+  var hv=document.querySelector('.rs-heads .here a'),st=document.querySelector('.reader-pagination span');
+  BCCite.spot({workId:w.id,editionId:e.id,author:w.author,title:w.title,part:(hv&&hv.textContent.trim())||(st&&st.textContent.trim())||'',edition:e.editionCredit||e.label,url:location.href},sp,(window.getSelection()||'').toString().replace(/\s+/g,' ').trim().slice(0,600))})
  var notes=acts.querySelector('[data-act="notes"]');if(notes)tools.appendChild(notes);
  Array.prototype.forEach.call(acts.querySelectorAll('details.rb-print'),function(d){tools.appendChild(d)});
  var help=acts.querySelector('.rb-help');if(help&&help.parentNode)help.parentNode.removeChild(help);

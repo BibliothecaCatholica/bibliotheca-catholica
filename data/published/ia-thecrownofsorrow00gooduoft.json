@@ -1,4 +1,11 @@
 {
+ "pdf": {
+  "key": "pdf/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.b5e2c4145411.pdf",
+  "url": "https://files.bibliothecacatholica.com/pdf/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.b5e2c4145411.pdf",
+  "sha256": "b5e2c4145411b680c80ca41ed792a16ab7adc1bbb19d97a73576958c6c162a41",
+  "size": 815202,
+  "epubSha256": "588b8f4cdf532c5a70e60594d91339b1af9dc8b8fd6b2856059aba9169d02953"
+ },
  "r2": {
   "source": {
    "kind": "archive.org",
@@ -12,10 +19,10 @@
   "year": 1918,
   "rightsBasis": "pd-date",
   "rightsEvidence": "first published 1918, before 1931",
-  "readGate": "below",
+  "readGate": "hosted",
   "workId": "crown-of-sorrow",
   "editionId": "ia-thecrownofsorrow00gooduoft",
-  "hostedEditionId": null,
+  "hostedEditionId": "ia-thecrownofsorrow00gooduoft",
   "files": [
    {
     "kind": "pdf",
@@ -36,8 +43,8 @@
    "ia600406.us.archive.org",
    "ia800406.us.archive.org"
   ],
-  "tier": 5,
-  "priorityReason": "completes a series the library already lists",
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
   "priority": 354,
   "batch": "batch-2"
  },

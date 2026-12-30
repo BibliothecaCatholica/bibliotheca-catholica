@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thecrownofsorrow00gooduoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.588b8f4cdf53.epub"
+  },
+  "fringe": false,
+  "slug": "crown-of-sorrow-ia-thecrownofsorrow00gooduoft.588b8f4cdf53",
+  "title": "The Crown of Sorrow",
+  "author": "Alban Goodier, S.J.",
+  "year": 1918,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thecrownofsorrow00gooduoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "crown-of-sorrow",
+  "editionId": "ia-thecrownofsorrow00gooduoft",
+  "hostedEditionId": "ia-thecrownofsorrow00gooduoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.588b8f4cdf53.epub",
+    "bytes": 314923,
+    "sha256": "588b8f4cdf532c5a70e60594d91339b1af9dc8b8fd6b2856059aba9169d02953",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.588b8f4cdf53.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/crown-of-sorrow-ia-thecrownofsorrow00gooduoft.588b8f4cdf53.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 314923,
+     "sha256": "588b8f4cdf532c5a70e60594d91339b1af9dc8b8fd6b2856059aba9169d02953",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 802,
+  "batch": "batch-1"
+ },
+ "seq": 851
+}

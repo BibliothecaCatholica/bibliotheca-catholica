@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-manualofcatholic02scheiala",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manual-of-catholic-theology-vol-2-ia-manualofcatholic02scheiala.b0892c9d6971.epub"
+  },
+  "fringe": false,
+  "slug": "manual-of-catholic-theology-vol-2-ia-manualofcatholic02scheiala.b0892c9d6971",
+  "title": "A Manual of Catholic Theology, Volume II",
+  "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-manualofcatholic02scheiala (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manual-of-catholic-theology-vol-2",
+  "editionId": "ia-manualofcatholic02scheiala",
+  "hostedEditionId": "ia-manualofcatholic02scheiala",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manual-of-catholic-theology-vol-2-ia-manualofcatholic02scheiala.b0892c9d6971.epub",
+    "bytes": 1321053,
+    "sha256": "b0892c9d69716e3e3c4a77f9437a1a2848e9f17c8f12cc5348762b2556dabc60",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manual-of-catholic-theology-vol-2-ia-manualofcatholic02scheiala.b0892c9d6971.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manual-of-catholic-theology-vol-2-ia-manualofcatholic02scheiala.b0892c9d6971.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 1321053,
+     "sha256": "b0892c9d69716e3e3c4a77f9437a1a2848e9f17c8f12cc5348762b2556dabc60",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 804,
+  "batch": "batch-1"
+ },
+ "seq": 853
+}

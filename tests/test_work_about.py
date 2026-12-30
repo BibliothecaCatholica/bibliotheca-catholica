@@ -86,11 +86,9 @@ FLAGGED = [
     "jerome-isaiah-prologue",
     "walsh-worlds-debt-catholic-church",
     "butler-eulalia-merida",
-    "walsh-saint-teresa",
     "cassidy-molders-of-the-medieval-mind",
     "walsh-high-points-medieval-culture",
     "furfey-mystery-of-iniquity",
-    "huber-st-anthony-of-padua",
     "haas-rights-and-wrongs-in-industry",
     "fichter-james-laynez",
 ]

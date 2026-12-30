@@ -10,7 +10,7 @@ class SearchNothingFound(unittest.TestCase):
     def test_zero_state_has_three_buttons_and_no_promo(self):
         self.assertIn('class="page-head sr-none has-art plain-band"', JS)
         self.assertIn('Inside the texts</a><a class="btn ghost" href="#/authors">Browse authors', JS)
-        self.assertIn("render(h+(R.length||citation?(SC.contextualCtas&&SC.contextualCtas.search_helper||''):'')", JS)
+        self.assertIn("render(h,'');  /* no Magisterium AI call on search results since December 30, 2026", JS)
 
     def test_keyboard_hint_removed_on_touch(self):
         self.assertIn("matchMedia('(hover:none),(pointer:coarse)')", JS)

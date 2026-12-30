@@ -126,7 +126,8 @@ class RitesPages(unittest.TestCase):
             self.assertIn('"@type":"BreadcrumbList"',s)
         self.assertEqual(len(titles),34);self.assertEqual(len(descs),34)
     def test_app_description_is_the_lede(self):
-        for k,pg in J['pages'].items():self.assertIn('<p class="lede">'+RP.E(pg['desc'])+'</p>',pg['html'],k)
+        # December 30, 2026: the visible lede is one short sentence; the longer description stays in the page's meta description only
+        for k,pg in J['pages'].items():self.assertEqual(pg['html'].count('<p class="lede">'),1,k);self.assertTrue(120<=len(pg['desc'])<=160,k)
     def test_resources_carry_rights_status(self):
         n=0
         for r in D['records']:

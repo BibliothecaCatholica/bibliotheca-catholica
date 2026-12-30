@@ -96,7 +96,7 @@ def opensearch():
 
 def manifest():
     return json.dumps({
-        'name':NAME,'short_name':'Bibliotheca','description':'A free Catholic reading room and curated resource index.',
+        'name':NAME,'short_name':'Bibliotheca','description':'A free Catholic library: our own editions of books to read and keep.',
         'id':'/','start_url':'/','scope':'/','display':'standalone','lang':'en',
         'background_color':'#faf6ec','theme_color':'#8b1e2d',
         'icons':[{'src':'/assets/icons/icon-192.png','sizes':'192x192','type':'image/png','purpose':'any'},

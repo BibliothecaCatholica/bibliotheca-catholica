@@ -176,7 +176,7 @@ function init(){
 
  fetch('/data/library.json')
   .then(function(r){return r.json()})
-  .then(populateWorks)
+  .then(function(d){populateWorks(d);try{var w=new URLSearchParams(location.search).get('work'),s=byId('bc-cite-work');if(w&&s&&Array.prototype.some.call(s.options,function(o){return o.value===w})){s.value=w;s.dispatchEvent(new Event('change'))}}catch(e){}})
   .catch(function(){
    var sel2=byId('bc-cite-work');
    if(sel2)sel2.innerHTML='<option value="">Unable to load library catalog. Visit /library/ directly.</option>';

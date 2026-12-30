@@ -37,14 +37,11 @@ test('warm sepia-charcoal dark palette meets WCAG AA text (4.5:1) and field (3:1
  assert.match(CSS,/\.sr-only\{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect\(0 0 0 0\);white-space:nowrap\}/);
 });
 
-test('footer uses four balanced link columns (Read, Explore, About, Rights) on home and /study/',()=>{
+test('footer is one compact row (owner, December 30, 2026): Support, Contact, Report a mistake, Privacy, Credits, Takedown',()=>{
  assert.match(CSS,/\.footer-groups\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\);gap:var\(--s-5\)\}/);
- for(const p of ['index.html','study/index.html']){
-  const html=fs.readFileSync(p,'utf8'),foot=html.slice(html.indexOf('<footer'));
-  const heads=[...foot.matchAll(/<nav class="footer-links"[^>]*><h2>([^<]+)<\/h2>/g)].map(x=>x[1]);
-  assert.deepEqual(heads,['Read','Explore','About','Rights'],p);
-  assert.ok(foot.includes('href="/magisterium/"'),p);
- }
+ const html=fs.readFileSync('index.html','utf8'),foot=html.slice(html.indexOf('<footer'));
+ assert.ok(foot.includes('class="footer-mini"'));
+ for(const w of ['>Support<','>Contact<','>Report a mistake<','>Privacy<','>Credits<','>Takedown<'])assert.ok(foot.includes(w),w);
 });
 
 test('home Today ribbon sits above Saints and authors and wires a liturgical-color dot',()=>{
@@ -95,12 +92,3 @@ test('heading hierarchy avoids h1 -> h3/h4 skips across author panels, saints, a
  assert.ok(fn(TL,'person').includes('<h3>Writings by ')&&!fn(TL,'person').includes('<h4>'));
 });
 
-test('/study/ uses ghost secondary buttons, Pagefind aria-label, and Copy buttons without analytics',()=>{
- const studyHtml=fs.readFileSync('study/index.html','utf8');
- assert.ok(studyHtml.includes('<p id="sp-copy-status" class="sr-only" role="status"></p>'));
- assert.match(STUDY_CSS,/#copy-citation,#download-citation,#open-scan\{background:transparent;color:var\(--rubric\);border:1px solid var\(--rubric\)\}/);
- assert.ok(STUDY_JS.includes("pfInput.setAttribute('aria-label','Search the hosted editions')"));
- assert.ok(STUDY_JS.includes("b.className='sp-copy'")&&STUDY_JS.includes('navigator.clipboard'));
- const copySlice=STUDY_JS.slice(STUDY_JS.indexOf('function copyText('),STUDY_JS.indexOf('try{'));
- assert.ok(!/gtag|BCAnalytics|study_partner_click/.test(copySlice),'Copy button handler fires no analytics');
-});

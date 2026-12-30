@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-3296",
+   "url": "https://bibliothecacatholica.com/downloads/epub/confessions-pg-3296.378552087cc5.epub"
+  },
+  "fringe": false,
+  "slug": "confessions-pg-3296.378552087cc5",
+  "title": "Confessions",
+  "author": "Augustine of Hippo",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-3296 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "confessions",
+  "editionId": "pg-3296",
+  "hostedEditionId": "pg-3296",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/confessions-pg-3296.378552087cc5.epub",
+    "bytes": 838782,
+    "sha256": "378552087cc5e4de1bf17c06c25259c9ba275b6f0e843484857b28ab1fc590d9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/confessions-pg-3296.378552087cc5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/confessions-pg-3296.378552087cc5.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 838782,
+     "sha256": "378552087cc5e4de1bf17c06c25259c9ba275b6f0e843484857b28ab1fc590d9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 794,
+  "batch": "batch-1"
+ },
+ "seq": 843
+}

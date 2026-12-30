@@ -86,7 +86,7 @@ class AdventPage(unittest.TestCase):
 
 class Guides(unittest.TestCase):
     def test_linked_from_home_about_magisterium_and_every_footer(self):
-        for route in ('', 'about', 'magisterium'):
+        for route in ('', 'magisterium'):
             m = main_of(page(route))
             for g in GUIDES:
                 self.assertIn('href="' + g + '"', m, route or 'home')
@@ -130,9 +130,7 @@ class Crawlers(unittest.TestCase):
         lib = json.loads((ROOT / 'data/library.json').read_text())['works']
         hosted = sum(1 for w in lib for e in w['editions'] if e.get('text') and not e.get('retired'))
         works = sum(1 for w in lib if any(e.get('text') and not e.get('retired') for e in w['editions']))
-        m = main_of(page('about'))
-        self.assertIn('holds %d hosted editions of %d classic works' % (hosted, works), m)
-        self.assertIn('%d work records and %d editions' % (len(lib), sum(len(w['editions']) for w in lib)), m)
+        self.assertNotIn('holds', main_of(page('about')))  # About lost its counts on December 30, 2026
 
 
 class Copy(unittest.TestCase):

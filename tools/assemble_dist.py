@@ -31,7 +31,6 @@ SKIP_DIRS = {
 }
 BUILT_ROOT_FILES = (
     'index.html',
-    'study/index.html',
     '404.html',
     'sitemap.xml',
     'feed.xml',
@@ -72,7 +71,6 @@ REQUIRED_DIST_FILES = (
     '404.html',
     'build.json',
     'index.html',
-    'study/index.html',
     'drafts/index.html',
 )
 

@@ -22,7 +22,7 @@ class CreditsPage(unittest.TestCase):
         for p in ('index.html', 'about/index.html', 'credits/index.html'):  # one footer link for the pair (December 22, 2026)
             self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>', R(p), p)
         self.assertIn('<a href="/credits/">Sources and credits</a>', main(R('licensing/index.html')))
-        self.assertIn("if(path==='credits')return true;", R('app.js'))  # the app keeps the static page as the view
+        self.assertIn("if(path==='credits'||path==='cite')return true;", R('app.js'))  # the app keeps the static page as the view
         self.assertNotIn('—', ''.join(re.findall(r"'([^']*)'", R('tools/credits_page.py'))))  # our copy: no em-dashes
 
     def test_every_hosted_edition_has_a_full_record(self):
@@ -91,7 +91,7 @@ class CreditsPage(unittest.TestCase):
         self.assertTrue(all('Affiliate links' in main(p.read_text()) for p in works))  # the FTC line beside affiliate links
         self.assertIn('<a href="/takedown/">Takedown requests</a>', R('index.html'))  # the takedown link
         self.assertTrue(any('<div class="ef-h">Context note</div>' in p.read_text() for p in (ROOT / 'author').glob('*/index.html')))
-        self.assertIn('<p class="hero-credit">', R('index.html'))  # the home engraving keeps its line; its entry is on /credits/ too
+        self.assertNotIn('<p class="hero-credit">', R('index.html'))  # no caption under the home painting; its entry is on /credits/
         self.assertIn('id="home-engraving"', CREDITS)
 
 

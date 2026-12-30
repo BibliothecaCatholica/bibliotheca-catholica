@@ -10,12 +10,11 @@ class PageArt(unittest.TestCase):
         credits = (ROOT / 'credits/index.html').read_text()
         for rel, key, who, src in (('doctors/index.html', 'doctors', 'Simon Vouet', 'nga.gov'),
                                    ('saints/index.html', 'saints', 'Giovanni Baglione', 'artic.edu'),
-                                   ('reading/index.html', 'reading', 'Caravaggio', 'The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg'),
                                    ('councils/index.html', 'councils', 'Orazio Borgianni', 'rijksmuseum.nl')):
             html = (ROOT / rel).read_text()
             self.assertIn('<figure class="page-art painted', html, rel)
             self.assertNotIn('dore-paradiso', html[html.index('<main'):html.index('</main>')], rel)
-            self.assertIn(who, html, rel)
+            self.assertIn(who, credits, rel)  # the painter is named on the credits page, not under the painting
             self.assertIn('id="art-' + key + '"', credits)
             self.assertIn(src, credits)
 
@@ -30,10 +29,7 @@ class PageArt(unittest.TestCase):
             html = (ROOT / rel).read_text()
             self.assertIn('<figure class="page-art painted">', html, rel)
             self.assertIn('/assets/hero/' + img, html, rel)
-            caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
-            self.assertEqual(len(caps), 1, rel)
-            self.assertIn(who, caps[0], rel)
-            self.assertIn('<a href="/credits/#art-' + key + '">Image credits</a>', caps[0], rel)
+            self.assertNotIn('painted-credit', html)  # no caption on a painting; the credit is on /credits/ (owner, December 30, 2026)
             self.assertIn('id="art-' + key + '"', credits)
         self.assertNotIn('sp-hero', (ROOT / 'prayers-of-the-saints/index.html').read_text())
 
@@ -45,7 +41,8 @@ class PageArt(unittest.TestCase):
         for aid, v in A.items():
             html = (ROOT / 'author' / aid / 'index.html').read_text()
             self.assertIn('<div class="page-head has-art"><figure class="page-art painted">', html, aid)
-            self.assertIn(v['credit'], html, aid)
+            self.assertNotIn(v['credit'], html, aid)  # no caption under the painting
+            self.assertIn('Champaigne' if aid=='augustine-of-hippo' else 'Ribera', credits)
             self.assertIn('id="' + v['creditId'] + '"', credits)
             self.assertIn(json.dumps(v['alt'], ensure_ascii=False)[1:-1], (ROOT / 'data/site-copy.js').read_text())
         self.assertNotIn('page-art painted', (ROOT / 'author/ambrose-of-milan/index.html').read_text())
@@ -66,18 +63,13 @@ class PageArt(unittest.TestCase):
         for rel, key, who in (('summa/index.html', 'summa', 'Circle of Peter Paul Rubens'),):
             html = (ROOT / rel).read_text()
             self.assertIn('id="art-' + key + '"', credits)
-            caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
-            self.assertEqual(len(caps), 1, rel)
-            self.assertIn(who, caps[0], rel)
-            self.assertIn('<a href="/credits/#art-' + key + '">Image credits</a>', caps[0], rel)
+            self.assertNotIn('painted-credit', html)  # no caption on a painting; the credit is on /credits/ (owner, December 30, 2026)
             self.assertNotIn('dore-paradiso', html[html.index('<main'):html.index('</main>')], rel)
 
     def test_reading_room_painting_carries_museum_credit(self):
         html = (ROOT / 'library/index.html').read_text()
-        caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
-        self.assertEqual(len(caps), 1)
-        self.assertIn('Mattia Preti', caps[0]); self.assertIn('2005.477', caps[0]); self.assertIn('CC0', caps[0])
-        self.assertIn('<a href="/credits/#art-library">Image credits</a>', caps[0])
+        self.assertNotIn('painted-credit', html)  # no caption on a painting; the credit is on /credits/ (owner, December 30, 2026)
+        for t in ('Mattia Preti','2005.477','CC0'):self.assertIn(t,(ROOT / 'credits/index.html').read_text())
         self.assertIn('Metropolitan Museum of Art', (ROOT / 'credits/index.html').read_text())
 
     def test_prayers_painting_is_the_ricci_wide_scene_with_museum_credit(self):
@@ -85,10 +77,7 @@ class PageArt(unittest.TestCase):
         self.assertIn('<figure class="page-art painted wide">', html)
         self.assertIn('/assets/hero/prayers-ricci-1000.webp', html)
         self.assertNotIn('dore-paradiso-21', html)
-        caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
-        self.assertEqual(len(caps), 1)
-        self.assertIn('Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.', caps[0])
-        self.assertIn('<a href="/credits/#art-prayers">Image credits</a>', caps[0])
+        self.assertNotIn('painted-credit', html)  # no caption on a painting; the credit is on /credits/ (owner, December 30, 2026)
         self.assertIn('Prayers of the saints', html)  # the chips (Essential, Our Lady, Saints, Rosary, Resources) are drawn by app.js
         # the browser twin (window.withPageArt, data/site-copy.js) ships the same figure as the static page
         import sys, json
@@ -98,8 +87,8 @@ class PageArt(unittest.TestCase):
 
     def test_home_painting_keeps_its_credit_line(self):
         home = (ROOT / 'index.html').read_text()
-        self.assertIn('<p class="hero-credit">', home)
-        self.assertIn('Piazzetta, The Martyrdom of Saint James, 1722', home)
+        self.assertNotIn('<p class="hero-credit">', home)  # December 30, 2026: no captions on paintings
+        self.assertIn('Piazzetta', (ROOT / 'credits/index.html').read_text())
 
 
 if __name__ == '__main__':

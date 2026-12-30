@@ -96,8 +96,8 @@ class PublishedEpub(unittest.TestCase):
 
     def test_linked_ahead_of_external_epubs(self):
         lib = (ROOT / 'scripts/library.js').read_text()
-        a = lib.index(">EPUB</a>"); b = lib.index("opts.forEach(function(o){")
-        self.assertLess(a, b)
+        self.assertIn(">EPUB</a>", lib)
+        self.assertNotIn("opts.forEach(function(o){", lib)  # owner, December 30, 2026: no outside EPUB links on book pages
         for ed, v in M.items():
             page = (ROOT / ('work/%s/index.html' % v['work'])).read_text()
             self.assertIn('<a download href="%s">EPUB (this edition)</a>' % (v.get('url') or '/' + v['path']), page)

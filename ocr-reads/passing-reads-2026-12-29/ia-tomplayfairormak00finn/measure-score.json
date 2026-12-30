@@ -1,0 +1,135 @@
+{
+ "edition": "ia-tomplayfairormak00finn",
+ "ia": "tomplayfairormak00finn",
+ "readGate": {
+  "gate": 0.995,
+  "words": 70730,
+  "unknown": 43,
+  "readRate": 0.9994,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9435,
+   "tesseract": 60
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 34
+   },
+   "completeness": {
+    "ocr2Words": 71402,
+    "shortLeaves": [],
+    "leavesLostText": [
+     4,
+     8,
+     266
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 70730,
+    "ratio": 0.9906,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 70730,
+    "unread": 43,
+    "readRate": 0.9994
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 70722,
+    "unread": 43,
+    "readByList": 0,
+    "readRate": 0.9994
+   },
+   "la": {
+    "name": "Latin",
+    "words": 8,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   289
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 206,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "lamo": 3,
+  "iamo": 2,
+  "mmmm": 1,
+  "i2mo": 1,
+  "i2ruo": 1,
+  "hysteron-proteron": 1,
+  "hea": 1,
+  "Peath": 1,
+  "be'en": 1,
+  "chahge": 1,
+  "how'll": 1,
+  "line—pardona-ble": 1,
+  "speling": 1,
+  "takin": 1,
+  "Keenan's": 1,
+  "sseclum": 1,
+  "stricte": 1,
+  "scap'lers": 1,
+  "yes'm": 1,
+  "well-consti-tuted": 1,
+  "Imeanhow'll": 1,
+  "oys-ter-house": 1,
+  "sniffled": 1,
+  "Car-mody": 1,
+  "outnum-bering": 1,
+  "apos-trophized": 1,
+  "bulle-tin": 1,
+  "bul-letin": 1,
+  "Donnel's": 1,
+  "SPIRAGO-CLARKE": 1,
+  "Gaou": 1,
+  "JESUS-AGONISANT": 1,
+  "ILG-CLARKE": 1,
+  "Moorfsh": 1,
+  "emcndata": 1,
+  "emendatior": 1,
+  "Eloquen-e": 1,
+  "Cele-brandae": 1,
+  "expolitior": 1,
+  "Cloih": 1
+ }
+}

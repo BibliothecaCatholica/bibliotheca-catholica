@@ -297,6 +297,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
                   # auto_map draft (December 29, 2026): The Sinner's Guide (ia-sinnersguide00luis), 49 parts.
                   ('sinners-guide', 'ia-sinnersguide00luis'),
+                  # auto_map draft (December 30, 2026): On Union with God (ia-onunionwithgod00albeuoft), 17 parts.
+                  ('on-union-with-god-albert-the-great', 'ia-onunionwithgod00albeuoft'),
+                  # auto_map draft (December 30, 2026): Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis (ia-catechismonmoder00lemiuoft), 7 parts.
+                  ('lemius-catechism-on-modernism', 'ia-catechismonmoder00lemiuoft'),
+                  # auto_map draft (December 30, 2026): Blessed Edmund Campion (ia-blessededmundcam00guin), 7 parts.
+                  ('guiney-blessed-edmund-campion', 'ia-blessededmundcam00guin'),
+                  # auto_map draft (December 30, 2026): The Grounds of Faith (ia-thegroundsoffait00edwauoft), 4 parts.
+                  ('manning-grounds-of-faith', 'ia-thegroundsoffait00edwauoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

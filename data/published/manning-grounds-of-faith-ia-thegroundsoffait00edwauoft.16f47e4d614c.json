@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thegroundsoffait00edwauoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manning-grounds-of-faith-ia-thegroundsoffait00edwauoft.16f47e4d614c.epub"
+  },
+  "fringe": false,
+  "slug": "manning-grounds-of-faith-ia-thegroundsoffait00edwauoft.16f47e4d614c",
+  "title": "The Grounds of Faith",
+  "author": "Henry Edward Manning",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thegroundsoffait00edwauoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manning-grounds-of-faith",
+  "editionId": "ia-thegroundsoffait00edwauoft",
+  "hostedEditionId": "ia-thegroundsoffait00edwauoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manning-grounds-of-faith-ia-thegroundsoffait00edwauoft.16f47e4d614c.epub",
+    "bytes": 175481,
+    "sha256": "16f47e4d614c63b413e07cb60139e3878c587aef042c5e04c502d288730d2337",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manning-grounds-of-faith-ia-thegroundsoffait00edwauoft.16f47e4d614c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manning-grounds-of-faith-ia-thegroundsoffait00edwauoft.16f47e4d614c.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 175481,
+     "sha256": "16f47e4d614c63b413e07cb60139e3878c587aef042c5e04c502d288730d2337",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 791,
+  "batch": "batch-1"
+ },
+ "seq": 840
+}

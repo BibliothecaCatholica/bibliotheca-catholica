@@ -399,7 +399,7 @@ def text_notice(e):
     return '<p class="small pg-notice">'+notice_for(e.get('source') or '')+'</p>'
 def text_source(e):
     kind=source_kind(e.get('source') or '')
-    rec=a(e['source'],record_label(e.get('source') or ''),True)+'. '+E(e['rights'])
+    rec=E(record_label(e.get('source') or ''))+'. '+E(e['rights'])
     if kind=='pg':
         return rec+' The full Project Gutenberg license is kept in the hosted text and its download.'
     if kind=='se':
@@ -513,7 +513,6 @@ def series_html(w,lib,TPD):
             elif v and any(e.get('text') for e in v['editions']):t+=': read here'
             if i.get('note'):t+='. '+E(i['note'])
             if i.get('contents'):t+=' Stories: '+E(oxford(i['contents']))+'.'
-            if not v:t+=' '+a('https://search.worldcat.org/search?q='+urllib.parse.quote(i['title']+' '+w['author']),'WorldCat',True)+' · '+a('https://openlibrary.org/search?q='+urllib.parse.quote(i['title']+' '+w['author']),'Open Library',True)
             li.append('<li>'+t+'</li>')
         h+='<h2>'+E(S['title'])+'</h2><ol class="series-list">'+''.join(li)+'</ol>'
     return h
@@ -542,7 +541,7 @@ def part_toc(wid,w,d,k):
 def colophon_html(w,e,pd):
     ep=EPUBS.get(e['id']);elbl=credits_page.display_label(e)
     rows=[('Work',E(w['title'])+', by '+E(w['author'])+(' ('+E(w['date'])+')' if w.get('date') else '')+'.'),
-          ('Edition',E(elbl)+( ', released '+E(e['digitalRelease']) if e.get('digitalRelease') else '')+'. '+a(e['source'],'Source record',True)+'.'),
+          ('Edition',E(elbl)+( ', released '+E(e['digitalRelease']) if e.get('digitalRelease') else '')+'.'),
           ('Length',E(facts_words(pd['words'])+' · '+facts_time(pd['minutes']))+'.') if pd else None,
           ('Checked',E(long_date(e['checked']))+'.') if e.get('checked') else None,
           ('Text file',E(e['text'].split('/')[-1])+', SHA-256 <code class="sha">'+E(e['sha256'])+'</code>.') if e.get('sha256') else None,

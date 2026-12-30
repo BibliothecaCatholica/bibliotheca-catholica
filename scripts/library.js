@@ -26,7 +26,7 @@ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){retur
 function link(url,label){return '<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>'}
 function norm(v){return String(v||'').replace(/\b([a-z])\.\s*([a-z])\./gi,'$1$2').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
 function sampleLinks(w){return (w.readingLinks||[]).map(function(item){return '<a class="reading-action" target="_blank" rel="noopener" href="'+esc(item.url)+'">'+esc(item.label)+'</a>'}).join('')}
-function libraryLinks(title,author){var query=encodeURIComponent(title+' '+(author||''));return '<div class="reading-actions library-finders"><a href="https://search.worldcat.org/search?q='+query+'" target="_blank" rel="noopener">Find in a library · WorldCat</a><a href="https://openlibrary.org/search?q='+query+'" target="_blank" rel="noopener">Check editions &amp; borrowing · Open Library</a></div>'}
+function libraryLinks(title,author){return '';var query=encodeURIComponent(title+' '+(author||''));return '<div class="reading-actions library-finders"><a href="https://search.worldcat.org/search?q='+query+'" target="_blank" rel="noopener">Find in a library · WorldCat</a><a href="https://openlibrary.org/search?q='+query+'" target="_blank" rel="noopener">Check editions &amp; borrowing · Open Library</a></div>'}
 // Design part 2 (Step 7): works as rows (title, author and date, one-line description, text actions); no format chips
 // or "New" badges in rows: formats are shown on the work page.
 // Edition covers (design C; tools/covers.py): one for every hosted edition.

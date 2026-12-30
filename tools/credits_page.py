@@ -13,7 +13,7 @@ Nothing is deleted from data/ or from the build output: what left a page is here
   * Wikipedia excerpts (anchor `wiki-<author id>`): article link, "shortened", and CC BY-SA 4.0 with its link, for
     every author page that shows an excerpt. Those pages show only a "Text credit" link.
   * Paintings: the pictures shown at the top of a page, one entry each in the PAINTINGS list below (anchor = the entry's `id`).
-  * The home page painting (anchor `home-engraving`); its credit line also stays on the home page.
+  * The home page painting (anchor `home-engraving`); its credit is here only, with no caption on the home page.
 """
 import html
 import json
@@ -60,11 +60,11 @@ PAINTINGS = [
      'museum': 'National Gallery of Art, Washington (accession 1942.9.85), Widener Collection',
      'license': 'CC0 (National Gallery of Art Open Access).', 'source': 'https://www.nga.gov/collection/art-object-page.1224.html',
      'note': 'Shown across the full width of the page, cropped to a band and resized; true color, no retouching.'},
-    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'Saint Matthew and the angel',
-     'artist': 'Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism (not credited to any painter)',
-     'date': '2026', 'museum': 'Not a museum work',
-     'license': 'Our own image, shown under the site\u2019s licences.',
-     'note': 'The dark ground was lifted to the site\u2019s oxblood and the edges fade into the page.'},
+    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'The Martyrdom of Saint James',
+     'artist': 'Giovanni Battista Piazzetta (1682 to 1754)', 'date': '1722',
+     'museum': 'San Stae, Venice',
+     'license': 'Public domain. Photograph via Wikimedia Commons.',
+     'note': 'Resized only, in true colour, on the site\u2019s oxblood ground; no retouching.'},
     {'id': 'art-library', 'used': 'Reading room', 'href': '/library/', 'title': 'Saint John the Baptist Preaching',
      'artist': 'Mattia Preti (1613 to 1699)', 'date': 'about 1650',
      'museum': 'The Metropolitan Museum of Art, New York (accession 2005.477), gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005',

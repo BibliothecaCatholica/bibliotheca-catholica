@@ -45,7 +45,7 @@ class Hero(unittest.TestCase):
         main = home[home.index('<main'):home.index('</main>')]
         self.assertIn('src="/assets/hero/home-james-1000.webp"', main)
         self.assertIn('alt="Painting: the executioner', main)
-        self.assertIn('Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain.', main)
+        self.assertNotIn('Public domain. Photograph via Wikimedia Commons.', main)  # December 30, 2026: credit on /credits/ only
 
     def test_saints_first_gallery(self):
         # design refresh (owner's pick, November 17, 2026): each home portrait names a hosted book by that person to begin with
@@ -61,7 +61,6 @@ class Hero(unittest.TestCase):
             w = lib[work]
             self.assertEqual(w['authorId'], person)
             self.assertTrue(any(e.get('text') for e in w['editions']), work)
-        self.assertIn('class="hero-credit"', main)
         self.assertEqual(main.count('fetchpriority="high"'), 1)
 
 

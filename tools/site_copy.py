@@ -313,7 +313,7 @@ def home_hero():
      '<p class="hero-trans">'+E(HERO_LINE)+'</p>'
      '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a></div></div>'
      '<figure class="hero-orb">'+HERO_IMG+'</figure>'
-     '<p class="hero-credit">'+HERO_CREDIT+'</p></div></section>')
+     '</div></section>')
 def home_dates(d):
     """Our own copy writes a range as "354 to 430" (AGENTS.md rule 5); the data keeps its en-dash."""
     return E(d.replace('\u2013',' to '))

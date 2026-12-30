@@ -91,7 +91,7 @@ class CreditsPage(unittest.TestCase):
         self.assertTrue(all('Affiliate links' in main(p.read_text()) for p in works))  # the FTC line beside affiliate links
         self.assertIn('<a href="/takedown/">Takedown requests</a>', R('index.html'))  # the takedown link
         self.assertTrue(any('<div class="ef-h">Context note</div>' in p.read_text() for p in (ROOT / 'author').glob('*/index.html')))
-        self.assertIn('<p class="hero-credit">', R('index.html'))  # the home engraving keeps its line; its entry is on /credits/ too
+        self.assertNotIn('<p class="hero-credit">', R('index.html'))  # no caption under the home painting; its entry is on /credits/
         self.assertIn('id="home-engraving"', CREDITS)
 
 

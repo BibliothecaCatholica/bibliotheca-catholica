@@ -87,8 +87,8 @@ class PageArt(unittest.TestCase):
 
     def test_home_painting_keeps_its_credit_line(self):
         home = (ROOT / 'index.html').read_text()
-        self.assertIn('<p class="hero-credit">', home)
-        self.assertIn('Piazzetta, The Martyrdom of Saint James, 1722', home)
+        self.assertNotIn('<p class="hero-credit">', home)  # December 30, 2026: no captions on paintings
+        self.assertIn('Piazzetta', (ROOT / 'credits/index.html').read_text())
 
 
 if __name__ == '__main__':

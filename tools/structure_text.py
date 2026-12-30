@@ -146,7 +146,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
                   ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
-                  ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
+                  ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2-r2'),
                   # Chapter maps batch 12 (December 18, 2026)
                   ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft-r2'),
                   # Chapter maps batch 13 (December 18, 2026)
@@ -194,7 +194,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Parochial and Plain Sermons, Volume VII (ia-parochialplainse07newm), 17 parts.
                   ('parochial-plain-sermons-vii', 'ia-parochialplainse07newm'),
                   # auto_map draft (December 21, 2026): An Explanation of the Baltimore Catechism of Christian Doctrine (ia-explanationofbal00kink), 48 parts.
-                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r2'),
+                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r3'),
                   # auto_map draft (December 21, 2026): The Decrees of the Vatican Council (ia-thedecreesofthe00unknuoft), 4 parts.
                   ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft-r2'),
                   # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.

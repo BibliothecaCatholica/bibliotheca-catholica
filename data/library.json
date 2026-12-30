@@ -18385,6 +18385,112 @@
         }
       ],
       "authorId": "louis-of-granada"
+    },
+    {
+      "id": "marcus-aurelius-meditations",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "category": "Philosophy",
+      "tradition": "Classical (a Stoic classic, not a Catholic work)",
+      "description": "Twelve books of private reflections by the Roman emperor Marcus Aurelius (121 to 180), written in Greek as notes to himself in the Stoic tradition. It is a classic of Greek and Roman philosophy, not a Catholic work, and is kept on the classics shelf for readers of the Fathers and the Scholastics. In George Long's translation, with his biographical sketch and essay on the philosophy.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "c. 170 to 180 (Greek; this translation 1862)",
+      "editions": [
+        {
+          "id": "pg-15877",
+          "label": "Project Gutenberg #15877",
+          "source": "https://www.gutenberg.org/ebooks/15877",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Long, George, 1800-1879"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-30",
+          "note": "George Long's translation, first published in 1862, with his biographical sketch, essay on the philosophy, notes and indexes. The Project Gutenberg record does not name the printing it was transcribed from, and our copy follows Gutenberg's text.",
+          "sourceTitle": "Thoughts of Marcus Aurelius Antoninus",
+          "digitalRelease": "May 22, 2005",
+          "access": "full-text",
+          "text": "data/texts/pg-15877.txt",
+          "sha256": "6584df7e90d6035eece30d8028527290bf2508076963ee0376cb41db9cf88d5b",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "plays-of-roswitha",
+      "title": "The Plays of Roswitha",
+      "author": "Hrotsvit of Gandersheim",
+      "category": "Literature",
+      "tradition": "Catholic tradition",
+      "description": "Six Latin plays by Hrotsvit, a tenth-century canoness of Gandersheim in Saxony: Gallicanus, Dulcitius, Callimachus, Abraham, Paphnutius and Sapientia, with her prefaces. In Christopher St. John's English translation, with an introduction by Cardinal Gasquet.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "10th century (Latin; this translation 1923)",
+      "editions": [
+        {
+          "id": "pg-59770",
+          "label": "Project Gutenberg #59770",
+          "source": "https://www.gutenberg.org/ebooks/59770",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "St. John, Christopher (Christopher Marie), -1960"
+            },
+            {
+              "role": "introduction",
+              "name": "Gasquet, Francis Aidan"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-30",
+          "note": "Translated by Christopher St. John, with an introduction by Francis Aidan Gasquet (London: Chatto & Windus, 1923), as printed on the title page in the Gutenberg transcription.",
+          "sourceTitle": "The Plays of Roswitha",
+          "digitalRelease": "Jun 17, 2019",
+          "access": "full-text",
+          "text": "data/texts/pg-59770.txt",
+          "sha256": "0e26244849cbcbd75c4f214fefa62cb8e6143cfb9143688d71d0d8c5dd0be911",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "pellico-my-prisons",
+      "title": "My Ten Years' Imprisonment",
+      "author": "Silvio Pellico",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Silvio Pellico's account of his arrest as a Carbonaro in 1820 and his years in the prisons of Milan, Venice and the Spielberg fortress, published in Italian as Le mie prigioni in 1832, with its account of his religious reflections in confinement. In Thomas Roscoe's English translation.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "1832 (Italian; this printing 1886)",
+      "editions": [
+        {
+          "id": "pg-2792",
+          "label": "Project Gutenberg #2792",
+          "source": "https://www.gutenberg.org/ebooks/2792",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Roscoe, Thomas, 1791-1871"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-30",
+          "note": "Thomas Roscoe's translation, in the Cassell's National Library printing of 1886 (Cassell & Company, London, Paris, New York and Melbourne), from which the Gutenberg text was transcribed.",
+          "sourceTitle": "My Ten Years' Imprisonment",
+          "digitalRelease": "Sep 1, 2001",
+          "access": "full-text",
+          "text": "data/texts/pg-2792.txt",
+          "sha256": "5b449bf8336d33064b39449f0391937fc99b3f8d082057955208f7d89798d591",
+          "rightsBasis": "pd-date"
+        }
+      ]
     }
   ],
   "series": [

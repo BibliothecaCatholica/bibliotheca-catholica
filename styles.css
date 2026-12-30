@@ -3260,3 +3260,4 @@ article.reading-text::after{content:"";display:block;width:180px;max-width:60%;a
 @media print{article.reading-text::after{display:none}}
 /* Underlines only inside running sentences (December 30, 2026, Micah: "I hate how much content is underlined"): download and offline bars, edition and credit lines, metadata, link rows and name lists read by colour alone. The Reading Room's "See all" links keep theirs. */
 body main :is(.buy-tan,.bk-buy,.bk-links,.bk-take,.bk-parts,.ed-sum,.ed-acts,.sg-n,.listen,.au-credit,.wiki-credit,.au-quotes,.guide-paths,.find-tries,.notfound-ways,.rites-more,.rmap-disclaimer,.councils-link,.saint-statusline,.saint-today-l,.disclosure,.work-saint,.crumbs,dd,li) a{background:none!important;background-image:none!important;text-decoration:none!important;padding-bottom:0}
+.footer .footer-mini img.orn{display:block;flex:0 0 auto;width:min(280px,70%);height:auto;margin:0 auto 14px}

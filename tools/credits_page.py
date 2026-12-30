@@ -45,6 +45,11 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
+    {'id': 'art-footer-ornament', 'used': 'Footer, every page', 'href': '/', 'title': 'Footer ornament (gold flourish and cross)',
+     'artist': 'Original Bibliotheca Catholica image, made with AI (not credited to any artist)',
+     'date': '2026', 'museum': 'Not a museum work',
+     'license': 'Our own image, shown under the site\u2019s licences.',
+     'note': 'Cut out from its dark ground and set in the site\u2019s gold.'},
     {'id': 'art-platina-tailpiece', 'used': 'Chapter endings on the reading pages', 'href': '/library/', 'title': 'Tailpiece (woodcut ornament)',
      'artist': 'Printer\u2019s ornament in Bartolomeo Platina, Historia B. Platinae de vitis pontificum Romanorum', 'date': '1600',
      'museum': 'From page 590 of the 1600 printing',

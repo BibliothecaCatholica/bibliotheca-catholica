@@ -63,7 +63,7 @@ class PageArt(unittest.TestCase):
     def test_visible_section_credit_is_one_short_line_to_credits(self):
         # Full Doré lines stay on /credits/; the heading keeps only "Image credits".
         credits = (ROOT / 'credits/index.html').read_text()
-        for rel, key, who in (('magisterium/index.html', 'magisterium', 'Frederic Edwin Church'), ('summa/index.html', 'summa', 'Circle of Peter Paul Rubens')):
+        for rel, key, who in (('summa/index.html', 'summa', 'Circle of Peter Paul Rubens'),):
             html = (ROOT / rel).read_text()
             self.assertIn('id="art-' + key + '"', credits)
             caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)

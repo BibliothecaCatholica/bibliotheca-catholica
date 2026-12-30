@@ -337,5 +337,4 @@ def landing_hero(title, lede):
     return ('<section class="cd-landing"><picture>'
             '<source media="(max-width: 720px)" srcset="/assets/hero/church-landing-phone-640.webp 640w, /assets/hero/church-landing-phone-1000.webp 1000w, /assets/hero/church-landing-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1543">'
             '<img src="/assets/hero/church-landing-monastery-1400.webp" srcset="/assets/hero/church-landing-monastery-640.webp 640w, /assets/hero/church-landing-monastery-1000.webp 1000w, /assets/hero/church-landing-monastery-1400.webp 1400w, /assets/hero/church-landing-monastery-2000.webp 2000w" sizes="100vw" width="2000" height="858" fetchpriority="high" decoding="async" alt="' + E(LANDING_ALT) + '">'
-            '</picture><div class="cd-lt"><div class="eyebrow">Bibliotheca Catholica</div><h1>' + E(title) + '</h1><p>' + E(lede) + '</p></div></section>'
-            '<p class="art-credit painted-credit">Frederic Edwin Church, <cite>The Monastery of San Pedro</cite>, 1879. Cleveland Museum of Art, CC0. <a href="/credits/#art-magisterium">Image credits</a></p>')
+            '</picture><div class="cd-lt"><div class="eyebrow">Bibliotheca Catholica</div><h1>' + E(title) + '</h1><p>' + E(lede) + '</p></div></section>')

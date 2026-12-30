@@ -718,14 +718,14 @@ def summa_pages(out,lib):
         e=eds[P['edition']]
         if P['slug']=='supp':
             src=json.loads((ROOT/'data/sources'/(e['id']+'.json')).read_text())
-            vols=[a(v['url'],v['titlePage']+', '+str(v['year']),True) for v in src['volumes']]
+            vols=[E(v['titlePage']+', '+str(v['year'])) for v in src['volumes']]
             return ('<p class="small">Source: Thomas Aquinas. Summa Theologica, Supplement to the Third Part. Internet Archive scans: '+', '.join(vols[:-1])+', and '+vols[-1]
-                    +'; two curled pages of the 1921 volume are read from '+a(src['substitutePages']['url'],'another scan of the same printing',True)+'. '+E(e['rights'])
+                    +'; two curled pages of the 1921 volume are read from another scan of the same printing. '+E(e['rights'])
                     +' Transcription, OCR file checksums, and method: '+a('https://texts.bibliothecacatholica.com/provenance/'+e['id']+'.json','source record',True)+'.</p>')
         if 'bibliothecacatholica.com/credits' in e['source']:  # our own edition of Part I: no Gutenberg record or licence
             return ('<p class="small">Source: '+E('Thomas Aquinas. Summa Theologica, '+P['name']+'. '+e['label'].split(' (')[0]+'.')+' '+a(e['source'],'Edition record',True)+'. '+E(e['rights'])+'</p>')
-        return ('<p class="small">Source: '+E('Thomas Aquinas. Summa Theologica, '+P['name']+'. '+e['label'].split(',')[0]+'.')+' '+a(e['source'],'Project Gutenberg record',True)+'. '+E(e['rights'])+' The full Project Gutenberg license is kept in the hosted text.</p>')
-    other=('<p class="small">Also online, linked only: the same translation at '+a(NA,'New Advent',True)+' and the Latin text at '+a(CT,'Corpus Thomisticum',True)+'. Neither is copied here.</p>')
+        return ('<p class="small">Source: '+E('Thomas Aquinas. Summa Theologica, '+P['name']+'. '+e['label'].split(',')[0]+'.')+' Project Gutenberg record. '+E(e['rights'])+' The full Project Gutenberg license is kept in the hosted text.</p>')
+    other=''  # no outside links (owner, December 30, 2026)
     pg_notice='<p class="small pg-notice">'+PG_LINE+'</p>'
     tr_notice=('<p class="small ocr-notice">The Supplement is not a Project Gutenberg text. It is Bibliotheca Catholica’s transcription of public-domain scans at the Internet Archive; '
                'obvious OCR errors were corrected, and passages marked “OCR uncertain” could not be confidently corrected, so check them against the linked scan page.</p>')
@@ -809,7 +809,7 @@ def summa_pages(out,lib):
               +(SUPP_LINE if P['slug']=='supp' else '')+'<article class="reading-text summa-a" aria-label="'+E('Question '+str(q['n']))+'">'+pro+'</article>'
               +'<h2 class="q-contents-h">'+('The article' if len(q['articles'])==1 else 'The '+str(len(q['articles']))+' articles')+'</h2>'+arts.replace('<ol class="text-parts">','<ol class="text-parts q-contents">',1)
               +'<div class="ch-end summa-end"><p>'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>, '+a('/summa/'+P['slug']+'/',P['name'])+', question '+str(q['n'])+'.</p>'
-              +'<p><a href="'+E(reader(P,q['heading']))+'">Read in the reading room</a> · '+a(na(P,q),'This question at New Advent',True)+'</p></div>'
+              +'<p><a href="'+E(reader(P,q['heading']))+'">Read in the reading room</a></p></div>'
               +NOTICE(P)+nav+study_partner.contextual_cta('text_inline',prompt_kind='summa',subject=qref(P,q)+': '+q['title'])+DETAILS(P))
         out[qpath(P,q)]=('Summa Theologiae '+qref(P,q)+': '+q['title']+' · Bibliotheca Catholica',
             fit(['Summa Theologiae, %s, question %d: %s.'%(P['name'],q['n'],q['title'].rstrip('?.')),'The question’s opening and its %d article%s, by Thomas Aquinas, free in English.'%(len(q['articles']),'' if len(q['articles'])==1 else 's')],DESC_EXTRA),
@@ -827,7 +827,7 @@ def summa_pages(out,lib):
               +(SUPP_LINE if P['slug']=='supp' else '')+'<article class="reading-text summa-a" aria-label="'+E(aref(P,q,x))+'">'+disputation(P,B,x['start'],x['end'])+'</article>'
               +'<div class="ch-end summa-end"><p class="ch-orn" aria-hidden="true">❦</p><p>End of Article '+str(x['n'])+'</p>'
               +'<p>'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>, '+a('/summa/'+P['slug']+'/',P['name'])+', '+a('/'+qpath(P,q)+'/','question '+str(q['n'])+', '+q['title'])+', article '+str(x['n'])+'. About '+str(max(1,round(x['words']/200)))+' min.</p>'
-              +'<p><a href="'+E(reader(P,x['heading']))+'">Read in the reading room</a> · '+a(na(P,q,x),'This article at New Advent',True)+'</p></div>'
+              +'<p><a href="'+E(reader(P,x['heading']))+'">Read in the reading room</a></p></div>'
               +NOTICE(P)+nav+study_partner.contextual_cta('text_inline',prompt_kind='summa',subject=aref(P,q,x)+': '+x['title'])+DETAILS(P,fl))
         if (P['slug'],q['n'],x['n'])==('1',2,1):
             assert re.search(r'Q\. 3, Art\. 4',text)

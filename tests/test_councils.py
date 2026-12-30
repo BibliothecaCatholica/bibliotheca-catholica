@@ -18,17 +18,13 @@ class Councils(unittest.TestCase):
             for f in ('name','years','summary'):self.assertNotIn('—',c[f],c['id'])
             self.assertTrue(20<len(c['summary'])<220,c['id']);self.assertTrue(c['summary'].endswith('.'),c['id'])
         self.assertNotIn('—',PAGE[PAGE.index('<main'):PAGE.index('</main>')])
-    def test_every_row_links_somewhere(self):
+    def test_no_outside_links_in_rows(self):
+        # December 30, 2026 (owner): outside links are gone from the councils page; a hosted council links to our copy, the rest show their summary
+        m=PAGE[PAGE.index('<main'):PAGE.index('</main>')]
+        self.assertNotIn('papalencyclicals.net',m);self.assertNotIn('wikisource.org',m);self.assertNotIn('vatican.va',m)
         lib=json.loads((ROOT/'data/library.json').read_text());hosted=councils_page.hosted_works(lib)
         for c in D['councils']:
-            self.assertTrue((c.get('work') in hosted) or c.get('links'),c['id'])
-            for L in c.get('links',[]):self.assertTrue(L['url'].startswith('https://'),L)
-        # councils 1 to 18 link their own Papal Encyclicals Online page (checked 2026-11-17)
-        for c in D['councils'][:18]:
-            self.assertTrue(any(re.fullmatch(r'https://www\.papalencyclicals\.net/councils/ecum\d\d(-2)?\.htm',L['url']) for L in c['links']),c['id'])
-        # the Church Documents links already on the site are kept
-        for u in ('https://www.papalencyclicals.net/councils','https://www.papalencyclicals.net/councils/trent.htm','https://www.papalencyclicals.net/councils/ecum20.htm','https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm'):
-            self.assertIn(u,PAGE)
+            if c.get('work') in hosted:self.assertIn('/work/'+c['work']+'/',m,c['id'])
     def test_read_here_only_when_hosted(self):
         lib=json.loads((ROOT/'data/library.json').read_text())
         c=dict(D['councils'][0],work='orthodoxy',links=[])

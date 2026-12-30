@@ -4,7 +4,7 @@ Data: data/prayer-cards.json. Images: assets/prayer-cards/<saintId>.webp (900x12
 One renderer serves the static pages (/prayer-cards/, the saint profile and author-page block) and
 build_saints.py, which copies each card's fields into data/saints.js for the in-app saint pages.
 """
-import html, json
+import html, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,7 +57,17 @@ def _acc(a, esc=False):
     return ' (' + (E(n) if esc else n) + ')'
 
 
-def credit_line(c):
+def unlink(html_):
+    """Credit text without its outside links: the links live on /credits/ only (owner, December 30, 2026)."""
+    return re.sub(r'<a href="https?://[^"]*"[^>]*>(.*?)</a>', r'\1', html_)
+
+
+def credit_line(c, linked=False):
+    s = _credit_line(c)
+    return s if linked else unlink(s)
+
+
+def _credit_line(c):
     a = c['art']
     if a.get('noHolder'):
         return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '') + ((' <a href="' + E(a['photoUrl']) + '" target="_blank" rel="noopener">Photo file page</a>.') if a.get('photoUrl') else '')
@@ -187,7 +197,7 @@ def saint_block(sid, h='h2'):
 
 
 def credit_items(libw=None):
-    return ''.join('<li id="card-' + E(c['id']) + '">Prayer card ' + ('' if c['id'] == c['saintId'] else '(' + E(c['prayer']['kind'].lower()) + ') ') + 'of ' + E(c['name']) + ': ' + credit_line(c) + ' Prayer: ' + E(c['prayer']['source']) + '.</li>' for c in load())
+    return ''.join('<li id="card-' + E(c['id']) + '">Prayer card ' + ('' if c['id'] == c['saintId'] else '(' + E(c['prayer']['kind'].lower()) + ') ') + 'of ' + E(c['name']) + ': ' + credit_line(c, True) + ' Prayer: ' + E(c['prayer']['source']) + '.</li>' for c in load())
 
 
 def js_fields():

@@ -60,7 +60,7 @@ class Summa(unittest.TestCase):
         m=main('summa/1/q2/a3/index.html')
         self.assertIn('<h1>Whether God Exists?</h1>',m)
         self.assertIn('href="/#/read/summa-theologiae/pg-17611-r2/%d/%d"'%(S['parts'][0]['questions'][1]['articles'][2]['heading']//35,S['parts'][0]['questions'][1]['articles'][2]['heading']),m)
-        self.assertIn('href="https://www.newadvent.org/summa/1002.htm#article3"',m)
+        self.assertNotIn('newadvent.org',m)
         self.assertIn('rel="prev" href="/summa/1/q2/a2/"',m);self.assertIn('rel="next" href="/summa/1/q3/a1/"',m)
         self.assertIn('<em>I answer that,</em> The existence of God can be proved in five ways.',m)
         # Design A: a rubric over each part; every paragraph kept, in order
@@ -82,11 +82,11 @@ class Summa(unittest.TestCase):
         self.assertIn('<header class="ch-opener summa-opener"><p class="ch-label">First Part · Question</p><p class="ch-num">2</p><h1>The Existence of God</h1>',m)
         self.assertIn('<h2 class="q-contents-h">The 3 articles</h2>',m)
         for k in (1,2,3):self.assertIn('href="/summa/1/q2/a%d/"'%k,m)
-        self.assertIn('https://www.newadvent.org/summa/1002.htm"',m)
+        self.assertNotIn('newadvent.org',m)
         p=main('summa/1-2/index.html');self.assertIn('<h2>Prologue</h2>',p);self.assertIn('<h3>Treatise on Law</h3>',p);self.assertIn('href="/summa/1-2/q90/"',p)
         i=main('summa/index.html')
         for P in S['parts']:self.assertIn('href="/summa/%s/"'%P['slug'],i)
-        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][3]['note']);self.assertIn('corpusthomisticum.org',i);self.assertIn('newadvent.org/summa/',i)
+        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][3]['note']);self.assertNotIn('corpusthomisticum.org',i);self.assertNotIn('newadvent.org/summa/',i)
         self.assertIn('href="/summa/"',main('work/summa-theologiae/index.html'))
     def test_app_keeps_summa_static(self):
         app=R('app.js');self.assertRegex(app,r'function staticOnly\(path\)\{.*summa')

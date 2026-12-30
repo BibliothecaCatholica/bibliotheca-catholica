@@ -6,7 +6,7 @@ if(!D||!window.BCLibrary||!window.BCSearch||!window.BCSaints||!window.BCTimeline
 var ERA={};D.eras.forEach(function(e,i){e.i=i;ERA[e.id]=e});
 var A=D.authors.slice().sort(function(a,b){return (ERA[a.era].i-ERA[b.era].i)||((a.born||a.died||0)-(b.born||b.died||0))});
 var AID={};A.forEach(function(a){AID[a.id]=a});
-var SECTIONS={scripture:{t:'Sacred Scripture',e:'Verbum Dei',d:'Bibles in English, Latin, and the original languages; commentaries ancient and modern; daily readings.',g:'✠'},
+var SECTIONS={scripture:{t:'Sacred Scripture',e:'Verbum Dei',d:'The Douay-Rheims Bible, book by book, with commentaries from the Fathers.',g:'✠'},
  magisterium:{t:'Magisterium',e:'Documents of the Church',d:'Catechisms, ecumenical councils, papal encyclicals, canon law, and doctrinal documents, straight from the source.',g:'☩'},
  resources:{t:'Resources',e:'Subsidia',d:'Almost everything is on our own shelves. These are the few places we send you for what we do not keep: the day\u2019s readings, a parish near you, and the official texts of the Church.',g:'R'},
  prayers:{t:'Prayers & Devotions',e:'Ora et labora',d:'The common prayers of the Church, the Rosary, the saint of the day, and prayers of the saints.',g:'✝'}};

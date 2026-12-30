@@ -38,7 +38,7 @@ class CouncilSubjects(unittest.TestCase):
         self.assertGreaterEqual(len({r['href'] for r in tri}), 5)   # five different parts: the creeds, a Father, a council, a catechism
         self.assertTrue(all('#' in r['canons'][0][2] for r in tri))   # every stop opens at its own passage
         self.assertIn('of one substance', tri[0]['canons'][0][1])
-        self.assertIn('indivisible equality', next(r for r in tri if r['where'].startswith('Augustine'))['canons'][0][1])
+        self.assertIn('three Gods, but one God', next(r for r in tri if r['where'].startswith('Augustine'))['canons'][0][1])
         self.assertIn('AD 325 \u00b7 Council of Nicaea I', CS.body())
 
     def test_page_links_exist_as_anchors(self):

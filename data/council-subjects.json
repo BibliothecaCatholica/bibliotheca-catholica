@@ -45,12 +45,12 @@
     {"id": "images", "title": "Images and relics", "desc": "Canons on holy images and the relics of saints.", "entries": [
       {"work": "disciplinary-decrees-of-the-general-councils", "part": "01-fourth-council-of-constantinople", "canon": 3, "phrase": "holy images"},
       {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 62, "phrase": "relics of saints"}]},
-    {"id": "trinity", "title": "The Trinity", "desc": "The faith in one God, Father, Son and Holy Spirit, from the Creed of Nicaea to the Roman Catechism.", "order": "date", "note": "One teaching in the hosted words, oldest first. Each stop opens at its passage.", "entries": [
-      {"work": "seven-ecumenical-councils", "part": "02-first-nicaea-the-creed", "passage": "We believe in one God", "to": "with the Father", "year": 325, "where": "Council of Nicaea I, the Creed", "label": "The Creed."},
-      {"work": "seven-ecumenical-councils", "part": "17-first-constantinople-the-creed-of-the-150-fathers", "passage": "the Holy Ghost, the Lord and Giver-of-Life", "to": "who spake by the prophets", "year": 381, "where": "Council of Constantinople I, the Creed", "label": "The Creed."},
-      {"work": "on-the-trinity-augustine", "part": "03-book-i", "passage": "of one and the same substance in an indivisible equality", "to": "but one God", "year": 419, "where": "Augustine, On the Trinity, Book I", "label": "A Father."},
-      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "Trinity", "year": 1215},
-      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 2, "phrase": "Trinity", "year": 1215},
-      {"work": "catechism-of-the-council-of-trent", "part": "01-on-the-twelve-articles-of-the-creed", "passage": "the unity of the divine essence, and the distinction of three persons", "year": 1566, "where": "The Roman Catechism, the Creed", "label": "The Catechism."}]}
+    {"id": "trinity", "title": "The Trinity", "desc": "The faith in one God, Father, Son and Holy Spirit, from the Creed of Nicaea to the Roman Catechism.", "order": "date", "entries": [
+      {"work": "seven-ecumenical-councils", "part": "02-first-nicaea-the-creed", "passage": "We believe in one God", "to": "with the Father", "year": 325, "where": "Council of Nicaea I, the Creed"},
+      {"work": "seven-ecumenical-councils", "part": "17-first-constantinople-the-creed-of-the-150-fathers", "passage": "the Holy Ghost, the Lord and Giver-of-Life", "to": "who spake by the prophets", "year": 381, "where": "Council of Constantinople I, the Creed"},
+      {"work": "on-the-trinity-augustine", "part": "07-book-v", "passage": "For as the Father is God, and the Son is God", "to": "but one God", "year": 399, "yearText": "AD 399 to 419", "where": "Augustine, On the Trinity, Book V"},
+      {"work": "seven-ecumenical-councils", "part": "41-second-constantinople-the-sentence-and-capitula", "passage": "If anyone shall not confess that the nature or essence", "to": "let him be anathema", "exact": true, "year": 553, "where": "Council of Constantinople II, the Capitula"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "passage": "We firmly believe and openly confess", "to": "always without beginning and end", "year": 1215, "where": "Fourth Lateran Council, canon 1"},
+      {"work": "catechism-of-the-council-of-trent", "part": "01-on-the-twelve-articles-of-the-creed", "passage": "But in the one substance of the Divinity", "to": "trinity of one substance", "year": 1566, "where": "The Roman Catechism, the Creed"}]}
   ]
 }

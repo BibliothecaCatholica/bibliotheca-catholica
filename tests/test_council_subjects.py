@@ -49,21 +49,6 @@ class CouncilSubjects(unittest.TestCase):
         self.assertIn('/work/council-of-trent/ch/07-seventh-session/#baptism-canon-1', body)
         self.assertIn('Show all 14', body)
 
-    def test_every_church_documents_page_resolves_in_date_order(self):
-        self.assertEqual(CS.page_ids(), ['trinity', 'eucharist', 'our-lady', 'papacy'])
-        for pg in CS.page_ids():
-            res, problems = CS.resolve([CS.page_data(pg)])
-            self.assertEqual(problems, [], pg)
-            rows = res[0][1]
-            self.assertGreaterEqual(len(rows), 5, pg)
-            years = [r['year'] for r in rows]
-            self.assertEqual(years, sorted(years), pg)
-            self.assertTrue(all('#reading-p-' in r['canons'][0][2] for r in rows), pg)   # every stop opens at its own passage
-            body = CS.page_body(pg)
-            self.assertNotIn('[1', ''.join(r['canons'][0][1] for r in rows), pg)          # no footnote numbers from the scan
-            self.assertNotIn('\u2026', ''.join(r['canons'][0][1] for r in rows), pg)      # whole sentences, no cut-off dots
-            self.assertIn('class="cd-hero', body)
-
 
 if __name__ == '__main__':
     unittest.main()

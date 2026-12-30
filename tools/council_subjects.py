@@ -133,11 +133,9 @@ def resolve(subjects=None):
                 # One passage picked by hand from any hosted work (a creed, a Father, a catechism): the first paragraph of the part
                 # that holds `passage`, linked at its own paragraph anchor (reading-p-N, N = the block number in the hosted text).
                 k = next((i for i in range(x['start'], x['end'] + 1) if en['passage'].lower() in ' '.join(B[i].split()).lower()), None)
-                Bk = re.sub(r'\[\d+\]', '', B[k]) if k is not None else None   # footnote numbers from the scan
-                q = _span_to(Bk, en['passage'], en['to'], en.get('exact')) if (k is not None and en.get('to')) else (_sentence(Bk, en['passage']) if k is not None else None)
-                if q and ' '.join(Bk.split()).lower().startswith(en['passage'].lower()) and Bk.lstrip()[:1].islower() and not q.startswith('\u2026'):
+                q = _span_to(B[k], en['passage'], en['to'], en.get('exact')) if (k is not None and en.get('to')) else (_sentence(B[k], en['passage']) if k is not None else None)
+                if q and B[k].lstrip()[:1].islower() and not q.startswith('\u2026'):
                     q = '\u2026 ' + q   # the paragraph opens mid-sentence (a page break in the scan), so the quotation does too
-                q = re.sub(r'\[\d+\]', '', q) if q else q   # footnote numbers from the scan
                 for a, b in en.get('fix', []):
                     q = q.replace(a, b) if q else q   # a line-break hyphen the printing does not have (checked on the page image)
                 if not q:
@@ -230,58 +228,35 @@ def body():
 
 
 # --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
-LATIN_MIN = 5   # the switch appears only when at least this many passages have their Latin (Micah via the coordinator, Dec 30: a switch that works for one in six would feel broken)
-PAGE_ORDER = ['trinity', 'eucharist', 'our-lady', 'papacy']   # the order of the teachings on /magisterium/
-
-
-def _pages():
-    return json.loads((ROOT / 'data/church-documents.json').read_text(encoding='utf-8'))['pages']
-
-
-def page_ids():
-    return [k for k in PAGE_ORDER if k in _pages()]
-
-
-def page_meta(page):
-    return _pages()[page]
-
-
-def page_href(page):
-    return '/magisterium/' + page + '/'
+PAGE_TITLE = 'The Trinity'
+PAGE_DESC = 'The faith in one God, Father, Son and Holy Spirit, in the words of the councils, Augustine and the Roman Catechism, each linked to its place in our hosted text.'
+VARIANT = 'a'
+PAGE_CREDIT = 'Hendrik van Balen, The Trinity, about 1620. The Cleveland Museum of Art (1996.26). CC0.'
+PAGE_ALT = 'The Trinity by Hendrik van Balen: God the Father in gold and red holds the dead Christ, with the dove in a burst of light above and angels bearing the instruments of the Passion.'
 
 
 def page_data(page='trinity'):
-    m = _pages()[page]
-    return {'id': page, 'title': m['title'], 'order': m.get('order'), 'entries': m['entries']}
+    return json.loads((ROOT / 'data/church-documents.json').read_text(encoding='utf-8'))['pages'][page]
 
 
-def page_problems(page=None):
-    return [p for k in ([page] if page else page_ids()) for p in resolve([page_data(k)])[1]]
+def page_problems():
+    return resolve([page_data()])[1]
 
 
-def page_body(page='trinity'):
-    m = page_meta(page)
-    res, prob = resolve([page_data(page)])
+def page_body():
+    res, prob = resolve([page_data()])
     s, rows = res[0]
-    a = m['art']
-    pre = a['prefix']
-    ss = ', '.join('/assets/hero/%s-%d.webp %dw' % (pre, w, w) for w in a['sizes'])
-    phone = ''
-    if a.get('phone'):
-        phone = ('<source media="(max-width: 720px)" srcset="/assets/hero/%s-640.webp 640w, /assets/hero/%s-1000.webp 1000w, /assets/hero/%s-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
-                 % (a['phone'], a['phone'], a['phone']))
-    pic = ('<figure class="cd-hero cd-a"><picture>' + phone +
-           '<img src="/assets/hero/%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
-           '</picture></figure>') % (pre, ss, a['w'], a['h'], E(m['alt']))
+    v = VARIANT
+    dims = (2160, 2600, (640, 1000, 1400))
+    ss = ', '.join('/assets/hero/church-trinity-%s-%d.webp %dw' % (v, w, w) for w in dims[2])
+    pic = ('<figure class="cd-hero cd-' + v + '"><picture>'
+           '<source media="(max-width: 720px)" srcset="/assets/hero/church-trinity-phone-640.webp 640w, /assets/hero/church-trinity-phone-1000.webp 1000w, /assets/hero/church-trinity-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
+           '<img src="/assets/hero/church-trinity-%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
+           '</picture></figure>') % (v, ss, dims[0], dims[1], E(PAGE_ALT))
     toggle = ('<div class="cd-toggle" role="group" aria-label="Language"><button type="button" data-cd="en" aria-pressed="true">English</button>'
-              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if sum(1 for r in rows if r.get('latin')) >= LATIN_MIN else ''
-    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(m['title']) + '</h1>' + toggle + '</div>'
+              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if any(r.get('latin') for r in rows) else ''
+    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(PAGE_TITLE) + '</h1>' + toggle + '</div>'
             '<div class="sg-body cd-page"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
-
-
-def teachings_links():
-    """The line of teaching pages at the top of /magisterium/ (councils_page.MAGISTERIUM_LINK holds the same text; tests keep them in step)."""
-    return ''.join('<a href="%s">%s</a>' % (page_href(k), E(page_meta(k)['title'])) for k in page_ids())
 
 
 if __name__ == '__main__':

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-theexcellenceoft00frinuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/excellence-of-the-rosary-ia-theexcellenceoft00frinuoft.c236a4bc0bb0.epub"
+  },
+  "fringe": false,
+  "slug": "excellence-of-the-rosary-ia-theexcellenceoft00frinuoft.c236a4bc0bb0",
+  "title": "The Excellence of the Rosary",
+  "author": "Math Josef Frings",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-theexcellenceoft00frinuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "excellence-of-the-rosary",
+  "editionId": "ia-theexcellenceoft00frinuoft",
+  "hostedEditionId": "ia-theexcellenceoft00frinuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/excellence-of-the-rosary-ia-theexcellenceoft00frinuoft.c236a4bc0bb0.epub",
+    "bytes": 182745,
+    "sha256": "c236a4bc0bb0ea75dbe1afda9a990333120375e574b16d6a109ac20731b5a851",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/excellence-of-the-rosary-ia-theexcellenceoft00frinuoft.c236a4bc0bb0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/excellence-of-the-rosary-ia-theexcellenceoft00frinuoft.c236a4bc0bb0.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 182745,
+     "sha256": "c236a4bc0bb0ea75dbe1afda9a990333120375e574b16d6a109ac20731b5a851",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 803,
+  "batch": "batch-1"
+ },
+ "seq": 852
+}

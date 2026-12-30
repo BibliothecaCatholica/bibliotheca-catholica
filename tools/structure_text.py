@@ -303,6 +303,12 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('visits-to-the-most-holy-sacrament', 'ia-visitstothemosth00liguuoft'),
                   # Hand-made map (December 30, 2026): The Crown of Sorrow (ia-thecrownofsorrow00gooduoft), the Harmony and 52 meditations.
                   ('crown-of-sorrow', 'ia-thecrownofsorrow00gooduoft'),
+                  # auto_map draft (December 30, 2026): The Faith of Our Fathers (ia-thefaithofourfathers), 33 parts.
+                  ('faith-of-our-fathers', 'ia-thefaithofourfathers'),
+                  # auto_map draft (December 30, 2026): The Excellence of the Rosary (ia-theexcellenceoft00frinuoft), 11 parts.
+                  ('excellence-of-the-rosary', 'ia-theexcellenceoft00frinuoft'),
+                  # auto_map draft (December 30, 2026): The Sacrament of Friendship (ia-sacramentoffrien00schuuoft), 13 parts.
+                  ('sacrament-of-friendship', 'ia-sacramentoffrien00schuuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

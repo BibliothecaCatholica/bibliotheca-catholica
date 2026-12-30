@@ -112,8 +112,10 @@ function spanText(text,run){
 /* "Powered by Magisterium AI": passages from their Search API, via /api/magisterium-search (functions/api/magisterium-search.js).
    Shown apart from our own results, in their own section, with the words exactly as returned. Never mixed with the books' matches. */
 /* The passage's words are never changed; only its layout is: blank lines start a paragraph, other line breaks (hard wraps) become spaces, and a Markdown heading marker (#) is shown as bold text. */
+/* The service sends some text with HTML entities already written out (audit 10): show the characters themselves. */
+function unent(s){return String(s).replace(/&(apos|quot|amp|lt|gt|nbsp|#\d+|#x[0-9a-f]+);/gi,function(m,e){e=e.toLowerCase();return {apos:"'",quot:'"',amp:'&',lt:'<',gt:'>',nbsp:' '}[e]||(e[0]==='#'?String.fromCodePoint(e[1]==='x'?parseInt(e.slice(2),16):+e.slice(1)):m)})}
 function magText(t){
- return String(t||'').split(/\n\s*\n/).map(function(p){p=p.replace(/\s+/g,' ').trim();if(!p)return '';
+ return unent(t||'').split(/\n\s*\n/).map(function(p){p=p.replace(/\s+/g,' ').trim();if(!p)return '';
   var h=/^#{1,6}\s+(.*)$/.exec(p);return h?'<strong>'+esc(h[1])+'</strong>':esc(p)}).filter(Boolean).join('<br><br>');
 }
 function magHtml(res){
@@ -156,6 +158,9 @@ function nearMatches(count,n){
 function verify(man,P,list,want){
  var byBook={},order=[];list.forEach(function(h){if(!byBook[h.k]){byBook[h.k]=[];order.push(h.k)}byBook[h.k].push(h)});
  var found=[];
+ /* Exact candidates (every searched word present): read first the books where they are densest per paragraph, so a line
+    from a famous book is not crowded out by the editions that merely come first in the index (audit 9, December 30, 2026). */
+ if(list.length&&list[0].c==null)order.sort(function(a,b){return (byBook[b].length/(man.eds[b].n||1))-(byBook[a].length/(man.eds[a].n||1))||a-b});
  return order.slice(0,MAXBOOKS).reduce(function(chain,k){
   return chain.then(function(){
    if(found.length>=want)return;

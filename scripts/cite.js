@@ -203,9 +203,22 @@ function spot(info,from,words){
  f.words.value=words||SPOT.sel||'';f.fix.value='';f.querySelector('.spot-status').textContent='';f.querySelector('button[type=submit]').disabled=false;
  m.hidden=false;(f.words.value?f.fix:f.words).focus({preventScroll:true});
 }
+/* A chapter page feeds "Continue reading" (the same list the reading room writes, key bc-recent): the work, edition, which chapter of how many,
+   its name, and this page's address. Saved only in this browser. */
+function saveRecent(d){
+ try{
+  if(!d.citeWork||!d.citeEditionId||!root.localStorage)return;
+  var links=document.querySelectorAll('.ch-toc li a'),at=-1;Array.prototype.forEach.call(links,function(a,i){if(a.getAttribute('aria-current')==='page')at=i});
+  if(at<0||links.length<2)return;
+  var list=[];try{list=JSON.parse(localStorage.getItem('bc-recent'))||[]}catch(e){list=[]}
+  list=list.filter(function(x){return x&&!(x.w===d.citeWork&&x.e===d.citeEditionId)});
+  list.unshift({w:d.citeWork,e:d.citeEditionId,p:at,n:links.length,t:Date.now(),title:d.citeTitle,author:d.citeAuthor,label:(d.citePart||'').replace(/\s+/g,' ').slice(0,90),href:location.pathname});
+  localStorage.setItem('bc-recent',JSON.stringify(list.slice(0,8)));
+ }catch(e){}
+}
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
 function staticPage(){
- var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset;
+ var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset; saveRecent(d);
  /* the contents column travels with the reader (CSS sticky); it opens with the current chapter in view */
  var toc=document.querySelector('.ch-toc'),here=toc&&toc.querySelector('a[aria-current="page"]');
  if(here&&toc.scrollHeight>toc.clientHeight){var tr=toc.getBoundingClientRect(),hr=here.getBoundingClientRect();toc.scrollTop+=hr.top-tr.top-toc.clientHeight/3}

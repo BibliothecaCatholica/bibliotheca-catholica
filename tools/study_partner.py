@@ -18,10 +18,10 @@ import html, json, re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];E=html.escape
 # route -> where the link appears; 'disclosure' only describes it
-PAGES=('resources','magisterium','councils','summa','study','disclosure','scripture','saints','doctors','prayers','about/magisterium-ai','saints/calendar')
-PANEL_ROUTES=('magisterium','councils','summa','study')
-ASK_ROUTES=('home','scripture','saints','doctors','prayers')
-BOOK_WORKS=('confessions','orthodoxy','dei-verbum','lumen-gentium','sacrosanctum-concilium','gaudium-spes','council-of-trent')
+PAGES=('resources','disclosure','about/magisterium-ai')  # owner, Dec 30, 2026: the quote finder, Resources, and one quiet mention on the home page, nowhere else
+PANEL_ROUTES=()
+ASK_ROUTES=('home',)
+BOOK_WORKS=()
 COPY={
  'magisterium':'Magisterium AI searches encyclicals, council documents, the Catechism, and canon law, and answers questions with citations to the passages it used. Use it to find where the Church has taught on a subject, then read the document itself in the links above.',
  'councils':'Magisterium AI can search the decrees and canons of the councils and answer questions with citations, for example what Trent taught on justification. Check each citation against the council texts listed above.',
@@ -161,7 +161,8 @@ def link(text=None, position='study_panel', variant='default', cls='study-partne
             'data-magisterium-cta="" data-cta-position="'+E(position)+'" data-cta-variant="'+E(variant)+'">'
             +(E(text) if text else E(LINK_TEXT))+'</a>')
 def ask_button():
-    """A compact Ask control for use beside a vatican.va link. The page already carries the disclosure line."""
+    """Off since December 30, 2026 (owner): Magisterium AI is on the quote finder, Resources and the home page only."""
+    return ''
     _,url=partner()
     return ('<a class="study-ask-btn" href="'+E(url)+'" target="_blank" rel="noopener sponsored" '
             'data-magisterium-cta="" data-cta-position="vatican_ask" data-cta-variant="ask_button" '
@@ -213,6 +214,7 @@ def study_prompt_text(prompt_kind, subject=None):
     return ''
 def contextual_cta(kind, disclosure=True, prompt_kind=None, subject=None):
     """Reusable, non-intrusive contextual Magisterium AI CTA for deep content, reading, and search pages."""
+    if kind!='search_helper':return ''  # December 30, 2026: only the quote finder carries the contextual call
     c=CONTEXTUAL_CTAS[kind]
     hid='mag-cta-'+kind
     pk=prompt_kind or ('reading' if kind=='reading_guide_box' else None)
@@ -239,7 +241,7 @@ def contextual_cta(kind, disclosure=True, prompt_kind=None, subject=None):
             +_note()+(disclosure_line() if disclosure else '')+'</aside>')
 def panel(route):
     """The panel for one of PANEL_ROUTES: label, heading, the page's sentences, questions, one link, and the disclosure line."""
-    assert route in PANEL_ROUTES,route
+    if route not in PANEL_ROUTES:return ''  # no study panels since December 30, 2026
     qs=_questions(QUESTIONS[route]) if route in QUESTIONS else ''
     return ('<aside class="study-partner" aria-labelledby="study-partner-h"><p class="study-partner-label">A tool we recommend</p>'
             '<h2 id="study-partner-h">'+E(HEADING)+'</h2><p>'+E(COPY[route])+'</p>'+qs
@@ -270,7 +272,8 @@ def _print_disclosure_works():
     pe=json.loads(p.read_text(encoding='utf-8'))
     return {wid for wid,v in (pe.get('works') or {}).items() if 'class="disclosure ' in (v.get('html') or '') or 'class="disclosure"' in (v.get('html') or '')}
 def book_panel(wid, disclosure=None):
-    """Ask-about-this-book questions on a major work page."""
+    """Off since December 30, 2026 (no Magisterium AI on book pages)."""
+    return ''
     assert wid in BOOK_QUESTIONS,wid
     if disclosure is None:disclosure=wid not in _print_disclosure_works()
     title=BOOK_TITLES[wid]
@@ -321,18 +324,20 @@ def why_page():
         '</section>'
     )
 def support_note():
-    """/support/: names the tool, with no referral link, after the ways to help and apart from donations."""
+    """Off since December 30, 2026."""
+    return ''
     name,_=partner()
     return ('<h2 class="sup-h">A tool we recommend</h2><p class="sup-tools">We recommend '+E(name)+', a research tool that answers questions about '
             'Catholic teaching with citations to Church documents, on the '
             '<a href="/magisterium/">Church Documents</a>, <a href="/councils/">Ecumenical Councils</a>, <a href="/summa/">Summa</a>, '
-            '<a href="/study/">Study desk</a>, and <a href="/saints/calendar/">Saints calendar</a> pages, and in short Ask prompts on other section pages. A Pro subscription is paid to '+E(name)+' and is not a donation to the library; '
+            '<a href="/saints/calendar/">Saints calendar</a> pages, and in short Ask prompts on other section pages. A Pro subscription is paid to '+E(name)+' and is not a donation to the library; '
             'if you subscribe through our link, we earn a commission (<a href="/disclosure/">details</a>). '
             'You can donate through PayPal or Buy Me a Coffee, above. '+a_why()+'</p>')
 def a_why():
     return '<a href="'+E(WHY_HREF)+'">'+E(WHY_LABEL)+'</a>.'
 def calendar_mention():
-    """A short affiliate mention for the saints calendar index only (owner option A, 2026-11-21)."""
+    """Off since December 30, 2026."""
+    return ''
     name,url=partner()
     return ('<p class="cal-affiliate">Some research for this calendar used '
             '<a href="'+E(url)+'" target="_blank" rel="noopener sponsored">'+E(name)+'</a> '
@@ -342,27 +347,18 @@ def calendar_mention():
 def disclosure_pages_html(a):
     """The /disclosure/ sentence naming every page that carries the link (a(href,label) builds each link)."""
     names=[('/', 'the home page'),('/scripture/','Sacred Scripture'),('/magisterium/','Church Documents'),('/councils/','Ecumenical Councils'),
-           ('/summa/','Summa Theologiae'),('/study/','Study desk'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
+           ('/summa/','Summa Theologiae'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
            ('/prayers/','Prayers & Devotions'),('/resources/','Resources'),(WHY_HREF, WHY_LABEL)]
     links=[a(h,t) for h,t in names]
     guides=a('/guides/magisterium-ai-vs-chatgpt-catholic-research/','Magisterium AI vs. ChatGPT')+', '+a('/guides/verify-church-father-quotes-with-ai/','How to Verify Church Father Quotes with AI')+', and the '+a('/guides/catholic-quote-verification-hub/','quote audits')
     works='selected work pages, including '+a('/work/confessions/','Confessions')+', '+a('/work/orthodoxy/','Orthodoxy')+', and the hosted council documents'
     return ', '.join(links)+', '+guides+', and '+works
 def placement_files():
-    """Static HTML paths that may carry the referral URL (the allowlist test uses this)."""
+    """Static HTML paths that may carry the referral URL (the allowlist test uses this). Owner, December 30, 2026: the quote
+    finder, Resources, and one quiet mention on the home page; the two Magisterium AI guides and the disclosure page describe it."""
     files={r+'/index.html' for r in PAGES}
     files.add('index.html')  # the home page
-    files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
-    files.update({'search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html','quote-finder/index.html'})
-    import guide_pages
-    files.update('guides/'+g+'/index.html' for g in guide_pages.QUOTE_GUIDES)  # quote-audit pages (December 22, 2026)
-    sp=ROOT/'docs/static-pages.txt'
-    import seasonal_paths  # the seasonal reading paths carry no referral (December 20, 2026): quiet pages, and no new placement without the owner
-    quiet={'reading/advent-2026/index.html'}|{'reading/'+sid+'/index.html' for sid in seasonal_paths.ORDER}
-    if sp.exists():
-        for line in sp.read_text(encoding='utf-8').split():
-            if (line.startswith('summa/') and line.count('/')>=3) or line.startswith('author/') or (line.startswith('reading/') and line.count('/')==2 and line not in quiet):
-                files.add(line)
+    files.update({'quote-finder/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'})
     return files
 STUDY_START='<!-- study-partner:start -->';STUDY_END='<!-- study-partner:end -->'
 def write_study(path=None):

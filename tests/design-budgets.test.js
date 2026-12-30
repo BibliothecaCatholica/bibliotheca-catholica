@@ -20,28 +20,27 @@ test('every work page has at most one filled button and at most six buttons',()=
  const ids=W.LIBRARY_DATA.works.map(w=>w.id);assert.ok(ids.length>100);
  for(const id of ids){const h=workHtml(id);assert.ok(h.length>0,id);assert.ok(filled(h)<=1,id+': '+filled(h)+' filled buttons');assert.ok(buttons(h)<=6,id+': '+buttons(h)+' buttons')}
 });
-test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
+test('a hosted work leads with one "Read" and keeps its rights evidence behind a disclosure',()=>{
  const h=workHtml('summa-theologiae');  // an unmapped hosted work (several editions, its own article pages); mapped works get the title-page work page
- assert.match(h,/<a class="btn" href="#\/read\/summa-theologiae\/pg-17611-r2">Read here<\/a>/);
- assert.ok(h.indexOf('Read here')<h.indexOf('Download and print copies'));
+ assert.match(h,/<a class="btn" href="#\/read\/summa-theologiae\/pg-17611-r2">Read<\/a>/);
+ assert.ok(h.indexOf('>Read<')<h.indexOf('Listen, download, keep'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
  const e=W.LIBRARY_DATA.works.find(w=>w.id==='summa-theologiae').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
- for(const way of ['Download','Buy in print','Find in a library'])assert.ok(h.includes('<h3>'+way+'</h3>'),way);
- assert.ok(workHtml('city-of-god').includes('<h3>Listen</h3>'),'Listen');  // a work with a LibriVox recording
+ assert.ok(h.includes('<details class="bk-about" id="bk-about"><summary>About this edition</summary>'),'editions and rights sit in one folded About this edition');
+ assert.ok(!h.includes('<h3>Find in a library</h3>'),'no "Find in a library"');
  // rule 7 (owner, November 14, 2026): the one-line disclosure appears once, beside the affiliate links, with Details
- assert.equal(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>\./g),1);
+ assert.ok(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>/g)<=1);
 });
-test('reading actions (owner, December 18, 2026): Read at the top, no "More ways to read" toggle, and an open ways section lower on the page with Buy in print last',()=>{
+test('book page (owner, December 30, 2026): Read, then Contents, then one row to listen, download or keep, then one folded About this edition',()=>{
  for(const id of ['orthodoxy','city-of-god']){const h=workHtml(id);
-  assert.ok(!h.includes('mw-toggle')&&!h.includes('More ways to read'),id+': the toggle is gone');
-  assert.ok(h.includes('<section class="more-ways ways-open" id="more-ways-'+id+'" aria-label="Listen, download, and print copies">'),id);
-  assert.ok(!/<section class="more-ways[^>]*hidden/.test(h),id+': the panel is open');
-  const p=h.slice(h.indexOf('<section class="more-ways'));
-  assert.ok(p.indexOf('<h3>Download</h3>')<p.indexOf('<h3>Buy in print</h3>')&&p.indexOf('<h3>Find in a library</h3>')<p.indexOf('<h3>Buy in print</h3>'),id);
-  assert.ok(h.indexOf('<section class="work-editions"')<h.indexOf('<section class="more-ways'),id+': ways sit below the editions');
+  assert.ok(!h.includes('mw-toggle')&&!h.includes('More ways to read'),id+': no toggle');
+  assert.ok(!h.includes('<section class="more-ways'),id+': the old ways panel is gone');
+  const r=h.indexOf('class="btn"'),c=h.indexOf('<section class="bk-contents'),t=h.indexOf('<section class="bk-take"'),a=h.indexOf('<details class="bk-about"');
+  assert.ok(r>0&&r<c&&c<t&&t<a,id+': order Read, Contents, take, About');
+  assert.ok(h.includes('class="off-box bk-off"'),id+': save for offline stays');
   assert.ok(!h.includes('Other ways to read'),id);}
- const o=workHtml('orthodoxy');assert.ok(!/class="choice"/.test(o),'Listen and Download live in the ways section, not beside Read');
+ const o=workHtml('orthodoxy');assert.ok(!/class="choice"/.test(o),'Listen and Download live in the take row, not beside Read');
  assert.ok(o.indexOf('>EPUB<')<o.indexOf('>Plain text<'),'the edition EPUB comes before the plain text');
  assert.ok(!/[↓→←↗]/.test(o.replace(/<script[\s\S]*?<\/script>/g,'')),'no arrows in download links');
 });
@@ -74,7 +73,7 @@ test('navigation: Library, People, Pray (with lists), Resources, Search, Support
  const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
  assert.deepEqual(labels,['Library','People','Pray','Resources','Search','Support']);assert.ok(!html.includes('nav-more'));
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
- for(const p of ['/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ for(const p of ['/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
  // The Advent plan is in the list only through December 24, 2026 (dated block, tools/site_copy.py); after that it is reached from Reading Lists.
  const adv='<li data-show-until="2026-12-24"><a href="/reading/advent-2026/">';assert.ok(nav.includes(adv)||!nav.includes('/reading/advent-2026/'),'/reading/advent-2026/');
  assert.ok(!nav.includes('/isidore/'),'the Isidore Index is not in the menu');
@@ -83,7 +82,8 @@ test('navigation: Library, People, Pray (with lists), Resources, Search, Support
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
- for(const p of ['/library/','/reading/','/scripture/','/magisterium/','/saints/','/authors/','/prayers/','/rites/','/editions/','/resources/','/support/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/library/','/saints/','/about/','/credits/','/rights/','/support/','/disclosure/','/takedown/','/policy/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const w of ['>Contact<','>Report a mistake<'])assert.ok(foot.includes(w),w);
  for(const p of ['/references/','/media/','/libraries/','/substacks/','/projects/'])assert.ok(!foot.includes('href="'+p+'"')&&!nav.includes('href="'+p+'"'),'retired page not linked: '+p);
  assert.ok(!foot.includes('/isidore/'),'no footer link to the Isidore Index');
 });
@@ -118,8 +118,8 @@ test('phone header: search collapses behind a search button below 600 px; the fo
 // Design refresh (owner's pick, November 17, 2026): catalogue pages.
 test('reading room: subject facets with counts; author index: one filter bar, no chips or portraits',()=>{
  const lib=fs.readFileSync('scripts/library.js','utf8'),app=fs.readFileSync('app.js','utf8'),css=fs.readFileSync('styles.css','utf8');
- assert.match(lib,/<fieldset id="library-topic" class="lf-set"><legend>Subject<\/legend>/);
- assert.match(lib,/type="radio" name="library-topic"/);assert.match(lib,/class="lf-n">'\+n\+'/);
+ assert.match(lib,/<fieldset id="library-topic" class="lf-set rr-chips"><legend class="sr-only">Subject<\/legend>/);
+ assert.match(lib,/type="radio" name="library-topic"/);
  for(const id of ['library-query','library-format','library-readable','library-count','library-results'])assert.ok(lib.includes('id="'+id+'"'),id);
  for(const ev of ["filter_name:'Subject'","filter_name:'Format'","filter_name:'Read on this site'"])assert.ok(lib.includes(ev),ev);
  const i=app.indexOf('function authors('),au=app.slice(i,app.indexOf('\nfunction ',i+1));

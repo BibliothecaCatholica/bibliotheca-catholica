@@ -186,6 +186,13 @@ def validate(catalog):
                 assert source['metadata']['Title'][0] == edition['sourceTitle']
     # Deep-link gaps (2026-11-09): a series lists its books in order. A book not public domain by date is a work
     # here only when one of its editions records another basis (hosting rule, 2026-11-15)
+    # Guided shelves (owner, December 30, 2026): the strongest reading lists, hosted books only, in reading order.
+    hosted_ids = {w['id'] for w in catalog['works'] if any(e.get('text') and not e.get('retired') for e in w['editions'])}
+    for shelf in catalog.get('guided', []):
+        assert shelf['id'] and shelf['title'] and shelf['workIds'], shelf
+        assert all(i in hosted_ids for i in shelf['workIds']), shelf['id']
+        assert all(a <= b for a, b in shelf.get('ranges', [])), shelf['id']
+        assert '\u2014' not in shelf['title'] and '\u2013' not in shelf['title'], shelf['id']
     for series in catalog.get('series', []):
         assert series['id'] and series['title'] and series['items'], series
         years = [item['year'] for item in series['items']]

@@ -1,10 +1,7 @@
 (function(){
  const enhance=()=>{
   const main=document.getElementById('main');if(!main)return;
-  const match=location.hash.match(/^#\/(?:work|read)\/([^/]+)(?:\/([^/]+))?/);
-  if(match&&!main.querySelector('.study-link')){
-   const a=document.createElement('a');a.className='study-link btn ghost';a.href='/study/?work='+encodeURIComponent(match[1])+(match[2]?'&edition='+encodeURIComponent(match[2]):'')+'#cite';a.textContent='Cite this edition · Study tools';main.append(a);
-  }
+  /* The Study Desk's "Cite this edition" button left on December 30, 2026: citations are in About this edition on each book page. */
   const daily=main.querySelector('.daily-head');
   if(daily&&!daily.querySelector('.calendar-source')){
    const box=document.createElement('div');box.className='calendar-source';daily.append(box);

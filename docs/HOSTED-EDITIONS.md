@@ -176,10 +176,10 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1718-r2 | Manalive | 97% | map | yes | yes | yes |
 | ia-manualforinterio00grouiala | Manual for Interior Souls | 0% | map | yes | yes | yes |
 | ia-marymotherofjes00meynuoft | Mary, the Mother of Jesus: An Essay | 0% | map | yes | yes | yes |
-| pg-15877 | Meditations | 84% | map | yes | · | yes |
+| pg-15877 | Meditations | 84% | map | yes | yes | yes |
 | ia-theworksofcardinalnewmanmeditations-nb2-r2 | Meditations and Devotions of the Late Cardinal Newman | 0% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
-| pg-2792 | My Ten Years' Imprisonment | 99% | map | yes | · | yes |
+| pg-2792 | My Ten Years' Imprisonment | 99% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2-r3 | Of the Love of God | 0% | map | yes | yes | yes |
 | ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
@@ -349,7 +349,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-newlifelavitanuo00dantrich | The New Life (La Vita Nuova) | 0% | map | yes | yes | yes |
 | ia-outlineofsanity0000ches | The Outline of Sanity | 0% | map | yes | yes | yes |
 | ia-pathtorome00bell | The Path to Rome | 0% | map | yes | yes | yes |
-| pg-59770 | The Plays of Roswitha | 99% | map | yes | · | yes |
+| pg-59770 | The Plays of Roswitha | 99% | map | yes | yes | yes |
 | pga-0900711 | The Poet and the Lunatics | 100% | map | yes | yes | yes |
 | ebible-dra-abdias | The Prophecy of Abdias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-aggeus | The Prophecy of Aggeus (Douay-Rheims) | 0% | map | yes | yes | yes |

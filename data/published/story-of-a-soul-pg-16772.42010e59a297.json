@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-16772",
+   "url": "https://bibliothecacatholica.com/downloads/epub/story-of-a-soul-pg-16772.42010e59a297.epub"
+  },
+  "fringe": false,
+  "slug": "story-of-a-soul-pg-16772.42010e59a297",
+  "title": "Story of a Soul",
+  "author": "Thérèse of Lisieux",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-16772 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "story-of-a-soul",
+  "editionId": "pg-16772",
+  "hostedEditionId": "pg-16772",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/story-of-a-soul-pg-16772.42010e59a297.epub",
+    "bytes": 967078,
+    "sha256": "42010e59a2973d265370a95fe596dc512c87e7d81100b44574773bda1c402f49",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/story-of-a-soul-pg-16772.42010e59a297.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/story-of-a-soul-pg-16772.42010e59a297.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 967078,
+     "sha256": "42010e59a2973d265370a95fe596dc512c87e7d81100b44574773bda1c402f49",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 795,
+  "batch": "batch-1"
+ },
+ "seq": 844
+}

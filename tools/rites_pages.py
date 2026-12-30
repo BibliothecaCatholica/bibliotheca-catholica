@@ -126,13 +126,13 @@ VARIANTS=('<section class="panel"><h2>Where lists differ</h2><ul>'
  '<li><b>Albanian Greek Catholic Church.</b> Included in lists derived from the Annuario Pontificio, as here; GCatholic omits it. Its present country list is not verified.</li>'
  '<li><b>Kazakhstan and Central Asia.</b> GCatholic lists a "Byzantine Church in Kazakhstan and Central Asia", which is not one of the 24 here. It is mentioned only; it has no entry or shading.</li>'
  '<li><b>Ruthenian Greek Catholic Church.</b> CNEWA describes three jurisdictions whose relationship "has not been clarified"; see <a href="/rites/ruthenian/">its page</a>.</li></ul>'+srcs(['https://gcatholic.org/dioceses/rites.htm','https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/'])+'</section>')
-BOOKS=('<section class="rites-books"><h2>Read each rite in its book</h2><div class="rites-cards">'
- '<a class="rites-card" href="/rites/latin-roman/"><h3>Roman Rite</h3><p>The Missale Romanum (1882) in Latin, beside an English missal for the laity (1861).</p></a>'
- '<a class="rites-card" href="/rites/compare/"><h3>Sarum Use</h3><p>Warren, The Sarum Missal in English (1911): the medieval English use of the Latin Church.</p></a>'
- '<a class="rites-card" href="/rites/compare/"><h3>Byzantine Rite</h3><p>The Divine Liturgy of St John Chrysostom, in a 1906 English printing, until a Catholic text is hosted here.</p></a>'
- '<a class="rites-card" href="/rites/armenian/"><h3>Armenian Rite</h3><p>The Badarak in English, from Hammond (1878).</p></a>'
- '<a class="rites-card" href="/rites/chaldean/"><h3>Chaldean tradition</h3><p>The Anaphora of Addai and Mari in English (Brightman, 1896).</p></a>'
- '</div></section>')
+BOOKS=('<section class="rites-books" id="books"><h2 class="rites-kicker">Read each rite in its book</h2><ul class="rites-rows">'
+ '<li><a href="/rites/latin-roman/"><span class="rr-name">Roman Rite</span><span class="rr-tag">Latin</span><span class="rr-sub">Missale Romanum (1882) in Latin, beside an English missal for the laity (1861)</span></a></li>'
+ '<li><a href="/rites/compare/"><span class="rr-name">Sarum Use</span><span class="rr-tag">Latin use</span><span class="rr-sub">The Sarum Missal in English (Warren, 1911)</span></a></li>'
+ '<li><a href="/rites/compare/"><span class="rr-name">Byzantine Rite</span><span class="rr-tag">Constantinopolitan</span><span class="rr-sub">The Divine Liturgy of St John Chrysostom (1906 English printing)</span></a></li>'
+ '<li><a href="/rites/armenian/"><span class="rr-name">Armenian Rite</span><span class="rr-tag">Armenian</span><span class="rr-sub">The Badarak in English (Hammond, 1878)</span></a></li>'
+ '<li><a href="/rites/chaldean/"><span class="rr-name">Chaldean Tradition</span><span class="rr-tag">East Syriac</span><span class="rr-sub">The Anaphora of Addai and Mari in English (Brightman, 1896)</span></a></li>'
+ '</ul></section>')
 def landing(D):
     R=D['records'];ch=[r for r in R if r['kind']=='church'];lat=[r for r in R if r['kind']!='church']
     lede=fit(['The Mass as each Church of the Catholic communion prays it, read in its own book, with the texts side by side, and a table of the 24 Churches and where each is.'])
@@ -155,13 +155,17 @@ def landing(D):
         lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(((UNV+' ') if r['books'].get('unv') else '')+E(r['books']['v']) if r.get('books') else '<span class="small">Not listed</span>')+'</td></tr>')
     ltable=('<div class="table-wrap" role="region" aria-labelledby="rites-t2" tabindex="0"><table class="rites-table"><caption id="rites-t2">Rites and uses within the Latin Church</caption><thead><tr><th scope="col">Rite or use</th><th scope="col">Where</th><th scope="col">Current books</th></tr></thead><tbody>'+lrows+'</tbody></table></div>')
     import site_copy  # the section-header engraving (tools/site_copy.py PAGE_ART)
-    body=(dual((('Rites & Liturgy','/rites/'),),'rites','Rites & Liturgy','Rites & Liturgy')+
+    import site_copy
+    alt=site_copy.PAGE_ART['rites'][5]
+    hero=('<section class="rites-hero"><img src="/assets/hero/rites-meirelles-1400.webp" srcset="/assets/hero/rites-meirelles-640.webp 640w, /assets/hero/rites-meirelles-1000.webp 1000w, /assets/hero/rites-meirelles-1400.webp 1400w, /assets/hero/rites-meirelles-2000.webp 2000w" sizes="100vw" width="2000" height="1537" fetchpriority="high" decoding="async" alt="'+E(alt)+'">'
+          +crumbs(('Rites & Liturgy','/rites/'))+'<div class="rites-hero-in"><div class="eyebrow">Sacra liturgia</div><h1>Rites &amp; Liturgy</h1>'
           '<p class="lede">The Mass across the twenty-four Churches of the Catholic communion.</p>'
-          '<p class="rites-compare-link"><a class="btn" href="/rites/compare/">Compare the Mass across the rites</a></p>'
-          +BOOKS+
-          '<details class="rites-fold"><summary>The 24 Churches and where they are</summary><p class="section-intro">The Latin Church and the twenty-three Eastern Catholic Churches, with the countries where each has its own jurisdiction.</p>'
+          '<p class="rites-compare-link"><a class="btn" href="/rites/compare/">Compare the Mass rite by rite</a></p></div></section>')
+    jump=('<nav class="rites-jump" aria-label="On this page"><a href="/rites/compare/">The Mass side by side</a><a href="#books">Liturgical books</a><a href="#churches">The 24 Churches &amp; map</a><a href="/rites/sources/">Sources &amp; method</a></nav>')
+    body=(hero+'<div class="rites-body">'+jump+BOOKS+
+          '<details class="rites-fold" id="churches"><summary>The 24 Churches and where they are</summary><p class="section-intro">The Latin Church and the twenty-three Eastern Catholic Churches, with the countries where each has its own jurisdiction.</p>'
           '<div class="rites-layout"><div class="rites-main">'+table+ltable+'</div><aside class="rites-aside" aria-label="Map">'+slot('fam-ant',True)+'</aside></div>'+CANON+VARIANTS+'</details>'
-          '<p class="rites-more"><a href="/rites/sources/">Sources and method</a> · <a href="/rights/">Rights badges</a> · <a href="/saints/">Saints &amp; Hagiography</a></p>')
+          '<p class="rites-more"><a href="/rites/sources/">Sources and method</a> · <a href="/rights/">Rights badges</a> · <a href="/saints/">Saints &amp; Hagiography</a></p></div>')
     return {'title':'Rites & Liturgy','h1':'Rites & Liturgy','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
 def compare_page(D):
     C=json.loads((ROOT/'data/rites-compare.json').read_text(encoding='utf-8'))
@@ -185,6 +189,10 @@ def compare_page(D):
           '<h2>Printings quoted</h2>'+srcs_+
           '<p class="rites-more"><a href="/rites/">Rites &amp; Liturgy</a> · <a href="/rites/sources/">Sources and method</a></p>')
     return {'title':'The same Mass, rite by rite','h1':'The same Mass, rite by rite','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
+def CARRENO():
+    import site_copy  # Carreño's Mass belongs on the Roman Rite page and the comparison page, never on the Eastern Churches (owner, December 30, 2026)
+    alt=site_copy.PAGE_ART['rites-compare'][5]
+    return ('<figure class="rites-painting"><img src="/assets/hero/rites-carreno-1400.webp" srcset="/assets/hero/rites-carreno-640.webp 640w, /assets/hero/rites-carreno-1000.webp 1000w, /assets/hero/rites-carreno-1400.webp 1400w, /assets/hero/rites-carreno-2000.webp 2000w" sizes="(max-width: 1100px) 100vw, 1100px" width="1400" height="976" loading="lazy" decoding="async" alt="'+E(alt)+'"></figure>')
 def record_page(D,r):
     F=D['families'][r['family']];d=rec_desc(r,F);L=D['layers'].get(r['id']);vis=('A Church sui iuris of the '+{'Constantinopolitan (Byzantine)':'Byzantine'}.get(F['label'],F['label'])+' tradition.') if r['kind']=='church' else 'A rite or use within the Latin Church.'
     eb=('Church sui iuris · '+(F['label']+' tradition' if r['family']!='lat' else 'Latin Church')) if r['kind']=='church' else 'Rite or use · Latin Church'
@@ -206,7 +214,7 @@ def record_page(D,r):
         if L['heartland']:dl+=row('Approximate historical heartland',E(L['hdesc'])+' ('+E(', '.join(names(D,L['heartland'])))+')'+srcs([L['hsrc']]))
     elif r['id']=='latin':dl+=row('Own jurisdiction in','Worldwide. The Latin Church is not shaded on the map.')
     if r.get('note'):dl+=row('Note',fact(r['note']))
-    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],vis)+'<dl class="rites-facts panel">'+dl+'</dl>'
+    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],vis)+(CARRENO() if r['id']=='latin-roman' else '')+'<dl class="rites-facts panel">'+dl+'</dl>'
     if r.get('status_magisterial'):
         h+='<section class="panel"><h2>Legislation in force</h2><p>The wording follows Traditionis custodes (2021): the liturgical books promulgated by Saint Paul VI and Saint John Paul II are "the unique expression of the lex orandi of the Roman Rite" (art. 1); the diocesan bishop authorizes "the use of the 1962 Roman Missal" (art. 2), "the Missal antecedent to the reform of 1970" (art. 3).</p><ul>'+''.join('<li>'+E(s['v'])+srcs(s['s'])+'</li>' for s in r['status_magisterial'])+'</ul></section>'
     if r.get('sub'):

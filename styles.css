@@ -3369,3 +3369,16 @@ main:has(.cd-landing){padding-top:0}
   html.menu-open .topbar{z-index:50}
   html.menu-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:45;background:rgba(18,10,6,.3)}
 }
+
+/* Site audit #4: larger standalone tap targets on phones (40 to 44 px) without altering desktop or inline prose */
+@media(max-width:720px){
+  .footer .footer-mini .footer-links{gap:2px 18px}
+  .footer .footer-mini .footer-links a,.footer-groups .footer-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+  .footer .footer-mini .social-links a{display:inline-flex;align-items:center;min-height:40px}
+  .footer-credit-line a,.study-partner .disclosure a,.disclosure a{display:inline-block;padding:8px 0;min-height:36px;line-height:20px}
+  .home-all a,.home-today a,.hero-credit a,.people-gallery .nm a,.people-gallery .bk a,.home-links .rows a{display:inline-flex;align-items:center;min-height:40px}
+  .find-tries{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 8px}
+  .find-tries a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 12px}
+  .notfound-ways{line-height:2.4}
+  .notfound-ways a{display:inline-flex;align-items:center;min-height:40px}
+}

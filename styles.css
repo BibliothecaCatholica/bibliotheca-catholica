@@ -3369,8 +3369,8 @@ main:has(.cd-landing){padding-top:0}
 .nav-backdrop{display:none}
 @media(max-width:720px){
   html.menu-open,html.menu-open body{overflow:hidden;overscroll-behavior:none}
-  html.menu-open .topbar{z-index:50}
-  html.menu-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:45;background:rgba(18,10,6,.3)}
+  html.menu-open .topbar{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:50!important}
+  html.menu-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:45;background:rgba(18,10,6,.3);touch-action:none}
 }
 
 /* Site audit #4: larger standalone tap targets on phones (40 to 44 px) without altering desktop or inline prose */

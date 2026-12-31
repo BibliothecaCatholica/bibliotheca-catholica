@@ -304,7 +304,7 @@ function authors(opts){
   // eras, and names with dates in two columns per era; no portraits or descriptions here (they stay on each author page).
   var one=function(o){var k=Object.keys(o).filter(function(x){return o[x]});return k.length?k[0]:''};
   h+='<form class="au-bar" role="search" aria-label="Filter authors"><div class="au-f au-fq"><label for="af-q">Find</label><input type="search" id="af-q" placeholder="Name, work, or keyword" value="'+esc(AF.q)+'"></div>'+
-   '<div class="au-f"><label for="af-era">Era</label><select id="af-era"><option value="">All eras</option>'+D.eras.map(function(e){return '<option value="'+e.id+'">'+esc(e.label)+'</option>'}).join('')+'</select></div>'+
+   '<div class="au-f"><label for="af-era">Era</label><select id="af-era"><option value="">All eras</option>'+D.eras.filter(function(e){return !doctorsOnly||A.some(function(a){return a.doctor&&a.era===e.id})}).map(function(e){return '<option value="'+e.id+'">'+esc(e.label)+'</option>'}).join('')+'</select></div>'+
    (doctorsOnly?'':'<div class="au-f"><label for="af-tag">Type</label><select id="af-tag"><option value="">All types</option>'+TAGF.map(function(t){return '<option value="'+t+'">'+esc(TAGL[t])+'</option>'}).join('')+'</select></div>')+
    '<div class="au-f"><label for="af-sort">Order</label><select id="af-sort"><option value="chron">By era</option><option value="az">A to Z</option></select></div>'+
    '<p class="result-meta" id="af-meta" role="status"></p></form><p class="au-jump" id="af-jump"></p><div id="af-out"></div>'+(doctorsOnly&&SC.studyAsks&&SC.studyAsks.doctors?SC.studyAsks.doctors:'');

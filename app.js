@@ -772,14 +772,20 @@ function searchOpen(open){if(!TB||!SB)return;TB.classList.toggle('search-open',o
 function searchCollapsed(){var f=$('#site-search');return !!f&&getComputedStyle(f).display==='none'}
 if(SB)SB.addEventListener('click',function(){searchOpen(!TB.classList.contains('search-open'))});
 /* Dec 9, 2026: the Search item in the masthead opens the same form; without scripts it follows its link to /search/ */
-if(NS)NS.addEventListener('click',function(e){e.preventDefault();var m=$('#mainnav');if(m.classList.contains('open')){m.classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}searchOpen(!TB.classList.contains('search-open'))});
+if(NS)NS.addEventListener('click',function(e){e.preventDefault();if($('#mainnav').classList.contains('open'))menuSet(false);searchOpen(!TB.classList.contains('search-open'))});
 qi.addEventListener('keydown',function(e){if(e.key==='Escape'&&TB.classList.contains('search-open')&&!qi.value){searchOpen(false);var back=NS&&NS.offsetParent?NS:SB;back.focus()}});
 /* a touch screen has no "/" key: drop the keyboard hint from the search field's placeholder there */
 try{if(qi&&window.matchMedia&&matchMedia('(hover:none),(pointer:coarse)').matches)qi.placeholder=qi.placeholder.replace(/\s*\(\s*\/\s*\)\s*$/,'')}catch(e){}
 document.addEventListener('keydown',function(e){if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)){e.preventDefault();if(searchCollapsed())searchOpen(true);else qi.focus()}});
 $('#themeBtn').addEventListener('click',function(){var t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('hub-theme',t)}catch(e){}track('theme_toggle',{theme:t})});
-$('#menuBtn').addEventListener('click',function(){var open=$('#mainnav').classList.toggle('open');this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'Close menu':'Open menu')});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mainnav').classList.contains('open')){$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu');$('#menuBtn').focus()}});
+var MB=$('#menuBtn'),MN=$('#mainnav'),mbDrop=null;
+function menuSet(open){if(!MN||!MB)return;MN.classList.toggle('open',open);document.documentElement.classList.toggle('menu-open',open);MB.setAttribute('aria-expanded',String(open));MB.setAttribute('aria-label',open?'Close menu':'Open menu');var mp=MB.querySelector('path');if(mp)mp.setAttribute('d',open?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16');if(open&&!mbDrop&&document.body){mbDrop=document.createElement('div');mbDrop.className='nav-backdrop';mbDrop.setAttribute('aria-hidden','true');mbDrop.addEventListener('click',function(){menuSet(false)});document.body.appendChild(mbDrop)}}
+MB.addEventListener('click',function(){menuSet(!MN.classList.contains('open'))});
+window.addEventListener('resize',function(){if(window.innerWidth>720&&MN&&MN.classList.contains('open'))menuSet(false)});
+document.addEventListener('keydown',function(e){if(!MN||!MN.classList.contains('open'))return;
+  if(e.key==='Escape'){menuSet(false);MB.focus();return}
+  if(e.key==='Tab'){var fs=[MB].concat(Array.prototype.slice.call(MN.querySelectorAll('a[href],button:not([disabled])')).filter(function(el){return el.offsetParent!==null}));
+    var first=fs[0],last=fs[fs.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
 /* P1 (2026-11-29): Escape closes a section list opened by hover or focus (WCAG 1.4.13) and keeps focus on its group link;
    the list can open again once focus or the pointer leaves the group */
 document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()});

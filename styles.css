@@ -3361,3 +3361,11 @@ main:has(.rites-hero){padding-top:0}
 .cd-landing .cd-lt p{color:#f2ebdd;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.5;margin:0}
 main:has(.cd-landing){padding-top:0}
 @media(max-width:720px){.cd-landing .cd-lt{position:static;transform:none;max-width:none;padding:22px 20px 26px;background:#1b1712}}
+
+/* Site audit #2: mobile menu scroll lock, backdrop tap-to-close, z-index above page chrome */
+.nav-backdrop{display:none}
+@media(max-width:720px){
+  html.menu-open,html.menu-open body{overflow:hidden;overscroll-behavior:none}
+  html.menu-open .topbar{z-index:50}
+  html.menu-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:45;background:rgba(18,10,6,.3)}
+}

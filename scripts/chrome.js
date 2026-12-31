@@ -3,15 +3,20 @@
    app.js does the same on every other page; keep the two in step. Events go through BCAnalytics only (theme_toggle). */
 (function(){
   var $=function(s){return document.querySelector(s)},TB=$('.topbar');if(!TB)return;
-  var menu=$('#mainnav'),mb=$('#menuBtn'),sb=$('#searchBtn'),tb=$('#themeBtn'),q=$('#q');
-  function menuSet(open){if(!menu||!mb)return;menu.classList.toggle('open',open);mb.setAttribute('aria-expanded',String(open));mb.setAttribute('aria-label',open?'Close menu':'Open menu')}
+  var menu=$('#mainnav'),mb=$('#menuBtn'),sb=$('#searchBtn'),tb=$('#themeBtn'),q=$('#q'),mbDrop=null;
+  function menuSet(open){if(!menu||!mb)return;menu.classList.toggle('open',open);document.documentElement.classList.toggle('menu-open',open);mb.setAttribute('aria-expanded',String(open));mb.setAttribute('aria-label',open?'Close menu':'Open menu');var mp=mb.querySelector('path');if(mp)mp.setAttribute('d',open?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16');if(open&&!mbDrop&&document.body){mbDrop=document.createElement('div');mbDrop.className='nav-backdrop';mbDrop.setAttribute('aria-hidden','true');mbDrop.addEventListener('click',function(){menuSet(false)});document.body.appendChild(mbDrop)}}
   function searchSet(open){if(!sb)return;TB.classList.toggle('search-open',open);sb.setAttribute('aria-expanded',String(open));sb.setAttribute('aria-label',open?'Close search':'Search');if(open&&q)q.focus()}
   if(tb)tb.addEventListener('click',function(){var t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('hub-theme',t)}catch(e){}try{window.BCAnalytics&&window.BCAnalytics.track('theme_toggle',{theme:t})}catch(e){}});
   if(mb)mb.addEventListener('click',function(){menuSet(!menu.classList.contains('open'))});
+  window.addEventListener('resize',function(){if(window.innerWidth>720&&menu&&menu.classList.contains('open'))menuSet(false)});
   if(sb)sb.addEventListener('click',function(){searchSet(!TB.classList.contains('search-open'))});
   document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){if(menu&&menu.classList.contains('open')){menuSet(false);mb.focus();return}
-      var g=e.target.closest&&e.target.closest('.nav-g');if(g){g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()}}
+    if(menu&&menu.classList.contains('open')){
+      if(e.key==='Escape'){menuSet(false);mb.focus();return}
+      if(e.key==='Tab'){var fs=[mb].concat(Array.prototype.slice.call(menu.querySelectorAll('a[href],button:not([disabled])')).filter(function(el){return el.offsetParent!==null}));
+        var first=fs[0],last=fs[fs.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+    }
+    if(e.key==='Escape'){var g=e.target.closest&&e.target.closest('.nav-g');if(g){g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()}}
     if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)&&q){e.preventDefault();q.focus()}});
   document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});

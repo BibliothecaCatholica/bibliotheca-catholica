@@ -268,6 +268,7 @@ function init(){
  var form=$('qf-form'),input=$('qf-q');if(!form||!input)return;
  magOn();
  form.addEventListener('submit',function(ev){ev.preventDefault();var q=input.value.trim();history.replaceState(null,'','/quote-finder/'+(q?'?q='+encodeURIComponent(q.slice(0,500)):''));run(q)});
+ input.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&(!ev.shiftKey||ev.ctrlKey||ev.metaKey)){ev.preventDefault();if(form.requestSubmit)form.requestSubmit();else form.dispatchEvent(new Event('submit',{cancelable:true,bubbles:true}))}});
  var sh=$('qf-share');if(sh)sh.addEventListener('click',function(){var u=SITE+'/quote-finder/?q='+encodeURIComponent(input.value.trim().slice(0,500));var st=$('qf-share-st');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){st.textContent=' Link to this search copied.'},function(){st.textContent=' Could not copy. The address bar has the link.'})});
  var q=new URLSearchParams(location.search).get('q');if(q){input.value=q.slice(0,500);run(input.value)}
 }

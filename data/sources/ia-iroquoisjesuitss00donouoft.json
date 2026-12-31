@@ -1,0 +1,1299 @@
+{
+  "id": "ia-iroquoisjesuitss00donouoft",
+  "kind": "ocr-transcription",
+  "title": "The Iroquois and the Jesuits",
+  "author": "Thomas Donohue",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "iroquoisjesuitss00donouoft",
+      "url": "https://archive.org/details/iroquoisjesuitss00donouoft",
+      "year": 1895,
+      "publisher": "Buffalo, N.Y., Buffalo Catholic publication co.",
+      "ocr": "iroquoisjesuitss00donouoft_djvu.xml",
+      "ocrSha256": "6988ee2ec5d2de4a6825a9ac8dbbfaa094896283d33f33a3a270f7cf3b1646bf",
+      "leaves": [
+        0,
+        311
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9171,
+          "tesseract": 79
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 305 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (79 of 9250 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 81409,
+  "unknownWords": 165,
+  "readRate": 0.998,
+  "flaggedBlocks": 136,
+  "flagged": [
+    {
+      "block": 60,
+      "words": [
+        "Gandougarae;"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Gandougarae"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Gar-akontie;"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Hennepin's"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "xxn."
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Piquet's"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "RevolutionTOneidasTnendly"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "COUNTRY-POPULATION-KAHQJJAHS"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "IROOJUOIS-GOVERNMENT-TRADE."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Schuylerand"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "\"lio,\"",
+        "Otin-i"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "nonsionni,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "mush,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "DESCRIPTION-ONEIDA"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Tionon-dogue"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Savan-nah,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Tiehero,3"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Gannougarae,",
+        "GannounaU"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Gannougarae,",
+        "Gandougarae,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Canandai-gua"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "ritten",
+        "lan-petuate",
+        "cir-lief",
+        "reece,",
+        "Greenhal^",
+        "gua",
+        "lage"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "MANITOUS-DREAM"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Thohoroniawagon"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Thohoroniawagon"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "\"Erienta\";"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "soughing"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "IROOJUOIS-FRENCH"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "Lallemont,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "PAULAIN-FATHER"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "D'Aillon,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Lavallee,",
+        "Aillon"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Onaroronon1",
+        "D'Aillon",
+        "Onnontisaston,2"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Rensselaerswyck,1"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Gov.",
+        "Hurm^Tg/^^till",
+        "grou/mi^riH^Vude"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "DeLaLande,"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "GOME-ATTACK"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "KAHQUAHS-FIDEL-"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "breastwork,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "PEACE-SENEGAS"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "SINCERITY-IRO-"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Ondesonk;1"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "IROOJUOIS-FAN-"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "COUNTRY-CHAU-"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Gov."
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "DuPerron,2"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "fothe"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "comtem-plated"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "nr-t",
+        "-;hief,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "ONEIDA-GARNIER",
+        "ONONDAGA-GARAKONTIE"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "CAYUGA-CHAPEL"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "SENEGAS-CHAPEL"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "cipline"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "\"Gandougarz,\""
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Gandougarae"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "HAWK-MOHIGAN"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "CAYUGA-INDIAN"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "SCIENCE-CAYUGAS"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "re-connoiter",
+        "Mohi-gans"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Gara-kontie,"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Gandou-garae."
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Gan-dagaro,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Gan-dougarae,",
+        "Gandougarae"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "AKONTIE-OPPOSITION"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "AGRESKOUE-DRUNKEN"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "ONEIDA-ZEAL"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "CAYUGA-DREAM"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "GANDOUGARAE-EXAMPLES"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "mani-tous"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Gara-kontie"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "Agat-konchoria,"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Gandougarae."
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "re-diculous"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "SAONCHIOGWA-COUNCIL"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "A/^QUEBEC-IROQyOIS"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Gandougarae,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Prarie"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Saon-chiogwa,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Saon-chiogwa,"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "COUNTRY-CoatJaued."
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "ONEIDA-INFLUENCE"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "CAYUGA-PIETY",
+        "CAYUGA-CHAPELS"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "Gandougarae,",
+        "Ganna-garo."
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "Gara-kontie"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Cay-uga."
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "COUNTRY-Coatlaued."
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "ASSENDASE-STATUE"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "ONEIDA-CHRISTIAN"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "TLES-HEALING",
+        "GARAKONTIE-CARHEIL'S"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "TIANITY-SLAVES"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "CATAROQUOI-THE"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Prarie"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "Saonrese,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Prarie,"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Gandou-garae"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "ex«amined"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "COUNTRY-SENEGAS"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "ONEIDA-PEACE-IROQUOIS"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Renselaerswick,2"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "fellow-cotmtrymen"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "O'Callaghan",
+        "thejusuits"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "Prarie",
+        "Prarie.",
+        "Tionnnonta-guen",
+        "En-lish"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Schenec-tady"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "SENEGAS-VISITORS"
+      ]
+    },
+    {
+      "block": 1008,
+      "words": [
+        "DITION-BUILDING"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "ex-pedition,—the"
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "Iron-dequoit"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "Cheve-lier",
+        "Chippewa"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "Hen-nepin"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "CHAUMONOT-ENCOUR-"
+      ]
+    },
+    {
+      "block": 1042,
+      "words": [
+        "MOYNE-GARACONTIE"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "Quatoghies,2"
+      ]
+    },
+    {
+      "block": 1049,
+      "words": [
+        "Gara-contie,"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "apostra-phized",
+        "\"Ondesspnk,2"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "pulmonary"
+      ]
+    },
+    {
+      "block": 1078,
+      "words": [
+        "Scho-harie,",
+        "Tega-kouita,"
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "vil-"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "Tega-kouita"
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "TURE-TORTURE-CAPTIVITY-ESCAPE-AMBASSADOR"
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "Manitou,2"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "FALL-PIQUET"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "Ogdens-burg,"
+      ]
+    },
+    {
+      "block": 1136,
+      "words": [
+        "Hen-drick,"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "LaPresenta-tion"
+      ]
+    },
+    {
+      "block": 1154,
+      "words": [
+        "MOHAWK-CAYUGA"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "SETTLEMENT-SULPITIAN"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "Prarie,"
+      ]
+    },
+    {
+      "block": 1166,
+      "words": [
+        "\"Kateritsitkaiatal\","
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "Bui-tin,"
+      ]
+    },
+    {
+      "block": 1173,
+      "words": [
+        "tsiskoko1"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Canajo-harie;"
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "tianity"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "devo-"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "ondagas,"
+      ]
+    },
+    {
+      "block": 1263,
+      "words": [
+        "Os-wegatchie",
+        "Ganen-taa,"
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
+        "Thoron-hiawagon,"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "Donohue-"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "xxvu",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "i^th",
+      "reading": "ith"
+    }
+  ],
+  "text": "data/texts/ia-iroquoisjesuitss00donouoft.txt",
+  "sha256": "3546e97eb2fb2053773d0589b2a1ccf5d818a781dfbd826f29ac79ed6892745c",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abnakis",
+    "Agreskoue",
+    "Akwisasane",
+    "Alden",
+    "Allegany",
+    "Allikemegues",
+    "Allouez",
+    "Amherst",
+    "Andagaron",
+    "Andastes",
+    "Annonkentitaoui",
+    "Aonwentsiatewet",
+    "Assendase",
+    "Atiatonharonkwen",
+    "Atondo",
+    "Attiwanderons",
+    "Beaupre",
+    "Bemus",
+    "Beschefer",
+    "Bloomfield",
+    "Brant",
+    "Brant's",
+    "Brehart",
+    "Brewerton",
+    "Brobeuf",
+    "Burtin",
+    "Cahaniaga",
+    "Canagora",
+    "Canajorha",
+    "Canandaigua",
+    "Casson",
+    "Cataroquoi",
+    "Cattaraugus",
+    "Cayuga",
+    "Cayugas",
+    "Chaleurs",
+    "Chambly",
+    "Chanmonot",
+    "Chauchetiere",
+    "Chautauqua",
+    "Chi-nos-hah-geh",
+    "Chollenec",
+    "Clarence",
+    "Clerq",
+    "Colonie",
+    "Courcelles",
+    "Coureurs",
+    "Cuylerville",
+    "De-yu-di-haah-do",
+    "DeLamberville",
+    "DeLauzon",
+    "DeQuesne",
+    "DeTracy",
+    "Decouvertes",
+    "Decouverts",
+    "Decreux",
+    "Deerfield",
+    "Delaware",
+    "Demonville",
+    "Deodonset",
+    "Depuis",
+    "Deyudihaakdah",
+    "Doblon",
+    "Dollier",
+    "Doty",
+    "Dreuillettes",
+    "Duperon",
+    "Dyudoosot",
+    "Eoh",
+    "Eurohronons",
+    "Faillon",
+    "Francaise",
+    "Franch",
+    "Franchetot",
+    "Ga-o-sa-eh-ga-aah",
+    "Galince",
+    "Galinee",
+    "Galinee's",
+    "Galope",
+    "Ganannhatenha",
+    "Gandachioragou",
+    "Gandagaro",
+    "Gandaouague",
+    "Gandaouge",
+    "Gandaougue",
+    "Gandoseteragon",
+    "Ganentaa",
+    "Gannagaro",
+    "Ganneaktena",
+    "Ganno-gonr-ha",
+    "Ganonakoa",
+    "Ganuaunata",
+    "Garacontie",
+    "Garakontie",
+    "Garakontie's",
+    "Garonhiague",
+    "Genesee",
+    "Goiogoens",
+    "Greenhalgh",
+    "Greenville",
+    "Grelon",
+    "Grenole",
+    "Groton",
+    "Gueslis",
+    "Haw-wen-ne-yu",
+    "Hennepin",
+    "Herkimer",
+    "Honeoye",
+    "Honnedaga",
+    "Hough",
+    "Illinois",
+    "Irondequoit",
+    "Irondoquoit",
+    "Johnstown",
+    "Jonquiere",
+    "Kahquah",
+    "Kahquahs",
+    "Kandacho",
+    "Kaotsaeton",
+    "Katzer",
+    "Keshena",
+    "Keute",
+    "Kip",
+    "Konoshioni",
+    "Kunawaloa",
+    "LaLande",
+    "LaMoyne",
+    "LaPrarie",
+    "LaPresentation",
+    "LaSalle",
+    "LeMaistre",
+    "LeMercier",
+    "LeMoyne",
+    "Lewiston",
+    "Livingston",
+    "Lockport",
+    "Lovelace",
+    "Lussiere",
+    "Luzerne",
+    "Madelaine",
+    "Maques",
+    "Marcoux",
+    "Margry",
+    "Marriot",
+    "McDonnell",
+    "Mendon",
+    "Mesnard",
+    "Miamis",
+    "Mohawk-Mohigan",
+    "Mohigans",
+    "Monarque",
+    "Monawks",
+    "Muskoka",
+    "Nippisiriens",
+    "Nocolas",
+    "Ogdensburg",
+    "Oiander",
+    "Okki",
+    "Ondessonka",
+    "Ondieronii",
+    "Ondieronons",
+    "Oneida",
+    "Oneiouts",
+    "Ongiara",
+    "Onguiahra",
+    "Oni",
+    "Oniasonts",
+    "Onnon-hon-a-rori",
+    "Onnonhouaroia",
+    "Onnontioga",
+    "Onondagoes",
+    "Onontagues",
+    "Onontare",
+    "Onontio",
+    "Orreowati",
+    "Ossernonon",
+    "Oswegatchie",
+    "Otki",
+    "Owasco",
+    "Pagus",
+    "Parkman",
+    "Paulain",
+    "Pieskaret",
+    "Piquet",
+    "Pontbriand",
+    "Queenstown",
+    "Quigley",
+    "Quinte",
+    "Quubec",
+    "RIVER-DOLLIER",
+    "Remington",
+    "Rene",
+    "Rontagonka",
+    "Roseel",
+    "Rouville",
+    "Ryswick",
+    "SIN-GANDOUGARAE",
+    "Sachemships",
+    "Sagochieendaguate",
+    "Sanborn",
+    "Saonchiogwa",
+    "Schenectady",
+    "Schoharie",
+    "Schoolcraft",
+    "Secondaga",
+    "Selbach",
+    "Seminaire",
+    "Shelby",
+    "Skenendoah",
+    "Sodam",
+    "Sonnontouan",
+    "Sorel",
+    "Souharrisen",
+    "Sprakers",
+    "Stephan",
+    "Steuben",
+    "Stockbridge",
+    "Suavages",
+    "Sulpician",
+    "Sulpitian",
+    "Sulpitians",
+    "Susquehanna",
+    "Tagarondies",
+    "Tagorondies",
+    "Talon",
+    "Teatonharason",
+    "Tegakouita",
+    "Tehoronhionga",
+    "Teshirogue",
+    "Tharoniawagon",
+    "Thiery",
+    "Thoronhiawagon",
+    "Thoroniawagon",
+    "Ticonderaga",
+    "Tiehero",
+    "Tionnontaguen",
+    "Tionnontates",
+    "Tonawanda",
+    "Tonty",
+    "Totiakton",
+    "Tsiaouentes",
+    "Tsonnontouans",
+    "Tuscaroras",
+    "Urse",
+    "Vaillant",
+    "Walworth",
+    "Wampum",
+    "Wentworth",
+    "Whe",
+    "Williamsville",
+    "Winsor",
+    "Wisconsin",
+    "Yengeish",
+    "Youngstown",
+    "adorn'st",
+    "arquebus",
+    "basswood",
+    "beseiged",
+    "bobolink",
+    "breveries",
+    "brigantine",
+    "catecumens",
+    "councilor",
+    "councilors",
+    "deLamberville",
+    "deciples",
+    "defenseless",
+    "duffels",
+    "evohe",
+    "fingerless",
+    "flatt",
+    "floes",
+    "kettledrum",
+    "linden",
+    "maintou",
+    "majoram",
+    "manitou",
+    "manitous",
+    "marketable",
+    "moccasined",
+    "okki",
+    "pallisades",
+    "passageway",
+    "peltry",
+    "permanency",
+    "purslain",
+    "relume",
+    "sachem",
+    "sachems",
+    "sagamite",
+    "scourages",
+    "shipyard",
+    "shott",
+    "situacion",
+    "sk",
+    "squatted",
+    "stockadoed",
+    "strategies",
+    "stronds",
+    "thievery",
+    "towne",
+    "underbrush",
+    "wampum",
+    "warclubs",
+    "warpath"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 81409,
+    "unknown": 165,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9171,
+      "tesseract": 79
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 38
+      },
+      "completeness": {
+        "ocr2Words": 80911,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 81409,
+        "ratio": 1.0062,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 81409,
+        "unread": 165,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 81386,
+        "unread": 165,
+        "readByList": 0,
+        "readRate": 0.998
+      },
+      "fr": {
+        "name": "French",
+        "words": 15,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      311
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 305,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D400: Buffalo, N.Y., Buffalo Catholic publication co, 1895; confirm on the title page"
+}

@@ -1,0 +1,1784 @@
+{
+  "id": "ia-thedivineofficea00quiguoft",
+  "kind": "ocr-transcription",
+  "title": "The Divine Office: A Study of the Roman Breviary",
+  "author": "Edward J. Quigley",
+  "rights": "Public domain in the USA. First published 1920; the scanned printing is of 1920.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thedivineofficea00quiguoft",
+      "url": "https://archive.org/details/thedivineofficea00quiguoft",
+      "year": 1920,
+      "publisher": "Dublin : Gill",
+      "ocr": "thedivineofficea00quiguoft_djvu.xml",
+      "ocrSha256": "cf5429a5699d6d1b906e23dad5d0670713e68b12540ed0c748a76416ce16ce4d",
+      "leaves": [
+        0,
+        315
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9763,
+          "tesseract": 124
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 552 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (124 of 9887 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73836,
+  "unknownWords": 236,
+  "readRate": 0.9968,
+  "flaggedBlocks": 152,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "rw-w-*-"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Hibernice"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "attente"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "volui",
+        "offen-derit,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Invitatory...145"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "XVJI-XVIII)."
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "servitu-tis;"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "phonarium."
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "sputis.",
+        "Causam"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "depqnit."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "p^sallitnus"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "arity,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "modernisers",
+        "Respon-sorial,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Quignonlo)"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Danzetta's",
+        "Ruskovany's"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Con-trov."
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "divinae",
+        "persolvisti,",
+        "persolvo,\""
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Afflatu,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "in-stituantur",
+        "ecclesias-tici,",
+        "red-tandi,",
+        "probabilius",
+        "errare",
+        "in-haerere"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "eairya)"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "epac-tarum)"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "matu-tinum,"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Deluain,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "terca"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Kraut's"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Quinquagesima,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "feriari"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Confitebor,",
+        "dixi,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "interup-tion)"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "ocurrant,\"",
+        "Invi-tatorium",
+        "occurente",
+        "Re-sponsoriis",
+        "junctis"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Afflatu"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "gical"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Afflatu",
+        "externa."
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Afflatu.\""
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "maiut.",
+        "nocturni"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "ct",
+        "sum-untur"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Cop-tharum).",
+        "inequalitate",
+        "sti-pendiis",
+        "commissise.\""
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "veniali",
+        "Lehm-kuhlll.,"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "recita-tione",
+        "pomeriddiane?",
+        "Consulantu'r",
+        "probati",
+        "pation",
+        "observatur,"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "saltern"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Salamenti-censes,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "in-cohandas"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "exer-cite,"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "requiritur",
+        "divertit",
+        "recita-tione",
+        "vertence"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "attente"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "aeg-er",
+        "occulus,",
+        "caret.\""
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Lamen-nais"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "difficili-orque",
+        "obligatione",
+        "ser-vari",
+        "Afflatu)."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "attente"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "benedicen-dum",
+        "cogi-tationibus."
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Dumque",
+        "tritium",
+        "Kingof"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "(dign-e,",
+        "attente,"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "con-ventio"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "refectionis.\""
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "praeterea"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "confabulationes,",
+        "lusus,",
+        "supremae",
+        "Magestra-tis,",
+        "cadent"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "includat"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Dicendum"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "contribulatum"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Individ-uae"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "δοξα"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "EncycL,"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Confitebor",
+        "dixi"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "interrogant"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "sep-tuagent"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Rithmis",
+        "vocitaturn."
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "ap-probatus",
+        "alicujus",
+        "probabilitatem,",
+        "falsitatis",
+        "nn."
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "forme"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Aspiciens"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "voc£",
+        "proclamant;",
+        "(JLyw"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "custodire,\""
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "gical"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Quin-quagesima"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Capit-ulum"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "epistoletto,"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "collectam"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Sabbelians,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "tran-seamus"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "admir-abili",
+        "conscii",
+        "gratiae"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "eiindem,",
+        "eundem",
+        "unitate"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "dicas,",
+        "eundem",
+        "loqueris"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "harvestmen"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "illustratione"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "praecipis,"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "eundem"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "auream",
+        "adeptus"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "dominicales"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "adju-vandum..",
+        "adjuvan-dum..."
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "servet"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "absorbingvanities."
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "tandi"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "surrexisti"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "flcbilcs,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Diesetactus...."
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "requiescant"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "lucer-nalis,"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "optime,",
+        "potentiae,"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "optime,"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "semidouble"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Ordinario"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Beavit...."
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "complere,"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "benedi-cere);",
+        "quietam....'"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Rcdemisti",
+        "genetrix,"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "tude,"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "habitationem"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "tality.\""
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "vSacro-sanctae"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "advenirer"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "redimendum",
+        "Domi-natorum",
+        "descendet"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Cynewulf's"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "invi-tatory"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Quinquagesima"
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "resurrec-tionsis."
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Didache,"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Heor-tology,"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Heor-tology,"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "cognomine",
+        "februo",
+        "ecclesiastique,"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "candlebearers"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "commemoratio"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "De-functorum",
+        "nocturni.",
+        "vitatory"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "Baudot's"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "hymno-graphy"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "anti-phonae,",
+        "celebrari"
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "cm"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Becichemus,",
+        "sylla-barum",
+        "eru-ditos"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "refectis",
+        "artubus,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "Tonction",
+        "verite,",
+        "Letour-neux,",
+        "l'ensenoir."
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "ernen-dati."
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "hym-nologicus",
+        "Baudot's."
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "perpetuum",
+        "unda",
+        "profluit"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "con-cipiat",
+        "recollectione",
+        "interna"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "attente,"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "visibiliter"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "gratulatur,"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "integre,"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Integre."
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "omitlant"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "adstamus"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "Comtnente",
+        "Maugere."
+      ]
+    },
+    {
+      "block": 996,
+      "words": [
+        "Thurston's"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "Steenkiste's"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "etudies"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "Gosselin's",
+        "bibliqiies"
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "D'Archeologie",
+        "Ane)"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "Bellermine,"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "ture"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "d'Ars,"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "Afflatu,\""
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "servitutis,"
+      ]
+    }
+  ],
+  "corrections": 22,
+  "correctionList": [
+    {
+      "ocr": "potcst",
+      "reading": "potest"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "vari",
+      "reading": "van"
+    },
+    {
+      "ocr": "dominie",
+      "reading": "dominic"
+    },
+    {
+      "ocr": "Trcs",
+      "reading": "Tres"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "mcum",
+      "reading": "meum"
+    },
+    {
+      "ocr": "furni",
+      "reading": "fumi"
+    },
+    {
+      "ocr": "Jcsu",
+      "reading": "Jesu"
+    },
+    {
+      "ocr": "Spiritns",
+      "reading": "Spiritus"
+    },
+    {
+      "ocr": "Brcv",
+      "reading": "Brev"
+    },
+    {
+      "ocr": "cleison",
+      "reading": "eleison"
+    },
+    {
+      "ocr": "fying",
+      "reading": "tying"
+    },
+    {
+      "ocr": "Miri",
+      "reading": "Min"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "Anianc",
+      "reading": "Aniane"
+    },
+    {
+      "ocr": "Chrysostoni",
+      "reading": "Chrysostom"
+    },
+    {
+      "ocr": "Coristantius",
+      "reading": "Constantius"
+    },
+    {
+      "ocr": "MabiUon",
+      "reading": "Mabillon"
+    }
+  ],
+  "text": "data/texts/ia-thedivineofficea00quiguoft.txt",
+  "sha256": "147378d24edf887f7714ad5fdf9154a51d79d47a3e48219168eb2becd471f14f",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abendl",
+    "Abhinc",
+    "Accendamur",
+    "Adehemar",
+    "Aestiva",
+    "Aeterne",
+    "Agnetis",
+    "Albin",
+    "Almae",
+    "Amalare",
+    "Amalarii",
+    "Ambrosii",
+    "Angularis",
+    "Antienne",
+    "Antiph",
+    "Antonnius",
+    "Appollinaris",
+    "Arze",
+    "Ascen",
+    "Asquini",
+    "Athanasi",
+    "Athanasianum",
+    "Autumnalis",
+    "Azas",
+    "Bacquez",
+    "Ballerini-Palmieri",
+    "Baronio",
+    "Barrabas",
+    "Battifol",
+    "Battifol's",
+    "Bauchesne",
+    "Baudot",
+    "Beckel",
+    "Bellarmino",
+    "Biblique",
+    "Bickel",
+    "Billuart",
+    "Binterim",
+    "Blume",
+    "Breac",
+    "Breviare",
+    "Brigittae",
+    "Bullae",
+    "Cabrol",
+    "Calendarium",
+    "Cambrol",
+    "Canonicae",
+    "Cantate",
+    "Cantemus",
+    "Canticum",
+    "Cantius",
+    "Caswell",
+    "Cavalli",
+    "Ceremoniale",
+    "Chantel",
+    "Chrietienne",
+    "Christie",
+    "Chrysologi",
+    "Coelibatus",
+    "Coelitum",
+    "Cogitis",
+    "Commemorationis",
+    "Completa",
+    "Concipitur",
+    "Concurrentia",
+    "Conditor",
+    "Confitemini",
+    "Corvey",
+    "Cours",
+    "Culdee",
+    "Cupertino",
+    "Curial",
+    "Dair-er-Raociat",
+    "Danzetta",
+    "Delehaye",
+    "Deput",
+    "Dictionaire",
+    "Dictionnaire",
+    "Didascalia",
+    "Diurnae",
+    "Dominicales",
+    "Doncoeur",
+    "Dublinen",
+    "Eastre",
+    "Eleona",
+    "Ency",
+    "Encyc",
+    "Epact",
+    "Epacts",
+    "Espera",
+    "Evagatio",
+    "Expeditus",
+    "Exsurge",
+    "Famulorum",
+    "Feir",
+    "Feriarum",
+    "Ferreri",
+    "Festorum",
+    "Ffoulkes",
+    "Fillon",
+    "Foinard",
+    "Fortunati",
+    "Franciscam",
+    "Fructeux",
+    "Gallicanum",
+    "Gallicinum",
+    "Gamala",
+    "Gavantus",
+    "Gelasianum",
+    "Genetrix",
+    "Gobat",
+    "Gorman",
+    "Gradicolas",
+    "Grandicolas",
+    "Gueranger",
+    "Gury",
+    "Haberl",
+    "Harty",
+    "Hebdomadarius",
+    "Heortology",
+    "Hermanus",
+    "Hiemalis",
+    "Himni",
+    "Hispanica",
+    "Homilarium",
+    "Horae",
+    "Hymnica",
+    "Hymnodia",
+    "Hymnum",
+    "Hymnus",
+    "Hymodia",
+    "Instructio",
+    "Intit",
+    "Invitatory",
+    "Joannam",
+    "Jubilate",
+    "Jugi",
+    "Kaphar",
+    "Keegan",
+    "Kellner",
+    "Khonus",
+    "Kirchichle",
+    "Laudes-matutinae",
+    "Leabhar",
+    "Lectio",
+    "Lectis",
+    "Lehmkuhl",
+    "Lestiones",
+    "Letouzey",
+    "Liturgicarum",
+    "Liturgie",
+    "Liturgiques",
+    "Lucernarium",
+    "Lustra",
+    "Lycus",
+    "Maffeo",
+    "Matutino",
+    "Matutinum",
+    "Maurel",
+    "McKee",
+    "Mediolanensi",
+    "Merati",
+    "Monnin",
+    "Monsoro",
+    "Moran",
+    "Muire",
+    "Multiplica",
+    "Nazianzan",
+    "Nocturni",
+    "Nocturnum",
+    "Nonae",
+    "O'Donnell",
+    "Occidentis",
+    "Ommaney",
+    "Orietur",
+    "Paraclitum",
+    "Paramentorum",
+    "Particulers",
+    "Paschali",
+    "Pensum",
+    "Peterwarden",
+    "Pian",
+    "Pimont",
+    "Potiers",
+    "Poussielgne",
+    "Prieres",
+    "Probst",
+    "Producitur",
+    "Psallite",
+    "Psalmi",
+    "Psalmodiam",
+    "Psalteri",
+    "Psalterii",
+    "Psaumes",
+    "Quignonez",
+    "Quignonez's",
+    "Raccolta",
+    "Radix",
+    "Realenzyklop",
+    "Recitandi",
+    "Regali",
+    "Remesiana",
+    "Responsoriis",
+    "Rituale",
+    "Robigalia",
+    "Romanistic",
+    "Roncaglai",
+    "Rubricae",
+    "Sadolet",
+    "Salamanticenses",
+    "Salamenticenses",
+    "Samosate",
+    "Santeuil",
+    "Sator",
+    "Savanarola",
+    "Scandere",
+    "Seiar-en-Ganheim",
+    "Servandus",
+    "Sibour",
+    "Silviae",
+    "Sionis",
+    "Sipontum",
+    "Sisebut",
+    "Sixtine",
+    "Sobrius",
+    "Sonnabender",
+    "Sporer",
+    "Steenkiste",
+    "Studeat",
+    "Sulpician",
+    "Sumenda",
+    "Sylviae",
+    "Synodus",
+    "Tabellae",
+    "Tallaght",
+    "Tamburini",
+    "Thurston",
+    "Tomasi",
+    "Translatio",
+    "Translatione",
+    "Tronson",
+    "Tumulo",
+    "Vergente",
+    "Versiculus",
+    "Vesp",
+    "Vespera",
+    "Vesperis",
+    "Vigiliae",
+    "Vigouroux",
+    "Widukind",
+    "Zutp",
+    "abjecta",
+    "acetum",
+    "adjuvandum",
+    "adoremus",
+    "adversantia",
+    "advesperascit",
+    "aemuli",
+    "agendis",
+    "aliarumque",
+    "alleviatur",
+    "amanuenses",
+    "ambulans",
+    "annuntiabo",
+    "antip",
+    "antiphonae",
+    "antiphonis",
+    "antiquarum",
+    "antistite",
+    "apprehenditur",
+    "argui",
+    "arrear",
+    "artium",
+    "artus",
+    "arundo",
+    "assignatam",
+    "attentionem",
+    "audiantur",
+    "benedic",
+    "benedicere",
+    "benefactoribus",
+    "bipertit",
+    "bisextile",
+    "bookless",
+    "caeterarum",
+    "cancellos",
+    "canore",
+    "cantemus",
+    "canticis",
+    "caritatis",
+    "carminis",
+    "celebrat",
+    "celebri",
+    "celebritatis",
+    "celeritate",
+    "cenacles",
+    "coela",
+    "coelestia",
+    "cogitationibus",
+    "collatio",
+    "collectae",
+    "collectionem",
+    "colorem",
+    "commemorationibus",
+    "commodius",
+    "completa",
+    "compositi",
+    "computi",
+    "conditor",
+    "consociatum",
+    "consurrexists",
+    "controversia",
+    "cornu",
+    "corpusculi",
+    "corrigatur",
+    "crimina",
+    "curando",
+    "custodiam",
+    "custodiet",
+    "d'Autun",
+    "debite",
+    "deest",
+    "defuncti",
+    "defunctorum",
+    "depositionis",
+    "deproperatur",
+    "desunt",
+    "deteram",
+    "dicantur",
+    "dicenda",
+    "dirigendos",
+    "disciplinam",
+    "distrahi",
+    "diurnis",
+    "divertat",
+    "docuisti",
+    "dominicae",
+    "dominicarum",
+    "domne",
+    "donasti",
+    "ecclesiasticum",
+    "eloquentiam",
+    "entra",
+    "epact",
+    "epacts",
+    "evagetur",
+    "excommunicatur",
+    "exemplis",
+    "expositum",
+    "externam",
+    "extollite",
+    "extrinseca",
+    "facienda",
+    "feira",
+    "feriae",
+    "festinandum",
+    "festorum",
+    "finisin",
+    "fixam",
+    "flumine",
+    "formulam",
+    "gemit",
+    "gemite",
+    "gentiam",
+    "genuflexion",
+    "gravissimis",
+    "guideless",
+    "habeatur",
+    "haberent",
+    "hagiography",
+    "hebdomadae",
+    "hebdomadam",
+    "hodiernam",
+    "homilaria",
+    "horarium",
+    "humiliatum",
+    "hymni",
+    "hymnus",
+    "ignoscat",
+    "illustrare",
+    "immobilia",
+    "implendi",
+    "incalescat",
+    "incautius",
+    "incensi",
+    "incensum",
+    "incipi",
+    "indictio",
+    "individuae",
+    "inducant",
+    "inepti",
+    "inflexions",
+    "instruamur",
+    "intentionis",
+    "interdum",
+    "inverting",
+    "inveteratum",
+    "invit",
+    "invitatory",
+    "judicus",
+    "jungimur",
+    "labiorum",
+    "laetus",
+    "laudat",
+    "laudavit",
+    "lavantur",
+    "lectio",
+    "lectionibus",
+    "lectiuncula",
+    "legit",
+    "lessor",
+    "literatos",
+    "liturgiologist",
+    "lunae",
+    "magnopere",
+    "matutinae",
+    "matutinum",
+    "memorising",
+    "memoriter",
+    "mendosi",
+    "mensu",
+    "merijom",
+    "miserante",
+    "modernising",
+    "molesti",
+    "multiplica",
+    "multus",
+    "mutatio",
+    "narrabo",
+    "nectit",
+    "negari",
+    "neglentius",
+    "nocentibus",
+    "nocturnorum",
+    "nugae",
+    "nugarum",
+    "observasse",
+    "occurrat",
+    "occurrente",
+    "octavus",
+    "offenderim",
+    "officioque",
+    "operiet",
+    "opposita",
+    "opprimit",
+    "orabitis",
+    "orationem",
+    "ordinarium",
+    "paginae",
+    "palpebrae",
+    "partizan",
+    "patinis",
+    "pauperem",
+    "peregre",
+    "perforatur",
+    "persolvendum",
+    "perversis",
+    "pesach",
+    "petat",
+    "praesente",
+    "praevenire",
+    "prayerbook",
+    "prematur",
+    "primarii",
+    "principale",
+    "probabilis",
+    "probabilitas",
+    "probabiliter",
+    "prodiens",
+    "produncuntur",
+    "profesta",
+    "propositam",
+    "prosodical",
+    "prouti",
+    "proximo",
+    "psallant",
+    "psalmi",
+    "punctum",
+    "quaesumus",
+    "quandocunque",
+    "querist",
+    "quietus",
+    "quilibet",
+    "quotidianae",
+    "radix",
+    "recitandi",
+    "recitatio",
+    "rectore",
+    "redis",
+    "refecti",
+    "reflexive",
+    "regnavit",
+    "rejecta",
+    "responsorii",
+    "resultat",
+    "retento",
+    "revelas",
+    "revelasti",
+    "sacratus",
+    "saeculi",
+    "salebrosa",
+    "salvemur",
+    "sanctificare",
+    "scil",
+    "scopebam",
+    "secundarii",
+    "secundi",
+    "secundis",
+    "semipeterne",
+    "senio",
+    "septenis",
+    "servandus",
+    "sextam",
+    "significaretur",
+    "significatio",
+    "silvern",
+    "simplicibus",
+    "sobrii",
+    "societatem",
+    "solemnitas",
+    "solita",
+    "somnus",
+    "sonitus",
+    "sonuerunt",
+    "sperantium",
+    "spondees",
+    "studiose",
+    "subsidia",
+    "substantiam",
+    "succensam",
+    "summarium",
+    "superiora",
+    "superne",
+    "syncopando",
+    "tenens",
+    "throaty",
+    "timet",
+    "tranquilise",
+    "translatio",
+    "urgente",
+    "vagi",
+    "vanis",
+    "vegetavit",
+    "vicamus",
+    "vigilae",
+    "vigilare",
+    "vigilate",
+    "vivae",
+    "vocalisation",
+    "vocis",
+    "voluisti",
+    "xvl"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 73836,
+    "unknown": 236,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9763,
+      "tesseract": 124
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 374
+      },
+      "completeness": {
+        "ocr2Words": 73236,
+        "shortLeaves": [
+          4
+        ],
+        "leavesLostText": [
+          2,
+          4,
+          185
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 73836,
+        "ratio": 1.0082,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 73833,
+        "unread": 235,
+        "readRate": 0.9968
+      },
+      "grc": {
+        "words": 3,
+        "unread": 1,
+        "unreadForms": {
+          "δοξα": 1
+        },
+        "readRate": 0.6667
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 73401,
+        "unread": 227,
+        "readByList": 0,
+        "readRate": 0.9969
+      },
+      "la": {
+        "name": "Latin",
+        "words": 335,
+        "unread": 4,
+        "readByList": 27,
+        "readRate": 0.9881
+      },
+      "fr": {
+        "name": "French",
+        "words": 97,
+        "unread": 4,
+        "readByList": 8,
+        "readRate": 0.9588
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      315
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 552,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 6,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D241: Dublin: Gill, 1920 (catalog record, unchecked); read the title page before using the credit"
+}

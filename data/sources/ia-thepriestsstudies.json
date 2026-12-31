@@ -1,0 +1,1823 @@
+{
+  "id": "ia-thepriestsstudies",
+  "kind": "ocr-transcription",
+  "title": "The Priest's Studies",
+  "author": "Cuthbert Butler",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ThePriestsStudies",
+      "url": "https://archive.org/details/ThePriestsStudies",
+      "year": 1908,
+      "publisher": "London : Longmans, Green",
+      "ocr": "ThePriestsStudies_djvu.xml",
+      "ocrSha256": "32cb8b3321e5c21285d8998b3a849554e8ec24ae6982a0f694bd19717e4ff53b",
+      "leaves": [
+        0,
+        276
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9366,
+          "tesseract": 120
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 556 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (120 of 9486 lines). The scanner's \"Digitized by Google\" stamp was dropped on 323 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 73176,
+  "unknownWords": 298,
+  "readRate": 0.9959,
+  "flaggedBlocks": 152,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "Jtthil"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Emprtm*tat"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "expro-branti"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "’Eyw",
+        "oi>x",
+        "ddcKaXotf",
+        "bfxwy",
+        "inroStl^ot",
+        "6\\tya,",
+        "xapov<ny",
+        "*b(ppayfrfi<Tt<rd*."
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "mutaverat;"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Fdnelon"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Modem"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "quispiam:",
+        "literis",
+        "excelienti",
+        "quaedam"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "tribuunt"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "quoddam",
+        "continentur”"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "-clésiastiques"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Nefas"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "“Nefas",
+        "errasse”"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "sensibiliter",
+        "continebat"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "intelligunt",
+        "viderint,",
+        "roade",
+        "navi-gaverint,",
+        "eruditissimis",
+        "cir-cumiremus",
+        "provinciam,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Legons",
+        "HEvangile,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "breviator"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "scripserit"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "IIavXos",
+        "avT0s",
+        "Trepi",
+        "TlavXov",
+        "<f>rj<rlv",
+        "anovacofievy"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "ecclesi-astici",
+        "admodum",
+        "intelligunt",
+        "“Scien-dum",
+        "-lineary"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "£pttres"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Rxurgat"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "redaction"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "fumigantium",
+        "istorum.”",
+        "Ecclesiaeque",
+        "Isaie"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "impor-"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Plres"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Haere-ticorum)."
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "egregium,",
+        "manifesta",
+        "debeant"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Jiilicher,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Indiffdrence",
+        "D'Alès"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Ἰερασσύνης"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "jactatus",
+        "laboribus",
+        "imponere,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "idoneum",
+        "dogmatis",
+        "coapta,",
+        "dicas"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Modem."
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "dogmatis",
+        "demeta-mus;",
+        "accessu",
+        "permuta-tionem"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "mltaphores",
+        "d6gage",
+        "progrfcs,",
+        "primitivement",
+        "v6rit6s",
+        "impliqu£es",
+        "th6orie",
+        "d6velopp6e"
+      ],
+      "n": 12
+    },
+    {
+      "block": 246,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "modem",
+        "modem",
+        "suppositorum,",
+        "modem",
+        "(tceva>(Ti<i\\"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Batiffol's",
+        "Franze-lin.",
+        "s£rie,",
+        "Histoirede"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "N6anmoins",
+        "Alire",
+        "manifestement",
+        "angllique",
+        "patristique",
+        "furent",
+        "scripturaire"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "dis-catur.",
+        "sus-cipitur,",
+        "cogitationum",
+        "nesciunt,"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "regu-"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "lations"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "p^nitentielle",
+        "T£tat",
+        "priv£e,",
+        "dhs",
+        "Torigine,",
+        "concurramment",
+        "hy-poth&se",
+        "temoinages"
+      ],
+      "n": 10
+    },
+    {
+      "block": 274,
+      "words": [
+        "Moraliutn",
+        "modem"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Indermaur's"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "meliora",
+        "condolere"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "implesse",
+        "erroribus"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "a<r",
+        "currunt,",
+        "currunt,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "pro-hibet"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "modem.",
+        "modem",
+        "modem"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "charact^ristique",
+        "Yen-seignement",
+        "lumiere",
+        "efficacitd"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "r^sultat",
+        "enseigne-ment",
+        "parait",
+        "orientant",
+        "Tapostolat,",
+        "con-templatifs"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Ascltique"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Guillore,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "-cetico."
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Beatifica-tione"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Moratium"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Bernifcre,"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Catechisme,"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "ariisL"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "aureorum"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "occisum..."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "pos-world"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "irpea^vrepoi"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "(evAoynoas,",
+        "evyaptornoas,",
+        "éxAacev",
+        "wxev)."
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "tractim”"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "obla",
+        "-tionem)."
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "invocarem,”"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "optime"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "plutdt",
+        "bornfe",
+        "pens£es",
+        "tach£",
+        "pen&trer.",
+        "famili&res."
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Batif-fol’s",
+        "Br&viaire.",
+        "Brd-viaire"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Quiftonez"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Refectio"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "d'Archéologie"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Ecclesi",
+        "-astiques."
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "modem",
+        "modem,",
+        "dispositio."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "ullis"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Gewdndung,"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "optime",
+        "mereat",
+        "impellitur",
+        "aequis"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "gratiae}"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "falsi",
+        "suspicio",
+        "gratiae",
+        "mensonges,”",
+        "superieure",
+        "teirestre",
+        "naturel,",
+        "v6rit6"
+      ],
+      "n": 9
+    },
+    {
+      "block": 447,
+      "words": [
+        "daltonisme"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "redhibitoire",
+        "diagnostiquer,"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Rneycl.",
+        "Clerge"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "modem",
+        "de-scriptionem;",
+        "memoriaque",
+        "excellant,",
+        "cuj"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Eg"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "HistoriqueSy"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "l'Église,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "-théque",
+        "Ecclbstastique",
+        "modem"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "videamus,",
+        "ver-satos,",
+        "solitum:"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "magistra"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Modem."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "modem,",
+        "encyclopaedic"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Sorfeze."
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "scul-pendisque",
+        "faciant",
+        "plumarii,"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "entab-lature"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "cimiterialis"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "aequa"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "ornentur"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "rcheologie",
+        "Archiologie;"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "cer-tissima",
+        "errare",
+        "risum"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "inspiravit",
+        "spiraculum"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "^Egyptology"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "modem"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Prudentia"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "dmus",
+        "Ckambre"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Nosci",
+        "Ecrivains"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "(fjdos)"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "smurch-ings,"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "peteretur,",
+        "liberalissimam",
+        "senectutem",
+        "praebent,",
+        "Archta,"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "cTAujourdhui,"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Simitiques."
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "ttvangiles"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Epitres"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Hetzen-auer,",
+        "I'Lglise,"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "I'fctude"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Grceca."
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "Jiilicher;"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "Portali6:"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "Si&cle."
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Mangcnot,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "d'Archeologie"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "PrUre"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "B2umer,"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "Archéologie"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Ecclesiastiques."
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "Mobilier"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "Intro",
+        "tio"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "VEglise,"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "V&glise,"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Hergenrother,",
+        "V&glise,"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Archeologie",
+        "Archeologie"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Archeologie"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "Maher,"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "VlZtude"
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "Ecrivains"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Maher,"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "Quinonez,"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "Maher,"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "Apostolscity"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "Modem."
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "tinental"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "Libraiy",
+      "reading": "Library"
+    },
+    {
+      "ocr": "beflts",
+      "reading": "befits"
+    },
+    {
+      "ocr": "Hamack",
+      "reading": "Harnack"
+    },
+    {
+      "ocr": "veut",
+      "reading": "vent"
+    },
+    {
+      "ocr": "leamt",
+      "reading": "learnt"
+    },
+    {
+      "ocr": "occup^s",
+      "reading": "occups"
+    },
+    {
+      "ocr": "Hamack",
+      "reading": "Harnack"
+    },
+    {
+      "ocr": "Ihid",
+      "reading": "Ibid"
+    },
+    {
+      "ocr": "sert",
+      "reading": "serf"
+    },
+    {
+      "ocr": "nunia",
+      "reading": "numa"
+    },
+    {
+      "ocr": "Miich",
+      "reading": "Much"
+    },
+    {
+      "ocr": "Thermz",
+      "reading": "Thermæ"
+    },
+    {
+      "ocr": "Bloud",
+      "reading": "Blond"
+    },
+    {
+      "ocr": "Holbom",
+      "reading": "Holborn"
+    }
+  ],
+  "text": "data/texts/ia-thepriestsstudies.txt",
+  "sha256": "644ef60a21619bace8f18ed9c8e91efa7f1d8dcc25056ee461e89d0cb83c3406",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Academe",
+    "Albalat",
+    "Allard",
+    "Anamnesis",
+    "Anaphora",
+    "Ancienne",
+    "Apologeticum",
+    "Apostolicorum",
+    "Apostoliques",
+    "Astruc",
+    "Aveling",
+    "Bacquez",
+    "Bagster",
+    "Ballerini",
+    "Batiffol",
+    "Baudot",
+    "Bellesheim",
+    "Bellesheim's",
+    "Bergh",
+    "Biblique",
+    "Billot",
+    "Boedder",
+    "Bottalla",
+    "Boudinhon",
+    "Bougaud",
+    "Brandscheid",
+    "Braun",
+    "Brehier",
+    "Brugenses",
+    "Bulletin",
+    "Cabrol",
+    "Cagin",
+    "Canonizatione",
+    "Carnatic",
+    "Casabianca",
+    "Catholique",
+    "Catholiques",
+    "Chardon",
+    "Coffey",
+    "Cologan",
+    "Commonitorium",
+    "Completus",
+    "Condamin",
+    "Conscientiae",
+    "Conybeare",
+    "Crolly",
+    "Crolly's",
+    "Delehaye",
+    "Desaix",
+    "Desdemona",
+    "Desdevises",
+    "Devas",
+    "Devie",
+    "Dezert",
+    "Diatessaron",
+    "Dictionnaire",
+    "Didache",
+    "Didon",
+    "Difficultates",
+    "Direttorio",
+    "Discernimento",
+    "Dogmatik",
+    "Domn",
+    "Drane",
+    "Ecclesiasticae",
+    "Ecclesiasticam",
+    "Ecclesiastici",
+    "Ecclesiasticorum",
+    "Ecclésiastique",
+    "Edd",
+    "Encycl",
+    "Eothen",
+    "Epiclesis",
+    "Ersten",
+    "Etheriae",
+    "Ethicus",
+    "Evangelien",
+    "Fcp",
+    "Fiches",
+    "Fillion",
+    "Fonsegrive",
+    "Formavit",
+    "Fortier",
+    "Fouard",
+    "Franzelin",
+    "Freeland",
+    "Fugitiva",
+    "Gaisford",
+    "Garriguet",
+    "Gebhardt",
+    "Georgetown",
+    "Gerarchia",
+    "Gigot",
+    "Gihr",
+    "Gilmary",
+    "Glossarium",
+    "Gousset's",
+    "Griffith",
+    "Grisar",
+    "Grouchy",
+    "Hachette",
+    "Hagiography",
+    "Hedley",
+    "Hemmer",
+    "Herdt",
+    "Hexateuch",
+    "Hierurgia",
+    "Historicis",
+    "Hogan",
+    "Howson",
+    "Huck",
+    "Incarnato",
+    "Indermaur",
+    "Infimae",
+    "Innsbruck",
+    "Intelligatur",
+    "Ittig",
+    "Jacquier",
+    "Juilly",
+    "Jurieu",
+    "Kaulen",
+    "Keatinge",
+    "Kelt",
+    "Kenosis",
+    "Kirchenlexicon",
+    "Kleutgen",
+    "Knabenbauer",
+    "Kraus",
+    "Labre",
+    "Labriolle",
+    "Lamennais",
+    "Lamentabili",
+    "Lanciani",
+    "Lancisius",
+    "Langlois",
+    "Latinitatis",
+    "Latinorum",
+    "Leclercq",
+    "Lejay",
+    "Lemonnyer",
+    "Leucaten",
+    "Levitarum",
+    "Liddell",
+    "Liturgia",
+    "Liturgiae",
+    "Liturgie",
+    "Liturgiques",
+    "Liturgische",
+    "Llorente",
+    "Lundis",
+    "Mackay",
+    "Mahan's",
+    "Marbot",
+    "Martinucci",
+    "Marucchi",
+    "Matthaeus",
+    "Maturin",
+    "McGinley",
+    "Mediae",
+    "Muiron",
+    "Nabob",
+    "Naturane",
+    "Nescitis",
+    "Newsham",
+    "Nichomachean",
+    "Northcote",
+    "Nouet",
+    "Néron",
+    "Ophthalmologist",
+    "Orbilius",
+    "PARLEZ-VOUS",
+    "Paenula",
+    "Palmieri",
+    "Particularibus",
+    "Pastoralia",
+    "Penseroso",
+    "Perowne",
+    "Pictoribus",
+    "Pirie-Gordon",
+    "Plainsong",
+    "Platonis",
+    "Plerumque",
+    "Polytechnic",
+    "Postulatum",
+    "Pourrat",
+    "Praescriptione",
+    "Pratique",
+    "Propagand",
+    "Providentissimus",
+    "Quacunque",
+    "Quaeret",
+    "Quattuor",
+    "Querdec",
+    "Quidlibet",
+    "Quodsi",
+    "Ranke",
+    "Rawlinson",
+    "Rebelliau",
+    "Rituale",
+    "Rogat",
+    "Ryle",
+    "Sacerdotio",
+    "Sacramentaire",
+    "Sacramentelle",
+    "Salvete",
+    "Scannell",
+    "Scaramelli",
+    "Schanz",
+    "Schema",
+    "Scholae",
+    "Scholfield",
+    "Scolastique",
+    "Scupoli",
+    "Seignobos",
+    "Senectute",
+    "Septuaginta",
+    "Sheehan",
+    "Sise",
+    "Smedt",
+    "Sociologie",
+    "Sotterranea",
+    "Stanbrook",
+    "Stappen",
+    "Statibus",
+    "Steppens",
+    "Stude",
+    "Synopse",
+    "Synoptiques",
+    "Tanquerey",
+    "Taswell-Langmead",
+    "Tertullien",
+    "Tetramorphon",
+    "Thurston",
+    "Tiberis",
+    "Tierney",
+    "Timothee",
+    "Toohey",
+    "Trino",
+    "Turmel",
+    "Unitate",
+    "Utilit",
+    "Vacandard",
+    "Veniali",
+    "Venialium",
+    "Venturi",
+    "Vignat",
+    "Vigouroux",
+    "Vincentians",
+    "Vindebon",
+    "Vitandis",
+    "Vitando",
+    "Vizzini",
+    "Vorzeit",
+    "Wallis",
+    "Wapelhorst",
+    "Whateley",
+    "Wouters",
+    "Wyatt-Davies",
+    "Yves",
+    "Zahn",
+    "Zitelli",
+    "abietarii",
+    "acceperimus",
+    "accesserit",
+    "accessoirement",
+    "adinveniri",
+    "adjice",
+    "adolescens",
+    "adolescentiam",
+    "adstrictam",
+    "alunt",
+    "amanuenses",
+    "amarae",
+    "ambigam",
+    "amplificetur",
+    "apercevoir",
+    "architrave",
+    "argento",
+    "armis",
+    "artium",
+    "assumi",
+    "attollunt",
+    "auctoritatis",
+    "aucun",
+    "audendi",
+    "audiamus",
+    "avocarit",
+    "beautifies",
+    "besoin",
+    "biblique",
+    "brochures",
+    "caepi",
+    "candelabrorum",
+    "cantabant",
+    "canticum",
+    "captum",
+    "carpentario",
+    "catholicae",
+    "caudis",
+    "causae",
+    "circuitibus",
+    "circumamicti",
+    "citharas",
+    "coangustare",
+    "coccoque",
+    "cognoverit",
+    "cognoverunt",
+    "collectiviste",
+    "colligitur",
+    "comitate",
+    "commentateurs",
+    "commodo",
+    "composuit",
+    "comprends",
+    "concedere",
+    "congrediatur",
+    "consiliis",
+    "consiste",
+    "conspiciens",
+    "convenientissima",
+    "corporalia",
+    "curante",
+    "currite",
+    "debentia",
+    "declarari",
+    "defectibus",
+    "degrossir",
+    "delict",
+    "delirare",
+    "deserit",
+    "devenues",
+    "dextra",
+    "differat",
+    "dignos",
+    "directeur",
+    "direxerit",
+    "discrepantibus",
+    "discretione",
+    "disques",
+    "dissimuler",
+    "distrayaient",
+    "doceri",
+    "doctrinae",
+    "domi",
+    "dormivi",
+    "durant",
+    "effers",
+    "emolumenta",
+    "emprisonner",
+    "entablature",
+    "erubescunt",
+    "eruditi",
+    "erudivit",
+    "estiment",
+    "eventus",
+    "evolvatur",
+    "exaedificatio",
+    "excolatur",
+    "expectantur",
+    "exponente",
+    "exsculpe",
+    "exsurrexi",
+    "fabricando",
+    "fecerit",
+    "finemque",
+    "foreswore",
+    "formetur",
+    "fragilitatem",
+    "frangimus",
+    "frugem",
+    "fruticum",
+    "fungens",
+    "gemmas",
+    "germinis",
+    "gravitas",
+    "handier",
+    "hebraica",
+    "historicis",
+    "horarium",
+    "hortuli",
+    "hostilia",
+    "humanissimam",
+    "hyacintho",
+    "illustrem",
+    "illustrius",
+    "impediunt",
+    "imperitis",
+    "implevitque",
+    "incensorum",
+    "incorruptam",
+    "incrementis",
+    "ingredimur",
+    "inspirata",
+    "inspirationem",
+    "instruere",
+    "intenta",
+    "interdum",
+    "interfectorum",
+    "interius",
+    "introitum",
+    "intuebitur",
+    "istane",
+    "judicaretis",
+    "l'Enseignement",
+    "laetetur",
+    "laetifica",
+    "lapidum",
+    "legamus",
+    "legunt",
+    "liberalize",
+    "liberans",
+    "limo",
+    "locorum",
+    "longue",
+    "loquentem",
+    "lucidius",
+    "lucidus",
+    "lucratur",
+    "lunae",
+    "m'y",
+    "medico-theological",
+    "medicos",
+    "meditatione",
+    "metaphysico-theological",
+    "metuunt",
+    "montrent",
+    "moveamur",
+    "moveor",
+    "mullions",
+    "multiplicati",
+    "munditiis",
+    "muniat",
+    "naturis",
+    "notemus",
+    "nourrissent",
+    "nullement",
+    "obeundas",
+    "oblectant",
+    "occultiora",
+    "offendero",
+    "omittat",
+    "ongoing",
+    "opinionem",
+    "opinor",
+    "oppugnatur",
+    "ornant",
+    "participamus",
+    "pastorale",
+    "pedissequus",
+    "pensare",
+    "peregrinantur",
+    "perfectionner",
+    "perfugium",
+    "permane",
+    "pernoctant",
+    "peti",
+    "peuple",
+    "pigmentorum",
+    "pingantur",
+    "podere",
+    "poetis",
+    "polir",
+    "polymitarii",
+    "praecinctum",
+    "praeclarum",
+    "praesumitur",
+    "praeteritis",
+    "precatory",
+    "presbiterium",
+    "primordiis",
+    "probet",
+    "proboque",
+    "procaci",
+    "proditae",
+    "produire",
+    "profectum",
+    "profiteri",
+    "propinqui",
+    "proponent",
+    "proprietate",
+    "provectum",
+    "pudeat",
+    "puff'd",
+    "quamquam",
+    "quasque",
+    "quattuor",
+    "quilibet",
+    "recedit",
+    "refectionis",
+    "refutandos",
+    "regionum",
+    "reperiant",
+    "respondeam",
+    "respondere",
+    "ressortir",
+    "retardarit",
+    "rubrician",
+    "rusticantur",
+    "sciendum",
+    "scribendo",
+    "secutus",
+    "sedentes",
+    "seminum",
+    "sequor",
+    "servent",
+    "sesquipedalia",
+    "severioribus",
+    "siccus",
+    "significari",
+    "significavit",
+    "simultatis",
+    "snippy",
+    "soleant",
+    "solere",
+    "somnus",
+    "soporatus",
+    "splendorem",
+    "stadio",
+    "suavement",
+    "subire",
+    "subsecutus",
+    "subtus",
+    "succenseat",
+    "summi",
+    "surtout",
+    "tela",
+    "temeritate",
+    "texere",
+    "texte",
+    "theologicus",
+    "throni",
+    "tincto",
+    "titionum",
+    "trabeated",
+    "tractator",
+    "transtulerunt",
+    "transvertatur",
+    "triticeae",
+    "triticei",
+    "ultramontane",
+    "unaquaeque",
+    "vaticinari",
+    "vestibus",
+    "vestigium",
+    "vestimentis",
+    "vetustatem",
+    "vetustatis",
+    "viginti-quattuor",
+    "vigueur",
+    "vinculum",
+    "vitetur",
+    "vixisse",
+    "vocabula",
+    "vota",
+    "vraiment",
+    "éternellement"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 73176,
+    "unknown": 298,
+    "readRate": 0.9959,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9366,
+      "tesseract": 120
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 65
+      },
+      "completeness": {
+        "ocr2Words": 72549,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          35,
+          54,
+          204
+        ],
+        "outputWords": 73176,
+        "ratio": 1.0086,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 73173,
+        "unread": 297,
+        "readRate": 0.9959
+      },
+      "grc": {
+        "words": 3,
+        "unread": 1,
+        "unreadForms": {
+          "Ἰερασσύνης": 1
+        },
+        "readRate": 0.6667
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 71705,
+        "unread": 260,
+        "readByList": 0,
+        "readRate": 0.9964
+      },
+      "fr": {
+        "name": "French",
+        "words": 877,
+        "unread": 33,
+        "readByList": 83,
+        "readRate": 0.9624
+      },
+      "la": {
+        "name": "Latin",
+        "words": 573,
+        "unread": 4,
+        "readByList": 105,
+        "readRate": 0.993
+      },
+      "de": {
+        "name": "German",
+        "words": 19,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      276
+    ],
+    "scanStamps": {
+      "linesDropped": 323,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 556,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D339: London: Longmans, Green, 1908; confirm on the title page"
+}

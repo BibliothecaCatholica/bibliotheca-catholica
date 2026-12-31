@@ -1,0 +1,1266 @@
+{
+  "id": "ia-bernadettethesequeltoourladyoflourdes",
+  "kind": "ocr-transcription",
+  "title": "Bernadette (sister Marie-Bernard) : the sequel to \"Our lady of Lourdes\"",
+  "author": "Henri Lasserre",
+  "rights": "Public domain in the USA. First published 1882; the scanned printing is of 1882.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "BernadetteTheSequelToOurLadyOfLourdes",
+      "url": "https://archive.org/details/BernadetteTheSequelToOurLadyOfLourdes",
+      "year": 1882,
+      "publisher": null,
+      "ocr": "BernadetteTheSequelToOurLadyOfLourdes_djvu.xml",
+      "ocrSha256": "6da3c483bfa1676dfda5e9cf68a21cc9ba68b03d2cb20554ae37e90fc7e41f67",
+      "leaves": [
+        0,
+        312
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10361,
+          "tesseract": 154
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 176 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (154 of 10515 lines). The scanner's \"Digitized by Google\" stamp was dropped on 309 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 72544,
+  "unknownWords": 186,
+  "readRate": 0.9974,
+  "flaggedBlocks": 131,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Dilecte"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Dilecte",
+        "clementis-simas",
+        "curaveris,",
+        "malitiee",
+        "ccelesti",
+        "claritas"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "servando,",
+        "animorum",
+        "abesse",
+        "praabeat",
+        "edendo",
+        "incassum",
+        "Providentiae",
+        "con-siliis"
+      ],
+      "n": 14
+    },
+    {
+      "block": 66,
+      "words": [
+        "elegancy"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "atmos-d"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "BartrSs,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Bartr6s;"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Bartr6s,"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "BartrSs"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Chalet,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Chalet,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Bartres,"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Sou-birous,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Chalet,",
+        "Espelugues,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Bartres"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Bagneres,",
+        "Saint-Pó,",
+        "B6arii."
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "pos-]"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "aughed"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "procureur"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Bastsurgueres,",
+        "Bastsurgu&res",
+        "Bastsurgueres,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "jflp",
+        "j|F"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "self-pos-session",
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "oscillating"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Berna-dette."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "cedificabo"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Soubi-rous"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Pro-cureur"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Pro-cureur"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Berna-dette."
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Bartres,",
+        "Bernadatte"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Ber-nadette",
+        "iier"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Pey-ramale"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "Massa-bielle,"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "oscillated",
+        "Massa-bielle."
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "ricketty"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Berna-dette’s"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "aqura",
+        "turbatce"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "fown-tain"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "earthern"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "muffs,"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "Imperiale,",
+        "Imperiale,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "l'Immaculée"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Rassequier,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "RassSquier"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "experi-"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "prefet",
+        "prefet",
+        "prefet"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "prefet,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "prifety"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "pfrial,",
+        "prefet"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "Lacade,",
+        "Pey-ramale"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "pro-cureur"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Lacade"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "LacadS"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "Massa-bielle."
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "Lacad6,",
+        "emeute,"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "procfes-verbal,"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "procureur,"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Orotte",
+        "VEnqu&te.\"]"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "suoh-and-such",
+        "-ecal"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Pcovi-dence",
+        "Saze-nay,",
+        "Bizan"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "interven-tionofGod?"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "com-munity-room,"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Berna-dette:"
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "Sempe,"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Manrienne,",
+        "Lugon,",
+        "Mon-tauban,"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Ec-clesice"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "Sch6rer,",
+        "Gu6roult,*"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "Schérer;)",
+        "Natsonal,",
+        "Guéroult,)"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "Penste"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Eveche,"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "Ev6ch6"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Bernd-dette"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "anti-pathies,—the"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "Berna-p"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Qne",
+        "ponryu",
+        "BoiB",
+        "Ute",
+        "tiie"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "Nievre,"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "Confrere,"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "confrere,"
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "Gildard's"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "accrediting"
+      ]
+    },
+    {
+      "block": 1065,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "characterless"
+      ]
+    },
+    {
+      "block": 1115,
+      "words": [
+        "Massa-bielle"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "Pey-ramale."
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "Na-thalie"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Pey-ramale"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "Pey-ramale,\""
+      ]
+    },
+    {
+      "block": 1219,
+      "words": [
+        "ccelatem",
+        "OGBlefttem",
+        "inauducavit"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "immoveably"
+      ]
+    },
+    {
+      "block": 1225,
+      "words": [
+        "Ber-nadette"
+      ]
+    },
+    {
+      "block": 1240,
+      "words": [
+        "assistante"
+      ]
+    },
+    {
+      "block": 1248,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Pey-ramale,"
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "Semp6,"
+      ]
+    },
+    {
+      "block": 1280,
+      "words": [
+        "carreros",
+        "belo"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "belo"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "to-day.\"]t"
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "carr&os",
+        "belo",
+        "nobio"
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "belo",
+        "nobio"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "jlouri"
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "Dufetre,"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Berna-dette,"
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "Grevy"
+      ]
+    },
+    {
+      "block": 1327,
+      "words": [
+        "Eléanore",
+        "Secretary-Gene-ral."
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "Conseillert."
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "SempS,"
+      ]
+    },
+    {
+      "block": 1340,
+      "words": [
+        "DieudonnS,"
+      ]
+    },
+    {
+      "block": 1344,
+      "words": [
+        "Pey-ramale,"
+      ]
+    },
+    {
+      "block": 1349,
+      "words": [
+        "Laviqu6rie,"
+      ]
+    },
+    {
+      "block": 1356,
+      "words": [
+        "La-vour"
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "ABIE-BERN"
+      ]
+    }
+  ],
+  "corrections": 30,
+  "correctionList": [
+    {
+      "ocr": "iisque",
+      "reading": "usque"
+    },
+    {
+      "ocr": "latius",
+      "reading": "latins"
+    },
+    {
+      "ocr": "valne",
+      "reading": "value"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "pohce",
+      "reading": "police"
+    },
+    {
+      "ocr": "bappy",
+      "reading": "happy"
+    },
+    {
+      "ocr": "showiug",
+      "reading": "showing"
+    },
+    {
+      "ocr": "commuuication",
+      "reading": "communication"
+    },
+    {
+      "ocr": "a^t",
+      "reading": "at"
+    },
+    {
+      "ocr": "Slie",
+      "reading": "She"
+    },
+    {
+      "ocr": "rneam",
+      "reading": "meam"
+    },
+    {
+      "ocr": "thns",
+      "reading": "thus"
+    },
+    {
+      "ocr": "Ancl",
+      "reading": "And"
+    },
+    {
+      "ocr": "heid",
+      "reading": "held"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "fouuded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "soori",
+      "reading": "soon"
+    },
+    {
+      "ocr": "Autnn",
+      "reading": "Autun"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "caries",
+      "reading": "canes"
+    },
+    {
+      "ocr": "cceli",
+      "reading": "cccli"
+    },
+    {
+      "ocr": "apernit",
+      "reading": "aperuit"
+    },
+    {
+      "ocr": "pauem",
+      "reading": "panem"
+    },
+    {
+      "ocr": "augelorum",
+      "reading": "angelorum"
+    },
+    {
+      "ocr": "gemi",
+      "reading": "genii"
+    },
+    {
+      "ocr": "gemi",
+      "reading": "genii"
+    },
+    {
+      "ocr": "conrse",
+      "reading": "course"
+    },
+    {
+      "ocr": "thongh",
+      "reading": "though"
+    },
+    {
+      "ocr": "Alain",
+      "reading": "Alan"
+    }
+  ],
+  "text": "data/texts/ia-bernadettethesequeltoourladyoflourdes.txt",
+  "sha256": "55ecdd881df78030540bb29910eae8554d66065781402952d9f37617447b7cf0",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abadie",
+    "Apostolicam",
+    "Artus",
+    "Barnadette",
+    "Bearnais",
+    "Bearnese",
+    "Bernadette",
+    "Bernadette's",
+    "Betharram",
+    "Bigorre",
+    "Bogota",
+    "Bourriette",
+    "Brisgau",
+    "Buda-Pesth",
+    "Busquet",
+    "Callet",
+    "Campan",
+    "Carrara",
+    "Cassagnes",
+    "Casterot",
+    "Catholique",
+    "Cauterets",
+    "Cazeaux",
+    "Chartreux",
+    "Clerum",
+    "Contemporain",
+    "Coux",
+    "Creuzard",
+    "Croisine",
+    "Crozat",
+    "Cupertino",
+    "Damoiseau",
+    "Darfeuille",
+    "Daube",
+    "Daynac",
+    "Delforge",
+    "Diouyon",
+    "Dordagne",
+    "Dorine",
+    "Doyen",
+    "Dozous",
+    "Dubarbier",
+    "Ducouts",
+    "Dufo",
+    "Duguay-Trouin",
+    "Dutour",
+    "Estrade",
+    "Febvre",
+    "Filhol",
+    "Fourcade",
+    "Gildard",
+    "Gratulamur",
+    "Hanquet",
+    "Imbert",
+    "Introitus",
+    "Jacomet",
+    "Jeudi-Gras",
+    "Jeudi-gras",
+    "L'Abuglo",
+    "Lacassagne",
+    "Ladoue",
+    "Laffitte",
+    "Lasserre",
+    "Lavedan",
+    "Lavour",
+    "Lelong",
+    "Libentissime",
+    "Lorans",
+    "Macary",
+    "Marie-Nathalie",
+    "Martinou",
+    "Massabielle",
+    "Maternities",
+    "Maumus",
+    "Missol",
+    "Nathalie",
+    "Nomini",
+    "Orne",
+    "Palmé",
+    "Perreau",
+    "Peyramale",
+    "Peyret",
+    "Pomian",
+    "Potet",
+    "Pouchet",
+    "Pougat",
+    "Procureur",
+    "Ratisbonne",
+    "Redigée",
+    "Roques",
+    "Rouland",
+    "Savy",
+    "Soubie",
+    "Soubirous",
+    "Soupenne",
+    "Sublimis",
+    "Séez",
+    "Tarbes",
+    "Tartas",
+    "Vauclair",
+    "accersit",
+    "accuratissimo",
+    "adlaborare",
+    "apparitionem",
+    "aptissimam",
+    "auspicem",
+    "ausu",
+    "automated",
+    "befal",
+    "catalepsy",
+    "caviller",
+    "centuples",
+    "compescere",
+    "concitatos",
+    "conflictu",
+    "cumulare",
+    "dextro",
+    "digitize",
+    "digneris",
+    "diligentiaque",
+    "diouyon",
+    "egredientem",
+    "elite",
+    "eulogistic",
+    "eventus",
+    "excepimus",
+    "exsolveris",
+    "extasies",
+    "extasy",
+    "extatic",
+    "firmior",
+    "flouri",
+    "forefidentes",
+    "fovenda",
+    "fovendamque",
+    "grana",
+    "guidelines",
+    "humiliare",
+    "impertimus",
+    "impietatem",
+    "labori",
+    "loquetur",
+    "luculentior",
+    "marginalia",
+    "mayoralty",
+    "nequitia",
+    "obstare",
+    "ominamur",
+    "patebit",
+    "peramanter",
+    "ploura",
+    "populorum",
+    "prefectoral",
+    "propagandam",
+    "purulent",
+    "raileries",
+    "saxifragous",
+    "scripto",
+    "segniorem",
+    "selon",
+    "sempstresses",
+    "sergent",
+    "severiorem",
+    "sourti",
+    "spendid",
+    "spirat",
+    "splendorem",
+    "submota",
+    "supernis",
+    "testatam",
+    "turbis",
+    "ultramundane",
+    "utilitatem",
+    "varicose",
+    "vergere",
+    "watermark"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 72544,
+    "unknown": 186,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10361,
+      "tesseract": 154
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 47
+      },
+      "completeness": {
+        "ocr2Words": 72444,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 72544,
+        "ratio": 1.0014,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 72544,
+        "unread": 186,
+        "readRate": 0.9974
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 72487,
+        "unread": 181,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "fr": {
+        "name": "French",
+        "words": 44,
+        "unread": 4,
+        "readByList": 7,
+        "readRate": 0.9091
+      },
+      "la": {
+        "name": "Latin",
+        "words": 14,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9286
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      312
+    ],
+    "scanStamps": {
+      "linesDropped": 309,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 176,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D402: printing to be read from the title page (catalog year 1882); confirm on the title page"
+}

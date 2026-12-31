@@ -1,0 +1,1307 @@
+{
+  "id": "ia-actsofenglishmar00polluoft",
+  "kind": "ocr-transcription",
+  "title": "Acts of English Martyrs",
+  "author": "John Hungerford Pollen",
+  "rights": "Public domain in the USA. First published 1891; the scanned printing is of 1891.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "actsofenglishmar00polluoft",
+      "url": "https://archive.org/details/actsofenglishmar00polluoft",
+      "year": 1891,
+      "publisher": "London : Burns and Oates",
+      "ocr": "actsofenglishmar00polluoft_djvu.xml",
+      "ocrSha256": "6f789ab11c5d7afb5ec498a7088cd30cb103e6d69cdff4b93fa9db7889270976",
+      "leaves": [
+        0,
+        440
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14585,
+          "tesseract": 146
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 398 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (146 of 14731 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 102181,
+  "unknownWords": 130,
+  "readRate": 0.9987,
+  "flaggedBlocks": 109,
+  "flagged": [
+    {
+      "block": 17,
+      "words": [
+        "tives"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Layburne's,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Hollo-way,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "liams,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Regince?"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Regincs"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "seditiosus",
+        "laesae"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Verepceum."
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "rable"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Henncus"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Tre-gonwell"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Elizabetha,",
+        "Sherwodi",
+        "Mone"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "myrShom^"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Jardine,4"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "chaelmas,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "chaelmas."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "foreset?"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "distraint."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "ebbeth"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "prczvaricari.\""
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "offendest"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Jesit,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Prsecipuos",
+        "Praelatos",
+        "Canonicos",
+        "habita",
+        "cetera"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Perithei,",
+        "sileant,\""
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Dicconsori's"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Dicconson's"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "fGenings,",
+        "serving-menfmade"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "cosenage,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "super-iori"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "catchpoles"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Clerken-well"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "quandoque"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "O-S.B.,"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "cst"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "Carvajal.-",
+        "Carvajal."
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "ance?\""
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "debarring",
+        "castigat,",
+        "flagdlat"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Moli-neux"
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "insolentest"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "companie."
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "quietlie."
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "countrie,"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "glorifie."
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Whensoe'er"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "abyde."
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Christianitye."
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "constantlie,"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "constantlie,"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "companie"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "lectanea"
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "[Ber-mondsey]"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "filie"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Layburne's"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "Wiper's",
+        "Layburnes."
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "refocillan-dum,"
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "rackmaster,"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "rabblement"
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "3i7a"
+      ]
+    },
+    {
+      "block": 1102,
+      "words": [
+        "Goodacre,26"
+      ]
+    },
+    {
+      "block": 1106,
+      "words": [
+        "Galacre"
+      ]
+    },
+    {
+      "block": 1112,
+      "words": [
+        "Ladie1"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Grcnc."
+      ]
+    },
+    {
+      "block": 1164,
+      "words": [
+        "prseclarus"
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "Pilchard's"
+      ]
+    },
+    {
+      "block": 1213,
+      "words": [
+        "Hambeling22"
+      ]
+    },
+    {
+      "block": 1223,
+      "words": [
+        "Sherson,25"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "Chippingworth.29"
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "Vere-pczum"
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "oribus,"
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Pen-kevell,",
+        "Penck-evel,"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "topher"
+      ]
+    },
+    {
+      "block": 1306,
+      "words": [
+        "hostler"
+      ]
+    },
+    {
+      "block": 1333,
+      "words": [
+        "Cha1."
+      ]
+    },
+    {
+      "block": 1335,
+      "words": [
+        "Benet's"
+      ]
+    },
+    {
+      "block": 1374,
+      "words": [
+        "unbowel"
+      ]
+    },
+    {
+      "block": 1395,
+      "words": [
+        "Patinson,3"
+      ]
+    },
+    {
+      "block": 1419,
+      "words": [
+        "[Sherwin's"
+      ]
+    },
+    {
+      "block": 1436,
+      "words": [
+        "forearms,"
+      ]
+    },
+    {
+      "block": 1453,
+      "words": [
+        "Hylle"
+      ]
+    },
+    {
+      "block": 1471,
+      "words": [
+        "relateth"
+      ]
+    },
+    {
+      "block": 1474,
+      "words": [
+        "anticatnera,"
+      ]
+    },
+    {
+      "block": 1493,
+      "words": [
+        "tanea"
+      ]
+    },
+    {
+      "block": 1522,
+      "words": [
+        "splendent,"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "fellowcaptives"
+      ]
+    },
+    {
+      "block": 1547,
+      "words": [
+        "Fraiilein"
+      ]
+    },
+    {
+      "block": 1592,
+      "words": [
+        "Bull-aker,"
+      ]
+    },
+    {
+      "block": 1597,
+      "words": [
+        "bail"
+      ]
+    },
+    {
+      "block": 1603,
+      "words": [
+        "embowel"
+      ]
+    },
+    {
+      "block": 1608,
+      "words": [
+        "pursui-"
+      ]
+    },
+    {
+      "block": 1609,
+      "words": [
+        "[Garroway],8"
+      ]
+    },
+    {
+      "block": 1620,
+      "words": [
+        "tized"
+      ]
+    },
+    {
+      "block": 1708,
+      "words": [
+        "gation"
+      ]
+    },
+    {
+      "block": 1836,
+      "words": [
+        "Muskett's"
+      ]
+    },
+    {
+      "block": 1914,
+      "words": [
+        "Persecutione"
+      ]
+    },
+    {
+      "block": 1929,
+      "words": [
+        "Verepocum"
+      ]
+    },
+    {
+      "block": 1943,
+      "words": [
+        "Bour-gogne"
+      ]
+    },
+    {
+      "block": 2075,
+      "words": [
+        "Fraiilein,"
+      ]
+    },
+    {
+      "block": 2099,
+      "words": [
+        "FORHKS-LEITH,W.,FR."
+      ]
+    },
+    {
+      "block": 2229,
+      "words": [
+        "Diccon"
+      ]
+    },
+    {
+      "block": 2358,
+      "words": [
+        "\\Vestminster"
+      ]
+    },
+    {
+      "block": 2430,
+      "words": [
+        "MOMI-ESSON,"
+      ]
+    },
+    {
+      "block": 2432,
+      "words": [
+        "MOMI-ESSON,"
+      ]
+    },
+    {
+      "block": 2639,
+      "words": [
+        "Lirth,"
+      ]
+    },
+    {
+      "block": 2848,
+      "words": [
+        "Jb",
+        "oreseeing",
+        "anTntroduc!"
+      ]
+    },
+    {
+      "block": 2853,
+      "words": [
+        "Athencnum."
+      ]
+    },
+    {
+      "block": 2857,
+      "words": [
+        "Weston-fiata"
+      ]
+    },
+    {
+      "block": 2858,
+      "words": [
+        "^^^^^tn^^S^^",
+        "hls"
+      ]
+    },
+    {
+      "block": 2859,
+      "words": [
+        "inquisi-",
+        "2&X^s±:"
+      ]
+    },
+    {
+      "block": 2875,
+      "words": [
+        "»vk",
+        "Wm^m^",
+        "rfi'",
+        "•l^Vv"
+      ]
+    }
+  ],
+  "corrections": 22,
+  "correctionList": [
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Rheirns",
+      "reading": "Rheims"
+    },
+    {
+      "ocr": "vcra",
+      "reading": "vera"
+    },
+    {
+      "ocr": "ecclcsiam",
+      "reading": "ecclesiam"
+    },
+    {
+      "ocr": "Omncs",
+      "reading": "Omnes"
+    },
+    {
+      "ocr": "mcum",
+      "reading": "meum"
+    },
+    {
+      "ocr": "csto",
+      "reading": "esto"
+    },
+    {
+      "ocr": "hapt",
+      "reading": "bapt"
+    },
+    {
+      "ocr": "Gnnter",
+      "reading": "Gunter"
+    },
+    {
+      "ocr": "Benet",
+      "reading": "Benef"
+    },
+    {
+      "ocr": "tiias",
+      "reading": "tuas"
+    },
+    {
+      "ocr": "bowel",
+      "reading": "howel"
+    },
+    {
+      "ocr": "Haus",
+      "reading": "Hans"
+    },
+    {
+      "ocr": "FlESOLE",
+      "reading": "FiESOLE"
+    },
+    {
+      "ocr": "HlGGINS",
+      "reading": "HiGGINS"
+    },
+    {
+      "ocr": "Smithfielcl",
+      "reading": "Smithfield"
+    },
+    {
+      "ocr": "Coun",
+      "reading": "Conn"
+    },
+    {
+      "ocr": "i^bis,",
+      "reading": "ibis,"
+    },
+    {
+      "ocr": "Sfephen's",
+      "reading": "Stephen's"
+    },
+    {
+      "ocr": "Vallaclolid",
+      "reading": "Valladolid"
+    },
+    {
+      "ocr": "vvhich",
+      "reading": "which"
+    },
+    {
+      "ocr": "vvhich",
+      "reading": "which"
+    }
+  ],
+  "text": "data/texts/ia-actsofenglishmar00polluoft.txt",
+  "sha256": "d275ec8a6d9406dab3af56ca36ec5065f56bc8271d77327c247156f97dfd856d",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abrojo",
+    "Acquaviva",
+    "Adis",
+    "Agazzari",
+    "Allerton",
+    "Amias",
+    "Andover",
+    "Andream",
+    "Bardich",
+    "Bardick",
+    "Barkworth",
+    "Barmesey",
+    "Barret",
+    "Barwys",
+    "Basselier",
+    "Beaumaris",
+    "Beddam",
+    "Beesley",
+    "Bellice",
+    "Belson",
+    "Bermondsey",
+    "Birket",
+    "Birket's",
+    "Bishopfields",
+    "Blackfan",
+    "Blandford",
+    "Blenerhaiset",
+    "Bluntstone",
+    "Boase",
+    "Bocardo",
+    "Bodey",
+    "Bombino",
+    "Bosgrave",
+    "Boulton",
+    "Bourgogne",
+    "Brainthwayte",
+    "Bramley",
+    "Brasenose",
+    "Briant",
+    "Bridewell",
+    "Bridgettine",
+    "Bristow",
+    "Brockdish",
+    "Buckley",
+    "Bude",
+    "Bulaker",
+    "Bulkley",
+    "Bullaker",
+    "Calvarie",
+    "Cantab",
+    "Caprara",
+    "Caumont",
+    "Certamen",
+    "Champanye",
+    "Champney",
+    "Cherbourg",
+    "Circiniani",
+    "Clarkson",
+    "Claud",
+    "Claxton",
+    "Clerkenwell",
+    "Clithero",
+    "Collaert",
+    "Compyled",
+    "Concertatio",
+    "Conings",
+    "Controlment",
+    "Corneford",
+    "Cornford",
+    "Cornwell",
+    "Crawe",
+    "Crocche",
+    "Crockett",
+    "Cunswick",
+    "Dalby",
+    "Danstin",
+    "Delaware",
+    "Devereux",
+    "Dicconson",
+    "Dingley",
+    "Disembowelling",
+    "Drieland",
+    "Duckett",
+    "Duckett's",
+    "Edictum",
+    "Eliz",
+    "Englischen",
+    "Englishe",
+    "Everingham",
+    "Felton",
+    "Feltoni",
+    "Feltons",
+    "Fenn",
+    "Firme",
+    "Flacstead",
+    "Fleetwood",
+    "Foley",
+    "Foley's",
+    "Foxwell",
+    "Fragmenta",
+    "Garoué",
+    "Gaskin",
+    "Geninges",
+    "Genings",
+    "Ghisborne",
+    "Gienison",
+    "Gilfortrigg",
+    "Gillow",
+    "Glisburn",
+    "Glisson",
+    "Glynn",
+    "Grayrigg",
+    "Grene",
+    "Grene's",
+    "Grissold",
+    "Guevara",
+    "Gusman",
+    "Hadyn's",
+    "Hambley",
+    "Hambley's",
+    "Hemerford",
+    "Hendriks",
+    "Henlip",
+    "Henmarshe",
+    "Hewett",
+    "Heydon",
+    "Heywood",
+    "Hodgson",
+    "Holie",
+    "Holtby",
+    "Holyhead",
+    "Hopton",
+    "Hosack",
+    "Hurlston",
+    "Jardine's",
+    "Jennison",
+    "Jessopp",
+    "Jetter",
+    "Josua",
+    "Kemble",
+    "Kendal",
+    "Kendall",
+    "Kingsmell",
+    "Kirkam",
+    "Knaresborough",
+    "Kt",
+    "Laborn",
+    "Laborno",
+    "Labourn",
+    "Lacey",
+    "Ladie",
+    "Lassie",
+    "Lathom",
+    "Layborn",
+    "Layburn",
+    "Layburne",
+    "Layscoffe",
+    "Lewkner",
+    "Liverdun",
+    "Llynon",
+    "Lomax",
+    "Longley",
+    "Luisant",
+    "Lumaxius",
+    "Lutterworth",
+    "Mabyn",
+    "Manuall",
+    "Marke",
+    "Marsden",
+    "Mauson",
+    "Maxfield",
+    "Mayler",
+    "Merionethshire",
+    "Mervinia",
+    "Meverell",
+    "Molinax",
+    "Molineux",
+    "Molyneux",
+    "Momford",
+    "Mompesson",
+    "Monford",
+    "Moston",
+    "Mourton",
+    "Much-Woolton",
+    "Mush",
+    "Muskett",
+    "Neele",
+    "Neele's",
+    "Newcourt",
+    "Nieuport",
+    "Nuport",
+    "Nymphenburg",
+    "Paradeiser",
+    "Patenson",
+    "Pattinson",
+    "Pauncefoot",
+    "Pencavell",
+    "Penkenel",
+    "Penkennel",
+    "Penkevel",
+    "Penkevell",
+    "Penkevels",
+    "Penkwell",
+    "Peralta",
+    "Perthyre",
+    "Phesant",
+    "Philopatrum",
+    "Physick",
+    "Pilchard",
+    "Plasden",
+    "Plumtree",
+    "Ponnigagnoni",
+    "Pormort",
+    "Portmore",
+    "Poulet",
+    "Powis",
+    "Powlett",
+    "Primariosque",
+    "Pybush",
+    "Ralf",
+    "Ramesdell",
+    "Ravalliac",
+    "Ravis",
+    "Rawlin",
+    "Rawlinson",
+    "Redemisti",
+    "Refectorio",
+    "Registrum",
+    "Repertorium",
+    "Responsio",
+    "Rhemensis",
+    "Rigby",
+    "Roehampton",
+    "Rousham",
+    "Rowsam",
+    "Rowsham",
+    "Salisburie",
+    "Saunderson",
+    "Savell",
+    "Schismate",
+    "Shandis",
+    "Shelsmore",
+    "Sherrick",
+    "Sherwin",
+    "Sherwodis",
+    "Singleton",
+    "Skelsmergh",
+    "Slackstead",
+    "Smallman",
+    "Souche",
+    "Sprat",
+    "Stafferton",
+    "Stampe",
+    "Stanhope",
+    "Stannap",
+    "Stanney",
+    "Stanney's",
+    "Stanwaye",
+    "Strancham",
+    "Stranchams",
+    "Stransam",
+    "Stransham",
+    "Stubbes",
+    "Sucquet",
+    "Tarugi",
+    "Tertianship",
+    "Thesei",
+    "Thewlis",
+    "Thirkell",
+    "Thornbery",
+    "Thornell",
+    "Thulis",
+    "Tichburn",
+    "Tichburne",
+    "Tomson",
+    "Transon",
+    "Trenchard",
+    "Tretors",
+    "Upholland",
+    "Warcoppe",
+    "Warford",
+    "Warford's",
+    "Watkinson",
+    "Watsonus",
+    "Watten",
+    "Webley",
+    "Weldon",
+    "Westchester",
+    "Whittle",
+    "Widmerpool",
+    "Wigges",
+    "Wiggs",
+    "Wilcox",
+    "Wisbech",
+    "Woodfen",
+    "Worthington",
+    "Wray",
+    "Wrenno",
+    "Wrennol",
+    "Wyckliff",
+    "Xaverius",
+    "Yaxley",
+    "Younge",
+    "abusion",
+    "affirmeth",
+    "astone",
+    "berayed",
+    "bigamia",
+    "billa",
+    "blackamoor",
+    "blazeth",
+    "bodie",
+    "bonitati",
+    "bootmaker",
+    "bowelled",
+    "bruitest",
+    "butcherie",
+    "ccii",
+    "cheerfullie",
+    "chicanery",
+    "clapt",
+    "comlie",
+    "concilium",
+    "constancie",
+    "counterie",
+    "crewe",
+    "crueltie",
+    "curtesie",
+    "dampish",
+    "demitted",
+    "denye",
+    "designment",
+    "digito",
+    "digitus",
+    "dilati",
+    "disembowels",
+    "executad",
+    "extremitie",
+    "footboy",
+    "friendlie",
+    "froe",
+    "fynes",
+    "greatlie",
+    "happie",
+    "heartilie",
+    "heavenlie",
+    "holie",
+    "horsecheer",
+    "hye",
+    "hyr",
+    "illegitimacy",
+    "impanelled",
+    "incepted",
+    "intercedite",
+    "kercher",
+    "kt",
+    "learnedest",
+    "loquor",
+    "manacled",
+    "manifestari",
+    "mercie",
+    "middes",
+    "mikle",
+    "mildlie",
+    "moe",
+    "mournfullie",
+    "mumbled",
+    "nn",
+    "ornatissimi",
+    "patientlie",
+    "playne",
+    "plexus",
+    "posterities",
+    "principalest",
+    "relationis",
+    "replieth",
+    "reporteth",
+    "ript",
+    "sely",
+    "sheene",
+    "sidemen",
+    "signifie",
+    "similitudinaria",
+    "sorrie",
+    "stunk",
+    "subjiciend",
+    "sweete",
+    "thievery",
+    "traetor",
+    "treacherie",
+    "trulie",
+    "tye",
+    "unbowelled",
+    "unfrocked",
+    "utterlie",
+    "vocabatur",
+    "wardship",
+    "waterie"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 102181,
+    "unknown": 130,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14585,
+      "tesseract": 146
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 274
+      },
+      "completeness": {
+        "ocr2Words": 101658,
+        "shortLeaves": [
+          428,
+          430
+        ],
+        "leavesLostText": [
+          0,
+          34,
+          35,
+          345,
+          428,
+          430
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 102181,
+        "ratio": 1.0051,
+        "leavesMissingRuns": [
+          428
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 102181,
+        "unread": 130,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 102174,
+        "unread": 129,
+        "readByList": 0,
+        "readRate": 0.9987
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.75
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      440
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 398,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D217: London: Burns and Oates, 1891 (catalog record, unchecked); read the title page before using the credit"
+}

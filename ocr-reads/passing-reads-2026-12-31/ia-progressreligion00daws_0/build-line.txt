@@ -1,0 +1,3 @@
+ia-progressreligion00daws_0 4a31a2c4c471 72051 words, read rate 99.80%, 10 repairs, 95 flagged
+WARNING ia-progressreligion00daws_0: the output has 72051 words, OCR-2 read 71471 (100.8%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: none; leaves where OCR-2 read a run of words that the chosen lines do not have: [1]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).
+WARNING ia-progressreligion00daws_0: 1 lines that look like body text were taken out as a running head or page number, on leaves [74] (first: 'Berti vets Bhs TAY'). Check them against the scan; a line that is text is put back with a handFix whose reading equals its ocr.

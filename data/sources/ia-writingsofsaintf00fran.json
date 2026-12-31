@@ -1,0 +1,1277 @@
+{
+  "id": "ia-writingsofsaintf00fran",
+  "kind": "ocr-transcription",
+  "title": "The Writings of Saint Francis of Assisi",
+  "author": "Francis of Assisi, tr. Paschal Robinson",
+  "rights": "Public domain in the USA. First published 1906; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "writingsofsaintf00fran",
+      "url": "https://archive.org/details/writingsofsaintf00fran",
+      "year": 1906,
+      "publisher": "Philadelphia, Dolphin Press",
+      "ocr": "writingsofsaintf00fran_djvu.xml",
+      "ocrSha256": "c1e99e62c85d1b26e34f039d9b27e204d1024d1553d8d87984a0c3f4df0be5d8",
+      "leaves": [
+        0,
+        263
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7385,
+          "tesseract": 147
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 195 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (147 of 7532 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 52796,
+  "unknownWords": 191,
+  "readRate": 0.9964,
+  "flaggedBlocks": 123,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "jftanct*"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "©olptmt"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Jttc^Nc."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "pernutti",
+        "péù>"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "miseratione",
+        "Tituli",
+        "admodum",
+        "Francots"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "l'ultimo"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "adjec-tives—his"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Provengale,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Gòrres:"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "ntas.",
+        "ofwmfcr",
+        "wvi",
+        "Jttel.",
+        "c»Q0",
+        "Iff",
+        "Fiif::",
+        "m^mmmxX"
+      ],
+      "n": 11
+    },
+    {
+      "block": 73,
+      "words": [
+        "fase,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "nrifmi"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Klosters",
+        "atur,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Capu-"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "itatum,."
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Firma-menta"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "haurire"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "ftrmabat"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "segun",
+        "coleccion"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "isci"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Ab-sorbeat,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Tubingen",
+        "Gescliichte",
+        "d'Alencon,",
+        "Francots"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "O'Hare,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Liegnitz1",
+        "misceli."
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Conformi-tatum"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "HortTjs",
+        "IBoty*"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Epil"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "flDf",
+        "'HThe",
+        "snti",
+        "Impettiti",
+        "£DbeHience*"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "tnmself*"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Stjatnoone",
+        "Armiti",
+        "slorp",
+        "tf>e",
+        "Hortu"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "3Ti>at",
+        "<£ooti",
+        "orks",
+        "enethy"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "JDf",
+        "aboiti*",
+        "t£e"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "^Tjjat",
+        "HTo"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Uow",
+        "tience*",
+        "Olessed",
+        "ertp"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Weacee",
+        "Eee"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Dlessed",
+        "x\\z%&"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "dlessed",
+        "fónljappp",
+        "^erbann"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Olessed"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "M^rue",
+        "Olessed",
+        "ì&tmultt^1"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "M^Liixt",
+        "Olessed"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Nerbante"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "nere",
+        "Wktutfi"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "lejst"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Conformita-tum*"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "istorum"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "77ozmenta"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Hannonice"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "règie"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "capavo."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "occupatimi.\""
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "inimica"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "pise"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "dreinaria,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "zv"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "cution"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "(formulam"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Anfànge",
+        "Romische",
+        "Kirchenges",
+        "chichi"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Lem-mens'"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Moitasticae"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "exprimitur?",
+        "patam"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Frej-e",
+        "d'Alen-"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "opus-cule"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Diis-seldorf,"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "-cantimi"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "orium."
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "podestds,"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "indi-"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "pecorello",
+        "nomi-"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "corroborent"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Crucifixae",
+        "{chartulani)"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "palaeographers,",
+        "Dziatzko",
+        "atur-"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "Cherancé,"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "Franciscains,"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "bibliografici",
+        "Gasparry's"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "tude"
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "Alencon,"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Capis-tran"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "lek"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "règie"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Detestando,"
+      ]
+    },
+    {
+      "block": 1154,
+      "words": [
+        "Franciscains,"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "Man-donnet,"
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "lordo"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "exaratus",
+        "transmissus.''"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "Collutto"
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "Bemar-dum,",
+        "memoralia?"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "faciei"
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "quaedam"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "quotquot",
+        "collegit"
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "Con-formiate"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "mediae"
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 1195,
+      "words": [
+        "tino"
+      ]
+    },
+    {
+      "block": 1198,
+      "words": [
+        "Com-merciitm."
+      ]
+    },
+    {
+      "block": 1207,
+      "words": [
+        "Cozza-",
+        "Luzi:"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "d'Alenqjon,"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Litteraturund",
+        "An-fànge"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "acida",
+        "additis"
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "Gorres:"
+      ]
+    },
+    {
+      "block": 1221,
+      "words": [
+        "Romische"
+      ]
+    },
+    {
+      "block": 1223,
+      "words": [
+        "Bodleienne."
+      ]
+    },
+    {
+      "block": 1233,
+      "words": [
+        "Assise."
+      ]
+    },
+    {
+      "block": 1239,
+      "words": [
+        "erf"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Minorimi"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "Anale",
+        "eta"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "atur,"
+      ]
+    },
+    {
+      "block": 1254,
+      "words": [
+        "/^assar"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "F^amian's."
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "Uccleston.",
+        "d'Alencon."
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "Uac"
+      ]
+    },
+    {
+      "block": 1271,
+      "words": [
+        "Qaspary"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "LJague"
+      ]
+    },
+    {
+      "block": 1276,
+      "words": [
+        "Tacoba."
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "l8l..."
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "Miiller."
+      ]
+    },
+    {
+      "block": 1289,
+      "words": [
+        "f\\bedience.",
+        "Palaeographers'"
+      ]
+    },
+    {
+      "block": 1291,
+      "words": [
+        "Pecore",
+        "Ilo."
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "Daphael."
+      ]
+    },
+    {
+      "block": 1304,
+      "words": [
+        "HTancredi."
+      ]
+    },
+    {
+      "block": 1308,
+      "words": [
+        "Jbald",
+        "Alencon.",
+        "yaii"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "Tranci"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "Histoirc",
+      "reading": "Histoire"
+    },
+    {
+      "ocr": "xviu",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "exxxv",
+      "reading": "cxxxv"
+    },
+    {
+      "ocr": "suppositious",
+      "reading": "suppositions"
+    },
+    {
+      "ocr": "Zeitsclirift",
+      "reading": "Zeitschrift"
+    },
+    {
+      "ocr": "nder",
+      "reading": "rider"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "eart",
+      "reading": "cart"
+    },
+    {
+      "ocr": "Dain",
+      "reading": "Dan"
+    },
+    {
+      "ocr": "bonor",
+      "reading": "honor"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Deiim",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "amorig",
+      "reading": "among"
+    },
+    {
+      "ocr": "Brotliers",
+      "reading": "Brothers"
+    },
+    {
+      "ocr": "iust",
+      "reading": "lust"
+    },
+    {
+      "ocr": "Opiisc",
+      "reading": "Opusc"
+    },
+    {
+      "ocr": "fect",
+      "reading": "feet"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Vili",
+      "reading": "Viii"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "T^he",
+      "reading": "The"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "iiber",
+      "reading": "liber"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "logie",
+      "reading": "logic"
+    },
+    {
+      "ocr": "Franciscain",
+      "reading": "Franciscan"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    }
+  ],
+  "text": "data/texts/ia-writingsofsaintf00fran.txt",
+  "sha256": "cd65ac8b5765753f6a7b0a25c5ce8c7ec30107c312913a7bdfc61129c52ec5db",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Aegidius",
+    "Alenconiensis",
+    "Alessandri",
+    "Analekten",
+    "Appunti",
+    "Argomanez",
+    "Ascetica",
+    "Autografi",
+    "Barbere",
+    "Berthaumier",
+    "Bertol",
+    "Bibliografici",
+    "Bodl",
+    "Bollandiana",
+    "Bonaventurae",
+    "Bussbruderschaften",
+    "Calligrafia",
+    "Capistran",
+    "Chérancé",
+    "Civilta",
+    "Civiltà",
+    "Clarae",
+    "Clarissenordens",
+    "Codiculus",
+    "Completas",
+    "Conformitatum",
+    "Controversen",
+    "Cortone",
+    "Cozza-Luzi",
+    "Cranberry",
+    "Deacidified",
+    "Desclée",
+    "Dictorum",
+    "Donovan",
+    "Eccle",
+    "Edouard",
+    "Edouard's",
+    "Eduardus",
+    "Farignano",
+    "Fernandzin",
+    "Firmamenta",
+    "Floriano",
+    "Francescane",
+    "Francescani",
+    "Franciscaines",
+    "Franciscalem",
+    "Franciscanae",
+    "Franziskus",
+    "Germaniae",
+    "Giacoma",
+    "Goetz",
+    "Grisar",
+    "Guarnacci",
+    "Gubernatis",
+    "Guida",
+    "Guisia",
+    "Hagiographica",
+    "Hereneus",
+    "Herkless",
+    "Ildebrando",
+    "Innocenzo",
+    "Innsbruck",
+    "Inventario",
+    "Isbister",
+    "Isidorean",
+    "Jano",
+    "Junipero",
+    "Katholische",
+    "Kerval",
+    "Kirchengeschichte",
+    "Legendae",
+    "Legislationis",
+    "Lemberg",
+    "Lemm",
+    "Lemmens",
+    "Lempp",
+    "Lepitre",
+    "Liegnitz",
+    "Livorno",
+    "Lunghi",
+    "Luttich",
+    "Macdonell",
+    "Macdonnell",
+    "Mandonnet",
+    "Manuscrit",
+    "Mariano",
+    "Marson",
+    "Marsons",
+    "Martham",
+    "Maz",
+    "Metaurum",
+    "Minocchi",
+    "Munic",
+    "Municip",
+    "Novembre",
+    "Novembris",
+    "Nuovi",
+    "O'Shea",
+    "Ognissanti",
+    "Oldegeering",
+    "Oposcoli",
+    "Oposculi",
+    "Ortroy",
+    "Otiositas",
+    "Ottob",
+    "Oxide",
+    "Pancratii",
+    "Parmensis",
+    "Patristica",
+    "Patti",
+    "Piceni",
+    "Poètes",
+    "Praedicatio",
+    "PreservationTechnologies",
+    "Provincialis",
+    "Prudentibus",
+    "Quartalschrift",
+    "Quellen",
+    "Rebolledo",
+    "Regel",
+    "Rosetti",
+    "Révue",
+    "Saturnino",
+    "Schuler",
+    "Serafico",
+    "Serafini",
+    "Seraphicae",
+    "Studii",
+    "Suttina",
+    "Ternel",
+    "Tevere",
+    "Thomiste",
+    "Treio",
+    "Vallicellian",
+    "Wadingo",
+    "Wadingum",
+    "Warr",
+    "Wattenbach",
+    "Wynne",
+    "acceptius",
+    "activa",
+    "adies",
+    "admonitionibus",
+    "antepaen",
+    "appendice",
+    "audiebat",
+    "authentica",
+    "brin",
+    "codicum",
+    "coluntur",
+    "contemplativa",
+    "cronologia",
+    "crudo",
+    "denuo",
+    "dextr",
+    "editionem",
+    "emendata",
+    "eramus",
+    "eremitorium",
+    "exterioribus",
+    "facito",
+    "formarum",
+    "francescani",
+    "generibus",
+    "genuinity",
+    "identiques",
+    "idiomati",
+    "idiota",
+    "infusest",
+    "introrsus",
+    "latinorum",
+    "liturgicis",
+    "munic",
+    "nn",
+    "objurgations",
+    "occu",
+    "opuscule",
+    "opusculis",
+    "orans",
+    "partir",
+    "portarno",
+    "praedicationis",
+    "praemittenda",
+    "putabat",
+    "quaestionibus",
+    "redaction",
+    "residens",
+    "seduously",
+    "seraphica",
+    "signatur",
+    "thuswise",
+    "upgrowth",
+    "vestustus",
+    "volebant",
+    "Étude"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 52796,
+    "unknown": 191,
+    "readRate": 0.9964,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7385,
+      "tesseract": 147
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 71
+      },
+      "completeness": {
+        "ocr2Words": 51314,
+        "shortLeaves": [
+          26
+        ],
+        "leavesLostText": [
+          9,
+          26,
+          51,
+          55,
+          56,
+          57,
+          59,
+          87,
+          91,
+          248
+        ],
+        "leavesOutOfOrder": [
+          11,
+          214
+        ],
+        "outputWords": 52796,
+        "ratio": 1.0289,
+        "leavesMissingRuns": [
+          26
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 52796,
+        "unread": 191,
+        "readRate": 0.9964
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 52480,
+        "unread": 185,
+        "readByList": 0,
+        "readRate": 0.9965
+      },
+      "fr": {
+        "name": "French",
+        "words": 212,
+        "unread": 5,
+        "readByList": 24,
+        "readRate": 0.9764
+      },
+      "de": {
+        "name": "German",
+        "words": 67,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.9851
+      },
+      "it": {
+        "name": "Italian",
+        "words": 27,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 11,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      263
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 195,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D001: Philadelphia: The Dolphin Press, 1906; confirm on the title page"
+}

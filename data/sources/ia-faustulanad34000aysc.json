@@ -1,0 +1,2144 @@
+{
+  "id": "ia-faustulanad34000aysc",
+  "kind": "ocr-transcription",
+  "title": "Faustula",
+  "author": "John Ayscough",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "faustulanad34000aysc",
+      "url": "https://archive.org/details/faustulanad34000aysc",
+      "year": 1912,
+      "publisher": "New York: Cincinnati [etc.] Benziger brothers",
+      "ocr": "faustulanad34000aysc_djvu.xml",
+      "ocrSha256": "caf399a4d1e3301b372d05a513944cd4e3fc2d453d7382c1711ee54c741e5554",
+      "leaves": [
+        4,
+        437
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11473,
+          "tesseract": 587
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 132 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (587 of 12060 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 86647,
+  "unknownWords": 170,
+  "readRate": 0.998,
+  "flaggedBlocks": 155,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Yoll'x,^"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "fs"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "playwriter,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Cli\\Tis",
+        "Ucius"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "er-ent"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "mani-kin"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "half-hghts"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "vacuous,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "indeU-cacy"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "good-na-ture,"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Faus-tula,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Prasnestina"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Prseneste."
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "re-hgion"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "reh-gion",
+        "Faus-tuli"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Faus-tula's"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "good-tem-pered,\""
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Acihus"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Aeilii"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Domi-tiUa.\""
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "wide-niindedness"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "“I°m"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "dehber-ately,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Faus-tula",
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Faus-tula:"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "pupce,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "pupce"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "gi-eat"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "vou"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "FaustuHzes"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Faustu-lated:",
+        "Gla-brio"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Acihus"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Faus-tuli.\""
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Brazenbeard's.\""
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Civ-itella.\""
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "vari-ole"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "cheer-fuUy."
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "ahnost"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "re-hgion,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Acilia's"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Acilia's"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Clodia's",
+        "variolce"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "hke"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "AciHa's"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "\"Bihous",
+        "bihous.\""
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "bihous."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "eaecos"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Accia's"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "tliick-witted:"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Clodia's"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "variolce,"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "Tana-giiil,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "hght-headed,"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "unhur-"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "Clodia's"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Faus-tula.\""
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "Faus-tula's"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Faus-tula."
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "Faus-tuli"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "Tan-aguil"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "tan-tmms,"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "Faus-tula.\""
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "\"Yr."
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "oy",
+        "himsel"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Vestse."
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "Juturnge,"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Faus-tula,"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "Accia's"
+      ]
+    },
+    {
+      "block": 1022,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "^lax-ima;"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "vittce,",
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "Clo-dia's",
+        "Clo-dia,",
+        "wio"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "(Eco-noma,"
+      ]
+    },
+    {
+      "block": 1065,
+      "words": [
+        "suiiibulum",
+        "suffibulum."
+      ]
+    },
+    {
+      "block": 1074,
+      "words": [
+        "Oli-banum."
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "Penus"
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "peri-stylimn,"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "Pe-nus"
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "erent"
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "Mi-nucia"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "Scri-bonia,"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "Faus-tula's"
+      ]
+    },
+    {
+      "block": 1225,
+      "words": [
+        "Faus-tula's"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "Pis-cine"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "metalled"
+      ]
+    },
+    {
+      "block": 1236,
+      "words": [
+        "Vestse"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "Athanarie"
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "Domitia's"
+      ]
+    },
+    {
+      "block": 1324,
+      "words": [
+        "Faus-tula's"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "Calpuriiia",
+        "jNIilvia"
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "]\\Iaxima"
+      ]
+    },
+    {
+      "block": 1334,
+      "words": [
+        "plaustra,"
+      ]
+    },
+    {
+      "block": 1357,
+      "words": [
+        "Val-lerano."
+      ]
+    },
+    {
+      "block": 1365,
+      "words": [
+        "Vestse:"
+      ]
+    },
+    {
+      "block": 1375,
+      "words": [
+        "pinkish-wliite"
+      ]
+    },
+    {
+      "block": 1394,
+      "words": [
+        "I^au-rentina."
+      ]
+    },
+    {
+      "block": 1403,
+      "words": [
+        "^neas"
+      ]
+    },
+    {
+      "block": 1410,
+      "words": [
+        "Faus-tula.\""
+      ]
+    },
+    {
+      "block": 1425,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1426,
+      "words": [
+        "ge-nesta"
+      ]
+    },
+    {
+      "block": 1430,
+      "words": [
+        "Dom'na"
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1461,
+      "words": [
+        "\"sub-jeetus"
+      ]
+    },
+    {
+      "block": 1466,
+      "words": [
+        "Lauren-tina,"
+      ]
+    },
+    {
+      "block": 1473,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1481,
+      "words": [
+        "Ves-talis"
+      ]
+    },
+    {
+      "block": 1491,
+      "words": [
+        "Ves-talis"
+      ]
+    },
+    {
+      "block": 1502,
+      "words": [
+        "Camenge,"
+      ]
+    },
+    {
+      "block": 1509,
+      "words": [
+        "Gla-briones"
+      ]
+    },
+    {
+      "block": 1528,
+      "words": [
+        "Mompsocrene"
+      ]
+    },
+    {
+      "block": 1535,
+      "words": [
+        "\\\\dth",
+        "Teren-tianus,"
+      ]
+    },
+    {
+      "block": 1541,
+      "words": [
+        "Prgetorian"
+      ]
+    },
+    {
+      "block": 1548,
+      "words": [
+        "loneh-ness",
+        "Ves-talis"
+      ]
+    },
+    {
+      "block": 1550,
+      "words": [
+        "Sug-gestum"
+      ]
+    },
+    {
+      "block": 1551,
+      "words": [
+        "LoUia,"
+      ]
+    },
+    {
+      "block": 1573,
+      "words": [
+        "ab-sorbent"
+      ]
+    },
+    {
+      "block": 1597,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1617,
+      "words": [
+        "po-dimn"
+      ]
+    },
+    {
+      "block": 1626,
+      "words": [
+        "heai-t"
+      ]
+    },
+    {
+      "block": 1633,
+      "words": [
+        "Civi-tella,"
+      ]
+    },
+    {
+      "block": 1637,
+      "words": [
+        "sahitantr",
+        "Secu-tores,"
+      ]
+    },
+    {
+      "block": 1659,
+      "words": [
+        "Gla-briones,"
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "oner."
+      ]
+    },
+    {
+      "block": 1722,
+      "words": [
+        "Panda-taria.\""
+      ]
+    },
+    {
+      "block": 1744,
+      "words": [
+        "Sceler-atus"
+      ]
+    },
+    {
+      "block": 1768,
+      "words": [
+        "syl-labhng"
+      ]
+    },
+    {
+      "block": 1779,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1793,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1805,
+      "words": [
+        "noney"
+      ]
+    },
+    {
+      "block": 1819,
+      "words": [
+        "dehver-ance"
+      ]
+    },
+    {
+      "block": 1843,
+      "words": [
+        "'MeiTila"
+      ]
+    },
+    {
+      "block": 1848,
+      "words": [
+        "vou"
+      ]
+    },
+    {
+      "block": 1872,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1885,
+      "words": [
+        "Faus-tula."
+      ]
+    },
+    {
+      "block": 1888,
+      "words": [
+        "Faus-tula"
+      ]
+    },
+    {
+      "block": 1899,
+      "words": [
+        "bekiUed?\""
+      ]
+    },
+    {
+      "block": 1925,
+      "words": [
+        "Faus-tula.\""
+      ]
+    },
+    {
+      "block": 1930,
+      "words": [
+        "figin-e"
+      ]
+    },
+    {
+      "block": 1957,
+      "words": [
+        "hungi-y,"
+      ]
+    },
+    {
+      "block": 1965,
+      "words": [
+        "yel-lowish-black"
+      ]
+    },
+    {
+      "block": 2058,
+      "words": [
+        "Domnio's"
+      ]
+    },
+    {
+      "block": 2059,
+      "words": [
+        "Domnio's"
+      ]
+    }
+  ],
+  "corrections": 239,
+  "correctionList": [
+    {
+      "ocr": "observ^ing",
+      "reading": "observing"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "diebns",
+      "reading": "diebus"
+    },
+    {
+      "ocr": "dehberately",
+      "reading": "deliberately"
+    },
+    {
+      "ocr": "twihght",
+      "reading": "twilight"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "moonhght",
+      "reading": "moonlight"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "M^as",
+      "reading": "Mas"
+    },
+    {
+      "ocr": "wilhngness",
+      "reading": "willingness"
+    },
+    {
+      "ocr": "htter",
+      "reading": "litter"
+    },
+    {
+      "ocr": "Juhus",
+      "reading": "Julius"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "dishke",
+      "reading": "dislike"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "know^n",
+      "reading": "known"
+    },
+    {
+      "ocr": "fresli",
+      "reading": "fresh"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "cliild",
+      "reading": "child"
+    },
+    {
+      "ocr": "briUiant",
+      "reading": "brilliant"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "topies",
+      "reading": "topics"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "thejr",
+      "reading": "their"
+    },
+    {
+      "ocr": "himg",
+      "reading": "hung"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "shghtly",
+      "reading": "slightly"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "smihng",
+      "reading": "smiling"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "pohte",
+      "reading": "polite"
+    },
+    {
+      "ocr": "thorouglily",
+      "reading": "thoroughly"
+    },
+    {
+      "ocr": "eadi",
+      "reading": "cadi"
+    },
+    {
+      "ocr": "wliispering",
+      "reading": "whispering"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "dehghtful",
+      "reading": "delightful"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "extraordinaiy",
+      "reading": "extraordinary"
+    },
+    {
+      "ocr": "pecuhar",
+      "reading": "peculiar"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "gi^and",
+      "reading": "giand"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "plehs",
+      "reading": "plebs"
+    },
+    {
+      "ocr": "Comelius",
+      "reading": "Cornelius"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "rephed",
+      "reading": "replied"
+    },
+    {
+      "ocr": "hkes",
+      "reading": "likes"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ask^d.",
+      "reading": "askd."
+    },
+    {
+      "ocr": "tliinking",
+      "reading": "thinking"
+    },
+    {
+      "ocr": "smihng",
+      "reading": "smiling"
+    },
+    {
+      "ocr": "w^ord",
+      "reading": "word"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "comphmentary",
+      "reading": "complimentary"
+    },
+    {
+      "ocr": "ehild",
+      "reading": "child"
+    },
+    {
+      "ocr": "w^ell,",
+      "reading": "well,"
+    },
+    {
+      "ocr": "C^ecilia's",
+      "reading": "Cecilia's"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Comelius",
+      "reading": "Cornelius"
+    },
+    {
+      "ocr": "fasliionable",
+      "reading": "fashionable"
+    },
+    {
+      "ocr": "tned",
+      "reading": "tried"
+    },
+    {
+      "ocr": "cliivalrous",
+      "reading": "chivalrous"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "rhytlim",
+      "reading": "rhythm"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "hkely",
+      "reading": "likely"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "shghtly",
+      "reading": "slightly"
+    },
+    {
+      "ocr": "estabhshment",
+      "reading": "establishment"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "shpping",
+      "reading": "slipping"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hnen",
+      "reading": "linen"
+    },
+    {
+      "ocr": "w^ell,\"",
+      "reading": "well,\""
+    },
+    {
+      "ocr": "niothers",
+      "reading": "mothers"
+    },
+    {
+      "ocr": "Commimion",
+      "reading": "Communion"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "sunhght",
+      "reading": "sunlight"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "intelhgence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "starthng",
+      "reading": "startling"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dowiy",
+      "reading": "dowry"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "ow^n",
+      "reading": "own"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "w^onder",
+      "reading": "wonder"
+    },
+    {
+      "ocr": "hberated",
+      "reading": "liberated"
+    },
+    {
+      "ocr": "ahve",
+      "reading": "alive"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "Atnum",
+      "reading": "Atrium"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "briUiance",
+      "reading": "brilliance"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "cui^ed",
+      "reading": "cuied"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "Flavins",
+      "reading": "Flavius"
+    },
+    {
+      "ocr": "observ^ance",
+      "reading": "observance"
+    },
+    {
+      "ocr": "observ^ed",
+      "reading": "observed"
+    },
+    {
+      "ocr": "WiUing",
+      "reading": "Willing"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "dehcacy",
+      "reading": "delicacy"
+    },
+    {
+      "ocr": "vaiying",
+      "reading": "varying"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "cliill",
+      "reading": "chill"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "w^ho",
+      "reading": "who"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "loveher",
+      "reading": "lovelier"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "basihca",
+      "reading": "basilica"
+    },
+    {
+      "ocr": "seeT",
+      "reading": "secT"
+    },
+    {
+      "ocr": "bhndfold",
+      "reading": "blindfold"
+    },
+    {
+      "ocr": "bhnding",
+      "reading": "blinding"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j^ou",
+      "reading": "jou"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "serv^e",
+      "reading": "serve"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "hstened",
+      "reading": "listened"
+    },
+    {
+      "ocr": "tliird",
+      "reading": "third"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "shghtly",
+      "reading": "slightly"
+    },
+    {
+      "ocr": "mahce",
+      "reading": "malice"
+    },
+    {
+      "ocr": "w^hen",
+      "reading": "when"
+    },
+    {
+      "ocr": "Flavins",
+      "reading": "Flavius"
+    },
+    {
+      "ocr": "ruhng",
+      "reading": "ruling"
+    },
+    {
+      "ocr": "Juhan",
+      "reading": "Julian"
+    },
+    {
+      "ocr": "pohtical",
+      "reading": "political"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "TuUius",
+      "reading": "Tullius"
+    },
+    {
+      "ocr": "strolhng",
+      "reading": "strolling"
+    },
+    {
+      "ocr": "tw^o",
+      "reading": "two"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "Juhan's",
+      "reading": "Julian's"
+    },
+    {
+      "ocr": "pohcy",
+      "reading": "policy"
+    },
+    {
+      "ocr": "Chnstians",
+      "reading": "Christians"
+    },
+    {
+      "ocr": "dwelhng",
+      "reading": "dwelling"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "searcliing",
+      "reading": "searching"
+    },
+    {
+      "ocr": "wliisper",
+      "reading": "whisper"
+    },
+    {
+      "ocr": "earher",
+      "reading": "earlier"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "dishke",
+      "reading": "dislike"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "hstening",
+      "reading": "listening"
+    },
+    {
+      "ocr": "sunht",
+      "reading": "sunlit"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "resen^e.",
+      "reading": "resene."
+    },
+    {
+      "ocr": "snarhng",
+      "reading": "snarling"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "dehberately",
+      "reading": "deliberately"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "kiUed",
+      "reading": "killed"
+    },
+    {
+      "ocr": "Vest^e.",
+      "reading": "Veste."
+    },
+    {
+      "ocr": "gi^ant",
+      "reading": "giant"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "obhged",
+      "reading": "obliged"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "moonhght",
+      "reading": "moonlight"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "heai",
+      "reading": "heal"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "hfting",
+      "reading": "lifting"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "unavaihng",
+      "reading": "unavailing"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "trembhng",
+      "reading": "trembling"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "bhnd",
+      "reading": "blind"
+    },
+    {
+      "ocr": "hves",
+      "reading": "lives"
+    },
+    {
+      "ocr": "w^hispered,",
+      "reading": "whispered,"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    },
+    {
+      "ocr": "beliind",
+      "reading": "behind"
+    },
+    {
+      "ocr": "liiding",
+      "reading": "hiding"
+    }
+  ],
+  "text": "data/texts/ia-faustulanad34000aysc.txt",
+  "sha256": "3839d3292bdda54e0699e45881f41c570d2aa1b1ced3c0456d68662c3290e268",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abyssus",
+    "Accia",
+    "Acilia",
+    "Acilii",
+    "Acilius",
+    "Albanum",
+    "Albius",
+    "Archivium",
+    "Arenatus",
+    "Arimlustrium",
+    "Arretium",
+    "Aventinum",
+    "Boarium",
+    "Calidianus",
+    "Chelone",
+    "Civitella",
+    "Civitellum",
+    "Clodia",
+    "Collina",
+    "Consuelo",
+    "Didia",
+    "Dirce",
+    "Dom'ne",
+    "Domitia",
+    "Domna",
+    "Domnio",
+    "Donus",
+    "Enina",
+    "Euselia",
+    "Faustula",
+    "Faustula's",
+    "Faustule",
+    "Faustuli",
+    "Gabii",
+    "Galle",
+    "Gallicanum",
+    "Glabrio",
+    "Glabriones",
+    "Glenconner",
+    "Hernicans",
+    "Hurdcott",
+    "Laurentina",
+    "Laurestina",
+    "Livia",
+    "Livius",
+    "Lollia",
+    "Lupercal",
+    "Macellum",
+    "Maltro",
+    "Maltro's",
+    "Marotz",
+    "Maximi",
+    "Melampa",
+    "Melilla",
+    "Memorice",
+    "Olibanum",
+    "Paterno",
+    "Pedana",
+    "Pelasgi",
+    "Placida",
+    "Plantilla",
+    "Plotina",
+    "Pompa",
+    "Prosit",
+    "Publicius",
+    "Pullinus",
+    "Redempti",
+    "Redemptor",
+    "Sceleratus",
+    "Scribonia",
+    "Suggestum",
+    "Sulpitia",
+    "Tacita",
+    "Tanaguil",
+    "Terentianus",
+    "Tibullus",
+    "Tullia",
+    "Tuscus",
+    "Vacua",
+    "Vestalia",
+    "Vestalis",
+    "Volscians",
+    "Winterbourne",
+    "assailable",
+    "brotherless",
+    "catenatas",
+    "catenatos",
+    "catenis",
+    "cicala",
+    "conscienceless",
+    "cratella",
+    "croupy",
+    "crumpling",
+    "feverous",
+    "fillip",
+    "flattish",
+    "footfall",
+    "fractis",
+    "gala",
+    "harelip",
+    "illicita",
+    "kittenish",
+    "malarious",
+    "marshmallow",
+    "monkeyish",
+    "morituri",
+    "mow",
+    "mumble",
+    "mumbled",
+    "pedagoga",
+    "playtime",
+    "podagra",
+    "podium",
+    "poof",
+    "porthyra",
+    "puling",
+    "rancid",
+    "rancorous",
+    "sermonum",
+    "shallowish",
+    "sisterless",
+    "stola",
+    "tablinium",
+    "talbrium",
+    "toadied",
+    "toadies",
+    "toady",
+    "toadying",
+    "velarium",
+    "weazened",
+    "whimpered",
+    "wintriness"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 86647,
+    "unknown": 170,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11473,
+      "tesseract": 587
+    },
+    "scripts": {
+      "latin": {
+        "words": 86647,
+        "unread": 170,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 86684,
+        "unread": 170,
+        "readByList": 0,
+        "readRate": 0.998
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      4,
+      437
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 132,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 42,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  }
+}

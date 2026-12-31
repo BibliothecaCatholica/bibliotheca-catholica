@@ -1,0 +1,1652 @@
+{
+  "id": "ia-goldenlegendlive00jaco",
+  "kind": "ocr-transcription",
+  "title": "The Golden Legend: Lives of the Saints (Caxton)",
+  "author": "Jacobus de Voragine, tr. William Caxton",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "goldenlegendlive00jaco",
+      "url": "https://archive.org/details/goldenlegendlive00jaco",
+      "year": 1914,
+      "publisher": "Cambridge : at the University Press",
+      "ocr": "goldenlegendlive00jaco_djvu.xml",
+      "ocrSha256": "2eb8a1c30f9e276b2d02d3df548da27dac3b119049204870530ada13b7d958b9",
+      "leaves": [
+        2,
+        317
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9852,
+          "tesseract": 135
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 491 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (135 of 9987 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 87615,
+  "unknownWords": 198,
+  "readRate": 0.9977,
+  "flaggedBlocks": 127,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Tombay",
+        "'SokEO:"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "^iti^"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "/afmary)...."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "tradi-"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Gc/l-den"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Encyclopedie"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Phrygius.1"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "^neas"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "stepdame",
+        "lickerous",
+        "submised"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "thenafter"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "maleurte",
+        "weeneth",
+        "emplaister,"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "HIrcanians"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "erve",
+        "j^^j"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "whon,,,.,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "';^onduct",
+        "yere"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "ri&T"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "j^^j£",
+        "glaives",
+        "shadowous"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "fye?",
+        "TherJm:"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "purvey"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "vitaille"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "minished"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "ApoUyn."
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "doubtous"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "pyoUe,",
+        "pyoUes."
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "beatedst"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "empeshments"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "confitemur,'"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "yland",
+        "yland,",
+        "yland",
+        "yland",
+        "yland",
+        "yland"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "purvey",
+        "vitailled",
+        "yland"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "purvey-ance",
+        "yland,",
+        "yland"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "afeared",
+        "yland,",
+        "yland",
+        "yland"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "yland",
+        "vitailled",
+        "yland",
+        "forlaboured;",
+        "purvey-ance",
+        "yland",
+        "yland",
+        "purvey"
+      ],
+      "n": 12
+    },
+    {
+      "block": 179,
+      "words": [
+        "yland,",
+        "yland"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "yland",
+        "yland"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "noy"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "yland,",
+        "yland",
+        "viand",
+        "yland"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "apperceive"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "cseli"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "receivedst"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "cove-tise:"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "meseemeth"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "pur-veyance"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "purvey"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "taillage"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "anker"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "^^ourisheth"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "horting",
+        "bondship"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Cene"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "acception",
+        "parisshens.",
+        "lechery,"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "travailled"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "dolour,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "accompts,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "convalesced",
+        "appliked"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "un-nethe",
+        "substantious"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "puni-tion",
+        "orthon"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "cove-tise"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "benew-rely",
+        "resplendisseth"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "andwasentending"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "fraudelous"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "engendereth"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "dissimuled",
+        "quarel"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "chittering"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "escried"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "beweeping",
+        "embrac^t",
+        "wtars"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "behoveful."
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "souvenance"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "obeissant",
+        "ginnes"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "wyste"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "sacrificabo"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "submised"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Sabsean"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "admirandse",
+        "patientiae"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Takhti-",
+        "Bahi."
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "sacve."
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "cngin]"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "sourded"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "mecreants,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "uneadig."
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Clodovaeus"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Tof"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "euphonia"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "pej"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Pelopon-nesus"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Nicsea"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "vitaille.\"",
+        "victualia"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "regalimen."
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "carrefour,"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "\"Tirvojaap",
+        "fxer",
+        "elprjvrjs",
+        "virvov."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "empecher,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "csmulatione:"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "lectionem",
+        "arbitrans,",
+        "exercitatior"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "exercitatior"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "impediretuv."
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Raptatus"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "\"gr3rppe"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "^lla."
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "well-authenti-cated"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "povt-hors):"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "parishens"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "servientem."
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "mechant):"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "mechoir"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "sM^or="
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "hame"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "anguriwn.",
+        "beneurous"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "malheureitx."
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "forsennato,"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "scsculum."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "xapti/",
+        "eldevai."
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "hedu"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "ahsolvere."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "sus,"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "maisniee,",
+        "mansionaia,",
+        "mansio"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "capire;"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Lcstabitur"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "arniis."
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "enhghten-ment,"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Semblably"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "fruagh,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "qu'avez"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Cax-tonian"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Jorgensen,"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "sugary"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "lav",
+        "lav"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "appH-cation"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "gadryd",
+        "mynerye",
+        "sacrefyse",
+        "whan",
+        "mer-uayUis",
+        "alvghte",
+        "whan",
+        "cryyng"
+      ],
+      "n": 9
+    },
+    {
+      "block": 694,
+      "words": [
+        "^OE^S^"
+      ]
+    }
+  ],
+  "corrections": 48,
+  "correctionList": [
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "BoUandist",
+      "reading": "Bollandist"
+    },
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "hovvbeit",
+      "reading": "howbeit"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "offtimes",
+      "reading": "ofttimes"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "w^hom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "w^hite",
+      "reading": "white"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "w^ould",
+      "reading": "would"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "vvas",
+      "reading": "was"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "earher",
+      "reading": "earlier"
+    },
+    {
+      "ocr": "famihar",
+      "reading": "familiar"
+    },
+    {
+      "ocr": "pecuharly",
+      "reading": "peculiarly"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "homihes",
+      "reading": "homilies"
+    },
+    {
+      "ocr": "supphed",
+      "reading": "supplied"
+    },
+    {
+      "ocr": "Enghshmen",
+      "reading": "Englishmen"
+    },
+    {
+      "ocr": "lona",
+      "reading": "iona"
+    },
+    {
+      "ocr": "earher",
+      "reading": "earlier"
+    },
+    {
+      "ocr": "famihar",
+      "reading": "familiar"
+    },
+    {
+      "ocr": "kail",
+      "reading": "kal"
+    },
+    {
+      "ocr": "hturgical",
+      "reading": "liturgical"
+    },
+    {
+      "ocr": "behefs",
+      "reading": "beliefs"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "quahties",
+      "reading": "qualities"
+    },
+    {
+      "ocr": "beheving",
+      "reading": "believing"
+    },
+    {
+      "ocr": "lona",
+      "reading": "iona"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "frivohties",
+      "reading": "frivolities"
+    },
+    {
+      "ocr": "cleanhness",
+      "reading": "cleanliness"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "reahzed",
+      "reading": "realized"
+    },
+    {
+      "ocr": "hteral",
+      "reading": "literal"
+    }
+  ],
+  "text": "data/texts/ia-goldenlegendlive00jaco.txt",
+  "sha256": "0344378f16b8b2a9e78023d4512272fc67bbf9006e77eea05d9e054d66fc81d6",
+  "checked": "2026-12-31",
+  "verifiedWords": [
+    "Abbanes",
+    "Adeliza",
+    "Adonay",
+    "Alane",
+    "Alipius",
+    "Almarye",
+    "Alphage",
+    "Amerant",
+    "Amurath",
+    "Anakim",
+    "Andrien",
+    "Appolyn",
+    "Aquense",
+    "Arleberg",
+    "Awter",
+    "Baluchistan",
+    "Banhenic",
+    "Barham",
+    "Beckett",
+    "Benedic",
+    "Benet",
+    "Berlue",
+    "Beryne",
+    "Bildad",
+    "Bisena",
+    "Bonacho",
+    "Brandani",
+    "Brightwold",
+    "Brito",
+    "Bruham",
+    "Canaanee",
+    "Carisius",
+    "Carnarvonshire",
+    "Cassiam",
+    "Caxtonian",
+    "Celion",
+    "Cene-Thursday",
+    "Chartre",
+    "Chlodwig",
+    "Christine",
+    "Clynnog-vawr",
+    "Cornustibii",
+    "Cradok",
+    "Cysteaus",
+    "Dagarus",
+    "Diesque",
+    "Doran",
+    "Easterday",
+    "Edmond",
+    "Eirinn",
+    "Elerius",
+    "Eliphas",
+    "Eliude",
+    "Emorissa",
+    "Essen",
+    "Eufemia",
+    "Exercitia",
+    "Eygle",
+    "Fabricus",
+    "Faustius",
+    "Ffynnon",
+    "Fitzureson",
+    "Fontenaye",
+    "Fossanuova",
+    "Fossenew",
+    "Frontone",
+    "Frontonius",
+    "Giacopo",
+    "Gilbertines",
+    "Gondophernes",
+    "Grewe",
+    "Guduphara",
+    "Guenevra",
+    "Gundoferus",
+    "Gwenffrewi",
+    "Gwitherin",
+    "Habitacle",
+    "Hardicanute",
+    "Harfager",
+    "Hostence",
+    "Hostience",
+    "Hulin",
+    "Illaries",
+    "Jape",
+    "Jasconye",
+    "Johane",
+    "Laetabitur",
+    "Leofric",
+    "Liberalium",
+    "Litterarum",
+    "MARUZEN-KABUSHIKI-KAISHA",
+    "Maeldune",
+    "Marcilla",
+    "Mascarati",
+    "Mervok",
+    "Metamorphoses",
+    "Michell",
+    "Migdone",
+    "Migdonia",
+    "Mirea",
+    "Mod",
+    "Morea",
+    "Morville",
+    "Mouvalt",
+    "Mylapore",
+    "Natalie",
+    "Norham",
+    "Nyste",
+    "Oxenford",
+    "Petrogoricke",
+    "Poetrie",
+    "Poissy",
+    "Poncian",
+    "Pounteney",
+    "Powis",
+    "Punjaub",
+    "Rampini",
+    "Recuyel",
+    "Remesiana",
+    "Remy",
+    "Rogier",
+    "Royalmont",
+    "Rumsey",
+    "Sabea",
+    "Sauts",
+    "Scriptoria",
+    "Shere-Thursday",
+    "Shuhite",
+    "Silvia",
+    "Stangate",
+    "Stanney",
+    "Steven",
+    "Stigand",
+    "Sudaries",
+    "Surget",
+    "Syntice",
+    "Tarascona",
+    "Tarasconus",
+    "Temanite",
+    "Teuythe",
+    "Theodistus",
+    "Theonia",
+    "Tiberina",
+    "Tofore",
+    "Tosti",
+    "Tripartita",
+    "Truffe",
+    "Trygvier",
+    "Ugolinus",
+    "Ursyn",
+    "Uz",
+    "Victorin",
+    "Victualia",
+    "Weenest",
+    "Whilis",
+    "Wilwin",
+    "Woodstock",
+    "Wytheriacus",
+    "Wyzewa",
+    "Yves",
+    "Zophar",
+    "absentum",
+    "abysm",
+    "achauffed",
+    "admonested",
+    "admonestments",
+    "adsaltus",
+    "aeghwaer",
+    "afeard",
+    "affluing",
+    "aidant",
+    "amarvelled",
+    "amendeth",
+    "ankers",
+    "anthum",
+    "apaid",
+    "appaired",
+    "appeached",
+    "apperceived",
+    "appoynted",
+    "araged",
+    "arbalaste",
+    "areasoned",
+    "arow",
+    "ascribable",
+    "aspre",
+    "assemblid",
+    "assieged",
+    "assoil",
+    "atouchment",
+    "attaynte",
+    "attemper",
+    "auaryce",
+    "avowry",
+    "ayer",
+    "barehead",
+    "beadsmen",
+    "bedemen",
+    "beforetime",
+    "behighest",
+    "beneurely",
+    "bereiten",
+    "beweep",
+    "bienheureusement",
+    "bienheureux",
+    "binnacle",
+    "bonam",
+    "botch",
+    "brenne",
+    "brethern",
+    "carefox",
+    "carfoukes",
+    "carfox",
+    "celyer",
+    "cenacle",
+    "centenarians",
+    "centime",
+    "chartre",
+    "chevissed",
+    "chidden",
+    "chittered",
+    "christien",
+    "coacted",
+    "columbe",
+    "convanquished",
+    "convenable",
+    "couetyse",
+    "couthe",
+    "covetise",
+    "covetises",
+    "cuire",
+    "cursednesses",
+    "damnato",
+    "dampné",
+    "danegeld",
+    "debonair",
+    "debonairly",
+    "debonairty",
+    "decanonizing",
+    "defendedst",
+    "defoul",
+    "defouling",
+    "delices",
+    "demened",
+    "despitously",
+    "desputed",
+    "destrained",
+    "disattemperately",
+    "dispend",
+    "dispended",
+    "disponas",
+    "distuli",
+    "doctrinable",
+    "dolven",
+    "dortoirs",
+    "eculee",
+    "emperice's",
+    "empesh",
+    "empeshed",
+    "emprinted",
+    "encheson",
+    "encyclopedic",
+    "endoctrined",
+    "enluminator",
+    "enlumine",
+    "enlumined",
+    "enlumineth",
+    "enseign",
+    "enseigned",
+    "enseignments",
+    "ententively",
+    "entraylles",
+    "enveigled",
+    "eripi",
+    "esperance",
+    "esprised",
+    "estrained",
+    "eurous",
+    "evangiles",
+    "facound",
+    "farforth",
+    "feastful",
+    "feigntise",
+    "felonously",
+    "fewe",
+    "follily",
+    "fontstone",
+    "forcené",
+    "fordo",
+    "foreby",
+    "foreclaws",
+    "foredo",
+    "foregrown",
+    "forsenery",
+    "forthon",
+    "foule",
+    "founden",
+    "fraitour",
+    "froisser",
+    "frusshed",
+    "frustum",
+    "furring",
+    "fyre",
+    "fyrste",
+    "garnish",
+    "gebed",
+    "gentem",
+    "gladlier",
+    "glaive",
+    "governail",
+    "gratulatory",
+    "gree",
+    "grees",
+    "grekes",
+    "grete",
+    "grewe",
+    "gryppe",
+    "gyder",
+    "habitacle",
+    "happed",
+    "happeth",
+    "haue",
+    "hehlen",
+    "helan",
+    "hele",
+    "helpedst",
+    "herberge",
+    "herthought",
+    "heureux",
+    "hithe",
+    "horriblest",
+    "houseful",
+    "hyt",
+    "impedicare",
+    "impetre",
+    "impetred",
+    "importable",
+    "ingeniosus",
+    "intersalued",
+    "japper",
+    "jubeas",
+    "kale",
+    "kepe",
+    "kinred",
+    "laidure",
+    "lassen",
+    "lavas",
+    "lectio",
+    "legendarium",
+    "lightlier",
+    "likeneth",
+    "maleurous",
+    "malleus",
+    "malte",
+    "mantlet",
+    "martir",
+    "masnada",
+    "meedful",
+    "meiny",
+    "menacest",
+    "mercer",
+    "meruaylle",
+    "minish",
+    "ministerium",
+    "miscreance",
+    "misericorde",
+    "missay",
+    "modius",
+    "muid",
+    "multipliers",
+    "myracle",
+    "myschaunte",
+    "namest",
+    "navire",
+    "nomini",
+    "notorily",
+    "notory",
+    "noverit",
+    "numerari",
+    "nyste",
+    "offre",
+    "oftimes",
+    "ongles",
+    "owhere",
+    "owneth",
+    "palmier",
+    "papalty",
+    "parements",
+    "parochiani",
+    "paroissiens",
+    "pecunies",
+    "perdurable",
+    "perdurably",
+    "permanable",
+    "pesant",
+    "platte",
+    "portesse",
+    "praisest",
+    "preest",
+    "privities",
+    "provincialate",
+    "purveyance",
+    "purveyed",
+    "pyte",
+    "quadrifurcus",
+    "quarfox",
+    "quaternum",
+    "quenchid",
+    "raught",
+    "rechaufe",
+    "rehearseth",
+    "releved",
+    "renomee",
+    "reny",
+    "repetendum",
+    "reprised",
+    "requirest",
+    "resembleth",
+    "restoredst",
+    "retainest",
+    "rhino",
+    "rivage",
+    "rodere",
+    "royame",
+    "ruthfully",
+    "sacre",
+    "sacrefyce",
+    "sautes",
+    "scabby",
+    "scapulary",
+    "scurvies",
+    "seculorum",
+    "semblable",
+    "semblably",
+    "semblant",
+    "siffled",
+    "signacle",
+    "slayn",
+    "soillier",
+    "sourdre",
+    "spincoppes",
+    "stithie",
+    "submittere",
+    "sudaria",
+    "sudaries",
+    "suffocate",
+    "suffretous",
+    "swynke",
+    "syluer",
+    "syntactical",
+    "tache",
+    "tarryest",
+    "thereagainst",
+    "thereas",
+    "therwyth",
+    "theyr",
+    "through-shotten",
+    "throughpierced",
+    "to-frusshed",
+    "tofore",
+    "toke",
+    "totumque",
+    "tourbe",
+    "troians",
+    "truands",
+    "truffes",
+    "truffle",
+    "tyme",
+    "ung",
+    "unnethe",
+    "unsainting",
+    "upholsterers",
+    "vetitam",
+    "vitailles",
+    "vnto",
+    "voluntarie",
+    "voluptuosities",
+    "vpon",
+    "vulgata",
+    "vyce",
+    "vyces",
+    "wakest",
+    "washen",
+    "weenest",
+    "weighest",
+    "wherof",
+    "withinforth",
+    "withoutforth",
+    "wortes",
+    "wyth",
+    "yf"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 87615,
+    "unknown": 198,
+    "readRate": 0.9977,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9852,
+      "tesseract": 135
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 56
+      },
+      "completeness": {
+        "ocr2Words": 87500,
+        "shortLeaves": [],
+        "leavesLostText": [
+          47,
+          269
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 87615,
+        "ratio": 1.0013,
+        "leavesMissingRuns": [
+          269
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 87615,
+        "unread": 198,
+        "readRate": 0.9977
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 87598,
+        "unread": 197,
+        "readByList": 0,
+        "readRate": 0.9978
+      },
+      "la": {
+        "name": "Latin",
+        "words": 20,
+        "unread": 1,
+        "readByList": 5,
+        "readRate": 0.95
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      317
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 491,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-31"
+  },
+  "note": "backlog bl-D342: Cambridge: at the University Press, 1914; confirm on the title page"
+}

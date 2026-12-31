@@ -219,7 +219,8 @@ PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'l
 
 
 def painting_item(p):
-    return ('<li id="' + E(p['id']) + '"><a href="' + E(p['href']) + '">' + E(p['used']) + '</a>: <cite>' + E(p['title']) + '</cite>, ' + E(p['artist'])
+    alias = '<span id="art-home"></span>' if p['id'] == 'home-engraving' else ''
+    return ('<li id="' + E(p['id']) + '">' + alias + '<a href="' + E(p['href']) + '">' + E(p['used']) + '</a>: <cite>' + E(p['title']) + '</cite>, ' + E(p['artist'])
             + ', ' + E(p['date']) + '. ' + E(p['museum']) + '. ' + E(p['license'])
             + (' <a href="' + E(p['source']) + '" target="_blank" rel="noopener">Source</a>.' if p.get('source') else '')
             + (' ' + E(p['note']) if p.get('note') else '') + '</li>')

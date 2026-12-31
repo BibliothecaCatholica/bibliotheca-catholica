@@ -419,7 +419,7 @@ function onPanelClick(ev){
  if(k==='txt')return download(R.w.id+'-notes.txt',notesToText(R.w,R.e,R.items,location.origin+'/'+R.base),'text/plain');
  if(k==='backup')return download('bibliotheca-catholica-reader-backup-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(collectBackup(),null,1),'application/json');
  var it=R.items.find(function(x){return x.id===id});if(!it)return;
- if(k==='go'){if(it.s===R.page){var m=R.article.querySelector('mark[data-id="'+id+'"]');if(m){if(matchMedia('(max-width:760px)').matches)hidePanel(false);flash(m)}}else{try{sessionStorage.setItem('bc-hl-focus',id)}catch(err){}if(matchMedia('(max-width:760px)').matches)UI.panelOpen=false;location.hash=R.base+'/'+it.s}}
+ if(k==='go'){if(it.s===R.page){var m=R.article.querySelector('mark[data-id="'+id+'"]');if(m){hidePanel(false);flash(m)}}else{try{sessionStorage.setItem('bc-hl-focus',id)}catch(err){}hidePanel(false);location.hash=R.base+'/'+it.s}}
  else if(k==='edit')editItem(id);
  else if(k==='del'){R.items=R.items.filter(function(x){return x.id!==id});persist();paintAll();refreshPanel();announce('Highlight deleted.');var f=UI.panel.querySelector('.np-item button')||UI.panel.querySelector('#np-h');f.focus()}
  else if(k==='save'||k==='cancel'){if(k==='save'){it.n=li.querySelector('textarea').value.trim();var c=li.querySelector('input[name="np-c"]:checked');if(c)it.c=c.value;it.ut=Date.now();persist();paintAll();announce('Note saved.')}refreshPanel();var again=UI.panel.querySelector('.np-item[data-id="'+id+'"] button[data-np="edit"]');if(again)again.focus()}

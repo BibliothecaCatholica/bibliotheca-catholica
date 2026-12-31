@@ -3382,3 +3382,13 @@ main:has(.cd-landing){padding-top:0}
   .notfound-ways{line-height:2.4}
   .notfound-ways a{display:inline-flex;align-items:center;min-height:40px}
 }
+
+/* Site audit #27: Academic front-matter hides spine crease; readable dark-mode click-to-match highlights; keep apostrophe span highlighted */
+@media(min-width:721px){
+  .reading-text.academic>:not(.la-line):not(.la-has):not(.la-title):not(.acad-head):not(.acad-pad):not(.rt-cols){position:relative;z-index:1;background:var(--card);margin-block:0;padding-block:.28em}
+}
+.reading-text .cm.cm-on+.tq{background:color-mix(in srgb,var(--gold2) 42%,transparent)}
+.reading-text .cm.cm-on.cm-soft+.tq{background:color-mix(in srgb,var(--gold2) 16%,transparent);text-decoration:underline dashed color-mix(in srgb,var(--gold-ink) 60%,transparent);text-underline-offset:.25em}
+[data-theme=dark] .reading-text.cm-ready .cm:hover{background:rgba(244,213,138,.16)}
+[data-theme=dark] .reading-text .cm.cm-on,[data-theme=dark] .reading-text .cm.cm-on+.tq{background:rgba(244,213,138,.28);color:inherit}
+[data-theme=dark] .reading-text .cm.cm-on.cm-soft,[data-theme=dark] .reading-text .cm.cm-on.cm-soft+.tq{background:rgba(244,213,138,.18);text-decoration:underline dashed rgba(244,213,138,.88);text-underline-offset:.25em}

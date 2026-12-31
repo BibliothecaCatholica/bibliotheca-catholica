@@ -92,6 +92,7 @@ function wrapElement(el,raw,items){
   var ds=map[it.s],de=map[it.e];
   if(ds==null||de==null||de<=ds)return;
   nodes.forEach(function(t){
+   if(t.node.parentNode&&t.node.parentNode.closest&&t.node.parentNode.closest('.tqs,.us'))return;
    var a=Math.max(ds,t.start),b=Math.min(de,t.end);
    if(b>a)jobs.push({node:t.node,a:a-t.start,b:b-t.start,k:it.k});
   });

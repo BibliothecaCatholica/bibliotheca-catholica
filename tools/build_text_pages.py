@@ -336,7 +336,6 @@ PART_D={
     'dolorous-passion-emmerich':{'about':'Our edition, transcribed from the scan of the 1862 Burns and Lambert printing: sixty-six chapters in nine meditations, with the preface and introductions.'},
     'sinners-guide':{'about':'Our edition, transcribed from the scan of the 1885 Boston printing: forty-eight chapters.'},
     'marcus-aurelius-meditations':{'about':"George Long's translation: twelve books of the Emperor's private notes, with Long's sketch of his life and his essay on his philosophy."},
-    'pellico-my-prisons':{'about':"Thomas Roscoe's translation, in the 1886 Cassell's National Library printing, in 99 numbered chapters. Roscoe's notes are numbered in braces and gathered after the last chapter, as Gutenberg prints them."},
     'plays-of-roswitha':{'about':"Christopher St. John's 1923 translation of the six plays, with Cardinal Gasquet's introduction, the translator's critical preface, Roswitha's own prefaces, and a note on acting them."},
     'summa-contra-gentiles-book-1':{'about':"Our edition, transcribed from the scan of the 1924 Burns Oates & Washbourne printing: the translator's preface and the book's one hundred and two chapters (LI and LII are printed as one)."},
     'visits-to-the-most-holy-sacrament':{'about':'Our edition, transcribed from the scan of the New York printing of about 1870: the visits to the Blessed Sacrament and to the Blessed Virgin for each day of the month, with the acts, rules for communion, weekday meditations and the method of hearing Mass.'},

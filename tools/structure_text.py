@@ -306,8 +306,6 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('sinners-guide', 'ia-sinnersguide00luis'),
                   # auto_map draft (December 30, 2026): Meditations (pg-15877), 12 parts.
                   ('marcus-aurelius-meditations', 'pg-15877'),
-                  # auto_map draft (December 30, 2026): My Ten Years' Imprisonment (pg-2792), 99 parts.
-                  ('pellico-my-prisons', 'pg-2792'),
                   ('plays-of-roswitha', 'pg-59770'),
                   # auto_map draft (December 30, 2026): Summa Contra Gentiles, Book I (ia-summacontragenti01thomuoft), 101 parts.
                   ('summa-contra-gentiles-book-1', 'ia-summacontragenti01thomuoft'),

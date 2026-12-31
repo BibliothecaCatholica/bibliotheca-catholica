@@ -57,7 +57,9 @@ class RitesData(unittest.TestCase):
             for k in FIELDS:
                 if (r.get(k) or {}).get('unv'):
                     self.assertTrue(any(u.startswith(r['id']+':') for u in D['unverified']),(r['id'],k))
-                    self.assertIn('class="rites-unv"',J['pages'][r['id']]['html'],r['id'])
+                    # December 30, 2026 (owner): never show a visitor a claim we have not verified; the fact is left out, not tagged
+                    self.assertNotIn('class="rites-unv"',J['pages'][r['id']]['html'],r['id'])
+                    self.assertNotIn(r[k]['v'],J['pages'][r['id']]['html'].replace('&#x27;',"'"),(r['id'],k))
     def test_no_population_numbers(self):
         sh=json.loads(R('data/rites-src/rites-map-shading.json'))
         self.assertNotIn('population_estimates',sh);self.assertNotIn('population_policy',sh);self.assertNotIn('population',json.dumps(sh['layers']))
@@ -126,7 +128,8 @@ class RitesPages(unittest.TestCase):
             self.assertIn('"@type":"BreadcrumbList"',s)
         self.assertEqual(len(titles),34);self.assertEqual(len(descs),34)
     def test_app_description_is_the_lede(self):
-        for k,pg in J['pages'].items():self.assertIn('<p class="lede">'+RP.E(pg['desc'])+'</p>',pg['html'],k)
+        # December 30, 2026: the visible lede is one short sentence; the longer description stays in the page's meta description only
+        for k,pg in J['pages'].items():self.assertEqual(pg['html'].count('<p class="lede">'),1,k);self.assertTrue(120<=len(pg['desc'])<=160,k)
     def test_resources_carry_rights_status(self):
         n=0
         for r in D['records']:

@@ -78,7 +78,7 @@ test('#34: Scripture verse numbers carry id="vN" anchors and cite.js exposes cop
   assert.equal(typeof cite.copyVerse, 'function');
   if (fs.existsSync('work/book-of-genesis-douay-rheims/ch/01-chapter-1/index.html')) {
     const g = fs.readFileSync('work/book-of-genesis-douay-rheims/ch/01-chapter-1/index.html', 'utf8');
-    assert.ok(g.includes('<span id="v26" class="vn">26</span>'));
+    assert.ok(g.includes('<span class="vn" id="v26">26</span>'));
   }
 });
 

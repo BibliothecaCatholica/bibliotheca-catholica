@@ -32,7 +32,7 @@ def main():
     def centre(y,t,f,fill):
         w=d.textlength(t,font=f);d.text(((W-w)/2,y),t,font=f,fill=fill)
     centre(250,'Bibliotheca Catholica',title,CREAM)
-    centre(365,'a library of libraries',sub,GOLD)
+    centre(365,'free to read, free to keep',sub,GOLD)
     d.line([(W/2-160,430),(W/2+160,430)],fill=GOLD,width=2)
     centre(455,'Catholic authors, Scripture, the Magisterium, and free reading editions',small,CREAM)
     centre(505,'bibliothecacatholica.com',small,GOLD)

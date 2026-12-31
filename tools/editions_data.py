@@ -52,7 +52,7 @@ dict(id='summa',t='Summa Theologiae',a='St. Thomas Aquinas',aid='thomas-aquinas'
   P('Latin–English','The Aquinas Institute bilingual Summa','Aquinas Institute / Emmaus Academic','aquinasinst','','Facing Latin and English in hardcover volumes; check aquinasinstitute.org for the set.'),
   P('Where to start','Peter Kreeft, A Summa of the Summa','Ignatius Press','ignatius','9780898703009','The essential philosophical articles with Kreeft’s footnotes: the best way in.')],
  alt='Edward Feser’s Aquinas: A Beginner’s Guide (Oneworld) is the clearest introduction to Thomas’s thought.',
- free=[['New Advent (Dominican translation)',NA+'summa/'],['Corpus Thomisticum (Latin)','https://www.corpusthomisticum.org/'],['isidore.co Aquinas collection','https://isidore.co/aquinas/']]),
+ free=[['New Advent (Dominican translation)',NA+'summa/'],['Corpus Thomisticum (Latin)','https://www.corpusthomisticum.org/']]),
 dict(id='rule',t='The Rule of St. Benedict',a='St. Benedict of Nursia',aid='benedict-of-nursia',cat='Spiritual Classics',orig='c. 530',
  why='The rule that formed Western monasticism and, through it, Europe.',
  picks=[P('Best overall','RB 1980, ed. Timothy Fry, OSB','Liturgical Press','liturgical','9780814612729','The standard English text, short and clear.')],
@@ -123,10 +123,6 @@ dict(id='caussade',t='Abandonment to Divine Providence',a='Jean-Pierre de Caussa
  picks=[P('Budget','Dover edition','Dover','dover','9780486464268','Complete and inexpensive older translation.')],
  alt='Kitty Muggeridge’s The Sacrament of the Present Moment is a beloved free rendering.',
  free=[['Gutenberg',G+'52057']]),
-dict(id='presence',t='The Practice of the Presence of God',a='Brother Lawrence',aid='brother-lawrence',cat='Spiritual Classics',orig='1692',
- why='A Carmelite lay brother on finding God among the pots and pans.',
- picks=[P('Budget','Dover edition','Dover','dover','9780486844985','Short, cheap, and complete.')],alt='',
- free=[['CCEL',CC+'lawrence/practice'],['Gutenberg',G+'5657']]),
 dict(id='littleflowers',t='The Little Flowers of St. Francis',a='Anonymous (Fioretti)',aid='francis-of-assisi',cat='Saints’ Lives',orig='14th c.',
  why='Legends and sayings of Francis and his first companions.',
  picks=[P('Best overall','Raphael Brown','Image / Doubleday','image','9780385075442','Complete, with the Considerations on the Stigmata.')],alt='',
@@ -339,7 +335,7 @@ WORK_IDS = {
  'confessions':['confessions'], 'rule':['rule-of-benedict'],
  'imitation':['imitation-of-christ'], 'storysoul':['story-of-a-soul'],
  'julian':['revelations-divine-love'], 'caussade':['abandonment'],
- 'presence':['practice-presence'], 'pensees':['pensees'],
+ 'pensees':['pensees'],
  'apologia':['apologia'], 'grammar':['grammar-assent'],
  'development':['development-doctrine'], 'idea':['idea-university'],
  'orthodoxy':['orthodoxy'], 'everlasting':['everlasting-man'],
@@ -385,9 +381,7 @@ for work in W:
 
 # Additional free reading editions verified during the collection audit.
 for work in W:
-    if work['id'] == 'spiritualcombat':
-        work['free'] = [('EPUB edition: St. Isidore library', 'https://isidore.co/calibre/legacy/book/8123/CalibreLibrary')]
-    elif work['id'] == 'truedevotion':
+    if work['id'] == 'truedevotion':
         work['free'] = [('Read PDF: Montfort Missionaries', 'https://www.montfort.org/content/uploads/pdf/PDF_EN_26_1.pdf')]
     elif work['id'] == 'bible':
         work['free'].append(('Knox Bible: New Advent', 'https://www.newadvent.org/bible/'))

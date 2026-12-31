@@ -10,12 +10,8 @@
   "bodyStart": 5,
   "bodyEnd": 1189
  },
- "source": "chapter map (tools/text_pages.py), 65 chapters",
+ "source": "chapter map (tools/text_pages.py), 64 chapters",
  "blocks": [
-  {
-   "block": 116,
-   "role": "chapter"
-  },
   {
    "block": 131,
    "role": "chapter"
@@ -573,19 +569,15 @@
    "role": "heading"
   },
   {
-   "block": 1161,
+   "block": 1160,
    "role": "chapter"
+  },
+  {
+   "block": 1161,
+   "role": "heading"
   }
  ],
  "chapters": [
-  {
-   "num": "1",
-   "title": "Appendix (1)",
-   "heading": 116,
-   "start": 117,
-   "end": 130,
-   "words": 1248
-  },
   {
    "num": "I",
    "title": "On True and Solid Devotion",
@@ -884,7 +876,7 @@
   },
   {
    "num": "XXXVIII",
-   "title": "On These Words of Psalm Lxxii",
+   "title": "On These Words of Psalm LXXII",
    "heading": 740,
    "start": 742,
    "end": 756,
@@ -1076,7 +1068,7 @@
   },
   {
    "num": "LXII",
-   "title": "On the Words of Psalm Viii",
+   "title": "On the Words of Psalm VIII",
    "heading": 1133,
    "start": 1135,
    "end": 1148,
@@ -1087,13 +1079,13 @@
    "title": "On Entire Abandonment",
    "heading": 1149,
    "start": 1151,
-   "end": 1160,
-   "words": 1336
+   "end": 1159,
+   "words": 1335
   },
   {
-   "num": "65",
-   "title": "Appendix (65)",
-   "heading": 1161,
+   "num": "64",
+   "title": "Appendix",
+   "heading": 1160,
    "start": 1162,
    "end": 1189,
    "words": 3396
@@ -1103,7 +1095,7 @@
  "formatting": null,
  "gate": {
   "mode": "map",
-  "headings": 65,
+  "headings": 64,
   "wordChanges": 0,
   "passed": true
  }

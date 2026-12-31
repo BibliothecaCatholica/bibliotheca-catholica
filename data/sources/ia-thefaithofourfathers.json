@@ -1,0 +1,1189 @@
+{
+  "id": "ia-thefaithofourfathers",
+  "kind": "ocr-transcription",
+  "title": "The Faith of Our Fathers",
+  "author": "James Gibbons",
+  "rights": "Public domain in the USA. First published 1876; the scanned printing is the 110th edition, with no printing year (revised 1917).",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheFaithOfOurFathers",
+      "url": "https://archive.org/details/TheFaithOfOurFathers",
+      "year": 1917,
+      "publisher": "Baltimore, Md., John Murphy Co",
+      "ocr": "TheFaithOfOurFathers_djvu.xml",
+      "ocrSha256": "5e1efa1a5703927cc131a2fec2c690be38d78844fd5ca9f1b10a3e75a033703c",
+      "leaves": [
+        0,
+        381
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13804,
+          "tesseract": 189
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (189 of 13993 lines). The scanner's \"Digitized by Google\" stamp was dropped on 302 lines and cut from 9 lines that had other text (dropScanStamps).",
+  "words": 119173,
+  "unknownWords": 183,
+  "readRate": 0.9985,
+  "flaggedBlocks": 137,
+  "flagged": [
+    {
+      "block": 27,
+      "words": [
+        "Oceanica"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Marchena",
+        "Perez"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Foxe"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "vilified"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "corrode"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "concentre"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Scupoli"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Foxe's",
+        "Foxe"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Zuinglius",
+        "propagandism"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Zuinglius"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Apologet"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "affix",
+        "Ultramontane"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Oceanica",
+        "Mossul"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "drumbeat"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Eisleben"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "tabular"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Benj",
+        "Benijah",
+        "Gillett",
+        "Meth",
+        "Stilwell",
+        "Timberman",
+        "Krebs",
+        "Schmucker"
+      ],
+      "n": 10
+    },
+    {
+      "block": 336,
+      "words": [
+        "contestants"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Praescrip"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Zuinglius",
+        "Gustavus"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "vehis"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Millerites"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Guttenberg",
+        "Wittenberg"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "bookstore"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "appointee"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Celidonius"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Cyrrhus"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Congressional"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Eskill"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Aeternus"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Soverign"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "inerrability"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "adjudication"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "stormproof"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "merous"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "Isauricus"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "Astolphus"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "temporality"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "aggrandize"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "depised"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "eventuality",
+        "plebiscitum",
+        "Piedmontese",
+        "plebiscitum"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Savona"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "gloating"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Papae"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "ordinat"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Potomac"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "Potomac"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Qur"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "judgeship"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "Systema"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "Smet"
+      ]
+    },
+    {
+      "block": 1048,
+      "words": [
+        "Lexington"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Taney",
+        "Taney"
+      ]
+    },
+    {
+      "block": 1074,
+      "words": [
+        "Taney"
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "Monogam"
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "Doom'd",
+        "purg'd"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "Slote",
+        "Mooney"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Rivington's",
+        "Masten"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "formularizes"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Becanus",
+        "Becanus"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "Becanus"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "Potomac"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Chesapeake"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "Bozman",
+        "McSherry"
+      ]
+    },
+    {
+      "block": 1179,
+      "words": [
+        "taxables"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "Proprietaries"
+      ]
+    },
+    {
+      "block": 1186,
+      "words": [
+        "abhorrency"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Carrollton",
+        "Pulaski"
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "Plock"
+      ]
+    },
+    {
+      "block": 1209,
+      "words": [
+        "Mermillod"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Ledochowski"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "trammelled"
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "Spalding"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "subsidy"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "scapegoat"
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Seckendorf"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "proscriptive"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Llorente",
+        "Llorente"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "Ranke"
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "Communidades"
+      ]
+    },
+    {
+      "block": 1259,
+      "words": [
+        "Caranza"
+      ]
+    },
+    {
+      "block": 1261,
+      "words": [
+        "Ranke"
+      ]
+    },
+    {
+      "block": 1271,
+      "words": [
+        "Coligny",
+        "Coligny"
+      ]
+    },
+    {
+      "block": 1272,
+      "words": [
+        "Coligny"
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "Ranke"
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "cation"
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "Fidus"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "Fidum"
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "Catechuman"
+      ]
+    },
+    {
+      "block": 1386,
+      "words": [
+        "Mys"
+      ]
+    },
+    {
+      "block": 1439,
+      "words": [
+        "touchest"
+      ]
+    },
+    {
+      "block": 1456,
+      "words": [
+        "consec",
+        "Systema"
+      ]
+    },
+    {
+      "block": 1469,
+      "words": [
+        "Alzog's",
+        "Denziger",
+        "Rit"
+      ]
+    },
+    {
+      "block": 1474,
+      "words": [
+        "Calixtines"
+      ]
+    },
+    {
+      "block": 1492,
+      "words": [
+        "Oceanica"
+      ]
+    },
+    {
+      "block": 1493,
+      "words": [
+        "Missach"
+      ]
+    },
+    {
+      "block": 1511,
+      "words": [
+        "edifies"
+      ]
+    },
+    {
+      "block": 1604,
+      "words": [
+        "vilified"
+      ]
+    },
+    {
+      "block": 1628,
+      "words": [
+        "Pharoah"
+      ]
+    },
+    {
+      "block": 1631,
+      "words": [
+        "cenacle"
+      ]
+    },
+    {
+      "block": 1643,
+      "words": [
+        "absolutioin"
+      ]
+    },
+    {
+      "block": 1649,
+      "words": [
+        "ccxxix",
+        "cclxxxviii"
+      ]
+    },
+    {
+      "block": 1657,
+      "words": [
+        "cccxcii"
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "Sacerdotio"
+      ]
+    },
+    {
+      "block": 1671,
+      "words": [
+        "Capt",
+        "Babyl"
+      ]
+    },
+    {
+      "block": 1682,
+      "words": [
+        "Grueber"
+      ]
+    },
+    {
+      "block": 1710,
+      "words": [
+        "Grueber",
+        "Hambridge"
+      ]
+    },
+    {
+      "block": 1712,
+      "words": [
+        "Grueber",
+        "Grueber"
+      ]
+    },
+    {
+      "block": 1713,
+      "words": [
+        "Grueber",
+        "Grueber"
+      ]
+    },
+    {
+      "block": 1731,
+      "words": [
+        "Pharfar"
+      ]
+    },
+    {
+      "block": 1735,
+      "words": [
+        "Lyman",
+        "Wilmington",
+        "Ogdensburg"
+      ]
+    },
+    {
+      "block": 1740,
+      "words": [
+        "Systema",
+        "Remarques",
+        "l'Olympe"
+      ]
+    },
+    {
+      "block": 1756,
+      "words": [
+        "pense"
+      ]
+    },
+    {
+      "block": 1768,
+      "words": [
+        "illegitimacy",
+        "Hobart"
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "illegitimacy"
+      ]
+    },
+    {
+      "block": 1774,
+      "words": [
+        "illegitimacy"
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "Wurtemburg"
+      ]
+    },
+    {
+      "block": 1793,
+      "words": [
+        "Scotman"
+      ]
+    },
+    {
+      "block": 1794,
+      "words": [
+        "illegitimacy",
+        "illegitimacy"
+      ]
+    },
+    {
+      "block": 1795,
+      "words": [
+        "tabular",
+        "illegitimacy"
+      ]
+    },
+    {
+      "block": 1796,
+      "words": [
+        "Protestantized"
+      ]
+    },
+    {
+      "block": 1831,
+      "words": [
+        "Tetzel"
+      ]
+    },
+    {
+      "block": 1846,
+      "words": [
+        "Decentum"
+      ]
+    },
+    {
+      "block": 1850,
+      "words": [
+        "Systema",
+        "Captiv",
+        "Babyl"
+      ]
+    },
+    {
+      "block": 1861,
+      "words": [
+        "Delaware"
+      ]
+    },
+    {
+      "block": 1895,
+      "words": [
+        "malpractice"
+      ]
+    },
+    {
+      "block": 1916,
+      "words": [
+        "contintent"
+      ]
+    },
+    {
+      "block": 1926,
+      "words": [
+        "Pammach"
+      ]
+    },
+    {
+      "block": 1934,
+      "words": [
+        "hymeneal"
+      ]
+    },
+    {
+      "block": 1941,
+      "words": [
+        "uxoriously"
+      ]
+    },
+    {
+      "block": 1951,
+      "words": [
+        "Perfector"
+      ]
+    },
+    {
+      "block": 1953,
+      "words": [
+        "deranges"
+      ]
+    },
+    {
+      "block": 1960,
+      "words": [
+        "matrimonii"
+      ]
+    },
+    {
+      "block": 1970,
+      "words": [
+        "forseen"
+      ]
+    },
+    {
+      "block": 1976,
+      "words": [
+        "Karlstadt"
+      ]
+    },
+    {
+      "block": 1979,
+      "words": [
+        "Cyclop"
+      ]
+    },
+    {
+      "block": 1982,
+      "words": [
+        "Connecticut",
+        "Connecticut"
+      ]
+    }
+  ],
+  "corrections": 42,
+  "correctionList": [
+    {
+      "ocr": "hrow",
+      "reading": "brow"
+    },
+    {
+      "ocr": "dwellcth",
+      "reading": "dwelleth"
+    },
+    {
+      "ocr": "hearcth",
+      "reading": "heareth"
+    },
+    {
+      "ocr": "Lukc",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "tics",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Albcrtus",
+      "reading": "Albertus"
+    },
+    {
+      "ocr": "Dcut",
+      "reading": "Deut"
+    },
+    {
+      "ocr": "Tcrtullian",
+      "reading": "Tertullian"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "Irenacus",
+      "reading": "Irenaeus"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Dcut",
+      "reading": "Deut"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "triu",
+      "reading": "trin"
+    },
+    {
+      "ocr": "phant",
+      "reading": "pliant"
+    },
+    {
+      "ocr": "Sixtu",
+      "reading": "Sixth"
+    },
+    {
+      "ocr": "Bibliothcca",
+      "reading": "Bibliotheca"
+    },
+    {
+      "ocr": "mcthinks",
+      "reading": "methinks"
+    },
+    {
+      "ocr": "Ecclcs",
+      "reading": "Eccles"
+    },
+    {
+      "ocr": "Lukc",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "Angclo",
+      "reading": "Angelo"
+    },
+    {
+      "ocr": "Euscb",
+      "reading": "Euseb"
+    },
+    {
+      "ocr": "tists",
+      "reading": "fists"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "Ezcch",
+      "reading": "Ezech"
+    },
+    {
+      "ocr": "drinkcth",
+      "reading": "drinketh"
+    },
+    {
+      "ocr": "profitcth",
+      "reading": "profiteth"
+    },
+    {
+      "ocr": "Lukc",
+      "reading": "Luke"
+    },
+    {
+      "ocr": "Brcv",
+      "reading": "Brev"
+    },
+    {
+      "ocr": "Ecclcs",
+      "reading": "Eccles"
+    },
+    {
+      "ocr": "exxxii",
+      "reading": "cxxxii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Honi",
+      "reading": "Hom"
+    },
+    {
+      "ocr": "Vandcrbilt",
+      "reading": "Vanderbilt"
+    },
+    {
+      "ocr": "Lcvit",
+      "reading": "Levit"
+    },
+    {
+      "ocr": "Thcol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "Cathoiic",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    }
+  ],
+  "text": "data/texts/ia-thefaithofourfathers.txt",
+  "sha256": "b9582898f2b558c43538971c48d7ad73e9cdb04a4793365e86d58617863ecf98",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 119173,
+    "unknown": 183,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13804,
+      "tesseract": 189
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 49
+      },
+      "completeness": {
+        "ocr2Words": 122138,
+        "shortLeaves": [],
+        "leavesLostText": [
+          39,
+          81,
+          89,
+          152,
+          161,
+          165,
+          200,
+          243,
+          281,
+          299,
+          333,
+          348,
+          353,
+          354
+        ],
+        "leavesOutOfOrder": [
+          183,
+          328
+        ],
+        "outputWords": 123356,
+        "ratio": 1.01,
+        "leavesMissingRuns": [
+          243
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 123356,
+        "unread": 271,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 123356,
+        "unread": 271,
+        "readByList": 0,
+        "readRate": 0.9978
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      381
+    ],
+    "scanStamps": {
+      "linesDropped": 302,
+      "cutFromLines": [
+        "IX Digitized by GooqIc",
+        "99 Digitized by G00gle",
+        "Ill Digitized by",
+        "■ Chap. XX. Digitized by GoOgk",
+        "173 Digitized by G00gle",
+        "2 ?)|itized byGoOQle",
+        "Digitized by VjOVJv ISL",
+        "r Digitized by GOOgl(?",
+        "r ^ Digitized by VjOOQIC"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "backlog bl-D010: Baltimore: John Murphy, 1917; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-thefaithofourfathers.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-thefaithofourfathers.notes.md"
+  },
+  "firstPublicationYear": 1876
+}

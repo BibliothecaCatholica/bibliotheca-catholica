@@ -113,7 +113,7 @@ def main():
     A={'note':'Normalized alias -> saint id. Built by tools/build_saints.py; exact keys only, no fuzzy matching. Keys in collisions map to several saints and are shown as "Did you mean...".','aliases':table,'collisions':coll}
     (ROOT/'data/saints-aliases.json').write_text(json.dumps(A,ensure_ascii=False,indent=1,sort_keys=True)+'\n')
     # compact browser copy: drop fields the UI does not need (sources stay)
-    rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'novels':D.get('novels',[]),'aliases':table,'collisions':coll}
+    rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'novels':D.get('novels',[]),'aliases':table,'collisions':coll,'wall':json.loads((ROOT/'data/saints-wall.json').read_text())['tiles']}
     # prayer cards (tools/prayer_cards.py): validated here, and the fields the in-app saint pages draw are copied in
     import prayer_cards
     libw={w['id']:w for w in json.loads((ROOT/'data/library.json').read_text())['works']}

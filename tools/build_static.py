@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,forgotten_paintings,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import classics_page,museum_editions,prayer_cards,forgotten_paintings,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 import canon_anchors
@@ -23,13 +23,14 @@ import council_intro
 import council_subjects
 from lang_codes import lang_attr
 import edition_credit
+import saints_wall
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
 # Profiles we can verify belong to the project: the GitHub organization (this repo) and
 # X (@BiblioCatholica), whose profile links back to bibliothecacatholica.com (checked 2026-11-03).
 SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com']
-HOME_TITLE='Bibliotheca Catholica · a library of libraries'
-HOME_DESC='A free Catholic reading room and curated resource index. Read classic texts online, compare editions, and explore saints, Church documents, and source texts.'
+HOME_TITLE='Bibliotheca Catholica · a free Catholic library'
+HOME_DESC='A free Catholic library: our own editions of classic books to read and keep, the saints, prayers and Church teaching. Free, with no ads, open to everyone.'
 DESC_MIN,DESC_MAX=120,160
 def fit(parts,extra=(),hi=DESC_MAX,lo=150):
     """Join sentences into a meta description of at most `hi` characters: the core `parts` first, then
@@ -59,8 +60,8 @@ def oxford(xs):
 INTRO={
  'library':'This is the reading room of Bibliotheca Catholica. Each work below opens a page with its source editions, translators, and rights notes; works marked “Read here” can be read on this site, with contents, search, highlights, and notes saved in your browser.',
  'authors':'Browse Catholic authors in chronological order, from the Apostolic Fathers to contemporary writers. Each name opens an author page with dates, a short biography, the author’s works online, and any editions in the reading room. Use the search box at the top to find an author or a title quickly.',
- 'doctors':'The Church has named these saints Doctors of the Church for the eminence of their teaching and the holiness of their lives. Each name opens the author page, with dates, a short biography, and links to read their works free online.',
- 'timeline':'The timeline places saints and Catholic writers by century, so you can see who wrote when and follow each name to its author page and reading editions.',
+ 'doctors':'The Church has named these saints Doctors of the Church for the eminence of their teaching and the holiness of their lives.',
+ 'timeline':'Saints and Catholic writers by century.',
  'editions':'Each guide below answers one question: which edition or translation of a Catholic classic to read. Guides list the recommended translations, free editions, and print copies, with a short note on why each pick is recommended.',
  'reading':'Reading lists are curated paths through the library. Pick a list, start with its first book, and follow the links to edition guides and free texts.',
  'saints':'This guide lists every saint in the pilot collection, with feast days labelled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
@@ -83,14 +84,13 @@ SECTIONS={
  'doctors':('Doctors of the Church','The Doctors of the Church, with their principal works and where to read them free online.'),
  'timeline':('Timeline of Saints & Writers','Saints and Catholic writers through the centuries, linked to their writings, biographies, reading editions, and sources.'),
  'scripture':('Sacred Scripture','Bibles in English, Latin, and the original languages; commentaries ancient and modern; daily readings.'),
- 'magisterium':('Church Documents','Catechisms, ecumenical councils, papal encyclicals, canon law, and doctrinal documents, straight from the source.'),
+ 'magisterium':('Church Documents','The Church\u2019s teaching in her own words: four teachings, the councils, and the documents we host.'),
  'resources':('Resources','The few places we send you for what we do not keep: the day’s readings and the Hours, a parish near you, the official texts of the Church, and the great libraries we copy from.'),
  'prayers':('Prayers & Devotions','The common prayers of the Church, the Rosary, the saint of the day, and the prayers of the saints, kept on this site.'),
  'rare':('Rare & Obscure','Rare and lesser-known Catholic books and manuscripts that are freely available online.'),
  'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and reading plans, free to reuse.'),
  'support':('Support the Library','How to support Bibliotheca Catholica, an independent, ad-free index of Catholic sources.'),
  'editions':('Editions & Translations','Read a free edition, compare translations, or choose a print copy of the Catholic classics, with EPUB options and recommended picks.'),
- 'reading':('Reading Lists','Curated Catholic reading lists: start here, a path for each liturgical season, apologetics, spiritual classics, fiction, philosophy, and Church history.'),
  'saints':('Saints & Hagiography','A sourced guide to 185 saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'),
 }
 # --- Saints & Hagiography (v15): see docs/SAINTS.md ---------------------------------------------
@@ -320,7 +320,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'authorArt':{k:site_copy.author_art_figure(k) for k in site_copy.author_art_all()},'pageArt':dict({k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},**{'plate-'+k:site_copy.season_plate(k) for k in site_copy.SEASON_PLATE},**{k:'' for k in site_copy.PLAIN_BAND}),'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'classics':classics_page.head()+classics_page.shelf(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'authorArt':{k:site_copy.author_art_figure(k) for k in site_copy.author_art_all()},'pageArt':dict({k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},**{'plate-'+k:site_copy.season_plate(k) for k in site_copy.SEASON_PLATE},**{k:'' for k in site_copy.PLAIN_BAND}),'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -355,7 +355,7 @@ def plan_day_html(d):
       '<div class="pd-foot"><a class="btn" href="/'+E(d['href'])+'" data-rights="public_domain_us" title="'+E(d['yearEvidence'])+'">Read day '+str(d['day'])+'</a><span class="pd-print-link">bibliothecacatholica.com/'+E(d['href'])+'</span></div>'
       '</li>')
 def plan_html(P):
-    return (crumb_html(('Reading Lists','reading/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
+    return (crumb_html(('The reading room','library/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
       '<ol class="plan-days">'+''.join(plan_day_html(d) for d in P['days'])+'</ol>'
       '<p class="small plan-foot">Every reading opens in the on-site reader at the start of the passage. The editions are public domain in the United States ('+a('/rights/','how rights are determined')+'). '+a('/reading/','All reading lists')+'.</p>'+(site_copy.advent_closeout()+site_copy.newsletter_box()+site_copy.novena_card() if P['id']=='advent-2026' else study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=P['t'])))
 def list_item_title(i,gid,libw):
@@ -554,11 +554,23 @@ def verse_run(html):
     hit=VERSE_P.findall(html)
     if len(plain)<6 or len(hit)<len(plain)*0.8: return html
     seen=set()
-    def _sub(m):
-        v=m.group(2);vid=''
-        if v not in seen:seen.add(v);vid=' id="v'+v+'"'
-        return '<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span'+vid+' class="vn">'+v+'</span> '+m.group(3)+'</span>'
-    return VERSE_P.sub(_sub,html)
+    def one(m):
+        v=m.group(2);vid='';
+        if v not in seen:seen.add(v);vid=' id="v'+v+'"'  # a verse link (/work/<book>/ch/<chapter>/#v26) lands on its verse; the first of a number only
+        return '<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn"'+vid+'>'+v+'</span> '+m.group(3)+'</span>'
+    return VERSE_P.sub(one,html)
+def page_check_text(e):
+    """One plain line from a recorded page check (edition.pageCheck: pages read in full, words in them, slips found).
+    Only where a real check is recorded; the read score is never used. Mirror: pageCheckLine() in scripts/library.js."""
+    c=e.get('pageCheck')
+    if not c or not c.get('words'):return ''
+    pct=round((1-c['slips']/c['words'])*100,2)
+    return ('Page check: '+str(c['pages'])+' pages read in full against the scan, '+str(c['slips'])+(' slip' if c['slips']==1 else ' slips')
+            +' in '+format(c['words'],',')+' words ('+format(pct,'.2f')+'% right). Not a full proofread.')
+def page_check_html(e):
+    t=page_check_text(e)
+    return '<br><span class="ed-check small">'+E(t)+'</span>' if t else ''
+
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -870,9 +882,8 @@ def reading_actions(w,PE,pd):
              for x in w['editions'] if x.get('text') and not x.get('retired') and EPUBS.get(x['id'],{}).get('part')] if e and EPUBS.get(e['id'],{}).get('part') else None
     download=('<p>'+('<br>'.join(by_part)+'<br>' if by_part else ' · '.join(dl)+(' · ' if e and e['id'] in EPUBS else ''))+(a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
-    library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library',True)+'</p>'
     buy=PE['works'][w['id']]['html'].replace('<h2>Buy in print</h2>','') if w['id'] in PE['works'] else ''
-    rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
+    rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Buy in print',buy)+'</ul>'
     if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>',''
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
     names=[n for n,v in (('Listen',listen),('download',download),('print copies',buy)) if v]  # the heading names only what is offered, as in work() in scripts/library.js
@@ -1075,7 +1086,6 @@ def main():
     def work_related(w):
         r=[]
         for ed in guides_for.get(w['id'],[]):r.append('Edition guide: '+a('/editions/'+ed['id']+'/',ed['t']))
-        for L in lists_for.get(w['id'],[]):r.append('Reading list: '+a('/reading/'+L['id']+'/',L['t']))
         for x in saints_for.get(w['id'],[]):
             h=s_href(x)
             if h!='/author/'+str(w.get('authorId'))+'/':r.append(('Author page: ' if h.startswith('/author/') else 'Saint: ')+a(h,x['name']))
@@ -1098,7 +1108,7 @@ def main():
     SUMMA=summa_pages(out,lib) if (ROOT/'data/summa.json').exists() else None
     SUMMA_ED={P['edition']:P for P in (SUMMA['parts'] if SUMMA else [])}
     for w in lib['works']:
-        ed_li=lambda e:'<li>'+E(credits_page.display_label(e))+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here')+(' · '+a('/summa/'+SUMMA_ED[e['id']]['slug']+'/','Questions & articles') if e['id'] in SUMMA_ED else '') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>'
+        ed_li=lambda e:'<li>'+E(credits_page.display_label(e))+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here')+(' · '+a('/summa/'+SUMMA_ED[e['id']]['slug']+'/','Questions & articles') if e['id'] in SUMMA_ED else '') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+page_check_html(e)+'</li>'
         live_eds=[e for e in w['editions'] if not e.get('retired')];ret_eds=[e for e in w['editions'] if e.get('retired')]
         eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier '+('edition' if len(ret_eds)==1 else 'editions')+', kept for reference</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')
@@ -1179,7 +1189,6 @@ def main():
         if ed.get('aid') in auth_ids:r.append('Author: '+a('/author/'+ed['aid']+'/',ed.get('a') or ed['aid']))
         for wid in ed.get('workIds') or []:
             if wid in libw:r.append('In the reading room: '+a('/work/'+wid+'/',libw[wid]['title']))
-        for L in list_guides.get(ed['id'],[]):r.append('Reading list: '+a('/reading/'+L['id']+'/',L['t']))
         return ('<h2>Related</h2><ul>'+''.join('<li>'+x+'</li>' for x in r)+'</ul>') if r else ''
     def ed_read_here(ed):
         """Our own hosted copy first (mirrors guideCopies() in app.js): workIds and hostedIds works with a text, or the Scripture shelf."""
@@ -1198,7 +1207,7 @@ def main():
         body=crumb_html(('Editions & Translations','editions/'),(ed['t'],''))+body
         md=fit(['Which edition of '+ed['t']+(' by '+ed['a'] if ed.get('a') else '')+' to read:',ed.get('why','').rstrip('.')+'.'],(('Recommended translations, free texts, and print copies.','Translations, free texts, and print copies.','Translations compared.'),('Compare translations at Bibliotheca Catholica.','At Bibliotheca Catholica.')))
         out['editions/'+ed['id']]=(ed['t']+': Editions & Translations · Bibliotheca Catholica',md,body,[crumbs(('Editions & Translations','editions/'),(ed['t'],'editions/'+ed['id']+'/'))])
-    for L in guide['lists']:
+    for L in []:  # Reading Lists left on December 30, 2026: the strongest are shelves in the Reading Room (data/library.json "guided"); old addresses redirect (_redirects)
         items=''.join('<li>'+list_item_title(i,gid,libw)+(': '+E(i['b']) if i.get('b') else '')+'</li>' for i in L['items'])
         if L.get('season'):
             # Reading paths for the liturgical seasons (tools/seasonal_paths.py, docs/READING-GUIDES.md): hosted texts in a suggested
@@ -1218,7 +1227,7 @@ def main():
         out['reading/'+L['id']]=(L['t']+' · Reading Lists · Bibliotheca Catholica',md,crumb_html(('Reading Lists','reading/'),(L['t'],''))+body,[crumbs(('Reading Lists','reading/'),(L['t'],'reading/'+L['id']+'/'))])
     # v20 dated reading plans (data/reading-plans.json from tools/build_reading_plans.py); see docs/READING-GUIDES.md
     for P in plans:
-        out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('Reading Lists','reading/'),(P['t'],'reading/'+P['id']+'/'))])
+        out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('The reading room','library/'),(P['t'],'reading/'+P['id']+'/'))])
     SAINT_ART=json.loads((ROOT/'data/saints-art.json').read_text())
     for x in saints:
         if x['tier']==1 and x['id'] not in SAINT_ART:continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
@@ -1242,7 +1251,7 @@ def main():
         for md in SC.ALL_DAYS:
             t,dc,body,CAL_N[md]=SC.day_page(md,SC.merged_day(md,CAL,saints,s_href),a)
             out['saints/calendar/'+md]=(t,fit([dc,'One list of the saints kept on this day, with short facts and a note where calendars disagree.'],DESC_EXTRA),crumb_html(('Saints & Hagiography','saints/'),(SC.fmt_day(md),''))+body,[crumbs(('Saints & Hagiography','saints/'),(SC.fmt_day(md),'saints/calendar/'+md+'/'))])
-        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
+        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Saints, blesseds, and feasts for every day of the year.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
         out['saints/calendar']=('Saints calendar · Bibliotheca Catholica','The full-year saints calendar at Bibliotheca Catholica: every day of the year, with short facts and a note wherever calendars disagree.',crumb_html(('Saints & Hagiography','saints/'),('Calendar',''))+cal_body,[crumbs(('Saints & Hagiography','saints/'),('Calendar','saints/calendar/'))])
     for k,(t,d) in SECTIONS.items():
         extra=''
@@ -1253,6 +1262,7 @@ def main():
             if k in('prayers','resources'):  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
+            elif k=='magisterium':extra=council_subjects.hosted_documents_html(lib)  # Church Documents: the documents we host, no outside links (Micah, Dec 30)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
             if k=='prayers':extra=saint_prayers.LANDING+'<p>For today’s Mass readings in the current lectionary, the Hours, or a parish near you, see '+a('/resources/','Resources')+'.</p>'
             if k=='resources':
@@ -1281,7 +1291,7 @@ def main():
         elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
         elif k=='library':extra='<h2>All works in the reading room</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
-        elif k=='saints':extra=site_copy.SAINTS_TODAY+prayer_cards.LANDING_LINE+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
+        elif k=='saints':extra=site_copy.SAINTS_TODAY+prayer_cards.LANDING_LINE+saints_wall.html(json.loads((ROOT/'data/saints-wall.json').read_text())['tiles'],{x['id']:x['name'] for x in saints},lambda i:s_href({x['id']:x for x in saints}[i]))+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':
             # The Advent plan is listed first through December 24, 2026, then last as a past plan (dated blocks, tools/site_copy.py).
             plan_ul='<ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul>'
@@ -1290,12 +1300,12 @@ def main():
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
-        if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro
-        if k=='magisterium':intro=councils_page.MAGISTERIUM_LINK+intro  # the councils, first on the page (2026-11-17)
+        if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro+'<p class="section-intro lib-classics">Looking for the writers the Church read? See '+a('/classics/','the classics shelf')+'.</p>'
+        if k=='magisterium':intro='<h2 class="cd-head-h">The teachings</h2>'+council_subjects.teaching_cards()+'<h2 class="cd-head-h">The councils</h2>'+councils_page.MAGISTERIUM_LINK+'<h2 class="cd-head-h">The documents we host</h2>'  # the four teachings as painted arches, then the councils, then the documents we host (Micah, Dec 30)
         hd=d
         if k=='reading':  # painted opening (December 23, 2026): a one-sentence lede under the title, the fuller description follows the opening
             hd='Choose a path, start with one book, and follow its reading links.';intro='<p class="section-intro">'+E(d)+'</p>'+intro
-        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,hd))+intro+extra,[crumbs((t,k+'/'))])
+        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),(council_subjects.landing_hero(t,hd) if k=='magisterium' else site_copy.with_art(k,head('Bibliotheca Catholica',t,hd)))+intro+extra,[crumbs((t,k+'/'))])
     # /data/: a Dataset record for the CC0 open data (December 21, 2026), from data/open/manifest.json, so search engines
     # can list the downloads; the page itself stays the same.
     om=ROOT/'data/open/manifest.json'
@@ -1319,7 +1329,7 @@ def main():
     # Museum Editions preview (tools/museum_editions.py, data/museum-editions.json): static pages only
     mlibw={w['id']:w for w in lib['works']}
     if museum_editions.load():
-        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from an open-access museum painting, a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
+        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from a museum painting (one exception is noted), a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
         for m in museum_editions.load():
             mw=mlibw[m['workId']]
             ah=m['art']['holder'].split(',')[0]
@@ -1327,6 +1337,7 @@ def main():
                 mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover, a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+            if m['art'].get('unsourced'):mdesc=mw['title']+' by '+mw['author']+': the same text with a cover picture whose artist is unknown, a museum plate, a title page, and a free printable card.'
             out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():
@@ -1351,15 +1362,19 @@ def main():
         route='rites/'+k if k else 'rites'
         cr=[('Rites & Liturgy','rites/')]+([(pg['h1'] if k!='sources' else 'Sources and method',route+'/')] if k else [])
         out[route]=(pg['title']+' · Bibliotheca Catholica',pg['desc'],rites_pages.expand(pg['html'],rj),[crumbs(*cr)])
+    out['classics']=(classics_page.TITLE+' · Bibliotheca Catholica',classics_page.DESC,site_copy.with_art('classics',classics_page.head()+classics_page.shelf()),[crumbs((classics_page.TITLE,'classics/'))])
     out['disclosure']=(site_copy.DISCLOSURE_TITLE+' · Bibliotheca Catholica',site_copy.DISCLOSURE_DESC,disclosure_html(),[crumbs((site_copy.DISCLOSURE_TITLE,'disclosure/'))])
     out['about']=('About the library · Bibliotheca Catholica','About Bibliotheca Catholica: what the free Catholic library holds, where its texts come from, the hosting rule, rights badges, editorial policy, and goals.',site_copy.about_page(counts),[crumbs(('About the library','about/'))])
     out['about/magisterium-ai']=('Why we use Magisterium AI · Bibliotheca Catholica','Why Bibliotheca Catholica links to Magisterium AI, that we are independent and not endorsed, and that answers should be checked against the sources.',crumb_html(('About the library','about/'),('Why we use Magisterium AI',''))+study_partner.why_page(),[crumbs(('About the library','about/'),('Why we use Magisterium AI','about/magisterium-ai/'))])
     directory=head('Find a text','Search and browse the library','Use the search box for interactive results. Without JavaScript, browse the titles and authors below, or use your browser’s Find command.')
     directory+='<h2>Selected reading editions</h2><ul class="search-browse">'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+'</li>' for w in sorted(lib['works'],key=lambda w:w['title'].casefold()))+'</ul>'
     directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
-    directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'+study_partner.contextual_cta('search_helper')
+    directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/library/','The reading room')+'</p>'
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['councils/subjects']=(council_subjects.TITLE+' · Bibliotheca Catholica',council_subjects.DESC,crumb_html(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,''))+council_subjects.body(),[crumbs(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,'councils/subjects/'))])
+    for _pg in council_subjects.page_ids():
+        _m=council_subjects.page_meta(_pg)
+        out['magisterium/'+_pg]=(_m['title']+' · Church Documents · Bibliotheca Catholica',_m['desc'],crumb_html(('Church Documents','magisterium/'),(_m['title'],''))+council_subjects.page_body(_pg),[crumbs(('Church Documents','magisterium/'),(_m['title'],'magisterium/'+_pg+'/'))])
     # Search inside the hosted texts (scripts/text-search.js; the index is data/search/ from tools/build_text_search.py).
     n_ed=sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))
     ts=(head('Search the reading room','Search inside the texts','Find a word or phrase in the '+str(n_ed)+' editions hosted here. Put a phrase in quotation marks to find it exactly. Each result opens the book at that paragraph.')
@@ -1489,22 +1504,13 @@ def main():
     for route,v in out.items():
         t,d,body=v[:3];body=unhash(body);f=ROOT/route/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(page(tpl,route,t,d,body,noindex=len(v)>4 and v[4],jsonld=v[3] if len(v)>3 else ()))
     man.write_text(''.join(r+'/index.html\n' for r in sorted(out)))
+    # The Study Desk left on December 30, 2026 (verse lookup is in Search, citations on book pages): /study/ redirects to /search/ (_redirects).
     study=ROOT/'study/index.html'
-    if STUDY_TEMPLATE.exists():
-        study.parent.mkdir(parents=True,exist_ok=True)
-        study.write_text(STUDY_TEMPLATE.read_text(encoding='utf-8'),encoding='utf-8')
-    study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
     if study.exists():
-        home=(ROOT/'index.html').read_text()
-        header='<a class="skip" href="/study/#main">Skip to content</a>'+re.search(r'<header class="topbar">.*?</header>',home,re.S).group(0)  # the shared masthead, so /study/ matches every page (December 10, 2026; scripts/chrome.js runs it without app.js)
-        study.write_text(re.sub(r'<!-- site-header:start -->.*?<!-- site-header:end -->',lambda m:'<!-- site-header:start -->'+header+'<!-- site-header:end -->',study.read_text(),flags=re.S))
-        footer=re.search(r'<footer class="footer">.*?</footer>',home,re.S).group(0)
-        build=re.search(r'<meta name="build" content="[^"]*">',home).group(0)
-        study.write_text(re.sub(r'<meta name="build" content="[^"]*">',lambda m:build,study.read_text(),count=1))
-        study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
-        study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
-    # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
-    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
+        study.unlink()
+        try:study.parent.rmdir()
+        except OSError:pass
+    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])])]  # noindex pages stay out
     write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'

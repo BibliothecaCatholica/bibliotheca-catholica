@@ -32,7 +32,7 @@ class SiteCopyDashes(unittest.TestCase):
 
     def test_rendered_pages(self):
         skip = re.compile(r'(work/[^/]+/(ch|story)/|summa/[^/]+/q|drafts/|credits/)')
-        pages = (ROOT / 'docs/static-pages.txt').read_text().split() + ['index.html', 'study/index.html']
+        pages = (ROOT / 'docs/static-pages.txt').read_text().split() + ['index.html']
         for p in pages:
             if skip.match(p):
                 continue

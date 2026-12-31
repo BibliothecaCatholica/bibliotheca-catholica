@@ -1,0 +1,345 @@
+{
+ "title": "The Mystical Knowledge of God (Louismet)",
+ "scan": "mysticalknowledg00loui",
+ "work": null,
+ "sourceRecord": "data/sources/ia-mysticalknowledg00loui.json",
+ "pageCheck": {
+  "date": "2026-12-30",
+  "leaves": [
+   35,
+   44,
+   50,
+   61,
+   65,
+   72,
+   82,
+   89,
+   93
+  ],
+  "wordsRead": 1670,
+  "wordErrorsFound": 15,
+  "rate": 0.991,
+  "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/mysticalknowledg00loui.json"
+ },
+ "pageReadReport": {
+  "front": {
+   "delete": [],
+   "fix": [
+    {
+     "hosted": "one haying a divine mandate",
+     "printed": "one having a divine mandate"
+    },
+    {
+     "hosted": "the hulk of this treatise",
+     "printed": "the bulk of this treatise"
+    },
+    {
+     "hosted": "second party if attentively considered, will be seen to he nothing",
+     "printed": "second part, if attentively considered, will be seen to be nothing"
+    },
+    {
+     "hosted": "the^ mystic",
+     "printed": "the mystic"
+    },
+    {
+     "hosted": "*' tanquam potestatem habens\"",
+     "printed": "“tanquam potestatem habens,”"
+    },
+    {
+     "hosted": "the ''^Catholic Review",
+     "printed": "the “Catholic Review"
+    }
+   ],
+   "notes": [
+    "Hosted front has no scan leftovers (NYPL barcode label leaf 1, pencil 'ZFG Louismet' leaves 3 and 7, NYPL stamp leaf 11, '[1917]' pencil and 'a. mc' leaf 14, library stamp over the approbation page leaf 17 are all absent from hosted).",
+    "Hosted front omits: half-title/'In course of preparation' page (leaf 10), THE TABLE OF CONTENTS (leaf 21). Not required, flagged only.",
+    "Title page leaf 14 and approbation leaf 16/17 match hosted (Ramsgate date line 'die 18 Maii 1915' printed 'Mau.' in the scan, left alone). Dedication leaf 15 matches. 'knowledge o God' on preface p.ix is printed that way (not an OCR slip).",
+    "First body page printed headings: Part I title page (leaf 23) not viewed; Chapter I first page leaf 25 prints 'CHAPTER I' and 'ON THE KNOWLEDGE OF / GOD IN GENERAL'. Contents page prints Part II as 'OF THE DEVELOPMENT OF MYSTICAL KNOWLEDGE' while hosted prints 'PART II. OF ENLARGING OUR MYSTICAL KNOWLEDGE OF GOD' (Part II page itself not viewed; check leaf 64)."
+   ]
+  },
+  "pages": [
+   {
+    "leaf": 17,
+    "words": 82,
+    "word_errors": [],
+    "mark_errors": [
+     "'the^ mystic' stray caret before mystic (printed 'the mystic')"
+    ],
+    "structure": [],
+    "note": "p.ix; window of leaf 27; compared from 'higher themes' to 'persuaded to'"
+   },
+   {
+    "leaf": 18,
+    "words": 162,
+    "word_errors": [
+     {
+      "printed": "having",
+      "hosted": "haying"
+     },
+     {
+      "printed": "bulk",
+      "hosted": "hulk"
+     }
+    ],
+    "mark_errors": [
+     "'*' tanquam' opening quote garbled (printed “tanquam)"
+    ],
+    "structure": [],
+    "note": "p.x; window of leaf 27"
+   },
+   {
+    "leaf": 19,
+    "words": 77,
+    "word_errors": [
+     {
+      "printed": "part, if",
+      "hosted": "party if"
+     },
+     {
+      "printed": "be (seen to be nothing)",
+      "hosted": "he"
+     }
+    ],
+    "mark_errors": [
+     "\"''^Catholic Review\" printed “Catholic Review"
+    ],
+    "structure": [],
+    "note": "p.xi; window of leaf 27"
+   },
+   {
+    "leaf": 25,
+    "words": 40,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "First body page, printed headings: 'CHAPTER I' (printed, own line), 'ON THE KNOWLEDGE OF / GOD IN GENERAL' (two lines), drop-cap K. Hosted has 'CHAPTER I' and the two heading lines. OK."
+    ],
+    "note": "p.1; window of leaf 27 ends at 'around him'"
+   },
+   {
+    "leaf": 27,
+    "words": 0,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Leaf 27 = p.3; its text is in no window (gap between windows of leaf 27 and 35); not compared."
+    ]
+   },
+   {
+    "leaf": 34,
+    "words": 62,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [],
+    "note": "p.10; window of leaf 35; compared 'gain by love' to 'let Him.'"
+   },
+   {
+    "leaf": 35,
+    "words": 0,
+    "word_errors": [],
+    "mark_errors": [
+     "none"
+    ],
+    "structure": [
+     "Leaf 35 = p.11, first page of Chapter II. Printed: 'CHAPTER II' / 'ON THE MYSTICAL KNOW- / LEDGE OF GOD BY LOVE' (hyphenated across two lines). Hosted window ends right after the heading, so body text on p.11 not available. Hosted heading keeps the line-end hyphen: 'ON THE MYSTICAL KNOW-' / 'LEDGE OF GOD BY LOVE' should be joined 'KNOWLEDGE'."
+    ]
+   },
+   {
+    "leaf": 43,
+    "words": 172,
+    "word_errors": [
+     {
+      "printed": "us",
+      "hosted": "US"
+     },
+     {
+      "printed": "is",
+      "hosted": "\\s (It \\s not yet)"
+     },
+     {
+      "printed": "is",
+      "hosted": "\\s (fault \\s our own)"
+     },
+     {
+      "printed": "is.",
+      "hosted": "\\s, (how sweet He \\s,)"
+     }
+    ],
+    "mark_errors": [
+     "final 'is.' printed with period, hosted ','"
+    ],
+    "structure": [],
+    "note": "p.19; window of leaf 44"
+   },
+   {
+    "leaf": 44,
+    "words": 110,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "First page of Chapter III. Printed headings: 'CHAPTER III' / 'THE TESTIMONY OF GOD / CONCERNING THIS / KNOWLEDGE'. Hosted has all four lines as separate heading paragraphs. OK."
+    ],
+    "note": "p.20; window of leaf 44"
+   },
+   {
+    "leaf": 50,
+    "words": 158,
+    "word_errors": [
+     {
+      "printed": "x.",
+      "hosted": "X."
+     }
+    ],
+    "mark_errors": [],
+    "structure": [],
+    "note": "p.26; window of leaf 50; (Mark x. 15) printed lower case"
+   },
+   {
+    "leaf": 61,
+    "words": 53,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [],
+    "note": "p.37; window of leaf 61; window starts at 'obliterated.' so compared 'Thus, at times' to page end"
+   },
+   {
+    "leaf": 65,
+    "words": 78,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "First page of Chapter V. Printed headings: 'CHAPTER V' / 'WHAT IT REALLY MEANS'. Hosted has both lines. Compared 'DO the saints' to 'no breadth and leng' (window of leaf 61 ends there). Printed Part II title page not seen (leaf 64 not viewed)."
+    ],
+    "note": "p.41"
+   },
+   {
+    "leaf": 67,
+    "words": 105,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [],
+    "note": "p.43, matched to window of leaf 65; compared 'To extend' to 'void of'"
+   },
+   {
+    "leaf": 72,
+    "words": 0,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Leaf 72 = p.48 ('repented, throw a lurid light...'); not inside any window; not compared."
+    ]
+   },
+   {
+    "leaf": 75,
+    "words": 119,
+    "word_errors": [
+     {
+      "printed": "is",
+      "hosted": "\\s (she \\s made more pure)"
+     }
+    ],
+    "mark_errors": [
+     "'by^ enlarging' stray caret"
+    ],
+    "structure": [
+     "Chapter V ends here; window of leaf 72 continues into Chapter VI heading (not viewed)."
+    ],
+    "note": "p.51, window of leaf 72; compared 'all things else' to 'knowledge of God.'"
+   },
+   {
+    "leaf": 82,
+    "words": 0,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Leaf 82 = p.58; not inside any window; not compared."
+    ]
+   },
+   {
+    "leaf": 88,
+    "words": 130,
+    "word_errors": [
+     {
+      "printed": "is",
+      "hosted": "\\s (meditation \\s over)"
+     },
+     {
+      "printed": "18",
+      "hosted": "i8 (Prov. iv. i8)"
+     }
+    ],
+    "mark_errors": [],
+    "structure": [
+     "First page of Chapter VII. Printed headings: 'CHAPTER VII' / 'HOW IT MAY BE DONE' / epigraph block '\" The path of the just, as a shining light, goeth forwards and increaseth to perfect day.\"—Prov. iv. 18.' Hosted has all of these (cite as separate line)."
+    ],
+    "note": "p.64, window of leaf 82; body compared 'THE first way' to 'as long'"
+   },
+   {
+    "leaf": 89,
+    "words": 62,
+    "word_errors": [
+     {
+      "printed": "is",
+      "hosted": "IS (as God IS pleased)"
+     }
+    ],
+    "mark_errors": [],
+    "structure": [],
+    "note": "p.65 (leaf given), window of leaf 82 covers 'as God IS pleased' to 'stay the outflowing of th'"
+   },
+   {
+    "leaf": 93,
+    "words": 0,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Leaf 93 = p.69; not inside any window; not compared."
+    ]
+   },
+   {
+    "leaf": 97,
+    "words": 113,
+    "word_errors": [],
+    "mark_errors": [
+     "heading: printed '« THE LAST WORD ABOUT IT ALL »' with opening and closing quote marks; hosted heading has none",
+     "\"^'What is God?\" stray caret",
+     "\"^^ I do not know\" stray carets"
+    ],
+    "structure": [
+     "First page of Chapter VIII. Printed headings: 'CHAPTER VIII' / '“ THE LAST WORD ABOUT / IT ALL ”' (quotes printed). Hosted: 'CHAPTER VIII' / 'THE LAST WORD ABOUT IT ALL' without the quote marks."
+    ],
+    "note": "p.73, window of leaf 89; compared to 'is a' where window ends"
+   },
+   {
+    "leaf": 101,
+    "words": 147,
+    "word_errors": [
+     {
+      "printed": "16",
+      "hosted": "i6"
+     },
+     {
+      "printed": "God",
+      "hosted": "(jod"
+     }
+    ],
+    "mark_errors": [],
+    "structure": [
+     "Citation 'St. John, I. Ep., ch. iv.' then paragraph break then 'i6, (jod is Charity' (page break mid-citation shown as paragraph break)."
+    ],
+    "note": "p.77, window of leaf 93; also hosted 'we know this' ok"
+   }
+  ],
+  "totals": {
+   "words": 1670,
+   "word_errors": 15
+  }
+ },
+ "gapCheck": [
+  "ours 12706 archive 13510 archive words covered 0.951"
+ ],
+ "beautyCheck": [
+  "data/texts/ia-mysticalknowledg00loui.txt: 12688 words, no must-fix finding",
+  "  4 space inside quotation marks                             40  (31.5 per 10,000 words)  e.g. dge of God\" a D. Saviniano Louismet co | nd homely.\" Juliana of Norwich."
+ ]
+}

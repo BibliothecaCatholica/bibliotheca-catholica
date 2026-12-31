@@ -26,7 +26,7 @@ class AssembleDist(unittest.TestCase):
 
     def test_required_root_files_ship(self):
         for f in ('CNAME', '.nojekyll', '.well-known/atproto-did', 'google3b007babfa8923a4.html', '_headers', 'sitemap.xml',
-                  'robots.txt', '404.html', 'build.json', 'index.html', 'study/index.html', 'drafts/index.html'):
+                  'robots.txt', '404.html', 'build.json', 'index.html', 'drafts/index.html'):
             self.assertTrue(A.is_public(Path(f), ROUTES), f)
             self.assertIn(f, A.REQUIRED_DIST_FILES)
 

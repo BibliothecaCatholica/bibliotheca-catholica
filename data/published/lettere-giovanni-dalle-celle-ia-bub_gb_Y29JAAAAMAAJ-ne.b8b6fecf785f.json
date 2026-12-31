@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.b8b6fecf785f.epub"
+  },
+  "fringe": false,
+  "slug": "lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.b8b6fecf785f",
+  "title": "Lettere del beato Don Giovanni dalle Celle",
+  "author": "Giovanni dalle Celle",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-bub_gb_Y29JAAAAMAAJ-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lettere-giovanni-dalle-celle",
+  "editionId": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+  "hostedEditionId": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.b8b6fecf785f.epub",
+    "bytes": 338983,
+    "sha256": "b8b6fecf785f965f8d3d73a2378c624d4302864666947e8c684d901011bb7dd2",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.b8b6fecf785f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lettere-giovanni-dalle-celle-ia-bub_gb_Y29JAAAAMAAJ-ne.b8b6fecf785f.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 338983,
+     "sha256": "b8b6fecf785f965f8d3d73a2378c624d4302864666947e8c684d901011bb7dd2",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 820,
+  "batch": "batch-1"
+ },
+ "seq": 871
+}

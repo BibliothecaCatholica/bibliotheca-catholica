@@ -70,7 +70,7 @@ class OnChristianDoctrine(unittest.TestCase):
         self.assertIn('On Christian Doctrine', ww)
         self.assertIn('Shaw', ww)
         self.assertIn('/#/read/on-christian-doctrine/ia-onchristiandoctr00augu-cd-ne', ww)  # the Bibliotheca Catholica edition leads; the CCEL copy is retired (December 24, 2026)
-        self.assertIn('newadvent.org/fathers/1202.htm', ww)
+        self.assertNotIn('newadvent.org', ww)  # owner, December 30, 2026: no outside links on book pages
         self.assertNotIn('\u2014', ww)
         page = R('work/on-christian-doctrine/index.html')
         self.assertEqual(page.count('googletagmanager.com/gtag/js'), 1)

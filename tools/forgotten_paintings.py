@@ -7,7 +7,7 @@ import html, json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 E = html.escape
-INTRO = ('Sixteen sacred paintings, from the Prado and the Kunsthistorisches Museum in Vienna to country churches and private collections, '
+INTRO = ('Twenty-five sacred paintings, from the Prado and the Kunsthistorisches Museum in Vienna to country churches and private collections, '
          'each shown large with its painter, where it hangs and its license. The photographs are public domain, except one that carries a Creative Commons license and names its photographer.')
 
 

@@ -86,6 +86,24 @@ def _sentence(text, phrase):
     return s
 
 
+def _span_to(text, phrase, to, exact=False):
+    """The words from the start of the sentence that holds `phrase` through the first `to` after it (both in the hosted text), so a
+    creed or a long sentence is quoted whole rather than cut at its first semicolon; None if either is absent."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
+    m = re.search(re.escape(phrase), text, re.I)
+    e = re.search(re.escape(to), text[m.end():], re.I) if m else None
+    if not e:
+        return None
+    a = max(text.rfind('. ', 0, m.start()), text.rfind('? ', 0, m.start()))
+    end = m.end() + e.end()
+    if text[end:end + 1] == '.':
+        end += 1
+    if exact:
+        a = m.start() - 2
+    out = text[a + 2 if a >= 0 else 0:end].strip().lstrip('"').lstrip()
+    return out + ('' if text[end:end + 1] in ('', '.', '"') or out.endswith('.') else ' \u2026')
+
+
 def resolve(subjects=None):
     """[(subject, [row...]), ...] and the list of problems. A row is {'council': n, 'order': (n, part index, canon),
     'where', 'what', 'href', 'canons': [(number, quote, href)]}."""
@@ -111,6 +129,40 @@ def resolve(subjects=None):
             href = '/work/' + wid + '/' + d['kind'] + '/' + part + '/'
             n = CI.council_of(wid, d['items'], x) or 99
             where = x['title'] if wid != 'council-of-trent' else 'Council of Trent, ' + x['title']
+            if 'passage' in en:
+                # One passage picked by hand from any hosted work (a creed, a Father, a catechism): the first paragraph of the part
+                # that holds `passage`, linked at its own paragraph anchor (reading-p-N, N = the block number in the hosted text).
+                k = next((i for i in range(x['start'], x['end'] + 1) if en['passage'].lower() in ' '.join(B[i].split()).lower()), None)
+                Bk = re.sub(r'\[\d+\]', '', B[k]) if k is not None else None   # footnote numbers from the scan
+                q = _span_to(Bk, en['passage'], en['to'], en.get('exact')) if (k is not None and en.get('to')) else (_sentence(Bk, en['passage']) if k is not None else None)
+                if q and ' '.join(Bk.split()).lower().startswith(en['passage'].lower()) and Bk.lstrip()[:1].islower() and not q.startswith('\u2026'):
+                    q = '\u2026 ' + q   # the paragraph opens mid-sentence (a page break in the scan), so the quotation does too
+                q = re.sub(r'\[\d+\]', '', q) if q else q   # footnote numbers from the scan
+                if q:
+                    q = re.sub(r'"\s+([^"]*?)\s+"', lambda m: '\u201c' + m.group(1) + '\u201d', q)   # a scan's spaced quotation marks: " The Word " becomes a curly pair
+                    q = re.sub(r'(?<!\w)"(?=\w)', '\u201c', q)
+                    q = re.sub(r'(?<=\w)"', '\u201d', q)
+                    q = re.sub(r"(?<=\w)'(?=\w)", '\u2019', q)
+                for a, b in en.get('fix', []):
+                    q = q.replace(a, b) if q else q   # a line-break hyphen the printing does not have (checked on the page image)
+                if not q:
+                    problems.append((s['id'], 'passage %r not in %s' % (en['passage'], part)))
+                    continue
+                la = None
+                if en.get('latin'):
+                    # the Latin of the same sentence, from a hosted Latin text (data/parallel/texts/...), start to end
+                    L = en['latin']
+                    LB = ' '.join((ROOT / L['file']).read_text(encoding='utf-8').split('\n\n')[L['block']].split())
+                    a = LB.find(L['from'])
+                    b = LB.find(L['to'], a) if a >= 0 else -1
+                    if a < 0 or b < 0:
+                        problems.append((s['id'], 'Latin %r not in %s block %d' % (L['from'], L['file'], L['block'])))
+                    else:
+                        la = LB[a:b + len(L['to'])]
+                rows.append({'latin': la, 'order': (n if n != 99 else 0, idx, 0), 'year': en.get('year', 9999), 'yearText': en.get('yearText', ''), 'where': en.get('where', x['title']),
+                             'what': en.get('what', ''), 'label': en.get('label', ''), 'href': href,
+                             'canons': [('', q, href + '#reading-p-' + str(k))], 'single': True, 'passage': True})
+                continue
             if 'group' in en:
                 sel = [(i, v) for i, v in sorted(found.items()) if en['group'].lower() in v[2].lower()]
                 if not sel:
@@ -135,9 +187,12 @@ def resolve(subjects=None):
                 if not q:
                     problems.append((s['id'], 'phrase %r not in canon %s of %s' % (en['phrase'], num, part)))
                     continue
-                rows.append({'order': (n, idx, num), 'where': where, 'what': 'Canon %d' % num, 'href': href,
+                rows.append({'order': (n, idx, num), 'year': en.get('year', 9999), 'where': where, 'what': 'Canon %d' % num, 'href': href,
                              'canons': [(str(num), q, href + '#' + aid)], 'single': True})
-        rows.sort(key=lambda r: r['order'])
+        rows.sort(key=(lambda r: (r['year'], r['order'])) if s.get('order') == 'date' else (lambda r: r['order']))
+        if s.get('order') == 'date':
+            for r in rows:
+                r['yearLabel'] = r.get('yearText') or ('AD %d' % r['year'] if r['year'] < 9999 else '')
         out.append((s, rows))
     return out, problems
 
@@ -149,8 +204,11 @@ def problems():
 def _row_html(r):
     if r.get('single'):
         n, q, h = r['canons'][0]
-        return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(r['where']) + '</a></p>'
-                '<p class="sg-quote"><a href="' + E(h) + '"><b>Canon ' + E(n) + '.</b> ' + E(q) + '</a></p></li>')
+        lab = r.get('label') or ('Canon ' + n + '.' if n else '')
+        yr = (r['yearLabel'] + ' \u00b7 ') if r.get('yearLabel') else ''
+        la = ('<p class="sg-latin" lang="la"><a href="' + E(h) + '">' + E(r['latin']) + '</a></p>') if r.get('latin') else ''
+        return ('<li class="sg-row' + (' has-la' if la else '') + '"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(yr + r['where']) + '</a></p>'
+                '<p class="sg-quote"><a href="' + E(h) + '">' + ('<b>' + E(lab) + '</b> ' if lab else '') + E(q) + '</a></p>' + la + '</li>')
     cs = ['<li><a href="' + E(h) + '"><b>' + E(n) + '.</b> ' + E(q) + '</a></li>' for n, q, h in r['canons']]
     head, rest = cs[:VISIBLE], cs[VISIBLE:]
     more = ('<details class="sg-more"><summary>Show all ' + str(len(cs)) + '</summary><ol start="' + str(VISIBLE + 1) + '">' + ''.join(rest) + '</ol></details>') if rest else ''
@@ -164,14 +222,71 @@ def body():
     secs = ''
     for s, rows in res:
         if rows:
-            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>'
+            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>' +
+                     ('<p class="sg-desc">' + E(s['note']) + '</p>' if s.get('note') else '') +
                      '<ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></section>')
-    return ('<div class="page-head has-art plain-band sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
+    return ('<div class="page-head has-art plain-band sg-head"><div class="eyebrow">Church Documents</div><h1>' + E(TITLE) + '</h1>'
             '<p class="lede">' + E(LEDE) + '</p><p class="sg-form">Trent\'s canons name an error and then condemn it.</p></div>'
             '<div class="sg-body"><nav class="sg-nav" aria-label="Subjects">' + nav + '</nav>' + secs +
             '<p class="small sg-note">Quoted words are the hosted text. Subjects are chosen by hand; a canon that is not listed may still touch the subject. '
             'The Second Vatican Council is linked on <a href="/councils/">the councils page</a>, not hosted here. '
+            '<a href="/magisterium/trinity/">The Trinity, in its own page</a> '
             '<a href="/councils/">All twenty-one councils</a></p></div>')
+
+
+# --- Church Documents, one page per teaching: /magisterium/trinity/ (Micah, Dec 30: "The Trinity", a full-width painting, the passages, nothing explained)
+LATIN_MIN = 5   # the switch appears only when at least this many passages have their Latin (Micah via the coordinator, Dec 30: a switch that works for one in six would feel broken)
+PAGE_ORDER = ['trinity', 'eucharist', 'our-lady', 'papacy']   # the order of the teachings on /magisterium/
+
+
+def _pages():
+    return json.loads((ROOT / 'data/church-documents.json').read_text(encoding='utf-8'))['pages']
+
+
+def page_ids():
+    return [k for k in PAGE_ORDER if k in _pages()]
+
+
+def page_meta(page):
+    return _pages()[page]
+
+
+def page_href(page):
+    return '/magisterium/' + page + '/'
+
+
+def page_data(page='trinity'):
+    m = _pages()[page]
+    return {'id': page, 'title': m['title'], 'order': m.get('order'), 'entries': m['entries']}
+
+
+def page_problems(page=None):
+    return [p for k in ([page] if page else page_ids()) for p in resolve([page_data(k)])[1]]
+
+
+def page_body(page='trinity'):
+    m = page_meta(page)
+    res, prob = resolve([page_data(page)])
+    s, rows = res[0]
+    a = m['art']
+    pre = a['prefix']
+    ss = ', '.join('/assets/hero/%s-%d.webp %dw' % (pre, w, w) for w in a['sizes'])
+    phone = ''
+    if a.get('phone'):
+        phone = ('<source media="(max-width: 720px)" srcset="/assets/hero/%s-640.webp 640w, /assets/hero/%s-1000.webp 1000w, /assets/hero/%s-1500.webp 1500w" sizes="100vw" width="1500" height="1158">'
+                 % (a['phone'], a['phone'], a['phone']))
+    pic = ('<figure class="cd-hero cd-a' + (' cd-arch' if a.get('arch') else '') + '"><picture>' + phone +
+           '<img src="/assets/hero/%s-1000.webp" srcset="%s" sizes="100vw" width="%d" height="%d" fetchpriority="high" decoding="async" alt="%s">'
+           '</picture></figure>') % (pre, ss, a['w'], a['h'], E(m['alt']))
+    toggle = ('<div class="cd-toggle" role="group" aria-label="Language"><button type="button" data-cd="en" aria-pressed="true">English</button>'
+              '<button type="button" data-cd="la" aria-pressed="false">English and Latin</button></div>') if sum(1 for r in rows if r.get('latin')) >= LATIN_MIN else ''
+    return (pic + '<div class="page-head has-art plain-band cd-head"><div class="eyebrow">Church Documents</div><h1>' + E(m['title']) + '</h1>' + toggle + '</div>'
+            '<div class="sg-body cd-page"><ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></div>')
+
+
+def teachings_links():
+    """The line of teaching pages at the top of /magisterium/ (councils_page.MAGISTERIUM_LINK holds the same text; tests keep them in step)."""
+    return ''.join('<a href="%s">%s</a>' % (page_href(k), E(page_meta(k)['title'])) for k in page_ids())
 
 
 if __name__ == '__main__':
@@ -179,3 +294,47 @@ if __name__ == '__main__':
     for s, rows in r:
         print('%-14s %d rows, %d canons' % (s['id'], len(rows), sum(len(x['canons']) for x in rows)))
     print('problems:', p)
+
+
+def teaching_cards():
+    """The teachings as painted arches people can tap: the top of /magisterium/ (tools/build_static.py)."""
+    li = ''
+    for k in page_ids():
+        m = page_meta(k)
+        a = m['art']
+        li += ('<li><a class="sg-arch" href="%s" aria-label="%s"><img src="/assets/hero/%s-640.webp" width="640" height="%d" decoding="async" alt="" style="object-position:%s;transform:scale(%s)"></a>'
+               '<p class="sg-n"><a href="%s">%s</a></p></li>') % (page_href(k), E(m['title']), a['prefix'], round(640 * a['h'] / a['w']), a.get('pos', '50% 22%'), a.get('zoom', 1), page_href(k), E(m['title']))
+    return '<ul class="saint-gallery cd-arches">' + li + '</ul>'
+
+
+HOSTED_DOCUMENTS = [
+    ('seven-ecumenical-councils', 'The first seven councils, Nicaea to Nicaea II, in Percival\u2019s translation'),
+    ('disciplinary-decrees-of-the-general-councils', 'The canons of the eighth to the eighteenth councils, in Schroeder\u2019s translation'),
+    ('council-of-trent', 'The Council of Trent, canons and decrees'),
+    ('dogmatic-constitutions-of-the-first-vatican-council', 'The First Vatican Council, Dei Filius and Pastor Aeternus'),
+    ('dogmatic-canons-and-decrees', 'Trent, the Immaculate Conception, the Syllabus and the Vatican Council in one volume'),
+    ('catechism-of-the-council-of-trent', 'The Roman Catechism, for parish priests, 1566'),
+    ('explanation-baltimore-catechism', 'The Baltimore Catechism explained'),
+    ('great-encyclical-letters-leo-xiii', 'The encyclicals of Leo XIII, including Rerum Novarum and Satis Cognitum'),
+]
+
+
+def hosted_documents_html(lib):
+    """The Church documents we host, one line each (Church Documents page). `lib` is data/library.json."""
+    by = {w['id']: w for w in lib['works']}
+    li = ''
+    for wid, line in HOSTED_DOCUMENTS:
+        if wid in by:
+            li += '<li><a href="/work/%s/">%s</a> <span class="small">%s</span></li>' % (wid, E(by[wid]['title']), E(line))
+    return '<ul class="cd-hosted">' + li + '</ul>'
+
+
+LANDING_ALT = ("Painting: a monastery on a mountain ledge glows rose and gold in the setting sun above a dark gorge.")
+
+
+def landing_hero(title, lede):
+    """The opening of /magisterium/ (Dec 30, 2026): Church’s Monastery of San Pedro across the full width, the title set on its dark left side."""
+    return ('<section class="cd-landing"><picture>'
+            '<source media="(max-width: 720px)" srcset="/assets/hero/church-landing-phone-640.webp 640w, /assets/hero/church-landing-phone-1000.webp 1000w, /assets/hero/church-landing-phone-1500.webp 1500w" sizes="100vw" width="1500" height="1543">'
+            '<img src="/assets/hero/church-landing-monastery-1400.webp" srcset="/assets/hero/church-landing-monastery-640.webp 640w, /assets/hero/church-landing-monastery-1000.webp 1000w, /assets/hero/church-landing-monastery-1400.webp 1400w, /assets/hero/church-landing-monastery-2000.webp 2000w" sizes="100vw" width="2000" height="858" fetchpriority="high" decoding="async" alt="' + E(LANDING_ALT) + '">'
+            '</picture><div class="cd-lt"><div class="eyebrow">Bibliotheca Catholica</div><h1>' + E(title) + '</h1><p>' + E(lede) + '</p></div></section>')

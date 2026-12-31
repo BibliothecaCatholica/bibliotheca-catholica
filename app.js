@@ -385,7 +385,7 @@ function author(id,tab){
   CUR_AU={id:a.id,a:a,tab:'',n:{},ready:{}};
   var T=$('#au-tabs');T.addEventListener('click',function(e){var l=e.target.closest('a[data-t]');if(!l)return;e.preventDefault();var t=l.dataset.t;history.pushState(null,'','#/author/'+a.id+'/'+t);auShow(t,true)});
   auSticky();
-  var want=tab||auTabGet()||'works';CUR_AU.want=want;auShow(want);
+  var want=tab||'works';CUR_AU.want=want;auShow(want);
   // data
   var pend=3;function step(){if(--pend===0)auBuild()}
   loadGuide(function(){step()});lazy('authorx.js','AUTHORX',function(){step()});
@@ -397,7 +397,7 @@ function auSticky(){var tb=document.querySelector('.topbar');var T=$('#au-tabs')
 window.addEventListener('resize',function(){if($('#au-tabs'))auSticky()});
 function auShow(t,user){var C=CUR_AU;if(!C)return;var ok=AUTABS.map(function(x){return x[0]});if(ok.indexOf(t)<0)t='works';
   var el=$('#tab-'+t);if(el&&el.hidden&&C.built){t='works';if($('#tab-works').hidden)t='commentaries'}
-  C.tab=t;if(user||C.built)auTabSet(t);
+  C.tab=t;if(user)auTabSet(t);
   if(C.built){var hh='#/author/'+C.id+'/'+t;var cur=location.hash;if(/^#\/author\/[^/]+\/./.test(cur)&&cur!==hh)history.replaceState(null,'',hh)}
   document.querySelectorAll('#au-tabs a').forEach(function(x){var on=x.dataset.t===t;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false')});
   document.querySelectorAll('.au-panel').forEach(function(p){p.hidden=p.id!=='tp-'+t});

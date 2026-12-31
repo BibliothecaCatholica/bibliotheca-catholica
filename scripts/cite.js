@@ -129,9 +129,10 @@ function copy(text){
 function menu(){
  if(UI.menu)return UI.menu;
  var m=document.createElement('div');m.className='pmenu';m.id='bc-pmenu';m.setAttribute('role','dialog');m.setAttribute('aria-label','Link or cite this paragraph');m.hidden=true;
- m.innerHTML='<div class="pmenu-row"><button type="button" class="btn ghost" data-k="link">Copy link</button><button type="button" class="btn ghost" data-k="cite">Copy Chicago</button><button type="button" class="btn ghost" data-k="mla">Copy MLA</button><button type="button" class="btn ghost" data-k="quote">Copy quote</button><button type="button" class="btn ghost" data-k="card">Download PNG card</button></div>'+
+ m.innerHTML='<div class="pmenu-row"><button type="button" class="btn ghost" data-k="link">Copy link</button><button type="button" class="btn ghost" data-k="cite">Copy Chicago</button><button type="button" class="btn ghost" data-k="mla">Copy MLA</button><button type="button" class="btn ghost" data-k="quote">Copy quote</button><button type="button" class="btn ghost" data-k="card">Download PNG card</button><button type="button" class="btn ghost" data-k="note" hidden>Highlight &amp; note</button></div>'+
   '<p class="pmenu-cite" tabindex="-1"></p><p class="pmenu-status small" role="status" aria-live="polite"></p>';
  m.addEventListener('click',function(ev){var b=ev.target.closest('button[data-k]');if(!b||!UI.info)return;var k=b.getAttribute('data-k'),s=m.querySelector('.pmenu-status');
+  if(k==='note'){var idx=UI.info.para;close(false);if(root.BCReader&&root.BCReader.highlightPara&&idx!=null)root.BCReader.highlightPara(idx);return}
   if(k==='card'){var ok=renderQuoteCard(UI.info.quote,UI.info);s.textContent=ok?'PNG quote card downloaded.':'Could not create quote card in this browser.';return}
   var t=k==='link'?UI.info.url:k==='mla'?citationMLA(UI.info):k==='quote'?quoteWithCitation(UI.info.quote,UI.info):citation(UI.info);
   var msg=k==='link'?'Link copied.':k==='mla'?'MLA citation copied.':k==='quote'?'Verified quote and citation copied.':'Chicago citation copied.';
@@ -147,6 +148,7 @@ function close(restore){var m=UI.menu;if(!m||m.hidden)return;m.hidden=true;if(UI
 function open(btn,info){
  var m=menu();if(UI.btn===btn&&!m.hidden){close(true);return}close(false);
  UI.btn=btn;UI.info=info;btn.setAttribute('aria-expanded','true');
+ var nb=m.querySelector('button[data-k="note"]');if(nb)nb.hidden=!(root.BCReader&&root.BCReader.highlightPara&&info&&info.para!=null&&/^#\/read\//.test(location.hash||''));
  m.querySelector('.pmenu-cite').textContent=citation(info);m.querySelector('.pmenu-status').textContent='';m.hidden=false;
  // placed in the viewport (position:fixed) under the button, or above it when there is no room; scrolling closes it
  var r=btn.getBoundingClientRect(),w=Math.min(m.offsetWidth||360,innerWidth-16),h=m.offsetHeight,left=Math.min(Math.max(8,r.right-w),innerWidth-w-8),top=r.bottom+6;

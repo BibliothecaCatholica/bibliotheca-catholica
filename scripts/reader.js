@@ -469,7 +469,7 @@ function closeHelp(){if(!UI.help||UI.help.hidden)return false;UI.help.hidden=tru
 // ---------- actions ----------
 function go(delta){var n=R.page+delta;if(n<0||n>=R.total)return;location.hash=R.base+'/'+n}
 function closeMenus(except){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(d!==except&&!(except&&d.contains(except)))d.open=false})}
-function openFind(){closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false);var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;setExpanded('find',true);if(i){i.focus();i.scrollIntoView({block:'center'})}}
+function openFind(){closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false);var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;setExpanded('find',true);if(i){setTimeout(function(){if(i.value==='/')i.value='';i.focus();i.scrollIntoView({block:'center'})},0)}}
 // close an open toolbar menu (Aa, Print) when the reader clicks elsewhere
 document.addEventListener('click',function(ev){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(!d.contains(ev.target))d.open=false})});
 function act(a,opener){
@@ -484,7 +484,7 @@ function act(a,opener){
  else if(a==='print-work')printNow(true);
  else if(a==='close')closeAll();
 }
-function closeAll(){if(closeHelp())return true;if(document.body.classList.contains('toc-open')){closeToc(true);return true}if(UI.panel&&!UI.panel.hidden){hidePanel(true);return true}if(UI.tool&&!UI.tool.hidden){hideTool();return true}var m=document.querySelector('.reader-banner details[open]');if(m){m.open=false;m.querySelector('summary').focus();return true}var d=document.getElementById('reader-find-panel');if(d&&d.open&&d.contains(document.activeElement)){d.open=false;var fb=document.querySelector('.rb-find');(fb||d.querySelector('summary')).focus();setExpanded('find',false);return true}return false}
+function closeAll(){if(closeHelp())return true;if(document.body.classList.contains('toc-open')){closeToc(true);return true}if(UI.panel&&!UI.panel.hidden){hidePanel(true);return true}if(UI.tool&&!UI.tool.hidden){hideTool();return true}var ld=document.querySelector('.listen-dock.open');if(ld){var ldc=ld.querySelector('.ld-close');if(ldc)ldc.click();var lb=document.getElementById('reader-listen');if(lb&&lb.offsetParent)lb.focus();return true}var m=document.querySelector('.reader-banner details[open]');if(m){m.open=false;m.querySelector('summary').focus();return true}var d=document.getElementById('reader-find-panel');if(d&&d.open&&d.contains(document.activeElement)){d.open=false;var fb=document.querySelector('.rb-find');(fb||d.querySelector('summary')).focus();setExpanded('find',false);return true}return false}
 document.addEventListener('keydown',function(ev){
  if(!inReader())return;
  if(UI.help&&!UI.help.hidden){if(ev.key==='Escape'||ev.key==='?'){ev.preventDefault();closeHelp()}return}
@@ -540,6 +540,16 @@ function placeKept(){
   '<p class="pk-act"><a class="btn gold" href="'+crHref(hit,pr)+'">'+(hit.label?'Continue reading':'Continue at section '+pr.section)+'</a><a class="pk-again" href="'+base+'0">Start again from the beginning</a></p></section>');
 }
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',placeKept);else placeKept()}
-W.BCReader.placeKept=placeKept;W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;
+function highlightPara(idx){
+ if(!inReader()||!R)return false;
+ var lo=R.page*R.size,local=idx-lo;
+ if(local<0||local>=R.paras.length)return false;
+ var text=R.paras[local]||'',trim=text.replace(/\s+$/,'');
+ if(!trim)return false;
+ var m=/^.{1,260}?[.!?](?:\s|$)/.exec(trim),end=m?m[0].replace(/\s+$/,'').length:Math.min(trim.length,240);
+ var anchor=makeAnchor(text,0,end);if(!anchor)return false;
+ anchor.p=idx;addHighlight(anchor,'yellow',true);return true;
+}
+W.BCReader.placeKept=placeKept;W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;W.BCReader.highlightPara=highlightPara;
 })();
 /* Offline menu (December 22, 2026): this line gives the file a new address after an edge cache kept an old copy under the first one. */

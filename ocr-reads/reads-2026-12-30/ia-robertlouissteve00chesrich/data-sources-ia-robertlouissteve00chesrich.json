@@ -1,0 +1,290 @@
+{
+  "id": "ia-robertlouissteve00chesrich",
+  "kind": "ocr-transcription",
+  "title": "Robert Louis Stevenson",
+  "author": "G. K. Chesterton and W. Robertson Nicoll",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "robertlouissteve00chesrich",
+      "url": "https://archive.org/details/robertlouissteve00chesrich",
+      "year": 1906,
+      "publisher": "James Pott & Company, New York",
+      "ocr": "robertlouissteve00chesrich_djvu.xml",
+      "ocrSha256": "bf0bcb79e7b7c41bb9ea1158a63e83090d6d0ceb42d6b7ffd6cc410e50b79c9a",
+      "leaves": [
+        8,
+        53
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1015,
+          "tesseract": 22
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (22 of 1037 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 6980,
+  "unknownWords": 51,
+  "readRate": 0.9927,
+  "flaggedBlocks": 15,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "dispiriting"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "agglutinated"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "far-oif"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Greenaway"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "memorably."
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Inverleith"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Swanston",
+        "Colinton",
+        "Manse,",
+        "Swanston.\"",
+        "Colinton",
+        "Manse.",
+        "'spunkies'",
+        "Manse.\""
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Colinton,",
+        "Apia,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "podginess,",
+        "malnutrition,",
+        "Autolycus",
+        "roguery,",
+        "tricksy"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Chalet",
+        "Beulah",
+        "Eldorado",
+        "Hesperidean",
+        "Bimini.\""
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Hawaiian",
+        "viridescent",
+        "(Kalawao",
+        "Kalaupapa)",
+        "Apia",
+        "Upolu",
+        "Vaea",
+        "Vaea"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Katoomhay",
+        "Bickf",
+        "Katoomha"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Tembinoka,",
+        "Apemama,",
+        "interlards",
+        "Ma-taafa,",
+        "Mataafa",
+        "\"Mataafa"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Honolulu.",
+        "Apia",
+        "buggy,",
+        "Ala",
+        "Loto",
+        "Alofa,",
+        "Kava"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Vaea,"
+      ]
+    }
+  ],
+  "corrections": 10,
+  "correctionList": [
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "invahd",
+      "reading": "invalid"
+    },
+    {
+      "ocr": "briUiant",
+      "reading": "brilliant"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "hterary",
+      "reading": "literary"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "hterature",
+      "reading": "literature"
+    },
+    {
+      "ocr": "personahty",
+      "reading": "personality"
+    },
+    {
+      "ocr": "intelhgence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "lovehest",
+      "reading": "loveliest"
+    }
+  ],
+  "text": "data/texts/ia-robertlouissteve00chesrich.txt",
+  "sha256": "12cfe756e6a654a469e47c2d5e48cb0eb69be3cb26e4c5901703f8af7325b1a2",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 6980,
+    "unknown": 51,
+    "readRate": 0.9927,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1015,
+      "tesseract": 22
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 1
+      },
+      "dirtyOnly": true,
+      "pagesSentToOcr2": 42,
+      "pagesSkippedClean": 4,
+      "pagesSkippedBlank": 0,
+      "cleanDensityMin": 0.6,
+      "medianLeafWords": 169.5,
+      "completeness": {
+        "ocr2Words": 7092,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 6980,
+        "ratio": 0.9842,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 6980,
+        "unread": 51,
+        "readRate": 0.9927
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6980,
+        "unread": 51,
+        "readByList": 0,
+        "readRate": 0.9927
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      8,
+      53
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "Reread Dec 30 2026 from the University of California copy (replaces the live ia-robertlouisstev00nicogoog, which came from the archive OCR of a Google scan). Leaves 8 (title page: Robert Louis Stevenson, by G. K. Chesterton and W. Robertson Nicoll, New York: James Pott & Company, 1906) to 53 (the last page of the Biographical Note, p. 48). Perforated UNIV. OF CALIFORNIA stamps on several leaves are dropped. First published as a Bookman Booklet, Hodder and Stoughton, 1902; this printing 1906. Leaf 7 (frontispiece portrait with caption) is outside the range."
+}

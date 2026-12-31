@@ -1,0 +1,131 @@
+{
+ "edition": "ia-robertlouissteve00chesrich",
+ "ia": "robertlouissteve00chesrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6980,
+  "unknown": 51,
+  "readRate": 0.9927,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1015,
+   "tesseract": 22
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 1
+   },
+   "dirtyOnly": true,
+   "pagesSentToOcr2": 42,
+   "pagesSkippedClean": 4,
+   "pagesSkippedBlank": 0,
+   "cleanDensityMin": 0.6,
+   "medianLeafWords": 169.5,
+   "completeness": {
+    "ocr2Words": 7092,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 6980,
+    "ratio": 0.9842,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 6980,
+    "unread": 51,
+    "readRate": 0.9927
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 6980,
+    "unread": 51,
+    "readByList": 0,
+    "readRate": 0.9927
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   8,
+   53
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-30"
+ },
+ "unreadForms": {
+  "Colinton": 3,
+  "Manse": 3,
+  "Apia": 3,
+  "Vaea": 3,
+  "Swanston": 2,
+  "Mataafa": 2,
+  "dispiriting": 1,
+  "agglutinated": 1,
+  "far-oif": 1,
+  "Greenaway": 1,
+  "memorably": 1,
+  "Inverleith": 1,
+  "spunkies": 1,
+  "podginess": 1,
+  "malnutrition": 1,
+  "Autolycus": 1,
+  "roguery": 1,
+  "tricksy": 1,
+  "Chalet": 1,
+  "Beulah": 1,
+  "Eldorado": 1,
+  "Hesperidean": 1,
+  "Bimini": 1,
+  "Hawaiian": 1,
+  "viridescent": 1,
+  "Kalawao": 1,
+  "Kalaupapa": 1,
+  "Upolu": 1,
+  "Katoomhay": 1,
+  "Bickf": 1,
+  "Katoomha": 1,
+  "Tembinoka": 1,
+  "Apemama": 1,
+  "interlards": 1,
+  "Ma-taafa": 1,
+  "Honolulu": 1,
+  "buggy": 1,
+  "Ala": 1,
+  "Loto": 1,
+  "Alofa": 1,
+  "Kava": 1
+ }
+}

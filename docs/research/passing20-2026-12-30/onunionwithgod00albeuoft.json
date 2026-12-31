@@ -1,0 +1,121 @@
+{
+  "edition": "ia-onunionwithgod00albeuoft",
+  "date": "2026-12-30",
+  "gapCheck": "Every archive word was tested against the hosted text in three-to-four-word runs; no stretch of 70 or more words is missing (archive text: archive.org/stream djvu).",
+  "cleaning": "Scan leftovers (library stamps, shelf marks, publisher advertisements) removed before and after the text; see edition note.",
+  "sample": {
+    "leaves": [
+      33,
+      36,
+      43,
+      83,
+      84,
+      99,
+      100,
+      102,
+      105,
+      111
+    ],
+    "words": 1068,
+    "wordErrors": 2,
+    "rate": 0.9981
+  },
+  "fixes": [
+    {
+      "old": "(Dbetat.",
+      "new": "Nihil Obstat.",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "DEPUTATDS",
+      "new": "DEPUTATUS",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "VICARIDS",
+      "new": "VICARIUS",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "\n\n[Note: 97 G]",
+      "new": "",
+      "readers": "stray page-number mark, page 102 image"
+    },
+    {
+      "old": "\n\n[Note: 1 06]",
+      "new": "",
+      "readers": "stray page-number mark, page 111 image"
+    },
+    {
+      "old": "his tioners",
+      "new": "his executioners",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "persecutions, tions,",
+      "new": "persecutions,",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "compunction tion",
+      "new": "compunction",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "reputation tion",
+      "new": "reputation",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "striving, ing,",
+      "new": "striving,",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "recollection? tion?",
+      "new": "recollection?",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "transports ports",
+      "new": "transports",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "temptation tion",
+      "new": "temptation",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "suggestions. tions.",
+      "new": "suggestions.",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "temptation tion",
+      "new": "temptation",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "contemplation tion",
+      "new": "contemplation",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "correspond spond",
+      "new": "correspond",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "perfection. tion.",
+      "new": "perfection.",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "participate pate",
+      "new": "participate",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    }
+  ],
+  "laterCleaning": "After the page check: 45 split words (for gets, know ledge, ...) joined by a corpus rule (joined form common in the other hosted texts, spaced form rare); not checked page by page. Reader chapter map: preface plus sixteen chapters."
+}

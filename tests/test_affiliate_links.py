@@ -237,10 +237,7 @@ class AffiliateLinkTests(unittest.TestCase):
         for r in SP.PANEL_ROUTES:
             m = main_of(allp[r + '/index.html'])
             self.assertEqual(m.count('class="study-partner"'), 1, r)  # one panel, no repeats
-            if r == 'magisterium':
-                self.assertGreater(m.count(MAG), 1, r)  # the panel link plus Ask buttons beside vatican.va links
-            else:
-                self.assertEqual(m.count(MAG), 1, r)
+            self.assertEqual(m.count(MAG), 1, r)  # Church Documents lists no outside links now (Dec 30), so no Ask buttons beside them
             panel = re.search(r'<aside class="study-partner".*?</aside>', m, re.S).group(0)
             self.assertEqual(panel.count(MAG), 1, r)  # the panel itself still has one referral link
             self.assertIn('<h2 id="study-partner-h">Study with Magisterium AI</h2>', panel)

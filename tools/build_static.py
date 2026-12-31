@@ -84,7 +84,7 @@ SECTIONS={
  'doctors':('Doctors of the Church','The Doctors of the Church, with their principal works and where to read them free online.'),
  'timeline':('Timeline of Saints & Writers','Saints and Catholic writers through the centuries, linked to their writings, biographies, reading editions, and sources.'),
  'scripture':('Sacred Scripture','Bibles in English, Latin, and the original languages; commentaries ancient and modern; daily readings.'),
- 'magisterium':('Church Documents','Catechisms, ecumenical councils, papal encyclicals, canon law, and doctrinal documents, straight from the source.'),
+ 'magisterium':('Church Documents','The Church\u2019s teaching in her own words: four teachings, the councils, and the documents we host.'),
  'resources':('Resources','The few places we send you for what we do not keep: the day’s readings and the Hours, a parish near you, the official texts of the Church, and the great libraries we copy from.'),
  'prayers':('Prayers & Devotions','The common prayers of the Church, the Rosary, the saint of the day, and the prayers of the saints, kept on this site.'),
  'rare':('Rare & Obscure','Rare and lesser-known Catholic books and manuscripts that are freely available online.'),
@@ -1240,6 +1240,7 @@ def main():
             if k in('prayers','resources'):  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
+            elif k=='magisterium':extra=council_subjects.hosted_documents_html(lib)  # Church Documents: the documents we host, no outside links (Micah, Dec 30)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
             if k=='prayers':extra=saint_prayers.LANDING+'<p>For today’s Mass readings in the current lectionary, the Hours, or a parish near you, see '+a('/resources/','Resources')+'.</p>'
             if k=='resources':
@@ -1278,11 +1279,11 @@ def main():
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
         if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro+'<p class="section-intro lib-classics">Looking for the writers the Church read? See '+a('/classics/','the classics shelf')+'.</p>'
-        if k=='magisterium':intro=councils_page.MAGISTERIUM_LINK+intro  # the councils, first on the page (2026-11-17)
+        if k=='magisterium':intro='<h2 class="cd-head-h">The teachings</h2>'+council_subjects.teaching_cards()+'<h2 class="cd-head-h">The councils</h2>'+councils_page.MAGISTERIUM_LINK+'<h2 class="cd-head-h">The documents we host</h2>'  # the four teachings as painted arches, then the councils, then the documents we host (Micah, Dec 30)
         hd=d
         if k=='reading':  # painted opening (December 23, 2026): a one-sentence lede under the title, the fuller description follows the opening
             hd='Choose a path, start with one book, and follow its reading links.';intro='<p class="section-intro">'+E(d)+'</p>'+intro
-        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,hd))+intro+extra,[crumbs((t,k+'/'))])
+        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),(council_subjects.landing_hero(t,hd) if k=='magisterium' else site_copy.with_art(k,head('Bibliotheca Catholica',t,hd)))+intro+extra,[crumbs((t,k+'/'))])
     # /data/: a Dataset record for the CC0 open data (December 21, 2026), from data/open/manifest.json, so search engines
     # can list the downloads; the page itself stays the same.
     om=ROOT/'data/open/manifest.json'
@@ -1349,7 +1350,9 @@ def main():
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/library/','The reading room')+'</p>'
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['councils/subjects']=(council_subjects.TITLE+' · Bibliotheca Catholica',council_subjects.DESC,crumb_html(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,''))+council_subjects.body(),[crumbs(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,'councils/subjects/'))])
-    out['magisterium/trinity']=(council_subjects.PAGE_TITLE+' · Church Documents · Bibliotheca Catholica',council_subjects.PAGE_DESC,crumb_html(('Church Documents','magisterium/'),(council_subjects.PAGE_TITLE,''))+council_subjects.page_body(),[crumbs(('Church Documents','magisterium/'),(council_subjects.PAGE_TITLE,'magisterium/trinity/'))])
+    for _pg in council_subjects.page_ids():
+        _m=council_subjects.page_meta(_pg)
+        out['magisterium/'+_pg]=(_m['title']+' · Church Documents · Bibliotheca Catholica',_m['desc'],crumb_html(('Church Documents','magisterium/'),(_m['title'],''))+council_subjects.page_body(_pg),[crumbs(('Church Documents','magisterium/'),(_m['title'],'magisterium/'+_pg+'/'))])
     # Search inside the hosted texts (scripts/text-search.js; the index is data/search/ from tools/build_text_search.py).
     n_ed=sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))
     ts=(head('Search the reading room','Search inside the texts','Find a word or phrase in the '+str(n_ed)+' editions hosted here. Put a phrase in quotation marks to find it exactly. Each result opens the book at that paragraph.')

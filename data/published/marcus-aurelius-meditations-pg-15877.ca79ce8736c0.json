@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-15877",
+   "url": "https://bibliothecacatholica.com/downloads/epub/marcus-aurelius-meditations-pg-15877.ca79ce8736c0.epub"
+  },
+  "fringe": false,
+  "slug": "marcus-aurelius-meditations-pg-15877.ca79ce8736c0",
+  "title": "Meditations",
+  "author": "Marcus Aurelius",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-15877 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "marcus-aurelius-meditations",
+  "editionId": "pg-15877",
+  "hostedEditionId": "pg-15877",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/marcus-aurelius-meditations-pg-15877.ca79ce8736c0.epub",
+    "bytes": 530054,
+    "sha256": "ca79ce8736c050d667e9b207daa154f7b04c009eb18efe40bd411896a613a3c4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/marcus-aurelius-meditations-pg-15877.ca79ce8736c0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/marcus-aurelius-meditations-pg-15877.ca79ce8736c0.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 530054,
+     "sha256": "ca79ce8736c050d667e9b207daa154f7b04c009eb18efe40bd411896a613a3c4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 792,
+  "batch": "batch-1"
+ },
+ "seq": 856
+}

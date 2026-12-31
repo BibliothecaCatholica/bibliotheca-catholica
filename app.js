@@ -789,6 +789,10 @@ document.addEventListener('keydown',function(e){if(!MN||!MN.classList.contains('
 /* P1 (2026-11-29): Escape closes a section list opened by hover or focus (WCAG 1.4.13) and keeps focus on its group link;
    the list can open again once focus or the pointer leaves the group */
 document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var open=document.querySelectorAll('.nav-g:hover,.nav-g:focus-within,.nav-g.nav-open');if(!open.length)return;var g=e.target.closest&&e.target.closest('.nav-g');Array.prototype.forEach.call(open,function(x){x.classList.add('nav-shut');x.classList.remove('nav-open')});if(g){var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()}});
+/* Site audit #48: ArrowDown on a desktop menu trigger opens its list and moves focus in; ArrowDown/ArrowUp step through items */
+document.addEventListener('keydown',function(e){if((e.key!=='ArrowDown'&&e.key!=='ArrowUp')||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;var items=Array.prototype.slice.call(g.querySelectorAll('.nav-sub a'));if(!items.length)return;
+  if(e.target.classList&&e.target.classList.contains('nav-gl')){if(e.key==='ArrowDown'){e.preventDefault();g.classList.remove('nav-shut');g.classList.add('nav-open');items[0].focus()}return}
+  var i=items.indexOf(e.target);if(i<0)return;e.preventDefault();items[(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length].focus()});
 document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
 /* Dec 10, 2026: choosing a link in a section list closes the list at once (it reopens on the next hover or focus) */

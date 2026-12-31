@@ -1,0 +1,174 @@
+{
+ "title": "The Four Great Evils of the Day (Manning, second edition 1871)",
+ "scan": "a591664700mannuoft",
+ "work": null,
+ "sourceRecord": "data/sources/ia-a591664700mannuoft.json",
+ "pageCheck": {
+  "date": "2026-12-30",
+  "leaves": [
+   20,
+   24,
+   27,
+   37,
+   52,
+   77,
+   91,
+   103,
+   125,
+   128
+  ],
+  "wordsRead": 1622,
+  "wordErrorsFound": 0,
+  "rate": 1.0,
+  "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/a591664700mannuoft.json"
+ },
+ "pageReadReport": {
+  "front": {
+   "delete": [
+    "LIBRARY ST. MARY'S COLLEGE (library stamp, if present in hosted text)",
+    "handwriting on title page: 'Manning,' written before and a stroke through HENRY EDWARD, plus a pen stroke after the title (if present in hosted text)"
+   ],
+   "fix": [
+    {
+     "hosted": "clear-mess",
+     "printed": "clearness (printed 'clear-' at line end, 'ness.' next line; hyphen is line-end only)"
+    }
+   ],
+   "notes": [
+    "Title page leaf 7 prints: THE / FOUR GREAT EVILS OF THE DAY. / BY / HENRY EDWARD, ARCHBISHOP OF WESTMINSTER. / SECOND EDITION. / LONDON: BURNS, OATES, AND COMPANY, 17, 18 Portman Street and 63 Paternoster Row. / 1871. The scan has a purple library stamp, a handwritten name before 'Henry Edward' with the name struck through, and a pen stroke at the end of the title; the hosted front text shows none of these in the first 3500 characters, so nothing to delete beyond what is listed as conditional. Hosted title block text itself matches the print.",
+    "Contents is leaf 9 (four lectures, pages 1, 37, 71, 104); removed from hosted front as intended.",
+    "Prefatory note leaf 11 matches hosted except 'clear-mess' for 'clearness'.",
+    "Lecture I opens about leaf 13 (printed p.1 = leaf 13; leaf offset +12 up to at least p.117)."
+   ]
+  },
+  "back": {
+   "leaf_compared": 154,
+   "printed_page": 142,
+   "content": "Last text page (leaf 154, p.142) ends the quotation 'When these things begin to come to pass, look up, and lift up your heads; for your redemption is at hand.' with footnote marker 24, then footnote '24 St. Luke xxi. 28.', then 'THE END.', then the imprint 'LONDON: ROBSON AND SONS, PRINTERS, PANCRAS ROAD, N.W.'. Leaves 155-157 blank, 158 endpaper, 159-160 cover, 161 fetch returned HTTP 500 (not 503) twice, 162-164 colour target.",
+   "after_THE_END": "LONDON: ROBSON AND SONS, PRINTERS, PANCRAS ROAD, N.W. (printer's imprint); the hosted end text was not available to me, only this printed content",
+   "hosted_end_not_checked_because": "JSON contains only the front and ten windows"
+  },
+  "pages": [
+   {
+    "leaf": 18,
+    "compared_leaf": 20,
+    "words": 170,
+    "word_errors": [],
+    "mark_errors": [
+     "hosted '* The fool hath thought' has an asterisk where the print has an opening single quote"
+    ],
+    "structure": [
+     "compared stretch runs from 'speeches and writings' to \"' for,\" on printed p.8; the footnote printed on this page (4, Rom. i. 20, 22) and its marker lie outside the window, so not verifiable"
+    ]
+   },
+   {
+    "leaf": 23,
+    "compared_leaf": 24,
+    "words": 163,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.12 (from 'Does this Philosophy') into p.13 (to 'which'); no footnotes printed on either page; compared_leaf 24 and 25"
+    ]
+   },
+   {
+    "leaf": 26,
+    "compared_leaf": 27,
+    "words": 155,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.15 (from 'what was called the Reformation') into p.16 (to 'now is'); no footnotes on either page; compared_leaf 27 and 28"
+    ]
+   },
+   {
+    "leaf": 36,
+    "compared_leaf": 37,
+    "words": 163,
+    "word_errors": [],
+    "mark_errors": [
+     "hosted '* Am I' (asterisk for opening quote)",
+     "hosted 'this? ‘Can' (closing quote missing after 'this?')",
+     "hosted 'it? *If' (closing quote missing after 'it?' and asterisk for opening quote)",
+     "hosted \"in it.* Little\" (asterisk for closing quote)",
+     "hosted '* Where' (asterisk for opening quote)"
+    ],
+    "structure": [
+     "printed p.25 ends mid-sentence at 'multitude;' and the hosted text breaks the paragraph there (page break turned into a paragraph break); the sentence continues 'we are bound up with them' on p.26",
+     "stretch spans p.25 and p.26; compared_leaf 37 and 38; no footnotes on either page"
+    ]
+   },
+   {
+    "leaf": 50,
+    "compared_leaf": 52,
+    "words": 177,
+    "word_errors": [],
+    "mark_errors": [
+     "hosted 'ignorance in. the intellect' has a stray period after 'in'",
+     "hosted \"* flesh.'\" asterisk for opening quote (twice: 'the ‘flesh.’' and 'the wisdom of the flesh' quotes: hosted '* the wisdom of the flesh;' also asterisk)"
+    ],
+    "structure": [
+     "stretch spans printed p.40 (from 'man as he is') into p.41 (to 'it is false, and'); printed footnote 1 (Rom. viii. 1-8) on p.40 is not in the window, so its note block could not be checked; compared_leaf 52 and 53"
+    ]
+   },
+   {
+    "leaf": 75,
+    "compared_leaf": 77,
+    "words": 164,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.65 (from 'luxury, the worldliness') into p.66 (to 'The Catholic Church'); printed footnote 13 (St. Matt. iii. 2) is on p.65 above the stretch's marker 'at hand.13' which is before the window start; not in window so unverifiable; printed gap after 'among us' (before 'First') kept as-is in hosted; compared_leaf 77 and 78"
+    ]
+   },
+   {
+    "leaf": 88,
+    "compared_leaf": 91,
+    "words": 158,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.79 (from 'the creation of God') into p.80 (to 'They'); p.79 has no footnote; p.80 footnote 5 (Rom. xiii. 1) is after the window end; compared_leaf 91 and 92"
+    ]
+   },
+   {
+    "leaf": 100,
+    "compared_leaf": 103,
+    "words": 158,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.91 (from 'ordained.') into p.92 (to 'the civil and the spiritual'); no footnotes on either page; compared_leaf 103 and 104"
+    ]
+   },
+   {
+    "leaf": 121,
+    "compared_leaf": 125,
+    "words": 158,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "hosted block '[Note: 8 St. Matt. xii. 30.]' follows the paragraph ending 'intellectual freedom of man' (printed p.113), but footnote 8 is printed at the foot of p.111 (marker 'against Me.8' there); the note block sits two pages later than its marker, and no footnote is printed on p.113; text words correct; stretch spans p.113 and p.114 (to 'understanding as'); compared_leaf 125 and 126"
+    ]
+   },
+   {
+    "leaf": 124,
+    "compared_leaf": 128,
+    "words": 156,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "stretch spans printed p.116 (from 'revelation into the sphere') into p.117 (to 'supreme authority'); no footnotes on either page; compared_leaf 128 and 129"
+    ]
+   }
+  ]
+ },
+ "gapCheck": [
+  "ours 29912 archive 31139 archive words covered 0.955"
+ ],
+ "beautyCheck": [
+  "data/texts/ia-a591664700mannuoft.txt: 29970 words, no must-fix finding",
+  "  6 bare digit note calls                                     2  (0.7 per 10,000 words)  e.g.  of God, neither can it be.9 |  the Church from the State.4",
+  "  6 notes in the old \"[Note: ...]\" box form (not linked)      1  (0.3 per 10,000 words)  e.g. 29 note paragraphs"
+ ]
+}

@@ -281,6 +281,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
                   # Hand-made map (December 30, 2026): Lettere di Giovanni dalle Celle (ia-bub_gb_Y29JAAAAMAAJ-ne), 33 letters and the Osservazioni.
                   ('lettere-giovanni-dalle-celle', 'ia-bub_gb_Y29JAAAAMAAJ-ne'),
+                  # Hand-made map (December 30, 2026): Cavalca's Disciplina degli spirituali (ia-disciplinadeglis00cava-ne), 88 parts.
+                  ('disciplina-degli-spirituali', 'ia-disciplinadeglis00cava-ne'),
                   # auto_map draft (December 28, 2026): Letters to a Sceptic on Religious Matters (ia-letterstoascepti00balmuoft-ne), 25 parts.
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
@@ -290,6 +292,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('daniel-voyage-to-the-world-of-cartesius', 'ia-daniel-cartesius-1692-ne'),
                   # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.
                   ('cornaeus-ens-rationis', 'mdz-bsb11207929-ne'),
+                  # Hand-made map (December 30, 2026): Cusa's De pace fidei (hab-413-theol-2f-de-pace-fidei-ne), 20 parts.
+                  ('cusa-de-pace-fidei', 'hab-413-theol-2f-de-pace-fidei-ne'),
                   # auto_map draft (December 29, 2026): Treatise on Purgatory (ia-thetreatiseonpurgatory), 19 parts.
                   ('treatise-on-purgatory', 'ia-thetreatiseonpurgatory'),
                   # auto_map draft (December 29, 2026): Manual for Interior Souls (ia-manualforinterio00grouiala), 65 parts.
@@ -300,6 +304,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
                   # auto_map draft (December 29, 2026): The Sinner's Guide (ia-sinnersguide00luis), 49 parts.
                   ('sinners-guide', 'ia-sinnersguide00luis'),
+                  # auto_map draft (December 30, 2026): Meditations (pg-15877), 12 parts.
+                  ('marcus-aurelius-meditations', 'pg-15877'),
+                  ('plays-of-roswitha', 'pg-59770'),
                   # auto_map draft (December 30, 2026): Summa Contra Gentiles, Book I (ia-summacontragenti01thomuoft), 101 parts.
                   ('summa-contra-gentiles-book-1', 'ia-summacontragenti01thomuoft'),
                   # Hand-split map (December 30, 2026): Visits to the Most Holy Sacrament (ia-visitstothemosth00liguuoft), 90 parts, each of the 31 visits and 31 visits to the Blessed Virgin its own part.
@@ -314,6 +321,22 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('sacrament-of-friendship', 'ia-sacramentoffrien00schuuoft'),
                   # Hand-made map (December 30, 2026): Little Book of Eternal Wisdom (ia-littlebookofeter00seusiala-nb2).
                   ('little-book-of-eternal-wisdom', 'ia-littlebookofeter00seusiala-nb2'),
+                  # auto_map draft (December 30, 2026): On Union with God (ia-onunionwithgod00albeuoft), 17 parts.
+                  ('on-union-with-god-albert-the-great', 'ia-onunionwithgod00albeuoft'),
+                  # auto_map draft (December 30, 2026): Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis (ia-catechismonmoder00lemiuoft), 7 parts.
+                  ('lemius-catechism-on-modernism', 'ia-catechismonmoder00lemiuoft'),
+                  # auto_map draft (December 30, 2026): Blessed Edmund Campion (ia-blessededmundcam00guin), 7 parts.
+                  ('guiney-blessed-edmund-campion', 'ia-blessededmundcam00guin'),
+                  # auto_map draft (December 30, 2026): The Grounds of Faith (ia-thegroundsoffait00edwauoft), 4 parts.
+                  ('manning-grounds-of-faith', 'ia-thegroundsoffait00edwauoft'),
+                  # auto_map draft (December 30, 2026): The Mystical Knowledge of God (ia-mysticalknowledg00loui), 9 parts.
+                  ('mystical-knowledge-of-god-louismet', 'ia-mysticalknowledg00loui'),
+                  # auto_map draft (December 30, 2026): Ye Are Christ's: Eighty-four Considerations for Boys (ia-yearechrists00rickuoft), 84 parts.
+                  ('ye-are-christs-rickaby', 'ia-yearechrists00rickuoft'),
+                  # auto_map draft (December 30, 2026): Sin and Its Consequences (ia-a591995600mannuoft), 8 parts.
+                  ('manning-sin-and-its-consequences', 'ia-a591995600mannuoft'),
+                  # auto_map draft (December 30, 2026): The Four Great Evils of the Day (ia-a591664700mannuoft), 4 parts.
+                  ('manning-four-great-evils-of-the-day', 'ia-a591664700mannuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

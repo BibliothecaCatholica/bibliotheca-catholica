@@ -29,7 +29,7 @@
   }
  ],
  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (115 of 5524 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned on Dec 24, 2026 (log in docs/research/near-miss-2026-12-23/): scan debris, signature marks and library-card lines cut; page-foot footnotes that the scan had run into sentences were moved after their paragraphs, 26 by rule and 11 after reading the page images, with no word changed.",
- "words": 40746,
+ "words": 40753,
  "unknownWords": 224,
  "readRate": 0.9945,
  "flaggedBlocks": 122,
@@ -902,11 +902,11 @@
   }
  ],
  "text": "data/texts/ia-a615268500wiseuoft.txt",
- "sha256": "7a4f7ff90b04ff67ce8b63871d761d30a6156efb2b5b5fe5160201d8e1ffcb1a",
+ "sha256": "a257c161888f7d39ea727967529adb8eb0878f5257cc451701358cbaaa501b05",
  "checked": "2026-12-23",
  "readGate": {
   "gate": 0.995,
-  "words": 40746,
+  "words": 40753,
   "unknown": 224,
   "readRate": 0.9945,
   "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",

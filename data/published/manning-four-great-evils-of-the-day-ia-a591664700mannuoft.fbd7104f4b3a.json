@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a591664700mannuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/manning-four-great-evils-of-the-day-ia-a591664700mannuoft.fbd7104f4b3a.epub"
+  },
+  "fringe": false,
+  "slug": "manning-four-great-evils-of-the-day-ia-a591664700mannuoft.fbd7104f4b3a",
+  "title": "The Four Great Evils of the Day",
+  "author": "Henry Edward Manning",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a591664700mannuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "manning-four-great-evils-of-the-day",
+  "editionId": "ia-a591664700mannuoft",
+  "hostedEditionId": "ia-a591664700mannuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/manning-four-great-evils-of-the-day-ia-a591664700mannuoft.fbd7104f4b3a.epub",
+    "bytes": 215855,
+    "sha256": "fbd7104f4b3ae19713abceb72ffb227ca9c31bff94dad40bb637ba4bf8a4d2c9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/manning-four-great-evils-of-the-day-ia-a591664700mannuoft.fbd7104f4b3a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/manning-four-great-evils-of-the-day-ia-a591664700mannuoft.fbd7104f4b3a.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 215855,
+     "sha256": "fbd7104f4b3ae19713abceb72ffb227ca9c31bff94dad40bb637ba4bf8a4d2c9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 791,
+  "batch": "batch-1"
+ },
+ "seq": 876
+}

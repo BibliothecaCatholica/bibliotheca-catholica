@@ -587,6 +587,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne', 'lang': 'fr',
         'la_label': 'Gaume et Cie, Paris, 1888',
     },
+    'hab-413-theol-2f-de-pace-fidei-ne-en': {
+        'kind': 'translation', 'work': 'cusa-de-pace-fidei', 'original': 'hab-413-theol-2f-de-pace-fidei-ne', 'lang': 'la',
+        'la_label': 'Basel, 1565',
+    },
     'mdz-bsb11207929-ne-en': {
         'kind': 'translation', 'work': 'cornaeus-ens-rationis', 'original': 'mdz-bsb11207929-ne', 'lang': 'la',
         'la_label': 'Job Hertz, 1659',
@@ -598,6 +602,10 @@ EDITIONS = {
     'ia-bub_gb_Y29JAAAAMAAJ-ne-en': {
         'kind': 'translation', 'work': 'lettere-giovanni-dalle-celle', 'original': 'ia-bub_gb_Y29JAAAAMAAJ-ne', 'lang': 'it',
         'la_label': 'Tipografia dei classici sacri, Roma, 1845',
+    },
+    'ia-disciplinadeglis00cava-ne-en': {
+        'kind': 'translation', 'work': 'disciplina-degli-spirituali', 'original': 'ia-disciplinadeglis00cava-ne', 'lang': 'it',
+        'la_label': 'Giovanni Silvestri, Milan, 1838',
     },
 }
 

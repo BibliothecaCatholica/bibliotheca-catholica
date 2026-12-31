@@ -3361,3 +3361,4 @@ main:has(.rites-hero){padding-top:0}
 .cd-landing .cd-lt p{color:#f2ebdd;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.5;margin:0}
 main:has(.cd-landing){padding-top:0}
 @media(max-width:720px){.cd-landing .cd-lt{position:static;transform:none;max-width:none;padding:22px 20px 26px;background:#1b1712}}
+.au-folded .au-nm{color:var(--ink,inherit)}.au-folded .au-ln{display:block;color:var(--muted);font-size:15px}

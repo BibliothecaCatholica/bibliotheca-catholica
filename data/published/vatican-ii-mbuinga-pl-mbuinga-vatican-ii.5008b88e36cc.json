@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pl-mbuinga-vatican-ii",
+   "url": "https://bibliothecacatholica.com/downloads/epub/vatican-ii-mbuinga-pl-mbuinga-vatican-ii.5008b88e36cc.epub"
+  },
+  "fringe": false,
+  "slug": "vatican-ii-mbuinga-pl-mbuinga-vatican-ii.5008b88e36cc",
+  "title": "Vatican II: Questionnement et valorisation du Concile pour une Église synodale",
+  "author": "Willy-Pierre Mbuinga Mayunda",
+  "year": 2024,
+  "rightsBasis": "open-license",
+  "rightsEvidence": "the hosted edition pl-mbuinga-vatican-ii (data/library.json)",
+  "readGate": "hosted",
+  "workId": "vatican-ii-mbuinga",
+  "editionId": "pl-mbuinga-vatican-ii",
+  "hostedEditionId": "pl-mbuinga-vatican-ii",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/vatican-ii-mbuinga-pl-mbuinga-vatican-ii.5008b88e36cc.epub",
+    "bytes": 1611969,
+    "sha256": "5008b88e36cceae7c8408096f35f298fc1c0fdcb6c6b4aacc6c8cdd3e23f7f50",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/vatican-ii-mbuinga-pl-mbuinga-vatican-ii.5008b88e36cc.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/vatican-ii-mbuinga-pl-mbuinga-vatican-ii.5008b88e36cc.epub",
+    "upload": {
+     "at": "2026-12-31",
+     "batch": "batch-1",
+     "bytes": 1611969,
+     "sha256": "5008b88e36cceae7c8408096f35f298fc1c0fdcb6c6b4aacc6c8cdd3e23f7f50",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 829,
+  "batch": "batch-1"
+ },
+ "seq": 893
+}

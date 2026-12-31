@@ -45,7 +45,7 @@ function view(render,id){
     if(!plan){main.innerHTML='<div class="empty"><p>This reading plan could not be loaded. <a href="/reading/'+esc(id)+'/">Open the plain version</a>.</p></div>';return}
     var list=getRead(id),read={};list.forEach(function(n){read[n]=true});var today=todayIso(),cur=plan.days.filter(function(d){return d.date===today})[0];
     var state={today:today,read:read};
-    var h='<nav class="crumbs small" aria-label="Breadcrumb"><a href="#/">Bibliotheca Catholica</a> › <a href="#/reading">Reading Lists</a> › <span aria-current="page">'+esc(plan.t)+'</span></nav>'+
+    var h='<nav class="crumbs small" aria-label="Breadcrumb"><a href="#/">Bibliotheca Catholica</a> › <a href="#/library">The reading room</a> › <span aria-current="page">'+esc(plan.t)+'</span></nav>'+
       '<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+esc(longDate(plan.start).replace(/^\w+, /,''))+' to '+esc(longDate(plan.end).replace(/^\w+, /,''))+', '+plan.year+'</div><h1>'+esc(plan.t)+'</h1><p class="lede">'+esc(plan.intro)+'</p>'+
       '<div class="plan-tools"><span id="plan-progress" role="status">'+esc(progress(plan,read))+'</span>'+(cur?'<a class="btn ghost" href="#day-'+cur.day+'" id="plan-jump">Go to today, day '+cur.day+'</a>':'')+'<button type="button" class="btn ghost" id="plan-print">Print the plan</button><button type="button" class="btn ghost" id="plan-reset"'+(list.length?'':' hidden')+'>Clear marks</button></div>'+
       '<p class="small plan-privacy">Your marks are saved only in this browser.</p></div>'+

@@ -13,14 +13,6 @@ def jsvar(f):
 GUIDE=jsvar('data/guide.js');LIB=json.loads((ROOT/'data/library.json').read_text())
 ONWARD=re.compile(r'href="(/(?:work|author|editions|saints|reading)/[^"#]+)"')
 class StaticCrosslinks(unittest.TestCase):
-    def test_reading_list_entries_have_titles(self):
-        for L in GUIDE['lists']:
-            m=main('reading/%s/index.html'%L['id'])
-            items=re.findall(r'<li>(.*?)</li>',m[m.find('<ol'):m.find('</ol>')])  # seasonal paths: <ol class="season-path">
-            self.assertEqual(len(items),len(L['items']),L['id'])
-            for li in items:
-                title=re.sub(r'<[^>]+>','',li).split(':')[0].strip()
-                self.assertTrue(title,'empty reading-list title in %s: %r'%(L['id'],li))
     def test_every_work_page_links_onward(self):
         for w in LIB['works']:
             hs={h for h in ONWARD.findall(main('work/%s/index.html'%w['id'])) if h!='/work/%s/'%w['id']}

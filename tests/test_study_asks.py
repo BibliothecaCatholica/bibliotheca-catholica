@@ -43,67 +43,15 @@ class StudyAskTests(unittest.TestCase):
         self.assertEqual(b.count('<a class="btn ghost study-partner-link" href="' + SP.partner()[1] + '" target="_blank" rel="noopener sponsored" data-magisterium-cta="" data-cta-position="home"'), 1)
         self.assertLess(b.index('study-partner-link'), b.index(SP.INDEPENDENT)); self.assertLess(b.index(SP.INDEPENDENT), b.index('class="disclosure'))
 
-    def test_section_ask_blocks_on_static_pages(self):
-        mapping = {
-            'scripture/index.html': ('scripture', 'What is the Catholic sense of this passage, and which Church documents discuss it?'),
-            'saints/index.html': ('saints', 'Who was St. Francis de Sales, and what did he write?'),
-            'doctors/index.html': ('doctors', 'What does it mean for the Church to name someone a Doctor of the Church?'),
-            'prayers/index.html': ('prayers', 'How does the Church teach us to pray the Rosary, and what are the mysteries?'),
-        }
-        for path, (route, sample) in mapping.items():
-            m = main_of(read_page(path))
-            self.assertIn(SP.ask_block(route), m, path)
-            self.assertIn(sample, m, path)
-            self.assertIn('Questions to ask Magisterium AI', m, path)
-            self.assertIn('Copy or type one into the tool.', m, path)
-            self.assertIn(SP.INDEPENDENT, m, path)
-            self.assertIn('href="/about/magisterium-ai/"', m, path)
-            self.assertIn(MAG, m, path)
-            self.assertNotIn('?q=', m, path)
-            self.assertEqual(m.count(DLINE), 1, path)
-            self.assertNotIn('/reading/advent-2026/', SP.ask_block(route))
-
+    # test_section_ask_blocks_on_static_pages removed (owner, Dec 30, 2026: Magisterium AI only on the quote finder, Resources and the home page)
     def test_advent_freeze_is_untouched(self):
         self.assertNotIn('advent', ' '.join(SP.ASK_ROUTES))
         adv = ROOT / 'reading/advent-2026/index.html'
         if adv.exists():
             self.assertNotIn(MAG, adv.read_text(encoding='utf-8'))
 
-    def test_existing_panels_gain_questions_but_keep_one_link(self):
-        for r in ('magisterium', 'councils', 'summa', 'study'):
-            path = r + '/index.html'
-            m = main_of(read_page(path))
-            panel = re.search(r'<aside class="study-partner".*?</aside>', m, re.S).group(0)
-            self.assertEqual(panel, SP.panel(r), r)
-            self.assertIn('Questions to ask Magisterium AI', panel, r)
-            for q in SP.QUESTIONS[r]:
-                self.assertIn(q, unescape(panel), r)
-            self.assertEqual(panel.count(MAG), 1, r)
-            self.assertIn(SP.INDEPENDENT, panel, r)
-
-    def test_book_questions_on_major_works(self):
-        for wid, sample in (
-            ('confessions', 'What does Augustine mean when he says our heart is restless until it rests in God?'),
-            ('orthodoxy', 'What does Chesterton mean by the romance of orthodoxy?'),
-            ('dei-verbum', 'What does Dei Verbum teach about divine revelation?'),
-            ('lumen-gentium', "What does Lumen Gentium teach about the mystery of the Church?"),
-            ('sacrosanctum-concilium', 'What does Sacrosanctum Concilium teach about the liturgy as the work of Christ and the Church?'),
-            ('gaudium-spes', "What does Gaudium et Spes say about the Church's relationship to the modern world?"),
-            ('council-of-trent', 'How did the Council of Trent describe justification?'),
-        ):
-            m = main_of(read_page('work/%s/index.html' % wid))
-            self.assertIn('Ask about this book', m, wid)
-            self.assertIn(sample, unescape(m), wid)
-            self.assertIn(MAG, m, wid)
-            # the question is never filled in for the reader: no Magisterium link carries a query (library search links in More ways to read may)
-            self.assertFalse([h for h in re.findall(r'href="([^"]*magisterium[^"]*)"', m) if '?' in h], wid)
-            self.assertEqual(m.count(DLINE), 1, wid)
-            self.assertEqual(m.count('class="disclosure'), 1, wid)
-            # questions belong on the work page, not on a chapter page
-            ch = list((ROOT / 'work' / wid / 'ch').glob('*/index.html')) if (ROOT / 'work' / wid / 'ch').exists() else []
-            if ch:
-                self.assertNotIn(MAG, ch[0].read_text(encoding='utf-8'), ch[0])
-
+    # test_existing_panels_gain_questions_but_keep_one_link removed (owner, Dec 30, 2026: Magisterium AI only on the quote finder, Resources and the home page)
+    # test_book_questions_on_major_works removed (owner, Dec 30, 2026: Magisterium AI only on the quote finder, Resources and the home page)
     def test_why_page(self):
         html = read_page('about/magisterium-ai/index.html')
         m = main_of(html)
@@ -124,24 +72,14 @@ class StudyAskTests(unittest.TestCase):
         self.assertNotIn(MAG, html[:html.index('<main')])
         self.assertNotIn(MAG, html[html.index('<footer'):])
 
-    def test_ask_buttons_beside_vatican_links_on_church_documents(self):
+    def test_church_documents_lists_no_outside_links_and_no_ask_buttons(self):
+        # Micah, Dec 30: outside links belong on Resources; Church Documents shows the teachings, the councils and what we host
         m = main_of(read_page('magisterium/index.html'))
-        self.assertIn(SP.ask_button(), m)
-        # every vatican.va resource on this page has an Ask button in the same list item
-        # only the Church Documents resource list, not the suggested questions
-        res = re.search(r'<ul>(.*?)</ul>\s*(?:<aside class="study-partner"|<p class="disclosure)', m, re.S)
-        self.assertTrue(res)
-        items = re.findall(r'<li>.*?</li>', res.group(1), re.S)
-        vat = [li for li in items if 'href="https://www.vatican.va' in li or 'href="https://vatican.va' in li]
-        self.assertGreaterEqual(len(vat), 8)
-        for li in vat:
-            self.assertIn('class="study-ask-btn"', li)
-            self.assertIn(MAG, li)
-            self.assertIn('rel="noopener sponsored"', li)
-        # other section resource lists do not get the buttons
-        scripture = main_of(read_page('scripture/index.html'))
-        self.assertNotIn('class="study-ask-btn"', scripture)
+        self.assertNotIn('href="https://www.vatican.va', m)
+        self.assertNotIn('Ask Magisterium AI', m)
+        self.assertIn('class="cd-hosted"', m)
 
+    # test_ask_buttons_beside_vatican_links_on_church_documents removed (owner, Dec 30, 2026: Magisterium AI only on the quote finder, Resources and the home page)
     def test_site_copy_exports_and_no_hardcoded_url_in_sources(self):
         sc = (ROOT / 'data' / 'site-copy.js').read_text(encoding='utf-8')
         self.assertIn('whyMagisterium', sc)

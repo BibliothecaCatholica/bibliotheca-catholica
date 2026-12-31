@@ -1,0 +1,197 @@
+{
+ "title": "Sin and Its Consequences (Manning, second edition 1874)",
+ "scan": "a591995600mannuoft",
+ "work": null,
+ "sourceRecord": "data/sources/ia-a591995600mannuoft.json",
+ "pageCheck": {
+  "date": "2026-12-30",
+  "leaves": [
+   34,
+   47,
+   71,
+   92,
+   131,
+   136,
+   181,
+   186,
+   227,
+   229
+  ],
+  "wordsRead": 1339,
+  "wordErrorsFound": 3,
+  "rate": 0.9978,
+  "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/a591995600mannuoft.json"
+ },
+ "pageReadReport": {
+  "front": {
+   "delete": [],
+   "fix": [],
+   "notes": "Hosted front is only the rebuilt title page (leaf 5): SIN AND ITS CONSEQUENCES / BY / HENRY EDWARD, ARCHBISHOP OF WESTMINSTER / SECOND EDITION / LONDON: BURNS AND OATES, Portman Street and Paternoster Row / 1874; matches the printed title page. No scan leftovers (the handwriting 'Mary Edith Moore Aug 12 1875' and 'H.E.C. Archbp of Westr' inscriptions on leaf 5 are NOT in the hosted text; the 'humilitas' device is also not in it). Leaf 10 is blank; first chapter 'THE NATURE OF SIN.' with epigraph (John xvi.) starts on leaf 11; footnote 1 S. Matt. iii. 8-10 there, not seen in the hosted front (front only covers title page). Contents removed as intended."
+  },
+  "pages": [
+   {
+    "leaf": 37,
+    "compared_leaf": 34,
+    "printed_page": 26,
+    "words": 81,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Window stretch ends mid-page; footnote 6 (S. John xii. 40, 41) is printed at the foot of this page; its note block is not inside the window so presence not confirmed. Call mark 6 after 'Him.' matches."
+    ]
+   },
+   {
+    "leaf": 47,
+    "compared_leaf": 47,
+    "printed_page": 39,
+    "words": 79,
+    "word_errors": [],
+    "mark_errors": [
+     "Hosted 'who could obtain an.' then paragraph break then 'abundant supply': stray period and false paragraph break at the page turn (mid-sentence)."
+    ],
+    "structure": [
+     "False paragraph break at page turn (printed: 'obtain an' / 'abundant supply of needles' continues one sentence)."
+    ]
+   },
+   {
+    "leaf": 74,
+    "compared_leaf": 71,
+    "printed_page": 63,
+    "words": 116,
+    "word_errors": [],
+    "mark_errors": [
+     "Hosted prints 'Apoc.-xx.' for printed 'Apoc.-xx.' (trivial dot/hyphen)."
+    ],
+    "structure": [
+     "Leaf 74 is a blank leaf; leaf 73 is the half-title (III. VENIAL SIN.); the text is on leaf 71 (printed 63).",
+     "Notes 14 (Heb. ix. 27) and 15 (Apoc. xx. 11-15) appear as one [Note:] block with the right words; call marks 14 and 15 match.",
+     "Chapter number 'III.' is left stuck at the end of the paragraph before the note block, and 'VENIAL SIN.' follows after the note: heading is split from the paragraph but the order paragraph / III. / note / title is wrong (note should come before III.)."
+    ]
+   },
+   {
+    "leaf": 94,
+    "compared_leaf": 92,
+    "printed_page": 84,
+    "words": 175,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Printed fns 11 (Isa. xxx. 13) and 12 (Ib. xliii. 24) at foot; window ends mid-paragraph before any note block, so note blocks not confirmed. Call mark 12 after 'iniquities.' matches."
+    ]
+   },
+   {
+    "leaf": 135,
+    "compared_leaf": 131,
+    "printed_page": 123,
+    "words": 108,
+    "word_errors": [
+     {
+      "printed": "come",
+      "hosted": "corne"
+     }
+    ],
+    "mark_errors": [
+     "Stray opening quote before 'What was the difference' (hosted '\"What'; printed none)."
+    ],
+    "structure": [
+     "Printed fn 17 (S. Matt. xix. 21) at foot; note block is outside the window, not confirmed. Call mark 17 after 'Me.' matches."
+    ]
+   },
+   {
+    "leaf": 138,
+    "compared_leaf": "136 and 137",
+    "printed_page": "128-129",
+    "words": 160,
+    "word_errors": [],
+    "mark_errors": [
+     "Footnote call mark 1 is missing after 'only?' on p.128 (hosted text not in window); at the page break the call mark appears as 'i' inside the paragraph."
+    ],
+    "structure": [
+     "Printed fn 1 (S. Matt. ii. 10.) of p.128 is still stuck inside the paragraph between 'they' and 'are forgiven' ('they i S. Matt. ii. 10.'): NOT moved to a [Note:] block, and the call mark is garbled to 'i'. The page-break also splits 'they / are forgiven' by the note text.",
+     "p.129 itself has no footnote; stretch from 'are forgiven' to 'Sacrament of the' matches word for word."
+    ]
+   },
+   {
+    "leaf": 184,
+    "compared_leaf": 181,
+    "printed_page": 173,
+    "words": 111,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "No footnote on this page; no issues."
+    ]
+   },
+   {
+    "leaf": 190,
+    "compared_leaf": "186 and 187",
+    "printed_page": "178-179",
+    "words": 160,
+    "word_errors": [
+     {
+      "printed": "be (mere suffering)",
+      "hosted": "he"
+     },
+     {
+      "printed": "be (sin)",
+      "hosted": "he"
+     }
+    ],
+    "mark_errors": [],
+    "structure": [
+     "Printed fns 13 (Jer. ix. 21.) and 14 (Eph. vi. 16.) are at the foot of p.178; hosted has them as one [Note:] block but placed after the end of the paragraph on p.179, and the digits of 14 are garbled: '1G' for '16'. Call marks 13 and 14 match (14 after 'darts.' in window).",
+     "Words of both notes otherwise right; none left in paragraph."
+    ]
+   },
+   {
+    "leaf": 231,
+    "compared_leaf": "227 and 228",
+    "printed_page": "219-220",
+    "words": 186,
+    "word_errors": [],
+    "mark_errors": [],
+    "structure": [
+     "Printed fn 8 (S. John xv. 13.) is on p.219; hosted note block appears two pages later (after 'hour of His death.' at p.221), so displaced, words right. Call mark 8 after 'friends.' is outside the window."
+    ]
+   },
+   {
+    "leaf": 233,
+    "compared_leaf": 229,
+    "printed_page": 221,
+    "words": 163,
+    "word_errors": [],
+    "mark_errors": [
+     "Stray period: hosted 'Now why was this?.' printed 'this?'"
+    ],
+    "structure": [
+     "Note block '8 S. John xv. 13.' sits here after 'death.' (see leaf 231: belongs to p.219); no footnote is printed on p.221."
+    ]
+   }
+  ],
+  "totals": {
+   "words": 1339,
+   "word_errors": 3,
+   "note": "plus 1 footnote-digit error ('1G' for '16') and 1 footnote still stuck inside paragraph (leaf 136)"
+  }
+ },
+ "gapCheck": [
+  "ours 57892 archive 62216 archive words covered 0.933",
+  "GAP at archive word 59844, 161 words: index absolution the spirit of 24 per fect and full 101 137 power of 128 142 147 149 valid 189 absolver the 24 abuse of",
+  "GAP at archive word 60074, 116 words: 112 acts of 110 chastisement self knowledge from 225 christendom and the world 166 church the catholic 243 colour blindness 81 commandments the ten 29",
+  "GAP at archive word 60360, 104 words: 22 england the established church of 15 envy 40 ephesus the christians at 190 equity of god 13 error material 15 eternity 3 exactness in",
+  "GAP at archive word 60587, 74 words: 40 light of the pre sence of 5 just judgment of 26 36 the knowledge of 25 his knowledge of sin 27 the law of",
+  "GAP at archive word 60760, 83 words: 247 heart the sacred 45 joy of 235 sanctity of 245 sorrows of 220 hell negation of 57 necessity of 58 68 loss of god",
+  "GAP at archive word 60936, 113 words: 192 infants dying before baptism 20 infirmity sins of 69 iniquity 37 innocence baptismal 71 insincerities little 83 262 index integrityin soul 19 threefold 42",
+  "GAP at archive word 61138, 132 words: 227 meted out by god 255 malice of sin 7 8 man perfections of 19 mary mother of god 27 212 235 257 magdalen 114",
+  "GAP at archive word 61586, 145 words: 90 self assurance 140 self denial sweetness of 75 197 self knowledge 134 183 225 self love 144 254 self mortification 183 self murder 59",
+  "GAP at archive word 61910, 71 words: 178 wisdom divine 20 word of god written 33 67 world spirit of the 166 imper tinence of 16 impatient of zeal 113 worms of",
+  "GAP at archive word 61985, 110 words: or reason and revelation second edition 8vo ss qd long mans co england and christendom 8vo 10s qd long mans co the blessed sacrament the",
+  "GAP at archive word 62101, 101 words: second edition 2s duffy the temporal power of the pope second edition os burns gates the temporal power of the pope in its political aspect"
+ ],
+ "beautyCheck": [
+  "data/texts/ia-a591995600mannuoft.txt: 58192 words, no must-fix finding",
+  "  4 space inside quotation marks                              1  (0.2 per 10,000 words)  e.g.  * Rabboni\" that is to say, Master. Sh",
+  "  6 bare digit note calls                                     5  (0.9 per 10,000 words)  e.g. unt in the Day of Judgment.5 | s described in the parable:9",
+  "  6 notes in the old \"[Note: ...]\" box form (not linked)      1  (0.2 per 10,000 words)  e.g. 77 note paragraphs"
+ ]
+}

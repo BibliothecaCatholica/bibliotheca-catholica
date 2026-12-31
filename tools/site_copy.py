@@ -17,7 +17,6 @@ SECTION_LINKS=[
  ('/doctors/','Doctors of the Church','the saints honored for eminent teaching'),
  ('/timeline/','Timeline','saints and writers through the centuries'),
  ('/editions/','Editions & Translations','which translation of each classic to read or buy'),
- ('/reading/','Reading Lists','curated paths for beginners, apologetics, spiritual classics, and more'),
  ('/reading/advent-2026/','Advent with the Fathers','a daily reading plan for Advent 2026, November 29 to December 24'),
  ('/scripture/','Sacred Scripture','Bibles, commentaries, and daily readings'),
  ('/magisterium/','Church Documents','catechisms, councils, encyclicals, and canon law'),
@@ -166,6 +165,8 @@ PAGE_ART = {
              'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
  'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
              'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
+ 'classics': ('classics-rembrandt', 'Aristotle with a Bust of Homer', 'https://www.metmuseum.org/art/collection/search/437394', 3792, 4000,
+             'Painting: Aristotle in a dark cap and gold chain rests a hand on a bust of Homer and gazes at it.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 
@@ -184,7 +185,7 @@ PAGE_ART = {
              'Painting: the Virgin with the Child appears among angels in a dark sky above Saint Philip Neri, who kneels with his hands open toward her.'),
 }
 PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
-PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'season-advent', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
+PAINTED_ART={'classics', 'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'season-advent', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
 PAINTED_SIZES={'rites': (640, 1040), 'scripture': (640, 888), 'museum-editions': (640, 957), 'saints-calendar': (547,), 'prayer-cards': (594,), 'prayers-of-the-saints': (650,), 'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
@@ -203,6 +204,9 @@ PAINTED_CREDIT['season-advent']=('<cite>The Angel of the Annunciation</cite>, Se
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'classics': '<cite>Aristotle with a Bust of Homer</cite>, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0 (Open Access), '
+  'via <a href="https://www.metmuseum.org/art/collection/search/437394" target="_blank" rel="noopener">the Met</a>. '
+  'Shadows lightened (gamma 0.72 on luminance, colour kept, deepest blacks unchanged); no cropping or retouching.',
  'scripture': '<cite>The Sermon on the Mount</cite>, Sebastiano Ricci, about 1725. Sold at Sotheby\u2019s (lot 175); present owner not confirmed. Public domain. Photograph via '
   '<a href="https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'authors': '<cite>Saint Ambrose</cite>, Francisco de Goya, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0 (Open Access), via '
@@ -230,7 +234,8 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'scripture':'Sebastiano Ricci, The Sermon on the Mount, about 1725. Sold at Sotheby\u2019s (lot 175). Public domain, via Wikimedia Commons.',
+PAINTED_SHORT={'classics':'Aristotle with a Bust of Homer, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0. Shadows lightened.',
+ 'scripture':'Sebastiano Ricci, The Sermon on the Mount, about 1725. Sold at Sotheby\u2019s (lot 175). Public domain, via Wikimedia Commons.',
  'authors':'Francisco de Goya, Saint Ambrose, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0.',
  'museum-editions':'Sebastiano Ricci, Moses Defending the Daughters of Jethro, between 1708 and 1711. Private collection. Public domain, via Wikimedia Commons.',
  'prayer-cards':'Giovanni Battista Piazzetta, The Ecstasy of Saint Francis. Public domain, via Wikimedia Commons.',
@@ -261,16 +266,14 @@ def art_figure(key):
     if key in PAINTED_ART:
         if key in PAINTED_TALL:
             return ('<figure class="page-art painted tall"><img src="/assets/hero/' + f + '-757.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f
-                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                    '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>')  # no caption on a painting; its credit is on /credits/ (owner, December 30, 2026)
         wide = key in PAINTED_WIDE
         sizes = PAINTED_SIZES.get(key) or ((640, 1000, 1400, 2000) if wide else (640, 1000, 1400))
         srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
         mid = 1000 if 1000 in sizes else sizes[-1]
         return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset
                 + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 54vw') + '" width="' + str(w)
-                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>')  # no caption on a painting; its credit is on /credits/ (owner, December 30, 2026)
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
@@ -298,8 +301,7 @@ def author_art_figure(aid, A=None):
     srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
     mid = 1000 if 1000 in sizes else sizes[-1]
     return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset + '" sizes="(max-width: 900px) 100vw, 54vw" width="' + str(A['width'])
-            + '" height="' + str(A['height']) + '" style="--op:' + A['crop'] + ';--opm:' + A['cropMobile'] + '" fetchpriority="high" decoding="async" alt="' + E(A['alt']) + '"></figure>'
-            '<p class="art-credit painted-credit">' + E(A['credit']) + ' <a href="/credits/#' + A['creditId'] + '">Image credits</a></p>')
+            + '" height="' + str(A['height']) + '" style="--op:' + A['crop'] + ';--opm:' + A['cropMobile'] + '" fetchpriority="high" decoding="async" alt="' + E(A['alt']) + '"></figure>')
 def with_art(key, html_):
     """Puts a section's painting (or a plain band, for PLAIN_BAND keys) into its first .page-head; the same rule as withPageArt() in app.js."""
     if key in PLAIN_BAND:
@@ -315,9 +317,9 @@ def home_hero():
     return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'
      '<h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
      '<p class="hero-trans">'+E(HERO_LINE)+'</p>'
-     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div>'
+     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a></div></div>'
      '<figure class="hero-orb">'+HERO_IMG+'</figure>'
-     '<p class="hero-credit">'+HERO_CREDIT+'</p></div></section>')
+     '</div></section>')
 def home_dates(d):
     """Our own copy writes a range as "354 to 430" (AGENTS.md rule 5); the data keeps its en-dash."""
     return E(d.replace('\u2013',' to '))
@@ -361,35 +363,23 @@ def acta_source():
      '<a href="https://actasanctorum.org/rights.html" target="_blank" rel="noopener">Translation license: CC BY-NC 4.0</a>'
      '</p><p class="small muted">Read at source. This modern translation is separate from the public-domain editions on this shelf; its fidelity has not been independently reviewed here.</p></section>')
 def about_page(n):
-    return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
-     '<p class="lede">A free Catholic library of libraries: a selected reading room and a curated resource index, with links to original Church sources and digital libraries. Coverage is selective, not exhaustive.</p></div>'
-     '<section class="panel policy"><h2>What is here</h2>'
-     '<p>The library has three parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
-     'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
-     'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/resources/','Resources')+', point to the Church’s own documents and the few outside places we recommend.</p>'
-     '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
-     '<h2>Where the texts come from</h2>'
-     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
-     +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
-     '<p>How a hosted book is made, and how our editions differ from one another, is shown with a real page on '+a('/guides/how-we-make-our-editions/','How we make our editions')+'.</p>'
-     '<h2>Dates, files, and sections</h2>'
-     '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
-     'Ebook files and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
-     'In the reader, sections divide a source into manageable reading lengths; they are navigation aids, not editorial chapters or scholarly paragraph numbers.</p>'
-     '<h2>Licensing &amp; credits</h2>'
-     '<p>The site’s code is under the GNU Affero General Public License (AGPL), the '+a('/data/','open data')+' is dedicated to the public domain under CC0, and the writing on these pages is under CC BY 4.0. Hosted texts carry no license from us: they are public domain in the United States, and each keeps its source’s notice. Author excerpts from Wikipedia are shortened and shared under CC BY-SA 4.0, and each excerpt, portrait, and hosted book is credited in full on '+a('/credits/','Sources and credits')+'. The details are in our <a href="'+LICENSING_URL+'">licensing note</a>, a summary rather than legal advice.</p>'
-     '<h2>Our name</h2>'
-     '<p>Bibliotheca Catholica (bibliothecacatholica.com) is an independent project. It is not affiliated with IntraText’s “Bibliotheca Catholica” collection (intratext.com) or with Minha Biblioteca Católica (bibliotecacatolica.com.br), and it does not speak for them.</p>'
-     '<h2>Rights badges</h2>'
-     '<p>Every edition carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
-     'A rights holder who wants a text or link removed can follow the '+a('/takedown/','takedown process')+'.</p>'
-     '<h2>Editorial policy</h2>'
-     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
-     '<h2>Goals</h2>'
-     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
-     '<h2>Help the library</h2>'
-     '<p>The library is independent and has no ads. You can '+a('/support/','support the library')+', suggest a correction, or offer commentary from the Support page. To follow the project, see '+'<a href="https://x.com/BiblioCatholica" target="_blank" rel="noopener">X</a>'+' and the '+'<a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>'+' on Substack.</p></section>')
+    """The About page (December 30, 2026, Micah: "I like it! well done"): Turner's Venice full width, then four short parts.
+    The painting has no caption; its credit is on /credits/#art-about. The licensing, rights, privacy, takedown and name notes live on their own pages."""
+    img=lambda w:'/assets/hero/about-venice-'+str(w)+'.webp'
+    return ('<div class="page-head has-art about-head"><figure class="about-venice"><img src="'+img(1400)+'" srcset="'+img(800)+' 800w, '+img(1400)+' 1400w, '+img(2400)+' 2400w" sizes="100vw" width="2400" height="1778" fetchpriority="high" decoding="async" '
+     'alt="Painting: sailing boats and gondolas crowd the Venetian lagoon beneath the white domed church of San Giorgio Maggiore and its pink bell tower, with the Dogana, the old customs house, at the right."></figure>'
+     '<div class="about-head-in"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
+     '<p class="lede">A free Catholic library, open to everyone.</p></div></div>'
+     '<div class="about-body">'
+     '<section><h2>Who we are</h2><p>Bibliotheca Catholica is an independent library of Catholic books, saints, prayers and Church teaching. It has no ads and no accounts. Every book is here to read, and to keep as plain text, with an EPUB and a PDF for nearly all of them.</p></section>'
+     '<section><h2>How we make our editions</h2><p>Each book comes from a named printing, in the public domain or openly licensed. We keep the original file, compare the words with the page scan, show the page checks we have made, and log every correction we make afterward.</p>'
+     '<p class="about-links">'+a('/guides/how-we-make-our-editions/','How we make our editions')+a('/credits/','Credits and corrections')+'</p></section>'
+     '<section><h2>Our faithfulness to the Church’s teaching</h2><p>We intend to be faithful to the Magisterium of the Catholic Church. Listing a book is not an endorsement of everything in it.</p>'
+     '<p class="about-links">'+a('/policy/','Our editorial policy')+'</p></section>'
+     '<section><h2>How to help</h2><p>The library is free. You can support it, tell us about a mistake, or send a correction.</p>'
+     '<p class="about-btns">'+a('/support/','Support the library')+'<a href="https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml" data-spot rel="noopener">Report a mistake</a></p></section>'
+     '</div>'
+     '<p class="about-legal">'+a('/credits/','Credits')+' · '+a('/rights/','Rights')+' · '+a('/takedown/','Takedown')+' · '+a('/policy/','Policy')+'</p>')
 
 # --- Newsletter sign-up (owner-approved preview 2026-11-09). The Substack embed is third-party content, so it is
 # used only on the home page and /reading/advent-2026/ (lazy-loaded, responsive, titled); every other page has the

@@ -1,0 +1,270 @@
+{
+ "id": "hab-413-theol-2f-de-pace-fidei-ne-en",
+ "kind": "machine-translation",
+ "workId": "cusa-de-pace-fidei",
+ "title": "On the Peace of Faith, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-hab-413-theol-2f-de-pace-fidei-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "758f22d1258e587fa2309dbf997caf64ffd11ddb56aeb350a88b1b36e98cfea0",
+ "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne-en.txt",
+ "checked": "2026-12-30",
+ "translation": {
+  "original": "hab-413-theol-2f-de-pace-fidei-ne",
+  "originalSha256": "e78f9aaf8017f289bcfec21b1f12cf79e72d9d13d54d91687830eb339f4ab3d7",
+  "originalPrinting": "Nicolai de Cusa Cardinalis Opera, Basel, 1565 (Herzog August Bibliothek Wolfenbüttel, 413 Theol. 2°)",
+  "model": "Claude Fable 5.2",
+  "modelId": "claude-fable-5-2",
+  "drafted": "2026-12-30",
+  "method": "Two Claude Fable 5.2 workers each translated half of the 216 Latin blocks of the page-checked reading text (before 14 blocks broken at page ends were joined), from the Latin only, one English block for each Latin block, with no published English translation consulted (modern translations exist and are under copyright). Uncertain places were listed (104; kept in the project files).",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+  "humanReview": null,
+  "blocks": 202,
+  "names": {
+   "deum": "god",
+   "deus": "god",
+   "dei": "god",
+   "dij": "gods",
+   "dijs": "gods",
+   "iudæus": "jew",
+   "iudæi": "jews",
+   "iudæos": "jews",
+   "iudæis": "jews",
+   "iudæorum": "jews",
+   "petrus": "peter",
+   "petro": "peter",
+   "petre": "peter",
+   "paulus": "paul",
+   "iesum": "jesus",
+   "iesu": "jesus",
+   "christus": "christ",
+   "moysen": "moses",
+   "mahumeten": "muhammad",
+   "maria": "mary",
+   "hierusalem": "jerusalem",
+   "turcorum": "turks",
+   "nicolai": "nicholas",
+   "gallus": "frenchman",
+   "indus": "indian",
+   "indos": "indians",
+   "græci": "greeks",
+   "græce": "greek",
+   "alemannus": "german",
+   "auicenna": "avicenna",
+   "euangelium": "gospel",
+   "euangelio": "gospel",
+   "aethiopes": "ethiopians",
+   "iacobini": "jacobites",
+   "fidei": "faith",
+   "pace": "peace",
+   "rex": "king",
+   "cœli": "heaven",
+   "oriente": "east",
+   "sol": "sun",
+   "caput": "chapter",
+   "asculapij": "aesculapius"
+  },
+  "edits": [
+   "Dec 30: after a fresh Fable 5.2 reader compared 24 random blocks with the Latin (1 serious, 9 minor), the serious departure (block 207, a statement turned into a question) and four wording points (blocks 71, 132, 164, 206) were corrected; the other five minor points (principium as origin, suppositatur, and so on) were left as noted.",
+   "Dec 30: 14 blocks that the print breaks at a page end were joined in both languages; chapter-heading margin notes were moved to the start of the next block."
+  ],
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-30",
+   "blockCount": "202 and 202 (body blocks, header and START line not counted)",
+   "flags": [],
+   "flagsCleared": 25,
+   "note": "With the names map (Latin forms to English: deum to God, Petrus to Peter and so on) the checker flags 25 places, each in clearedFlags with the class reasons in clearedFlagsWhy; cleared by class and not read one by one."
+  },
+  "clearedFlags": [
+   {
+    "block": 3,
+    "check": "names",
+    "detail": "not in translation: cunctipotente"
+   },
+   {
+    "block": 8,
+    "check": "numbers",
+    "detail": "original {'': 1} missing, translation adds {'IV': 1}"
+   },
+   {
+    "block": 9,
+    "check": "names",
+    "detail": "not in translation: oramus"
+   },
+   {
+    "block": 34,
+    "check": "length",
+    "detail": "ratio 0.79"
+   },
+   {
+    "block": 38,
+    "check": "names",
+    "detail": "not in translation: sicut"
+   },
+   {
+    "block": 53,
+    "check": "names",
+    "detail": "not in translation: quapropter"
+   },
+   {
+    "block": 67,
+    "check": "names",
+    "detail": "not in translation: nihil"
+   },
+   {
+    "block": 69,
+    "check": "names",
+    "detail": "not in translation: aeternitas"
+   },
+   {
+    "block": 73,
+    "check": "names",
+    "detail": "not in translation: negamus"
+   },
+   {
+    "block": 117,
+    "check": "length",
+    "detail": "ratio 1.75"
+   },
+   {
+    "block": 135,
+    "check": "numbers",
+    "detail": "original {'': 1} missing, translation adds {'XIV': 1}"
+   },
+   {
+    "block": 137,
+    "check": "names",
+    "detail": "not in translation: oportet"
+   },
+   {
+    "block": 138,
+    "check": "numbers",
+    "detail": "original {'': 1} missing, translation adds {'XIV': 1}"
+   },
+   {
+    "block": 139,
+    "check": "names",
+    "detail": "not in translation: optime"
+   },
+   {
+    "block": 142,
+    "check": "names",
+    "detail": "not in translation: neque"
+   },
+   {
+    "block": 146,
+    "check": "names",
+    "detail": "not in translation: dudum"
+   },
+   {
+    "block": 178,
+    "check": "names",
+    "detail": "not in translation: dilectio, nam"
+   },
+   {
+    "block": 180,
+    "check": "names",
+    "detail": "not in translation: aethiopes, sed"
+   },
+   {
+    "block": 182,
+    "check": "names",
+    "detail": "not in translation: quomodo"
+   },
+   {
+    "block": 192,
+    "check": "names",
+    "detail": "not in translation: adæ, iesus"
+   },
+   {
+    "block": 195,
+    "check": "names",
+    "detail": "not in translation: quare"
+   },
+   {
+    "block": 197,
+    "check": "names",
+    "detail": "not in translation: quid"
+   },
+   {
+    "block": 198,
+    "check": "names",
+    "detail": "not in translation: nam"
+   },
+   {
+    "block": 201,
+    "check": "names",
+    "detail": "not in translation: græcos"
+   },
+   {
+    "block": 202,
+    "check": "names",
+    "detail": "not in translation: celeberrimi"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "names": "Latin words the checker takes for names are common words at a sentence start or oblique forms of names the English gives in modern form (Deum, Iudæi, Petre, Rex Cœli, Hierusalem). Cleared by class.",
+   "numbers": "The print's chapter number IIII (and the repeated XIIII) is read by the checker as no numeral on the Latin side; the English prints IV and XIV.",
+   "length": "Two short blocks (a heading-like turn and a block of citations) have English far from the Latin's length; read and found complete."
+  },
+  "backTranslation": {
+   "by": "a separate Claude Sonnet 5.5 instance that was given only the English of four blocks and no Latin, December 30, 2026; compared with the hosted Latin by the assembling Claude",
+   "date": "2026-12-30",
+   "sample": [
+    {
+     "block": 55,
+     "english": "WORD. Rarely are these answers fabricated otherwise than by the priests, who report that the divinity has answered thus. For when a question has been put, they contrive an answer either by some art that they have brought into observance from the disposition of the heavens, or by lot, and they ascribe it to the divinity, as though heaven, or Apollo, or the Sun commanded them to answer so. Hence it happens that these answers are for the most part either ambiguous, so that they may not be openly convicted of lying, or altogether false, and so now and then true by chance. And when the priest is a good guesser, he divines better and the answers are truer.",
+     "back": "VERBUM. Raro haec responsa aliter quam a sacerdotibus configuntur, qui deum ita respondisse referunt. Cum enim quaestio proposita est, responsum excogitant aut arte quadam, quam ex caeli dispositione in usum receperunt, aut sorte, idque numini adscribunt, quasi caelum vel Apollo vel Sol ita respondere iussisset. Hinc fit ut haec responsa plerumque aut ambigua sint, ne aperte mendacii convincantur, aut omnino falsa, ideoque interdum casu vera. Et cum sacerdos bonus est coniector, melius divinat, veriorque sunt responsa.",
+     "result": "Same sense as the hosted Latin; differences are wording only."
+    },
+    {
+     "block": 114,
+     "english": "PETER. When the union of the lower nature with the divine is so great that it could not be greater, then it is united to it in personal unity as well; for as long as the lower nature was not raised into the personal and hypostatic unity of the higher, the union could be greater. If, therefore, the greatest union is posited, the lower subsists in the higher by cleaving to it; and this not by nature but by grace. Yet this greatest grace, than which there can be none greater, is not at a distance from nature but is united with it. Hence, although the human nature is united to the divine by grace, yet that grace, since it cannot be greater, has its term most immediately in the nature.",
+     "back": "PETRUS. Cum unio naturae inferioris cum divina tanta est ut maior esse non possit, tunc ei etiam unitate personali coniungitur; quamdiu enim natura inferior in personalem et hypostaticam superioris unitatem non erat sublevata, maior esse poterat unio. Si igitur maxima unio ponitur, inferior in superiore subsistit ei adhaerendo; idque non natura, sed gratia. Haec tamen maxima gratia, qua maior esse nequit, non a natura distat, sed cum ea unita est. Quare, quamvis humana natura divinae per gratiam uniatur, tamen illa gratia, cum maior esse nequeat, terminum suum immediatissime in natura habet.",
+     "result": "Same sense as the hosted Latin; differences are wording only."
+    },
+    {
+     "block": 194,
+     "english": "PAUL. Baptism is the sacrament of faith. For he who believes that in Christ Jesus he can obtain any justification believes that through him there is a washing away of sins. Every believer will show forth this cleansing, signified in the baptismal washing. For baptism is nothing other than the confession of that faith in a sacramental sign. He would not be a believer who was unwilling to confess the faith by word and by whatever signs Christ instituted for this purpose. There are baptismal washings, practiced out of religious devotion, among both the Hebrews and the Arabs, and it will not be difficult for them to receive the washing instituted by Christ for the profession of faith.",
+     "back": "PAULUS. Baptisma est sacramentum fidei. Qui enim credit se in Christo Iesu aliquam iustificationem consequi posse, credit per eum esse ablutionem peccatorum. Omnis credens hanc purgationem, in lavacro baptismali significatam, ostendet. Baptisma enim nihil aliud est quam confessio illius fidei in signo sacramentali. Non esset credens qui fidem verbo et quibuscumque signis a Christo ad hoc institutis confiteri nollet. Sunt lavacra baptismalia, religionis devotione usurpata, tam apud Hebraeos quam apud Arabes, nec difficile eis erit lavacrum a Christo ad fidei professionem institutum recipere.",
+     "result": "Same sense as the hosted Latin; differences are wording only."
+    },
+    {
+     "block": 210,
+     "english": "PAUL. One must very often condescend to the weakness of men, unless this tends against eternal salvation. For to seek exact conformity in all things is rather to disturb the peace. Yet it is to be hoped that concord will be found in matrimony and in orders. For among all nations marriage seems in some way to have been introduced by the law of nature, so that one man has one wife; and likewise priesthood too is found in every religion. Concord will therefore be easier in these things that are common, and the Christian religion will be shown, even in the judgment of all the others, to observe a more praiseworthy purity in both sacraments.",
+     "back": "PAULUS. Saepissime hominum infirmitati condescendendum est, nisi hoc contra salutem aeternam tendat. Nam in omnibus exactam conformitatem quaerere pacem potius perturbare est. Sperandum tamen est concordiam in matrimonio et in ordinibus inveniri. Apud omnes enim nationes matrimonium lege naturae aliquo modo introductum videtur, ut unus vir unam habeat uxorem; similiter et sacerdotium in omni religione reperitur. Facilior igitur erit concordia in his quae communia sunt, et religio Christiana, etiam omnium aliarum iudicio, laudabiliorem puritatem in utroque sacramento servare ostendetur.",
+     "result": "Same sense as the hosted Latin; differences are wording only."
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "a separate Claude Fable 5.2 instance given the Latin and English of 24 random blocks (2,111 words), December 30, 2026",
+   "date": "2026-12-30",
+   "scope": "24 of 202 blocks",
+   "findings": [
+    "One serious (corrected), nine minor (four applied)."
+   ]
+  },
+  "uncertain": [
+   {
+    "block": 0,
+    "reason": "104 uncertain places were listed by the two translators (Latin phrase, choice, reason); see translations/cusa-de-pace-fidei/notesA.md and notesB.md in the project files"
+   }
+  ],
+  "originalScan": "https://diglib.hab.de/drucke/413-theol-2f/start.htm",
+  "priorEnglish": "Modern English translations exist (Dolan, 1962; Hopkins) and are under copyright; this translation was made from the Latin alone, without consulting them, and does not claim to be the first.",
+  "glossary": {},
+  "readerCheck": {
+   "by": "a separate Claude Fable 5.2 instance given only the Latin and English of 24 random blocks (2,111 words), December 30, 2026",
+   "serious": 1,
+   "minor": 9,
+   "result": "24 blocks compared against the 1565 Latin. The translation is accurate and complete overall: names, speakers, numbers and Cusa's core terms (complicare = enfold, explicatio = unfolding, unitas/aequalitas/nexus = unity/equality/bond, iditas = itness) are handled correctly and consistently. One borderline-serious departure in block 207 (statement turned into a question, 'hoc ideo est' dropped, apparently following a different reading than the printed text). Nine minor points, chiefly 'principium' rendered 'origin' in block 71, 'suppositatur' paraphrased as 'has its ground' in block 99, a silently supplied 'from the [divine] being' in block 65, and small particle/tense/syntax matters in 68, 71, 132, 164, 206, 207. No published translation or other file was consulted."
+  }
+ }
+}

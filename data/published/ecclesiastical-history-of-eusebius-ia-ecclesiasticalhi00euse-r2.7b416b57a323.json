@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-ecclesiasticalhi00euse-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.7b416b57a323.epub"
+  },
+  "fringe": false,
+  "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.7b416b57a323",
+  "title": "The Ecclesiastical History of Eusebius Pamphilus",
+  "author": "Eusebius of Caesarea",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-ecclesiasticalhi00euse-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ecclesiastical-history-of-eusebius",
+  "editionId": "ia-ecclesiasticalhi00euse-r2",
+  "hostedEditionId": "ia-ecclesiasticalhi00euse-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.7b416b57a323.epub",
+    "bytes": 1534341,
+    "sha256": "7b416b57a3233cb626a48f00ca146d429782cb339e3e997ed7ea19922d4fd576",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.7b416b57a323.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.7b416b57a323.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 1534341,
+     "sha256": "7b416b57a3233cb626a48f00ca146d429782cb339e3e997ed7ea19922d4fd576",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 801,
+  "batch": "batch-1"
+ },
+ "seq": 850
+}

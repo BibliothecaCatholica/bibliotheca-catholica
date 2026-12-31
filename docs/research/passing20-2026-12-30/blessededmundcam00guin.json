@@ -1,0 +1,116 @@
+{
+  "edition": "ia-blessededmundcam00guin",
+  "date": "2026-12-30",
+  "gapCheck": "Every archive word was tested against the hosted text in three-to-four-word runs; no stretch of 70 or more words is missing (archive text: archive.org/stream djvu).",
+  "cleaning": "Scan leftovers (library stamps, shelf marks, publisher advertisements) removed before and after the text; see edition note.",
+  "sample": {
+    "leaves": [
+      26,
+      33,
+      34,
+      40,
+      66,
+      73,
+      86,
+      105,
+      150,
+      167
+    ],
+    "words": 1786,
+    "wordErrors": 2,
+    "rate": 0.9989
+  },
+  "fixes": [
+    {
+      "old": "Che St. Wicholas Series",
+      "new": "The St. Nicholas Series",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "mhii Obstat.",
+      "new": "Nihil Obstat.",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Jmprtmatur:",
+      "new": "Imprimatur:",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "^ GULIELMUS Episcopus Artndelensts",
+      "new": "+ GULIELMUS Episcopus Arindelensis",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "die l^ Januarii^ 1908",
+      "new": "die 14 Januarii, 1908",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "\n\nV t. ii^i^mn: (u v^uffii /Mary. />.,),",
+      "new": "",
+      "readers": "stamp leftover, page image"
+    },
+    {
+      "old": "BENZIGER ‘BROTHERS",
+      "new": "BENZIGER BROTHERS",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Canipiani",
+      "new": "Campiani",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Anglue",
+      "new": "Angliæ",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Edmund Campion^ Jesuit",
+      "new": "Edmund Campion, Jesuit",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "After: 158 1. 129",
+      "new": "After: 1581 . 129",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "December i, 1581",
+      "new": "December 1, 1581",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "tojacep. i6",
+      "new": "to face p. 16",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "154O-1566",
+      "new": "1540-1566",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "[Note: *'Go seek thy peace in war: Who falls for love of God, shall rise a star I \" Ben Jonson]",
+      "new": "\"Go seek thy peace in war: Who falls for love of God, shall rise a star!\" BEN JONSON",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Ills friend",
+      "new": "his friend",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "November i, 1571",
+      "new": "November 1, 1571",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "St. Ives, Cornwall: Epiphany, 1908.",
+      "new": "L. I. G.\n\nSt. Ives, Cornwall: Epiphany, 1908.",
+      "readers": "read on the page image by a second reader"
+    }
+  ],
+  "laterCleaning": "After the page check: twelve page-turn marks (page number plus signature letter) removed and the paragraphs they cut rejoined; printed contents and the list of plates removed (the reader builds its own contents; the plates are not in the text); a stray plate caption removed; chapter dates in headings corrected from garbled digits; 'SKIRMISHING' date line separated from its first paragraph; two split words joined."
+}

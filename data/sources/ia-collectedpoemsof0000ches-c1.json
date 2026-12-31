@@ -29,7 +29,7 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (311 of 12407 lines).",
-  "words": 70027,
+  "words": 70023,
   "unknownWords": 69,
   "readRate": 0.999,
   "flaggedBlocks": 60,
@@ -548,7 +548,7 @@
     }
   ],
   "text": "data/texts/ia-collectedpoemsof0000ches-c1.txt",
-  "sha256": "213addcd9670a5912bdc41bafe2dd73de04c68052c838042e33918f68b8d8f01",
+  "sha256": "3a2a6728caa3cb0c25662dd1b0710064ea0ff334a0436524c0bcedbd009ed335",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -650,7 +650,7 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 70027,
+    "words": 70023,
     "unknown": 69,
     "readRate": 0.999,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -675,7 +675,7 @@
     },
     "scripts": {
       "latin": {
-        "words": 70027,
+        "words": 70023,
         "unread": 69,
         "readRate": 0.999
       }
@@ -685,7 +685,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 70027,
+        "words": 70023,
         "unread": 69,
         "readByList": 0,
         "readRate": 0.999

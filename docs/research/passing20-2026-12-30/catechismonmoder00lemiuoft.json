@@ -1,0 +1,116 @@
+{
+  "edition": "ia-catechismonmoder00lemiuoft",
+  "date": "2026-12-30",
+  "gapCheck": "Every archive word was tested against the hosted text in three-to-four-word runs; no stretch of 70 or more words is missing (archive text: archive.org/stream djvu).",
+  "cleaning": "Scan leftovers (library stamps, shelf marks, publisher advertisements) removed before and after the text; see edition note.",
+  "sample": {
+    "leaves": [
+      20,
+      23,
+      40,
+      68,
+      90,
+      102,
+      105,
+      112,
+      118,
+      145
+    ],
+    "words": 2180,
+    "wordErrors": 5,
+    "rate": 0.9977
+  },
+  "fixes": [
+    {
+      "old": "lul Obstat.",
+      "new": "Nihil Obstat.",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "PR. OSMUND",
+      "new": "FR. OSMUND",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "[Note: * GULIELMUS, EPISCOPUS ARINDEL.ENSIS, Vicarius Generalis. WESTMOSASTERII, die 13 Jl/oti, 1908.]",
+      "new": "+ GULIELMUS, EPISCOPUS ARINDELENSIS,\n\nVicarius Generalis.\n\nWESTMONASTERII, die 13 Maii, 1908.",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "i;E*ZIGER BROS.",
+      "new": "BENZIGER BROS.",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "\n\nrAOB\n",
+      "new": "\n\nPAGE\n",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "THE EKKOES OF THE MODEKNISTS",
+      "new": "THE ERRORS OF THE MODERNISTS",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "safeguards of philo and theology",
+      "new": "safeguards of philosophy and theology",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "vicissitudes, tudes,",
+      "new": "vicissitudes,",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "from t Church",
+      "new": "from the Church",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "ill-con satisfaction",
+      "new": "ill-concealed satisfaction",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": "Do OUr Modernists",
+      "new": "Do Our Modernists",
+      "readers": "read on the page image by a second reader"
+    },
+    {
+      "old": " a priori 6—2 assumption",
+      "new": " a priori assumption",
+      "readers": "stray running signature, page image"
+    },
+    {
+      "old": "apparition, tion,",
+      "new": "apparition,",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "aberrations tions",
+      "new": "aberrations",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "experiences ences",
+      "new": "experiences",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "antecedent dent",
+      "new": "antecedent",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "evolution tion",
+      "new": "evolution",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    },
+    {
+      "old": "Protestants tants",
+      "new": "Protestants",
+      "readers": "stray repeated word-end (pattern seen on the page images of the sampled pages)"
+    }
+  ],
+  "laterCleaning": "After the page check: 79 split words joined by the corpus rule; Chapter IV opening (wrapped in a note block) unwrapped into heading, question and answer; heading typos MODEENIST, MODEKNISM, FOE, CHUECH, PEINCIPLES, TBIENNIAL fixed in headings only; the author's N.B. moved to follow the preamble heading so the reader shows it; footnote moved to its own block by the source stays as the scan gave it. Chapter VIII prints no CHAPTER line in the scan text."
+}

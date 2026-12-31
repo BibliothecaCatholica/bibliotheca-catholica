@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "hab-413-theol-2f-de-pace-fidei-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06.epub"
+  },
+  "fringe": false,
+  "slug": "cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06",
+  "title": "De pace fidei",
+  "author": "Nicholas of Cusa",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition hab-413-theol-2f-de-pace-fidei-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "cusa-de-pace-fidei",
+  "editionId": "hab-413-theol-2f-de-pace-fidei-ne",
+  "hostedEditionId": "hab-413-theol-2f-de-pace-fidei-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06.epub",
+    "bytes": 124119,
+    "sha256": "6b65bf2cda062693ee52efa151fd4bb4c92524bded3dfe18b8b54778412e05ec",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/cusa-de-pace-fidei-hab-413-theol-2f-de-pace-fidei-ne.6b65bf2cda06.epub",
+    "upload": {
+     "at": "2026-12-30",
+     "batch": "batch-1",
+     "bytes": 124119,
+     "sha256": "6b65bf2cda062693ee52efa151fd4bb4c92524bded3dfe18b8b54778412e05ec",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 821,
+  "batch": "batch-1"
+ },
+ "seq": 885
+}

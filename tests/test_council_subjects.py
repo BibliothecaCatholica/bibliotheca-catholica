@@ -28,11 +28,41 @@ class CouncilSubjects(unittest.TestCase):
         s = CS._sentence('One. Two is here with the phrase inside it. Three.', 'the phrase')
         self.assertEqual(s, 'Two is here with the phrase inside it.')
 
+    def test_trinity_page_runs_in_date_order_from_hosted_words(self):
+        res, problems = CS.resolve([CS.page_data()])
+        self.assertEqual(problems, [])
+        tri = res[0][1]
+        years = [r['year'] for r in tri]
+        self.assertEqual(years, sorted(years))
+        self.assertEqual((years[0], years[-1]), (325, 1566))
+        self.assertGreaterEqual(len({r['href'] for r in tri}), 5)   # five different parts: the creeds, a Father, a council, a catechism
+        self.assertTrue(all('#' in r['canons'][0][2] for r in tri))   # every stop opens at its own passage
+        self.assertIn('of one substance', tri[0]['canons'][0][1])
+        self.assertIn('three Gods, but one God', next(r for r in tri if r['where'].startswith('Augustine'))['canons'][0][1])
+        self.assertIn('AD 325 \u00b7 Council of Nicaea I', CS.page_body())
+        self.assertIn('/magisterium/trinity/', CS.body())   # the subject guide links to the page
+        self.assertNotIn('consub-stantialem', CS.page_body())
+
     def test_page_links_exist_as_anchors(self):
         body = CS.body()
         self.assertIn('class="sg-row"', body)
         self.assertIn('/work/council-of-trent/ch/07-seventh-session/#baptism-canon-1', body)
         self.assertIn('Show all 14', body)
+
+    def test_every_church_documents_page_resolves_in_date_order(self):
+        self.assertEqual(CS.page_ids(), ['trinity', 'eucharist', 'our-lady', 'papacy'])
+        for pg in CS.page_ids():
+            res, problems = CS.resolve([CS.page_data(pg)])
+            self.assertEqual(problems, [], pg)
+            rows = res[0][1]
+            self.assertGreaterEqual(len(rows), 5, pg)
+            years = [r['year'] for r in rows]
+            self.assertEqual(years, sorted(years), pg)
+            self.assertTrue(all('#reading-p-' in r['canons'][0][2] for r in rows), pg)   # every stop opens at its own passage
+            body = CS.page_body(pg)
+            self.assertNotIn('[1', ''.join(r['canons'][0][1] for r in rows), pg)          # no footnote numbers from the scan
+            self.assertNotIn('\u2026', ''.join(r['canons'][0][1] for r in rows), pg)      # whole sentences, no cut-off dots
+            self.assertIn('class="cd-hero', body)
 
 
 if __name__ == '__main__':

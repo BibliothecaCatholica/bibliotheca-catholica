@@ -110,7 +110,8 @@ class V181(unittest.TestCase):
         self.assertNotIn('imgCredit',next(a for a in hub['authors'] if a['id']=='roger-bacon'))
     def test_author_pages_no_longer_link_the_isidore_index(self):
         hub=json.loads(R('data/catholic-hub.json'))
-        A=[a for a in hub['authors'] if a.get('isidoreFolder')];self.assertEqual(len(A),211)  # the folder names stay as data
+        FOLDED=set(json.loads(R('data/authors-folded.json'))['ids'])  # December 31, 2026: these have no page
+        A=[a for a in hub['authors'] if a.get('isidoreFolder') and a['id'] not in FOLDED];self.assertEqual(len([a for a in hub['authors'] if a.get('isidoreFolder')]),211)  # the folder names stay as data
         for a in A:
             with self.subTest(a['id']):
                 m=main(R('author/'+a['id']+'/index.html'))

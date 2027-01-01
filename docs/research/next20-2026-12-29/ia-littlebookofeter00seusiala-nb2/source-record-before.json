@@ -1,0 +1,311 @@
+{
+  "id": "ia-littlebookofeter00seusiala-nb2",
+  "kind": "ocr-transcription",
+  "title": "A LITTLE BOOK OF ETERNAL WISDOM",
+  "author": "Henry Suso",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "littlebookofeter00seusiala",
+      "url": "https://archive.org/details/littlebookofeter00seusiala",
+      "year": 1910,
+      "publisher": "Norwood ; London : Angelus",
+      "ocr": "littlebookofeter00seusiala_djvu.xml",
+      "ocrSha256": "c6d097c69f4bb0914fcede8dcae2251b698271afae20c28d143a031a33a0b58c",
+      "leaves": [
+        0,
+        175
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5579,
+          "tesseract": 37
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (37 of 5616 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 45536,
+  "unknownWords": 29,
+  "readRate": 0.9994,
+  "flaggedBlocks": 24,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "Thurgarton"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Sebastopolii",
+        "Salford,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Diepenbrock,"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "allowest",
+        "sorrily."
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Sei'vant."
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "self-egression"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "garnish"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Canlicorum,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "continuest",
+        "disarmest"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "derivest"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "reciprocation"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "gloat"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "disenthrall",
+        "swervest,"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "comeliest",
+        "in-scrutably"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "outflowings"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "forgavest"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "stoodst"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "foundest"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Hilgard"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "LD-URL"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "MAYlrt1994"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "mhil",
+      "reading": "nihil"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "xIIl",
+      "reading": "xIIi"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    }
+  ],
+  "text": "data/texts/ia-littlebookofeter00seusiala-nb2.txt",
+  "sha256": "3c5cf2c0aed4d512f9c7ba9386b2603059ec923bef1d968a562a7317c95d891f",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 45536,
+    "unknown": 29,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5579,
+      "tesseract": 37
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 9
+      },
+      "completeness": {
+        "ocr2Words": 45686,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3,
+          169
+        ],
+        "leavesOutOfOrder": [
+          9
+        ],
+        "outputWords": 45536,
+        "ratio": 0.9967,
+        "leavesMissingRuns": [
+          169
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45536,
+        "unread": 29,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45536,
+        "unread": 29,
+        "readByList": 0,
+        "readRate": 0.9994
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      175
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 31,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "wave 2 #5: Norwood: Angelus Press, 1910; confirm title/copyright page before credit"
+}

@@ -1,0 +1,269 @@
+{
+  "id": "ia-thecrownofsorrow00gooduoft",
+  "kind": "ocr-transcription",
+  "title": "The Crown Of Sorrow",
+  "author": "Alban Goodier",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thecrownofsorrow00gooduoft",
+      "url": "https://archive.org/details/thecrownofsorrow00gooduoft",
+      "year": 1918,
+      "publisher": "London : Burns Oates & Washbourne",
+      "ocr": "thecrownofsorrow00gooduoft_djvu.xml",
+      "ocrSha256": "21eef179e70046dea8c3ca440e6e8ed00ca31f8935e3ed98c10a1b451970adf8",
+      "leaves": [
+        0,
+        159
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5254,
+          "tesseract": 36
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (36 of 5290 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 40320,
+  "unknownWords": 24,
+  "readRate": 0.9994,
+  "flaggedBlocks": 21,
+  "flagged": [
+    {
+      "block": 19,
+      "words": [
+        "uhil"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "dalized.",
+        "buked,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "fection"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "materialities"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Ludolph"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "titude"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "plicitly"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "scription."
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "busiest."
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "self-indul"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Jeru-]"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "mocksolemn"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "pcssima"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "workineacK"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "perquisite"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "seditionmonger"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "clamminess"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "con-elusion",
+        "utterest"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Brendon"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Goodier,"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "quadragesima:",
+        "(mcsk)"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "It^has",
+      "reading": "Ithas"
+    },
+    {
+      "ocr": "stirrcth",
+      "reading": "stirreth"
+    },
+    {
+      "ocr": "xxvji",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "maketb",
+      "reading": "maketh"
+    },
+    {
+      "ocr": "Prztorium",
+      "reading": "Prætorium"
+    }
+  ],
+  "text": "data/texts/ia-thecrownofsorrow00gooduoft.txt",
+  "sha256": "dae98e6b6a751366e59e573ddc7b8d8a987dadbe2d88d9eb7cf6f3268126fc9c",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 40320,
+    "unknown": 24,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5254,
+      "tesseract": 36
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 110
+      },
+      "completeness": {
+        "ocr2Words": 40493,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 40320,
+        "ratio": 0.9957,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 40320,
+        "unread": 24,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40321,
+        "unread": 24,
+        "readByList": 0,
+        "readRate": 0.9994
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      159
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 57,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-I023: London: Burns, Gates and Washbourne, first published 1918; this copy is a later impression (the page lists impressions through 1932); title page read"
+}

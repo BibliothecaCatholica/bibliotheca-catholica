@@ -166,6 +166,19 @@ def validate(catalog):
                     else:  # the label is in the text's header and leads the edition note
                         assert tr['label'].encode() in raw and edition['note'].startswith(tr['label']), edition['id']
                     continue
+                if source.get('kind') == 'open-access-book':
+                    # A modern book under its own open license (2026-12-30; first: Mbuinga, Vatican II, Peter Lang 2024, CC BY 4.0).
+                    # Never our public-domain edition and never a transcription: the text is the publisher's own digital file,
+                    # pinned by checksum; the license, its URL and the evidence from the book are on the record.
+                    assert source['sha256'] == edition['sha256'] and source['title'] == edition['sourceTitle'], edition['id']
+                    assert edition.get('rightsBasis') == 'open-license' and edition['rights'].startswith('Open license: CC BY'), edition['id']
+                    assert source['license'].startswith('CC BY') and source['licenseUrl'].startswith('https://creativecommons.org/licenses/'), edition['id']
+                    assert source['rights'] == edition['rights'] and source['rightsBasis'] == 'open-license', edition['id']
+                    assert re.fullmatch(r'[0-9a-f]{64}', source.get('sourceFileSha256', '')), edition['id']
+                    assert source.get('sourceUrl', '').startswith('https://') and edition['source'] == source['sourcePage'], edition['id']
+                    assert b'*** END OF THE HOSTED TEXT' in raw, edition['id']
+                    assert edition['editionCredit'].startswith('Open-access edition'), edition['id']
+                    continue
                 if source.get('kind') == 'public-domain-text':
                     # On Christian Doctrine (2026-11-09): Shaw translation from CCEL NPNF1-02 Public Domain plain text
                     # (no Gutenberg ebook). Print witness public domain by date; New Advent stays link-only.

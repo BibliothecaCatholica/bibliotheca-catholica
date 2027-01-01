@@ -2,13 +2,13 @@
 
 Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
-Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGPT, Gemini, and Claude), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
+Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for Claude, Antigravity, and Gemini), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
 
 ## Rules to retain
 
-1. Host new texts only with owner authorization and a recorded, edition-specific basis ([hosting rule](docs/PROJECT-RULES.md), stated once in `tools/rights_rule.py`): public domain in the US by date (in 2026, first published 1930 or earlier; the line moves each January 1), or written evidence of no renewal, a defective notice, an open license, or permission. Texts may come from any source; the edition, not the website, carries the rights. Rights badges permit eligible links, not automatic hosting. Unknown rights fail closed.
+1. Host new texts only with owner authorization and a recorded, edition-specific basis ([hosting rule](docs/PROJECT-RULES.md), stated once in `tools/rights_rule.py`): public domain in the US by date (computed dynamically via `pd_last_year()` — first published 1931 or earlier in 2027; the line moves each January 1), or written evidence of no renewal, a defective notice, an open license, or permission. Texts may come from any source; the edition, not the website, carries the rights. Rights badges permit eligible links, not automatic hosting. Unknown rights fail closed.
 2. Retain source notices, original text bytes, checksums, provenance, and local fallback texts. Read the [detailed rules](docs/PROJECT-RULES.md) before content or rights changes.
-3. Reading here stays primary; downloads and affiliate purchases stay secondary. No Amazon links, except Amazon's generic Kindle help pages in the EPUB guide (`tools/guide_pages.py`); never an Amazon product or affiliate link. Flagged titles are never featured or indexed; listing is not endorsement.
+3. Reading here stays primary; downloads and affiliate purchases stay secondary. Amazon Associates links on book pages are approved by owner policy (Dec 10, 2026) with upfront disclosure once the Associates account is approved; until then, keep existing `test_no_amazon` checks green (only Amazon's generic Kindle help pages in `tools/guide_pages.py` are linked). Flagged titles are never featured or indexed; listing is not endorsement.
 4. Preserve the licensing boundaries, Wikipedia attribution, portrait credits, and editorial source requirements. Never invent rights evidence or source facts.
 5. Keep the Oxford comma and neutral, sourced writing. No em-dashes in site/Advent fields. Advent wording starts in `data/advent-2026.json`, including material copied to Substack.
 6. Edit maintained sources and regenerate their browser bundles and static output together. Never edit generated files alone. Preserve stable IDs and existing reader storage.

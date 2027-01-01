@@ -670,7 +670,7 @@ function notfound(){render('<div class="page-head notfound has-art plain-band"><
 /* ---------- v7: Support the Library ---------- */
 var SUPPORT={paypal:'https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A',bmc:'https://buymeacoffee.com/bibliothecacatholica'};
 function support(){var shop=AFF.bookshopShop||'';
-  var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
+  var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Support is a gift. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
    '<div class="sup-grid">'+
    '<div class="sup-card"><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="'+SUPPORT.paypal+'" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'+
    '<div class="sup-card"><h2>Buy Me a Coffee</h2><p>A small one-time gift, or a monthly membership, through Buy Me a Coffee.</p><a class="btn ghost sup-btn" data-support="bmc" href="'+SUPPORT.bmc+'" target="_blank" rel="noopener">Give on Buy Me a Coffee</a><p class="small muted">Payments are handled on the Buy Me a Coffee page.</p></div>'+

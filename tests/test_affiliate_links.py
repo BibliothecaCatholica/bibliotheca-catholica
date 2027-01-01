@@ -208,7 +208,7 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn('target="_blank"', a)
         self.assertIn('Try Magisterium AI Pro', m)
         self.assertNotIn(MAG_LINE, m)  # one disclosure line per page (rule 7); the fuller statement is on /disclosure/
-        self.assertIn('Readers who subscribe to Pro through this link get 25% off their first invoice. Annual plans save the most', m)
+        self.assertIn('Readers who subscribe to Pro through this link get up to 25% off Pro on their first invoice. Annual plans save the most', m)
         sec = re.search(r'<section class="library-affiliate".*?</section>', m, re.S).group(0)
         self.assertEqual(sec.count(DLINE), 1)  # the page's one line sits beside its first affiliate link
         self.assertEqual(m.count('class="disclosure'), 1)
@@ -280,7 +280,7 @@ class AffiliateLinkTests(unittest.TestCase):
                      '/saints/', '/saints/calendar/', '/doctors/', '/prayers/', '/about/magisterium-ai/',
                      '/work/confessions/', '/work/orthodoxy/'):
             self.assertIn('href="' + href + '"', para, href)
-        self.assertIn('Readers who subscribe to Magisterium AI through our links get 25% off their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica.', para)
+        self.assertIn('Readers who subscribe to Magisterium AI through our links get up to 25% off Pro on their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica.', para)
         self.assertIn(MAG, para)
 
     def test_quote_audit_pages_carry_no_referral_link(self):

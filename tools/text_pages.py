@@ -9960,15 +9960,15 @@ WORKS = {
    ('13-the-thick-of-the-fray', 'XII', 'The Thick of the Fray, 1581', 'THE THICK OF THE FRAY: 1581', 'CAMPION, in between the working of the roller', 'shackled with irons, and left alone.'),
    ('14-victory-december-1-1581', 'XIII', 'Victory: December 1, 1581', 'VICTORY: DECEMBER 1, 1581', 'EVEN thus late, fresh proffers were made to b', 'THE END'),
   ]),
- # auto_map draft (December 30, 2026): The Grounds of Faith (ia-thegroundsoffait00edwauoft), 4 parts.
- 'manning-grounds-of-faith': dict(edition='ia-thegroundsoffait00edwauoft', kind='ch', noun='Lecture', nouns='Lectures',
-  start_after='VATE JUDGMENT. 59',
-  parts=[
-   ('01-revealed-truth-definite-and-certain', 'I', 'Revealed Truth Definite and Certain', ('LECTURE I.', 'REVEALED TRUTH DEFINITE AND CERTAIN.'), 'ST. JOHN xvii. 3.', 't the faith by which we can be saved'),
-   ('02-the-church-a-historical-witness', 'II', 'The Church a Historical Witness', ('LECTURE II.', 'THE CHURCH A HISTORICAL WITNESS.'), 'ST. JOHN xvii. 3.', 'Rome be gone, where is Christendom?'),
-   ('03-the-church-a-divine-witness', 'III', 'The Church a Divine Witness', ('LECTURE III.', 'THE CHURCH A DIVINE WITNESS.'), 'ST. JOHN xvii. 3.', 'seth Him that sent * St. Luke x. 16.'),
-   ('04-rationalism-the-legitimate-consequence-of-private', 'IV', 'Rationalism the Legitimate Consequence of Private Judgment', ('LECTURE IV.', 'RATIONALISM THE LEGITIMATE CONSEQUENCE OF', 'PRIVATE JUDGMENT'), 'ST. JOHN xvii. 3.', 'do believe, Lord; help my unbelief."'),
-  ]),
+ # Temporarily withdrawn 2027-01-01 pending full scan proofreading repair (295 slips):
+ # 'manning-grounds-of-faith': dict(edition='ia-thegroundsoffait00edwauoft', kind='ch', noun='Lecture', nouns='Lectures',
+ #  start_after='VATE JUDGMENT. 59',
+ #  parts=[
+ #   ('01-revealed-truth-definite-and-certain', 'I', 'Revealed Truth Definite and Certain', ('LECTURE I.', 'REVEALED TRUTH DEFINITE AND CERTAIN.'), 'ST. JOHN xvii. 3.', 't the faith by which we can be saved'),
+ #   ('02-the-church-a-historical-witness', 'II', 'The Church a Historical Witness', ('LECTURE II.', 'THE CHURCH A HISTORICAL WITNESS.'), 'ST. JOHN xvii. 3.', 'Rome be gone, where is Christendom?'),
+ #   ('03-the-church-a-divine-witness', 'III', 'The Church a Divine Witness', ('LECTURE III.', 'THE CHURCH A DIVINE WITNESS.'), 'ST. JOHN xvii. 3.', 'seth Him that sent * St. Luke x. 16.'),
+ #   ('04-rationalism-the-legitimate-consequence-of-private', 'IV', 'Rationalism the Legitimate Consequence of Private Judgment', ('LECTURE IV.', 'RATIONALISM THE LEGITIMATE CONSEQUENCE OF', 'PRIVATE JUDGMENT'), 'ST. JOHN xvii. 3.', 'do believe, Lord; help my unbelief."'),
+ #  ]),
  # auto_map draft (December 30, 2026): Meditations (pg-15877), 12 parts.
  'marcus-aurelius-meditations': dict(edition='pg-15877', kind='ch', noun='Book', nouns='Books',
   end_before='INDEXES.',

@@ -72,7 +72,7 @@ INTRO={
  'rare':'Lesser-known Catholic books, tracts, and manuscripts held in digital archives.',
  'related':'Writers outside the Catholic communion who are widely read alongside the Catholic tradition.',
  'data':'The open data behind Bibliotheca Catholica, dedicated to the public domain under CC0 for anyone to reuse. CC0 covers this data only, not the texts, Wikipedia excerpts, or portraits it points to.',
- 'support':'Bibliotheca Catholica is free for everyone and has no ads. Here is how you can help keep it that way.',
+ 'support':'Bibliotheca Catholica is free for everyone and has no ads. Support is a gift. Here is how you can help keep it that way.',
 }
 DESC_EXTRA=(('Part of Bibliotheca Catholica, a free Catholic library.','From Bibliotheca Catholica, a free Catholic library.','At Bibliotheca Catholica, a free Catholic library.','Free at Bibliotheca Catholica.','At Bibliotheca Catholica.'),)
 def jsvar(path,var):

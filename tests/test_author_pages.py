@@ -18,7 +18,7 @@ def page(id):return (ROOT/'author'/id/'index.html').read_text()
 def main(s):return s[s.find('<main'):s.find('</main>')]
 class AuthorPages(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(len(NOH),338);self.assertEqual(len(AUTH)-len(NOH),66)  # December 31, 2026: 72 pages folded into the Authors page and 26 hosted books got their authorId (16 more authors list a hosted work); December 23, 2026: six rebuilt reads hosted (Fulton Sheen's first hosted book moved one author to hosted); December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
+        self.assertEqual(len(NOH),338);self.assertEqual(len(AUTH)-len(NOH),71)  # January 1, 2027: added 5 newly live author pages (Rickaby, Guiney, Lemius, Louismet, Cavalca); December 31, 2026: 72 pages folded into the Authors page and 26 hosted books got their authorId (16 more authors list a hosted work); December 23, 2026: six rebuilt reads hosted (Fulton Sheen's first hosted book moved one author to hosted); December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
     def test_intro_not_wikipedia_excerpt(self):
         for a in NOH:
             m=main(page(a['id']))

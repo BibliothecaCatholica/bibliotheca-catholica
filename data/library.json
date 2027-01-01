@@ -17982,13 +17982,41 @@
           "rightsBasis": "pd-date",
           "sourceTitle": "Ens rationis Luthero-Calvinicum ab Aristotele redivivo explicatum",
           "text": "data/texts/mdz-bsb11207929-ne.txt",
-          "sha256": "54aac189c857366697d4f89fcc9de955c747da7875f8507b00705eb5a15502f5",
+          "sha256": "0c8eb121da0492fe19b9a71f73e4040d33032ed84612277f04fcd8314652eebc",
           "note": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum ab Aristotele redivivo explicatum (Job Hertz, 1659; the title page names no town), read from the Bavarian State Library scan by the home PC and then compared with the page images, page by page: 1,185 corrections by readers working from the images, the 252 that turn one real word into another read once more by a second reader who had not seen the first reading, and every word the Latin word lists did not know read once on the page by a second reader. Every correction is listed in the page-check ledger. 12,560 words. Nothing was copied from another edition. Not a manual proofread: a few misreadings will remain, words that stay unclear are marked [?], and some printed accents are not kept.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum (Job Hertz, 1659)"
         },
         {
-          "id": "mdz-bsb11207929-ne-en",
+          "id": "mdz-bsb11207929-ne-en-r2",
           "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Melchior Cornaeus, Ens rationis Luthero-Calvinicum (1659)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-mdz-bsb11207929-ne-en-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-31",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as mdz-bsb11207929-ne (Job Hertz, 1659, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Latin text, one English paragraph for each Latin paragraph, in 11 batches; it was checked by script for paragraph count, numerals, names and length, and then every paragraph was read against the Latin by the same model family (six places corrected), but no person has reviewed any of it. 'Ens rationis' is rendered 'being of reason'. The Latin has OCR faults the translation reads through; damaged words are marked [unclear]. Corrected edition (December 31, 2026): eight places of the English were changed to follow the corrected Latin.",
+          "sourceTitle": "Cornaeus, Ens rationis Luthero-Calvinicum, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum (Job Hertz, 1659)",
+          "translation": {
+            "of": "mdz-bsb11207929-ne",
+            "model": "Claude Sonnet 5.5",
+            "humanReviewed": false
+          },
+          "text": "data/texts/mdz-bsb11207929-ne-en-r2.txt",
+          "sha256": "2c4daa74729b9be39fd8aa7ac680880171335fc58b3cdad6ff947dba15f0ce45"
+        },
+        {
+          "id": "mdz-bsb11207929-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Melchior Cornaeus, Ens rationis Luthero-Calvinicum (1659) (retired; replaced by the corrected edition)",
           "source": "https://bibliothecacatholica.com/credits/#tr-mdz-bsb11207929-ne-en",
           "language": "English",
           "contributors": [
@@ -18012,7 +18040,12 @@
             "humanReviewed": false
           },
           "text": "data/texts/mdz-bsb11207929-ne-en.txt",
-          "sha256": "a9e5adb3ff1832b8e1f3fac68ef1187b48ceab3b044580b47ec4cb54d3bd1375"
+          "sha256": "a9e5adb3ff1832b8e1f3fac68ef1187b48ceab3b044580b47ec4cb54d3bd1375",
+          "retired": {
+            "date": "2026-12-31",
+            "replacedBy": "mdz-bsb11207929-ne-en-r2",
+            "reason": "Replaced by the corrected edition: the Latin was corrected against the page images, and eight places of the English were changed to follow it. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

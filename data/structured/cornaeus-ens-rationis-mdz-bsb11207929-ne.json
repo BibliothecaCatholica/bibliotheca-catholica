@@ -5,95 +5,95 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/mdz-bsb11207929-ne.txt",
-  "sha256": "54aac189c857366697d4f89fcc9de955c747da7875f8507b00705eb5a15502f5",
-  "blocks": 194,
-  "bodyStart": 6,
-  "bodyEnd": 192
+  "sha256": "0c8eb121da0492fe19b9a71f73e4040d33032ed84612277f04fcd8314652eebc",
+  "blocks": 195,
+  "bodyStart": 7,
+  "bodyEnd": 193
  },
  "source": "chapter map (tools/text_pages.py), 11 parts",
  "blocks": [
   {
-   "block": 6,
-   "role": "chapter"
-  },
-  {
    "block": 7,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 8,
    "role": "heading"
   },
   {
-   "block": 23,
-   "role": "chapter"
+   "block": 9,
+   "role": "heading"
   },
   {
-   "block": 44,
+   "block": 24,
    "role": "chapter"
   },
   {
    "block": 45,
-   "role": "heading"
+   "role": "chapter"
   },
   {
-   "block": 49,
-   "role": "chapter"
+   "block": 46,
+   "role": "heading"
   },
   {
    "block": 50,
+   "role": "chapter"
+  },
+  {
+   "block": 51,
    "role": "heading"
   },
   {
-   "block": 81,
+   "block": 82,
    "role": "chapter"
   },
   {
-   "block": 116,
+   "block": 117,
    "role": "chapter"
   },
   {
-   "block": 130,
+   "block": 131,
    "role": "chapter"
   },
   {
-   "block": 135,
-   "role": "chapter"
-  },
-  {
-   "block": 152,
+   "block": 136,
    "role": "chapter"
   },
   {
    "block": 153,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 154,
    "role": "heading"
   },
   {
-   "block": 177,
-   "role": "chapter"
+   "block": 155,
+   "role": "heading"
   },
   {
    "block": 178,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 179,
    "role": "heading"
   },
   {
-   "block": 185,
-   "role": "chapter"
-  },
-  {
-   "block": 186,
+   "block": 180,
    "role": "heading"
   },
   {
+   "block": 186,
+   "role": "chapter"
+  },
+  {
    "block": 187,
+   "role": "heading"
+  },
+  {
+   "block": 188,
    "role": "heading"
   }
  ],
@@ -101,89 +101,89 @@
   {
    "num": "Dedication",
    "title": "Title page and dedication",
-   "heading": 6,
-   "start": 9,
-   "end": 22,
-   "words": 672
+   "heading": 7,
+   "start": 10,
+   "end": 23,
+   "words": 670
   },
   {
    "num": "I",
    "title": "Caput I",
-   "heading": 23,
-   "start": 24,
-   "end": 43,
-   "words": 2230
+   "heading": 24,
+   "start": 25,
+   "end": 44,
+   "words": 2226
   },
   {
    "num": "II",
    "title": "Caput II: faith contrary to natural reason is false",
-   "heading": 44,
-   "start": 46,
-   "end": 48,
+   "heading": 45,
+   "start": 47,
+   "end": 49,
    "words": 227
   },
   {
    "num": "III. 1",
    "title": "Caput III, section I: man not free in doing good",
-   "heading": 49,
-   "start": 51,
-   "end": 80,
-   "words": 1650
+   "heading": 50,
+   "start": 52,
+   "end": 81,
+   "words": 1647
   },
   {
    "num": "III. 2",
    "title": "Section II",
-   "heading": 81,
-   "start": 82,
-   "end": 115,
-   "words": 2624
+   "heading": 82,
+   "start": 83,
+   "end": 116,
+   "words": 2622
   },
   {
    "num": "III. 3",
    "title": "Section III",
-   "heading": 116,
-   "start": 117,
-   "end": 129,
+   "heading": 117,
+   "start": 118,
+   "end": 130,
    "words": 1136
   },
   {
    "num": "III. 4",
    "title": "Section IV",
-   "heading": 130,
-   "start": 131,
-   "end": 134,
+   "heading": 131,
+   "start": 132,
+   "end": 135,
    "words": 361
   },
   {
    "num": "III. 5",
    "title": "Section V",
-   "heading": 135,
-   "start": 136,
-   "end": 151,
-   "words": 1174
+   "heading": 136,
+   "start": 137,
+   "end": 152,
+   "words": 1173
   },
   {
    "num": "III. 6",
    "title": "Section VI: the Bible is the pure word of God",
-   "heading": 152,
-   "start": 155,
-   "end": 176,
-   "words": 1616
+   "heading": 153,
+   "start": 156,
+   "end": 177,
+   "words": 1613
   },
   {
    "num": "III. 7",
    "title": "Section VII: the Bible is clear and perspicuous",
-   "heading": 177,
-   "start": 180,
-   "end": 184,
-   "words": 638
+   "heading": 178,
+   "start": 181,
+   "end": 185,
+   "words": 636
   },
   {
    "num": "III. 8",
    "title": "Section VIII: calumny against Catholics and Jesuits",
-   "heading": 185,
-   "start": 188,
-   "end": 192,
+   "heading": 186,
+   "start": 189,
+   "end": 193,
    "words": 700
   }
  ],

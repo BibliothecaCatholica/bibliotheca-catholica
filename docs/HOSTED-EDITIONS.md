@@ -145,7 +145,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-38326-r2 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus-r2 | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | mdz-bsb11207929-ne | Ens rationis Luthero-Calvinicum | 0% | map | yes | yes | yes |
-| mdz-bsb11207929-ne-en | Ens rationis Luthero-Calvinicum | 0% | · | · | yes | · |
+| mdz-bsb11207929-ne-en-r2 | Ens rationis Luthero-Calvinicum | 0% | · | · | yes | · |
 | ia-dli-ernet-476361-essays | Essays and Addresses on the Philosophy of Religion (First Series) | 0% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |

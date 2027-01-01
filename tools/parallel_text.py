@@ -591,7 +591,7 @@ EDITIONS = {
         'kind': 'translation', 'work': 'cusa-de-pace-fidei', 'original': 'hab-413-theol-2f-de-pace-fidei-ne', 'lang': 'la',
         'la_label': 'Basel, 1565',
     },
-    'mdz-bsb11207929-ne-en': {
+    'mdz-bsb11207929-ne-en-r2': {
         'kind': 'translation', 'work': 'cornaeus-ens-rationis', 'original': 'mdz-bsb11207929-ne', 'lang': 'la',
         'la_label': 'Job Hertz, 1659',
     },

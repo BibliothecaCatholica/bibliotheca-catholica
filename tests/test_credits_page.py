@@ -86,9 +86,11 @@ class CreditsPage(unittest.TestCase):
         pg = next(wid for wid, d in tp.items() if 'gutenberg.org' in next(e for w in LIB['works'] if w['id'] == wid for e in w['editions'] if e['id'] == d['edition'])['source'])
         d = tp[pg]
         self.assertIn(PG_LINE, R('work/' + pg + '/' + d['kind'] + '/' + d['items'][-1]['slug'] + '/index.html'))  # the Gutenberg sentence
-        works = [p for p in (ROOT / 'work').glob('*/index.html') if 'bookshop.org' in p.read_text()]
-        self.assertTrue(works)
-        self.assertTrue(all('Affiliate links' in main(p.read_text()) for p in works))  # the FTC line beside affiliate links
+        import study_partner as SP
+        self.assertFalse([p for p in (ROOT / 'work').glob('*/index.html') if 'bookshop.org' in p.read_text()])
+        aff_pages = [ROOT / p for p in SP.placement_files() if p != 'disclosure/index.html']
+        self.assertTrue(aff_pages)
+        self.assertTrue(all('Affiliate links' in main(p.read_text()) for p in aff_pages))  # the FTC line beside affiliate links
         self.assertIn('<a href="/takedown/">Takedown requests</a>', R('index.html'))  # the takedown link
         self.assertTrue(any('<div class="ef-h">Context note</div>' in p.read_text() for p in (ROOT / 'author').glob('*/index.html')))
         self.assertNotIn('<p class="hero-credit">', R('index.html'))  # no caption under the home painting; its entry is on /credits/

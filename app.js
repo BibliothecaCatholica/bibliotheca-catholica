@@ -131,9 +131,10 @@ function bookshopUrl(isbn,q){var id=(AFF.bookshopId||'').trim();
   return 'https://bookshop.org/search?keywords='+encodeURIComponent(q)}
 function pubUrl(pk,q){var p=(AFF.publishers||{})[pk];if(!p||!p.search)return '';var u=p.search.replace('{q}',encodeURIComponent(q));
   if(p.wrap)return p.wrap.replace('{url}',encodeURIComponent(u));if(p.param)u+=(u.indexOf('?')>=0?'&':'?')+p.param;return u}
-function buyBtns(isbn,title,author,pk){var q=title+(author?' '+author:'');var h='<div class="buy"><span class="buy-l">Buy</span><a class="buy-b bs" href="'+esc(bookshopUrl(isbn,q))+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>';
-  var pu=pk&&pubUrl(pk,title);if(pu)h+='<a class="buy-b" data-pub="'+esc(pk)+'" href="'+esc(pu)+'" target="_blank" rel="noopener sponsored">'+esc(AFF.publishers[pk].name)+'</a>';
-  return h+'</div>'}
+function buyBtns(isbn,title,author,pk){var q=title+(author?' '+author:''),id=(AFF.bookshopId||'').trim(),btns='';
+  if(id)btns+='<a class="buy-b bs" href="'+esc(bookshopUrl(isbn,q))+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>';
+  var pu=pk&&pubUrl(pk,title);if(pu)btns+='<a class="buy-b" data-pub="'+esc(pk)+'" href="'+esc(pu)+'" target="_blank" rel="noopener">'+esc(AFF.publishers[pk].name)+'</a>';
+  return btns?'<div class="buy"><span class="buy-l">Buy</span>'+btns+'</div>':''}
 // Rule 7 (owner, November 14, 2026): one line beside the links, once per page, linking to /disclosure/.
 function discl(){return '<p class="disclosure small">'+esc(AFF.line||'Affiliate links: we may earn a commission.')+' <a href="/disclosure/">Details</a>.</p>'}
 function oneDiscl(){var d=main.querySelectorAll('.disclosure');for(var i=1;i<d.length;i++)d[i].remove()}
@@ -471,7 +472,8 @@ function auComm(a,X,DR){var p=$('#tp-commentaries'),n=0,h='';var cm=(X.comm||[])
 function auBuy(a){var p=$('#tp-buy');var L=GD?GD.editions.filter(function(w){return w.aid===a.id}):[];var T=((window.PRINT_EDITIONS||{}).authors||{})[a.id];
   if(!L.length&&T){p.innerHTML=T.html;auCount('buy',1);return}
   if(!L.length){p.innerHTML='';auCount('buy',0);return}
-  p.innerHTML='<p class="lede small">Our recommended translations and editions of '+esc(a.name)+', with verified ISBNs where we could confirm them. See the full <a href="#/editions">Editions &amp; Translations</a> guide.</p><div class="ed-list">'+L.map(edCard).join('')+'</div><p class="au-buy-more"><a class="btn ghost" href="'+esc(bookshopUrl('',a.name))+'" target="_blank" rel="noopener sponsored">More by '+esc(a.name)+' on Bookshop.org</a>'+(AFF.bookshopShop?'<a class="btn ghost" href="'+esc(AFF.bookshopShop)+'" target="_blank" rel="noopener sponsored">Our Bookshop.org shop</a>':'')+'</p>'+(T?T.html:discl());
+  var bsid=(AFF.bookshopId||'').trim(),more=bsid?'<a class="btn ghost" href="'+esc(bookshopUrl('',a.name))+'" target="_blank" rel="noopener sponsored">More by '+esc(a.name)+' on Bookshop.org</a>':'';
+  p.innerHTML='<p class="lede small">Our recommended translations and editions of '+esc(a.name)+', with verified ISBNs where we could confirm them. See the full <a href="#/editions">Editions &amp; Translations</a> guide.</p><div class="ed-list">'+L.map(edCard).join('')+'</div>'+(more||AFF.bookshopShop?'<p class="au-buy-more">'+more+(AFF.bookshopShop?'<a class="btn ghost" href="'+esc(AFF.bookshopShop)+'" target="_blank" rel="noopener sponsored">Our Bookshop.org shop</a>':'')+'</p>':'')+(T?T.html:(more||AFF.bookshopShop?discl():''));
   auCount('buy',L.reduce(function(n,w){return n+w.picks.length},0))}
 function auRel(a,X){var p=$('#tp-related'),n=0,h='';
   function grp(t,ids){ids=(ids||[]).filter(function(i){return AID[i]&&i!==a.id});if(!ids.length)return;n+=ids.length;h+='<h2>'+t+'</h2><div class="related">'+auNames(ids)+'</div>'}
@@ -682,7 +684,7 @@ function support(){var shop=AFF.bookshopShop||'';
    '<li><b>Get the newsletter.</b> <a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a> to hear about new texts and features by email.</li>'+
    '<li><b>Share the library</b> with a friend, a parish, or a homeschool group.</li></ul>'+
    (SC.supportTools||'')+
-   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee; we never see your card details.</p>'+discl();
+   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee; we never see your card details.</p>'+(shop?discl():'');
   render(h,'support')}
 /* Deep-link gaps (2026-11-09): chapter and story pages (/work/<id>/ch|story/<slug>/) and the related authors' pages (/author/<id>/ for
    LIBRARY_DATA.relatedAuthors) are static documents built by tools/build_static.py, as are the Summa pages

@@ -165,8 +165,8 @@ def official(au,X):
         if u in CHECKED and u not in seen and 'isidore.co' not in u and '/search' not in u:seen.add(u);res.append((t,u,k))
     return res
 def bookshop_id(root):
-    m=re.search(r"bookshopId:\s*'(\d+)'",(root/'data/affiliates.js').read_text());assert m and m.group(1)=='130222','Bookshop id must be 130222'
-    return m.group(1)
+    m=re.search(r"bookshopId:\s*'([^']*)'",(root/'data/affiliates.js').read_text())
+    return m.group(1) if m else ''
 def disclosure(root):
     """Rule 7 (owner, November 14, 2026): one line beside the links, once per page, with a Details link."""
     m=re.search(r"\bline:\s*'([^']*)'",(root/'data/affiliates.js').read_text())

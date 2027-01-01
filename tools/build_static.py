@@ -1034,7 +1034,7 @@ def main():
                 buys=0;li=[]
                 for e in au_guides:
                     btn=[]
-                    for pk in (e.get('picks') or []) if AP.AUTHOR_GUIDE_BOOKSHOP_BUTTONS else []:
+                    for pk in (e.get('picks') or []) if AP.AUTHOR_GUIDE_BOOKSHOP_BUTTONS and BSID else []:
                         if re.fullmatch(r'97[89]\d{10}',pk.get('isbn') or ''):
                             btn.append('<a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+pk['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org: '+E(pk.get('lbl') or pk.get('tr') or e['t'])+(' ('+E(pk['pub'])+')' if pk.get('pub') else '')+'</a>')
                     buys+=len(btn)
@@ -1202,8 +1202,9 @@ def main():
         return h
     for ed in guide['editions']:
         # affiliate preview (2026-11-09): a Bookshop.org link for each pick with a verified ISBN-13 (never an ebook pick), then the disclosure
-        bs=lambda p:p.get('access')!='ebook' and re.fullmatch(r'97[89]\d{10}',p.get('isbn') or '')
-        picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'. <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
+        isbn_ok=lambda p:p.get('access')!='ebook' and bool(re.fullmatch(r'97[89]\d{10}',p.get('isbn') or ''))
+        bs=lambda p:bool(BSID) and isbn_ok(p)
+        picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'.' if isbn_ok(p) else '')+(' <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
         body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+ed_read_here(ed)+'<ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
         body=crumb_html(('Editions & Translations','editions/'),(ed['t'],''))+body
         md=fit(['Which edition of '+ed['t']+(' by '+ed['a'] if ed.get('a') else '')+' to read:',ed.get('why','').rstrip('.')+'.'],(('Recommended translations, free texts, and print copies.','Translations, free texts, and print copies.','Translations compared.'),('Compare translations at Bibliotheca Catholica.','At Bibliotheca Catholica.')))

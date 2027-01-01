@@ -27,7 +27,7 @@ function build(authors,saints,works,shelf,flags,rights){
   var c=a&&Number.isInteger(a.century)&&a.century>0?a.century:chronological(s);
   var dateSource=a&&c===a.century?'Author’s principal work':s&&(year(s,'died')||year(s,'born'))&&c?'Life dates in the saints guide':'No chronological placement';
   var row={id:id,name:a?a.name:s.name,author:a||null,saint:s||null,century:c,dateBasis:dateSource,
-   profile:a?'#/author/'+a.id:'#/saints/'+s.id,doctor:!!(a&&a.doctor),own:authored,external:external,about:about,collections:collections};
+   profile:a?(a.folded?'#/authors':'#/author/'+a.id):'#/saints/'+s.id,doctor:!!(a&&a.doctor),own:authored,external:external,about:about,collections:collections};
   row.canRead=function(w){return (w.editions||[]).find(canRead)||null};
   row.readable=authored.some(function(w){return row.canRead(w)})||about.some(function(b){return workMap[b.work_id]&&row.canRead(workMap[b.work_id])});
   row.search=norm(row.name+' '+(s&&s.aliases||[]).join(' ')+' '+(a&&a.desc||'')+' '+(s?status(s):'')+' '+authored.map(function(w){return w.title}).join(' ')+' '+external.map(function(w){return w.title}).join(' ')+' '+about.map(function(b){return b.title}).join(' '));

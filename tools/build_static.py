@@ -915,7 +915,8 @@ def main():
     SD=json.loads((ROOT/'data/saints.json').read_text());saints=SD['saints'];prayer_cards.set_saints(saints)
     saints_by_author={x['author_id']:x for x in saints if x['tier']==1 and x.get('author_id')}
     libw={w['id']:w for w in lib['works']}
-    auth_ids={x['id'] for x in hub['authors'] if x['id'] not in skip_auth}
+    FOLD=set(json.loads((ROOT/'data/authors-folded.json').read_text())['ids'])  # pages folded into /authors/ (December 31, 2026)
+    auth_ids={x['id'] for x in hub['authors'] if x['id'] not in skip_auth and x['id'] not in FOLD}
     HUBQ={x['id']:x for x in hub['authors']}  # Book JSON-LD: the author's Wikidata item
     # Phase A item 3: onward links between work, author, edition-guide, reading-list, and saint pages (all from existing data)
     gid={e['id']:e for e in guide['editions']}
@@ -986,7 +987,7 @@ def main():
     import author_pages as AP
     hosted_auth={w['authorId'] for w in lib['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
     AX=jsvar('data/authorx.js','AUTHORX')['by'];BSID=AP.bookshop_id(ROOT);DISCL=AP.disclosure(ROOT);PE=print_editions()
-    for au in authors:
+    for au in [x for x in authors if x['id'] not in FOLD]:
         desc=au.get('desc') or au.get('wikiDesc') or ''
         lede=desc
         # v18: the Wikipedia excerpt is its own block with the credit CC BY-SA 4.0 asks for (article link, license link, "shortened")
@@ -1262,11 +1263,11 @@ def main():
             for au in sorted(authors,key=lambda x:(x.get('century') or 999,x['name'])):
                 mine=[w for w in lib['works'] if w.get('authorId')==au['id']]
                 sa=saints_by_author.get(au['id'])
-                extra+='<h2>'+a('/author/'+au['id']+'/',au['name'])+'</h2><p>'+E(str(au.get('century','Unplaced'))+' century · principal work')+(' · '+E(s_status(sa)) if sa else '')+'</p>'
+                extra+='<h2>'+(E(au['name']) if au['id'] in FOLD else a('/author/'+au['id']+'/',au['name']))+'</h2><p>'+E(str(au.get('century','Unplaced'))+' century · principal work')+(' · '+E(s_status(sa)) if sa else '')+'</p>'
                 if mine:extra+='<ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>'
             extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in saints if not x.get('author_id') and x['id'] not in skip_auth)+'</ul>'
         elif k=='related':extra='<h2>Writers with their own pages</h2><ul>'+''.join('<li>'+a('/author/'+ra['id']+'/',ra['name']+' ('+str(ra['born'])+'–'+str(ra['died'])+')')+' · '+E(ra['badge']+' · '+ra['tradition'])+'</li>' for ra in lib.get('relatedAuthors',[]))+'</ul>'
-        elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
+        elif k=='authors':extra='<ul>'+''.join('<li>'+(E(x['name']+years(x))+(' '+E(x.get('desc') or '') if x.get('desc') else '') if x['id'] in FOLD else a('/author/'+x['id']+'/',x['name']+years(x)))+'</li>' for x in authors)+'</ul>'
         elif k=='library':extra='<h2>All works in the reading room</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
         elif k=='saints':extra=site_copy.SAINTS_TODAY+prayer_cards.LANDING_LINE+saints_wall.html(json.loads((ROOT/'data/saints-wall.json').read_text())['tiles'],{x['id']:x['name'] for x in saints},lambda i:s_href({x['id']:x for x in saints}[i]))+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
@@ -1346,7 +1347,7 @@ def main():
     out['about/magisterium-ai']=('Why we use Magisterium AI · Bibliotheca Catholica','Why Bibliotheca Catholica links to Magisterium AI, that we are independent and not endorsed, and that answers should be checked against the sources.',crumb_html(('About the library','about/'),('Why we use Magisterium AI',''))+study_partner.why_page(),[crumbs(('About the library','about/'),('Why we use Magisterium AI','about/magisterium-ai/'))])
     directory=head('Find a text','Search and browse the library','Use the search box for interactive results. Without JavaScript, browse the titles and authors below, or use your browser’s Find command.')
     directory+='<h2>Selected reading editions</h2><ul class="search-browse">'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+'</li>' for w in sorted(lib['works'],key=lambda w:w['title'].casefold()))+'</ul>'
-    directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
+    directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+(E(au['name']) if au['id'] in FOLD else a('/author/'+au['id']+'/',au['name']))+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/library/','The reading room')+'</p>'
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['councils/subjects']=(council_subjects.TITLE+' · Bibliotheca Catholica',council_subjects.DESC,crumb_html(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,''))+council_subjects.body(),[crumbs(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,'councils/subjects/'))])

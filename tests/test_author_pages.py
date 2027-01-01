@@ -10,14 +10,15 @@ def jsvar(f):
 HUB=json.loads((ROOT/'data/catholic-hub.json').read_text());LIB=json.loads((ROOT/'data/library.json').read_text())
 FL=json.loads((ROOT/'data/editorial-flags.json').read_text());GUIDE=jsvar('data/guide.js')
 HOSTED={w['authorId'] for w in LIB['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
-AUTH=[a for a in HUB['authors'] if a['id'] not in set(FL.get('hubAuthors',[]))]
+FOLDED=set(json.loads((ROOT/'data/authors-folded.json').read_text())['ids'])  # December 31, 2026: 72 pages folded into /authors/
+AUTH=[a for a in HUB['authors'] if a['id'] not in set(FL.get('hubAuthors',[])) and a['id'] not in FOLDED]
 NOH=[a for a in AUTH if a['id'] not in HOSTED]
 ISBNS={p['isbn'] for e in GUIDE['editions'] for p in e.get('picks') or [] if p.get('isbn')}
 def page(id):return (ROOT/'author'/id/'index.html').read_text()
 def main(s):return s[s.find('<main'):s.find('</main>')]
 class AuthorPages(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(len(NOH),426);self.assertEqual(len(AUTH)-len(NOH),50)  # December 23, 2026: six rebuilt reads hosted (Fulton Sheen's first hosted book moved one author to hosted); December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
+        self.assertEqual(len(NOH),338);self.assertEqual(len(AUTH)-len(NOH),66)  # December 31, 2026: 72 pages folded into the Authors page and 26 hosted books got their authorId (16 more authors list a hosted work); December 23, 2026: six rebuilt reads hosted (Fulton Sheen's first hosted book moved one author to hosted); December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
     def test_intro_not_wikipedia_excerpt(self):
         for a in NOH:
             m=main(page(a['id']))

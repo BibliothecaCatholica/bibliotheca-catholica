@@ -218,7 +218,7 @@ def _row_html(r):
 
 def body():
     res, prob = resolve()
-    nav = ''.join('<a href="#sg-' + E(s['id']) + '">' + E(s['title']) + '</a>' for s, rows in res if rows)
+    nav = ''.join('<a href="/councils/subjects/#sg-' + E(s['id']) + '">' + E(s['title']) + '</a>' for s, rows in res if rows)
     secs = ''
     for s, rows in res:
         if rows:

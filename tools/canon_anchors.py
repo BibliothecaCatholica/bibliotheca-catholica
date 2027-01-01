@@ -84,7 +84,7 @@ def mark(paragraph_html, anchor_id):
     return paragraph_html[:j] + '<span id="' + html.escape(anchor_id) + '" class="canon-anchor"></span>' + paragraph_html[j:]
 
 
-def index_html(found, minimum=3):
+def index_html(found, minimum=3, prefix=''):
     if len(found) < minimum:
         return ''
     groups, order = {}, []
@@ -98,7 +98,7 @@ def index_html(found, minimum=3):
     for g in order:
         if g:
             out.append('<h3>' + html.escape(g.title() if g.isupper() else g) + '</h3>')
-        out.append('<ul>' + ''.join('<li><a href="#' + html.escape(aid) + '">Canon ' + str(n) + '</a></li>' for aid, n in groups[g]) + '</ul>')
+        out.append('<ul>' + ''.join('<li><a href="' + html.escape(prefix) + '#' + html.escape(aid) + '">Canon ' + str(n) + '</a></li>' for aid, n in groups[g]) + '</ul>')
     out.append('</nav>')
     return ''.join(out)
 

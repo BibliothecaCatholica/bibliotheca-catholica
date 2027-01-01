@@ -171,8 +171,10 @@ def build(force=False, out=None, only=None):
     maps = chapter_maps()
     fp = fingerprint(eds, maps)
     man_path = out / 'manifest.json'
-    meta = [{'w': w['id'], 'e': e['id'], 't': w['title'], 'a': w.get('author', ''), 'l': e.get('label', ''),
-             'c': e.get('editionCredit', ''), 'x': '/' + e['text']} for w, e in eds]
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import credits_page as CP
+    meta = [{'w': w['id'], 'e': e['id'], 't': w['title'], 'a': w.get('author', ''), 'l': CP.display_label(e),
+             'c': CP.clean_credit(e.get('editionCredit', '')), 'x': '/' + e['text']} for w, e in eds]
     if not force and man_path.exists():
         old = json.loads(man_path.read_text(encoding='utf-8'))
         if old.get('fp') == fp:

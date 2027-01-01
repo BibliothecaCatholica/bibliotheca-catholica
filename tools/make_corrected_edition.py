@@ -56,11 +56,11 @@ def main():
                               'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/%s.json.' % old_id}
     (ROOT / ('data/sources/%s.json' % new_id)).write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n')
     ne = {k: v for k, v in old.items() if k not in ('retired',)}
-    label = re.sub(r' \(retired[^)]*\)$', '', old['label'])
+    label = re.sub(r'(?:, corrected)+$', '', re.sub(r' \(retired[^)]*\)$', '', old['label']))
     ne.update({'id': new_id, 'label': label + ', corrected', 'checked': a.date, 'text': 'data/texts/%s.txt' % new_id, 'sha256': sha,
                'note': (old.get('note') or '').strip() + ' Corrected edition (%s): replaces %s; %s corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).' % (a.date, old_id, nw.replace(' were', '').replace(' was', ''))})
     if old.get('editionCredit'):
-        ne['editionCredit'] = old['editionCredit'] + ' and corrected'
+        ne['editionCredit'] = re.sub(r'(?: and corrected)+$', '', old['editionCredit']) + ' and corrected'
     old['label'] += ' (retired; replaced by the corrected edition)'
     old['retired'] = {'date': a.date, 'replacedBy': new_id,
                       'reason': 'Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it.'}

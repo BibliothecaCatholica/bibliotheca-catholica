@@ -26,6 +26,9 @@ GRC_CHECKED={
     'gregory-of-nazianzus':('01-02','Memorial','Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church'),
     'francis-de-sales':('01-24','Memorial','Saint Francis de Sales, Bishop and Doctor of the Church'),
     'thomas-aquinas':('01-28','Memorial','Saint Thomas Aquinas, Priest and Doctor of the Church'),
+    'gregory-of-narek':('02-27','Optional Memorial','Saint Gregory of Narek, Abbot and Doctor of the Church'),
+    'lawrence-of-brindisi':('07-21','Optional Memorial','Saint Lawrence of Brindisi, Priest and Doctor of the Church'),
+    'john-henry-newman':('10-09','Optional Memorial','Saint John Henry Newman, Priest and Doctor of the Church'),
 }
 sys.path.insert(0,str(ROOT/'tools'))
 import build_saints
@@ -46,7 +49,7 @@ class SaintSchemaTests(unittest.TestCase):
                 date,rank,title=GRC_CHECKED[s['id']]
                 self.assertEqual(g['date'],date,s['id']);self.assertEqual(g['rank'],rank,s['id']);self.assertEqual(g['title'],title,s['id'])
                 self.assertRegex(g['date'],r'^\d\d-\d\d$');self.assertIn(g['rank'],('Solemnity','Feast','Memorial','Optional Memorial'))
-                self.assertEqual(g.get('checked'),'2026-11-21');self.assertTrue(g.get('source_url','').startswith('https://'),s['id'])
+                self.assertIn(g.get('checked'),('2026-11-21','2026-11-30'));self.assertTrue(g.get('source_url','').startswith('https://'),s['id'])
             else:
                 self.assertIsNone(g,'GRC dates remain deferred until checked against the Missal: '+s['id'])
             for d in s['feasts']['other_wikidata']['dates']:self.assertRegex(d,r'^\d\d-\d\d$')

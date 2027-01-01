@@ -352,6 +352,8 @@ PART_D={
     'ye-are-christs-rickaby':{'about':"Our edition, transcribed from the scan of the third edition (Burns and Oates; the title page prints 1909) of Father Joseph Rickaby's eighty-four considerations for boys, with the author's preface. Each consideration is a page of its own. The printed contents list and the index are left out because the reader builds its own contents."},
     'manning-sin-and-its-consequences':{'about':"Our edition, transcribed from the scan of the second edition (Burns and Oates; the title page prints 1874) of Cardinal Manning's eight Lenten sermons on sin: its nature, mortal sin, venial sin, sins of omission, the grace and works of penance, temptation, the dereliction on the Cross, and the joys of the Resurrection. The footnotes are set apart after the paragraph they belong to. The printed contents list and the index are left out because the reader builds its own contents."},
     'manning-four-great-evils-of-the-day':{'about':"Our edition, transcribed from the scan of the second edition (Burns, Oates, and Company; the title page prints 1871) of Archbishop Manning's four lectures on the revolt of the intellect against God, the revolt of the will, the revolt of society, and the spirit of Antichrist. The author's short prefatory note stays in the reader before the first lecture. The footnotes are set apart after the paragraph they belong to. The printed contents list is left out because the reader builds its own."},
+    'vatican-ii-mbuinga':{'about':"Mbuinga's study of Vatican II in French: its preparation, the council itself, its reception, a critical assessment and the path of reform and synodality under Pope Francis, in an introduction, six chapters and a conclusion, with Klaus Schatz's preface and the bibliography."},
+    'dante-and-aquinas-ryan':{'about':"Ryan's study of nature and grace in Dante and Aquinas, revised by John Took: a foreword, preface and introduction, four chapters, three appendices and the bibliography."},
     'mirror-of-perfection':{'about':'Our edition, transcribed from the scan of the Burns and Oates printing of Constance, Countess De La Warr\'s translation, with Father Cuthbert\'s introduction. Thirteen chapters. The preface, translator\'s note, and contents stay in the reader. No words were changed.'},
     'minor-works-of-st-teresa':{'about':'Our edition, transcribed from the scan of the 1913 Thomas Baker printing of the Stanbrook Benedictines\' translation. The poems, the sixteen exclamations, and the conceptions of the love of God, each piece with its own page. The maxims, the papers from her breviary, the account of her last days, and the canonisation stay in the reader after the last page. No words were changed.'},
     'confessions-of-a-convert':{'about':'Our edition, transcribed from the scan of the 1913 Longmans printing (new impression) of Robert Hugh Benson\'s account of his conversion. The book numbers its sections but prints no chapter titles, so the eight pages are labelled by chapter number: each opens where the numbering of sections starts again. A blank line was added after the section sign that opens chapters two to eight, so that it can serve as a heading; no words were changed.'},
@@ -433,8 +435,8 @@ def items_for(wid,spec,B):
         while stop>h and (re.fullmatch(r'[IVXLC]+\.?',B[stop]) or NB[stop] in div):stop-=1  # a numeral or a division printed above the next heading
         body=list(range(h+n,stop+1))
         assert body,(wid,slug,'empty part')
-        assert NB[body[0]].startswith(norm(first)),(wid,slug,'first words do not match',B[body[0]][:80])
-        assert NB[body[-1]].endswith(norm(last)),(wid,slug,'last words do not match',B[body[-1]][-80:])
+        assert NB[body[0]].replace('_','').startswith(norm(first).replace('_','')),(wid,slug,'first words do not match',B[body[0]][:80])
+        assert NB[body[-1]].replace('_','').endswith(norm(last).replace('_','')),(wid,slug,'last words do not match',B[body[-1]][-80:])
         before=[i for i in range(prev_end+1,h) if NB[i] in div] if prev_end is not None and div else []
         items.append(dict(slug=slug,num=num,title=title,**({'group':bk[slug]} if slug in bk else {}),heading=h,start=body[0],end=body[-1],section=h//SIZE,
                           words=sum(words(B[i]) for i in body),firstWords=' '.join(re.sub(r'[_]','',B[body[0]]).split()[:12]),
@@ -451,7 +453,7 @@ def build():
         src=json.loads((ROOT/('data/sources/'+e['id']+'.json')).read_text())
         # Gutenberg editions, or (2026-11-09, The Incredulity of Father Brown) a public-domain text with a provenance record
         # 2026-12-11 (owner decision): hosted scan transcriptions that passed the 99.5% read gate (kind ocr-transcription) get chapter pages too
-        assert 'gutenberg.org' in e['source'] or src.get('kind') in ('public-domain-text','ocr-transcription'),(wid,'chapter pages need a Gutenberg or provenance-checked edition')
+        assert 'gutenberg.org' in e['source'] or src.get('kind') in ('public-domain-text','ocr-transcription','open-access-book'),(wid,'chapter pages need a Gutenberg or provenance-checked edition')
         assert not w.get('authorId') or w['authorId'] not in flags.get('hubAuthors',[]),wid
         raw=(ROOT/e['text']).read_bytes();assert hashlib.sha256(raw).hexdigest()==e['sha256'],(wid,'text changed')
         B=split_text(raw.decode('utf-8'))

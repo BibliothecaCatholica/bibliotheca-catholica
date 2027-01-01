@@ -304,6 +304,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dolorous-passion-emmerich', 'ia-thedolorouspassion'),
                   # auto_map draft (December 29, 2026): The Sinner's Guide (ia-sinnersguide00luis), 49 parts.
                   ('sinners-guide', 'ia-sinnersguide00luis'),
+                  # hand-made map (December 30, 2026): Vatican II (pl-mbuinga-vatican-ii), 12 parts.
+                  ('vatican-ii-mbuinga', 'pl-mbuinga-vatican-ii'),
+                  # hand-made map (December 30, 2026): Dante and Aquinas (up-ryan-dante-and-aquinas), 11 parts.
+                  ('dante-and-aquinas-ryan', 'up-ryan-dante-and-aquinas'),
                   # auto_map draft (December 30, 2026): Meditations (pg-15877), 12 parts.
                   ('marcus-aurelius-meditations', 'pg-15877'),
                   ('plays-of-roswitha', 'pg-59770'),

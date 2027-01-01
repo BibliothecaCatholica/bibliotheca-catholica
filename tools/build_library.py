@@ -34,6 +34,37 @@ def scan_url(identifier):
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def _name_words(text):
+    import unicodedata
+    t = unicodedata.normalize('NFKD', text).encode('ascii', 'ignore').decode().lower()
+    return re.findall(r'[a-z]+', t)
+
+
+def author_link_gaps(works, hub_authors):
+    """(work id, hub author id) for every work with no authorId whose author line names a hub author: the same words, the hub
+    name inside a longer credit ("Hermas (translated by ...)"), or the same surname behind bare initials ("A.-D. Sertillanges").
+    Without authorId the author page cannot list the book (Sertillanges and Walter Hilton, December 31, 2026)."""
+    gaps = []
+    for w in works:
+        if w.get('authorId'):
+            continue
+        words = _name_words(w['author'])
+        if not words:
+            continue
+        hits = []
+        for a in hub_authors:
+            h = _name_words(a['name'])
+            if not h:
+                continue
+            same = words == h or (len(h) > 1 and all(x in words for x in h))
+            initials = len(h) > 1 and words[-1] == h[-1] and len(words[0]) <= 2 and words[0][0] == h[0][0] and len(words) <= 3
+            if same or initials:
+                hits.append(a['id'])
+        if len(hits) == 1:  # a credit naming several writers is an anthology: its page is the work page
+            gaps.append((w['id'], hits[0]))
+    return gaps
+
 def validate(catalog):
     assert catalog['schemaVersion'] == 1
     archive = catalog.get('textArchive')
@@ -43,6 +74,10 @@ def validate(catalog):
     ids, editions = set(), set()
     by_id = {work['id']: work for work in catalog['works']}
     authors = {a['id'] for a in json.loads((ROOT / 'data/catholic-hub.json').read_text())['authors']}
+    hub_authors = json.loads((ROOT / 'data/catholic-hub.json').read_text())['authors']
+    unlinked = author_link_gaps(catalog['works'], hub_authors)
+    assert not unlinked, ('These works name a Catholic Authors writer but have no authorId, so the author page cannot list them. '
+                          'Add "authorId" to each in data/library.json: ' + ', '.join('%s (%s)' % (w, a) for w, a in unlinked))
     for work in catalog['works']:
         assert work['id'] not in ids, f"Duplicate work: {work['id']}"
         ids.add(work['id'])
@@ -165,6 +200,19 @@ def validate(catalog):
                         assert tr['humanReview'].get('reviewer') and tr['humanReview'].get('date'), edition['id']
                     else:  # the label is in the text's header and leads the edition note
                         assert tr['label'].encode() in raw and edition['note'].startswith(tr['label']), edition['id']
+                    continue
+                if source.get('kind') == 'open-access-book':
+                    # A modern book under its own open license (2026-12-30; first: Mbuinga, Vatican II, Peter Lang 2024, CC BY 4.0).
+                    # Never our public-domain edition and never a transcription: the text is the publisher's own digital file,
+                    # pinned by checksum; the license, its URL and the evidence from the book are on the record.
+                    assert source['sha256'] == edition['sha256'] and source['title'] == edition['sourceTitle'], edition['id']
+                    assert edition.get('rightsBasis') == 'open-license' and edition['rights'].startswith('Open license: CC BY'), edition['id']
+                    assert source['license'].startswith('CC BY') and source['licenseUrl'].startswith('https://creativecommons.org/licenses/'), edition['id']
+                    assert source['rights'] == edition['rights'] and source['rightsBasis'] == 'open-license', edition['id']
+                    assert re.fullmatch(r'[0-9a-f]{64}', source.get('sourceFileSha256', '')), edition['id']
+                    assert source.get('sourceUrl', '').startswith('https://') and edition['source'] == source['sourcePage'], edition['id']
+                    assert b'*** END OF THE HOSTED TEXT' in raw, edition['id']
+                    assert edition['editionCredit'].startswith('Open-access edition'), edition['id']
                     continue
                 if source.get('kind') == 'public-domain-text':
                     # On Christian Doctrine (2026-11-09): Shaw translation from CCEL NPNF1-02 Public Domain plain text

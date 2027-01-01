@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from reader_formatting import reading_block, with_auto_layout, with_structure  # noqa: E402
+from reader_formatting import reading_block, with_auto_layout, with_structure, has_note_link  # noqa: E402
 import published  # noqa: E402
 import structure_text as ST  # noqa: E402
 import auto_layout as AL  # noqa: E402
@@ -48,6 +48,8 @@ DISPLAY_CSS = """em.u .us{display:none}
 .pn{font-weight:bold}
 sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
 """
+SUBHEAD_CSS = ".reading-subhead,.reading-subhead2,.reading-subhead3{text-indent:0;font-weight:bold;margin:1.6em 0 .5em;page-break-after:avoid}.reading-subhead{font-size:1.25em}.reading-subhead2{font-size:1.1em}.reading-subhead3{font-style:italic;font-weight:normal}"
+NOTE_LINK_CSS = "a.fnref,a.fnback{color:inherit;text-decoration:none}a.fnback{font-variant-numeric:lining-nums}"  # only books with linked notes (open-access books)
 CSS = """body{font-family:serif;line-height:1.55;margin:0 1em}
 h1,h2{font-weight:normal;text-align:center;line-height:1.25}
 h1{font-size:1.8em;margin:2em 0 .4em}h2{font-size:1.25em;margin:2.5em 0 1.2em;font-variant:small-caps;letter-spacing:.04em}
@@ -182,7 +184,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     if not verse_book and al.exists():
         st = json.loads(al.read_text()).get('stats', {})
         verse_book = st.get('multiLineBlocks', 0) >= 20 and st.get('share', 1) < 0.2
-    def block(i): return lines_class(to_xml(reading_block(e, B[i], i, direct=DISPLAY)), B[i], width, verse_book)
+    def block(i): return lines_class(to_xml(reading_block(e, B[i], i, anchor=has_note_link(e, i), direct=DISPLAY)), B[i], width, verse_book)
     tp = json.loads((ROOT / 'data/text-pages.json').read_text())['works'].get(work)
     GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
@@ -295,7 +297,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         put('META-INF/container.xml', container)
         put('OEBPS/content.opf', opf)
         put('OEBPS/nav.xhtml', navdoc)
-        put('OEBPS/style.css', CSS)
+        put('OEBPS/style.css', CSS + (NOTE_LINK_CSS if (e.get('autoLayout') or {}).get('fn') else '') + (SUBHEAD_CSS if 'subhead' in ((e.get('autoLayout') or {}).get('kinds') or {}) else ''))
         put('OEBPS/cover.jpg', cover, store=True)
         for did, fn, t, doc, ids in docs:
             put('OEBPS/' + fn, doc)

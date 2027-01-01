@@ -183,6 +183,8 @@ def _tesc(text, a, b, marks, direct=False):
     for k in sorted(k for k in marks if a <= k and k + marks[k][0] <= b):
         n, g = marks[k][0], marks[k][1]
         kind, inner = (marks[k][2] if len(marks[k]) > 2 else 'q'), html.escape(text[k:k + n])
+        if kind == 's' and len(marks[k]) > 3:  # a note call that has its note: the call links to it (open-access books)
+            inner = '<a class="fnref" href="' + html.escape(marks[k][3]) + '" title="Go to the note">' + inner + '</a>'
         out.append(html.escape(text[at:k]) + ('<span class="pn">' + inner + '</span>' if kind == 'n' else '<sup class="nc' + (' sym' if n == 1 else '') + '">' + inner + '</sup>' if kind == 's'
                                              else g if direct else '<span class="tq" data-t="' + g + '"><span class="tqs">' + inner + '</span></span>'))
         at = k + n
@@ -222,7 +224,31 @@ def block_role(edition, index):
     return next((r for b, r in s['roles'] if b == index), '')
 
 
-def reading_block(edition, text, index, anchor=False, direct=False):
+_FN_CACHE = {}
+
+
+def note_tables(a):
+    """(calls, notes) from the auto-layout 'fn' list: calls[call block] = [(start, end, note block)], notes[note block] = call block."""
+    t = _FN_CACHE.get(id(a))
+    if t is None or t[0] is not a:
+        calls, notes = {}, {}
+        for c, st, en, nb in a.get('fn', []):
+            calls.setdefault(c, []).append((st, en, nb))
+            notes.setdefault(nb, c)
+        t = _FN_CACHE[id(a)] = (a, calls, notes)
+    return t[1], t[2]
+
+
+def has_note_link(edition, index):
+    """True when this block is a linked note call's block or a linked note's block (the EPUB and PDF give it an id)."""
+    a = edition.get('autoLayout')
+    if not a or a.get('sha256') != edition.get('sha256') or not a.get('fn'):
+        return False
+    calls, notes = note_tables(a)
+    return index in calls or index in notes
+
+
+def reading_block(edition, text, index, anchor=False, direct=False, fnhref=None):
     """direct=True (EPUB and PDF): a curled mark or dash is written in place of the file's character instead of drawn by CSS.
     Mirror of renderReadingBlock() in scripts/library.js. Precedence: scan-verified readerFormatting for the blocks
     it covers, then automatic layout (autoLayout); every character of the block is kept, in order."""
@@ -243,6 +269,17 @@ def reading_block(edition, text, index, anchor=False, direct=False):
         if auto and not role and not verse else ''
     # display-only quotation marks and dashes, where automatic layout is on and nothing else designs the block
     marks = typo_marks(text) if auto and not a.get('emOnly') and not verse and not vem and role not in ('contents', 'chapter') else {}
+    # Linked notes (modern open-access books; auto-layout 'fn'): a call goes to its note, the note's number back to the text.
+    # fnhref(block) gives the link to a block (default: its in-page anchor); every character stays, in order.
+    fnh = fnhref or (lambda b: '#reading-p-%d' % b)
+    back = None
+    if auto and a.get('fn'):
+        calls, notes = note_tables(a)
+        for st, en, nb in calls.get(index, []):
+            if st in marks and len(marks[st]) > 2 and marks[st][2] == 's' and marks[st][0] == en - st:
+                marks[st] = tuple(marks[st][:3]) + (fnh(nb),)
+        if index in notes:
+            back = fnh(notes[index])
     cls = ' '.join(x for x in (('reading-' + role) if role else '', 'reading-verse' if verse else 'reading-prose' if prose else '',
                                ('reading-' + kind) if kind else '',
                                # a heading that already names itself ("CHAPTER I.", "Part I") gets no second label
@@ -265,6 +302,10 @@ def reading_block(edition, text, index, anchor=False, direct=False):
         content = _emphasis_html(text, _no_overlap(spans), None, marks, direct)
     else:
         content = html.escape(text)
+    if back:
+        m = re.match(r'\[\d{1,3}\]', text)
+        if m and content.startswith(html.escape(m.group(0))):
+            content = '<a class="fnback" href="' + html.escape(back) + '" title="Back to the text">' + html.escape(m.group(0)) + '</a>' + content[len(html.escape(m.group(0))):]
     return '<p'+(' id="reading-p-'+str(index)+'"' if anchor else '')+(' class="'+cls+'"' if cls else '')+'>'+content+'</p>'
 
 

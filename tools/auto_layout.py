@@ -317,6 +317,70 @@ def html_ordinary(rec):
     return ordinary
 
 
+NOTE_OPEN = re.compile(r'^\[(\d{1,3})\] \S')
+NOTE_CALL = re.compile(r'\[(\d{1,3})\]')
+
+
+def open_access_book(e):
+    """True for a modern book under its own open license (source kind open-access-book): its notes are linked."""
+    p = ROOT / 'data/sources' / (e['id'] + '.json')
+    return p.exists() and json.loads(p.read_text()).get('kind') == 'open-access-book'
+
+
+def note_continuations(B, s, t):
+    """Blocks that carry a note on after its first paragraph: the long blocks right after a "[n] text" block that are followed by the
+    next "[n] text" block (a run that ends in anything else is body text)."""
+    out, i = set(), s
+    while i < t:
+        if NOTE_OPEN.match(B[i]):
+            j = i + 1
+            while j < t and not NOTE_OPEN.match(B[j]) and len(B[j]) >= 80 and not B[j].startswith('***'):
+                j += 1
+            if j < t and j > i + 1 and NOTE_OPEN.match(B[j]):
+                out.update(range(i + 1, j))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def heading_kinds(e, B, s, t):
+    """{block: kind} for the sub-headings the publisher's EPUB marks (data/sources/open-access/<id>.headings.json, written by
+    tools/open_access_epub.py --headings): the heading's level picks subhead, subhead2 or subhead3. Matched to the TXT from the end
+    backwards, word for word, so a heading that the book's own contents list repeats is found in the text and not in the list."""
+    p = ROOT / 'data/sources/open-access' / (e['id'] + '.headings.json')
+    if not p.exists():
+        return {}
+    out, at = {}, t - 1
+    for level, text in reversed(json.loads(p.read_text())):
+        j = at
+        while j >= s and B[j].replace('_', '') != text:
+            j -= 1
+        if j < s:
+            continue  # not found: leave it as a paragraph
+        out[j] = 'subhead' + ('' if level <= 2 else '2' if level == 3 else '3')
+        at = j - 1
+    return out
+
+
+def note_links(B, s, t):
+    """[[call block, start, end, note block]] for each "[n]" call in running text that has its "[n] text" note block later in the
+    same book (notes follow their chapter and the numbers start again in the next one). A call or a note with no partner stays plain."""
+    pending, out = {}, []
+    for i in range(s, t):
+        m = NOTE_OPEN.match(B[i])
+        if m:
+            q = pending.get(m.group(1))
+            if q:
+                c = q.pop(0)
+                out.append([c[0], c[1], c[2], i])
+            continue
+        for m in NOTE_CALL.finditer(B[i]):
+            if m.start() > 0:
+                pending.setdefault(m.group(1), []).append((i, m.start(), m.end()))
+    return out
+
+
 def edition_layout(w, e, recs):
     raw = (ROOT / e['text']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == e['sha256'], e['id'] + ': TXT changed'
@@ -367,8 +431,15 @@ def edition_layout(w, e, recs):
             ranges.append([i, i])
     share = len(reflow) / multi if multi else 0.0
     kinds, flowed, unflowed = {}, set(reflow), {}
+    oa = open_access_book(e)
+    note_more = note_continuations(B, s, t) if oa else set()
+    heads = heading_kinds(e, B, s, t) if oa else {}
     for i in range(s, t):
         k = '' if i in verified else block_kind(B[i], RB[i][1])
+        if i in heads and i not in verified:
+            k = heads[i]
+        if oa and k != 'break' and not k.startswith('subhead') and i not in verified and (NOTE_OPEN.match(B[i]) or i in note_more):
+            k = 'note'  # a long scholarly note, and the paragraphs that carry it on, are still notes
         if i in arguments:
             if k:
                 unflowed[str(i)] = k  # what the block is where the screen-only layout is left out
@@ -386,11 +457,13 @@ def edition_layout(w, e, recs):
     kinds = {k: ranges_of(v) for k, v in sorted(kinds.items())}
     from reader_formatting import structure_for
     st = structure_for(e)
+    fn = note_links(B, s, t) if oa else []  # linked notes: only for the modern open-access books
     return {
         **({'structure': st} if st else {}),  # roles and italics from data/structured/ for editions without chapter pages
         'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'wrapWidth': width, 'threshold': width - MARGIN,
         'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'marks': marks} if marks else {}),
         **({'kinds': kinds} if kinds else {}),
+        **({'fn': fn} if fn else {}),
         **({'screenOnly': screen} if screen else {}),
         **({'unflowedKinds': unflowed} if unflowed else {}),
         'stats': {'multiLineBlocks': multi, 'reflowed': len(reflow), 'kept': len(kept), 'share': round(share, 3),

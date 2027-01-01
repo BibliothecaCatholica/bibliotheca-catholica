@@ -128,6 +128,10 @@ def build(edition, out_dir, full_notice=False):
             continue
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
+    if 'class="fnref"' in ''.join(parts):  # linked notes (open-access books): the link keeps the text's colour
+        css += 'a.fnref,a.fnback{color:inherit;text-decoration:none}'
+    if 'reading-subhead' in ''.join(parts):  # sub-headings of open-access books
+        css += '.reading-subhead,.reading-subhead2,.reading-subhead3{text-indent:0;font-weight:bold;margin:5mm 0 2mm;break-after:avoid}.reading-subhead{font-size:13pt}.reading-subhead2{font-size:11.5pt}.reading-subhead3{font-style:italic;font-weight:normal}'
     if edition in VERSE:
         css += 'p{white-space:pre-line;text-align:left;hyphens:manual}'
     head = '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (lang_code(ed) or 'en', E(title), css)

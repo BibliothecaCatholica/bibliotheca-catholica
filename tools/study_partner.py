@@ -319,7 +319,7 @@ def why_page():
         'including Ask Magisterium AI buttons, use our referral address, '+E(url)+'. If you take out a paid Magisterium AI subscription '
         'after following one of those links, you may receive up to 25% off Pro on your first invoice (annual plans save the most, because a monthly plan discounts only its first month; a referral counts for 60 days in the same browser), and '
         'Bibliotheca Catholica may receive a commission (currently 10% of qualifying subscription revenue). Those rates are set by '
-        'Magisterium AI and may change. There is no extra cost to you. See also the <a href="/disclosure/">affiliate disclosure</a> for Bookshop.org, TAN Books, and Magisterium AI.</p>'
+        'Magisterium AI and may change. There is no extra cost to you. See also the full <a href="/disclosure/">affiliate disclosure</a>.</p>'
         +disclosure_line()+
         '</section>'
     )

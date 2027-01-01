@@ -25,12 +25,13 @@ TAN_SKIP_CATEGORIES={'Reference','Magisterium'}
 
 def affiliates():
     s=(ROOT/'data/affiliates.js').read_text(encoding='utf-8')
-    bid=re.search(r"bookshopId:\s*'(\d+)'",s).group(1);assert bid=='130222','Bookshop id must be 130222'
+    bm=re.search(r"bookshopId:\s*'([^']*)'",s)
+    bid=bm.group(1) if bm else ''
     tan=re.search(r"tan:\s*\{\s*name:\s*'([^']+)',\s*url:\s*'([^']+)'",s[s.index('partners'):])
-    assert tan and tan.group(2)=='https://lddy.no/1qbrw','TAN Books referral link must be https://lddy.no/1qbrw'
+    tan_name,tan_url=(tan.group(1),tan.group(2)) if tan else ('','')
     d=re.search(r"\bline:\s*'([^']*)'",s).group(1)
     assert not re.search(r'amazon\.|amzn\.',s.lower()),'no Amazon links'
-    return bid,tan.group(1),tan.group(2),d
+    return bid,tan_name,tan_url,d
 
 def jsvar(path,var):
     s=(ROOT/path).read_text(encoding='utf-8');p='window.%s='%var;return json.loads(s[s.index(p)+len(p):].rstrip().rstrip(';'))
@@ -50,16 +51,17 @@ def build():
     related={w for ra in lib.get('relatedAuthors',[]) for w in ra['workIds']}
     D=disclosure_html(disc)
     works,authors={},{}
-    tan_works=[w['id'] for w in lib['works'] if w.get('tradition')=='Catholic tradition' and w['category'] not in TAN_SKIP_CATEGORIES and w['id'] not in related]
+    tan_works=[w['id'] for w in lib['works'] if tan_url and w.get('tradition')=='Catholic tradition' and w['category'] not in TAN_SKIP_CATEGORIES and w['id'] not in related]
     for w in lib['works']:
         picks,seen,gids=[],set(),[]
-        for ed in guide['editions']:
-            if w['id'] not in (ed.get('workIds') or []):continue
-            for p in ed.get('picks') or []:
-                isbn=p.get('isbn') or ''
-                if p.get('access')=='ebook' or not ISBN.fullmatch(isbn) or isbn in seen:continue
-                seen.add(isbn);picks.append((ed,p))
-                if ed['id'] not in gids:gids.append(ed['id'])
+        if bid:
+            for ed in guide['editions']:
+                if w['id'] not in (ed.get('workIds') or []):continue
+                for p in ed.get('picks') or []:
+                    isbn=p.get('isbn') or ''
+                    if p.get('access')=='ebook' or not ISBN.fullmatch(isbn) or isbn in seen:continue
+                    seen.add(isbn);picks.append((ed,p))
+                    if ed['id'] not in gids:gids.append(ed['id'])
         tan=w['id'] in tan_works
         if not picks and not tan:continue
         h='<section class="buy-print"><h2>'+HEADING+'</h2>'

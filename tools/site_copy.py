@@ -406,7 +406,7 @@ def newsletter_box():
 
 # --- /disclosure/ (owner-approved preview 2026-11-09): the affiliate relationships, in plain words.
 DISCLOSURE_TITLE='Affiliate disclosure'
-DISCLOSURE_DESC='How Bibliotheca Catholica uses affiliate links to Bookshop.org, TAN Books, and Magisterium AI, and why free reading here always comes first.'
+DISCLOSURE_DESC='How Bibliotheca Catholica uses affiliate links to Magisterium AI, how commissions work, and why free reading in this library always comes first.'
 def friends_card(r):
     """Friends of the library: one warm, wide card near the top of /resources/ (December 24, 2026). Words and a link only: we use no picture of the channel's and embed nothing."""
     return ('<section class="friends" aria-labelledby="friends-h"><div class="eyebrow">Friends of the library</div><h2 id="friends-h">'+E(r['name'])+'</h2>'
@@ -421,20 +421,16 @@ def disclosure_page(ftc):
      '<p class="lede">'+E(ftc)+'</p></div>'
      '<section class="panel policy">'
      '<h2>Reading here is always free</h2>'
-     '<p>The '+a('/library/','reading room')+' comes first. Every hosted text is free to read on this site, and book pages always list the free reading editions before any place to buy a print copy. Purchase links appear in a separate, clearly labeled section, “Buy in print,” with this disclosure beside them.</p>'
-     '<h2>Bookshop.org</h2>'
-     '<p>Bibliotheca Catholica is a Bookshop.org affiliate. Links to Bookshop.org on book pages, '+a('/editions/','edition guides')+', and the '+a('/support/','Support page')+' carry our affiliate ID. When you buy through them, Bookshop.org pays us a small commission at no extra cost to you, and part of each sale supports independent bookstores. We link a specific book only where our edition guide records its ISBN.</p>'
-     '<h2>TAN Books</h2>'
-     '<p>Bibliotheca Catholica is a TAN Books affiliate. The “Browse TAN Books” link on classic Catholic works and their authors’ pages is a referral link (it passes through lddy.no, TAN Books’ referral service, and opens tanbooks.com). If you buy from TAN Books after following it, we may earn a small commission at no extra cost to you. The link opens TAN’s store, not a particular book, and does not mean TAN publishes that title.</p>'
+     '<p>The '+a('/library/','reading room')+' comes first. Every hosted text is free to read on this site, and book pages list the free reading editions first. Any affiliate link on this site appears in a separate, clearly labeled section with this disclosure beside it.</p>'
      '<h2>Magisterium AI</h2>'
      '<p>Bibliotheca Catholica is a participant in the Magisterium AI affiliate program. Links to Magisterium AI on this site, including “Ask Magisterium AI” buttons, use our referral address, '+E(study_partner.partner()[1])+', which opens Magisterium’s Pro page with our referral. Those links appear on these pages: '+study_partner.disclosure_pages_html(a)+'. Readers who subscribe to Magisterium AI through our links get up to 25% off Pro on their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica. It is a subscription to their research tool, not a donation to the library. The referral does not appear on author pages, chapter or reading pages, or in the header or footer.</p>'
      '<p>Answers from Magisterium AI are AI-generated, should be checked against the sources they cite, and are not official Church teaching simply by appearing here. Free reading in this library always comes first. A short page on why we use the tool is at '+a('/about/magisterium-ai/','Why we use Magisterium AI')+'.</p>'
      '<h2>Other links</h2>'
-     '<p>Links to other publishers, libraries, and bookstores, including the publisher searches in the edition guides, are ordinary links, and we earn nothing from them unless a program is added to this page. We do not use Amazon affiliate links.</p>'
+     '<p>Links to other publishers, libraries, and bookstores, including the publisher searches in the edition guides, are ordinary links, and we earn nothing from them unless a program is added to this page. We do not use Amazon, Bookshop.org, or TAN Books affiliate links.</p>'
      '<h2>How we choose</h2>'
-     '<p>Commissions never decide what we recommend. Editions and translations are chosen on their merits, and a book with no affiliate link is listed just the same. Listing is not endorsement; see the '+a('/policy/','Fidelity & Editorial Policy')+'.</p>'
+     '<p>Commissions never decide what we recommend. Editions and translations are chosen on their merits, and a book with no affiliate link is listed just the same. Listing is not endorsement. See the '+a('/policy/','Fidelity & Editorial Policy')+'.</p>'
      '<h2>Privacy</h2>'
-     '<p>Affiliate links are plain links. Our analytics record only that an outside link was clicked, with its domain and a general kind (such as bookshop or affiliate), as the '+a('/policy/','Privacy section')+' explains. Bookshop.org, TAN Books, and Magisterium AI handle your purchase under their own privacy policies.</p>'
+     '<p>Affiliate links are plain links. Our analytics record only that an outside link was clicked, with its domain and a general kind (such as affiliate), as the '+a('/policy/','Privacy section')+' explains. Magisterium AI handles your subscription under its own privacy policy.</p>'
      '<h2>Other ways to help</h2>'
      '<p>You can also '+a('/support/','support the library')+' directly, or get the free <a href="'+SUBSCRIBE+'" target="_blank" rel="noopener">newsletter</a> on Substack.</p>'
      '</section>')

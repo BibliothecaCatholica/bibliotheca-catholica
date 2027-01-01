@@ -1007,6 +1007,14 @@ def main():
     # Phase A item 2: authors with no hosted work get tools/author_pages.py sections instead of the Wikipedia excerpt
     import author_pages as AP
     hosted_auth={w['authorId'] for w in lib['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
+    AUTHOR_NOTES={
+        'antonin-dalmace-sertillanges':(
+            '<section class="au-editorial"><h2>About his work</h2>'
+            '<p>Antonin-Dalmace Sertillanges, O.P. (1863 to 1948), known in the world as Antonin-Gilbert Sertillanges and often cited simply as Antonin Sertillanges, was a French Dominican philosopher and Thomist theologian. He taught moral philosophy at the Institut Catholique de Paris, served on the editorial staff of the <em>Revue thomiste</em>, and contributed to the twentieth-century revival of Thomism alongside Jacques Maritain and Étienne Gilson.</p>'
+            '<p>His best-known book, <em>La vie intellectuelle</em> (1921), grew out of practical counsel on study, solitude, reading, and prayer as a Christian vocation. Readers searching for <em>The Intellectual Life</em> can read the full original French edition free on Bibliotheca Catholica at '+a('/work/la-vie-intellectuelle-sertillanges/','La vie intellectuelle')+'. Later English translations, including <em>The Intellectual Life</em> and <em>Foundations of Thomistic Philosophy</em>, are evaluated separately under U.S. copyright rules before any English edition is hosted here.</p>'
+            '</section>'
+        ),
+    }
     AX=jsvar('data/authorx.js','AUTHORX')['by'];BSID=AP.bookshop_id(ROOT);DISCL=AP.disclosure(ROOT);PE=print_editions()
     for au in [x for x in authors if x['id'] not in FOLD]:
         desc=au.get('desc') or au.get('wikiDesc') or ''
@@ -1044,7 +1052,7 @@ def main():
             of_html=('<h2>Official site, talks, and podcasts</h2><ul>'+''.join('<li>'+a(u,t,True)+'</li>' for t,u,k in official)+'</ul>') if official else ''
             body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+intro+AP.books_html(au,E,a)+lib_html+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+gd_html+of_html+'<p>'+a('/authors/','All authors')+'</p>'
         else:
-          body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
+          body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+AUTHOR_NOTES.get(au['id'],'')+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
         if au['id'] in site_copy.author_art_all():body=body.replace('<div class="page-head">','<div class="page-head has-art">'+site_copy.author_art_figure(au['id']),1)  # data/author-art.json: an author with an approved painting opens on the split band
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
         sa=saints_by_author.get(au['id'])

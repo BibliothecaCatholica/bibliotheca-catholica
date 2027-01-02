@@ -46,6 +46,10 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
+    {'id': 'art-rite-ruthenian', 'used': 'Rites and Liturgy, Ruthenian Catholic Church', 'href': '/rites/ruthenian/', 'title': 'Virgin and Child with prophets (icon from Dlugie)',
+     'artist': 'Icon painter, unknown', 'date': '15th century', 'museum': 'Historic Museum in Sanok, Poland (inv. MHS/S/3409)',
+     'license': 'The icon is public domain. Photograph by Adam Kliczek, CC BY-SA 3.0 PL, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Sanok,_Muzeum_Historyczne,_ikona_Matka_Boska_z_Dzieci%C4%85tkiem.jpg', 'note': 'Cropped.'},
     {'id': 'art-rite-armenian', 'used': 'Rites and Liturgy, Armenian Catholic Church', 'href': '/rites/armenian/', 'title': 'Crossing of the Red Sea',
      'artist': 'Toros Roslin (active 1256 to 1268)', 'date': '1266', 'museum': 'Armenian manuscript of the Kingdom of Cilicia',
      'license': 'Public domain. Photograph via Wikimedia Commons.',

@@ -126,7 +126,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 4 (December 11, 2026)
                   ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'ia-coward00bens-0'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
-                  ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
+                  ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass-r2'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
                   ('furfey-mystery-of-iniquity', 'ia-mysteryofiniquit00furf'), ('outline-of-sanity', 'ia-outlineofsanity0000ches'),
                   # Percival, the first three councils (December 13, 2026)
@@ -140,9 +140,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
-                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'ia-dli-ernet-476361-essays'),
+                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'ia-dli-ernet-476361-essays-r2'),
                   # Chapter maps batch 8 (December 17, 2026)
-                  ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft-r2'),
+                  ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft-r3'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
                   ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
@@ -162,7 +162,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r4'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r3'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r3'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r3'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r4'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r3'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2-r2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r4'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r3'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r3'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403-r2'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
@@ -188,23 +188,23 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
                   ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
                   # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.
-                  ('life-of-saint-francis-bonaventure', 'ia-lifesaintfranci02bonagoog'),
+                  ('life-of-saint-francis-bonaventure', 'ia-lifesaintfranci02bonagoog-r2'),
                   # auto_map draft (December 21, 2026): The Dialogue of St. Catherine of Siena (ia-dialogueofseraph00cath), 5 parts.
                   ('catherine-dialogue', 'ia-dialogueofseraph00cath'),
                   # auto_map draft (December 21, 2026): Parochial and Plain Sermons, Volume VII (ia-parochialplainse07newm), 17 parts.
                   ('parochial-plain-sermons-vii', 'ia-parochialplainse07newm'),
                   # auto_map draft (December 21, 2026): An Explanation of the Baltimore Catechism of Christian Doctrine (ia-explanationofbal00kink), 48 parts.
-                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r3'),
+                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r4'),
                   # auto_map draft (December 21, 2026): The Decrees of the Vatican Council (ia-thedecreesofthe00unknuoft), 4 parts.
                   ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft-r2'),
                   # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.
                   ('how-the-reformation-happened', 'ia-howreformationha0000bell'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (ia-a6788682p103thomuoft), 10 parts.
-                  ('catena-aurea-luke', 'ia-a6788682p103thomuoft'),
+                  ('catena-aurea-luke', 'ia-a6788682p103thomuoft-r2'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part II) (ia-p2catenaaureacomme04thom), 6 parts.
                   ('catena-aurea-john-part-2', 'ia-p2catenaaureacomme04thom'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (ia-p1catenaaureacomme04thom), 10 parts.
-                  ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom'),
+                  ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom-r2'),
                   # auto_map draft (December 21, 2026): Catechism of the Summa Theologica (ia-catechismofsumma00pegu-nb3), 3 parts.
                   ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-ne'),
                   # auto_map draft (December 21, 2026): The Wit and Wisdom of G. K. Chesterton (ia-witwisdomofgkche00ches-c1), 10 parts.
@@ -212,27 +212,27 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): The Collected Poems of G. K. Chesterton (ia-collectedpoemsof0000ches-c1), 3 parts.
                   ('chesterton-collected-poems-1927', 'ia-collectedpoemsof0000ches-c1'),
                   # auto_map draft (December 21, 2026): The Enchiridion (ia-onchristiandoctr00augu), 3 parts.
-                  ('enchiridion-augustine', 'ia-onchristiandoctr00augu-r2'),
+                  ('enchiridion-augustine', 'ia-onchristiandoctr00augu-r3'),
                   # auto_map draft (December 21, 2026): On Holy Virginity (ia-onholyvirginity00ambr-nb3), 16 parts.
-                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3-r3'),
+                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3-r4'),
                   # auto_map draft (December 21, 2026): A Shilling for My Thoughts (ia-shilling191600chesuoft-c1), 26 parts.
                   ('chesterton-shilling-for-my-thoughts', 'ia-shilling191600chesuoft-c1'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Mark) (ia-catenaaureacomm02thom), 17 parts.
                   ('catena-aurea-mark', 'ia-catenaaureacomm02thom'),
                   # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
-                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r3'),
+                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r4'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
-                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r2'),
+                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r3'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
                   ('chesterton-five-types', 'ia-30081003676057-c1'),
                   # auto_map draft (December 22, 2026): The Art of Thinking Well (ia-theartofthinking00balmuoft), 21 parts.
-                  ('balmes-art-of-thinking-well', 'ia-theartofthinking00balmuoft'),
+                  ('balmes-art-of-thinking-well', 'ia-theartofthinking00balmuoft-r2'),
                   # auto_map draft (December 22, 2026): The Divine Motherhood (ia-thedivinemotherh00voniuoft-nb3), 13 parts.
                   ('vonier-divine-motherhood', 'ia-thedivinemotherh00voniuoft-nb3'),
                   # auto_map draft (December 22, 2026): The Divine Eucharist: The Eucharist and Christian Perfection (ia-divineeuchariste00eyma), 15 parts.
-                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma-r2'),
+                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma-r3'),
                   # auto_map draft (December 22, 2026): The Collected Poems of Alice Meynell (ia-collectedpoemsof00meyniala-nb2), 9 parts.
                   ('meynell-collected-poems-1914', 'ia-collectedpoemsof00meyniala-nb2'),
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
@@ -242,7 +242,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
-                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
+                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
                   ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Luke's Gospel (ia-thegreatcommenta04lapiuoft), 24 parts.

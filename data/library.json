@@ -16383,8 +16383,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-scaleorladderofp00hilt-r4",
+          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected",
+          "source": "https://archive.org/details/scaleorladderofp00hilt",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "J. B. Dalgairns (essay on the spiritual life of mediaeval England)"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Scale of Perfection",
+          "text": "data/texts/ia-scaleorladderofp00hilt-r4.txt",
+          "sha256": "9821c4363b79e9660fc6b408499afde2cd411db8914c78fd96dd908cb503c48c",
+          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt-r2; 188 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-scaleorladderofp00hilt-r3 (103 stray OCR caret marks removed, 8 footnote lines bracketed, and 2 split paragraphs rejoined; not a manual proofread).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Walter Hilton, The Scale of Perfection (London: Westminster Art and Book Company, 1908) and corrected"
+        },
+        {
           "id": "ia-scaleorladderofp00hilt-r3",
-          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/scaleorladderofp00hilt",
           "language": "English",
           "contributors": [
@@ -16401,7 +16422,11 @@
           "text": "data/texts/ia-scaleorladderofp00hilt-r3.txt",
           "sha256": "c572d7863e8dfa8bd5b1c6e11361fae445ab12397e9c777a81ef92a90d32eb82",
           "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt-r2; 188 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Walter Hilton, The Scale of Perfection (London: Westminster Art and Book Company, 1908) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-scaleorladderofp00hilt-r4",
+            "reason": "Replaced by the corrected edition (typographic cleanup of the same transcription). Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-scaleorladderofp00hilt-r2",
@@ -16424,7 +16449,7 @@
           "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-scaleorladderofp00hilt-r3",
+            "replacedBy": "ia-scaleorladderofp00hilt-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -16449,7 +16474,7 @@
           "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-scaleorladderofp00hilt-r3",
+            "replacedBy": "ia-scaleorladderofp00hilt-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -18117,8 +18142,33 @@
       "added": "2026-12-30",
       "editions": [
         {
+          "id": "ia-manualofcatholic02scheiala-r2",
+          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner & Co., 1908), corrected",
+          "source": "https://archive.org/details/manualofcatholic02scheiala",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "Joseph Wilhelm",
+              "role": "author"
+            },
+            {
+              "name": "Thomas B. Scannell",
+              "role": "author"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "A manual of Catholic theology; based on Scheeben's \"Dogmatik,\" vol. 2",
+          "text": "data/texts/ia-manualofcatholic02scheiala-r2.txt",
+          "sha256": "d62e06f9c0cc8db2f65493a7b76b18680c8d28737b25a73fb1195bec1ba1a291",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the third, revised edition (1908; imprimatur of 1898). Every page was read twice (Tesseract on the page images and the Internet Archive's own OCR) and the two readings were compared across the whole book; about 3,200 places where they differed were settled by looking at whole lines of the page images, and about 1,300 names, Latin and Greek forms the word list did not know were checked against the page images. The short side-notes printed in the margin beside the text were left out on purpose (a few of their words may still sit in a sentence). A last page-by-page check of ten pages spread across the book found 35 small slips in 3,945 words, so 99.1% of words and marks are right: mostly small Greek words and accents read as Latin letters, a few wrong full stops and commas, a few missing short words and a few margin-note words left in sentences. They will be fixed later. 203,202 words, 99.93% of them recognised by the automatic word check. The covers, colour card and library stamps of the scan are not part of the text. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-manualofcatholic02scheiala (12 printer's gathering signatures removed and 10 split paragraphs rejoined; not a manual proofread).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A Manual of Catholic Theology, Based on Scheeben's “Dogmatik,” by Joseph Wilhelm and Thomas B. Scannell, Vol. II: The Fall, Redemption, Grace, the Church and the Sacraments, the Last Things, third edition, revised (London: Kegan Paul, Trench, Trübner & Co., 1908) and corrected"
+        },
+        {
           "id": "ia-manualofcatholic02scheiala",
-          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner & Co., 1908)",
+          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner & Co., 1908) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/manualofcatholic02scheiala",
           "language": "English",
           "contributors": [
@@ -18139,7 +18189,11 @@
           "text": "data/texts/ia-manualofcatholic02scheiala.txt",
           "sha256": "98163c0ac1ab4823ec0b2b3efe31df9931f48bac78ad47d37a0251dfeccb5847",
           "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the third, revised edition (1908; imprimatur of 1898). Every page was read twice (Tesseract on the page images and the Internet Archive's own OCR) and the two readings were compared across the whole book; about 3,200 places where they differed were settled by looking at whole lines of the page images, and about 1,300 names, Latin and Greek forms the word list did not know were checked against the page images. The short side-notes printed in the margin beside the text were left out on purpose (a few of their words may still sit in a sentence). A last page-by-page check of ten pages spread across the book found 35 small slips in 3,945 words, so 99.1% of words and marks are right: mostly small Greek words and accents read as Latin letters, a few wrong full stops and commas, a few missing short words and a few margin-note words left in sentences. They will be fixed later. 203,202 words, 99.93% of them recognised by the automatic word check. The covers, colour card and library stamps of the scan are not part of the text. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from A Manual of Catholic Theology, Based on Scheeben's “Dogmatik,” by Joseph Wilhelm and Thomas B. Scannell, Vol. II: The Fall, Redemption, Grace, the Church and the Sacraments, the Last Things, third edition, revised (London: Kegan Paul, Trench, Trübner & Co., 1908)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-manualofcatholic02scheiala-r2",
+            "reason": "Replaced by the corrected edition (typographic cleanup of the same transcription). Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

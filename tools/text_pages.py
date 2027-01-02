@@ -8444,7 +8444,7 @@ WORKS = {
    ('02-the-book-of-the-lover-and-the-beloved', '2', 'The Book of the Lover and the Beloved', ('THE BOOK OF THE LOVER', 'AND THE BELOVED'), 'i The Lover asked his Beloved if there remain', 'Co: LTD. Colchester, London & Eton]'),
   ]),
  # Hand-checked map (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 89 chapters in seven groups (Book I Parts I to III, Book II Parts I to III, the Treatise); the headings come from the PC's restored text.
- 'hilton-scale-of-perfection': dict(edition='ia-scaleorladderofp00hilt-r3', kind='ch', noun='Chapter', nouns='Chapters',
+ 'hilton-scale-of-perfection': dict(edition='ia-scaleorladderofp00hilt-r4', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('03-book-i-part-i-chapter-i', 'Book I, Part I'), ('21-book-i-part-ii-chapter-i', 'Book I, Part II'), ('24-book-i-part-iii-chapter-i', 'Book I, Part III'), ('38-book-ii-part-i-chapter-i', 'Book II, Part I'), ('50-book-ii-part-ii-chapter-i', 'Book II, Part II'), ('61-book-ii-part-iii-chapter-i', 'Book II, Part III'), ('76-treatise-chapter-i', 'Treatise written to a devout man')],
   start_after='Pontifical Institute of Mediaeval Studies',
   parts=[
@@ -8487,7 +8487,7 @@ WORKS = {
    ('37-book-i-part-iii-chapter-xiv', 'XIV', 'Book I, Part III, Chapter XIV', {'text': 'CHAPTER XIV', 'occurrence': 2}, 'The Conclusion of this Book, and of the Cause', 'our Lord Jesus Christ be with thee.'),
    ('38-book-ii-part-i-chapter-i', 'I', 'Book II, Part I, Chapter I', {'text': 'CHAPTER I', 'occurrence': 1}, 'SECTION I', 'any soul be saved nor come to bliss.'),
    ('39-book-ii-part-i-chapter-ii', 'II', 'Book II, Part I, Chapter II', {'text': 'CHAPTER II', 'occurrence': 4}, 'Of two Manners of reforming of this Image, on', 'ly upon the Passion of Jesus Christ.'),
-   ('40-book-ii-part-i-chapter-iii', 'III', 'Book II, Part I, Chapter III', {'text': 'CHAPTER III', 'occurrence': 4}, 'That Reforming in part is in two manners^ one', ', and so we shall come to the third.'),
+   ('40-book-ii-part-i-chapter-iii', 'III', 'Book II, Part I, Chapter III', {'text': 'CHAPTER III', 'occurrence': 4}, 'That Reforming in part is in two manners one', ', and so we shall come to the third.'),
    ('41-book-ii-part-i-chapter-iv', 'IV', 'Book II, Part I, Chapter IV', {'text': 'CHAPTER IV', 'occurrence': 3}, 'That through the Sacrament of Baptism (which', "ve by the merit of Christ's Passion."),
    ('42-book-ii-part-i-chapter-v', 'V', 'Book II, Part I, Chapter V', {'text': 'CHAPTER V', 'occurrence': 3}, 'That through the Sacrament of Penance (that c', 'motions of sensuality by deed doing.'),
    ('43-book-ii-part-i-chapter-vi', 'VI', 'Book II, Part I, Chapter VI', {'text': 'CHAPTER VI', 'occurrence': 3}, 'That we are to believe stedfastly the reformi', 'med in Faith to the likeness of God.'),
@@ -8516,7 +8516,7 @@ WORKS = {
    ('66-book-ii-part-iii-chapter-vi', 'VI', 'Book II, Part III, Chapter VI', {'text': 'CHAPTER VI', 'occurrence': 5}, 'That the Gift of Love, amongst all other Gift', 'h it in the new feelings of virtues.'),
    ('67-book-ii-part-iii-chapter-vii', 'VII', 'Book II, Part III, Chapter VII', {'text': 'CHAPTER VII', 'occurrence': 5}, 'How Love through gracious Beholding of Jesus', 'or he hath the gift of perfect love.'),
    ('68-book-ii-part-iii-chapter-viii', 'VIII', 'Book II, Part III, Chapter VIII', {'text': 'CHAPTER VIII', 'occurrence': 5}, 'How Love slayeth all stirrings of Wrath and E', 'whom He maketh true lovers of Jesus.'),
-   ('69-book-ii-part-iii-chapter-ix', 'IX', 'Book II, Part III, Chapter IX', {'text': 'CHAPTER IX', 'occurrence': 5}, 'How Love slayeth Covetousness^ Lechery and Gl', 'that is contrary thereto for a time.'),
+   ('69-book-ii-part-iii-chapter-ix', 'IX', 'Book II, Part III, Chapter IX', {'text': 'CHAPTER IX', 'occurrence': 5}, 'How Love slayeth Covetousness Lechery and Gl', 'that is contrary thereto for a time.'),
    ('70-book-ii-part-iii-chapter-x', 'X', 'Book II, Part III, Chapter X', {'text': 'CHAPTER X', 'occurrence': 5}, 'What Virtues and Graces a Soul receiveth thro', 'soul of the lover of our Lord Jesus.'),
    ('71-book-ii-part-iii-chapter-xi', 'XI', 'Book II, Part III, Chapter XI', {'text': 'CHAPTER XI', 'occurrence': 5}, 'How such special Grace for the Beholding of o', 'of grace which I meant and spake of.'),
    ('72-book-ii-part-iii-chapter-xii', 'XII', 'Book II, Part III, Chapter XII', {'text': 'CHAPTER XII', 'occurrence': 4}, 'A Commendation of Prayer offered up to Jesus', 'after my stirring in this writing. ^'),
@@ -9425,7 +9425,7 @@ WORKS = {
    ('34-the-supernatural-order-realized', 'IV', 'Book III, Part II, Chapter IV: The Supernatural Order Realized', ('CONCRETE REALIZATION OF THE SUPERNATURAL', 'ORDER.:'), 'SECT. 153.—The Supernatural in the Angelic World.', 'Hanson & Co, Edinburgh & London]'),
   ]),
  # Hand-made map (December 30, 2026): A Manual of Catholic Theology, Volume II (ia-manualofcatholic02scheiala).
- 'manual-of-catholic-theology-vol-2': dict(edition='ia-manualofcatholic02scheiala', kind='ch', noun='Chapter', nouns='Chapters',
+ 'manual-of-catholic-theology-vol-2': dict(edition='ia-manualofcatholic02scheiala-r2', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('01-contents', 'Front Matter'), ('02-the-fall-introduction', 'Book IV: The Fall'), ('07-redemption-introduction', 'Book V, Part I: Preliminary Conditions and Preparation'), ('10-the-dogma-of-the-redeemer', 'Book V, Part II: The Redeemer'), ('15-work-of-the-redeemer', 'Book V, Part III: Work and Functions of the Redeemer'), ('17-the-mother-of-the-redeemer', 'Book V, Part IV: The Mother of the Redeemer'), ('18-grace-the-principle-of-regeneration', 'Book VI: Grace'), ('21-the-church-and-the-sacraments-introduction', 'Book VII, Part I: The Church'), ('28-the-sacraments', 'Book VII, Part II: The Sacraments'), ('36-the-last-things', 'Book VIII: The Last Things'), ('37-index', 'Index')],
   start_after='[The rights of translation and of reproduction are reserved.]',
   parts=[

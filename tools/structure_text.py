@@ -238,7 +238,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
                   ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
                   # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
-                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r3'),
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r4'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
@@ -287,7 +287,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('balmes-letters-to-a-sceptic', 'ia-letterstoascepti00balmuoft-ne'),
                   # auto_map draft (December 28, 2026): The Glories of Divine Grace (ia-gloriesdivinegra00scheuoft), 64 parts.
                   ('glories-of-divine-grace', 'ia-gloriesdivinegra00scheuoft'),
-                  ('manual-of-catholic-theology-vol-1', 'ia-manualofcatholic01scheiala'), ('manual-of-catholic-theology-vol-2', 'ia-manualofcatholic02scheiala'),
+                  ('manual-of-catholic-theology-vol-1', 'ia-manualofcatholic01scheiala'), ('manual-of-catholic-theology-vol-2', 'ia-manualofcatholic02scheiala-r2'),
                   # Hand-made map (December 28, 2026): A Voyage to the World of Cartesius (ia-daniel-cartesius-1692-ne), 9 parts.
                   ('daniel-voyage-to-the-world-of-cartesius', 'ia-daniel-cartesius-1692-ne'),
                   # Hand-made map (December 29, 2026): Cornaeus, Ens rationis Luthero-Calvinicum (mdz-bsb11207929-ne), 11 parts.

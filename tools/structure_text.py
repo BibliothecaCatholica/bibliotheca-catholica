@@ -345,6 +345,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('true-and-false-infallibility-of-the-popes-fessler', 'ia-a581640200fessuoft'),
                   # auto_map draft (December 30, 2026): The Secret of Mary (ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort), 22 parts, set by hand from the printed headings.
                   ('the-secret-of-mary-montfort', 'ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort'),
+                  # auto_map draft (December 31, 2026): Before the Most Holy (Coram Sanctissimo) (pg-76888), 41 parts.
+                  ('before-the-most-holy', 'pg-76888'),
+                  # auto_map draft (December 31, 2026): The Kiss to the Leper (pg-69443), 17 parts.
+                  ('kiss-to-the-leper', 'pg-69443'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

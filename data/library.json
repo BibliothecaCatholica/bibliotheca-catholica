@@ -19810,6 +19810,74 @@
           "editionCredit": "Open-access edition, text © 2013 The Estate of Christopher Ryan and John Took, CC BY 3.0, published by Ubiquity Press with University College London Arts and Humanities Publications, DOI 10.5334/bad. Text as published; no changes. Translations (occasionally amended) from the Commedia are from The Divine Comedy, trans. C. S. Singleton, second printing (Princeton, NJ: Princeton University Press, 1970-) by permission."
         }
       ]
+    },
+    {
+      "id": "before-the-most-holy",
+      "title": "Before the Most Holy (Coram Sanctissimo)",
+      "author": "Mother Mary Loyola",
+      "authorId": "mother-mary-loyola",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Mother Mary Loyola of the Bar Convent, York, on visits to the Blessed Sacrament: short meditations and acts of devotion for time spent before the Most Holy. Edited by Herbert Thurston, S.J., with the Imprimatur of Cardinal Vaughan.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-31",
+      "date": "1904",
+      "editions": [
+        {
+          "id": "pg-76888",
+          "label": "Project Gutenberg #76888",
+          "source": "https://www.gutenberg.org/ebooks/76888",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Thurston, Herbert, 1856-1939"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-31",
+          "note": "St. Louis, Mo.: B. Herder; London: Sands & Co., 1904, as printed on the title page in the Gutenberg transcription. Edited by Herbert Thurston, S.J.; Nihil obstat Herbert Thurston, S.J., Imprimatur Herbertus Card. Vaughan, 15 September 1900. Mother Mary Loyola died in 1930.",
+          "sourceTitle": "Before the Most Holy = (Coram Sanctissimo)",
+          "access": "full-text",
+          "text": "data/texts/pg-76888.txt",
+          "sha256": "7f026dbc3189b453525224cadeee9fdc088e2fbb5835541a1111cf420f3c6283",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "kiss-to-the-leper",
+      "title": "The Kiss to the Leper",
+      "author": "François Mauriac",
+      "authorId": "francois-mauriac",
+      "category": "Literature",
+      "tradition": "Catholic tradition",
+      "description": "Mauriac's novel of an unloved marriage in the Landes of south-western France (Le Baiser au lépreux, 1922), in James Whitall's English translation published in London by William Heinemann in 1923.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-31",
+      "date": "1922 (French; this translation 1923)",
+      "editions": [
+        {
+          "id": "pg-69443",
+          "label": "Project Gutenberg #69443",
+          "source": "https://www.gutenberg.org/ebooks/69443",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Whitall, James, 1887-1982"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-31",
+          "note": "Translated from the French by James Whitall (London: William Heinemann, 1923), as printed on the title page in the Gutenberg transcription, which records the first English publication as 1923. First published in English in 1923, so public domain in the United States.",
+          "sourceTitle": "The kiss to the leper",
+          "access": "full-text",
+          "text": "data/texts/pg-69443.txt",
+          "sha256": "89982805d4277e857004a32c5340f76c4b8670782c2dabf823198d2f1eb3b95a",
+          "rightsBasis": "pd-date"
+        }
+      ]
     }
   ],
   "guided": [

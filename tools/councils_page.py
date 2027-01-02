@@ -22,12 +22,12 @@ def row(c,lib,hosted,libw):
     acts=[]
     if c.get('work') and c['work'] in hosted:
         acts.append('<a class="council-read" href="/work/'+E(c['work'])+'/">Read on this site</a>')
-    acts+=[ext(L['url'],L['label']) for L in c.get('links',[])]  # kept when hosted: Trent's link is its edition's source
+    # no outside links (December 30, 2026, owner): a council we host links to our copy, the rest show their summary only
     sw=[w for w in c.get('siteWorks',[]) if w in libw]
     more=('<p class="council-more">In the reading room: '+', '.join('<a href="/work/'+E(w)+'/">'+E(libw[w]['title'])+'</a>' for w in sw)+'</p>') if sw else ''
     return ('<li class="council" id="'+E(c['id'])+'"><span class="council-n" aria-hidden="true">'+str(c['n'])+'</span><div class="council-body">'
             '<h3><span class="sr-only">'+str(c['n'])+'. </span>'+E(c['name'])+' <span class="council-years">'+E(c['years'])+'</span></h3>'
-            '<p class="council-sum">'+E(c['summary'])+'</p><p class="council-acts">'+' · '.join(acts)+'</p>'+more+'</div></li>')
+            '<p class="council-sum">'+E(c['summary'])+'</p>'+('<p class="council-acts">'+' · '.join(acts)+'</p>' if acts else '')+more+'</div></li>')
 def body(lib=None):
     lib=lib or json.loads((ROOT/'data/library.json').read_text())
     D=load();hosted=hosted_works(lib);libw={w['id']:w for w in lib['works']}
@@ -38,8 +38,5 @@ def body(lib=None):
     for e in D['eras']:
         rows=[c for c in D['councils'] if c['era']==e['id']]
         h+='<section class="council-era" aria-labelledby="era-'+E(e['id'])+'"><h2 id="era-'+E(e['id'])+'">'+E(e['t'])+' <span class="council-years">'+E(e['span'])+'</span></h2><ol class="rows council-list" start="'+str(rows[0]['n'])+'">'+''.join(row(c,lib,hosted,libw) for c in rows)+'</ol></section>'
-    h+=('<p class="council-note small">Summaries are our own, in brief. For the authoritative text of any council, '
-        '<a href="https://www.vatican.va/content/vatican/en.html" target="_blank" rel="noopener">vatican.va</a> and the scholarly editions are the sources; '
-        ''
-        '<a href="https://www.papalencyclicals.net/councils" target="_blank" rel="noopener">All the councils at Papal Encyclicals Online</a>. More Church documents: <a href="/magisterium/">Church Documents</a>.</p>')
+    h+='<p class="council-note small">Summaries are our own, in brief. More Church documents: <a href="/magisterium/">Church Documents</a>.</p>'
     return h

@@ -23,7 +23,7 @@ def host(u):
             if 'ENG0015' in u:return 'Catechism, vatican.va'
             return l
     return re.sub(r'^https?://(www\.)?','',u).split('/')[0]
-def ext(u,label=None):return '<a href="'+E(u)+'" target="_blank" rel="noopener">'+E(label or host(u))+'</a>'
+def ext(u,label=None):return E(label or host(u))  # the source is named in plain words, no outside link (owner, December 30, 2026)
 def srcs(urls):
     urls=[u for u in (urls or []) if u]
     return ' <span class="rsrc">(Source: '+', '.join(ext(u) for u in urls)+')</span>' if urls else ''
@@ -116,7 +116,7 @@ def map_tpl(D,select):
     return ('<section class="rmap" id="rmap" aria-labelledby="rmap-h" data-layer="%LAYER%" data-view="%VIEW%" data-fam="%FAM%"><h2 id="rmap-h">'+('Map' if select else 'Where it has its own jurisdiction')+'</h2>'+ctl+
             '<p class="rmap-status small" role="status" aria-live="polite">%STATUS%</p>'
             '<figure class="rmap-fig" id="rmap-fig"><div class="rmap-svg">%SVG%</div>%INSETS%<figcaption id="rmap-cap" class="rmap-info">%INFO%</figcaption></figure>'
-            '<p class="rmap-disclaimer small">'+E(DISCLAIMER)+' Made with <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain). <a href="/rites/sources/">Sources and method</a>.</p>'
+            '<p class="rmap-disclaimer small">'+E(DISCLAIMER)+' Made with Natural Earth (public domain). <a href="/rites/sources/">Sources and method</a>.</p>'
             '<noscript><p class="small">Without JavaScript the map shows the default view. Each Church\'s page has its own map, and the lists above and below give every country in text.</p></noscript></section>')
 def slot(lid,select=False):return '<div class="rmap-slot" data-layer="'+E(lid)+'" data-select="'+('1' if select else '')+'"></div>'
 CANON=('<section class="panel rites-terms"><h2>Church sui iuris and rite</h2>'
@@ -237,8 +237,6 @@ def record_page(D,r):
     if L and (L['present'] or L['heartland']):h+=slot(r['id'])
     if r['milestones']:
         h+='<section class="panel"><h2>History</h2><ol class="rites-ms">'+''.join('<li><span class="rites-when">'+E(m['when'])+'</span> '+E(m['event'])+srcs(m['s'])+'</li>' for m in r['milestones'])+'</ol></section>'
-    if r['resources']:
-        h+='<section class="panel"><h2>Texts and resources</h2><p class="small">Every resource is an outside link; nothing here is hosted by Bibliotheca Catholica. <a href="/rights/">How rights are checked</a>.</p><ul class="rites-res">'+''.join('<li>'+ext(x['url'],x['title']).replace('<a ','<a data-rights="'+x['rights']+'" title="'+E(RLABEL[x['rights']])+'" ',1)+'<br><span class="small">'+E(x['evidence'])+'</span></li>' for x in r['resources'])+'</ul></section>'
     if r['related']:
         pre={'author':'/author/','work':'/work/','saint':'/saints/'}
         h+='<section class="panel"><h2>In the library</h2><ul>'+''.join('<li><a href="'+pre[x['kind']]+x['id']+'/">'+E(x['label'])+'</a> <span class="small">'+E(x['why'])+'</span></li>' for x in r['related'])+'</ul></section>'

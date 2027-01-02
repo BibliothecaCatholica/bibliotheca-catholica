@@ -32,8 +32,7 @@ def intro(au,era_label,n_guides,n_online):
     s=au['name']+yrs+' appears in our authors list'+(' under '+era_label if era_label else '')+(', as '+('an' if roles[0][0] in 'aeiouAEIOU' else 'a')+' '+oxford(roles) if roles else '')+'.'
     parts=[]
     if n_guides:parts.append(plural(n_guides,'edition guide','edition guides'))
-    if n_online:parts.append(plural(n_online,'work','works')+' to read at outside sources')
-    return s+' '+('This page lists '+oxford(parts)+'.' if parts else 'This page links outside sources about '+au['name']+'.')
+    return s+(' This page lists '+oxford(parts)+'.' if parts else '')  # no outside-source sentences (December 30, 2026)
 # --- rights badges (a port of scripts/rights.js edition(), title(), and badge()) ---
 STATUSES={'public_domain_us':('Public domain (US)',True),'open_license':('Open license',True),'permission_granted':('Permission granted',True),
           'link_only':('Link only',False),'unknown':('Unknown',False)}
@@ -149,10 +148,10 @@ def books_html(au,E,a):
     if not bs:return ''
     li=[]
     for b in bs:
-        t=a(b['url'],b['t'],True) if b.get('url') else E(b['t'])
+        t=E(b['t'])  # no publisher links (December 30, 2026): the title only
         meta=', '.join(x for x in [b.get('pub'),str(b['y']) if b.get('y') else ''] if x)
         li.append('<li data-isbn="'+b['isbn']+'">'+t+(' ('+E(meta)+')' if meta else '')+(', '+E(b['note']) if b.get('note') else '')+'. <span class="small">ISBN '+b['isbn']+'</span>'+badge(LINK_ONLY)+'</li>')
-    return '<h2>Selected books</h2><p class="small">These books are in copyright. Each title links to its publisher or library record; we host none of them.</p><ul class="au-books">'+''.join(li)+'</ul>'
+    return '<h2>Selected books</h2><p class="small">These books are in copyright; we host none of them.</p><ul class="au-books">'+''.join(li)+'</ul>'
 def official(au,X):
     """[(label, url, kind)] of the author's own sites and media, CHECKED only, in data order, no duplicates."""
     out,seen=[],set()

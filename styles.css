@@ -399,7 +399,7 @@ main .sr-none h1::after{margin-inline:auto}
 .au-cta.small-cta{padding:14px 18px}
 .au-cta.small-cta p{font-size:15px}
 .au-panel .ed-list{display:grid;gap:14px}
-@media (max-width:720px){.au-head{padding:8px 0 16px}.au-panel{padding:16px 0 26px}.au-tabs{padding:6px 8px 0;margin:0}.au-tabs a{padding:9px 11px 10px;font-size:14px}}
+@media (max-width:720px){.au-head{padding:8px 0 16px}.au-panel{padding:16px 0 26px}.au-tabs{padding:6px 34px 0 8px;margin:0;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent)}.au-tabs a{padding:9px 11px 10px;font-size:14px}}
 .au-panel .linklist .ll-n{flex-basis:100%}
 .au-tabs a.empty .tc{background:transparent;color:var(--muted)}
 .au-tabs a.on.empty .tc{color:var(--rubric);border-color:var(--rubric)}
@@ -2567,7 +2567,9 @@ body:not(.zz-none):not(:has(.zz-none)) .topbar .searchwrap{grid-column:1/-1;grid
 body:not(.zz-none):not(:has(.zz-none)) .topbar .searchwrap input{background:rgba(250,246,236,.06);border:1px solid rgba(244,213,138,.38);color:var(--on-ox)}
 body:not(.zz-none):not(:has(.zz-none)) .topbar .searchwrap input::placeholder,body:not(.zz-none):not(:has(.zz-none)) .topbar .search-ico{color:var(--on-ox-soft)}
 /* the dropdown lists: flat oxblood, gilt edge */
-body:not(.zz-none):not(:has(.zz-none)) .topbar .nav-sub{background:var(--ox-raise);border:1px solid var(--hair);border-radius:4px;text-shadow:none;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+body:not(.zz-none):not(:has(.zz-none)) .topbar .nav-sub{background:var(--ox);border:1px solid var(--hair);border-radius:6px;text-shadow:none;box-shadow:none}
+@media(min-width:721px) and (prefers-reduced-motion:no-preference){.topbar .nav-g:hover>.nav-sub,.topbar .nav-g:focus-within>.nav-sub,.topbar .nav-g.nav-open>.nav-sub{animation:nav-sub-in .16s ease-out}}
+@keyframes nav-sub-in{from{opacity:0;margin-top:-4px}to{opacity:1;margin-top:0}}
 body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav .nav-sub a,body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav .nav-sub a:hover{color:var(--on-ox);font-size:17px;background:none;min-height:40px}
 body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav .nav-sub a:hover,body:not(.zz-none):not(:has(.zz-none)) .topbar .mainnav .nav-sub a:focus-visible{color:var(--illum);background:rgba(250,246,236,.06)}
 @media(max-width:900px){
@@ -3392,3 +3394,4 @@ main:has(.rites-hero){padding-top:0}
 main:has(.cd-landing){padding-top:0}
 @media(max-width:720px){.cd-landing .cd-lt{position:static;transform:none;max-width:none;padding:22px 20px 26px;background:#1b1712}}
 .au-folded .au-nm{color:var(--ink,inherit)}.au-folded .au-ln{display:block;color:var(--muted);font-size:15px}
+@media(max-width:720px){.topbar .brand{min-height:44px;align-items:center}}

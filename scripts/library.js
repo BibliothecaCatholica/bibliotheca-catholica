@@ -26,7 +26,7 @@ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){retur
 function link(url,label){return '<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>'}
 function norm(v){return String(v||'').replace(/\b([a-z])\.\s*([a-z])\./gi,'$1$2').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
 function sampleLinks(w){return (w.readingLinks||[]).map(function(item){return '<a class="reading-action" target="_blank" rel="noopener" href="'+esc(item.url)+'">'+esc(item.label)+'</a>'}).join('')}
-function libraryLinks(title,author){var query=encodeURIComponent(title+' '+(author||''));return '<div class="reading-actions library-finders"><a href="https://search.worldcat.org/search?q='+query+'" target="_blank" rel="noopener">Find in a library · WorldCat</a><a href="https://openlibrary.org/search?q='+query+'" target="_blank" rel="noopener">Check editions &amp; borrowing · Open Library</a></div>'}
+function libraryLinks(title,author){return '';var query=encodeURIComponent(title+' '+(author||''));return '<div class="reading-actions library-finders"><a href="https://search.worldcat.org/search?q='+query+'" target="_blank" rel="noopener">Find in a library · WorldCat</a><a href="https://openlibrary.org/search?q='+query+'" target="_blank" rel="noopener">Check editions &amp; borrowing · Open Library</a></div>'}
 // Design part 2 (Step 7): works as rows (title, author and date, one-line description, text actions); no format chips
 // or "New" badges in rows: formats are shown on the work page.
 // Edition covers (design C; tools/covers.py): one for every hosted edition.
@@ -189,8 +189,10 @@ function seriesList(w){return (C.series||[]).filter(function(S){return S.items.s
    "Browse TAN Books", and the disclosure), the same HTML as the static page (data/print-editions.js from tools/build_print_editions.py).
    It comes after every free reading option; plain links, no analytics attributes. */
 function printEditions(w){var P=window.PRINT_EDITIONS,x=P&&P.works&&P.works[w.id];return x?x.html:''}
+/* Catalog names come as "Long, George, 1800-1879" or "St. John, Christopher (Christopher Marie), -1960": show "George Long", "Christopher St. John". */
+function personName(n){n=String(n||'').split(/, (?=[0-9-])/)[0].replace(/\s*\([^)]*\)/g,'').replace(/,\s*-?\d+\??\s*-?\s*\d*\??\s*$/,'').trim();var m=/^([^,]+),\s*([^,]+)$/.exec(n);return m?m[2].trim()+' '+m[1].trim():n}
 function editionReadLabel(edition){
- var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return c.name.split(/, (?=[0-9])/)[0]});
+ var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return personName(c.name)});
  return names.length ? 'Read translation by '+names.join(' and ') : 'Read here';
 }
 function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1].replace(/^[(\[“"]+/,'');if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
@@ -199,7 +201,7 @@ function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z�
 // A recorded page check, in one plain line (mirror: page_check_text() in tools/build_static.py). Only where a real check is on record.
 function pageCheckLine(e){var c=e&&e.pageCheck;if(!c||!c.words)return '';var pct=(Math.round((1-c.slips/c.words)*10000)/100).toFixed(2);return 'Page check: '+c.pages+' pages read in full against the scan, '+c.slips+(c.slips===1?' slip':' slips')+' in '+c.words.toLocaleString('en-US')+' words ('+pct+'% right). Not a full proofread.'}
 function editionRow(w,e,primary){
- var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(c.name)}).join(' · '),sp=w.id==='summa-theologiae'&&!e.retired?SUMMA_PARTS[e.id]:null;
+ var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(/translator/i.test(c.role)?personName(c.name):c.name)}).join(' · '),sp=w.id==='summa-theologiae'&&!e.retired?SUMMA_PARTS[e.id]:null;
  var acts=[];
  if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');if(sp)acts.push('<a href="/summa/'+sp[0]+'/">Questions &amp; articles</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');}
  else{}
@@ -366,7 +368,7 @@ function versionLine(e){var by={};C.works.forEach(function(w){w.editions.forEach
  var n=depth(e.id);if(n===1)return 'Version 1.';
  var date=(by[e.id]||[]).map(function(o){return o.retired.date}).sort().pop(),p=date.split('-');return 'Version '+n+', '+(+p[2])+' '+MONTHS[+p[1]-1]+' '+p[0]+'.'}
 function colophon(e){var b=BASIS[e.rightsBasis]||(String(e.rights||'Rights not recorded.').split('. ')[0].replace(/\.$/,'')+'.'),cr=cleanCredit(e.editionCredit);
- return '<p class="small colophon">'+(cr?esc(cr)+'. ':'')+versionLine(e)+' '+esc(b)+(cr?' '+esc(creditReuse(e)):'')+' Source: <a href="'+esc(e.source)+'" target="_blank" rel="noopener">'+esc(editionLabel(e))+'</a>. Checked '+esc(e.checked)+'. <a href="/credits/#ed-'+esc(e.id)+'">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>'+(e.sha256?'<details class="colophon-verify"><summary>Verified edition · SHA-256 <code>'+esc(String(e.sha256).slice(0,12))+'</code></summary><p class="small">Full SHA-256: <code class="colophon-hash">'+esc(e.sha256)+'</code> · <a href="https://texts.bibliothecacatholica.com/provenance/'+esc(e.id)+'.json" target="_blank" rel="noopener">Provenance JSON</a> · <a href="/credits/#ed-'+esc(e.id)+'">Credits record</a></p></details>':'')}
+ return '<p class="small colophon">'+(cr?esc(cr)+'. ':'')+versionLine(e)+' '+esc(b)+(cr?' '+esc(creditReuse(e)):'')+' Source: '+esc(editionLabel(e))+'. Checked '+esc(e.checked)+'. <a href="/credits/#ed-'+esc(e.id)+'">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>'+(e.sha256?'<details class="colophon-verify"><summary>Verified edition · SHA-256 <code>'+esc(String(e.sha256).slice(0,12))+'</code></summary><p class="small">Full SHA-256: <code class="colophon-hash">'+esc(e.sha256)+'</code> · <a href="https://texts.bibliothecacatholica.com/provenance/'+esc(e.id)+'.json" target="_blank" rel="noopener">Provenance JSON</a> · <a href="/credits/#ed-'+esc(e.id)+'">Credits record</a></p></details>':'')}
 function formattingNote(e){var f=e.readerFormatting;return f?'<p class="small text-formatting">'+esc(f.note)+' <a href="'+esc(f.evidence)+'" target="_blank" rel="noopener">Formatting witness</a></p>':''}
 function splitText(raw){return raw.replace(/\r/g,'').split(/\n\s*\n/).map(function(p){return p.trim()}).filter(Boolean)}
 function read(render,id,editionId,part,anchor){
@@ -477,5 +479,12 @@ function read(render,id,editionId,part,anchor){
   }
  }).catch(function(){if(location.hash===requestedHash)render('<h1>The reading edition could not load</h1><p>Please try again, or '+link(e.source,'read at the source')+'.</p><a href="/work/'+w.id+'/">Edition details</a>','library')});
 }
-window.BCLibrary={recentlyAdded:recentlyAdded,isNew:isNew,listenDock:listenDock,closeDock:closeDock,textUrl:textUrl,fetchReadingText:fetchReadingText,listen:listen,audioFor:audioFor,listenEdition:function(id){return listen(LV.edition[id])},sampleLinks:sampleLinks,libraryLinks:libraryLinks,formatLinks:formatLinks,library:library,work:work,read:read,related:related,authorWorks:authorWorks,entries:C.works.map(function(w){return {type:'Selected work',t:w.title,s:w.author+' · '+w.category+' · '+w.tradition,h:'#/work/'+w.id,x:w.title+' '+w.author+' '+w.category+' '+(w.description||''),w:4}}).concat([{type:'Author',t:'C. S. Lewis',s:'Anglican · related Christian writer',h:'#/related',x:'C. S. Lewis cs lewis clive staples anglican apologetics',w:4}])};
+/* TEXT_PAGES (chapter maps) and EPUBS (download links) are 1.2 MB of script that only book pages and the reader use: they are not in the
+   head of every page. A book page or reader opened from anywhere else loads them first (January 2, 2027); pages that already carry them run at once. */
+function needBook(cb){var V=(window.SITE_COPY||{}).dataV||{},files=[['text-pages.js','TEXT_PAGES'],['epubs.js','EPUBS']].filter(function(f){return !window[f[1]]}),left=files.length,done=false;
+ function go(){if(done)return;done=true;cb()}
+ if(!left||typeof document==='undefined'||!document.createElement||!document.head){cb();return}
+ files.forEach(function(f){var sc=document.createElement('script');sc.src='/data/'+f[0]+(V[f[0]]?'?v='+V[f[0]]:'');sc.onload=sc.onerror=function(){if(--left<=0)go()};document.head.appendChild(sc)})}
+function whenBook(fn){return function(){var args=arguments,h=location.hash,self=this;needBook(function(){if(location.hash!==h)return;fn.apply(self,args)})}}
+window.BCLibrary={recentlyAdded:recentlyAdded,isNew:isNew,listenDock:listenDock,closeDock:closeDock,textUrl:textUrl,fetchReadingText:fetchReadingText,listen:listen,audioFor:audioFor,listenEdition:function(id){return listen(LV.edition[id])},sampleLinks:sampleLinks,libraryLinks:libraryLinks,formatLinks:formatLinks,library:library,work:whenBook(work),read:whenBook(read),related:related,authorWorks:authorWorks,entries:C.works.map(function(w){return {type:'Selected work',t:w.title,s:w.author+' · '+w.category+' · '+w.tradition,h:'#/work/'+w.id,x:w.title+' '+w.author+' '+w.category+' '+(w.description||''),w:4}}).concat([{type:'Author',t:'C. S. Lewis',s:'Anglican · related Christian writer',h:'#/related',x:'C. S. Lewis cs lewis clive staples anglican apologetics',w:4}])};
 })();

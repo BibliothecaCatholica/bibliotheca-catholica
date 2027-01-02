@@ -44,6 +44,9 @@ EXPECT = {
     'francis-in-giving-we-receive': 'none',
     'francis-start-by-doing-what-is-necessary': 'none',
     'teresa-let-nothing-disturb-you': 'none',
+    'athanasius-god-became-man': 'found-translation',
+    'augustine-chastity-not-yet': 'found-translation',
+    'augustine-kingdoms-robberies': 'found-translation',
 }
 
 

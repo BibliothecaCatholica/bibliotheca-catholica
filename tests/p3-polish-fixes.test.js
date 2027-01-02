@@ -84,7 +84,7 @@ test('navigation mapping covers councils, credits, disclosure, saints calendar d
 });
 
 test('heading hierarchy avoids h1 -> h3/h4 skips across author panels, saints, and timeline',()=>{
- for(const f of ['auWorks','auComm','auRel','readFree'])assert.ok(fn(APP,f).includes('<h2>'),f);
+ for(const f of ['auComm','auRel','readFree'])assert.ok(fn(APP,f).includes('<h2>'),f);
  assert.ok(!fn(APP,'readFree').includes('<h4>'),'readFree uses h3 instead of h4');
  assert.ok(fn(LIB,'authorWorks').includes('<h2>'));
  assert.ok(fn(SAINTS,'authorPanel').includes("livesBlock(s,'h2')"));

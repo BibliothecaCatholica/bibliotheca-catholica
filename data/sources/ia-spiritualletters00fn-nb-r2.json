@@ -530,7 +530,7 @@
     }
   ],
   "text": "data/texts/ia-spiritualletters00fn-nb-r2.txt",
-  "sha256": "7415d1d56e3354793b513c335e04e1242d28972dfae324c5ee8d5e628716ec10",
+  "sha256": "5e565f4d22cbf67acf76d738c18e755e99e46320bac752802233824fd89978da",
   "checked": "2026-12-24",
   "readGate": {
     "gate": 0.995,
@@ -607,7 +607,7 @@
     "foreignWords": {},
     "measured": "2026-12-19"
   },
-  "bytes": 385650,
+  "bytes": 385105,
   "correctedFrom": {
     "edition": "ia-spiritualletters00fn-nb",
     "text": "data/texts/ia-spiritualletters00fn-nb.txt",
@@ -618,5 +618,11 @@
     "count": 3,
     "date": "2026-12-24",
     "method": "Scan stamp or junk text removed; no wording changed. Ledger: docs/research/page-corrections-2026-12-24/ia-spiritualletters00fn-nb.json."
+  },
+  "boardRepairs": {
+    "date": "2027-01-01",
+    "advertCutsApplied": 0,
+    "fullBookChecksApplied": 261,
+    "skipped": 64
   }
 }

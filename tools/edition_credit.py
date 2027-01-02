@@ -121,7 +121,10 @@ def pg_credits(e, text=None):
         p = ROOT / e['text']
         text = p.read_text(encoding='utf-8-sig', errors='replace')[:6000] if p.exists() else ''
     m = re.search(r'^Credits:[ \t]*(.+?)[ \t]*$', text[:6000], re.M)
-    return m.group(1).strip() if m else ''
+    if not m:
+        return ''
+    # Strip stray C1 control bytes (e.g. \x8a in PG #45811 header) without touching stored text bytes.
+    return ''.join(ch for ch in m.group(1) if not (0x80 <= ord(ch) <= 0x9F or ord(ch) < 0x20)).strip()
 
 
 def pg_checked(c):

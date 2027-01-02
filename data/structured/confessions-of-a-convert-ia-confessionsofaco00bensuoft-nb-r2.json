@@ -5,43 +5,43 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-confessionsofaco00bensuoft-nb-r2.txt",
-  "sha256": "c02525e1a2fcf4052076ad7446d24acde6e935e08cb1f1852a7c1374932600f6",
-  "blocks": 259,
+  "sha256": "60497096657a0cfd23321d99ebaff45d8a52da9f73522634d241868e3b79d60f",
+  "blocks": 248,
   "bodyStart": 6,
-  "bodyEnd": 257
+  "bodyEnd": 246
  },
  "source": "chapter map (tools/text_pages.py), 8 chapters",
  "blocks": [
   {
-   "block": 35,
+   "block": 24,
    "role": "chapter"
   },
   {
-   "block": 92,
+   "block": 81,
    "role": "chapter"
   },
   {
-   "block": 113,
+   "block": 102,
    "role": "chapter"
   },
   {
-   "block": 134,
+   "block": 123,
    "role": "chapter"
   },
   {
-   "block": 162,
+   "block": 151,
    "role": "chapter"
   },
   {
-   "block": 184,
+   "block": 173,
    "role": "chapter"
   },
   {
-   "block": 201,
+   "block": 190,
    "role": "chapter"
   },
   {
-   "block": 224,
+   "block": 213,
    "role": "chapter"
   }
  ],
@@ -49,65 +49,65 @@
   {
    "num": "1",
    "title": "Chapter I",
-   "heading": 35,
-   "start": 36,
-   "end": 91,
+   "heading": 24,
+   "start": 25,
+   "end": 80,
    "words": 8891
   },
   {
    "num": "2",
    "title": "Chapter II",
-   "heading": 92,
-   "start": 93,
-   "end": 112,
+   "heading": 81,
+   "start": 82,
+   "end": 101,
    "words": 3182
   },
   {
    "num": "3",
    "title": "Chapter III",
-   "heading": 113,
-   "start": 114,
-   "end": 133,
+   "heading": 102,
+   "start": 103,
+   "end": 122,
    "words": 4190
   },
   {
    "num": "4",
    "title": "Chapter IV",
-   "heading": 134,
-   "start": 135,
-   "end": 161,
+   "heading": 123,
+   "start": 124,
+   "end": 150,
    "words": 4830
   },
   {
    "num": "5",
    "title": "Chapter V",
-   "heading": 162,
-   "start": 163,
-   "end": 183,
+   "heading": 151,
+   "start": 152,
+   "end": 172,
    "words": 2920
   },
   {
    "num": "6",
    "title": "Chapter VI",
-   "heading": 184,
-   "start": 185,
-   "end": 200,
+   "heading": 173,
+   "start": 174,
+   "end": 189,
    "words": 2844
   },
   {
    "num": "7",
    "title": "Chapter VII",
-   "heading": 201,
-   "start": 202,
-   "end": 223,
+   "heading": 190,
+   "start": 191,
+   "end": 212,
    "words": 2693
   },
   {
    "num": "8",
    "title": "Chapter VIII",
-   "heading": 224,
-   "start": 225,
-   "end": 254,
+   "heading": 213,
+   "start": 214,
+   "end": 243,
    "words": 5254
   }
  ],

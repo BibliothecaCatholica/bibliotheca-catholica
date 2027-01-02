@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-a591995600mannuoft.txt",
-  "sha256": "47034088d43646d91558d539442fcb918d908a20c4d023b2f9d12925e38d8a1f",
-  "blocks": 278,
+  "sha256": "e0d5da29aec3ea360853913b5b6e79a9ac896d4af07a66cc74116c48ceb06589",
+  "blocks": 273,
   "bodyStart": 5,
-  "bodyEnd": 276
+  "bodyEnd": 271
  },
  "source": "chapter map (tools/text_pages.py), 8 chapters",
  "blocks": [
@@ -21,59 +21,59 @@
    "role": "heading"
   },
   {
+   "block": 40,
+   "role": "chapter"
+  },
+  {
    "block": 41,
-   "role": "chapter"
-  },
-  {
-   "block": 42,
    "role": "heading"
   },
   {
-   "block": 69,
+   "block": 67,
    "role": "chapter"
   },
   {
-   "block": 70,
+   "block": 68,
    "role": "heading"
   },
   {
-   "block": 106,
+   "block": 104,
    "role": "chapter"
   },
   {
-   "block": 107,
+   "block": 105,
    "role": "heading"
   },
   {
-   "block": 136,
+   "block": 133,
    "role": "chapter"
   },
   {
-   "block": 137,
+   "block": 134,
    "role": "heading"
   },
   {
-   "block": 162,
+   "block": 159,
    "role": "chapter"
   },
   {
-   "block": 163,
+   "block": 160,
    "role": "heading"
   },
   {
-   "block": 212,
+   "block": 208,
    "role": "chapter"
   },
   {
-   "block": 213,
+   "block": 209,
    "role": "heading"
   },
   {
-   "block": 244,
+   "block": 239,
    "role": "chapter"
   },
   {
-   "block": 245,
+   "block": 240,
    "role": "heading"
   }
  ],
@@ -83,64 +83,64 @@
    "title": "The Nature of Sin",
    "heading": 9,
    "start": 11,
-   "end": 40,
-   "words": 6568
+   "end": 39,
+   "words": 6561
   },
   {
    "num": "II",
    "title": "Mortal Sin",
-   "heading": 41,
-   "start": 43,
-   "end": 68,
-   "words": 7616
+   "heading": 40,
+   "start": 42,
+   "end": 66,
+   "words": 7610
   },
   {
    "num": "III",
    "title": "Venial Sin",
-   "heading": 69,
-   "start": 71,
-   "end": 105,
-   "words": 7285
+   "heading": 67,
+   "start": 69,
+   "end": 103,
+   "words": 7288
   },
   {
    "num": "IV",
    "title": "Sins of Omission",
-   "heading": 106,
-   "start": 108,
-   "end": 135,
-   "words": 6334
+   "heading": 104,
+   "start": 106,
+   "end": 132,
+   "words": 6319
   },
   {
    "num": "V",
    "title": "The Grace and Works of Penance",
-   "heading": 136,
-   "start": 138,
-   "end": 161,
-   "words": 7232
+   "heading": 133,
+   "start": 135,
+   "end": 158,
+   "words": 7220
   },
   {
    "num": "VI",
    "title": "Temptation",
-   "heading": 162,
-   "start": 164,
-   "end": 211,
-   "words": 9595
+   "heading": 159,
+   "start": 161,
+   "end": 207,
+   "words": 9588
   },
   {
    "num": "VII",
    "title": "The Dereliction on the Cross",
-   "heading": 212,
-   "start": 214,
-   "end": 243,
-   "words": 7151
+   "heading": 208,
+   "start": 210,
+   "end": 238,
+   "words": 7137
   },
   {
    "num": "VIII",
    "title": "The Joys of the Resurrection",
-   "heading": 244,
-   "start": 246,
-   "end": 276,
-   "words": 6353
+   "heading": 239,
+   "start": 241,
+   "end": 271,
+   "words": 6349
   }
  ],
  "presentation": null,

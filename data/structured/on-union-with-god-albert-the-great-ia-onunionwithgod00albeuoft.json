@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-onunionwithgod00albeuoft.txt",
-  "sha256": "edab9e5f89e82737431f490e51009a2d9ca03362e1f0600288c9248da7521d75",
-  "blocks": 458,
+  "sha256": "7f6c2ca92db44c8a5191e3afc624d4ac91189896fd34465a986bb7d89fff95bc",
+  "blocks": 449,
   "bodyStart": 5,
-  "bodyEnd": 456
+  "bodyEnd": 447
  },
  "source": "chapter map (tools/text_pages.py), 17 chapters",
  "blocks": [
@@ -17,8 +17,16 @@
    "role": "chapter"
   },
   {
-   "block": 92,
+   "block": 90,
    "role": "chapter"
+  },
+  {
+   "block": 91,
+   "role": "heading"
+  },
+  {
+   "block": 92,
+   "role": "heading"
   },
   {
    "block": 93,
@@ -29,44 +37,44 @@
    "role": "heading"
   },
   {
-   "block": 95,
-   "role": "heading"
+   "block": 109,
+   "role": "chapter"
   },
   {
-   "block": 96,
+   "block": 110,
    "role": "heading"
   },
   {
    "block": 111,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 112,
    "role": "heading"
   },
   {
-   "block": 113,
-   "role": "heading"
+   "block": 127,
+   "role": "chapter"
   },
   {
-   "block": 114,
+   "block": 128,
    "role": "heading"
   },
   {
    "block": 129,
-   "role": "chapter"
-  },
-  {
-   "block": 130,
    "role": "heading"
   },
   {
-   "block": 131,
+   "block": 141,
+   "role": "chapter"
+  },
+  {
+   "block": 142,
    "role": "heading"
   },
   {
    "block": 143,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 144,
@@ -77,227 +85,215 @@
    "role": "heading"
   },
   {
-   "block": 146,
-   "role": "heading"
+   "block": 163,
+   "role": "chapter"
   },
   {
-   "block": 147,
+   "block": 164,
    "role": "heading"
   },
   {
    "block": 165,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 166,
    "role": "heading"
   },
   {
-   "block": 167,
+   "block": 188,
+   "role": "chapter"
+  },
+  {
+   "block": 189,
    "role": "heading"
   },
   {
-   "block": 168,
+   "block": 190,
    "role": "heading"
   },
   {
    "block": 191,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 192,
    "role": "heading"
   },
   {
-   "block": 193,
-   "role": "heading"
-  },
-  {
-   "block": 194,
-   "role": "heading"
-  },
-  {
-   "block": 195,
-   "role": "heading"
-  },
-  {
-   "block": 208,
+   "block": 204,
    "role": "chapter"
   },
   {
-   "block": 209,
+   "block": 205,
    "role": "heading"
   },
   {
-   "block": 210,
+   "block": 206,
+   "role": "heading"
+  },
+  {
+   "block": 225,
+   "role": "chapter"
+  },
+  {
+   "block": 226,
+   "role": "heading"
+  },
+  {
+   "block": 227,
+   "role": "heading"
+  },
+  {
+   "block": 228,
    "role": "heading"
   },
   {
    "block": 229,
+   "role": "heading"
+  },
+  {
+   "block": 246,
    "role": "chapter"
   },
   {
-   "block": 230,
+   "block": 247,
    "role": "heading"
   },
   {
-   "block": 231,
+   "block": 248,
    "role": "heading"
   },
   {
-   "block": 232,
-   "role": "heading"
-  },
-  {
-   "block": 233,
+   "block": 249,
    "role": "heading"
   },
   {
    "block": 250,
+   "role": "heading"
+  },
+  {
+   "block": 278,
    "role": "chapter"
   },
   {
-   "block": 251,
+   "block": 279,
    "role": "heading"
   },
   {
-   "block": 252,
+   "block": 280,
    "role": "heading"
   },
   {
-   "block": 253,
-   "role": "heading"
-  },
-  {
-   "block": 254,
+   "block": 281,
    "role": "heading"
   },
   {
    "block": 282,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 283,
    "role": "heading"
   },
   {
-   "block": 284,
+   "block": 304,
+   "role": "chapter"
+  },
+  {
+   "block": 305,
    "role": "heading"
   },
   {
-   "block": 285,
+   "block": 306,
    "role": "heading"
   },
   {
-   "block": 286,
-   "role": "heading"
-  },
-  {
-   "block": 287,
+   "block": 307,
    "role": "heading"
   },
   {
    "block": 308,
+   "role": "heading"
+  },
+  {
+   "block": 330,
    "role": "chapter"
   },
   {
-   "block": 309,
+   "block": 331,
    "role": "heading"
   },
   {
-   "block": 310,
+   "block": 332,
    "role": "heading"
   },
   {
-   "block": 311,
-   "role": "heading"
-  },
-  {
-   "block": 312,
-   "role": "heading"
-  },
-  {
-   "block": 335,
+   "block": 353,
    "role": "chapter"
   },
   {
-   "block": 336,
+   "block": 354,
    "role": "heading"
   },
   {
-   "block": 337,
+   "block": 355,
    "role": "heading"
   },
   {
-   "block": 358,
+   "block": 356,
+   "role": "heading"
+  },
+  {
+   "block": 357,
+   "role": "heading"
+  },
+  {
+   "block": 373,
    "role": "chapter"
   },
   {
-   "block": 359,
+   "block": 374,
    "role": "heading"
   },
   {
-   "block": 360,
+   "block": 375,
    "role": "heading"
   },
   {
-   "block": 361,
+   "block": 376,
    "role": "heading"
   },
   {
-   "block": 362,
+   "block": 377,
    "role": "heading"
   },
   {
-   "block": 378,
+   "block": 390,
    "role": "chapter"
   },
   {
-   "block": 379,
+   "block": 391,
    "role": "heading"
   },
   {
-   "block": 380,
+   "block": 392,
    "role": "heading"
   },
   {
-   "block": 381,
-   "role": "heading"
-  },
-  {
-   "block": 382,
-   "role": "heading"
-  },
-  {
-   "block": 396,
+   "block": 414,
    "role": "chapter"
   },
   {
-   "block": 397,
+   "block": 415,
    "role": "heading"
   },
   {
-   "block": 398,
+   "block": 416,
    "role": "heading"
   },
   {
-   "block": 399,
-   "role": "heading"
-  },
-  {
-   "block": 421,
-   "role": "chapter"
-  },
-  {
-   "block": 422,
-   "role": "heading"
-  },
-  {
-   "block": 423,
-   "role": "heading"
-  },
-  {
-   "block": 424,
+   "block": 417,
    "role": "heading"
   }
  ],
@@ -307,136 +303,136 @@
    "title": "Preface",
    "heading": 25,
    "start": 26,
-   "end": 91,
-   "words": 861
+   "end": 89,
+   "words": 855
   },
   {
    "num": "I",
    "title": "Of the Highest Perfection Which Man Can Attain Unto in This Life",
-   "heading": 92,
-   "start": 97,
-   "end": 110,
-   "words": 514
+   "heading": 90,
+   "start": 95,
+   "end": 108,
+   "words": 521
   },
   {
    "num": "II",
    "title": "How a Man May Despise All Things and Cleave to Christ Alone",
-   "heading": 111,
-   "start": 115,
-   "end": 128,
-   "words": 452
+   "heading": 109,
+   "start": 113,
+   "end": 126,
+   "words": 451
   },
   {
    "num": "III",
    "title": "The Law of Man's Perfection in This Life",
-   "heading": 129,
-   "start": 132,
-   "end": 142,
-   "words": 572
+   "heading": 127,
+   "start": 130,
+   "end": 140,
+   "words": 566
   },
   {
    "num": "IV",
    "title": "That Our Labour Must Be with the Understanding and Not with the Senses",
-   "heading": 143,
-   "start": 148,
-   "end": 164,
-   "words": 797
+   "heading": 141,
+   "start": 146,
+   "end": 162,
+   "words": 795
   },
   {
    "num": "V",
    "title": "Of Purity of Heart, Which Is to Be Sought Above All Else",
-   "heading": 165,
-   "start": 169,
-   "end": 190,
-   "words": 917
+   "heading": 163,
+   "start": 167,
+   "end": 187,
+   "words": 907
   },
   {
    "num": "VI",
    "title": "That a Man Truly Devout Must Seek God in Purity of Mind and Heart",
-   "heading": 191,
-   "start": 196,
-   "end": 207,
-   "words": 610
+   "heading": 188,
+   "start": 193,
+   "end": 203,
+   "words": 601
   },
   {
    "num": "VII",
    "title": "On the Practice of Interior Recollection",
-   "heading": 208,
-   "start": 211,
-   "end": 228,
-   "words": 922
+   "heading": 204,
+   "start": 207,
+   "end": 224,
+   "words": 925
   },
   {
    "num": "VIII",
    "title": "That a Truly Devout Man Should Commit Himself to God in All That Befalls Him",
-   "heading": 229,
-   "start": 234,
-   "end": 249,
-   "words": 617
+   "heading": 225,
+   "start": 230,
+   "end": 245,
+   "words": 612
   },
   {
    "num": "IX",
    "title": "The Contemplation of God Is to Be Preferred Above All Other Exercises",
-   "heading": 250,
-   "start": 255,
-   "end": 281,
-   "words": 1089
+   "heading": 246,
+   "start": 251,
+   "end": 277,
+   "words": 1084
   },
   {
    "num": "X",
    "title": "That We Should Not Be Too Solicitous for Actual and Sensible Devotion, but Desire Rather the Union of Our Will with God",
-   "heading": 282,
-   "start": 288,
-   "end": 307,
-   "words": 602
+   "heading": 278,
+   "start": 284,
+   "end": 303,
+   "words": 604
   },
   {
    "num": "XI",
    "title": "In What Manner We Should Resist Temptation and Endure Trials",
-   "heading": 308,
-   "start": 313,
-   "end": 334,
-   "words": 944
+   "heading": 304,
+   "start": 309,
+   "end": 329,
+   "words": 939
   },
   {
    "num": "XII",
    "title": "The Power of the Love of God",
-   "heading": 335,
-   "start": 338,
-   "end": 357,
-   "words": 783
+   "heading": 330,
+   "start": 333,
+   "end": 352,
+   "words": 778
   },
   {
    "num": "XIII",
    "title": "Of the Nature and Advantages of Prayer, of Interior Recollection",
-   "heading": 358,
-   "start": 363,
-   "end": 377,
-   "words": 702
+   "heading": 353,
+   "start": 358,
+   "end": 372,
+   "words": 698
   },
   {
    "num": "XIV",
    "title": "That Everything Should Be Judged According to the Testimony of Our Conscience",
-   "heading": 378,
-   "start": 383,
-   "end": 395,
-   "words": 656
+   "heading": 373,
+   "start": 378,
+   "end": 389,
+   "words": 650
   },
   {
    "num": "XV",
    "title": "On the Contempt of Self: How It Is Acquired, Its Profit to the Soul",
-   "heading": 396,
-   "start": 400,
-   "end": 420,
-   "words": 967
+   "heading": 390,
+   "start": 393,
+   "end": 413,
+   "words": 962
   },
   {
    "num": "XVI",
    "title": "Of the Providence of God, Which Watches Over All Things",
-   "heading": 421,
-   "start": 425,
-   "end": 456,
-   "words": 1301
+   "heading": 414,
+   "start": 418,
+   "end": 447,
+   "words": 1293
   }
  ],
  "presentation": null,

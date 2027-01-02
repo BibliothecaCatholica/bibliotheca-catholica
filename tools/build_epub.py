@@ -42,30 +42,45 @@ STAMP = (2026, 11, 14, 0, 0, 0)
 DISPLAY = os.environ.get('BC_EPUB_DISPLAY') != '0'  # on by default since the batched rebuild of December 20, 2026; BC_EPUB_DISPLAY=0 turns it off
 DISPLAY_CSS = """em.u .us{display:none}
 .reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:1.4em 0 .6em;white-space:pre-line}
-.reading-break{text-align:center;letter-spacing:.35em;margin:1.2em 0}
-.reading-note{font-size:.82em;line-height:1.45;margin:.6em 0 .6em .6em}
-.reading-quote{margin-left:1.4em;font-size:.95em}
+.reading-break{text-align:center;letter-spacing:.35em;margin:1.2em 0;color:#8c7344}
+.reading-note{font-size:.84em;line-height:1.48;margin:.75em 0 .75em .9em;padding-left:.75em;border-left:2px solid #d4c5a9;color:#3d352e}
+.reading-quote{margin-left:1.4em;font-size:.95em;line-height:1.52}
 .pn{font-weight:bold}
 sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
 """
 SUBHEAD_CSS = ".reading-subhead,.reading-subhead2,.reading-subhead3{text-indent:0;font-weight:bold;margin:1.6em 0 .5em;page-break-after:avoid}.reading-subhead{font-size:1.25em}.reading-subhead2{font-size:1.1em}.reading-subhead3{font-style:italic;font-weight:normal}"
 NOTE_LINK_CSS = "a.fnref,a.fnback{color:inherit;text-decoration:none}a.fnback{font-variant-numeric:lining-nums}"  # only books with linked notes (open-access books)
-CSS = """body{font-family:serif;line-height:1.55;margin:0 1em}
-h1,h2{font-weight:normal;text-align:center;line-height:1.25}
-h1{font-size:1.8em;margin:2em 0 .4em}h2{font-size:1.25em;margin:2.5em 0 1.2em;font-variant:small-caps;letter-spacing:.04em}
-p{margin:0 0 .9em;text-indent:0}
-.reading-title{text-align:center;font-size:1.6em;margin:2em 0 .3em}
-.reading-byline,.reading-heading{text-align:center;font-variant:small-caps;letter-spacing:.06em;margin:1.4em 0 .6em}
+EMBED_FONTS = os.environ.get('BC_EPUB_FONTS') != '0'
+EMBED_FONT_FILES = (
+    ('font-ebg-n', 'ebgaramond-normal-latin.woff2', 'EB Garamond', 'normal'),
+    ('font-ebg-i', 'ebgaramond-italic-latin.woff2', 'EB Garamond', 'italic'),
+    ('font-cg-n', 'cormorantgaramond-normal-latin.woff2', 'Cormorant Garamond', 'normal'),
+    ('font-cg-i', 'cormorantgaramond-italic-latin.woff2', 'Cormorant Garamond', 'italic'),
+)
+FONT_CSS = ''.join(
+    "@font-face{font-family:'%s';font-style:%s;font-weight:400 700;src:url('fonts/%s') format('woff2')}\n"
+    % (fam, style, fn)
+    for _, fn, fam, style in EMBED_FONT_FILES
+) if EMBED_FONTS else ''
+CSS = FONT_CSS + """body{font-family:'EB Garamond',Georgia,serif;line-height:1.62;margin:0 1.15em;color:#1f1a16}
+h1,h2{font-family:'Cormorant Garamond','EB Garamond',Georgia,serif;font-weight:normal;text-align:center;line-height:1.25}
+h1{font-size:1.95em;margin:2em 0 .45em}h2{font-size:1.35em;margin:2.6em 0 1.25em;font-variant:small-caps;letter-spacing:.05em}
+h2::after{content:'';display:block;width:2.8em;border-top:1px solid #b89a56;margin:.6em auto 0}
+p{margin:0 0 .92em;text-indent:0;orphans:2;widows:2}
+.reading-title{text-align:center;font-size:1.65em;margin:2em 0 .35em}
+.reading-byline,.reading-heading{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:1.4em 0 .6em}
 .reading-chapter{display:none}
 .reading-contents{white-space:pre-line}
 .reading-verse{margin-left:1.5em}.verse-line{display:block}
 .reading-lines{white-space:pre-wrap}
 .notice p,.notice pre{font-size:.85em}.notice pre{white-space:pre-wrap;font-family:serif}
-.colophon{font-size:.85em}
+.colophon{font-size:.86em;line-height:1.55}
 .cover{text-align:center;margin:0}.cover img{max-width:100%;max-height:100%}
-.pg-line{font-size:.8em;margin-top:2em}
-.edition-line{font-size:.78em;font-style:italic;text-align:center;margin:3em 0 0;padding-top:.6em;border-top:1px solid #c9bda8}
-.about-edition h1{font-size:1.25em;font-variant:small-caps;letter-spacing:.04em;margin:2em 0 1.2em}
+.pg-line{font-size:.8em;margin-top:2em;color:#5a4f46}
+.edition-line{font-size:.76em;font-style:italic;text-align:center;margin:3.2em 0 0;padding-top:.65em;border-top:1px solid #c9bda8;color:#5a4f46}
+.about-edition{margin:1.8em 0}.about-edition h1{font-size:1.28em;font-variant:small-caps;letter-spacing:.06em;margin:1.2em 0 1em}
+.exlibris-mark{text-align:center;color:#9b7a32;font-size:1.35em;margin:0 0 .35em}
+.exlibris-id{text-align:center;font-size:.78em;font-variant:small-caps;letter-spacing:.1em;color:#6b5f55;margin:0 0 1.4em;padding-bottom:.7em;border-bottom:1px solid #d4c5a9}
 .edition-credit{margin:0 0 .9em}.edition-cite{font-size:.82em;margin-top:1.6em;padding-top:.8em;border-top:1px solid #c9bda8}
 """ + (DISPLAY_CSS if DISPLAY else '')
 
@@ -73,12 +88,16 @@ p{margin:0 0 .9em;text-indent:0}
 LANG = 'en'  # the edition's BCP-47 code, set by build()
 
 
-def xhtml(title, body, lang=None):
+def xhtml(title, body, lang=None, meta=None):
     lang = lang or LANG
+    meta_tags = ''.join(
+        '<meta name="%s" content="%s"/>' % (E(k), E(v))
+        for k, v in (meta or {}).items() if v
+    )
     return ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n'
             '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="%s" xml:lang="%s">'
-            '<head><meta charset="utf-8"/><title>%s</title><link rel="stylesheet" type="text/css" href="style.css"/></head>'
-            '<body>%s</body></html>\n' % (lang, lang, E(title), body))
+            '<head><meta charset="utf-8"/><title>%s</title>%s<link rel="stylesheet" type="text/css" href="style.css"/></head>'
+            '<body>%s</body></html>\n' % (lang, lang, E(title), meta_tags, body))
 
 
 def to_xml(fragment):
@@ -191,6 +210,18 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     pg = re.search(r'gutenberg\.org/ebooks/(\d+)', e['source'])
     cr = EC.credit(w, e)  # the credit mark (tools/edition_credit.py); None for an edition with no editionCredit
     end_line = '<div class="edition-line">' + E(cr['line']) + '</div>' if cr else ''
+    canon_url = EC.work_url(work)
+    prov_meta = {
+        'bc:publisher': 'Bibliotheca Catholica',
+        'bc:edition': edition,
+        'bc:url': canon_url,
+        'bc:source': e.get('source') or '',
+        'bc:sha256': e['sha256'],
+    }
+    exlibris_head = (
+        '<div class="exlibris-mark">&#10013;</div>'
+        '<div class="exlibris-id">Bibliotheca Catholica &#183; Edition ' + E(edition) + '</div>'
+    )
 
     docs = []  # (id, file, title, xhtml, blocks it carries)
     subs = {}  # file -> the anchors inside it that the contents list names under it
@@ -198,29 +229,29 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     # The edition cover (design C; tools/covers.py), first in the book.
     cover = (ROOT / 'assets/covers' / (edition + '-epub.jpg')).read_bytes()  # JPEG: a core EPUB media type, unlike WebP
     docs.append(('cover', 'cover.xhtml', 'Cover', xhtml('Cover', '<section epub:type="cover" class="cover"><img src="cover.jpg" alt="Cover of '
-                 + E(w['title']) + ' by ' + E(w['author']) + '"/></section>'), []))
+                 + E(w['title']) + ' by ' + E(w['author']) + '"/></section>', meta=prov_meta), []))
     if cr:  # the credit's front page, right after the cover (not in the contents list)
         docs.append(('about', 'about.xhtml', 'About this edition', xhtml('About this edition',
-                     '<section epub:type="frontmatter" class="about-edition"><h1>About this edition</h1>' + credit_block(cr) + '</section>'), []))
+                     '<section epub:type="frontmatter" class="about-edition">' + exlibris_head + '<h1>About this edition</h1>' + credit_block(cr) + '</section>', meta=prov_meta), []))
     first_ch = S['chapters'][0]['heading']
     moved = (S.get('presentation') or {}).get('front', [])  # step 2b: e.g. the proofreader's credit, with the notices
     front = [i for i in range(lo, first_ch) if i not in moved]
     book = S.get('title') or w['title']  # a part of a work in several books names its part (the Summa)
     docs.append(('front', 'front.xhtml', book,
-                 xhtml(book, '<section epub:type="frontmatter">' + ''.join(block(i) for i in front) + '</section>'), front))
+                 xhtml(book, '<section epub:type="frontmatter">' + ''.join(block(i) for i in front) + '</section>', meta=prov_meta), front))
     for n, c in enumerate(S['chapters']):
         ids = c.get('before', []) + list(range(c['start'], c['end'] + 1))  # a division heading or plate printed before it
         title = c['num'] + '. ' + TITLES.get(c['heading'], c['title'])
         marks = {x['block']: x for x in c.get('anchors', [])}  # the articles of a Summa question: a contents entry each
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
                 + ''.join(block(i).replace('<p', '<p id="%s"' % marks[i]['id'], 1) if i in marks else block(i) for i in ids) + end_line + '</section>')
-        docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
+        docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body, meta=prov_meta), ids))
         if marks: subs[docs[-1][1]] = [(x['id'], x['title']) for x in c['anchors']]
         if c['heading'] in GROUPS or c.get('group'): group_of[docs[-1][1]] = GROUPS.get(c['heading']) or c['group']
     back = list(range(S['chapters'][-1]['end'] + 1, hi + 1))
     if back:  # what follows the last chapter (Story of a Soul: the epilogue, counsels, letters, prayers, and poems)
         docs.append(('back', 'back.xhtml', 'After the last chapter', xhtml(w['title'], '<section epub:type="backmatter">'
-                     + ''.join(block(i) for i in back) + '</section>'), back))
+                     + ''.join(block(i) for i in back) + '</section>', meta=prov_meta), back))
     end_notice = (PG_LINE.replace(' target="_blank" rel="noopener"', '') if pg
                   else E(SE_NOTICE) if 'standardebooks.org' in e['source'] else '')
     if end_notice:  # rule 2: the source's own notice once, at the end of the text (Gutenberg: the 1.E.1 sentence verbatim)
@@ -275,11 +306,14 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
            '<dc:identifier id="uid">' + uid + '</dc:identifier><dc:title>' + E(book) + '</dc:title>'
            '<dc:creator>' + E(w['author']) + '</dc:creator><dc:language>' + LANG + '</dc:language>'
            '<dc:source>' + E(e['source']) + '</dc:source><dc:rights>' + E(e['rights']) + '</dc:rights>'
+           '<dc:relation>' + E(canon_url) + '</dc:relation>'
            '<dc:publisher>Bibliotheca Catholica</dc:publisher>' + extra_metadata(w, e) +
+           '<meta property="dcterms:provenance">Bibliotheca Catholica edition ' + E(edition) + '; ' + E(canon_url) + '; SHA-256 ' + e['sha256'] + '</meta>'
            '<meta property="dcterms:modified">2026-11-14T00:00:00Z</meta></metadata><manifest>'
            '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>'
            '<item id="css" href="style.css" media-type="text/css"/>'
            '<item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'
+           + (''.join('<item id="%s" href="fonts/%s" media-type="font/woff2"/>' % (fid, fn) for fid, fn, _, _ in EMBED_FONT_FILES) if EMBED_FONTS else '')
            + ''.join('<item id="%s" href="%s" media-type="application/xhtml+xml"/>' % (did, fn) for did, fn, t, d, i in docs)
            + '</manifest><spine>' + ''.join('<itemref idref="%s"/>' % did for did, fn, t, d, i in docs) + '</spine></package>\n')
     ET.fromstring(opf.encode('utf-8'))
@@ -299,6 +333,11 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         put('OEBPS/nav.xhtml', navdoc)
         put('OEBPS/style.css', CSS + (NOTE_LINK_CSS if (e.get('autoLayout') or {}).get('fn') else '') + (SUBHEAD_CSS if 'subhead' in ((e.get('autoLayout') or {}).get('kinds') or {}) else ''))
         put('OEBPS/cover.jpg', cover, store=True)
+        if EMBED_FONTS:
+            for _, fn, _, _ in EMBED_FONT_FILES:
+                fp = ROOT / 'fonts' / fn
+                if fp.exists():
+                    put('OEBPS/fonts/' + fn, fp.read_bytes(), store=True)
         for did, fn, t, doc, ids in docs:
             put('OEBPS/' + fn, doc)
     data = buf.getvalue()

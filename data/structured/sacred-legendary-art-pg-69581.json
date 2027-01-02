@@ -5,83 +5,87 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/pg-69581.txt",
-  "sha256": "bb7ad07b7eb7cb6ba6fdcf65f8b49ddb6419d4e8d47f3396139c1af89cff6ac1",
-  "blocks": 2132,
+  "sha256": "1ab7168068e7c755631e35c5c4de5384234fb28075bc85403e0d1ef4ab256044",
+  "blocks": 2124,
   "bodyStart": 10,
-  "bodyEnd": 2080
+  "bodyEnd": 2072
  },
  "source": "chapter map (tools/text_pages.py), 38 sections",
  "blocks": [
   {
-   "block": 135,
+   "block": 127,
    "role": "chapter"
   },
   {
-   "block": 348,
+   "block": 340,
    "role": "chapter"
   },
   {
-   "block": 535,
+   "block": 527,
    "role": "chapter"
   },
   {
-   "block": 614,
+   "block": 606,
    "role": "chapter"
   },
   {
-   "block": 644,
+   "block": 636,
    "role": "chapter"
   },
   {
-   "block": 665,
+   "block": 657,
    "role": "chapter"
   },
   {
-   "block": 668,
+   "block": 660,
    "role": "chapter"
   },
   {
-   "block": 720,
+   "block": 712,
    "role": "chapter"
   },
   {
-   "block": 737,
+   "block": 729,
    "role": "chapter"
   },
   {
-   "block": 760,
+   "block": 752,
    "role": "chapter"
   },
   {
-   "block": 770,
+   "block": 762,
    "role": "chapter"
   },
   {
-   "block": 839,
+   "block": 831,
    "role": "chapter"
   },
   {
-   "block": 905,
+   "block": 897,
    "role": "chapter"
   },
   {
-   "block": 1084,
+   "block": 1076,
    "role": "chapter"
   },
   {
-   "block": 1099,
+   "block": 1091,
    "role": "chapter"
   },
   {
-   "block": 1136,
+   "block": 1128,
    "role": "chapter"
   },
   {
-   "block": 1149,
+   "block": 1141,
    "role": "chapter"
   },
   {
-   "block": 1154,
+   "block": 1146,
+   "role": "chapter"
+  },
+  {
+   "block": 1166,
    "role": "chapter"
   },
   {
@@ -89,59 +93,59 @@
    "role": "chapter"
   },
   {
-   "block": 1182,
+   "block": 1179,
    "role": "chapter"
   },
   {
-   "block": 1187,
+   "block": 1184,
    "role": "chapter"
   },
   {
-   "block": 1192,
+   "block": 1213,
    "role": "chapter"
   },
   {
-   "block": 1221,
+   "block": 1286,
    "role": "chapter"
   },
   {
-   "block": 1294,
+   "block": 1296,
    "role": "chapter"
   },
   {
-   "block": 1304,
+   "block": 1323,
    "role": "chapter"
   },
   {
-   "block": 1331,
+   "block": 1389,
    "role": "chapter"
   },
   {
-   "block": 1397,
+   "block": 1418,
    "role": "chapter"
   },
   {
-   "block": 1426,
+   "block": 1450,
    "role": "chapter"
   },
   {
-   "block": 1458,
+   "block": 1485,
    "role": "chapter"
   },
   {
-   "block": 1493,
+   "block": 1495,
    "role": "chapter"
   },
   {
-   "block": 1503,
+   "block": 1534,
    "role": "chapter"
   },
   {
-   "block": 1542,
+   "block": 1549,
    "role": "chapter"
   },
   {
-   "block": 1557,
+   "block": 1554,
    "role": "chapter"
   },
   {
@@ -149,19 +153,15 @@
    "role": "chapter"
   },
   {
-   "block": 1570,
+   "block": 1567,
    "role": "chapter"
   },
   {
-   "block": 1575,
+   "block": 1683,
    "role": "chapter"
   },
   {
-   "block": 1691,
-   "role": "chapter"
-  },
-  {
-   "block": 1709,
+   "block": 1701,
    "role": "chapter"
   }
  ],
@@ -169,305 +169,305 @@
   {
    "num": "I",
    "title": "Introduction",
-   "heading": 135,
-   "start": 136,
-   "end": 347,
+   "heading": 127,
+   "start": 128,
+   "end": 339,
    "words": 13995
   },
   {
    "num": "II",
    "title": "Of Angels and Archangels",
-   "heading": 348,
-   "start": 349,
-   "end": 534,
+   "heading": 340,
+   "start": 341,
+   "end": 526,
    "words": 15646
   },
   {
    "num": "III",
    "title": "St. Michael",
-   "heading": 535,
-   "start": 536,
-   "end": 613,
+   "heading": 527,
+   "start": 528,
+   "end": 605,
    "words": 7668
   },
   {
    "num": "IV",
    "title": "St. Gabriel",
-   "heading": 614,
-   "start": 615,
-   "end": 643,
+   "heading": 606,
+   "start": 607,
+   "end": 635,
    "words": 2065
   },
   {
    "num": "V",
    "title": "St. Raphael",
-   "heading": 644,
-   "start": 645,
-   "end": 664,
+   "heading": 636,
+   "start": 637,
+   "end": 656,
    "words": 1543
   },
   {
    "num": "VI",
    "title": "Additional Notes on Angels",
-   "heading": 665,
-   "start": 666,
-   "end": 667,
+   "heading": 657,
+   "start": 658,
+   "end": 659,
    "words": 212
   },
   {
    "num": "VII",
    "title": "The Four Evangelists",
-   "heading": 668,
-   "start": 669,
-   "end": 719,
+   "heading": 660,
+   "start": 661,
+   "end": 711,
    "words": 3403
   },
   {
    "num": "VIII",
    "title": "St. Matthew",
-   "heading": 720,
-   "start": 721,
-   "end": 736,
+   "heading": 712,
+   "start": 713,
+   "end": 728,
    "words": 1479
   },
   {
    "num": "IX",
    "title": "St. Mark",
-   "heading": 737,
-   "start": 738,
-   "end": 759,
+   "heading": 729,
+   "start": 730,
+   "end": 751,
    "words": 2784
   },
   {
    "num": "X",
    "title": "St. Luke",
-   "heading": 760,
-   "start": 761,
-   "end": 769,
+   "heading": 752,
+   "start": 753,
+   "end": 761,
    "words": 923
   },
   {
    "num": "XI",
    "title": "St. John",
-   "heading": 770,
-   "start": 771,
-   "end": 838,
+   "heading": 762,
+   "start": 763,
+   "end": 830,
    "words": 5946
   },
   {
    "num": "XII",
    "title": "The Twelve Apostles",
-   "heading": 839,
-   "start": 840,
-   "end": 904,
+   "heading": 831,
+   "start": 832,
+   "end": 896,
    "words": 4613
   },
   {
    "num": "XIII",
    "title": "St. Peter and St. Paul",
-   "heading": 905,
-   "start": 906,
-   "end": 1083,
+   "heading": 897,
+   "start": 898,
+   "end": 1075,
    "words": 14148
   },
   {
    "num": "XIV",
    "title": "St. Andrew",
-   "heading": 1084,
-   "start": 1085,
-   "end": 1098,
+   "heading": 1076,
+   "start": 1077,
+   "end": 1090,
    "words": 1519
   },
   {
    "num": "XV",
    "title": "St. James the Great",
-   "heading": 1099,
-   "start": 1100,
-   "end": 1135,
+   "heading": 1091,
+   "start": 1092,
+   "end": 1127,
    "words": 3634
   },
   {
    "num": "XVI",
    "title": "St. Philip",
-   "heading": 1136,
-   "start": 1137,
-   "end": 1148,
+   "heading": 1128,
+   "start": 1129,
+   "end": 1140,
    "words": 892
   },
   {
    "num": "XVII",
    "title": "St. Bartholomew",
-   "heading": 1149,
-   "start": 1150,
-   "end": 1153,
+   "heading": 1141,
+   "start": 1142,
+   "end": 1145,
    "words": 510
   },
   {
    "num": "XVIII",
    "title": "St. Thomas",
-   "heading": 1154,
-   "start": 1155,
-   "end": 1173,
+   "heading": 1146,
+   "start": 1147,
+   "end": 1165,
    "words": 1751
   },
   {
    "num": "XIX",
    "title": "St. James Minor",
-   "heading": 1174,
-   "start": 1175,
-   "end": 1181,
+   "heading": 1166,
+   "start": 1167,
+   "end": 1173,
    "words": 659
   },
   {
    "num": "XX",
    "title": "St. Simon Zelotes and St. Jude",
-   "heading": 1182,
-   "start": 1183,
-   "end": 1186,
+   "heading": 1174,
+   "start": 1175,
+   "end": 1178,
    "words": 636
   },
   {
    "num": "XXI",
    "title": "St. Matthias",
-   "heading": 1187,
-   "start": 1188,
-   "end": 1191,
+   "heading": 1179,
+   "start": 1180,
+   "end": 1183,
    "words": 199
   },
   {
    "num": "XXII",
    "title": "Judas Iscariot",
-   "heading": 1192,
-   "start": 1193,
-   "end": 1220,
+   "heading": 1184,
+   "start": 1185,
+   "end": 1212,
    "words": 2026
   },
   {
    "num": "XXIII",
    "title": "The Last Supper",
-   "heading": 1221,
-   "start": 1222,
-   "end": 1293,
+   "heading": 1213,
+   "start": 1214,
+   "end": 1285,
    "words": 6776
   },
   {
    "num": "XXIV",
    "title": "St. Barnabas",
-   "heading": 1294,
-   "start": 1295,
-   "end": 1303,
+   "heading": 1286,
+   "start": 1287,
+   "end": 1295,
    "words": 614
   },
   {
    "num": "XXV",
    "title": "The Doctors of the Church",
-   "heading": 1304,
-   "start": 1305,
-   "end": 1330,
+   "heading": 1296,
+   "start": 1297,
+   "end": 1322,
    "words": 1944
   },
   {
    "num": "XXVI",
    "title": "St. Jerome",
-   "heading": 1331,
-   "start": 1332,
-   "end": 1396,
+   "heading": 1323,
+   "start": 1324,
+   "end": 1388,
    "words": 4969
   },
   {
    "num": "XXVII",
    "title": "St. Ambrose",
-   "heading": 1397,
-   "start": 1398,
-   "end": 1425,
+   "heading": 1389,
+   "start": 1390,
+   "end": 1417,
    "words": 3109
   },
   {
    "num": "XXVIII",
    "title": "St. Augustine",
-   "heading": 1426,
-   "start": 1427,
-   "end": 1457,
+   "heading": 1418,
+   "start": 1419,
+   "end": 1449,
    "words": 2339
   },
   {
    "num": "XXIX",
    "title": "St. Gregory",
-   "heading": 1458,
-   "start": 1459,
-   "end": 1492,
+   "heading": 1450,
+   "start": 1451,
+   "end": 1484,
    "words": 3611
   },
   {
    "num": "XXX",
    "title": "The Four Greek Fathers",
-   "heading": 1493,
-   "start": 1494,
-   "end": 1502,
+   "heading": 1485,
+   "start": 1486,
+   "end": 1494,
    "words": 533
   },
   {
    "num": "XXXI",
    "title": "St. John Chrysostom",
-   "heading": 1503,
-   "start": 1504,
-   "end": 1541,
+   "heading": 1495,
+   "start": 1496,
+   "end": 1533,
    "words": 3481
   },
   {
    "num": "XXXII",
    "title": "St. Basil the Great",
-   "heading": 1542,
-   "start": 1543,
-   "end": 1556,
+   "heading": 1534,
+   "start": 1535,
+   "end": 1548,
    "words": 1342
   },
   {
    "num": "XXXIII",
    "title": "St. Athanasius",
-   "heading": 1557,
-   "start": 1558,
-   "end": 1561,
+   "heading": 1549,
+   "start": 1550,
+   "end": 1553,
    "words": 343
   },
   {
    "num": "XXXIV",
    "title": "St. Gregory Nazianzen",
-   "heading": 1562,
-   "start": 1563,
-   "end": 1569,
+   "heading": 1554,
+   "start": 1555,
+   "end": 1561,
    "words": 957
   },
   {
    "num": "XXXV",
    "title": "St. Cyril",
-   "heading": 1570,
-   "start": 1571,
-   "end": 1574,
+   "heading": 1562,
+   "start": 1563,
+   "end": 1566,
    "words": 229
   },
   {
    "num": "XXXVI",
    "title": "St. Mary Magdalene",
-   "heading": 1575,
-   "start": 1576,
-   "end": 1690,
+   "heading": 1567,
+   "start": 1568,
+   "end": 1682,
    "words": 13225
   },
   {
    "num": "XXXVII",
    "title": "St. Martha",
-   "heading": 1691,
-   "start": 1692,
-   "end": 1708,
+   "heading": 1683,
+   "start": 1684,
+   "end": 1700,
    "words": 1272
   },
   {
    "num": "XXXVIII",
    "title": "St. Mary of Egypt",
-   "heading": 1709,
-   "start": 1710,
-   "end": 1745,
+   "heading": 1701,
+   "start": 1702,
+   "end": 1737,
    "words": 3193
   }
  ],

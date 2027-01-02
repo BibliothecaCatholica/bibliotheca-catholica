@@ -150,7 +150,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
 | pg-62254-r2 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
-| pg-60164-r2 | Fancies Versus Fads | 92% | map | yes | yes | yes |
+| pg-60164-r2 | Fancies Versus Fads | 96% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | map | yes | yes | yes |
 | ia-30081003676057-c1 | Five Types | 0% | map | yes | yes | yes |
 | ia-flowersofthepassionthoughts | Flowers of the Passion | 0% | map | yes | yes | yes |
@@ -159,7 +159,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-64074-r2 | G. F. Watts | 98% | map | yes | yes | yes |
 | ia-gkcasmcbeingcoll0000gkch | G.K.C. as M.C. | 0% | map | yes | yes | yes |
 | ia-generallyspeakin00ches-r2-ocr2-r2 | Generally Speaking | 0% | map | yes | yes | yes |
-| pg-19535-r2 | George Bernard Shaw | 89% | map | yes | yes | yes |
+| pg-19535-r2 | George Bernard Shaw | 97% | map | yes | yes | yes |
 | pg-14706-r2 | Greybeards at Play | 0% | map | yes | yes | yes |
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
@@ -183,7 +183,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-25795-r2 | Lord Kitchener | 96% | map | yes | yes | yes |
 | pg-14021-r2 | Lord of the World | 99% | map | yes | yes | yes |
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
-| pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
+| pg-19094 | Magic: A Fantastic Comedy | 91% | map | yes | yes | yes |
 | pg-1718-r2 | Manalive | 97% | map | yes | yes | yes |
 | ia-manualforinterio00grouiala | Manual for Interior Souls | 0% | map | yes | yes | yes |
 | ia-marymotherofjes00meynuoft | Mary, the Mother of Jesus: An Essay | 0% | map | yes | yes | yes |
@@ -218,7 +218,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-13342-r2 | Robert Browning | 80% | map | yes | yes | yes |
 | pga-0900631 | Robert Louis Stevenson | 96% | map | yes | yes | yes |
 | ia-robertlouisstev00nicogoog | Robert Louis Stevenson (Bookman Booklet) | 0% | map | yes | yes | yes |
-| pg-69581 | Sacred and Legendary Art | 87% | map | yes | yes | yes |
+| pg-69581 | Sacred and Legendary Art | 88% | map | yes | yes | yes |
 | pg-7403-r2 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
 | pg-63084-r2 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | map | yes | yes | yes |
@@ -417,7 +417,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
 | pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | map | yes | yes | yes |
 | ia-a592027600mannuoft | The True Story of the Vatican Council | 0% | map | yes | yes | yes |
-| pg-60057-r2 | The Uses of Diversity | 91% | map | yes | yes | yes |
+| pg-60057-r2 | The Uses of Diversity | 95% | map | yes | yes | yes |
 | pg-18639-r2 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft-ocr2-r3 | The Way of Perfection | 0% | map | yes | yes | yes |
 | pg-12037-r2 | The Wild Knight and Other Poems | 12% | map | yes | yes | yes |
@@ -426,7 +426,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-witwisdomofgkche00ches-c1 | The Wit and Wisdom of G. K. Chesterton | 0% | map | yes | yes | yes |
 | pga-1100451 | The World's Debt to the Catholic Church | 94% | map | yes | yes | yes |
 | pg-77576 | The Writings of the Apostolic Fathers | 64% | map | yes | yes | yes |
-| pg-71159 | Thomas Carlyle (Bookman Booklets) | 93% | map | yes | yes | yes |
+| pg-71159 | Thomas Carlyle (Bookman Booklets) | 92% | map | yes | yes | yes |
 | ia-thetreatiseonpurgatory | Treatise on Purgatory | 0% | map | yes | yes | yes |
 | pg-8092-r2 | Tremendous Trifles | 95% | map | yes | yes | yes |
 | pg-12491-r2 | Twelve Types | 91% | map | yes | yes | yes |
@@ -441,7 +441,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |
 | pg-67639 | William Blake | 72% | map | yes | yes | yes |
 | pga-0900441 | William Cobbett | 97% | map | yes | yes | yes |
-| pg-35115-r2 | Wine, Water, and Song | 7% | map | yes | yes | yes |
+| pg-35115-r2 | Wine, Water, and Song | 4% | map | yes | yes | yes |
 | ia-yearechrists00rickuoft | Ye Are Christ's: Eighty-four Considerations for Boys | 0% | map | yes | yes | yes |
 <!-- edition-status:end -->
 

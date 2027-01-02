@@ -105,7 +105,7 @@
     }
   ],
   "text": "data/texts/ia-onunionwithgod00albeuoft.txt",
-  "sha256": "edab9e5f89e82737431f490e51009a2d9ca03362e1f0600288c9248da7521d75",
+  "sha256": "7f6c2ca92db44c8a5191e3afc624d4ac91189896fd34465a986bb7d89fff95bc",
   "checked": "2026-12-28",
   "readGate": {
     "gate": 0.995,
@@ -202,5 +202,11 @@
     "wordErrorsFound": 2,
     "rate": 0.9981,
     "method": "Ten leaves spread through the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/onunionwithgod00albeuoft.json"
+  },
+  "boardRepairs": {
+    "date": "2027-01-01",
+    "advertCutsApplied": 0,
+    "fullBookChecksApplied": 114,
+    "skipped": 1
   }
 }

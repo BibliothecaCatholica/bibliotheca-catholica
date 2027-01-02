@@ -39,7 +39,8 @@ def main():
         for e in w['editions']:
             if e['id'] == old_id:
                 work, old = w, e
-    assert old and not old.get('retired') and work['editions'][0] is old, old_id + ' is not the live first edition'
+    assert old and not old.get('retired'), old_id + ' is not a live edition'
+    place = work['editions'].index(old)  # normally 0; a work whose first edition is another text keeps that order
     text = Path(a.corrected).read_text(encoding='utf-8')
     start = START if START in text else next((l for l in text.split('\n') if l.startswith('*** START OF THE HOSTED TEXT')), None)  # Gutenberg-derived texts carry this marker instead
     assert start, old_id + ': no start marker'
@@ -74,7 +75,7 @@ def main():
     old['retired'] = {'date': a.date, 'replacedBy': new_id,
                       'reason': 'Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it.'}
     old.pop('editionCredit', None)
-    work['editions'].insert(0, ne)
+    work['editions'].insert(place, ne)
     (ROOT / 'data/library.json').write_text(json.dumps(lib, indent=2, ensure_ascii=False) + '\n')
     for f in SPEC_FILES:
         p = ROOT / f

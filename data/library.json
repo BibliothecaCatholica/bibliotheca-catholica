@@ -2903,8 +2903,29 @@
           "access": "full-text"
         },
         {
+          "id": "ia-stathanasiusonth00athauoft-r4",
+          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891), corrected",
+          "source": "https://archive.org/details/stathanasiusonth00athauoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Archibald Robertson"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Athanasius on the incarnation",
+          "text": "data/texts/ia-stathanasiusonth00athauoft-r4.txt",
+          "sha256": "71a0645e02c96c5dc0401b60142ac22ea10bf8f735284bc1b11c789a67c31794",
+          "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-stathanasiusonth00athauoft; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-stathanasiusonth00athauoft-r2; 91 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-stathanasiusonth00athauoft-r3. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,237 corrections are logged. The footnotes were rebuilt page by page from the second OCR engine's saved reading and stand as [Note: ...] paragraphs; the advertisement leaf and half-title are left out. The preface, introduction and synopsis were not read word by word. Final sample: no slip in 2,950 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-stathanasiusonth00athauoft-r3/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891) and corrected"
+        },
+        {
           "id": "ia-stathanasiusonth00athauoft-r3",
-          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/stathanasiusonth00athauoft",
           "language": "English",
           "contributors": [
@@ -2921,7 +2942,11 @@
           "text": "data/texts/ia-stathanasiusonth00athauoft-r3.txt",
           "sha256": "d5a598f79778dabaa84d6b8799461b33ea31941c0dcccb1253e5be1d719463e1",
           "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-stathanasiusonth00athauoft; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-stathanasiusonth00athauoft-r2; 91 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-stathanasiusonth00athauoft-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-stathanasiusonth00athauoft",
@@ -2944,7 +2969,7 @@
           "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-stathanasiusonth00athauoft-r3",
+            "replacedBy": "ia-stathanasiusonth00athauoft-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -2970,7 +2995,7 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891) and corrected",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-stathanasiusonth00athauoft-r3",
+            "replacedBy": "ia-stathanasiusonth00athauoft-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12084,8 +12109,24 @@
       "date": "1921",
       "editions": [
         {
+          "id": "ia-dli-ernet-476361-essays-r2",
+          "label": "Bibliotheca Catholica edition (1921 text, 1949 Dent reprint scan), corrected",
+          "source": "https://archive.org/details/dli.ernet.476361",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1921; scanned copy is the 1949 Dent reprint of the same 1921 text.",
+          "checked": "2027-01-02",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the J. M. Dent reprint (first published 1921, last reprinted 1949; London: J. M. Dent & Sons Ltd.; New York: E. P. Dutton & Co. Inc.). Read rate 99.91% (118,848 words, 111 unread words kept as printed). Context: von Hügel was a friend of figures in the Modernist controversy but was never censured, and he submitted this book to the judgment of the Catholic Church. Essay 5, \"The Apocalyptic Element in the Teaching of Jesus\", reflects the biblical criticism of his day and is best read alongside the Church's later teaching on Scripture. Corrected edition (2027-01-02): replaces ia-dli-ernet-476361-essays. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 5,982 corrections are logged, most of them punctuation. The half-title, the list of the author's books and the printer's imprint are left out; the footnotes stand as [Note: ...] paragraphs. Final sample: no slip in about 3,790 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-dli-ernet-476361-essays/.",
+          "sourceTitle": "Essays and Addresses on the Philosophy of Religion (First Series)",
+          "access": "full-text",
+          "text": "data/texts/ia-dli-ernet-476361-essays-r2.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "d47d28dc182d79af67407c3d5bbc2484117628fde88f9dab64cfab2d00342365",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: J. M. Dent & Sons; New York: E. P. Dutton, reprint of the 1921 text, last reprinted 1949) and corrected"
+        },
+        {
           "id": "ia-dli-ernet-476361-essays",
-          "label": "Bibliotheca Catholica edition (1921 text, 1949 Dent reprint scan)",
+          "label": "Bibliotheca Catholica edition (1921 text, 1949 Dent reprint scan) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dli.ernet.476361",
           "language": "English",
           "contributors": [],
@@ -12097,7 +12138,11 @@
           "text": "data/texts/ia-dli-ernet-476361-essays.txt",
           "rightsBasis": "pd-date",
           "sha256": "ba8372dd78d4fb8ba66a73db85a793fbf9911e6712f143ae84b444ac55a57428",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: J. M. Dent & Sons; New York: E. P. Dutton, reprint of the 1921 text, last reprinted 1949)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-dli-ernet-476361-essays-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "fp-20241220",
@@ -12116,7 +12161,7 @@
           "rightsBasis": "pd-date",
           "retired": {
             "date": "2026-12-22",
-            "replacedBy": "ia-dli-ernet-476361-essays",
+            "replacedBy": "ia-dli-ernet-476361-essays-r2",
             "reason": "Replaced by the Bibliotheca Catholica scan transcription of the 1921 text (1949 Dent reprint scan). Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12986,8 +13031,25 @@
       "date": "1944",
       "editions": [
         {
+          "id": "ia-moldersofmedieva00cass-r2",
+          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1944), corrected",
+          "source": "https://archive.org/details/moldersofmedieva00cass",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1944. Transcribed by Bibliotheca Catholica from the scan: running heads and page numbers removed, footnotes placed after their paragraphs, 79 lines corrected against the page images; the record doesn't say who read them (the title and copyright pages, the contents rebuilt line by line, the chapter drop capitals, the small-capital section headings, and misreadings), 3 headings kept that the layout rules took for running heads, and 18 lines of scanning noise and printed rules dropped, 38 names and words checked against the images, and 118 paragraphs that keep a word the OCR could not read (99.59% of words read). The bibliography (pages 181 to 188) and the index (pages 189 to 194) are left out; see the scan. Not a manual proofread. Public domain in the USA because its copyright was not renewed. Corrected edition (2027-01-02): replaces ia-moldersofmedieva00cass. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,023 corrections are logged. The printed footnotes stand as [Note: ...] paragraphs, numbered by chapter as printed. Final sample: no slip in 2,443 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-moldersofmedieva00cass/.",
+          "rightsBasis": "pd-nonrenewal",
+          "rightsEvidence": "First published in St. Louis by B. Herder Book Co., 1944 (copyright page: Copyright 1944; Printed in U.S.A.). No renewal was found in the Stanford Copyright Renewal Database or in NYPL's renewal data (checked 2026-11-16); HathiTrust rights code pdus. Imprint names St. Louis and B. Herder's London office (33 Queen Square); the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)); reading approved with PR #53.",
+          "sourceTitle": "Molders of the Medieval Mind",
+          "text": "data/texts/ia-moldersofmedieva00cass-r2.txt",
+          "sha256": "22f7ea9895586cda0b7d9261234c566689adc916e473cbce7570137bf60ac500",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (St. Louis: B. Herder Book Co., 1944) and corrected"
+        },
+        {
           "id": "ia-moldersofmedieva00cass",
-          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1944)",
+          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1944) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/moldersofmedieva00cass",
           "language": "English",
           "contributors": [],
@@ -13000,7 +13062,11 @@
           "sourceTitle": "Molders of the Medieval Mind",
           "text": "data/texts/ia-moldersofmedieva00cass.txt",
           "sha256": "adc1e8cf134ab28519cb2bdbd591caa8f44495b08182b93df7b62679b0ab8df9",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (St. Louis: B. Herder Book Co., 1944)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-moldersofmedieva00cass-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13847,8 +13913,29 @@
       "date": "1566",
       "editions": [
         {
-          "id": "ia-thecatechismofth00donouoft-r2",
+          "id": "ia-thecatechismofth00donouoft-r3",
           "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829), corrected",
+          "source": "https://archive.org/details/thecatechismofth00donouoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Donovan, J., professor at the Royal College, Maynooth"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by the Rev. J. Donovan, professor at the Royal College, Maynooth (Baltimore: Lucas Brothers). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Lucas Brothers (Baltimore), the Internet Archive catalogue gives 1829): running heads and page numbers removed, 316 hand fixes against the page images (stray marks and ornament debris from the OCR), 23 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 765 lines and a third (Unlimited-OCR-2) that supplied 1558 lines where each read more words. 203,871 words, 99.54% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, which are many and full of abbreviated Latin authorities, are kept as [Note: ...] paragraphs and are the least certain part of the text. Not a manual proofread. The Latin Praxis Catechismi (leaves 394 to 405, pages 389 to 400) and the general index (leaves 406 to 418, pages 401 to 413) are left out of the transcription. Corrected edition (2026-12-23): replaces ia-thecatechismofth00donouoft; 37 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-thecatechismofth00donouoft-r2. The text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,343 corrections are logged (the corrections inside the rebuilt footnotes are logged as one row). The footnotes stand as [Note: ...] paragraphs; the side-notes, the Praxis Catechismi and the general index are left out. This scan lacks printed pages 336 and 337 (it photographs pages 338 and 339 twice); their text is supplied from the Internet Archive's reading of another scan of the same plates (catechismofcounc00cathuoft), checked against that scan's page images, 51 corrections logged. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-thecatechismofth00donouoft-r2/.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The catechism of the Council of Trent",
+          "text": "data/texts/ia-thecatechismofth00donouoft-r3.txt",
+          "sha256": "70c7f9912c05c1f4e60f7dbcf7456d4ecf66096d4cf94fb698d9630e5b30169e",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829) and corrected"
+        },
+        {
+          "id": "ia-thecatechismofth00donouoft-r2",
+          "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thecatechismofth00donouoft",
           "language": "English",
           "contributors": [
@@ -13865,7 +13952,11 @@
           "sourceTitle": "The catechism of the Council of Trent",
           "text": "data/texts/ia-thecatechismofth00donouoft-r2.txt",
           "sha256": "80f527f856ffbf290f6f0885b0ffe0d2dff989cb4697db28eb19b64efd94c51e",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-thecatechismofth00donouoft-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-thecatechismofth00donouoft",
@@ -13888,7 +13979,7 @@
           "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-thecatechismofth00donouoft-r2",
+            "replacedBy": "ia-thecatechismofth00donouoft-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -14888,8 +14979,24 @@
       "date": "1912",
       "editions": [
         {
-          "id": "ia-friendshipofchri00bens-nb-r2",
+          "id": "ia-friendshipofchri00bens-nb-r3",
           "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1914), corrected",
+          "source": "https://archive.org/details/friendshipofchri00bens",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2027-01-02",
+          "note": "First published 1912 (the scanned printing is of 1914). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 39 OCR confusions repaired, and 29 paragraphs that keep a word the OCR could not read (99.90% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-friendshipofchri00bens-nb; 18 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-friendshipofchri00bens-nb-r2. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,061 corrections are logged. Library stamps, the list of the author's books and the end catalogue are left out; the printed footnotes stand as [Note: ...] paragraphs. Final sample: no slip in 2,650 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-friendshipofchri00bens-nb-r2/.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Friendship of Christ",
+          "text": "data/texts/ia-friendshipofchri00bens-nb-r3.txt",
+          "sha256": "cc2ee525ce9eb0d45e96d33ef55378bd4b275369c4ed1e9131eac16f71805315",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: Longmans, Green, and Co., 1914) and corrected"
+        },
+        {
+          "id": "ia-friendshipofchri00bens-nb-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1914), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/friendshipofchri00bens",
           "language": "English",
           "contributors": [],
@@ -14901,7 +15008,11 @@
           "sourceTitle": "The Friendship of Christ",
           "text": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
           "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: Longmans, Green, and Co., 1914) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-friendshipofchri00bens-nb-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-friendshipofchri00bens-nb",
@@ -14919,7 +15030,7 @@
           "sha256": "307ce089f8be0a4077b147e4192f1e8f4d23dd827f7ff455aa7463a734aa2c8f",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-friendshipofchri00bens-nb-r2",
+            "replacedBy": "ia-friendshipofchri00bens-nb-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15202,8 +15313,24 @@
       "date": "1589",
       "editions": [
         {
+          "id": "ia-thespiritualcombat-nb-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875) (second reading), corrected",
+          "source": "https://archive.org/details/TheSpiritualCombat",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2027-01-02",
+          "note": "First published 1875 (the scanned printing is of 1875). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 175 OCR confusions repaired, and 92 paragraphs that keep a word the OCR could not read (99.81% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-thespiritualcombat-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2027-01-02): replaces ia-thespiritualcombat-nb-ocr2. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,312 corrections are logged. Library stamps, the half-title, the printer's imprint and the end advertisements are left out. Printed page 108 is almost destroyed in this scan; its text agrees word for word with the Internet Archive's reading of another scan of the same printing (spiritualcombat02scupgoog). Final sample: no slip in 2,200 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-thespiritualcombat-nb-ocr2/.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Spiritual Combat",
+          "text": "data/texts/ia-thespiritualcombat-nb-ocr2-r2.txt",
+          "sha256": "d3ed6be2b0b6111b7305de2de740889976a75571d1fe21cca455e5f483f08305",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1875) and corrected"
+        },
+        {
           "id": "ia-thespiritualcombat-nb-ocr2",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875) (second reading)",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/TheSpiritualCombat",
           "language": "English",
           "contributors": [],
@@ -15215,7 +15342,11 @@
           "sourceTitle": "The Spiritual Combat",
           "text": "data/texts/ia-thespiritualcombat-nb-ocr2.txt",
           "sha256": "49a0ec1098bde5267f7abef41a4ac146f1d80bee73315d0ff359bdb2303803a4",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1875)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-thespiritualcombat-nb-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-thespiritualcombat-nb",
@@ -15233,7 +15364,7 @@
           "sha256": "2a466bebec83f7f44be88e6cfa35ec81a7d999b03177eb2d3923167678c6c784",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-thespiritualcombat-nb-ocr2",
+            "replacedBy": "ia-thespiritualcombat-nb-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15252,8 +15383,24 @@
       "date": "1913",
       "editions": [
         {
+          "id": "ia-minorworksofstte00tere-nb-r4",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected",
+          "source": "https://archive.org/details/minorworksofstte00tere",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2027-01-02",
+          "note": "First published 1913 (the scanned printing is of 1913). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 40 OCR confusions repaired, and 72 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-minorworksofstte00tere-nb; 7 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-minorworksofstte00tere-nb-r2; 14 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-minorworksofstte00tere-nb-r3. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,482 corrections are logged. The poems are set one line to a printed line. Some paragraph breaks between numbered sections may still be missing. Final sample: 1 slip in 2,323 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-minorworksofstte00tere-nb-r3/.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Minor Works of St. Teresa",
+          "text": "data/texts/ia-minorworksofstte00tere-nb-r4.txt",
+          "sha256": "e736a1bccd8b9852124fbef85b2bf6f966f8d9f203d80f739c27836c4519e84f",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected"
+        },
+        {
           "id": "ia-minorworksofstte00tere-nb-r3",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/minorworksofstte00tere",
           "language": "English",
           "contributors": [],
@@ -15265,7 +15412,11 @@
           "sourceTitle": "The Minor Works of St. Teresa",
           "text": "data/texts/ia-minorworksofstte00tere-nb-r3.txt",
           "sha256": "156cb9732b218eea882a930e35089fb5ca05c010e769016852dfef4c2281aefd",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-minorworksofstte00tere-nb-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-minorworksofstte00tere-nb-r2",
@@ -15283,7 +15434,7 @@
           "sha256": "f2e2bbdb5ee5ccbdcf7fbb367007311e98eb9171dc3b0f40555a1133fd032eb5",
           "retired": {
             "date": "2026-12-25",
-            "replacedBy": "ia-minorworksofstte00tere-nb-r3",
+            "replacedBy": "ia-minorworksofstte00tere-nb-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -15303,7 +15454,7 @@
           "sha256": "5e45740234c26b5c769461e57b1c922f682c4d0333a82ecc54b0892b3673b16f",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-minorworksofstte00tere-nb-r3",
+            "replacedBy": "ia-minorworksofstte00tere-nb-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15563,8 +15714,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-explanationofbal00kink-r4",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected",
+          "source": "https://archive.org/details/explanationofbal00kink",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "An explanation of the Baltimore catechism of Christian doctrine : for the use of Sunday-school teachers and advanced classes",
+          "text": "data/texts/ia-explanationofbal00kink-r4.txt",
+          "sha256": "bb4b7a282a14eeda669a74b7dcc8fd75747a40d8f5f1d9a9b608c58cf705eca7",
+          "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-30): replaces ia-explanationofbal00kink-r2; 1347 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-explanationofbal00kink-r3. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,610 corrections are logged. The library stamp and shelf marks are left out; the asterisks before question numbers are the printed ones. Final sample: no slip in 3,413 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-explanationofbal00kink-r2/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921) and corrected"
+        },
+        {
           "id": "ia-explanationofbal00kink-r3",
-          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/explanationofbal00kink",
           "language": "English",
           "contributors": [],
@@ -15576,7 +15743,11 @@
           "text": "data/texts/ia-explanationofbal00kink-r3.txt",
           "sha256": "8e90697dc4a372e62e265fac7044c0af04c79fefd7f9de62290bf120bacb1285",
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-30): replaces ia-explanationofbal00kink-r2; 1347 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921) and corrected and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-explanationofbal00kink-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-explanationofbal00kink-r2",
@@ -15594,7 +15765,7 @@
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "retired": {
             "date": "2026-12-30",
-            "replacedBy": "ia-explanationofbal00kink-r3",
+            "replacedBy": "ia-explanationofbal00kink-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -15614,7 +15785,7 @@
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-explanationofbal00kink-r3",
+            "replacedBy": "ia-explanationofbal00kink-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15668,8 +15839,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-lifesaintfranci02bonagoog-r2",
+          "label": "Transcription of the Internet Archive scan (London: J. M. Dent, 1904), corrected",
+          "source": "https://archive.org/details/lifesaintfranci02bonagoog",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of Saint Francis",
+          "text": "data/texts/ia-lifesaintfranci02bonagoog-r2.txt",
+          "sha256": "395b96d4e8b5d6c22e0e9cc1857bf2e03374d96d88283fcbf3adf3fea28d4d73",
+          "note": "First written 1263; the Temple Classics volume, London: J. M. Dent and Co., 1904, published under the auspices of the International Society of Franciscan Studies (British Branch). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,793 words, 99.81% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-lifesaintfranci02bonagoog. The earlier text had the printed margin notes woven into its sentences, so the text was rebuilt from the second OCR engine's saved reading with the margin notes and the contents pages left out, and then checked against the page images; 466 corrections are logged, among them 53 old spellings the engine had modernised, put back as printed. Translated by E. Gurney Salter (Temple Classics, J. M. Dent, 1904). Final sample: 1 slip in 2,542 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-lifesaintfranci02bonagoog/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Bonaventure, The Life of Saint Francis (London: J. M. Dent, 1904) and corrected"
+        },
+        {
           "id": "ia-lifesaintfranci02bonagoog",
-          "label": "Transcription of the Internet Archive scan (London: J. M. Dent, 1904)",
+          "label": "Transcription of the Internet Archive scan (London: J. M. Dent, 1904) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/lifesaintfranci02bonagoog",
           "language": "English",
           "contributors": [],
@@ -15681,7 +15868,11 @@
           "text": "data/texts/ia-lifesaintfranci02bonagoog.txt",
           "sha256": "b376ab1c89848d955b3533439b6d23f22574d157c6060c97dc88e3f88f73ea49",
           "note": "First written 1263; the Temple Classics volume, London: J. M. Dent and Co., 1904, published under the auspices of the International Society of Franciscan Studies (British Branch). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,793 words, 99.81% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Bonaventure, The Life of Saint Francis (London: J. M. Dent, 1904)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-lifesaintfranci02bonagoog-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -15817,8 +16008,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-a6788682p103thomuoft-r2",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected",
+          "source": "https://archive.org/details/a6788682p103thomuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the works of the fathers (Vol. III, Part I: St. Luke)",
+          "text": "data/texts/ia-a6788682p103thomuoft-r2.txt",
+          "sha256": "ee50392d9049b59dc46094bb3598d9a30acba54bf0c553d5e74ff572acd2e0b6",
+          "note": "First compiled about 1264; the Oxford translation, Vol. III, Part I: Luke, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 155,123 words, 99.85% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-a6788682p103thomuoft. The text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,955 corrections are logged. The printed footnotes stand as [Note: ...] paragraphs. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-a6788682p103thomuoft/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (Oxford: John Henry Parker, 1843) and corrected"
+        },
+        {
           "id": "ia-a6788682p103thomuoft",
-          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843)",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/a6788682p103thomuoft",
           "language": "English",
           "contributors": [],
@@ -15830,7 +16037,11 @@
           "text": "data/texts/ia-a6788682p103thomuoft.txt",
           "sha256": "5aa14e1c019fa71eb2a5cee0cc282df2d3296a16745392391d884e4e2ed43261",
           "note": "First compiled about 1264; the Oxford translation, Vol. III, Part I: Luke, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 155,123 words, 99.85% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (Oxford: John Henry Parker, 1843)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-a6788682p103thomuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -15877,8 +16088,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-p1catenaaureacomme04thom-r2",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845), corrected",
+          "source": "https://archive.org/details/p1catenaaureacomme04thom",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part I: St. John)",
+          "text": "data/texts/ia-p1catenaaureacomme04thom-r2.txt",
+          "sha256": "4bbf1dc41ae1a16dedda0a1cdb537a8a0b7bf09ee4971a4fa2c74b9c763c7e32",
+          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part I: John, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 151,972 words, 99.85% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-p1catenaaureacomme04thom. The text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 3,202 corrections are logged, 240 of them script changes whose method was not recorded. Body lines the rebuild had dropped beside margin references were restored from the page. The printed footnotes stand as [Note: ...] paragraphs. Final sample: about 2 slips per 1,000 words before they were fixed. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-p1catenaaureacomme04thom/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (Oxford: John Henry Parker, 1845) and corrected"
+        },
+        {
           "id": "ia-p1catenaaureacomme04thom",
-          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845)",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/p1catenaaureacomme04thom",
           "language": "English",
           "contributors": [],
@@ -15890,7 +16117,11 @@
           "text": "data/texts/ia-p1catenaaureacomme04thom.txt",
           "sha256": "4bb7e833ce32d07606159479bca7cba2eb37150eacacb240e608b3ed37ecc481",
           "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part I: John, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 151,972 words, 99.85% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (Oxford: John Henry Parker, 1845)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-p1catenaaureacomme04thom-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -15997,8 +16228,24 @@
       "added": "2026-12-21",
       "editions": [
         {
-          "id": "ia-onchristiandoctr00augu-r2",
+          "id": "ia-onchristiandoctr00augu-r3",
           "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), corrected",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian doctrine ; The enchiridion",
+          "text": "data/texts/ia-onchristiandoctr00augu-r3.txt",
+          "sha256": "1eaacf1b7fe3e3301bd4772937484fb1fe006ffa78198e4491b7aed294fdf877",
+          "note": "The Enchiridion of Augustine, addressed to Laurentius, being a treatise on faith, hope, and love; Edinburgh: T. & T. Clark, 1873. The scan's catalogue title also names On Christian Doctrine, but the transcription holds the Enchiridion only. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 35,699 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-onchristiandoctr00augu; 124 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-onchristiandoctr00augu-r2. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,391 corrections are logged. 241 footnote calls are restored as [n], and the footnotes, which had been scattered through the prose as fragments, stand as one [Note: ...] paragraph for each printed page, taken from the second OCR engine's saved reading and checked against the foot of every page. Final sample: 1 slip in 4,225 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-onchristiandoctr00augu-r2/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, The Enchiridion (Edinburgh: T. & T. Clark, 1873) and corrected"
+        },
+        {
+          "id": "ia-onchristiandoctr00augu-r2",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onchristiandoctr00augu",
           "language": "English",
           "contributors": [],
@@ -16010,7 +16257,11 @@
           "text": "data/texts/ia-onchristiandoctr00augu-r2.txt",
           "sha256": "5a5cc5f05e3d06fac338ab3826b10378c9c9153b85b001feb3d59b303d7d93b5",
           "note": "The Enchiridion of Augustine, addressed to Laurentius, being a treatise on faith, hope, and love; Edinburgh: T. & T. Clark, 1873. The scan's catalogue title also names On Christian Doctrine, but the transcription holds the Enchiridion only. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 35,699 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-onchristiandoctr00augu; 124 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, The Enchiridion (Edinburgh: T. & T. Clark, 1873) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-onchristiandoctr00augu-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-onchristiandoctr00augu",
@@ -16028,7 +16279,7 @@
           "note": "The Enchiridion of Augustine, addressed to Laurentius, being a treatise on faith, hope, and love; Edinburgh: T. & T. Clark, 1873. The scan's catalogue title also names On Christian Doctrine, but the transcription holds the Enchiridion only. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 35,699 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-onchristiandoctr00augu-r2",
+            "replacedBy": "ia-onchristiandoctr00augu-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16047,8 +16298,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-onholyvirginity00ambr-nb3-r4",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected",
+          "source": "https://archive.org/details/onholyvirginity00ambr",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "Albany J. Christie (account of the life of St. Ambrose)"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "ON HOLY VIRGINITY",
+          "text": "data/texts/ia-onholyvirginity00ambr-nb3-r4.txt",
+          "sha256": "dbd6d0ef34133a9f3c889ad447e636c3065099739099331ec93247b92df5ed3a",
+          "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-onholyvirginity00ambr-nb3-r2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-onholyvirginity00ambr-nb3-r3. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 961 corrections are logged. The printed footnotes are lettered and written [a]; they stand as [Note: ...] paragraphs. Final sample: 1 layout slip in 2,704 words, since set right. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-onholyvirginity00ambr-nb3-r3/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected"
+        },
+        {
           "id": "ia-onholyvirginity00ambr-nb3-r3",
-          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onholyvirginity00ambr",
           "language": "English",
           "contributors": [
@@ -16065,7 +16337,11 @@
           "text": "data/texts/ia-onholyvirginity00ambr-nb3-r3.txt",
           "sha256": "b828f978bfa3ff449fb54bfc27bfc3feaa606a24ade73c5b1fda84a7e093bb00",
           "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-onholyvirginity00ambr-nb3-r2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-onholyvirginity00ambr-nb3-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-onholyvirginity00ambr-nb3-r2",
@@ -16088,7 +16364,7 @@
           "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "retired": {
             "date": "2026-12-25",
-            "replacedBy": "ia-onholyvirginity00ambr-nb3-r3",
+            "replacedBy": "ia-onholyvirginity00ambr-nb3-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -16113,7 +16389,7 @@
           "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-onholyvirginity00ambr-nb3-r3",
+            "replacedBy": "ia-onholyvirginity00ambr-nb3-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16443,8 +16719,24 @@
       "added": "2026-12-21",
       "editions": [
         {
-          "id": "ia-divineeuchariste00eyma-r2",
+          "id": "ia-divineeuchariste00eyma-r3",
           "label": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912), corrected",
+          "source": "https://archive.org/details/divineeuchariste00eyma",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The divine eucharist : extracts from the writings and sermons of Pierre-Julien Eymard",
+          "text": "data/texts/ia-divineeuchariste00eyma-r3.txt",
+          "sha256": "6becdf25a242f42153c1897e7c86b90de9a75a9246798b24e0038e9c30b7ad20",
+          "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Pierre-Julien Eymard, from the sixth French edition; New York: Fathers of the Blessed Sacrament. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 121,287 words, 99.90% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-divineeuchariste00eyma; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-divineeuchariste00eyma-r2. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 3,509 corrections are logged, among them about 140 paragraph breaks restored. Running heads and ornaments are left out. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-divineeuchariste00eyma-r2/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Peter Julian Eymard, The Divine Eucharist (New York: Fathers of the Blessed Sacrament, 1912; the title page has no year, and the imprimatur is dated January 4, 1912) and corrected"
+        },
+        {
+          "id": "ia-divineeuchariste00eyma-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/divineeuchariste00eyma",
           "language": "English",
           "contributors": [],
@@ -16456,7 +16748,11 @@
           "text": "data/texts/ia-divineeuchariste00eyma-r2.txt",
           "sha256": "f1bcbc100b73615d0e4db2abd772e578cb1176e00b34165e6044147ed0991eef",
           "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Pierre-Julien Eymard, from the sixth French edition; New York: Fathers of the Blessed Sacrament. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 121,287 words, 99.90% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-divineeuchariste00eyma; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Peter Julian Eymard, The Divine Eucharist (New York: Fathers of the Blessed Sacrament, 1912; the title page has no year, and the imprimatur is dated January 4, 1912) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-divineeuchariste00eyma-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-divineeuchariste00eyma",
@@ -16474,7 +16770,7 @@
           "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Pierre-Julien Eymard, from the sixth French edition; New York: Fathers of the Blessed Sacrament. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 121,287 words, 99.90% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-divineeuchariste00eyma-r2",
+            "replacedBy": "ia-divineeuchariste00eyma-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16493,8 +16789,24 @@
       "added": "2026-12-21",
       "editions": [
         {
-          "id": "ia-sevenwordsspoken00bell-r2",
+          "id": "ia-sevenwordsspoken00bell-r3",
           "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877), corrected",
+          "source": "https://archive.org/details/sevenwordsspoken00bell",
+          "language": "English",
+          "contributors": [],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Seven Words Spoken by Christ on the Cross",
+          "text": "data/texts/ia-sevenwordsspoken00bell-r3.txt",
+          "sha256": "a1dc539781dbaa6c908dd794e7b7c9296c88617a0e97485d131fdc367f601ea4",
+          "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. London: Burns and Oates, 1877 (printed by James Stanley, Roehampton). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,126 words, 99.86% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-sevenwordsspoken00bell; 82 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-sevenwordsspoken00bell-r2. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,746 corrections are logged. The printed footnotes stand as [Note: ...] paragraphs with their printed symbols; three turned letters of the printing (leaves 43, 45, 95) are set right and logged, other printer's spellings are kept. Final sample: 1 slip in 3,417 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-sevenwordsspoken00bell-r2/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Robert Bellarmine, The Seven Words Spoken by Christ on the Cross (London: Burns and Oates, 1877) and corrected"
+        },
+        {
+          "id": "ia-sevenwordsspoken00bell-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/sevenwordsspoken00bell",
           "language": "English",
           "contributors": [],
@@ -16506,7 +16818,11 @@
           "text": "data/texts/ia-sevenwordsspoken00bell-r2.txt",
           "sha256": "d702bff9fa21d483232bd99589f7124038af41847327d90b533ee52eea1e8ff0",
           "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. London: Burns and Oates, 1877 (printed by James Stanley, Roehampton). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,126 words, 99.86% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-sevenwordsspoken00bell; 82 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Robert Bellarmine, The Seven Words Spoken by Christ on the Cross (London: Burns and Oates, 1877) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-sevenwordsspoken00bell-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-sevenwordsspoken00bell",
@@ -16524,7 +16840,7 @@
           "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. London: Burns and Oates, 1877 (printed by James Stanley, Roehampton). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,126 words, 99.86% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-sevenwordsspoken00bell-r2",
+            "replacedBy": "ia-sevenwordsspoken00bell-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16603,8 +16919,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-theartofthinking00balmuoft-r2",
+          "label": "Transcription of the Internet Archive scan (Dublin: M. H. Gill and Son, 1882), corrected",
+          "source": "https://archive.org/details/theartofthinking00balmuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "William McDonald"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Art of Thinking Well",
+          "text": "data/texts/ia-theartofthinking00balmuoft-r2.txt",
+          "sha256": "7c2c43625f70de1dc852110e86742a8eb734dd7b37bed567dfcabd0cf6d83fd1",
+          "note": "Redeemer Library, Windsor, translated by William McDonald, preceded by a life of Balmes; Dublin: M. H. Gill and Son, 1882. The scan ends on page 389, partway through the Notes, with a library label covering the page; this text ends with chapter XXII (page 376), the last chapter, and leaves the incomplete Notes out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 99,003 words, 99.64% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-theartofthinking00balmuoft. The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,584 corrections are logged, most of them punctuation and paragraph breaks. The library stamp, duplicate half-titles and the printer's imprint are left out. The Life of the author and the end Notes were outside the final sample. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-theartofthinking00balmuoft/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Jaime Balmes, The Art of Thinking Well, translated by William McDonald (Dublin: M. H. Gill and Son, 1882) and corrected"
+        },
+        {
           "id": "ia-theartofthinking00balmuoft",
-          "label": "Transcription of the Internet Archive scan (Dublin: M. H. Gill and Son, 1882)",
+          "label": "Transcription of the Internet Archive scan (Dublin: M. H. Gill and Son, 1882) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/theartofthinking00balmuoft",
           "language": "English",
           "contributors": [
@@ -16621,7 +16958,11 @@
           "text": "data/texts/ia-theartofthinking00balmuoft.txt",
           "sha256": "3cd11416db71577942ccc50f5e6330f47097ded50ea4679e1551eb4c182beee1",
           "note": "Redeemer Library, Windsor, translated by William McDonald, preceded by a life of Balmes; Dublin: M. H. Gill and Son, 1882. The scan ends on page 389, partway through the Notes, with a library label covering the page; this text ends with chapter XXII (page 376), the last chapter, and leaves the incomplete Notes out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 99,003 words, 99.64% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Jaime Balmes, The Art of Thinking Well, translated by William McDonald (Dublin: M. H. Gill and Son, 1882)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-theartofthinking00balmuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

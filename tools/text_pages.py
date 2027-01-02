@@ -3104,8 +3104,7 @@ WORKS = {
   ]),
  'uses-of-diversity': dict(edition='pg-60057-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='THE USES OF DIVERSITY',
-
-  end_before='Transcriber’s Notes:',
+  end_before='PRINTED BY\n  MORRISON AND GIBB LTD.\n       EDINBURGH',
   parts=[
    ('01-on-seriousness', 'I', 'On Seriousness', 'On Seriousness ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I do not like seriousness. I think it', 'Neither knows how to love it.'),
    ('02-lamp-posts', 'II', 'Lamp-Posts', 'Lamp-Posts ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'In contemplating some common object of the modern', 'against the dragon of the sky.'),
@@ -3141,11 +3140,11 @@ WORKS = {
    ('32-george-wyndham', 'XXXII', 'George Wyndham', 'George Wyndham ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I believe more and more that there are', 'that were wings upon the wind.'),
    ('33-four-stupidities', 'XXXIII', 'Four Stupidities', 'Four Stupidities ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I have just seen a newspaper paragraph which,', 'they fill the bottle with water.'),
    ('34-on-historical-novels', 'XXXIV', 'On Historical Novels', 'On Historical Novels ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'It is very easy, of course, to smile', 'might even read a little history.'),
-   ('35-on-monsters', 'XXXV', 'On Monsters', 'On Monsters ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I once saw in the newspapers this paragraph,', '*       *       *       *       *'),
+   ('35-on-monsters', 'XXXV', 'On Monsters', 'On Monsters ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I once saw in the newspapers this paragraph,', 'that he certainly will not work.'),
   ]),
  'fancies-versus-fads': dict(edition='pg-60164-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='PRINTED IN GREAT BRITAIN',
-
+  end_before='_Printed in Great Britain by_ Butler & Tanner Ltd., _Frome and London_',
   divisions=['CONTENTS', 'PAGE', 'INTRODUCTION                                                           v', 'THE ROMANCE OF RHYME                                                   1', 'HAMLET AND THE PSYCHO-ANALYST                                         20', 'THE MEANING OF MOCK TURKEY                                            35', 'SHAKESPEARE AND THE LEGAL LADY                                        46', 'ON BEING AN OLD BEAN                                                  55', 'THE FEAR OF THE FILM                                                  61', 'WINGS AND THE HOUSEMAID                                               68', 'THE SLAVERY OF FREE VERSE                                             74', 'PROHIBITION AND THE PRESS                                             80', 'THE MERCY OF MR. ARNOLD BENNETT                                       86', 'A DEFENCE OF DRAMATIC UNITIES                                         93', 'THE BOREDOM OF BUTTERFLIES                                            99', 'THE TERROR OF A TOY                                                  105', 'FALSE THEORY AND THE THEATRE                                         111', 'THE SECRET SOCIETY OF MANKIND                                        117', 'THE SENTIMENTALISM OF DIVORCE                                        124', 'STREET CRIES AND STRETCHING THE LAW                                  130', 'THE REVOLT OF THE SPOILT CHILD                                       136', 'THE INNOCENCE OF THE CRIMINAL                                        142', 'THE PRUDERY OF THE FEMINISTS                                         149', 'HOW MAD LAWS ARE MADE                                                155', 'THE PAGODA OF PROGRESS                                               161', 'THE MYTH OF THE “MAYFLOWER”                                          166', 'MUCH TOO MODERN HISTORY                                              173', 'THE EVOLUTION OF SLAVES                                              179', 'IS DARWIN DEAD?                                                      186', 'TURNING INSIDE OUT                                                   193', 'STRIKES AND THE SPIRIT OF WONDER                                     205', 'A NOTE ON OLD NONSENSE                                               212', 'MILTON AND MERRY ENGLAND                                             219', 'FANCIES VERSUS FADS'],
   parts=[
    ('01-introduction', 'Introduction', 'Introduction', 'INTRODUCTION', 'I have strung these things together on a', 'G. K. C.'),
@@ -5458,7 +5457,7 @@ WORKS = {
   ]),
  'wine-water-song': dict(edition='pg-35115-r2', kind='ch', noun='Poem', nouns='Poems',
   start_after='WINE, WATER, AND SONG',
-
+  end_before='Printed in Great Britain by\n  UNWIN BROTHERS, LIMITED, PRINTERS, WOKING AND LONDON',
   parts=[
    ('01-the-englishman', 'I', 'The Englishman', 'The Englishman', 'St. George he was for England, And before', 'give him nuts Unless you give him wine.'),
    ('02-wine-and-water', 'II', 'Wine and Water', 'Wine and Water', 'Old Noah he had an ostrich farm and', "goes if it doesn't get into the wine."),
@@ -5996,7 +5995,6 @@ WORKS = {
   ]),
  'discourses-to-mixed-congregations': dict(edition='ia-discoursesaddres00newm-nb-r3', kind='ch', noun='Discourse', nouns='Discourses',
   start_after='Page 130, line I, for " if we may have grace," read "if we have grace," — 211, — 6, for "hearing through the word of God." read "hearing through the word of Christ."',
-  end_before='LONGMAN, BROWN, GREEN, AND LONGMANS.',
   parts=[
    ('01-the-salvation-of-the-hearer-the-motive-of-the-prea', 'I', 'The Salvation of the Hearer the Motive of the Preacher', ('DISCOURSE I.', 'THE SALVATION OF THE HEARER THE MOTIVE', 'OF THE PREACHER.'), 'WHEN a body of men come into a', 'any other than the faith which we preach.'),
    ('02-neglect-of-divine-calls-and-warnings', 'II', 'Neglect of Divine Calls and Warnings', ('DISCOURSE II.', 'NEGLECT OF DIVINE CALLS AND WARNINGS.'), 'No one sins without making some excuse to', 'all the ends of the earth fear Him."'),
@@ -8986,6 +8984,7 @@ WORKS = {
   ]),
  'faber-foot-of-the-cross': dict(edition='ia-a580635100fabeuoft', kind='ch', noun='Part', nouns='Parts',
   start_after='BY A MORE THAN COMMON SORROW.', divisions=['THE FOOT OF THE CROSS.'],
+  end_before='RICHARDSON AND SON, PRINTERS, DERBY.',
   parts=[
    ('01-preface', 'Preface', 'Preface', 'PREFACE.', 'This Treatise was sketched for the', 'EN ET OTT IRIE 25 fey TTI 088.'),
    ('02-chapter-i', 'I', 'Chapter I: The Martyrdom of Mary', {'text': 'CHAPTER I.', 'occurrence': 2}, 'THE MARTYRDOM OF MARY.', 'us to stand beneath the Cross,'),

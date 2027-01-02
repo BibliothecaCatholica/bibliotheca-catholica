@@ -9,9 +9,11 @@ What was done
 - Rows the first pass skipped: 71 applied where the place was identified and viewed on the page (40 of them keep a printed footnote as its own block); 23 held because the footnote wording was not seen on the page.
 - Seven Words (Bellarmine), Athanasius On the Incarnation and The Spiritual Combat are put back to the text before 703 (6 of 40, 1 of 25 and 16 of 25 sampled rows were wrong, and 14 footnotes were deleted). This project already has texts of these three books read twice against every page (research folder readability-2026-12-30 on PR 654); those replace them in a separate PR.
 - Chapter maps (tools/text_pages.py, 32 lines), structure files, Anselm's sentence alignment and one saint-quote position follow the corrected texts.
+- Advert cuts: four printer's colophons that the cuts removed are put back (Faber's Foot of the Cross, Wine Water and Song, The Uses of Diversity, Fancies Versus Fads), each kept outside the last chapter by the chapter map as before; three stray advert lines are removed (Napoleon of Notting Hill, City of God, Newman's Discourses, with a library stamp there).
+- data/library.json is back in the two-space layout used on main, so 703 plus 706 shows only real changes in it. The three Gutenberg texts that lost their CRLF line endings (pg-19094, pg-69581, pg-71159) have them again; their advert cuts stay.
 
 Not done here
-- The EPUB files under downloads/ are not rebuilt: on this branch a local build gives different bytes for all 339 EPUBs, so the ten corrected editions' EPUBs and PDFs must be rebuilt by whoever prepares the merge.
+- The EPUB files under downloads/ are not rebuilt. On this branch a build changes all 339 EPUBs, because PR 703's attribution change adds publisher, edition and source tags (bc:publisher and the like) to every chapter file. That is intended, so one EPUB and PDF rebuild belongs at the very end of the big merge.
 - held.csv lists 32 open places.
 - Rows outside the sample in Anselm (1,527), Dogmatic Canons (815) and the Letters (261) were not all read; their samples showed no wrong row (0 of 40, 0 of 40, 0 of 25).
 

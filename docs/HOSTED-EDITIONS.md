@@ -417,7 +417,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
 | pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | map | yes | yes | yes |
 | ia-a592027600mannuoft | The True Story of the Vatican Council | 0% | map | yes | yes | yes |
-| pg-60057-r2 | The Uses of Diversity | 95% | map | yes | yes | yes |
+| pg-60057-r2 | The Uses of Diversity | 94% | map | yes | yes | yes |
 | pg-18639-r2 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft-ocr2-r3 | The Way of Perfection | 0% | map | yes | yes | yes |
 | pg-12037-r2 | The Wild Knight and Other Poems | 12% | map | yes | yes | yes |

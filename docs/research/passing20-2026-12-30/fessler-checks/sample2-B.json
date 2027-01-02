@@ -1,0 +1,131 @@
+{
+ "leaves": [
+  {
+   "leaf": 114,
+   "printed_words": 368,
+   "word_errors": [
+    {
+     "printed": "Cœnæ (as printed 'Bulla in Cœnæ Domini')",
+     "hosted": "Cen1",
+     "context": "Bulla in Cen1 Domini is the name given to that Papal Bull"
+    }
+   ],
+   "mark_errors": [
+    "body: 'Bull In Cœna Domini.t' dagger footnote marker printed as 't'",
+    "body: 'whole. category' stray period after 'whole' (may be a speck in the scan; printed 'whole category')",
+    "footnote: 'Divina. Disponente' stray period (printed Divina Disponente)",
+    "footnote: 'Like all human penal laws, it has ‘undergone' stray opening quote",
+    "footnote dagger marker before 'Bulla in Coena Domini' dropped, so the dagger note is run into the asterisk note",
+    "body: opening double quote before 'We curse' hosted as two single quotes (‘‘)"
+   ],
+   "layout_notes": [
+    "Page 102 begins mid-footnote: 't. ix. col. 1828. In the same way...' is the continuation of footnote * from the previous page ('* Pii IX. ... Harduin, Acta Concil.'). Hosted has them as two separate [Note:] blocks, with the head ('Pii IX...') placed after the (1.) paragraph and the continuation after the (2.) paragraph, so the footnote is split from its continuation and both sit on this page's body. Dagger note (Bulla in Coena Domini ...) and '* Why this was necessary...' note merged into one [Note:] block; the dagger note's last words ('penalty of ex-') continue on the next page.",
+    "Uncertain, not counted: printed 'Feria V. in Cæna/Cœna Domini' hosted 'Feria V.in Cana Domini' (image letters unclear)."
+   ]
+  },
+  {
+   "leaf": 129,
+   "printed_words": 294,
+   "word_errors": [
+    {
+     "printed": "he",
+     "hosted": "(missing)",
+     "context": "footnote: 'does not mention the record from which [he] drew his information'"
+    }
+   ],
+   "mark_errors": [
+    "'faculty .' hosted 'faculty.' (printed space/speck before period)",
+    "'Dr. )Schulte' stray ')'",
+    "footnote marker '*' printed, hosted '**Prout'",
+    "footnote: 'saluti ‘viderit' stray opening quote before viderit",
+    "footnote: dagger marker printed, hosted as junk 'te r' before 'It should here be noticed' (2 garbled tokens replacing the dagger)",
+    "body: dagger marker after 'obligation.’' dropped"
+   ],
+   "layout_notes": [
+    "Page begins with 'asserts, but only vows' (hosted OK). Footnotes: the asterisk and dagger notes are merged into one [Note:] block in hosted (the dagger note follows 'expedire.’' inline via 'te r'). Preceding two [Note:] blocks on hosted are from the previous page."
+   ]
+  },
+  {
+   "leaf": 138,
+   "printed_words": 201,
+   "word_errors": [
+    {
+     "printed": "&c.",
+     "hosted": "&e.",
+     "context": "deprivation of civil rights, &c. Testimony of this"
+    },
+    {
+     "printed": "II.",
+     "hosted": "IL.",
+     "context": "given by Frederick II., who declares"
+    },
+    {
+     "printed": "or",
+     "hosted": "on",
+     "context": "whether divine, or legal, or accruing to her from contract"
+    }
+   ],
+   "mark_errors": [
+    "'no longer in) force' stray ')' after 'in'"
+   ],
+   "layout_notes": [
+    "No footnotes on this page. Hosted inserts a [Note:] block (footnote from previous page 125) between the 'This Period lasted...' paragraph and 'The Fourth Period' paragraph; it is not on this printed page, so it is misplaced relative to this page's text (belongs to the previous leaf)."
+   ]
+  },
+  {
+   "leaf": 157,
+   "printed_words": 367,
+   "word_errors": [
+    {
+     "printed": "Jus publicum",
+     "hosted": "Yus publicum",
+     "context": "It was a result of the Jus publicum then in force"
+    },
+    {
+     "printed": "FRENCH",
+     "hosted": "FrENcH",
+     "context": "indubitable,—FRENCH TRANSLATOR"
+    },
+    {
+     "printed": "(nothing)",
+     "hosted": "ae",
+     "context": "extra word after 'TRANSLATOR..'"
+    }
+   ],
+   "mark_errors": [
+    "'TRANSLATOR..' double period",
+    "'dissimilar; -as if' stray hyphen",
+    "page begins with printed fragment snrance; hosted has full word assurance (not counted)"
+   ],
+   "layout_notes": [
+    "Page ends mid-sentence 'Vatican Council'; hosted continues 'is undoubtedly ...' (next page) in the same paragraph, and the footnote is placed in a [Note:] block in the middle of the paragraph, i.e. between this page's text and the next page's continuation (inserted after the paragraph end 'faith and morals.*', not after 'Vatican Council'), so footnote follows the whole paragraph, not mid-sentence. Body asterisk after 'morals.*' belongs to a later page's footnote."
+   ]
+  },
+  {
+   "leaf": 159,
+   "printed_words": 285,
+   "word_errors": [
+    {
+     "printed": "Nicæa",
+     "hosted": "Nicza",
+     "context": "all General Councils from Nicza to Trent"
+    },
+    {
+     "printed": "sheer",
+     "hosted": "Sheer",
+     "context": "It is Sheer perversity to assail a definition"
+    }
+   ],
+   "mark_errors": [
+    "'of — Lyons' stray dash before Lyons (hosted has it on previous-page line)",
+    "'I cannot’ pass over in silence' stray closing quote",
+    "'The “clausula”’’ form' hosted has extra quote marks (printed ‘The “clausula” form’)",
+    "'simply because, * Harduin' stray comma after 'because' (page ends 'because' with no comma)",
+    "'Church’s faith'... none"
+   ],
+   "layout_notes": [
+    "Footnote '* Harduin, Acta Concil. t. vii. col. 385, 386.' is merged into the body sentence (… 'simply because, * Harduin, Acta Concil. t. vii. col. 385, 386.') instead of being a separate note; body sentence interrupted by it. The asterisk marker for it ('1245.*') is on this page's first line. Page begins with 'Lyons, in the year 1245.*' while hosted places that start after 'first General Council of —'."
+   ]
+  }
+ ]
+}

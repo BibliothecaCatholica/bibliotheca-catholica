@@ -1,0 +1,158 @@
+{
+ "leaves": [
+  {
+   "leaf": 35,
+   "printed_words": 286,
+   "word_errors": [
+    {
+     "printed": "IV.",
+     "hosted": "LV.",
+     "context": "this Bull of Paul IV."
+    },
+    {
+     "printed": "I know",
+     "hosted": "know",
+     "context": "Indeed, I know no proof which could be more complete"
+    }
+   ],
+   "mark_errors": [],
+   "layout_notes": [
+    "Before 'enactments against heretics' the hosted sentence has a merged footnote residue from the previous page ('Bullar. Rom, edit. Coquelines, Rome, apud Mainardi, 1745, t. F P p. i. p. 355 Fa'), a footnote spliced mid-sentence; it belongs to the previous leaf, not counted here. Page itself has no footnote."
+   ]
+  },
+  {
+   "leaf": 55,
+   "printed_words": 305,
+   "word_errors": [
+    {
+     "printed": "because (be-/cause)",
+     "hosted": "be- Cause,",
+     "context": "rebels against the Pope or against the Bishops. be- Cause, as he says"
+    }
+   ],
+   "mark_errors": [
+    "printed \"for many.' This\" hosted \"for many, This\" (comma for period, closing quote lost)",
+    "hosted \"teach and 'govern,\" stray opening quote before govern",
+    "hosted \"Bishops. be-\" period for printed comma (Bishops, because)"
+   ],
+   "layout_notes": [
+    "Hosted inserts paragraph breaks mid-sentence after 'several Dioceses.' and after 'he visited;' (line-end breaks at italic/page layout); page has no footnote."
+   ]
+  },
+  {
+   "leaf": 73,
+   "printed_words": 278,
+   "word_errors": [
+    {
+     "printed": "II.",
+     "hosted": "11.",
+     "context": "11. Then follows a very important conclusion"
+    },
+    {
+     "printed": "must",
+     "hosted": "Must",
+     "context": "Every man Must be able to satisfy himself"
+    },
+    {
+     "printed": "cathedrâ",
+     "hosted": "cathedra",
+     "context": "an utterance ex cathedra.' Again"
+    }
+   ],
+   "mark_errors": [
+    "hosted \"Christian.\\u201d\" (double closing quote) printed Christian.'",
+    "hosted \"ex cathedra.'\" and \"Again; 'Those\" straight quotes for printed curly quotes",
+    "hosted \"Dr. Schulte says: ' It\" fine; no other"
+   ],
+   "layout_notes": [
+    "Hosted places a footnote (Canus, 'Quae in conciliorum vel Pontificum decretis ... See note A, end of this chapter', 59 tokens incl. 'Vv..' and '/ j]') after 'them.'; it is not on this printed page (no footnote printed here), so it is a misplaced footnote from the previous page, excluded from the count."
+   ]
+  },
+  {
+   "leaf": 82,
+   "printed_words": 298,
+   "word_errors": [
+    {
+     "printed": "(none) ",
+     "hosted": "t",
+     "context": "(viz. come to Rome), 't we should have proved (extra stray 't')"
+    },
+    {
+     "printed": "cathedrâ",
+     "hosted": "cathedra",
+     "context": "And this is an ex cathedra utterance!"
+    },
+    {
+     "printed": "cathedrâ",
+     "hosted": "cathedra",
+     "context": "not an ex cathedra utterance?'"
+    },
+    {
+     "printed": "cathedrâ",
+     "hosted": "cathedra",
+     "context": "a real ex cathedra Papal utterance"
+    },
+    {
+     "printed": "p ɔ (damaged type, probably 'pro')",
+     "hosted": "p 9",
+     "context": "Quod si fecisset p 9 certo (printed glyph unclear; counted as one)"
+    },
+    {
+     "printed": "Romanâ",
+     "hosted": "Romana",
+     "context": "nec in Romana curia"
+    },
+    {
+     "printed": "curiâ",
+     "hosted": "curia",
+     "context": "Romana curia quam tantopere"
+    }
+   ],
+   "mark_errors": [
+    "printed '\" Had Luther done this\"' (double quotes) hosted ‘‘ Had Luther done this” (single doubled opening)",
+    "hosted \"constitutions.\\\" And\" printed constitutions.\"' (closing single quote lost)",
+    "hosted \"in a note, - 'Can\" stray hyphen",
+    "hosted \"utterance?'\" no space (ignored); straight quote for curly",
+    "hosted \"assails.' *\" ok"
+   ],
+   "layout_notes": [
+    "The page-end footnote ('Quod si fecisset ... malevo-') is not in place in the hosted file; it appears only later (after the next page's body and a different footnote), and breaks off at 'malevo' as printed. Hosted has intervening text from next page. Footnote misplaced."
+   ]
+  },
+  {
+   "leaf": 95,
+   "printed_words": 303,
+   "word_errors": [
+    {
+     "printed": "cathedrâ",
+     "hosted": "cathed/d",
+     "context": "footnote: an ex cathed/d utterance"
+    },
+    {
+     "printed": "left",
+     "hosted": "/e/t",
+     "context": "footnote: what is /e/t unsaid"
+    },
+    {
+     "printed": "by",
+     "hosted": "Bry",
+     "context": "footnote: but Bry what 7s said (extra word 'Bry' for 'by')"
+    },
+    {
+     "printed": "is",
+     "hosted": "7s",
+     "context": "footnote: Bry what 7s said"
+    }
+   ],
+   "mark_errors": [
+    "hosted \"temporal matters.\\u201d But\" printed matters.'",
+    "hosted \"measured; not by what\" printed measured, not",
+    "hosted \"cannot 'constitute\" stray opening quote",
+    "printed \"to' be\" (specks), hosted \"to' be\" same, ignored"
+   ],
+   "layout_notes": [
+    "Page footnote '* Here we have just such a case as Perrone ...' is misplaced in hosted file: it appears far later (hosted line ~444), not after 'extension of this'. In its place hosted has an unrelated footnote ('That is, the s92/:/ua/ ... TRANSLATOR. TRANSLATOR.. re]') that belongs to a different page; excluded from the count."
+   ]
+  }
+ ]
+}

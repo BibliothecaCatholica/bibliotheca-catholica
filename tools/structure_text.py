@@ -341,6 +341,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('manning-sin-and-its-consequences', 'ia-a591995600mannuoft-r2'),
                   # auto_map draft (December 30, 2026): The Four Great Evils of the Day (ia-a591664700mannuoft), 4 parts.
                   ('manning-four-great-evils-of-the-day', 'ia-a591664700mannuoft'),
+                  # auto_map draft (December 30, 2026): The True and the False Infallibility of the Popes (ia-a581640200fessuoft), 5 parts.
+                  ('true-and-false-infallibility-of-the-popes-fessler', 'ia-a581640200fessuoft'),
+                  # auto_map draft (December 30, 2026): The Secret of Mary (ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort), 22 parts, set by hand from the printed headings.
+                  ('the-secret-of-mary-montfort', 'ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

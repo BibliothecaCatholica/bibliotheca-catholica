@@ -184,7 +184,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
                   ('city-of-god', 'pg-45304-45305-r3'),
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
-                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r2'),
+                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r3'),
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
                   ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
                   # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.
@@ -222,7 +222,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
                   ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r4'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
-                  ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
+                  ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0-r2'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
                   ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r3'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
@@ -341,6 +341,24 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('manning-sin-and-its-consequences', 'ia-a591995600mannuoft-r2'),
                   # auto_map draft (December 30, 2026): The Four Great Evils of the Day (ia-a591664700mannuoft), 4 parts.
                   ('manning-four-great-evils-of-the-day', 'ia-a591664700mannuoft'),
+                  # auto_map draft (December 30, 2026): The True and the False Infallibility of the Popes (ia-a581640200fessuoft), 5 parts.
+                  ('true-and-false-infallibility-of-the-popes-fessler', 'ia-a581640200fessuoft'),
+                  # auto_map draft (December 30, 2026): The Secret of Mary (ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort), 22 parts, set by hand from the printed headings.
+                  ('the-secret-of-mary-montfort', 'ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort'),
+                  # auto_map draft (December 31, 2026): Before the Most Holy (Coram Sanctissimo) (pg-76888), 41 parts.
+                  ('before-the-most-holy', 'pg-76888'),
+                  # auto_map draft (December 31, 2026): The Kiss to the Leper (pg-69443), 17 parts.
+                  ('kiss-to-the-leper', 'pg-69443'),
+                  # Pellico, My Ten Years' Imprisonment (pg-2792), 99 parts, notes after their chapters (January 2, 2027).
+                  ('pellico-my-prisons', 'pg-2792'),
+                  # auto_map draft (January 2, 2027): The Cathedral (pg-15067), 16 parts.
+                  ('the-cathedral-huysmans', 'pg-15067'),
+                  # Hand-made map (January 2, 2027): The Dialogues of Plato, vol. II (pg-76464), 23 parts.
+                  ('plato-dialogues-jowett-vol-2', 'pg-76464'),
+                  # Hand-made map (January 2, 2027): Quo Vadis (pg-2853), introductory, 73 chapters, epilogue.
+                  ('quo-vadis', 'pg-2853'),
+                  # Hand-made map (January 2, 2027): Moral Philosophy (pg-8103), two prefaces, 18 chapters in three parts, appendix.
+                  ('moral-philosophy-rickaby', 'pg-8103'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

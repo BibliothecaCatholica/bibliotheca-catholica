@@ -15647,8 +15647,33 @@
       "added": "2026-12-21",
       "editions": [
         {
-          "id": "ia-ecclesiasticalhi00euse-r2",
+          "id": "ia-ecclesiasticalhi00euse-r3",
           "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856), corrected",
+          "source": "https://archive.org/details/ecclesiasticalhi00euse",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Christian Frederick Cruse"
+            },
+            {
+              "role": "other",
+              "name": "Isaac Boyle (An Historical View of the Council of Nice)"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The ecclesiastical history of Eusebius Pamphilus, bishop of Cesarea, in Palestine",
+          "text": "data/texts/ia-ecclesiasticalhi00euse-r3.txt",
+          "sha256": "a571a95f35de3caeef4bb350be1e8ba6105709b1dcdd877fda32e5d0f8f7d6fc",
+          "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-ecclesiasticalhi00euse; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-ecclesiasticalhi00euse-r2. The whole text was read against the page images of the 1856 printing by eight readers and 2,056 logged corrections were made; footnotes now follow the paragraphs that call them.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856) and corrected"
+        },
+        {
+          "id": "ia-ecclesiasticalhi00euse-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/ecclesiasticalhi00euse",
           "language": "English",
           "contributors": [
@@ -15669,7 +15694,11 @@
           "text": "data/texts/ia-ecclesiasticalhi00euse-r2.txt",
           "sha256": "08b66f8276b327abc555182becebccc9381d842654ca753ebc528417ad9260c8",
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-ecclesiasticalhi00euse; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-ecclesiasticalhi00euse-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-ecclesiasticalhi00euse",
@@ -15696,7 +15725,7 @@
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-ecclesiasticalhi00euse-r2",
+            "replacedBy": "ia-ecclesiasticalhi00euse-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16498,8 +16527,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-libraryofstfranc03fran_0-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909), corrected",
+          "source": "https://archive.org/details/libraryofstfranc03fran_0",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Henry Benedict Mackey, O.S.B."
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Library of St. Francis de Sales : Works of this doctor of the church translated into English (Vol. 3: The Catholic Controversy)",
+          "text": "data/texts/ia-libraryofstfranc03fran_0-r2.txt",
+          "sha256": "b3932b9ef3cbe5455d2754676465d94fdfa72e9aaae30f38cf864841b9728276",
+          "note": "First published 1672; translated by Henry Benedict Mackey, O.S.B., Library of St. Francis de Sales, Vol. III; London: Burns and Oates, 1909. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 124,154 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-libraryofstfranc03fran_0. The whole text was read against every page image of the same scan by AI readers working from whole-page pictures, and 1,573 words, marks and footnote placements were corrected to what the page prints; footnotes now stand after the paragraphs that call them, with their printed marks; a recheck of four pages found no slip.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Francis de Sales, The Catholic Controversy, translated by Henry Benedict Mackey, O.S.B. (London: Burns and Oates, 1909) and corrected"
+        },
+        {
           "id": "ia-libraryofstfranc03fran_0",
-          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909)",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/libraryofstfranc03fran_0",
           "language": "English",
           "contributors": [
@@ -16516,7 +16566,11 @@
           "text": "data/texts/ia-libraryofstfranc03fran_0.txt",
           "sha256": "f9f17a2113251cb9bccdf472d6935ff165968b8d1937fc85735e551254fec9b0",
           "note": "First published 1672; translated by Henry Benedict Mackey, O.S.B., Library of St. Francis de Sales, Vol. III; London: Burns and Oates, 1909. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 124,154 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Francis de Sales, The Catholic Controversy, translated by Henry Benedict Mackey, O.S.B. (London: Burns and Oates, 1909)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-libraryofstfranc03fran_0-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -19003,6 +19057,35 @@
       ]
     },
     {
+      "id": "true-and-false-infallibility-of-the-popes-fessler",
+      "title": "The True and the False Infallibility of the Popes",
+      "author": "Joseph Fessler",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Bishop Fessler's reply to Dr. Schulte's attack on the Vatican definition: what the Council actually defined, what it did not, and why the Pope's infallibility reaches only his definitions ex cathedra on faith and morals. Written by the Council's own Secretary-General.",
+      "reviewStatus": "source-checked",
+      "date": "1875",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-a581640200fessuoft",
+          "label": "Transcription of the Internet Archive scan (New York: The Catholic Publication Society, 1875)",
+          "source": "https://archive.org/details/a581640200fessuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The True and the False Infallibility of the Popes",
+          "text": "data/texts/ia-a581640200fessuoft.txt",
+          "sha256": "e693141ecf58c3c6539631c6c7058954e40cd947ea8cabdf4f0db84dff58e6fc",
+          "note": "By Dr. Joseph Fessler, late Bishop of St. Polten, Secretary-General of the Vatican Council: a controversial reply to Dr. Schulte, translated from the third edition by permission of the editors of the late Bishop Fessler's works, with a translator's introduction by Ambrose St. John of the Oratory (Edgbaston, 10 January 1875). New York: The Catholic Publication Society, No. 9 Warren Street, 1875. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 44,718 words; this automatic word check is not proofreading. Not a manual proofread. A library stamp and shelf marks before the title page, the printed contents list and the printed subject index at the end (its page numbers mean nothing here) were taken out. Footnotes that the scan ran into the middle of sentences were lifted out into their own notes, after the paragraph; the marks that called them in the text are gone, a few notes are still garbled, and some sit a page after their call. Passages under a library stamp were read from the page images. After the text was cleaned, ten fresh pages were read in full against the page images: 27 wrong words in 2,985, so about 99.1% of words are right. The errors found there were fixed, as were 59 misprints found by reading every word the word check flagged against the page images; the rest of the book has not been read to that level. Some footnotes still sit on the wrong page or run together. ",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Joseph Fessler, The True and the False Infallibility of the Popes, translated from the third edition (New York: The Catholic Publication Society, 1875)"
+        }
+      ]
+    },
+    {
       "id": "faith-of-our-fathers",
       "title": "The Faith of Our Fathers",
       "author": "James Gibbons",
@@ -19164,6 +19247,36 @@
       ]
     },
     {
+      "id": "the-secret-of-mary-montfort",
+      "title": "The Secret of Mary",
+      "author": "Louis-Marie Grignion de Montfort",
+      "authorId": "louis-de-montfort",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Blessed Louis Marie de Montfort's short letter on the holy slavery of love to Jesus through Mary: why it is a secret of holiness, how to live it in every action, and the prayers that go with it.",
+      "reviewStatus": "source-checked",
+      "date": "1926 (Imprimatur 19 November 1926; no year on the title page)",
+      "added": "2026-12-30",
+      "editions": [
+        {
+          "id": "ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort",
+          "label": "Transcription of the Internet Archive scan (Dublin: St. Vincent's, 1926)",
+          "source": "https://archive.org/details/the_secret_of_mary_1926-louis_marie_grignon_de_montfort",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-30",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Secret of Mary, or Letter on the Slavery of the Blessed Virgin",
+          "text": "data/texts/ia-the_secret_of_mary_1926-louis_marie_grignon_de_montfort.txt",
+          "sha256": "54f2a21c83ba5a7010e01e9802e606dbb1d7e9901245f30a8d4268210c707db5",
+          "note": "Bibliotheca Catholica edition. Letter on the Slavery of the Blessed Virgin, by Blessed Louis Marie Grignon de Montfort, in an English version whose translator is not named; Dublin: St. Vincent's, North William Street, price twopence. The title page prints no year; the Imprimatur is dated 19 November 1926 (Dublin) and the preface is dated the Feast of the Annunciation, 1926. Transcribed by Bibliotheca Catholica from the Internet Archive scan: the Archive's own OCR, cleaned, put back in page order, and then every page read against the page images (202 corrections). 15,178 words. Ten other pages read in full afterwards had 3 wrong words in 4,767, so about 99.9% of words are right. Not a manual proofread. Left out: the lists of indulgences after the Offering of the Rosary and the advertisement for the monthly magazine of the Crusade of the Miraculous Medal. The footnotes sit after the paragraph in which their page ends, not beside their marks; they are in the older note-box form. The Magnificat, Veni Creator and Ave Maris Stella are kept in their printed lines.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Secret of Mary (Dublin: St. Vincent's, North William Street; Imprimatur dated 19 November 1926)"
+        }
+      ]
+    },
+    {
       "id": "marcus-aurelius-meditations",
       "title": "Meditations",
       "author": "Marcus Aurelius",
@@ -19234,6 +19347,40 @@
           "sha256": "0e26244849cbcbd75c4f214fefa62cb8e6143cfb9143688d71d0d8c5dd0be911",
           "rightsBasis": "pd-date",
           "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #59770"
+        }
+      ]
+    },
+    {
+      "id": "pellico-my-prisons",
+      "title": "My Ten Years' Imprisonment",
+      "author": "Silvio Pellico",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Silvio Pellico's account of his arrest as a Carbonaro in 1820 and his years in the prisons of Milan, Venice and the Spielberg fortress, published in Italian as Le mie prigioni in 1832, with its account of his religious reflections in confinement. In Thomas Roscoe's English translation.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-30",
+      "date": "1832 (Italian; this printing 1886)",
+      "editions": [
+        {
+          "id": "pg-2792",
+          "label": "Project Gutenberg #2792",
+          "source": "https://www.gutenberg.org/ebooks/2792",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Roscoe, Thomas, 1791-1871"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2027-01-02",
+          "note": "Thomas Roscoe's translation, in the Cassell's National Library printing of 1886 (Cassell & Company, London, Paris, New York and Melbourne), from which the Gutenberg text was transcribed. The translator's 26 notes, gathered after the last chapter in the Gutenberg file, are placed after the chapters that call them and linked; no word is changed.",
+          "sourceTitle": "My Ten Years' Imprisonment",
+          "digitalRelease": "Sep 1, 2001",
+          "access": "full-text",
+          "text": "data/texts/pg-2792.txt",
+          "sha256": "c1522486012bd5f733f55553e774cc7a972b32b4cf73ce2cc585df8c64ce229f",
+          "rightsBasis": "pd-date"
         }
       ]
     },
@@ -19749,6 +19896,204 @@
           "sha256": "6ee8cc4b9230e6b10a434b0fd47f75fee0642377c0a5351963b3498a2960ce58",
           "note": "A modern work under its own license, not a Bibliotheca Catholica transcription and not in the public domain. Christopher Ryan, Dante and Aquinas: A Study of Nature and Grace in the Comedy, revised with an introduction by John Took (London: Ubiquity Press, 2013), DOI 10.5334/bad, CC BY 3.0. The text is taken from the publisher's own free EPUB with no changes to the wording; italics and links are not carried, and the notes follow each chapter. Translations (occasionally amended) from the Commedia are from The Divine Comedy, trans. C. S. Singleton, second printing (Princeton, NJ: Princeton University Press, 1970-) by permission.",
           "editionCredit": "Open-access edition, text © 2013 The Estate of Christopher Ryan and John Took, CC BY 3.0, published by Ubiquity Press with University College London Arts and Humanities Publications, DOI 10.5334/bad. Text as published; no changes. Translations (occasionally amended) from the Commedia are from The Divine Comedy, trans. C. S. Singleton, second printing (Princeton, NJ: Princeton University Press, 1970-) by permission."
+        }
+      ]
+    },
+    {
+      "id": "before-the-most-holy",
+      "title": "Before the Most Holy (Coram Sanctissimo)",
+      "author": "Mother Mary Loyola",
+      "authorId": "mother-mary-loyola",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Mother Mary Loyola of the Bar Convent, York, on visits to the Blessed Sacrament: short meditations and acts of devotion for time spent before the Most Holy. Edited by Herbert Thurston, S.J., with the Imprimatur of Cardinal Vaughan.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-31",
+      "date": "1904",
+      "editions": [
+        {
+          "id": "pg-76888",
+          "label": "Project Gutenberg #76888",
+          "source": "https://www.gutenberg.org/ebooks/76888",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Thurston, Herbert, 1856-1939"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-31",
+          "note": "St. Louis, Mo.: B. Herder; London: Sands & Co., 1904, as printed on the title page in the Gutenberg transcription. Edited by Herbert Thurston, S.J.; Nihil obstat Herbert Thurston, S.J., Imprimatur Herbertus Card. Vaughan, 15 September 1900. Mother Mary Loyola died in 1930.",
+          "sourceTitle": "Before the Most Holy = (Coram Sanctissimo)",
+          "access": "full-text",
+          "text": "data/texts/pg-76888.txt",
+          "sha256": "7f026dbc3189b453525224cadeee9fdc088e2fbb5835541a1111cf420f3c6283",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "kiss-to-the-leper",
+      "title": "The Kiss to the Leper",
+      "author": "François Mauriac",
+      "authorId": "francois-mauriac",
+      "category": "Literature",
+      "tradition": "Catholic tradition",
+      "description": "Mauriac's novel of an unloved marriage in the Landes of south-western France (Le Baiser au lépreux, 1922), in James Whitall's English translation published in London by William Heinemann in 1923.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-31",
+      "date": "1922 (French; this translation 1923)",
+      "editions": [
+        {
+          "id": "pg-69443",
+          "label": "Project Gutenberg #69443",
+          "source": "https://www.gutenberg.org/ebooks/69443",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Whitall, James, 1887-1982"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-31",
+          "note": "Translated from the French by James Whitall (London: William Heinemann, 1923), as printed on the title page in the Gutenberg transcription, which records the first English publication as 1923. First published in English in 1923, so public domain in the United States.",
+          "sourceTitle": "The kiss to the leper",
+          "access": "full-text",
+          "text": "data/texts/pg-69443.txt",
+          "sha256": "89982805d4277e857004a32c5340f76c4b8670782c2dabf823198d2f1eb3b95a",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "plato-dialogues-jowett-vol-2",
+      "title": "The Dialogues of Plato, Volume II: Meno, Euthyphro, Apology, Crito, Phaedo, Gorgias",
+      "author": "Plato",
+      "category": "Philosophy",
+      "tradition": "Pagan philosopher the Church Fathers read",
+      "description": "Plato (about 428 to 348 BC) was a pagan philosopher, not a Church author. This volume holds the Meno, the Euthyphro, the Apology, the Crito, the Phaedo and the Gorgias, with the Lesser Hippias, First Alcibiades, Menexenus, Second Alcibiades and Eryxias as appendices: the trial and death of Socrates, the immortality of the soul, and whether it is worse to do wrong than to suffer it. The Fathers read these dialogues and answered them. Benjamin Jowett's English translation, third edition, with his introductions and analyses.",
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "4th century BC (this translation, third edition, 1892)",
+      "editions": [
+        {
+          "id": "pg-76464",
+          "label": "Project Gutenberg #76464",
+          "source": "https://www.gutenberg.org/ebooks/76464",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Jowett, Benjamin, 1817-1893"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2027-01-02",
+          "note": "Plato was a pagan philosopher. He is hosted here because the Fathers read him and answered him, not because he is a Church author. Translated by Benjamin Jowett; third edition, revised and corrected, volume II of five (Oxford University Press, American Branch, New York; London: Henry Frowde, 1892), as printed on the title page in the Gutenberg transcription. We compared that title page with the page image of the Internet Archive scan dialoguesofplato18922plat, and the Gutenberg words with the scan's text (98.3% agreement). The marginal analyses are placed at paragraph breaks, as the Gutenberg transcriber explains at the head of the file.",
+          "sourceTitle": "The dialogues of Plato in five volumes, Vol. 2 (of 5) : Translated into English with analyses and introductions",
+          "access": "full-text",
+          "text": "data/texts/pg-76464.txt",
+          "sha256": "55331e96e7e3c9f1873e80a362c7d38e3ccd6c067ce4d67a09a7ac3c08cff078",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "quo-vadis",
+      "title": "Quo Vadis: A Narrative of the Time of Nero",
+      "author": "Henryk Sienkiewicz",
+      "authorId": "henryk-sienkiewicz",
+      "category": "Fiction",
+      "tradition": "Catholic tradition",
+      "description": "Sienkiewicz's novel of Rome under Nero: the love of the patrician Vinicius for the Christian Lygia, Petronius at court, the burning of the city, the persecution of the Christians and the martyrdom of Peter. First published in Polish in 1896; in Jeremiah Curtin's authorised English translation.",
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "1896 (Polish; this translation 1896)",
+      "editions": [
+        {
+          "id": "pg-2853",
+          "label": "Project Gutenberg #2853",
+          "source": "https://www.gutenberg.org/ebooks/2853",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Curtin, Jeremiah, 1835-1906"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2027-01-02",
+          "note": "Translated from the Polish by Jeremiah Curtin; his introduction is dated June 1896. The Gutenberg file does not name the printing it follows. We compared its words with the Internet Archive scan quovadisnarrativ00sienuoft (Boston: Little, Brown, and Company, 1897, read from the title page image): the same translation, 97.4% agreement, so small differences of printing remain.",
+          "sourceTitle": "Quo Vadis: A Narrative of the Time of Nero",
+          "access": "full-text",
+          "text": "data/texts/pg-2853.txt",
+          "sha256": "b80e637998a87d6e2917e399af17a3baa22464f85e04d72674d6fd3ad103a3ee",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "the-cathedral-huysmans",
+      "title": "The Cathedral",
+      "author": "Joris-Karl Huysmans",
+      "authorId": "joris-karl-huysmans",
+      "category": "Literature",
+      "tradition": "Catholic tradition",
+      "description": "Huysmans's novel of Durtal at Chartres (La Cathédrale, 1898), the sequel to En Route: a long meditation on the cathedral's sculpture, glass and symbolism, on the liturgy and plainchant, and on whether Durtal should try the monastic life. In Clara Bell's English translation of the same year.",
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "1898",
+      "editions": [
+        {
+          "id": "pg-15067",
+          "label": "Project Gutenberg #15067",
+          "source": "https://www.gutenberg.org/ebooks/15067",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Bell, Clara, 1834-1927"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2027-01-02",
+          "note": "Translated from the French by Clara Bell; first English edition 1898, as the Gutenberg transcription records. We compared its words with the Internet Archive scan cathedral00huys (London: Kegan Paul, Trench, Trübner & Co., 1898, read from the title page image): 99.5% agreement. C. Kegan Paul's prefatory note, printed in that edition, is not in the Gutenberg file.",
+          "sourceTitle": "The Cathedral",
+          "access": "full-text",
+          "text": "data/texts/pg-15067.txt",
+          "sha256": "e5955f9120995eb06bbd03bcfe5b2d61ee3e130b59dd91a07f6b0801f9292053",
+          "rightsBasis": "pd-date"
+        }
+      ]
+    },
+    {
+      "id": "moral-philosophy-rickaby",
+      "title": "Moral Philosophy: Ethics, Deontology and Natural Law",
+      "author": "Joseph Rickaby",
+      "authorId": "joseph-rickaby",
+      "category": "Philosophy",
+      "tradition": "Catholic tradition",
+      "description": "Father Joseph Rickaby's manual of ethics in the Stonyhurst Philosophical Series: happiness as the end of man, human acts, the passions, habits and virtues, then duty, the natural law and conscience, and in the second part the duties to God, to oneself and to others, property, marriage, the State and civil authority. First published in 1888; this is the fourth edition, with the prefaces of 1905 and 1918.",
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "1888 (fourth edition, 1918)",
+      "editions": [
+        {
+          "id": "pg-8103",
+          "label": "Project Gutenberg #8103",
+          "source": "https://www.gutenberg.org/ebooks/8103",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2027-01-02",
+          "note": "By Joseph Rickaby, S.J. (Stonyhurst Philosophical Series), fourth edition, with the Preface of 1905 and the Preface to the Fourth Edition of 1918, as the Gutenberg transcription prints them. We compared its words with the Internet Archive scan moralphilosophye00rick (London: Longmans, Green, and Co., 1919, read from the title page image): 98.3% agreement. Greek words are given in Latin letters in the Gutenberg file, marked [Greek: ].",
+          "sourceTitle": "Moral Philosophy: Ethics, Deontology and Natural Law",
+          "access": "full-text",
+          "text": "data/texts/pg-8103.txt",
+          "sha256": "04ea62ff3ee9090fdc408575fb0018dc70efded26e9c7490c04c127a24f2ba1d",
+          "rightsBasis": "pd-date"
         }
       ]
     }

@@ -1,0 +1,781 @@
+[
+ {
+  "leaf": 2,
+  "page": "Note page",
+  "find": "DUBLIN.\n\nLouis Grignon de la",
+  "replace": "DUBLIN.\n\nNote.\n\nLouis Grignon de la",
+  "kind": "missing-text",
+  "note": "heading 'Note.' printed above the paragraph, missing"
+ },
+ {
+  "leaf": 2,
+  "page": "Note page",
+  "find": "on January 81st, 1673",
+  "replace": "on January 31st, 1673",
+  "kind": "word"
+ },
+ {
+  "leaf": 2,
+  "page": "Note page",
+  "find": "IMPRIMI POTEST:.",
+  "replace": "IMPRIMI POTEST :",
+  "kind": "mark"
+ },
+ {
+  "leaf": 2,
+  "page": "Note page",
+  "find": "> EDUARDUS,",
+  "replace": "EDUARDUS,",
+  "kind": "mark",
+  "note": "the '>' is a printed cross symbol before EDUARDUS (not a '>')"
+ },
+ {
+  "leaf": 2,
+  "page": "Opinions page",
+  "find": "‘““We urgently recommend",
+  "replace": "“ We urgently recommend",
+  "kind": "mark"
+ },
+ {
+  "leaf": 3,
+  "page": "p. 6 (second Faber paragraph)",
+  "find": "‘« God is pressing for a greater, a wider, ‘a stronger",
+  "replace": "“ God is pressing for a greater, a wider, a stronger",
+  "kind": "mark"
+ },
+ {
+  "leaf": 3,
+  "page": "Faber paragraph",
+  "find": "the salvation ot men",
+  "replace": "the salvation of men",
+  "kind": "word"
+ },
+ {
+  "leaf": 3,
+  "page": "Preface",
+  "find": "this “happy bondage and so",
+  "replace": "this happy bondage and so",
+  "kind": "mark",
+  "note": "no quote mark printed before 'happy'"
+ },
+ {
+  "leaf": 3,
+  "page": "Preface",
+  "find": "S. or M.",
+  "replace": "S. OF M.",
+  "kind": "word",
+  "note": "small caps OF"
+ },
+ {
+  "leaf": 4,
+  "page": "epigraphs",
+  "find": "—Sr. John Damascene.",
+  "replace": "—St. JOHN DAMASCENE.",
+  "kind": "word"
+ },
+ {
+  "leaf": 4,
+  "page": "epigraphs",
+  "find": "“* Let the soul of Mary",
+  "replace": "“ Let the soul of Mary",
+  "kind": "mark"
+ },
+ {
+  "leaf": 4,
+  "page": "p. 7",
+  "find": "either ancient or modern. I confide",
+  "replace": "either ancient or modern.1 I confide",
+  "kind": "mark",
+  "note": "footnote mark 1 missing in text"
+ },
+ {
+  "leaf": 4,
+  "page": "p. 7 footnote 1",
+  "find": "a secret; ‘first, because",
+  "replace": "a secret; first, because",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8",
+  "find": "for the salvation of souls! render worthy",
+  "replace": "for the salvation of souls1 render worthy",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8",
+  "find": "to become _holy and heavenly;",
+  "replace": "to become holy and heavenly;",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8 footnote 1",
+  "find": "held ‘in reserve",
+  "replace": "held in reserve",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8 footnote 1",
+  "find": "Blessed Grignon. reserves this devotion with a jealous care, thatis,in reality,",
+  "replace": "Blessed Grignon reserves this devotion with a jealous care, that is, in reality,",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8 footnote 2",
+  "find": "2'These few words",
+  "replace": "2 These few words",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 8 footnote 2",
+  "find": "3. 'To be able to appreciate it,",
+  "replace": "3. To be able to appreciate it, it is also necessary to avoid sin and renounce secret attachments which are obstacles to it.]",
+  "kind": "order",
+  "note": "the closing sentence of footnote 2 (printed at the foot of p. 9) is hosted in the wrong place, in the body of p. 9; here footnote 2 is left unfinished with no closing bracket. See next correction."
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9",
+  "find": "you will be resisting God by not doing that it is also necessary to avoid sin and renounce secret attachments which are obstacles to it, for which He created you",
+  "replace": "you will be resisting God by not doing that for which He created you",
+  "kind": "order",
+  "note": "delete the inserted span 'it is also necessary ... obstacles to it,' (belongs at end of footnote 2 on p. 8, printed at foot of p. 9)"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9",
+  "find": "the Ave Maris Stella and © the Veni Creator,",
+  "replace": "the Ave Maris Stella and the Veni Creator,",
+  "kind": "word"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9",
+  "find": "appreciate this divine mystery.",
+  "replace": "appreciate this divine mystery.1",
+  "kind": "mark",
+  "note": "footnote mark 1 missing"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9",
+  "find": "NECESSITY. OF LABOURING",
+  "replace": "NECESSITY OF LABOURING",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9",
+  "find": "Jesus Christ,.the Will of God",
+  "replace": "Jesus Christ, the Will of God",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9 footnote",
+  "find": "the “‘ secret ” of this devotion",
+  "replace": "the “ secret ” of this devotion",
+  "kind": "mark"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9 footnote",
+  "find": "deep things of God.”’— (Cor. 11, 10.)",
+  "replace": "deep things of God.”— (Cor. II, 10.)",
+  "kind": "mark",
+  "note": "extra ’ ; printed numeral reads II (roman) in the scan"
+ },
+ {
+  "leaf": 5,
+  "page": "p. 9 footnote",
+  "find": "given in the Tree-of Life, (p. 45)",
+  "replace": "given in the Tree of Life, (p. 45)",
+  "kind": "word"
+ },
+ {
+  "leaf": 6,
+  "page": "p. 10",
+  "find": "continues to preserve you",
+  "replace": "continues to preserve you.1",
+  "kind": "mark",
+  "note": "full stop and footnote mark 1 missing"
+ },
+ {
+  "leaf": 6,
+  "page": "p. 9/10 footnote",
+  "find": "Oh, what an admirable work! Dust changed into light",
+  "replace": "Oh, what an admirable work! Dust changed into light",
+  "kind": "order",
+  "note": "footnote 'Be sure not to look upon this admonition... (p 49.)' (foot of p. 9, mark at 'preserve you.1' on p. 10) is hosted after the 'Oh, what an admirable work ... sanctification of a soul.' paragraph; it belongs right after the paragraph 'Soul, living image of God ... continues to preserve you.' i.e. before 'Oh, what an admirable work!'"
+ },
+ {
+  "leaf": 6,
+  "page": "p. 11",
+  "find": "it is necessary to find Mary.",
+  "replace": "it is necessary to find Mary.1",
+  "kind": "mark",
+  "note": "footnote mark 1 missing"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 12",
+  "find": "OF THE BLESSED VIRGIN.",
+  "replace": "OF THE BLESSED VIRGIN.1",
+  "kind": "mark",
+  "note": "footnote mark 1 missing in heading"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 12",
+  "find": "3, God the Father",
+  "replace": "3. God the Father",
+  "kind": "mark"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 12/13",
+  "find": "the graces of .",
+  "replace": "the graces of the Eternal Father, the virtues of Jesus Christ, and the gifts of the Holy Spirit.",
+  "kind": "order",
+  "note": "footnote 1 (foot of p. 12) is hosted in the middle of paragraph 4; the continuation 'the Eternal Father, the virtues of Jesus Christ, and the gifts of the Holy Spirit.' (top of p. 13) must follow 'the graces of' and the [Note: 1 The reasons here summarised ... in the Church.] block must come after it. Also stray ' .' removed."
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13",
+  "find": "for his Mother, And, should he boast",
+  "replace": "for his Mother. And, should he boast",
+  "kind": "mark"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13",
+  "find": "plenitude in: order to be",
+  "replace": "plenitude in order to be",
+  "kind": "mark"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13",
+  "find": "true children’.",
+  "replace": "true children1.",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13",
+  "find": "4. The Holy Ghost having never repudiated Mary",
+  "replace": "7. The Holy Ghost having never repudiated Mary",
+  "kind": "word"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13/14",
+  "find": "whom He espoused, and 11£ we call Mary our Mother",
+  "replace": "whom He espoused, and in whom, by whom and from whom He produced that Masterpiece, Jesus Christ, the Word Incarnate, continues daily, in a mysterious but nevertheless real manner to produce His elect in her, and by her.\n\n[Note: 1 If we call Mary our Mother",
+  "kind": "order",
+  "note": "footnote 1 (foot of p. 13: 'If we call Mary our Mother ... is founded') is run into paragraph 7. Footnote runs from 'If we call Mary our Mother' to 'Blessed de Montfort is founded' and must be its own [Note] block after paragraph 7 (which ends 'in her, and by her.'). The body sentence 'in whom, by whom and from whom He produced ... in her, and by her.' must be moved up to follow 'whom He espoused, and'."
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13 footnote",
+  "find": "‘This spiritual maternity of Mary",
+  "replace": "This spiritual maternity of Mary",
+  "kind": "mark"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 13 footnote",
+  "find": "one of the truths an which the devotion",
+  "replace": "one of the truths on which the devotion",
+  "kind": "word"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 14",
+  "find": "g. It is to Mary God the Father",
+  "replace": "9. It is to Mary God the Father",
+  "kind": "word"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 14",
+  "find": "In \"Jacob Inhabita:",
+  "replace": "In Jacob Inhabita:",
+  "kind": "mark",
+  "note": "stray quote mark"
+ },
+ {
+  "leaf": 7,
+  "page": "p. 14",
+  "find": "that is to say,:\n\nin My elect typified",
+  "replace": "that is to say, in My elect typified",
+  "kind": "mark",
+  "note": "paragraph break inside the sentence"
+ },
+ {
+  "leaf": 8,
+  "page": "p. 15",
+  "find": "that is to say, in his soul, in which he allows",
+  "replace": "that is to say, in his soul,1 in which he allows",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 8,
+  "page": "p. 15",
+  "find": "in so far.as that is possible",
+  "replace": "in so far as that is possible",
+  "kind": "mark"
+ },
+ {
+  "leaf": 9,
+  "page": "p. 16",
+  "find": "and in no way resists the process?",
+  "replace": "and in no way resists the process.1",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 9,
+  "page": "p. 16",
+  "find": "likeness of Jesus Christ? true God.",
+  "replace": "likeness of Jesus Christ,2 true God.",
+  "kind": "mark",
+  "note": "footnote mark 2"
+ },
+ {
+  "leaf": 9,
+  "page": "p. 17 footnote 2",
+  "find": "in the words of St, Paul, ‘ that Christ liveth in us,”",
+  "replace": "in the words of St. Paul, “ that Christ liveth in us,”",
+  "kind": "mark"
+ },
+ {
+  "leaf": 9,
+  "page": "p. 16/17",
+  "find": "a creature in whom God’s power is more takes place only in Holy Communion)",
+  "replace": "a creature in whom God’s power is more manifest",
+  "kind": "order",
+  "note": "text 'takes place only in Holy Communion), but because we participate ... Himself in us.' is the tail of footnote 2 (foot of p. 17) and is hosted inside the body sentence; it must be moved to the end of [Note: 2 Although ... (for this ...] giving '(for this takes place only in Holy Communion), but because ... reproduces Himself in us.]'. The body sentence continues 'more manifest, and in whom God’s image' (p. 18)."
+ },
+ {
+  "leaf": 9,
+  "page": "p. 16/17",
+  "find": "He reproduces Himself in us.\n\n[Note: 1A great docility",
+  "replace": "He reproduces Himself in us.\n\n[Note: 1A great docility",
+  "kind": "order",
+  "note": "same issue: after moving the tail, notes 1 and 2 (pp. 16-17) should stand after the paragraph 'Mary is the great mould ... how like to Jesus Christ is the second!', and note 2's tail ends the note block"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 18",
+  "find": "Holy, Holy.” ; Happy, thrice happy,",
+  "replace": "Holy, Holy.”\n\nHappy, thrice happy,",
+  "kind": "mark",
+  "note": "stray ';' and a new paragraph is printed at 'Happy, thrice happy'"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 18",
+  "find": "this ‘“‘ Fountain Sealed,”",
+  "replace": "this “ Fountain Sealed,”",
+  "kind": "mark"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 18",
+  "find": "grace! ‘This soul will find",
+  "replace": "grace! This soul will find",
+  "kind": "mark"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 19",
+  "find": "taken up His abode in her.. Wherever",
+  "replace": "taken up His abode in her. Wherever",
+  "kind": "mark"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 19",
+  "find": "Bread of the children!",
+  "replace": "Bread of the children.1",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 19",
+  "find": "As far. as heaven is above",
+  "replace": "As far as heaven is above",
+  "kind": "mark"
+ },
+ {
+  "leaf": 10,
+  "page": "p. 19 footnote",
+  "find": "It will be noticed ° that this method",
+  "replace": "It will be noticed that this method",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 20",
+  "find": "When we say ‘“‘ Mary ” she answers “‘ God,”",
+  "replace": "When we say “ Mary ” she answers “ God,”",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 20",
+  "find": "we call her ‘ Blessed” she magnifies",
+  "replace": "we call her “ Blessed ” she magnifies",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 20",
+  "find": "we. have found all good things",
+  "replace": "we have found all good things",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 20",
+  "find": "through this true devotion to -ber, will be free from crosses and sufferings! On the contrary",
+  "replace": "through this true devotion to her, will be free from crosses and sufferings.1 On the contrary",
+  "kind": "word",
+  "note": "stray '-' in 'her'; footnote mark 1 after 'sufferings.'"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 21",
+  "find": "which is the Cross of Jesus..-But along",
+  "replace": "which is the Cross of Jesus. But along",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 21",
+  "find": "that He sometimes does so, Nevertheless,",
+  "replace": "that He sometimes does so. Nevertheless,",
+  "kind": "mark"
+ },
+ {
+  "leaf": 11,
+  "page": "p. 20/21 footnote",
+  "find": "He generally does not of picturing to ourselves a way free from labour",
+  "replace": "He generally does not communicate Himself to men, according to St. Thomas,",
+  "kind": "order",
+  "note": "footnote 1 (foot of p. 20) continues at the foot of p. 21: 'of picturing to ourselves a way free from labour and suffering. He himself is a striking example ... that she breathes into them.' That tail is hosted inside the body sentence 'He generally does not [tail] communicate Himself to men'. Move the tail (start 'of picturing', end 'breathes into them.') to the end of [Note: 1 After having spoken ... which is common enough,] and close the bracket there; body reads 'He generally does not communicate Himself to men, according to St. Thomas, ...'"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 22",
+  "find": "and this means is true devotion to the Blessed Virgin,\n\nON PERFECT",
+  "replace": "and this means is true devotion to the Blessed Virgin.\n\nON PERFECT",
+  "kind": "mark"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 22",
+  "find": "The second: consists in entertaining",
+  "replace": "The second consists in entertaining",
+  "kind": "mark"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 23",
+  "find": "to enrol ourselves in her congregations. This devotion",
+  "replace": "to enrol ourselves in her congregations.1 This devotion",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 23",
+  "find": "in Mary, and for Mary. I will explain these words.",
+  "replace": "in Mary, and for Mary.2 I will explain these words.",
+  "kind": "mark",
+  "note": "footnote mark 2"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 23/24",
+  "find": "We must choose some great feast on which, of our own free will and out of love\n\n‘1 According to Blessed Grignon",
+  "replace": "We must choose some great feast on which, of our own free will and out of love alone, wholeheartedly, entirely, and without any reservation, to give, consecrate, and sacrifice ourselves to Jesus through Mary; that is to say, our body and soul, our exterior goods, such as house, family, income; and also the interior goods of our souls, namely, our merits, graces, virtues, and good works.1\n\n[Note: 1 According to Blessed Grignon",
+  "kind": "order",
+  "note": "the two footnotes of p. 23 are hosted in the middle of the sentence. The continuation 'alone, wholeheartedly, entirely, ... virtues, and good works.' (top of p. 24) must be moved up to follow 'out of love'; the first note also lacks its [Note: ...] wrapper (ends 'our whole life and demands the entire sacrifice of ourselves.')"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 23 footnote 2",
+  "find": "[Note: 2JIn this devotion",
+  "replace": "[Note: 2 In this devotion",
+  "kind": "mark"
+ },
+ {
+  "leaf": 12,
+  "page": "p. 23 footnote 2",
+  "find": "‘This practice, which embraces",
+  "replace": "This practice, which embraces",
+  "kind": "mark"
+ },
+ {
+  "leaf": 13,
+  "page": "p. 24",
+  "find": "virtues, and good works.!",
+  "replace": "virtues, and good works.1",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 13,
+  "page": "p. 24",
+  "find": "‘This we do by leaving the entire",
+  "replace": "This we do by leaving the entire",
+  "kind": "mark"
+ },
+ {
+  "leaf": 13,
+  "page": "p. 24 footnote",
+  "find": "Ina former edition",
+  "replace": "In a former edition",
+  "kind": "word"
+ },
+ {
+  "leaf": 13,
+  "page": "p. 25/26",
+  "find": "rest content with what-\n\n“26 ever she decides",
+  "replace": "rest content with whatever she decides",
+  "kind": "extra-text",
+  "note": "page-number residue '“26' and a paragraph break inside the word"
+ },
+ {
+  "leaf": 14,
+  "page": "p. 26",
+  "find": "capacity of a Slave.t. It must",
+  "replace": "capacity of a Slave.1 It must",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 14,
+  "page": "p. 26/27",
+  "find": "‘The servant i This is the essential condition of this consecration.. It presents us",
+  "replace": "The servant serves only for a certain time, and is free to leave his master when he wishes; the slave has no right to leave, he is bound for life. The servant does not give his master the right of life and death over him; the slave gives himself up entirely, so that his master may take away his life without any fear of the law interfering. But it is easy to see that the slavery of constraint involves an absolute dependency which cannot exist by right, except in the case of a creature in regard to his Creator. This is why Christians do not make slaves; it is only Turks and idolators do so. Happy, a thousand times happy, is that generous soul who, having by Baptism thrown off the cruel slavery of the devil, now proceeds to consecrate itself entirely to Jesus, through Mary, in a slavery of love.\n\n[Note: 1 This is the essential condition of this consecration. It presents us",
+  "kind": "order",
+  "note": "footnote 1 (foot of p. 26, starts 'This is the essential condition' and ends 'liberty of the children of God.') is inserted into the middle of the paragraph 'Observe, again, ... The servant'. The paragraph continues on p. 27 'serves only for a certain time ... in a slavery of love.' and must be completed first; then the [Note: 1 ...] block follows. Also 'consecration..' has a doubled full stop and 'interfering,' should be 'interfering.' and stray quote before 'The servant'"
+ },
+ {
+  "leaf": 14,
+  "page": "p. 27",
+  "find": "I will, therefore, content myself by briefly remarking:—r. In giving",
+  "replace": "I will, therefore, content myself by briefly remarking:—1. In giving",
+  "kind": "word"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 28",
+  "find": "“Ts it not fitting,” says St. Bernard,",
+  "replace": "“ Is it not fitting,” says St. Bernard,",
+  "kind": "word"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 28",
+  "find": "transmitted to us?” 2, To go thus",
+  "replace": "transmitted to us ? ” 2. To go thus",
+  "kind": "mark"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 28",
+  "find": "‘This is, at the same time, to approach",
+  "replace": "This is, at the same time, to approach",
+  "kind": "mark"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 28",
+  "find": "before ‘Whom the stars are. not pure.",
+  "replace": "before Whom the stars are not pure.",
+  "kind": "mark"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 29",
+  "find": "Would he hot confide his apple to her?",
+  "replace": "Would he not confide his apple to her?",
+  "kind": "word"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 29",
+  "find": "in the name-of the peasant?",
+  "replace": "in the name of the peasant?",
+  "kind": "mark"
+ },
+ {
+  "leaf": 15,
+  "page": "p. 29",
+  "find": "‘‘Modicum quid offerre desideras? manibus Maria tradere",
+  "replace": "“Modicum quid offerre desideras? manibus Mariæ tradere",
+  "kind": "word",
+  "note": "printed ligature æ; opening quote OCR junk"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 30",
+  "find": "vestiti sunt duplicibus2 that is,",
+  "replace": "vestiti sunt duplicibus:1 that is,",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 30",
+  "find": "faithful in his surrender2 4. To give",
+  "replace": "faithful in his surrender.2 4. To give",
+  "kind": "mark",
+  "note": "footnote mark 2"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 30 footnotes",
+  "find": "two-fold garments, This charming commentary",
+  "replace": "two-fold garments.\n\n[Note: 2 This charming commentary",
+  "kind": "order",
+  "note": "two separate footnotes run together: note 1 is just 'All her servants were clothed in two-fold garments.'; note 2 starts 'This charming commentary' (ends 'before God.')"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 30 footnote 2",
+  "find": "Mary will be: “ their supplement ” before God,]",
+  "replace": "Mary will be “ their supplement ” before God.]",
+  "kind": "mark"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 31",
+  "find": "“ Guard, my deaf Mistress,",
+  "replace": "“ Guard, my dear Mistress,",
+  "kind": "word"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 31",
+  "find": "Alas! As: cedars of Lebanon",
+  "replace": "Alas ! As cedars of Lebanon",
+  "kind": "mark"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 31",
+  "find": "But do thou | Oh, my Powerful,",
+  "replace": "But do thou ! Oh, my Powerful,",
+  "kind": "mark"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 31",
+  "find": "Scio cui credidi; 1 know well",
+  "replace": "Scio cui credidi : I know well",
+  "kind": "word"
+ },
+ {
+  "leaf": 16,
+  "page": "p. 31/32",
+  "find": "and causes us to are there not who waver or turn back through fear of failing or of not persevering!",
+  "replace": "and causes us to walk with giant steps in the way of God’s Commandments.",
+  "kind": "order",
+  "note": "the tail of footnote 1 (foot of p. 32: 'are there not who waver or turn back through fear of failing or of not persevering!') is hosted in the body sentence. Move it to the end of [Note: 1This consideration ... How many beginners] (then 'beginners are there not who waver ... persevering!]'). The body goes straight on 'causes us to walk with giant steps in the way of God’s Commandments.' (now hosted after the notes)"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32",
+  "find": "detinet diabolum ne moceat: detinet virtutes ne-fugiant;",
+  "replace": "detinet diabolum ne noceat: detinet virtutes ne fugiant;",
+  "kind": "word"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32",
+  "find": "p. 2150.) - Detinet Filium",
+  "replace": "p. 2150.) Detinet Filium",
+  "kind": "mark"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32",
+  "find": "detinet gratias ne effluant2” These are",
+  "replace": "detinet gratias ne effluant.1” These are",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32",
+  "find": "that I have said, Were there only",
+  "replace": "that I have said. Were there only",
+  "kind": "mark"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32 footnote",
+  "find": "+“ With her for guide thou shalt",
+  "replace": "[Note: 1 “ With her for guide thou shalt",
+  "kind": "order",
+  "note": "footnote 1 (foot of p. 32, mark at 'effluant.1') is not set off as a [Note: ...] block (stray '+' for the mark); the block ends 'keeps graces from flowing away.”]"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32 footnote",
+  "find": "‘if she walks before thee",
+  "replace": "if she walks before thee",
+  "kind": "mark"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32 footnote",
+  "find": "‘‘ She prevents her Son from striking",
+  "replace": "“ She prevents her Son from striking",
+  "kind": "mark"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 32 footnote",
+  "find": "keeps graces from flowing away-” '",
+  "replace": "keeps graces from flowing away.”]",
+  "kind": "mark"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 33",
+  "find": "Mother Agnes of Jesus' as a sure means",
+  "replace": "Mother Agnes of Jesus1 as a sure means",
+  "kind": "mark",
+  "note": "footnote mark 1"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 33",
+  "find": "her troubles vanished?.",
+  "replace": "her troubles vanished.2",
+  "kind": "mark",
+  "note": "footnote mark 2"
+ },
+ {
+  "leaf": 17,
+  "page": "p. 33 footnote 1",
+  "find": "in the convent at Langeac, in Auvergne,]",
+  "replace": "in the convent at Langeac, in Auvergne.]",
+  "kind": "mark"
+ }
+]

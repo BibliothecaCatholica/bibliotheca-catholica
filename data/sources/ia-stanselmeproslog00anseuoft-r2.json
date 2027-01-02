@@ -525,7 +525,7 @@
     }
   ],
   "text": "data/texts/ia-stanselmeproslog00anseuoft-r2.txt",
-  "sha256": "cdaa4c57ca345c3c89b1e2f801c674a9a706ec60a5bd5c987b625a9e2fa8924a",
+  "sha256": "7d639db36d6820324cd163ce74b9083da26710bbc85cd51626fd6f277f5e87e4",
   "checked": "2026-12-23",
   "handFixes": [
     {
@@ -860,7 +860,7 @@
     "foreignWords": {},
     "measured": "2026-12-11"
   },
-  "bytes": 518636,
+  "bytes": 520956,
   "correctedFrom": {
     "edition": "ia-stanselmeproslog00anseuoft",
     "text": "data/texts/ia-stanselmeproslog00anseuoft.txt",
@@ -871,11 +871,5 @@
     "count": 32,
     "date": "2026-12-23",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-stanselmeproslog00anseuoft.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 1527,
-    "skipped": 1
   }
 }

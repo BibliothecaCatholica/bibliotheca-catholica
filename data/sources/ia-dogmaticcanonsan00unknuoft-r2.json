@@ -452,7 +452,7 @@
     }
   ],
   "text": "data/texts/ia-dogmaticcanonsan00unknuoft-r2.txt",
-  "sha256": "a3cdb0d77b44f01586b149f338bc989154621df7d0bcfc52f1889d022e3afdb9",
+  "sha256": "2820957b4105b0fe205cd62d8ccf8b098e2a00cd80ceeb031e58260a07bcb7ca",
   "checked": "2026-12-23",
   "handFixes": [
     {
@@ -714,7 +714,7 @@
     "Cardinal Manning (Vatican Council)",
     "Cardinal McCabe (Syllabus)"
   ],
-  "bytes": 235504,
+  "bytes": 236523,
   "correctedFrom": {
     "edition": "ia-dogmaticcanonsan00unknuoft",
     "text": "data/texts/ia-dogmaticcanonsan00unknuoft.txt",
@@ -725,11 +725,5 @@
     "count": 36,
     "date": "2026-12-23",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-dogmaticcanonsan00unknuoft.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 815,
-    "skipped": 3
   }
 }

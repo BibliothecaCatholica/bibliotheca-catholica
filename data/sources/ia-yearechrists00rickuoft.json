@@ -386,7 +386,7 @@
     }
   ],
   "text": "data/texts/ia-yearechrists00rickuoft.txt",
-  "sha256": "2bc0975f1cf78974ef034b954766c2b2bef4ca359897ffe7fdc59887ffac3886",
+  "sha256": "e89bcc68469d43a7f8052a800c7a49c964389242370218f0b2983eab843f3aac",
   "checked": "2026-12-30",
   "readGate": {
     "gate": 0.995,
@@ -488,11 +488,5 @@
     "wordErrorsFound": 6,
     "rate": 0.9974,
     "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/yearechrists00rickuoft.json"
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 238,
-    "skipped": 0
   }
 }

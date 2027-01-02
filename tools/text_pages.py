@@ -1136,7 +1136,7 @@ WORKS = {
    ('09-belfast-and-the-religious-problem', 'IX', 'Belfast and the Religious Problem', ('CHAPTER IX', 'BELFAST AND THE RELIGIOUS PROBLEM'), 'Of that cloud of dream which seems to', 'Obvious typographical errors have been corrected.'),
   ]),
  # The Napoleon of Notting Hill: five books of three chapters; the dedication and illustrations list stay in the reader.
- 'napoleon-notting-hill': dict(edition='pg-20058-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'napoleon-notting-hill': dict(edition='pg-20058-r3', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('02-the-man-in-green', 'Book I'), ('04-the-charter-of-the-cities', 'Book II'), ('07-the-mental-condition-of-adam-wayne', 'Book III'), ('10-the-battle-of-the-lamps', 'Book IV'), ('13-the-empire-of-notting-hill', 'Book V')],
   start_after='"WAYNE, IT WAS ALL A JOKE!"                                  296',
   end_before='THE END',
@@ -2925,7 +2925,7 @@ WORKS = {
    ('11-savonarola', 'XI', 'Savonarola', 'SAVONAROLA', 'Savonarola is a man whom we shall probably', 'of a younger and wiser world.'),
    ('12-the-position-of-sir-walter-scott', 'XII', 'The Position of Sir Walter Scott', 'THE POSITION OF SIR WALTER SCOTT', 'Walter Scott is a writer who should just', 'inspiring and as healthy as he.'),
   ]),
- 'george-bernard-shaw': dict(edition='pg-19535-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'george-bernard-shaw': dict(edition='pg-19535-r3', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*       *       *       *       *',
   end_before='THE END',
   divisions=['_CONTENTS_', '_Page_\nINTRODUCTION TO THE FIRST EDITION        5', 'THE PROBLEM OF A PREFACE                 7', 'THE IRISHMAN                            17', 'THE PURITAN                             34', 'THE PROGRESSIVE                         53', 'THE CRITIC                              87', 'THE DRAMATIST                          114', 'THE PHILOSOPHER                        165', 'GEORGE BERNARD SHAW'],
@@ -3102,7 +3102,7 @@ WORKS = {
    ('10-the-battle-of-the-marne', 'X', 'The Battle of the Marne', 'X--_The Battle of the Marne_', 'The impression produced by the first week of', 'of St. Denys and St. George.'),
    ('11-note-on-the-word-english', 'Note', 'Note on the Word “English”', '_NOTE ON THE WORD "ENGLISH"_', '_The words "England" and "English" as used here', 'result of plutocracy and class contempt_.'),
   ]),
- 'uses-of-diversity': dict(edition='pg-60057-r2', kind='ch', noun='Essay', nouns='Essays',
+ 'uses-of-diversity': dict(edition='pg-60057-r3', kind='ch', noun='Essay', nouns='Essays',
   start_after='THE USES OF DIVERSITY',
   end_before='PRINTED BY\n  MORRISON AND GIBB LTD.\n       EDINBURGH',
   parts=[
@@ -3142,7 +3142,7 @@ WORKS = {
    ('34-on-historical-novels', 'XXXIV', 'On Historical Novels', 'On Historical Novels ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'It is very easy, of course, to smile', 'might even read a little history.'),
    ('35-on-monsters', 'XXXV', 'On Monsters', 'On Monsters ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I once saw in the newspapers this paragraph,', 'that he certainly will not work.'),
   ]),
- 'fancies-versus-fads': dict(edition='pg-60164-r2', kind='ch', noun='Essay', nouns='Essays',
+ 'fancies-versus-fads': dict(edition='pg-60164-r3', kind='ch', noun='Essay', nouns='Essays',
   start_after='PRINTED IN GREAT BRITAIN',
   end_before='_Printed in Great Britain by_ Butler & Tanner Ltd., _Frome and London_',
   divisions=['CONTENTS', 'PAGE', 'INTRODUCTION                                                           v', 'THE ROMANCE OF RHYME                                                   1', 'HAMLET AND THE PSYCHO-ANALYST                                         20', 'THE MEANING OF MOCK TURKEY                                            35', 'SHAKESPEARE AND THE LEGAL LADY                                        46', 'ON BEING AN OLD BEAN                                                  55', 'THE FEAR OF THE FILM                                                  61', 'WINGS AND THE HOUSEMAID                                               68', 'THE SLAVERY OF FREE VERSE                                             74', 'PROHIBITION AND THE PRESS                                             80', 'THE MERCY OF MR. ARNOLD BENNETT                                       86', 'A DEFENCE OF DRAMATIC UNITIES                                         93', 'THE BOREDOM OF BUTTERFLIES                                            99', 'THE TERROR OF A TOY                                                  105', 'FALSE THEORY AND THE THEATRE                                         111', 'THE SECRET SOCIETY OF MANKIND                                        117', 'THE SENTIMENTALISM OF DIVORCE                                        124', 'STREET CRIES AND STRETCHING THE LAW                                  130', 'THE REVOLT OF THE SPOILT CHILD                                       136', 'THE INNOCENCE OF THE CRIMINAL                                        142', 'THE PRUDERY OF THE FEMINISTS                                         149', 'HOW MAD LAWS ARE MADE                                                155', 'THE PAGODA OF PROGRESS                                               161', 'THE MYTH OF THE “MAYFLOWER”                                          166', 'MUCH TOO MODERN HISTORY                                              173', 'THE EVOLUTION OF SLAVES                                              179', 'IS DARWIN DEAD?                                                      186', 'TURNING INSIDE OUT                                                   193', 'STRIKES AND THE SPIRIT OF WONDER                                     205', 'A NOTE ON OLD NONSENSE                                               212', 'MILTON AND MERRY ENGLAND                                             219', 'FANCIES VERSUS FADS'],
@@ -3699,7 +3699,7 @@ WORKS = {
    ('10-council-of-basel', '10', 'Council of Basel (1431 to 1449)', ('THE SEVENTEENTH GENERAL COUNCIL (1431-49)', 'COUNCIL OF BASLE'), 'Of the following decrees, the first four were', 'void, unless perchance they provide severer penalties.'),
    ('11-fifth-lateran-council', '11', 'Fifth Lateran Council (1512 to 1517)', ('THE EIGHTEENTH GENERAL COUNCIL (1512-17)', 'FIFTH LATERAN COUNCIL'), 'From the bull Apostolici regiminis', 'expressly mentioned in the above remain unchanged.'),
   ]),
- 'dogmatic-canons-and-decrees': dict(edition='ia-dogmaticcanonsan00unknuoft-r2', kind='ch', noun='Section', nouns='Sections',
+ 'dogmatic-canons-and-decrees': dict(edition='ia-dogmaticcanonsan00unknuoft-r3', kind='ch', noun='Section', nouns='Sections',
   # One section for each session of the council whose decrees are printed, in four books as the volume's contents list prints them (December 21, 2026).
   books=[('01-session-iii', 'The Decrees of the Council of Trent'), ('13-immaculate-conception', 'The Definition of the Immaculate Conception'), ('14-syllabus-of-pius-ix', 'The Syllabus of Pius IX'), ('15-vatican-session-iii', 'The Decrees of the Vatican Council')],
   start_after='*** START OF THE TRANSCRIPTION ***\nPREFACE',
@@ -5170,7 +5170,7 @@ WORKS = {
    ('17-the-summing-up', 'XVII', 'The Summing Up', '[THE SUMMING UP.]', 'His Lordship then proceeded to sum up, as', 'Jury, you will retire and consider your verdict.'),
    ('18-the-verdict', 'XVIII', 'The Verdict', '[THE VERDICT.]', 'Immediately his Lordship had concluded, the Foreman of', 'four hours and twenty minutes.'),
   ]),
- 'anselm-proslogium-monologium-cur-deus-homo': dict(edition='ia-stanselmeproslog00anseuoft-r2', kind='ch', noun='Part', nouns='Parts',
+ 'anselm-proslogium-monologium-cur-deus-homo': dict(edition='ia-stanselmeproslog00anseuoft-r3', kind='ch', noun='Part', nouns='Parts',
   start_after="VIII. The example of the picture, treated in Gaunilon's third chapter, is examined. — From what source a notion may be formed of the supremely great being of which Gaunilon inquired in his fourth chapter 166 IX. The possibility of understanding and conceiving of the supremely great being. The argument advanced against the fool is confirmed 168 X. The certainty of the foregoing argument.—The conclusion sion of the book 169",
   parts=[
    ('01-anselm-s-proslogium', 'I', 'Anselm’s Proslogium', ("ANSELM'S PROSLOGIUM", 'OR DISCOURSE ON THE EXISTENCE OF GOD'), 'PREFACE.', 'One God, blessed for ever and ever. Amen.'),
@@ -5455,7 +5455,7 @@ WORKS = {
    ('25-the-convert', 'XXV', 'The Convert', 'THE CONVERT', 'After one moment when I bowed my head', 'Because my name is Lazarus and I live.'),
    ('26-songs-of-education', 'XXVI', 'Songs of Education', 'SONGS OF EDUCATION', 'SONGS OF EDUCATION:', 'catches the worm, The Worm that dieth not.'),
   ]),
- 'wine-water-song': dict(edition='pg-35115-r2', kind='ch', noun='Poem', nouns='Poems',
+ 'wine-water-song': dict(edition='pg-35115-r3', kind='ch', noun='Poem', nouns='Poems',
   start_after='WINE, WATER, AND SONG',
   end_before='Printed in Great Britain by\n  UNWIN BROTHERS, LIMITED, PRINTERS, WOKING AND LONDON',
   parts=[
@@ -5489,7 +5489,7 @@ WORKS = {
   parts=[
    ('01-the-prelude', 'Prelude', 'The Prelude', 'THE PRELUDE', 'SCENE: _A plantation of thin young trees, in', 'CURTAIN'),
    ('02-act-ii', 'II', 'Act II', 'ACT II', '_The same room lighted more brilliantly an hour', 'CURTAIN'),
-   ('03-act-iii', 'III', 'Act III', 'ACT III', '_Room partly darkened, a table with a lamp', '*       *       *       *       *'),
+   ('03-act-iii', 'III', 'Act III', 'ACT III', '_Room partly darkened, a table with a lamp', "New York G.P. Putnam's Sons London"),
   ]),
  'lord-kitchener': dict(edition='pg-25795-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='*** START OF THE HOSTED TEXT: LORD KITCHENER ***\nLORD KITCHENER',
@@ -5907,7 +5907,7 @@ WORKS = {
   ]),
  'thomas-carlyle-bookman': dict(edition='pg-71159', kind='ch', noun='Part', nouns='Parts',
   start_after='*** START OF THE PROJECT GUTENBERG EBOOK THOMAS CARLYLE ***',
-
+  end_before='THOMAS CARLYLE’S WORKS.',
   parts=[
    ('01-thomas-carlyle', 'I', 'Thomas Carlyle', {'text': 'THOMAS CARLYLE', 'occurrence': 2}, '[Illustration: THOMAS CARLYLE’S MOTHER', 'God to tell us He was still there.'),
    ('02-biographical-note', 'II', 'Biographical Note', 'BIOGRAPHICAL NOTE.', '[Sidenote: =Arch House, Ecclefechan=', '[Sidenote: =THOMAS CARLYLE=]'),
@@ -5993,7 +5993,7 @@ WORKS = {
   parts=[
    ('01-the-sword-of-wood', 'I', 'The Sword of Wood', 'The Sword of Wood', 'by', 'full of FREE ebooks - Project Gutenberg Australia'),
   ]),
- 'discourses-to-mixed-congregations': dict(edition='ia-discoursesaddres00newm-nb-r3', kind='ch', noun='Discourse', nouns='Discourses',
+ 'discourses-to-mixed-congregations': dict(edition='ia-discoursesaddres00newm-nb-r4', kind='ch', noun='Discourse', nouns='Discourses',
   start_after='Page 130, line I, for " if we may have grace," read "if we have grace," — 211, — 6, for "hearing through the word of God." read "hearing through the word of Christ."',
   parts=[
    ('01-the-salvation-of-the-hearer-the-motive-of-the-prea', 'I', 'The Salvation of the Hearer the Motive of the Preacher', ('DISCOURSE I.', 'THE SALVATION OF THE HEARER THE MOTIVE', 'OF THE PREACHER.'), 'WHEN a body of men come into a', 'any other than the faith which we preach.'),
@@ -6445,7 +6445,7 @@ WORKS = {
    ('61-chapter-vi-of-the-ecstasy-of-love-and-raptures', '61', 'Chapter VI: Of the Ecstasy of Love, and Raptures', 'CHAPTER VL', 'Treats of the ecstasy of love, and of', 'me floribus, stipate me malis, quia amore langueo.]'),
    ('62-chapter-vii-great-deeds-done-and-heavy-crosses-bor', '62', 'Chapter VII: Great Deeds Done and Heavy Crosses Borne for the Love of God', 'CHAPTER VII.', 'Of a zealous love for God, which belongs', '[Note: 13 Life, ch. xiii.]'),
   ]),
- 'confessions-of-a-convert': dict(edition='ia-confessionsofaco00bensuoft-nb-r2', kind='story', noun='Chapter', nouns='Chapters',
+ 'confessions-of-a-convert': dict(edition='ia-confessionsofaco00bensuoft-nb-r3', kind='story', noun='Chapter', nouns='Chapters',
   start_after='EDINBURGH, November, 1912.',
   end_before="[Note: Printed by BALLANTYNE, HANSON &* Co. at Paul's Work, Edinburgh]",
   parts=[
@@ -6458,7 +6458,7 @@ WORKS = {
    ('07-chapter-vii', '7', 'Chapter VII', {'text': '§ i.', 'occurrence': 5}, 'I do not suppose that anyone ever entered', 'she is the fount and river of it.'),
    ('08-chapter-viii', '8', 'Chapter VIII', {'text': '§ i.', 'occurrence': 6}, 'It seems very remarkable to be obliged to', 'it, and the Lamb is the lamp thereof."'),
   ]),
- 'fenelon-letters-to-women': dict(edition='ia-spiritualletters00fn-nb-r2', kind='ch', noun='Letter', nouns='Letters',
+ 'fenelon-letters-to-women': dict(edition='ia-spiritualletters00fn-nb-r3', kind='ch', noun='Letter', nouns='Letters',
   start_after='To One in Spiritual Distress The Life of Peace 252 253 256 262 275 279 284 286 290',
   end_before='MUIR AND PATERSON, PRINTERS, EDINBURGH.',
   parts=[
@@ -6866,7 +6866,7 @@ WORKS = {
    ('17-p5-an-answer-to-two-objections-which-may-be-made-to-this', 'XVII', 'An Answer to Two Objections Which May Be Made to This Introduction', ('CHAPTER XVII.', 'AN ANSWER TO TWO OBJECTIONS WHICH MAY BE MADE TO THIS INTRODUCTION.'), 'THE world will perhaps tell you, Philothea, that t', 'meditations with profound and close attention.'),
    ('18-p5-the-three-last-and-principal-advices-for-this-introduc', 'XVIII', 'The Three Last and Principal Advices for This Introduction', ('CHAPTER XVIII.', 'THE THREE LAST AND PRINCIPAL ADVICES FOR THIS INTRODUCTION.'), "'J0MS the first day of every month repeat,", 'endless ages of eternity. — Amen.'),
   ]),
- 'on-the-priesthood': dict(edition='ia-OnThePriesthood-ocr2-r3', kind='ch', noun='Chapter', nouns='Chapters',
+ 'on-the-priesthood': dict(edition='ia-OnThePriesthood-ocr2-r4', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='„ 9. The great advantage of timely fraud.',
   divisions=['BOOK II.', 'Chap. 1. The Priesthood the greatest evidence op love to Christ.', '„ 2. The dignity op the Priesthood greater', 'THAN THAT OP OTHER OFFICES.', '„ 3. The Priesthood requires a large and', 'ADMIRABLE SPIRIT.', '4. THE PRIESTHOOD FULL OF EXTREME DIFFI-', 'culty AND DANGER.', '„ 5. Chrysostom avoided the office out op love to Christ.', '„ 6. Proof of the virtue of Basil, and op his', 'GREAT LOVE.', '„ 7. Chrysostom did not avoid ordination because HE INTENDED TO INSULT THOSE WHO', 'DESTINED HIM FOR IT.', '8. CHRYSOSTOM EVEN FREED HIS FRIENDS FROM', 'BLAME BY HIS FLIGHT.', 'END OP BOOK II.', 'BOOK III', 'Chap. 1. They who suspected Chrysostom op de- CLINING THE PRIESTHOOD THROUGH ARRO-', 'GANCE, INJURED THEIR OWN REPUTATION.', ',, 2. He did not avoid it through vain glory.', '5) 9. IF HE HAD DESIRED GLORY HE WOULD RATHER', 'HAVE CHOSEN IT.', '» 4. THE PRIESTHOOD IS SOMETHING TREMEND-', 'ous; AND THE PRIESTHOOD OP THE NEW', 'TESTAMENT IS A MUCH MORE SOLEMN BUSI-', 'ness THAN THAT OP THE OLD LAW.', '„ 5. The great authority and honour op priests.', ",, 6. Priests the ministers op God's greatest", 'GIFTS.', ',, 7. S. Paul was awestruck when he con- TEMPLATED THE MAGNITUDE OF THIS OFFICE.', ',, 8. He who enters upon this office is often', 'LED INTO SIN UNLESS HE BE A VERY NOBLE-', 'MINDED MAN.', ',, 9. The man who is not op a noble spirit', 'IS ENSNARED BY VAIN GLORY AND ITS AT-', 'TENDANT EVILS.', '„ 10. The Priesthood not the cause op these', 'EVILS, BUT OUR OWN DULLNESS.', 'Chap. 11. The lust op domination is to be cast', 'OUT OF THE SOUL OP A PRIEST.', '„ 12. A PRIEST OUGHT TO BE A VERY WISE MAN.*', '„ 13. Other requirements besides abstinence', 'ARE LOOKED FOR IN A PRIEST.', '„ 14. Mental purity and activity hindered by nothing so much as by inordinate anger.', '„ 15. Another kind op conflict which is', 'FRAUGHT WITH PERIL.', '„ 16. What sort of man he must be who has', 'TO ENCOUNTER SO MANY STORMS.', '„ 17. Great caution demanded in the spiritual', 'OVERSIGHT OF VIRGINS.', '„ 18. The office of judge a difficult one.', 'END OP BOOK III.', 'BOOK IV.', 'Chap. 1. Not only those who are anxious to', 'ENTER THE CLERICAL OFFICE ARE SEVERELY', 'CORRECTED FOR THE SINS THEY COMMIT,', 'BUT THOSE ALSO WHO ARE CONSTRAINED TO', 'ACCEPT IT.', '“ 2. Such as ordain the unworthy will suffer', 'THE SAME PUNISHMENT, EVEN IF THEY ARE', 'UNACQUAINTED WITH THOSE WHO ARE OR-', 'DAINED.', '“ 3. Great ability to speak is required of a', 'PRIEST.', '„ 4. The priest should be prepared to contend with Greeks (pagans), Jews, and', 'HERETICS.', ',, 5. The priest ought to be well skilled in', 'THE ART OF REASONING.', '„ 6. Evidence supplied by S. Paul.', '„ 7. S. Paul was illustrious, not for his', 'MIRACLES ONLY, BUT FOR HIS ELOQUENCE.', '», 98. B. PAUL WOULD HAVE US EXCEL IN A SIMIlar MANNER.', '» 9. IF A PRIEST IS NOT ENDOWED WITH SUCH', 'QUALIFICATIONS, HE MUST NEEDS DO MUCH', 'HARM TO HIS PEOPLE.', 'L 2', 'END OF BOOK IV*', 'BOOK V.', 'Chap. 1. Public discourses require much labour', 'AND STUDY.', '“ 2. He that is appointed to the Priesthood ought to despise applause, and to be a', 'POWERFUL SPEAKER.', '„ 3. He that has not both these endowments WILL BE UNPROFITABLE TO THE', 'PEOPLE.', '„ 4. Detraction should especially be treated with contempt.', '„ 5. The learned priest requires more dili- GENCE THAN THE UNLEARNED.', '„ (5. The judgment of the unskilful multi- TUDE IS NOT TO BE WHOLLY DESPISED, NOR', 'ALTOGETHER REGARDED.', ',, 7. What is said should be prepared only', 'WITH THE VIEW OF PLEASING GOD.', '„ 8. He WHO IS NOT SUPREMELY INDIFFERENT TO', 'PRAISE, WILL BE SUBJECT TO MANY TROUBLES.', 'END OF BOOK V.', 'BOOK VI', 'Chap.', 'yy yy yy yy yy yy yy yy yy 1.', 'Priests are liable to correction for the', 'SINS OF OTHER MEN.', '2. Priests require to be more circumspect', 'THAN MONKS.', '3. The monk is less embarrassed than the', 'MAN WHO RULES IN THE CHURCH.', '4. The priest is entrusted with authority', 'OVER THE WORLD, AND WITH OTHER SOLEMN', 'DUTIES.', '5. The priest must be qualified for everything.', '6. To RULE WELL IN THE CHURCH IS A GREATER', 'PROOF OF ENDURANCE THAN TO BE A MONK.', '7. He who lives apart, and he who leads', 'A PUBLIC LIFE, HAVE DIFFERENT CARES.', '8. It is more easy for such as dwell apart to practise virtue, than for such as', 'HAVE THE CARE OF MANY.', '9. Popular suspicion is not to be treated', 'WITH CONTEMPT, EVEN WHEN UNFOUNDED.', '10. It is no great matter to save oneself.', 'Chap. 11. A far severer punishment awaits the', 'SINS OF PRIESTS THAN THOSE OF COMMON', 'MEN.', '„ 12. Examples to show that sorrow and fear', 'ARE CAUSED BY THE ANTICIPATION OF THE', 'PRIESTLY OFFICE.', '„ 13. Our conflict with the Devil is more', 'GRIEVOUS THAN ANY OTHER.'],
   books=[('01-b1-basil-the-best-of-all-the-friends-of-chrysostom', 'Book I'), ('01-b2-the-priesthood-the-greatest-evidence-of-love-to-christ', 'Book II'), ('01-b3-they-who-suspected-him-of-declining-the-priesthood-thr', 'Book III'), ('01-b4-not-only-those-who-are-anxious-to-enter-the-clerical-o', 'Book IV'), ('01-b5-public-discourses-require-much-labour-and-study', 'Book V'), ('01-b6-priests-are-liable-to-correction-for-the-sins-of-other', 'Book VI')],
@@ -7440,7 +7440,7 @@ WORKS = {
    ('19-b4-that-a-man-should-not-be-a-curious-searcher-of-the-sac', 'XVIII', 'That a man should not be a curious searcher of the Sacrament, but a humble imitator of Christ, submitting his sense to holy faith', ('CHAPTER XVIII', 'That a man should not be a curious searcher of the Sacrament, but a\nhumble imitator of Christ, submitting his sense to holy faith'), 'The Voice of the', 'Proverbs xxv. 27 (Vulg.).'),
   ]),
  # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
- 'city-of-god': dict(edition='pg-45304-45305-r2', kind='ch', noun='Book', nouns='Books',
+ 'city-of-god': dict(edition='pg-45304-45305-r3', kind='ch', noun='Book', nouns='Books',
   start_after='CONTENTS.',
   divisions=['THE CITY OF GOD.'],
   books=[('00-editors-preface', 'Volume I: Books I to XIII'), ('13-title-page-and-contents-of-volume-ii', 'Volume II: Books XIV to XXII')],
@@ -8982,7 +8982,7 @@ WORKS = {
    ('06-notes', 'Notes', 'Notes', 'NOTES.', '3. William Roper, 1496-1578, was sheriff of Kent in', '(B.M.). Another Edition, 1662 12mo (Oellinger).'),
    ('07-index', 'Index', 'Index', 'INDEX.', "Aiington, Alice, More's stepdaughter: 113, 119, 122. Anthony's, St.,", '31, 124. Wood, John a: 73.]'),
   ]),
- 'faber-foot-of-the-cross': dict(edition='ia-a580635100fabeuoft', kind='ch', noun='Part', nouns='Parts',
+ 'faber-foot-of-the-cross': dict(edition='ia-a580635100fabeuoft-r2', kind='ch', noun='Part', nouns='Parts',
   start_after='BY A MORE THAN COMMON SORROW.', divisions=['THE FOOT OF THE CROSS.'],
   end_before='RICHARDSON AND SON, PRINTERS, DERBY.',
   parts=[
@@ -9791,7 +9791,7 @@ WORKS = {
    ('09-the-last-word-about-it-all', 'VIII', '“The Last Word About It All”', ('CHAPTER VIII', '“THE LAST WORD ABOUT IT ALL”'), 'ST. THOMAS AQUINAS in his youth was insistently asking', "all generations, world without end. Amen/'"),
   ]),
  # auto_map draft (December 30, 2026): Ye Are Christ's: Eighty-four Considerations for Boys (ia-yearechrists00rickuoft), 84 parts.
- 'ye-are-christs-rickaby': dict(edition='ia-yearechrists00rickuoft', kind='ch', noun='Chapter', nouns='Chapters',
+ 'ye-are-christs-rickaby': dict(edition='ia-yearechrists00rickuoft-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='THESE Considerations are written for boys, not for rigidi Catones of severe mien and dreadful aspect. They are not arranged in any order. Each stands by itself. Boys have no love for treatises.',
   parts=[
    ('01-personal-responsibility', 'I', 'Personal Responsibility', 'I.— PERSONAL RESPONSIBILITY.', 'I HAVE to answer for myself to the God', "to God's grace given me now."),
@@ -9880,7 +9880,7 @@ WORKS = {
    ('84-a-happy-death', 'LXXXIV', 'A Happy Death', 'LXXXIV.— A HAPPY DEATH.', 'BOYS do not believe that they are ever going', 'the hour of my death, Amen.'),
   ]),
  # auto_map draft (December 30, 2026): Sin and Its Consequences (ia-a591995600mannuoft), 8 parts.
- 'manning-sin-and-its-consequences': dict(edition='ia-a591995600mannuoft', kind='ch', noun='Chapter', nouns='Chapters',
+ 'manning-sin-and-its-consequences': dict(edition='ia-a591995600mannuoft-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='LONDON: BURNS AND OATES,\nPortman Street and Paternoster Row\n1874',
   parts=[
    ('01-the-nature-of-sin', 'I', 'The Nature of Sin', ('I.', 'THE NATURE OF SIN.'), 'It is expedient for you that I go: for', '[Note: 7 Job xlii. 5, 6.]'),
@@ -9902,7 +9902,7 @@ WORKS = {
    ('04-the-spirit-of-antichrist', 'IV', 'The Spirit of Antichrist', ('LECTURE IV.', 'THE SPIRIT OF ANTICHRIST.'), "' If the world hate you, know ye that", '[Note: 24 St. Luke xxi. 28.]'),
   ]),
  # auto_map draft (December 30, 2026): On Union with God (ia-onunionwithgod00albeuoft), 17 parts.
- 'on-union-with-god-albert-the-great': dict(edition='ia-onunionwithgod00albeuoft', kind='ch', noun='Chapter', nouns='Chapters',
+ 'on-union-with-god-albert-the-great': dict(edition='ia-onunionwithgod00albeuoft-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='AND AT MANCHESTER, BIRMINGHAM, AND GLASGOW',
   parts=[
    ('01-preface', 'Preface', 'Preface', 'PREFACE', 'SURELY the most deeply-rooted need of the hum', 'ON UNION WITH GOD'),

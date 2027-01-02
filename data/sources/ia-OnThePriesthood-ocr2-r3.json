@@ -144,7 +144,7 @@
     }
   ],
   "text": "data/texts/ia-OnThePriesthood-ocr2-r3.txt",
-  "sha256": "78b05c207f33d99a6ffa1eff7d9993cea0a6024a8a0f0699c4d3d1ae65a20cf6",
+  "sha256": "f9aacdf310adb0777532a174df7cc0cb21f2b772a30bfaf41ada384a0e757282",
   "checked": "2026-12-24",
   "handFixes": [
     {
@@ -887,7 +887,7 @@
     "report": "docs/research/cm-rereads-2026-12/headings/ia-OnThePriesthood-ocr2.rep.json"
   },
   "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step.",
-  "bytes": 255909,
+  "bytes": 255892,
   "correctedFrom": {
     "edition": "ia-OnThePriesthood-ocr2-r2",
     "text": "data/texts/ia-OnThePriesthood-ocr2-r2.txt",
@@ -898,11 +898,5 @@
     "count": 104,
     "date": "2026-12-24",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-OnThePriesthood-ocr2-r2.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 181,
-    "skipped": 29
   }
 }

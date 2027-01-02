@@ -392,7 +392,10 @@ function read(render,id,editionId,part,anchor){
   // Part D (Orthodoxy pilot): a chapter ending after each chapter's last block: an ornament, "End of Chapter N", and the next chapter.
   var ENDS={};(function(){var T=(window.TEXT_PAGES||{})[w.id];if(!T||!T.d||T.edition!==e.id)return;T.i.forEach(function(x,k){var nx=T.i[k+1];
    ENDS[x[4]]='<div class="ch-end"><span class="ch-orn" aria-hidden="true">❦</span><p>End of '+esc(/^([0-9]+|[IVXLC]+)$/.test(x[1])?(T.k==='story'?'Story ':'Chapter ')+x[1]:x[1])+'</p>'+(nx?'<a href="#/read/'+w.id+'/'+e.id+'/'+Math.floor(nx[3]/size)+'/'+nx[3]+'">Next: '+esc(nx[1])+'. '+esc(nx[2])+'</a>':'')+'</div>'})})();
-  try{var sv=localStorage.getItem(key);if(sv!==null)saved=Number(sv)}catch(err){}
+  try{var sv=localStorage.getItem(key);
+   // A corrected edition gets a new id: carry over the place saved under the edition it replaces.
+   if(sv===null)w.editions.forEach(function(x){if(sv===null&&x.retired&&x.retired.replacedBy===e.id)sv=localStorage.getItem('bc-reading:'+x.id)});
+   if(sv!==null)saved=Number(sv)}catch(err){}
   var page=part!=null&&part!=='find'?Number(part):saved!=null?saved:0;page=Number.isInteger(page)?Math.max(0,Math.min(total-1,page)):0;
   var base='#/read/'+w.id+'/'+e.id;
   var headings=[];blocks.forEach(function(p,i){if(p.length<140&&/^(BOOK|CHAPTER|CANTO|PART)\s+([IVXLCDM]+|\d+)([. :\n]|$)/i.test(p))headings.push({title:p.replace(/\s+/g,' '),index:i})});

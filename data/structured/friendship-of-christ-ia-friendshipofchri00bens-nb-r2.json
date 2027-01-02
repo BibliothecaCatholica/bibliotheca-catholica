@@ -5,91 +5,91 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
-  "sha256": "84b9a44f2c58607af87b5dc3775ff1102ec8fdae8f6e06c0d2a6ab443bfa3bce",
-  "blocks": 545,
+  "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
+  "blocks": 557,
   "bodyStart": 6,
-  "bodyEnd": 543
+  "bodyEnd": 555
  },
  "source": "chapter map (tools/text_pages.py), 13 sermons",
  "blocks": [
   {
-   "block": 63,
+   "block": 75,
    "role": "chapter"
   },
   {
-   "block": 64,
+   "block": 76,
    "role": "heading"
   },
   {
-   "block": 83,
+   "block": 95,
    "role": "chapter"
   },
   {
-   "block": 84,
+   "block": 96,
    "role": "heading"
   },
   {
-   "block": 102,
+   "block": 114,
    "role": "chapter"
   },
   {
-   "block": 126,
+   "block": 138,
    "role": "chapter"
   },
   {
-   "block": 150,
+   "block": 162,
    "role": "heading"
   },
   {
-   "block": 151,
+   "block": 163,
    "role": "heading"
   },
   {
-   "block": 152,
+   "block": 164,
    "role": "chapter"
   },
   {
-   "block": 173,
+   "block": 185,
    "role": "chapter"
   },
   {
-   "block": 206,
+   "block": 218,
    "role": "chapter"
   },
   {
-   "block": 227,
+   "block": 239,
    "role": "chapter"
   },
   {
-   "block": 249,
+   "block": 261,
    "role": "chapter"
   },
   {
-   "block": 272,
+   "block": 284,
    "role": "chapter"
   },
   {
-   "block": 297,
+   "block": 309,
    "role": "chapter"
   },
   {
-   "block": 317,
+   "block": 329,
    "role": "heading"
   },
   {
-   "block": 318,
+   "block": 330,
    "role": "heading"
   },
   {
-   "block": 319,
+   "block": 331,
    "role": "chapter"
   },
   {
-   "block": 431,
+   "block": 443,
    "role": "chapter"
   },
   {
-   "block": 432,
+   "block": 444,
    "role": "heading"
   }
  ],
@@ -97,113 +97,113 @@
   {
    "num": "I",
    "title": "The Friendship of Christ (General)",
-   "heading": 63,
-   "start": 65,
-   "end": 82,
+   "heading": 75,
+   "start": 77,
+   "end": 94,
    "words": 2658
   },
   {
    "num": "II",
    "title": "The Friendship of Christ (Interior)",
-   "heading": 83,
-   "start": 85,
-   "end": 101,
+   "heading": 95,
+   "start": 97,
+   "end": 113,
    "words": 1867
   },
   {
    "num": "III",
    "title": "The Purgative Way",
-   "heading": 102,
-   "start": 103,
-   "end": 125,
+   "heading": 114,
+   "start": 115,
+   "end": 137,
    "words": 2751
   },
   {
    "num": "IV",
    "title": "The Illuminative Way",
-   "heading": 126,
-   "start": 127,
-   "end": 149,
+   "heading": 138,
+   "start": 139,
+   "end": 161,
    "words": 2366
   },
   {
    "num": "V",
    "title": "Christ in the Eucharist",
-   "heading": 152,
-   "start": 153,
-   "end": 172,
+   "heading": 164,
+   "start": 165,
+   "end": 184,
    "words": 2478,
    "before": [
-    150,
-    151
+    162,
+    163
    ]
   },
   {
    "num": "VI",
    "title": "Christ in the Church",
-   "heading": 173,
-   "start": 174,
-   "end": 205,
+   "heading": 185,
+   "start": 186,
+   "end": 217,
    "words": 2552
   },
   {
    "num": "VII",
    "title": "Christ in the Priest",
-   "heading": 206,
-   "start": 207,
-   "end": 226,
+   "heading": 218,
+   "start": 219,
+   "end": 238,
    "words": 2315
   },
   {
    "num": "VIII",
    "title": "Christ in the Saint",
-   "heading": 227,
-   "start": 228,
-   "end": 248,
+   "heading": 239,
+   "start": 240,
+   "end": 260,
    "words": 2226
   },
   {
    "num": "IX",
    "title": "Christ in the Sinner",
-   "heading": 249,
-   "start": 250,
-   "end": 271,
+   "heading": 261,
+   "start": 262,
+   "end": 283,
    "words": 1816
   },
   {
    "num": "X",
    "title": "Christ in the Average Man",
-   "heading": 272,
-   "start": 273,
-   "end": 296,
+   "heading": 284,
+   "start": 285,
+   "end": 308,
    "words": 1953
   },
   {
    "num": "XI",
    "title": "Christ in the Sufferer",
-   "heading": 297,
-   "start": 298,
-   "end": 316,
+   "heading": 309,
+   "start": 310,
+   "end": 328,
    "words": 1948
   },
   {
    "num": "XII",
    "title": "Christ Our Friend Crucified (The Seven Words)",
-   "heading": 319,
-   "start": 320,
-   "end": 430,
+   "heading": 331,
+   "start": 332,
+   "end": 442,
    "words": 11533,
    "before": [
-    317,
-    318
+    329,
+    330
    ]
   },
   {
    "num": "XIII",
    "title": "Christ Our Friend Vindicated (Easter Day)",
-   "heading": 431,
-   "start": 433,
-   "end": 475,
+   "heading": 443,
+   "start": 445,
+   "end": 487,
    "words": 3264
   }
  ],

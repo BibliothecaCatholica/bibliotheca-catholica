@@ -20096,6 +20096,110 @@
           "rightsBasis": "pd-date"
         }
       ]
+    },
+    {
+      "id": "athanasian-creed",
+      "title": "The Athanasian Creed",
+      "author": "Catholic Church",
+      "authorId": null,
+      "category": "Magisterium",
+      "tradition": "Catholic tradition",
+      "description": "The creed that begins Quicunque vult, in Latin and in English: forty-four verses on the Trinity and the Incarnation. The Latin and the English are both taken from Philip Schaff's Creeds of Christendom (1878) and can be read side by side.",
+      "about": [
+        "The Athanasian Creed, named from its first words Quicunque vult, sets out the faith of the Church in the Trinity and in the Incarnation in forty-four short verses. It bears the name of Athanasius by old custom; its author is not known, and it was written in Latin in the West.",
+        "Both texts here are taken from pages 66 to 70 of Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878), where the Latin and an English version stand in facing columns. The English is the old English of the Book of Common Prayer as Schaff revised it. Schaff's footnotes are left out, and so are the alternative renderings he adds in square brackets to the English."
+      ],
+      "excerpt": {
+        "editionId": "schaff-creeds2-athanasian-en",
+        "note": "Verse 3, in the hosted English text.",
+        "text": "And the Catholic Faith is this: That we worship one God in Trinity, and Trinity in Unity;"
+      },
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "5th or 6th century (this text from Schaff, The Creeds of Christendom, volume II, 1878)",
+      "editions": [
+        {
+          "id": "schaff-creeds2-athanasian-la",
+          "label": "Latin text from Schaff, The Creeds of Christendom, volume II (New York, 1878), pages 66-70",
+          "source": "https://archive.org/details/creedsofchristen02scha",
+          "language": "Latin",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Schaff, Philip, 1819-1893"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "The 44 verses of the Latin text as printed in Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878), pages 66-70. Prepared from the Internet Archive scan of that printing: machine readings of the pages, corrected against the page images, with 66 corrections logged. The verse numbers and the words in square brackets are the printing's. Schaff's footnotes are left out.",
+          "sourceTitle": "Symbolum Quicunque (Schaff, The Creeds of Christendom, vol. II, 1878)",
+          "text": "data/texts/schaff-creeds2-athanasian-la.txt",
+          "sha256": "792320b8f94999022d29237c7f6f8d15a418cf680f13535968280b13cd7a0c36",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the scan of Philip Schaff, The Creeds of Christendom, vol. II (New York: Harper & Brothers, 1878), pp. 66-70, and checked against the page images"
+        },
+        {
+          "id": "schaff-creeds2-athanasian-en",
+          "label": "English text from Schaff, The Creeds of Christendom, volume II (New York, 1878), pages 66-70",
+          "source": "https://archive.org/details/creedsofchristen02scha",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Schaff, Philip, 1819-1893"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "The English text printed beside the Latin in Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878), pages 66-70, under the heading \"Old Translation Revised\": the English of the Book of Common Prayer as Schaff revised it. Prepared from the Internet Archive scan of that printing: machine readings of the pages, corrected against the page images, with 35 corrections logged. Schaff adds alternative renderings in square brackets after some words; this reading text leaves them out, in 16 verses, and the text as printed is kept with the ledger. Schaff's footnotes are left out. The Latin can be read beside it.",
+          "sourceTitle": "The Athanasian Creed, Old Translation Revised (Schaff, The Creeds of Christendom, vol. II, 1878)",
+          "text": "data/texts/schaff-creeds2-athanasian-en.txt",
+          "sha256": "1a5cb42e802f7b808cdff6c337f70f6dc8f4643d874b3e009e91306a34d8392c",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the scan of Philip Schaff, The Creeds of Christendom, vol. II (New York: Harper & Brothers, 1878), pp. 66-70, and checked against the page images"
+        }
+      ]
+    },
+    {
+      "id": "nicene-creed-latin",
+      "title": "The Nicene Creed in Latin (325 and 381)",
+      "author": "Catholic Church",
+      "authorId": null,
+      "category": "Magisterium",
+      "tradition": "Catholic tradition",
+      "description": "Two old Latin forms of the Nicene Creed: the creed of Nicaea (325) in the version of Hilary of Poitiers, with its anathema, and the creed of Constantinople (381) in the version of Dionysius Exiguus. Latin text only, from Philip Schaff's Creeds of Christendom (1878).",
+      "about": [
+        "This short text gives two old Latin forms of the Nicene Creed. The first is the creed of the Council of Nicaea (325) in the Latin of Hilary of Poitiers, ending with the anathema against those who say there was a time when the Son was not. The second is the creed of the Council of Constantinople (381) in the Latin of Dionysius Exiguus; it does not have the word Filioque.",
+        "Both are taken from Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878), pages 57-58 and 60. Words in square brackets are variants as Schaff prints them. His notes, the Greek text and the later Western form are left out. English versions of both creeds are in the hosted Seven Ecumenical Councils."
+      ],
+      "reviewStatus": "source-checked",
+      "added": "2027-01-02",
+      "date": "325 and 381 (this text from Schaff, The Creeds of Christendom, volume II, 1878)",
+      "editions": [
+        {
+          "id": "schaff-creeds2-nicene-la",
+          "label": "Latin text from Schaff, The Creeds of Christendom, volume II (New York, 1878), pages 57-58 and 60",
+          "source": "https://archive.org/details/creedsofchristen02scha",
+          "language": "Latin",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Schaff, Philip, 1819-1893"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "The Latin of Hilary of Poitiers for the creed of 325 (page 60, with the anathema) and of Dionysius Exiguus for the creed of 381 (pages 57-58), as printed in Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878). Prepared from the Internet Archive scan of that printing: the archive's machine reading of the pages, corrected against the page images, with 70 corrections logged. Words in square brackets are variants as the printing gives them; small capitals are written in ordinary letters. Schaff's notes, the Greek text and the later Western form are left out.",
+          "sourceTitle": "Symbolum Nicaenum and Nicaeno-Constantinopolitanum, Latin (Schaff, The Creeds of Christendom, vol. II, 1878)",
+          "text": "data/texts/schaff-creeds2-nicene-la.txt",
+          "sha256": "44bbd76b2161190447b8cea5b9a58208cf71bbcaf701eb0711f522314b69f6d2",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the scan of Philip Schaff, The Creeds of Christendom, vol. II (New York: Harper & Brothers, 1878), pp. 57-58 and 60, and checked against the page images"
+        }
+      ]
     }
   ],
   "guided": [

@@ -30,6 +30,11 @@ Two kinds of pairing:
            one block per speaker's turn and aligned book by book to the English paragraphs by length. A group is shown only
            when its lengths fit and the speaker named at the head of each side is the same; the rest go to "review".
 
+  facing   the Athanasian Creed: one printing sets the Latin and an English version in facing columns, verse by verse, and
+           both are hosted editions of the same work. The Nth block of the English is shown beside the Nth block of the
+           Latin, between the START and END lines of both files; the build fails unless the two have the same number of
+           blocks and each pair opens with the same verse number. Nothing here is a translation of ours.
+
   python3 tools/parallel_text.py --pin-own ID FINAL.txt VERIFIED-FORMS.txt   # pin a new transcription into its record
 
 `--check` (part of `npm run build`) fails if a checksum differs, the Latin TXT or the alignment is not exactly what the
@@ -606,6 +611,11 @@ EDITIONS = {
     'ia-disciplinadeglis00cava-ne-en': {
         'kind': 'translation', 'work': 'disciplina-degli-spirituali', 'original': 'ia-disciplinadeglis00cava-ne', 'lang': 'it',
         'la_label': 'Giovanni Silvestri, Milan, 1838',
+    },
+    # A printing with the original and an English version in facing columns, both hosted (January 2, 2027).
+    'schaff-creeds2-athanasian-en': {
+        'kind': 'facing', 'work': 'athanasian-creed', 'original': 'schaff-creeds2-athanasian-la', 'lang': 'la',
+        'la_label': 'Schaff, The Creeds of Christendom, volume II, New York, 1878',
     },
 }
 
@@ -1399,6 +1409,31 @@ def build_translation(eid, cfg, en_raw):
     return la_text, {'id': cfg['original'], 'source': orig['source'], 'rights': orig['rights'], 'rightsBasis': orig['rightsBasis']}, groups, [], None, left
 
 
+def build_facing(eid, cfg, en_raw):
+    """The original and an English version from the same printing, set there in facing columns (the Athanasian Creed in
+    Schaff): both are hosted editions of one work, the original listed first, and block N of one stands beside block N of
+    the other. No translation checks apply, since neither text is ours; the numbered verses must agree."""
+    lib = json.loads((ROOT / 'data/library.json').read_text())
+    eds = {e['id']: e for w in lib['works'] if w['id'] == cfg['work'] for e in w['editions']}
+    orig = eds[cfg['original']]
+    la_raw = (ROOT / orig['text']).read_bytes()
+    if sha(la_raw) != orig['sha256']:
+        raise SystemExit('%s: the original is not the hosted file of its record' % eid)
+    if list(eds).index(cfg['original']) > list(eds).index(eid):
+        raise SystemExit('%s: the original is listed after the English' % eid)
+    if eds[eid].get('translation') or eds[eid]['source'] != orig['source']:
+        raise SystemExit('%s: a facing pair is two texts of one printing, and neither is a translation of ours' % eid)
+    la_text, en_text = la_raw.decode('utf-8'), en_raw.decode('utf-8-sig')
+    la0, lb = hosted_body(la_text, cfg['original'])
+    en0, ebk = hosted_body(en_text, eid)
+    num = lambda b: (re.match(r'(\d+)\. ', b) or [None, None])[1]
+    if len(lb) != len(ebk) or any(num(a) != num(b) for a, b in zip(lb, ebk)):
+        raise SystemExit('%s: the two texts do not have the same verses in the same order' % eid)
+    groups = [[[en0 + i], [la0 + i]] for i in range(len(lb))]
+    left = {'path': '/' + orig['text'], 'record': '/data/sources/%s.json' % cfg['original'], 'blocks': len(lb)}
+    return la_text, {'id': cfg['original'], 'source': orig['source'], 'rights': orig['rights'], 'rightsBasis': orig['rightsBasis']}, groups, [], None, left
+
+
 def build_chapters(eid, cfg, en_raw):
     """Our own Latin with numbered chapters (Bernard, On the Love of God): chapter n beside chapter n, blocks aligned by length."""
     src = gzip.decompress((PAR / cfg['source']).read_bytes())
@@ -1648,7 +1683,7 @@ def build_canons(eid, cfg, en_raw):
 
 
 BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue,
-            'translation': build_translation, 'chapters': build_chapters, 'canons': build_canons}
+            'translation': build_translation, 'chapters': build_chapters, 'canons': build_canons, 'facing': build_facing}
 
 
 def check_groups(eid, en_raw, txt, groups, review):
@@ -1692,7 +1727,7 @@ def run(check):
             out['refs'] = refs
         out_s = json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n'
         lp, ap = PAR / 'texts' / (eid + '-la.txt'), PAR / (eid + '.json')
-        if cfg['kind'] == 'translation':  # the other column is the hosted original itself: no copy under data/parallel/texts
+        if cfg['kind'] in ('translation', 'facing'):  # the other column is the hosted original itself: no copy under data/parallel/texts
             lp = ROOT / out['latin']['path'].lstrip('/')
         if check:
             if not lp.exists() or lp.read_bytes() != txt_b:
@@ -1700,7 +1735,7 @@ def run(check):
             if not ap.exists() or ap.read_text() != out_s:
                 bad.append('%s: alignment file is out of date (run tools/parallel_text.py)' % eid)
         else:
-            if cfg['kind'] != 'translation':
+            if cfg['kind'] not in ('translation', 'facing'):
                 lp.parent.mkdir(parents=True, exist_ok=True)
                 lp.write_bytes(txt_b)
             ap.write_text(out_s)

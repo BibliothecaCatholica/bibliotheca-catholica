@@ -49,16 +49,18 @@ section.chapter h2::after{content:'';display:block;width:14mm;border-top:.6pt so
 .reading-lines{white-space:pre-wrap;text-align:left;hyphens:manual}
 em.u .us{display:none}
 .reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:5mm 0 2mm;white-space:pre-line;break-after:avoid}
-.reading-break{text-align:center;letter-spacing:.35em;margin:4mm 0}
-.reading-note{font-size:9pt;line-height:1.4;margin:2mm 0 2mm 2mm;text-align:left}
-.reading-quote{margin-left:5mm;font-size:10.5pt}
+.reading-break{text-align:center;letter-spacing:.35em;margin:4mm 0;color:#8c7344}
+.reading-note{font-size:8.8pt;line-height:1.45;margin:2.5mm 0 2.5mm 3mm;padding-left:2.5mm;border-left:.6pt solid #c9b999;color:#3a322b;text-align:left}
+.reading-quote{margin-left:5mm;font-size:10.2pt;line-height:1.48}
 .pn{font-weight:bold}
 sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
-.pg-line{font-size:8.5pt;margin-top:10mm;text-align:center}
+.pg-line{font-size:8.5pt;margin-top:10mm;text-align:center;color:#5a4f46}
 section.notice,section.colophon{page-break-before:always;font-size:8.5pt}
 .edition-line{display:none}  /* the credit's short line is the PDF page footer (render_pdf.js), not a line under each chapter */
-section.about-edition{page-break-before:always;page-break-after:always;padding-top:30mm}
-section.about-edition h1{font-size:14pt;font-weight:400;text-align:center;font-variant:small-caps;letter-spacing:.05em;margin:0 0 8mm}
+section.about-edition{page-break-before:always;page-break-after:always;padding-top:26mm}
+section.about-edition h1{font-size:14pt;font-weight:400;text-align:center;font-variant:small-caps;letter-spacing:.06em;margin:0 0 8mm}
+.exlibris-mark{text-align:center;color:#b08d3c;font-size:15pt;margin:0 0 2mm}
+.exlibris-id{text-align:center;font-size:7.8pt;font-variant:small-caps;letter-spacing:.1em;color:#6b5f55;margin:0 0 8mm;padding-bottom:3mm;border-bottom:.6pt solid #d4c5a9}
 .edition-credit{margin:0 0 .6em;text-align:left}
 .edition-cite{font-size:8.5pt;margin-top:8mm;padding-top:3mm;border-top:.6pt solid #b08d3c;overflow-wrap:anywhere}
 section.notice h1,section.colophon h1{font-size:12pt;font-weight:400;text-align:center;font-variant:small-caps}
@@ -142,17 +144,64 @@ def build(edition, out_dir, full_notice=False):
     (out_dir / (edition + '-cover.html')).write_text(head.replace(css, cover_css) + parts[0] + '</body></html>', encoding='utf-8')
     (out_dir / (edition + '.html')).write_text(head + ''.join(parts[1:]) + '</body></html>', encoding='utf-8')
     subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '-cover.html')), str(out_dir / (edition + '-cover.pdf')), 'nofooter'], check=True, cwd=ROOT)
-    cr = EC.credit(w, ed)  # page number, then the short credit line, in the foot of every page after the cover
-    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf')), '', cr['footer'] if cr else ''], check=True, cwd=ROOT)
+    cr = EC.credit(w, ed)  # page number, then the short credit line + edition ID, in the foot of every page after the cover
+    footer_label = ('%s · %s' % (cr['footer'], edition)) if cr else ('Bibliotheca Catholica · ' + edition)
+    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf')), '', footer_label], check=True, cwd=ROOT)
     subprocess.run(['pdfunite', str(out_dir / (edition + '-cover.pdf')), str(out_dir / (edition + '-body.pdf')), str(pdf)], check=True)
+    canon_url = EC.work_url(m['work'])
+    src_url = ed.get('source') or ''
+    sha = ed.get('sha256') or ''
+    rights = ed.get('rights') or ''
+    xmp = (
+        '<?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?>'
+        '<x:xmpmeta xmlns:x="adobe:ns:meta/">'
+        '<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
+        '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:bc="https://bibliothecacatholica.com/ns/1.0/">'
+        '<dc:title><rdf:Alt><rdf:li xml:lang="x-default">%s</rdf:li></rdf:Alt></dc:title>'
+        '<dc:creator><rdf:Seq><rdf:li>%s</rdf:li></rdf:Seq></dc:creator>'
+        '<dc:publisher><rdf:Bag><rdf:li>Bibliotheca Catholica</rdf:li></rdf:Bag></dc:publisher>'
+        '<dc:identifier>urn:bibliotheca-catholica:%s:%s:%s</dc:identifier>'
+        '<dc:source>%s</dc:source>'
+        '<dc:rights><rdf:Alt><rdf:li xml:lang="x-default">%s</rdf:li></rdf:Alt></dc:rights>'
+        '<xmp:CreatorTool>Bibliotheca Catholica</xmp:CreatorTool>'
+        '<bc:edition>%s</bc:edition>'
+        '<bc:url>%s</bc:url>'
+        '<bc:sha256>%s</bc:sha256>'
+        '</rdf:Description></rdf:RDF></x:xmpmeta>'
+        '<?xpacket end="w"?>'
+    ) % (E(title), E(w['author']), E(m['work']), E(edition), E(sha[:12]), E(src_url), E(rights), E(edition), E(canon_url), E(sha))
+    meta_info = {
+        'title': title,
+        'author': w['author'],
+        'subject': 'Bibliotheca Catholica edition %s (%s)' % (edition, canon_url),
+        'keywords': 'Bibliotheca Catholica, %s, %s, %s' % (edition, canon_url, sha[:12]),
+        'creator': 'Bibliotheca Catholica',
+        'producer': 'Bibliotheca Catholica (bibliothecacatholica.com)',
+    }
     try:
-        from pypdf import PdfReader, PdfWriter
-        r = PdfReader(str(pdf)); wr = PdfWriter(clone_from=r)
-        wr.add_metadata({'/Title': title, '/Author': w['author'], '/Subject': 'Bibliotheca Catholica edition ' + edition,
-                         '/Producer': 'Bibliotheca Catholica'})
-        wr.write(str(pdf))
+        import pymupdf
+        doc = pymupdf.open(str(pdf))
+        doc.set_metadata(meta_info)
+        doc.set_xml_metadata(xmp)
+        tmp_pdf = out_dir / (edition + '-meta.pdf')
+        doc.save(str(tmp_pdf), deflate=True)
+        doc.close()
+        tmp_pdf.replace(pdf)
     except ImportError:
-        pass
+        try:
+            from pypdf import PdfReader, PdfWriter
+            r = PdfReader(str(pdf)); wr = PdfWriter(clone_from=r)
+            wr.add_metadata({
+                '/Title': meta_info['title'],
+                '/Author': meta_info['author'],
+                '/Subject': meta_info['subject'],
+                '/Keywords': meta_info['keywords'],
+                '/Creator': meta_info['creator'],
+                '/Producer': meta_info['producer'],
+            })
+            wr.write(str(pdf))
+        except ImportError:
+            pass
     return pdf
 
 

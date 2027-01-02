@@ -5,83 +5,91 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-thespiritualcombat-nb-ocr2.txt",
-  "sha256": "49a0ec1098bde5267f7abef41a4ac146f1d80bee73315d0ff359bdb2303803a4",
-  "blocks": 1324,
+  "sha256": "feb8c80deac284c9b9be5e38b2420ffac34313a6b0424aeeb316f8b75203db61",
+  "blocks": 1242,
   "bodyStart": 5,
-  "bodyEnd": 1322
+  "bodyEnd": 1240
  },
- "source": "chapter map (tools/text_pages.py), 120 chapters",
+ "source": "chapter map (tools/text_pages.py), 119 chapters",
  "blocks": [
   {
-   "block": 51,
+   "block": 28,
    "role": "chapter"
   },
   {
-   "block": 52,
+   "block": 29,
    "role": "heading"
   },
   {
-   "block": 78,
+   "block": 55,
    "role": "chapter"
   },
   {
-   "block": 79,
+   "block": 56,
    "role": "heading"
+  },
+  {
+   "block": 68,
+   "role": "chapter"
+  },
+  {
+   "block": 69,
+   "role": "heading"
+  },
+  {
+   "block": 80,
+   "role": "chapter"
+  },
+  {
+   "block": 81,
+   "role": "heading"
+  },
+  {
+   "block": 86,
+   "role": "chapter"
+  },
+  {
+   "block": 87,
+   "role": "heading"
+  },
+  {
+   "block": 90,
+   "role": "chapter"
   },
   {
    "block": 91,
-   "role": "chapter"
-  },
-  {
-   "block": 92,
    "role": "heading"
   },
   {
-   "block": 103,
+   "block": 98,
    "role": "chapter"
   },
   {
-   "block": 104,
+   "block": 99,
    "role": "heading"
   },
   {
-   "block": 109,
+   "block": 106,
    "role": "chapter"
   },
   {
-   "block": 110,
+   "block": 107,
    "role": "heading"
   },
   {
-   "block": 113,
+   "block": 117,
    "role": "chapter"
   },
   {
-   "block": 114,
+   "block": 118,
    "role": "heading"
   },
   {
-   "block": 121,
+   "block": 132,
    "role": "chapter"
   },
   {
-   "block": 122,
-   "role": "heading"
-  },
-  {
-   "block": 129,
-   "role": "chapter"
-  },
-  {
-   "block": 130,
-   "role": "heading"
-  },
-  {
-   "block": 140,
-   "role": "chapter"
-  },
-  {
-   "block": 141,
+   "block": 133,
    "role": "heading"
   },
   {
@@ -93,67 +101,67 @@
    "role": "heading"
   },
   {
-   "block": 180,
+   "block": 164,
    "role": "chapter"
   },
   {
-   "block": 181,
+   "block": 165,
    "role": "heading"
   },
   {
-   "block": 188,
+   "block": 176,
    "role": "chapter"
   },
   {
-   "block": 189,
+   "block": 177,
    "role": "heading"
   },
   {
-   "block": 200,
+   "block": 203,
    "role": "chapter"
   },
   {
-   "block": 201,
+   "block": 204,
    "role": "heading"
   },
   {
-   "block": 227,
+   "block": 212,
    "role": "chapter"
   },
   {
-   "block": 228,
+   "block": 213,
    "role": "heading"
   },
   {
-   "block": 238,
+   "block": 224,
    "role": "chapter"
   },
   {
-   "block": 239,
+   "block": 225,
    "role": "heading"
   },
   {
-   "block": 252,
+   "block": 231,
    "role": "chapter"
   },
   {
-   "block": 253,
+   "block": 232,
    "role": "heading"
   },
   {
-   "block": 259,
+   "block": 235,
    "role": "chapter"
   },
   {
-   "block": 260,
+   "block": 236,
    "role": "heading"
   },
   {
-   "block": 264,
+   "block": 245,
    "role": "chapter"
   },
   {
-   "block": 265,
+   "block": 246,
    "role": "heading"
   },
   {
@@ -165,115 +173,131 @@
    "role": "heading"
   },
   {
-   "block": 304,
+   "block": 295,
    "role": "chapter"
   },
   {
-   "block": 305,
+   "block": 296,
    "role": "heading"
   },
   {
-   "block": 327,
+   "block": 310,
    "role": "chapter"
   },
   {
-   "block": 328,
+   "block": 311,
    "role": "heading"
   },
   {
-   "block": 342,
+   "block": 319,
    "role": "chapter"
   },
   {
-   "block": 343,
+   "block": 320,
    "role": "heading"
   },
   {
-   "block": 351,
+   "block": 345,
    "role": "chapter"
   },
   {
-   "block": 352,
+   "block": 346,
    "role": "heading"
   },
   {
-   "block": 377,
+   "block": 357,
    "role": "chapter"
   },
   {
-   "block": 378,
+   "block": 358,
    "role": "heading"
   },
   {
-   "block": 389,
+   "block": 373,
    "role": "chapter"
   },
   {
-   "block": 390,
+   "block": 374,
    "role": "heading"
   },
   {
-   "block": 406,
+   "block": 385,
    "role": "chapter"
   },
   {
-   "block": 407,
+   "block": 386,
    "role": "heading"
   },
   {
-   "block": 418,
+   "block": 394,
    "role": "chapter"
   },
   {
-   "block": 419,
+   "block": 395,
    "role": "heading"
   },
   {
-   "block": 428,
+   "block": 402,
    "role": "chapter"
   },
   {
-   "block": 429,
+   "block": 403,
    "role": "heading"
   },
   {
-   "block": 436,
+   "block": 415,
    "role": "chapter"
   },
   {
-   "block": 437,
+   "block": 416,
    "role": "heading"
   },
   {
-   "block": 449,
+   "block": 423,
    "role": "chapter"
   },
   {
-   "block": 450,
+   "block": 424,
    "role": "heading"
   },
   {
-   "block": 457,
+   "block": 440,
    "role": "chapter"
   },
   {
-   "block": 458,
+   "block": 441,
    "role": "heading"
+  },
+  {
+   "block": 473,
+   "role": "chapter"
   },
   {
    "block": 474,
-   "role": "chapter"
-  },
-  {
-   "block": 475,
    "role": "heading"
   },
   {
-   "block": 508,
+   "block": 489,
    "role": "chapter"
   },
   {
-   "block": 509,
+   "block": 490,
+   "role": "heading"
+  },
+  {
+   "block": 494,
+   "role": "chapter"
+  },
+  {
+   "block": 495,
+   "role": "heading"
+  },
+  {
+   "block": 517,
+   "role": "chapter"
+  },
+  {
+   "block": 518,
    "role": "heading"
   },
   {
@@ -285,19 +309,19 @@
    "role": "heading"
   },
   {
-   "block": 529,
+   "block": 533,
    "role": "chapter"
   },
   {
-   "block": 530,
+   "block": 534,
    "role": "heading"
   },
   {
-   "block": 552,
+   "block": 547,
    "role": "chapter"
   },
   {
-   "block": 553,
+   "block": 548,
    "role": "heading"
   },
   {
@@ -309,59 +333,67 @@
    "role": "heading"
   },
   {
-   "block": 568,
+   "block": 573,
    "role": "chapter"
   },
   {
-   "block": 569,
+   "block": 574,
    "role": "heading"
+  },
+  {
+   "block": 581,
+   "role": "chapter"
   },
   {
    "block": 582,
-   "role": "chapter"
-  },
-  {
-   "block": 583,
    "role": "heading"
   },
   {
-   "block": 595,
+   "block": 589,
    "role": "chapter"
   },
   {
-   "block": 596,
+   "block": 590,
    "role": "heading"
   },
   {
-   "block": 609,
+   "block": 607,
    "role": "chapter"
   },
   {
-   "block": 610,
+   "block": 608,
    "role": "heading"
   },
   {
-   "block": 621,
+   "block": 628,
    "role": "chapter"
   },
   {
-   "block": 622,
+   "block": 629,
    "role": "heading"
   },
   {
-   "block": 625,
+   "block": 640,
    "role": "chapter"
   },
   {
-   "block": 626,
+   "block": 641,
    "role": "heading"
   },
   {
-   "block": 643,
+   "block": 653,
    "role": "chapter"
   },
   {
-   "block": 644,
+   "block": 654,
+   "role": "heading"
+  },
+  {
+   "block": 658,
+   "role": "chapter"
+  },
+  {
+   "block": 659,
    "role": "heading"
   },
   {
@@ -373,123 +405,139 @@
    "role": "heading"
   },
   {
-   "block": 678,
+   "block": 673,
    "role": "chapter"
   },
   {
-   "block": 679,
+   "block": 674,
    "role": "heading"
   },
   {
-   "block": 691,
+   "block": 687,
    "role": "chapter"
   },
   {
-   "block": 692,
+   "block": 688,
    "role": "heading"
   },
   {
-   "block": 696,
+   "block": 715,
    "role": "chapter"
   },
   {
-   "block": 697,
+   "block": 716,
    "role": "heading"
   },
   {
-   "block": 703,
+   "block": 737,
    "role": "chapter"
   },
   {
-   "block": 704,
+   "block": 738,
    "role": "heading"
   },
   {
-   "block": 711,
+   "block": 745,
    "role": "chapter"
   },
   {
-   "block": 712,
+   "block": 746,
    "role": "heading"
   },
   {
-   "block": 725,
+   "block": 760,
    "role": "chapter"
   },
   {
-   "block": 726,
+   "block": 761,
    "role": "heading"
   },
   {
-   "block": 755,
+   "block": 794,
    "role": "chapter"
   },
   {
-   "block": 756,
+   "block": 795,
    "role": "heading"
   },
   {
-   "block": 778,
+   "block": 804,
    "role": "chapter"
   },
   {
-   "block": 779,
+   "block": 805,
    "role": "heading"
   },
   {
-   "block": 786,
+   "block": 811,
    "role": "chapter"
   },
   {
-   "block": 787,
+   "block": 812,
    "role": "heading"
   },
   {
-   "block": 801,
+   "block": 824,
    "role": "chapter"
   },
   {
-   "block": 802,
+   "block": 825,
    "role": "heading"
   },
   {
-   "block": 838,
+   "block": 847,
    "role": "chapter"
   },
   {
-   "block": 839,
+   "block": 848,
    "role": "heading"
   },
   {
-   "block": 849,
+   "block": 858,
    "role": "chapter"
   },
   {
-   "block": 850,
+   "block": 859,
    "role": "heading"
   },
   {
-   "block": 856,
+   "block": 866,
    "role": "chapter"
   },
   {
-   "block": 857,
+   "block": 867,
    "role": "heading"
   },
   {
-   "block": 869,
+   "block": 874,
    "role": "chapter"
   },
   {
-   "block": 870,
+   "block": 875,
    "role": "heading"
   },
   {
-   "block": 892,
+   "block": 883,
    "role": "chapter"
   },
   {
-   "block": 893,
+   "block": 884,
+   "role": "heading"
+  },
+  {
+   "block": 889,
+   "role": "chapter"
+  },
+  {
+   "block": 890,
+   "role": "heading"
+  },
+  {
+   "block": 894,
+   "role": "chapter"
+  },
+  {
+   "block": 895,
    "role": "heading"
   },
   {
@@ -501,6 +549,14 @@
    "role": "heading"
   },
   {
+   "block": 908,
+   "role": "chapter"
+  },
+  {
+   "block": 909,
+   "role": "heading"
+  },
+  {
    "block": 911,
    "role": "chapter"
   },
@@ -509,79 +565,67 @@
    "role": "heading"
   },
   {
-   "block": 919,
+   "block": 917,
    "role": "chapter"
   },
   {
-   "block": 920,
+   "block": 918,
    "role": "heading"
   },
   {
-   "block": 929,
+   "block": 925,
    "role": "chapter"
+  },
+  {
+   "block": 926,
+   "role": "heading"
   },
   {
    "block": 930,
-   "role": "heading"
-  },
-  {
-   "block": 935,
    "role": "chapter"
   },
   {
-   "block": 936,
+   "block": 931,
    "role": "heading"
+  },
+  {
+   "block": 939,
+   "role": "chapter"
   },
   {
    "block": 940,
+   "role": "heading"
+  },
+  {
+   "block": 942,
    "role": "chapter"
   },
   {
-   "block": 941,
+   "block": 943,
    "role": "heading"
   },
   {
-   "block": 946,
-   "role": "heading"
-  },
-  {
-   "block": 947,
-   "role": "heading"
-  },
-  {
-   "block": 948,
-   "role": "heading"
-  },
-  {
-   "block": 949,
+   "block": 953,
    "role": "chapter"
-  },
-  {
-   "block": 950,
-   "role": "heading"
   },
   {
    "block": 954,
-   "role": "chapter"
-  },
-  {
-   "block": 955,
    "role": "heading"
   },
   {
-   "block": 958,
+   "block": 961,
    "role": "chapter"
   },
   {
-   "block": 959,
+   "block": 962,
    "role": "heading"
   },
   {
-   "block": 964,
+   "block": 967,
    "role": "chapter"
   },
   {
-   "block": 965,
+   "block": 968,
    "role": "heading"
   },
   {
@@ -593,19 +637,11 @@
    "role": "heading"
   },
   {
-   "block": 977,
+   "block": 983,
    "role": "chapter"
   },
   {
-   "block": 978,
-   "role": "heading"
-  },
-  {
-   "block": 986,
-   "role": "chapter"
-  },
-  {
-   "block": 987,
+   "block": 984,
    "role": "heading"
   },
   {
@@ -617,19 +653,35 @@
    "role": "heading"
   },
   {
-   "block": 1000,
+   "block": 992,
    "role": "chapter"
   },
   {
-   "block": 1001,
+   "block": 993,
    "role": "heading"
   },
   {
-   "block": 1008,
+   "block": 997,
    "role": "chapter"
   },
   {
-   "block": 1009,
+   "block": 998,
+   "role": "heading"
+  },
+  {
+   "block": 1005,
+   "role": "chapter"
+  },
+  {
+   "block": 1006,
+   "role": "heading"
+  },
+  {
+   "block": 1010,
+   "role": "chapter"
+  },
+  {
+   "block": 1011,
    "role": "heading"
   },
   {
@@ -641,83 +693,75 @@
    "role": "heading"
   },
   {
-   "block": 1019,
+   "block": 1018,
    "role": "chapter"
   },
   {
-   "block": 1020,
+   "block": 1019,
    "role": "heading"
+  },
+  {
+   "block": 1023,
+   "role": "chapter"
+  },
+  {
+   "block": 1024,
+   "role": "heading"
+  },
+  {
+   "block": 1029,
+   "role": "chapter"
   },
   {
    "block": 1030,
-   "role": "chapter"
-  },
-  {
-   "block": 1031,
    "role": "heading"
   },
   {
-   "block": 1036,
+   "block": 1033,
    "role": "chapter"
   },
   {
-   "block": 1037,
+   "block": 1034,
    "role": "heading"
+  },
+  {
+   "block": 1038,
+   "role": "chapter"
   },
   {
    "block": 1039,
-   "role": "chapter"
-  },
-  {
-   "block": 1040,
    "role": "heading"
   },
   {
-   "block": 1045,
+   "block": 1047,
    "role": "chapter"
   },
   {
-   "block": 1046,
+   "block": 1048,
    "role": "heading"
+  },
+  {
+   "block": 1053,
+   "role": "chapter"
   },
   {
    "block": 1054,
-   "role": "chapter"
-  },
-  {
-   "block": 1055,
    "role": "heading"
-  },
-  {
-   "block": 1059,
-   "role": "chapter"
-  },
-  {
-   "block": 1060,
-   "role": "heading"
-  },
-  {
-   "block": 1063,
-   "role": "chapter"
   },
   {
    "block": 1064,
-   "role": "heading"
-  },
-  {
-   "block": 1067,
    "role": "chapter"
   },
   {
-   "block": 1068,
+   "block": 1065,
    "role": "heading"
-  },
-  {
-   "block": 1074,
-   "role": "chapter"
   },
   {
    "block": 1075,
+   "role": "chapter"
+  },
+  {
+   "block": 1076,
    "role": "heading"
   },
   {
@@ -729,91 +773,91 @@
    "role": "heading"
   },
   {
-   "block": 1085,
+   "block": 1087,
    "role": "chapter"
   },
   {
-   "block": 1086,
+   "block": 1088,
    "role": "heading"
   },
   {
-   "block": 1090,
+   "block": 1096,
    "role": "chapter"
   },
   {
-   "block": 1091,
+   "block": 1097,
    "role": "heading"
   },
   {
-   "block": 1099,
+   "block": 1101,
    "role": "chapter"
   },
   {
-   "block": 1100,
+   "block": 1102,
    "role": "heading"
   },
   {
-   "block": 1105,
+   "block": 1108,
    "role": "chapter"
   },
   {
-   "block": 1106,
+   "block": 1109,
    "role": "heading"
-  },
-  {
-   "block": 1116,
-   "role": "chapter"
   },
   {
    "block": 1117,
-   "role": "heading"
-  },
-  {
-   "block": 1127,
    "role": "chapter"
   },
   {
-   "block": 1128,
+   "block": 1118,
    "role": "heading"
   },
   {
-   "block": 1134,
+   "block": 1122,
    "role": "chapter"
   },
   {
-   "block": 1135,
+   "block": 1123,
    "role": "heading"
   },
   {
-   "block": 1140,
+   "block": 1138,
    "role": "chapter"
   },
   {
-   "block": 1141,
+   "block": 1139,
    "role": "heading"
   },
   {
-   "block": 1150,
+   "block": 1147,
    "role": "chapter"
   },
   {
-   "block": 1151,
+   "block": 1148,
    "role": "heading"
+  },
+  {
+   "block": 1154,
+   "role": "chapter"
   },
   {
    "block": 1155,
-   "role": "chapter"
-  },
-  {
-   "block": 1156,
    "role": "heading"
   },
   {
-   "block": 1162,
+   "block": 1163,
    "role": "chapter"
   },
   {
-   "block": 1163,
+   "block": 1164,
+   "role": "heading"
+  },
+  {
+   "block": 1167,
+   "role": "chapter"
+  },
+  {
+   "block": 1168,
    "role": "heading"
   },
   {
@@ -825,19 +869,43 @@
    "role": "heading"
   },
   {
-   "block": 1176,
+   "block": 1174,
    "role": "chapter"
   },
   {
-   "block": 1177,
+   "block": 1175,
    "role": "heading"
   },
   {
-   "block": 1192,
+   "block": 1178,
    "role": "chapter"
   },
   {
-   "block": 1193,
+   "block": 1179,
+   "role": "heading"
+  },
+  {
+   "block": 1182,
+   "role": "chapter"
+  },
+  {
+   "block": 1183,
+   "role": "heading"
+  },
+  {
+   "block": 1190,
+   "role": "chapter"
+  },
+  {
+   "block": 1191,
+   "role": "heading"
+  },
+  {
+   "block": 1198,
+   "role": "chapter"
+  },
+  {
+   "block": 1199,
    "role": "heading"
   },
   {
@@ -849,139 +917,51 @@
    "role": "heading"
   },
   {
-   "block": 1209,
+   "block": 1207,
    "role": "chapter"
   },
   {
-   "block": 1210,
+   "block": 1208,
    "role": "heading"
   },
   {
-   "block": 1218,
+   "block": 1214,
    "role": "chapter"
+  },
+  {
+   "block": 1215,
+   "role": "heading"
   },
   {
    "block": 1219,
-   "role": "heading"
+   "role": "chapter"
   },
   {
-   "block": 1222,
-   "role": "chapter"
+   "block": 1220,
+   "role": "heading"
   },
   {
    "block": 1223,
-   "role": "heading"
-  },
-  {
-   "block": 1227,
    "role": "chapter"
   },
   {
-   "block": 1228,
+   "block": 1224,
    "role": "heading"
   },
   {
-   "block": 1230,
+   "block": 1232,
    "role": "chapter"
   },
   {
-   "block": 1231,
+   "block": 1233,
    "role": "heading"
   },
   {
-   "block": 1234,
+   "block": 1237,
    "role": "chapter"
-  },
-  {
-   "block": 1235,
-   "role": "heading"
   },
   {
    "block": 1238,
-   "role": "chapter"
-  },
-  {
-   "block": 1239,
-   "role": "heading"
-  },
-  {
-   "block": 1246,
-   "role": "chapter"
-  },
-  {
-   "block": 1247,
-   "role": "heading"
-  },
-  {
-   "block": 1254,
-   "role": "chapter"
-  },
-  {
-   "block": 1255,
-   "role": "heading"
-  },
-  {
-   "block": 1257,
-   "role": "chapter"
-  },
-  {
-   "block": 1258,
-   "role": "heading"
-  },
-  {
-   "block": 1264,
-   "role": "chapter"
-  },
-  {
-   "block": 1265,
-   "role": "heading"
-  },
-  {
-   "block": 1271,
-   "role": "chapter"
-  },
-  {
-   "block": 1272,
-   "role": "heading"
-  },
-  {
-   "block": 1276,
-   "role": "chapter"
-  },
-  {
-   "block": 1277,
-   "role": "heading"
-  },
-  {
-   "block": 1281,
-   "role": "chapter"
-  },
-  {
-   "block": 1282,
-   "role": "heading"
-  },
-  {
-   "block": 1290,
-   "role": "chapter"
-  },
-  {
-   "block": 1291,
-   "role": "heading"
-  },
-  {
-   "block": 1295,
-   "role": "chapter"
-  },
-  {
-   "block": 1296,
-   "role": "heading"
-  },
-  {
-   "block": 1305,
-   "role": "chapter"
-  },
-  {
-   "block": 1306,
    "role": "heading"
   }
  ],
@@ -989,974 +969,961 @@
   {
    "num": "I",
    "title": "In what Christian Perfection consists; and that the attainment of it involves a struggle, and of four things necessary for this conflict",
-   "heading": 51,
-   "start": 53,
-   "end": 77,
-   "words": 1602
+   "heading": 28,
+   "start": 30,
+   "end": 54,
+   "words": 1573
   },
   {
    "num": "II",
    "title": "Of Distrust of Ourselves",
-   "heading": 78,
-   "start": 80,
-   "end": 90,
-   "words": 782
+   "heading": 55,
+   "start": 57,
+   "end": 67,
+   "words": 760
   },
   {
    "num": "III",
    "title": "Of Trust in God",
-   "heading": 91,
-   "start": 93,
-   "end": 102,
-   "words": 674
+   "heading": 68,
+   "start": 70,
+   "end": 79,
+   "words": 651
   },
   {
    "num": "IV",
    "title": "How we may know whether we are acting with Self-distrust and Trust in God",
-   "heading": 103,
-   "start": 105,
-   "end": 108,
-   "words": 304
+   "heading": 80,
+   "start": 82,
+   "end": 85,
+   "words": 298
   },
   {
    "num": "V",
    "title": "Of the mistake of many, who hold Timidity for a Virtue",
-   "heading": 109,
-   "start": 111,
-   "end": 112,
-   "words": 201
+   "heading": 86,
+   "start": 88,
+   "end": 89,
+   "words": 190
   },
   {
    "num": "VI",
    "title": "Further advice as to obtaining this Distrust of Self and Trust in God",
-   "heading": 113,
-   "start": 115,
-   "end": 120,
-   "words": 404
+   "heading": 90,
+   "start": 92,
+   "end": 97,
+   "words": 399
   },
   {
    "num": "VII",
    "title": "Of Spiritual Exercise; and first of the Exercise of the Understanding, which must be preserved from Ignorance and Curiosity",
-   "heading": 121,
-   "start": 123,
-   "end": 128,
-   "words": 463
+   "heading": 98,
+   "start": 100,
+   "end": 105,
+   "words": 461
   },
   {
    "num": "VIII",
    "title": "Of the Hindrances to a right Discernment of Things, and of the course which we should take in order to Judge truly concerning them",
-   "heading": 129,
-   "start": 131,
-   "end": 139,
-   "words": 492
+   "heading": 106,
+   "start": 108,
+   "end": 116,
+   "words": 486
   },
   {
    "num": "IX",
    "title": "Of another Thing from which the Understanding must be preserved in order to exercise a Right Judgment",
-   "heading": 140,
-   "start": 142,
-   "end": 155,
-   "words": 621
+   "heading": 117,
+   "start": 119,
+   "end": 131,
+   "words": 597
   },
   {
    "num": "X",
    "title": "Of the Exercise of the Will, and of the End to which all our Actions, both inward and outward, should be directed",
-   "heading": 156,
-   "start": 158,
-   "end": 179,
-   "words": 1438
+   "heading": 132,
+   "start": 134,
+   "end": 155,
+   "words": 1426
   },
   {
    "num": "XI",
    "title": "Of some Considerations which may induce the Will to seek in all things the Good Pleasure of God",
-   "heading": 180,
-   "start": 182,
-   "end": 187,
-   "words": 284
+   "heading": 156,
+   "start": 158,
+   "end": 163,
+   "words": 275
   },
   {
    "num": "XII",
    "title": "Of the many Wills which are in Man, and of the Warfare between them",
-   "heading": 188,
-   "start": 190,
-   "end": 199,
-   "words": 835
+   "heading": 164,
+   "start": 166,
+   "end": 175,
+   "words": 824
   },
   {
    "num": "XIII",
    "title": "Of the way to resist the Sensual Impulses, and of the Acts to be performed by the Will, in order to acquire Habits of Virtue",
-   "heading": 200,
-   "start": 202,
-   "end": 226,
-   "words": 1501
+   "heading": 176,
+   "start": 178,
+   "end": 202,
+   "words": 1481
   },
   {
    "num": "XIV",
    "title": "What ought to be done when the higher Will seems to be wholly overcome and stifled by the lower Will, and by its Enemies",
-   "heading": 227,
-   "start": 229,
-   "end": 237,
-   "words": 878
+   "heading": 203,
+   "start": 205,
+   "end": 211,
+   "words": 840
   },
   {
    "num": "XV",
    "title": "Some Suggestions about the manner of Fighting; and especially against what Enemies, and with what Virtues, we should contend",
-   "heading": 238,
-   "start": 240,
-   "end": 251,
-   "words": 469
+   "heading": 212,
+   "start": 214,
+   "end": 223,
+   "words": 457
   },
   {
    "num": "XVI",
    "title": "In what way the Soldier of Christ should take the Field early in the Morning",
-   "heading": 252,
-   "start": 254,
-   "end": 258,
-   "words": 680
+   "heading": 224,
+   "start": 226,
+   "end": 230,
+   "words": 675
   },
   {
    "num": "XVII",
    "title": "Of the Order to be observed in the Conflict with our Evil Passions",
-   "heading": 259,
-   "start": 261,
-   "end": 263,
-   "words": 147
+   "heading": 231,
+   "start": 233,
+   "end": 234,
+   "words": 135
   },
   {
    "num": "XVIII",
    "title": "Of the way to overcome Sudden Risings of the Passions",
-   "heading": 264,
-   "start": 266,
-   "end": 273,
-   "words": 526
+   "heading": 235,
+   "start": 237,
+   "end": 244,
+   "words": 513
   },
   {
    "num": "XIX",
    "title": "How to resist the Lusts of the Flesh",
-   "heading": 274,
-   "start": 276,
-   "end": 303,
-   "words": 1600
+   "heading": 245,
+   "start": 247,
+   "end": 273,
+   "words": 1576
   },
   {
    "num": "XX",
    "title": "Of the Way to overcome Sloth",
-   "heading": 304,
-   "start": 306,
-   "end": 326,
-   "words": 1307
+   "heading": 274,
+   "start": 276,
+   "end": 294,
+   "words": 1259
   },
   {
    "num": "XXI",
    "title": "Of the Guard of the Outward Senses, and how from these we may pass to the Contemplation of the Divinity",
-   "heading": 327,
-   "start": 329,
-   "end": 341,
-   "words": 1026
+   "heading": 295,
+   "start": 297,
+   "end": 309,
+   "words": 1006
   },
   {
    "num": "XXII",
    "title": "How the same Things may offer us opportunities of regulating our Senses by passing on to Meditation on the Incarnate Word in the Mysteries of His Life and Passion",
-   "heading": 342,
-   "start": 344,
-   "end": 350,
-   "words": 469
+   "heading": 310,
+   "start": 312,
+   "end": 318,
+   "words": 458
   },
   {
    "num": "XXIII",
    "title": "Of other ways of Governing our Senses according to the different occasions which happen",
-   "heading": 351,
-   "start": 353,
-   "end": 376,
-   "words": 1493
+   "heading": 319,
+   "start": 321,
+   "end": 344,
+   "words": 1472
   },
   {
    "num": "XXIV",
    "title": "How to Rule the Tongue",
-   "heading": 377,
-   "start": 379,
-   "end": 388,
-   "words": 678
+   "heading": 345,
+   "start": 347,
+   "end": 356,
+   "words": 658
   },
   {
    "num": "XXV",
    "title": "That the Soldier of Christ, if he would be successful against his Enemies, must, as far as possible, lay aside all Agitation and Anxiety of Mind",
-   "heading": 389,
-   "start": 391,
-   "end": 405,
-   "words": 987
+   "heading": 357,
+   "start": 359,
+   "end": 372,
+   "words": 954
   },
   {
    "num": "XXVI",
    "title": "What we must do when we are Wounded",
-   "heading": 406,
-   "start": 408,
-   "end": 417,
-   "words": 661
+   "heading": 373,
+   "start": 375,
+   "end": 384,
+   "words": 611
   },
   {
    "num": "XXVII",
    "title": "Of the Order which the Devil observes in his Assaults and Stratagems against those who give themselves to a Holy Life, and those who are already found in the Bondage of Sin",
-   "heading": 418,
-   "start": 420,
-   "end": 427,
-   "words": 124
+   "heading": 385,
+   "start": 387,
+   "end": 393,
+   "words": 118
   },
   {
    "num": "XXVIII",
    "title": "Of the Assaults and Devices which the Devil employs against those who are held in the Bondage of Sin",
-   "heading": 428,
-   "start": 430,
-   "end": 435,
-   "words": 319
+   "heading": 394,
+   "start": 396,
+   "end": 401,
+   "words": 311
   },
   {
    "num": "XXIX",
    "title": "Of the Wiles and Delusions by which the Devil holds captive those who are conscious of their Misery, and desire to be free; and how it is our Resolutions are so often fruitless",
-   "heading": 436,
-   "start": 438,
-   "end": 448,
-   "words": 644
+   "heading": 402,
+   "start": 404,
+   "end": 414,
+   "words": 636
   },
   {
    "num": "XXX",
    "title": "Of the Delusion of those who imagine that they are going on to Perfection",
-   "heading": 449,
-   "start": 451,
-   "end": 456,
-   "words": 407
+   "heading": 415,
+   "start": 417,
+   "end": 422,
+   "words": 388
   },
   {
    "num": "XXXI",
    "title": "Of the Devil's Deceits and Struggles to draw us away from the Path of Perfection",
-   "heading": 457,
-   "start": 459,
-   "end": 473,
-   "words": 1130
+   "heading": 423,
+   "start": 425,
+   "end": 439,
+   "words": 1118
   },
   {
    "num": "XXXII",
    "title": "Of the last above-named Assault and Stratagem, whereby the Devil tries to make the Virtues we have acquired the Occasions of our Ruin",
-   "heading": 474,
-   "start": 476,
-   "end": 507,
-   "words": 2031
+   "heading": 440,
+   "start": 442,
+   "end": 472,
+   "words": 1999
   },
   {
    "num": "XXXIII",
    "title": "Of certain Suggestions for overcoming our Evil Passions, and gaining new Virtues",
-   "heading": 508,
-   "start": 510,
-   "end": 523,
-   "words": 845
+   "heading": 473,
+   "start": 475,
+   "end": 488,
+   "words": 838
   },
   {
    "num": "XXXIV",
    "title": "That Virtues are to be gained by degrees, by Exercising ourselves in their gradual formation, and that our Attention must first be given to one step, and then to another",
-   "heading": 524,
-   "start": 526,
-   "end": 528,
-   "words": 405
+   "heading": 489,
+   "start": 491,
+   "end": 493,
+   "words": 374
   },
   {
    "num": "XXXV",
    "title": "Of the Means by which Virtues are acquired, and of the Way we should Use them, allowing some space of Time to one Virtue only",
-   "heading": 529,
-   "start": 531,
-   "end": 551,
-   "words": 678
+   "heading": 494,
+   "start": 496,
+   "end": 516,
+   "words": 677
   },
   {
    "num": "XXXVI",
    "title": "That in the Exercise of Virtue we must continually Advance with Diligence",
-   "heading": 552,
-   "start": 554,
-   "end": 558,
-   "words": 331
+   "heading": 517,
+   "start": 519,
+   "end": 523,
+   "words": 324
   },
   {
    "num": "XXXVII",
    "title": "That as we must always continue in the Exercise of the Virtues, so we must not shun any Opportunity which offers itself for their Attainment",
-   "heading": 559,
-   "start": 561,
-   "end": 567,
-   "words": 433
+   "heading": 524,
+   "start": 526,
+   "end": 532,
+   "words": 432
   },
   {
    "num": "XXXVIII",
    "title": "That we ought to regard as precious every Opportunity which is afforded to us for the Acquisition of Virtues; and chiefly those which present the greatest Difficulties",
-   "heading": 568,
-   "start": 570,
-   "end": 581,
-   "words": 731
+   "heading": 533,
+   "start": 535,
+   "end": 546,
+   "words": 723
   },
   {
    "num": "XXXIX",
    "title": "How to avail ourselves of the various Occasions which present themselves for the Exercise of a single Virtue",
-   "heading": 582,
-   "start": 584,
-   "end": 594,
-   "words": 392
+   "heading": 547,
+   "start": 549,
+   "end": 558,
+   "words": 386
   },
   {
    "num": "XL",
    "title": "Of the length of time to be given to the Exercise of each particular Virtue, and of the marks of Spiritual Advancement",
-   "heading": 595,
-   "start": 597,
-   "end": 608,
-   "words": 487
+   "heading": 559,
+   "start": 561,
+   "end": 572,
+   "words": 476
   },
   {
    "num": "XLI",
    "title": "That we must not yield to the wish to be rid of the Trials which we are bearing patiently; and how we should rule all our Desires so as to grow in Holiness",
-   "heading": 609,
-   "start": 611,
-   "end": 620,
-   "words": 1048
+   "heading": 573,
+   "start": 575,
+   "end": 580,
+   "words": 412
   },
   {
    "num": "XLII",
    "title": "How to resist the Devil when he tries to ensnare us by an indiscreet Zeal",
-   "heading": 621,
-   "start": 623,
-   "end": 624,
-   "words": 88
+   "heading": 581,
+   "start": 583,
+   "end": 588,
+   "words": 702
   },
   {
    "num": "XLIII",
    "title": "Of the Power of our Evil Inclinations, and of the Way the Devil tempts us to form rash Judgments of our Neighbour, and how to resist him",
-   "heading": 625,
-   "start": 627,
-   "end": 642,
-   "words": 746
+   "heading": 589,
+   "start": 591,
+   "end": 606,
+   "words": 726
   },
   {
    "num": "XLIV",
    "title": "Of Prayer",
-   "heading": 643,
-   "start": 645,
-   "end": 664,
-   "words": 1205
+   "heading": 607,
+   "start": 609,
+   "end": 627,
+   "words": 1193
   },
   {
    "num": "XLV",
    "title": "What is Mental Prayer",
-   "heading": 665,
-   "start": 667,
-   "end": 677,
-   "words": 531
+   "heading": 628,
+   "start": 630,
+   "end": 639,
+   "words": 524
   },
   {
    "num": "XLVI",
    "title": "Of Meditation",
-   "heading": 678,
-   "start": 680,
-   "end": 690,
-   "words": 414
+   "heading": 640,
+   "start": 642,
+   "end": 652,
+   "words": 413
   },
   {
    "num": "XLVII",
    "title": "Of another Way of Praying by Way of Meditation",
-   "heading": 691,
-   "start": 693,
-   "end": 695,
-   "words": 122
+   "heading": 653,
+   "start": 655,
+   "end": 657,
+   "words": 120
   },
   {
    "num": "XLVIII",
    "title": "Of a Way of Praying by means of the Blessed Virgin Mary",
-   "heading": 696,
-   "start": 698,
-   "end": 702,
-   "words": 457
+   "heading": 658,
+   "start": 660,
+   "end": 664,
+   "words": 451
   },
   {
    "num": "XLIX",
    "title": "Of certain Considerations as to Faith and Confidence in the Prayers of the Virgin Mary",
-   "heading": 703,
-   "start": 705,
-   "end": 710,
-   "words": 387
+   "heading": 665,
+   "start": 667,
+   "end": 672,
+   "words": 386
   },
   {
    "num": "L",
    "title": "Of a Way of Meditating and Praying by means of the Angels and all the Blessed",
-   "heading": 711,
-   "start": 713,
-   "end": 724,
-   "words": 465
+   "heading": 673,
+   "start": 675,
+   "end": 686,
+   "words": 462
   },
   {
    "num": "LI",
    "title": "Of Meditation on the Passion of Christ, with a view to excite various Affections",
-   "heading": 725,
-   "start": 727,
-   "end": 754,
-   "words": 1460
+   "heading": 687,
+   "start": 689,
+   "end": 714,
+   "words": 1434
   },
   {
    "num": "LII",
    "title": "Of the Advantages which may be derived from Meditation on the Crucifixion of our Lord, and of the Imitation of His Virtues",
-   "heading": 755,
-   "start": 757,
-   "end": 777,
-   "words": 1245
+   "heading": 715,
+   "start": 717,
+   "end": 736,
+   "words": 1241
   },
   {
    "num": "LIII",
    "title": "Of the most Holy Sacrament of the Eucharist",
-   "heading": 778,
-   "start": 780,
-   "end": 785,
-   "words": 233
+   "heading": 737,
+   "start": 739,
+   "end": 744,
+   "words": 218
   },
   {
    "num": "LIV",
    "title": "Of the Way we ought to Receive the most Holy Sacrament of the Eucharist",
-   "heading": 786,
-   "start": 788,
-   "end": 800,
-   "words": 894
+   "heading": 745,
+   "start": 747,
+   "end": 759,
+   "words": 875
   },
   {
    "num": "LV",
    "title": "How we ought to Prepare ourselves for Communion in order to excite within us Love",
-   "heading": 801,
-   "start": 803,
-   "end": 837,
-   "words": 1910
+   "heading": 760,
+   "start": 762,
+   "end": 793,
+   "words": 1867
   },
   {
    "num": "LVI",
    "title": "Of Spiritual Communion",
-   "heading": 838,
-   "start": 840,
-   "end": 848,
-   "words": 476
+   "heading": 794,
+   "start": 796,
+   "end": 803,
+   "words": 469
   },
   {
    "num": "LVII",
    "title": "Of returning Thanks",
-   "heading": 849,
-   "start": 851,
-   "end": 855,
-   "words": 253
+   "heading": 804,
+   "start": 806,
+   "end": 810,
+   "words": 251
   },
   {
    "num": "LVIII",
    "title": "Of Oblation",
-   "heading": 856,
-   "start": 858,
-   "end": 868,
-   "words": 808
+   "heading": 811,
+   "start": 813,
+   "end": 823,
+   "words": 805
   },
   {
    "num": "LIX",
    "title": "Of Sensible Devotion and of Dryness",
-   "heading": 869,
-   "start": 871,
-   "end": 891,
-   "words": 1321
+   "heading": 824,
+   "start": 826,
+   "end": 846,
+   "words": 1312
   },
   {
    "num": "LX",
    "title": "Of the Examination of Conscience",
-   "heading": 892,
-   "start": 894,
-   "end": 902,
-   "words": 252
+   "heading": 847,
+   "start": 849,
+   "end": 857,
+   "words": 251
   },
   {
    "num": "LXI",
    "title": "How in this Battle we have need of continuing the Struggle even unto Death",
-   "heading": 903,
-   "start": 905,
-   "end": 910,
-   "words": 378
+   "heading": 858,
+   "start": 860,
+   "end": 865,
+   "words": 374
   },
   {
    "num": "LXII",
    "title": "How to prepare ourselves against the Enemies who assault us when we are Dying",
-   "heading": 911,
-   "start": 913,
-   "end": 918,
-   "words": 305
+   "heading": 866,
+   "start": 868,
+   "end": 873,
+   "words": 302
   },
   {
    "num": "LXIII",
    "title": "Of Four Assaults of our Enemies at the time of Dying; and first of the Assault upon Faith, and of the Manner of defending ourselves",
-   "heading": 919,
-   "start": 921,
-   "end": 928,
-   "words": 342
+   "heading": 874,
+   "start": 876,
+   "end": 882,
+   "words": 328
   },
   {
    "num": "LXIV",
    "title": "Of the Assault of Despair, and of its Remedy",
-   "heading": 929,
-   "start": 931,
-   "end": 934,
-   "words": 336
+   "heading": 883,
+   "start": 885,
+   "end": 888,
+   "words": 329
   },
   {
    "num": "LXV",
    "title": "Of the Assault of Vain-glory",
-   "heading": 935,
-   "start": 937,
-   "end": 939,
-   "words": 191
+   "heading": 889,
+   "start": 891,
+   "end": 893,
+   "words": 185
   },
   {
    "num": "LXVI",
    "title": "Of the Assault of Illusions and False Appearances at the point of Death",
-   "heading": 940,
-   "start": 942,
-   "end": 945,
-   "words": 279
+   "heading": 894,
+   "start": 896,
+   "end": 902,
+   "words": 274
   },
   {
    "num": "I",
    "title": "What is the Nature of Christian Perfection",
-   "heading": 949,
-   "start": 951,
-   "end": 953,
-   "words": 145,
-   "before": [
-    946,
-    947,
-    948
-   ]
+   "heading": 903,
+   "start": 905,
+   "end": 907,
+   "words": 144
   },
   {
    "num": "II",
    "title": "Of the Necessity of a Conflict in order to gain Christian Perfection",
-   "heading": 954,
-   "start": 956,
-   "end": 957,
-   "words": 113
+   "heading": 908,
+   "start": 910,
+   "end": 910,
+   "words": 90
   },
   {
    "num": "III",
    "title": "Of Three Things which are needful for the Young Soldier of Christ",
-   "heading": 958,
-   "start": 960,
-   "end": 963,
-   "words": 150
+   "heading": 911,
+   "start": 913,
+   "end": 916,
+   "words": 148
   },
   {
    "num": "IV",
    "title": "Of Resistance and Violence, and of the Art of using them",
-   "heading": 964,
-   "start": 966,
-   "end": 971,
-   "words": 452
+   "heading": 917,
+   "start": 919,
+   "end": 924,
+   "words": 433
   },
   {
    "num": "V",
    "title": "That we have need to Watch continually over our Will, so as to discover the particular Passion to which it inclines",
-   "heading": 972,
-   "start": 974,
-   "end": 976,
-   "words": 191
+   "heading": 925,
+   "start": 927,
+   "end": 929,
+   "words": 187
   },
   {
    "num": "VI",
    "title": "How by removing the first Passion, which is Love of the Creature and of Self, and by giving it to God, all the rest will be well Regulated and Ordered",
-   "heading": 977,
-   "start": 979,
-   "end": 985,
-   "words": 413
+   "heading": 930,
+   "start": 932,
+   "end": 938,
+   "words": 409
   },
   {
    "num": "VII",
    "title": "That the Human Will stands in need of Succour",
-   "heading": 986,
-   "start": 988,
-   "end": 988,
-   "words": 112
+   "heading": 939,
+   "start": 941,
+   "end": 941,
+   "words": 111
   },
   {
    "num": "VIII",
    "title": "How the Will of Man is greatly strengthened by overcoming the World",
-   "heading": 989,
-   "start": 991,
-   "end": 999,
-   "words": 502
+   "heading": 942,
+   "start": 944,
+   "end": 952,
+   "words": 500
   },
   {
    "num": "IX",
    "title": "Of the Second Aid to the Will",
-   "heading": 1000,
-   "start": 1002,
-   "end": 1007,
+   "heading": 953,
+   "start": 955,
+   "end": 960,
    "words": 332
   },
   {
    "num": "X",
    "title": "Of Temptations to Spiritual Pride",
-   "heading": 1008,
-   "start": 1010,
-   "end": 1013,
-   "words": 296
+   "heading": 961,
+   "start": 963,
+   "end": 966,
+   "words": 289
   },
   {
    "num": "XI",
    "title": "Of the Third Aid of the Human Will",
-   "heading": 1014,
-   "start": 1016,
-   "end": 1018,
-   "words": 142
+   "heading": 967,
+   "start": 969,
+   "end": 971,
+   "words": 138
   },
   {
    "num": "XII",
    "title": "In what Way a Man may gain the Habit of keeping in the Presence of God whenever he will",
-   "heading": 1019,
-   "start": 1021,
-   "end": 1029,
-   "words": 413
+   "heading": 972,
+   "start": 974,
+   "end": 982,
+   "words": 406
   },
   {
    "num": "XIII",
    "title": "Some Advice about Prayer",
-   "heading": 1030,
-   "start": 1032,
-   "end": 1035,
-   "words": 299
+   "heading": 983,
+   "start": 985,
+   "end": 988,
+   "words": 298
   },
   {
    "num": "XIV",
    "title": "Of another Way of Praying",
-   "heading": 1036,
-   "start": 1038,
-   "end": 1038,
-   "words": 90
+   "heading": 989,
+   "start": 991,
+   "end": 991,
+   "words": 89
   },
   {
    "num": "XV",
    "title": "Of the Fourth Aid of the Human Will",
-   "heading": 1039,
-   "start": 1041,
-   "end": 1044,
-   "words": 163
+   "heading": 992,
+   "start": 994,
+   "end": 996,
+   "words": 151
   },
   {
    "num": "XVI",
    "title": "Of Meditation on the Being of God",
-   "heading": 1045,
-   "start": 1047,
-   "end": 1053,
-   "words": 198
+   "heading": 997,
+   "start": 999,
+   "end": 1004,
+   "words": 182
   },
   {
    "num": "XVII",
    "title": "Of Meditation on the Power of God",
-   "heading": 1054,
-   "start": 1056,
-   "end": 1058,
-   "words": 126
+   "heading": 1005,
+   "start": 1007,
+   "end": 1009,
+   "words": 123
   },
   {
    "num": "XVIII",
    "title": "Of Meditation on the Wisdom of God",
-   "heading": 1059,
-   "start": 1061,
-   "end": 1062,
-   "words": 133
+   "heading": 1010,
+   "start": 1012,
+   "end": 1013,
+   "words": 132
   },
   {
    "num": "XIX",
    "title": "Of Meditation on the Goodness of God",
-   "heading": 1063,
-   "start": 1065,
-   "end": 1066,
-   "words": 102
+   "heading": 1014,
+   "start": 1016,
+   "end": 1017,
+   "words": 101
   },
   {
    "num": "XX",
    "title": "Of Meditation on the Beauty of God",
-   "heading": 1067,
-   "start": 1069,
-   "end": 1073,
-   "words": 150
+   "heading": 1018,
+   "start": 1020,
+   "end": 1022,
+   "words": 126
   },
   {
    "num": "XXI",
    "title": "What God has done for Man, and with what Love; and what He would further do for him, if needful",
-   "heading": 1074,
-   "start": 1076,
-   "end": 1080,
-   "words": 105
+   "heading": 1023,
+   "start": 1025,
+   "end": 1028,
+   "words": 97
   },
   {
    "num": "XXII",
    "title": "What God does every Day for Man",
-   "heading": 1081,
-   "start": 1083,
-   "end": 1084,
-   "words": 135
+   "heading": 1029,
+   "start": 1031,
+   "end": 1032,
+   "words": 134
   },
   {
    "num": "XXIII",
    "title": "How great is the Goodness of our God in waiting for and bearing with the Sinner",
-   "heading": 1085,
-   "start": 1087,
-   "end": 1089,
-   "words": 161
+   "heading": 1033,
+   "start": 1035,
+   "end": 1037,
+   "words": 158
   },
   {
    "num": "XXIV",
    "title": "What God will do in another Life, not only for him who has always served Him, but also for the converted Sinner",
-   "heading": 1090,
-   "start": 1092,
-   "end": 1098,
-   "words": 452
+   "heading": 1038,
+   "start": 1040,
+   "end": 1046,
+   "words": 445
   },
   {
    "num": "XXV",
    "title": "Of the Fifth Support of the Human Will",
-   "heading": 1099,
-   "start": 1101,
-   "end": 1104,
-   "words": 145
+   "heading": 1047,
+   "start": 1049,
+   "end": 1052,
+   "words": 144
   },
   {
    "num": "XXVI",
    "title": "In what Way Self-love may be discovered",
-   "heading": 1105,
-   "start": 1107,
-   "end": 1115,
-   "words": 506
+   "heading": 1053,
+   "start": 1055,
+   "end": 1063,
+   "words": 496
   },
   {
    "num": "XXVII",
    "title": "Of the Sixth Aid",
-   "heading": 1116,
-   "start": 1118,
-   "end": 1126,
-   "words": 428
+   "heading": 1064,
+   "start": 1066,
+   "end": 1074,
+   "words": 426
   },
   {
    "num": "XXVIII",
    "title": "Of Sacramental Communion",
-   "heading": 1127,
-   "start": 1129,
-   "end": 1133,
-   "words": 358
+   "heading": 1075,
+   "start": 1077,
+   "end": 1080,
+   "words": 351
   },
   {
    "num": "XXIX",
    "title": "Of Sacramental Confession",
-   "heading": 1134,
-   "start": 1136,
-   "end": 1139,
-   "words": 327
+   "heading": 1081,
+   "start": 1083,
+   "end": 1086,
+   "words": 320
   },
   {
    "num": "XXX",
    "title": "How to overcome the Impure Passion",
-   "heading": 1140,
-   "start": 1142,
-   "end": 1149,
-   "words": 373
+   "heading": 1087,
+   "start": 1089,
+   "end": 1095,
+   "words": 367
   },
   {
    "num": "XXXI",
    "title": "How many things should be Avoided, so as not to fall into the Vice of Impurity",
-   "heading": 1150,
-   "start": 1152,
-   "end": 1154,
-   "words": 254
+   "heading": 1096,
+   "start": 1098,
+   "end": 1100,
+   "words": 250
   },
   {
    "num": "XXXII",
    "title": "What we should do when we have Fallen into this Sin of Impurity",
-   "heading": 1155,
-   "start": 1157,
-   "end": 1161,
-   "words": 226
+   "heading": 1101,
+   "start": 1103,
+   "end": 1107,
+   "words": 215
   },
   {
    "num": "XXXIII",
    "title": "Of some Motives which should lead the Sinner to turn to God without delay",
-   "heading": 1162,
-   "start": 1164,
-   "end": 1170,
-   "words": 617
+   "heading": 1108,
+   "start": 1110,
+   "end": 1116,
+   "words": 591
   },
   {
    "num": "XXXIV",
    "title": "How to obtain the Gift of Tears for our Offences against God, and Conversion",
-   "heading": 1171,
-   "start": 1173,
-   "end": 1175,
-   "words": 358
+   "heading": 1117,
+   "start": 1119,
+   "end": 1121,
+   "words": 353
   },
   {
    "num": "XXXV",
    "title": "Of some Reasons why Men live without Weeping for their Offences against God, without Virtues, and without Christian Perfection",
-   "heading": 1176,
-   "start": 1178,
-   "end": 1191,
-   "words": 696
+   "heading": 1122,
+   "start": 1124,
+   "end": 1137,
+   "words": 691
   },
   {
    "num": "XXXVI",
    "title": "Of Love towards Enemies",
-   "heading": 1192,
-   "start": 1194,
-   "end": 1200,
-   "words": 410
+   "heading": 1138,
+   "start": 1140,
+   "end": 1146,
+   "words": 401
   },
   {
    "num": "XXXVII",
    "title": "Of Examination of Conscience",
-   "heading": 1201,
-   "start": 1203,
-   "end": 1208,
-   "words": 372
+   "heading": 1147,
+   "start": 1149,
+   "end": 1153,
+   "words": 367
   },
   {
    "num": "XXXVIII",
    "title": "Of Two Rules for Living in Peace",
-   "heading": 1209,
-   "start": 1211,
-   "end": 1217,
-   "words": 362
+   "heading": 1154,
+   "start": 1156,
+   "end": 1162,
+   "words": 361
   },
   {
    "num": "I",
    "title": "What is the Nature of our Heart, and how it ought to be Governed",
-   "heading": 1218,
-   "start": 1220,
-   "end": 1221,
-   "words": 299
+   "heading": 1163,
+   "start": 1165,
+   "end": 1166,
+   "words": 298
   },
   {
    "num": "II",
    "title": "Of the Care we should have to preserve a Peaceful Spirit",
-   "heading": 1222,
-   "start": 1224,
-   "end": 1226,
-   "words": 276
+   "heading": 1167,
+   "start": 1169,
+   "end": 1170,
+   "words": 262
   },
   {
    "num": "III",
    "title": "How this Building of Inward Peace must be gradually constructed",
-   "heading": 1227,
-   "start": 1229,
-   "end": 1229,
-   "words": 180
+   "heading": 1171,
+   "start": 1173,
+   "end": 1173,
+   "words": 179
   },
   {
    "num": "IV",
    "title": "How the Soul must refuse all Consolations, for this is true Humility and Poverty of Spirit, by which Interior Peace is acquired",
-   "heading": 1230,
-   "start": 1232,
-   "end": 1233,
-   "words": 696
+   "heading": 1174,
+   "start": 1176,
+   "end": 1177,
+   "words": 690
   },
   {
    "num": "V",
    "title": "How the Soul should keep herself in a state of inward Solitude, that God may work within her",
-   "heading": 1234,
-   "start": 1236,
-   "end": 1237,
-   "words": 484
+   "heading": 1178,
+   "start": 1180,
+   "end": 1181,
+   "words": 483
   },
   {
    "num": "VI",
    "title": "Of the Prudence which we ought to exercise in the Love of our Neighbour, so as not to disturb this Peace",
-   "heading": 1238,
-   "start": 1240,
-   "end": 1245,
-   "words": 668
+   "heading": 1182,
+   "start": 1184,
+   "end": 1189,
+   "words": 666
   },
   {
    "num": "VII",
    "title": "How the Soul, despoiled of its own Will, must present itself before God",
-   "heading": 1246,
-   "start": 1248,
-   "end": 1253,
-   "words": 983
+   "heading": 1190,
+   "start": 1192,
+   "end": 1197,
+   "words": 980
   },
   {
    "num": "VIII",
    "title": "Of the Faith we should have in the Most Holy Sacrament of the Altar; and how we should Offer ourselves unto the Lord",
-   "heading": 1254,
-   "start": 1256,
-   "end": 1256,
-   "words": 258
+   "heading": 1198,
+   "start": 1200,
+   "end": 1200,
+   "words": 257
   },
   {
    "num": "IX",
    "title": "That we ought not to seek Pleasures, nor the things which gratify our Tastes; but God Alone",
-   "heading": 1257,
-   "start": 1259,
-   "end": 1263,
-   "words": 443
+   "heading": 1201,
+   "start": 1203,
+   "end": 1206,
+   "words": 440
   },
   {
    "num": "X",
    "title": "That the Servant of God must not be Discouraged, though he feel within himself some Repugnance and Disquiet as to this Peace",
-   "heading": 1264,
-   "start": 1266,
-   "end": 1270,
-   "words": 456
+   "heading": 1207,
+   "start": 1209,
+   "end": 1213,
+   "words": 450
   },
   {
    "num": "XI",
    "title": "Of the Diligence which the Devil employs to disturb this Peace, and how we ought to guard ourselves against his Devices",
-   "heading": 1271,
-   "start": 1273,
-   "end": 1275,
-   "words": 846
+   "heading": 1214,
+   "start": 1216,
+   "end": 1218,
+   "words": 840
   },
   {
    "num": "XII",
    "title": "That the Soul ought not to Disquiet itself on account of inward Trials",
-   "heading": 1276,
-   "start": 1278,
-   "end": 1280,
-   "words": 354
+   "heading": 1219,
+   "start": 1221,
+   "end": 1222,
+   "words": 336
   },
   {
    "num": "XIII",
    "title": "That Temptations are sent us by God for our good",
-   "heading": 1281,
-   "start": 1283,
-   "end": 1289,
-   "words": 1178
+   "heading": 1223,
+   "start": 1225,
+   "end": 1231,
+   "words": 1153
   },
   {
    "num": "XIV",
    "title": "Of the Remedy which we ought to use, so as not to be disquieted under Faults and Infirmities",
-   "heading": 1290,
-   "start": 1292,
-   "end": 1294,
-   "words": 876
+   "heading": 1232,
+   "start": 1234,
+   "end": 1236,
+   "words": 866
   },
   {
    "num": "XV",
    "title": "How the Soul, without loss of Time, should recover Calmness, and make Progress",
-   "heading": 1295,
-   "start": 1297,
-   "end": 1304,
-   "words": 833
-  },
-  {
-   "num": "XVI",
-   "title": "That it is Profitable to Communicate often",
-   "heading": 1305,
-   "start": 1307,
-   "end": 1309,
-   "words": 96
+   "heading": 1237,
+   "start": 1239,
+   "end": 1239,
+   "words": 464
   }
  ],
  "presentation": null,
  "formatting": null,
  "gate": {
   "mode": "map",
-  "headings": 120,
+  "headings": 119,
   "wordChanges": 0,
   "passed": true
  }

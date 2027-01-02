@@ -168560,6 +168560,90 @@
     "em": []
    }
   },
+  "gasser-relatio-on-infallibility": {
+   "partD": {
+    "about": "Bishop Gasser's report to the First Vatican Council on July 11, 1870, explaining the definition of papal infallibility for the Deputation on the Faith and answering the proposed emendations one by one. The Latin is read from the scan of Mansi's volume 52 and corrected against the page images; the English beside it is a machine-assisted draft that no person has reviewed. The source prints no headings, so the four parts are divided where the bishop himself turns from one part of his report to the next, under headings of our own in square brackets. A few misreadings may remain.",
+    "words": 12786,
+    "minutes": 56
+   },
+   "edition": "ia-mansi52-gasser-relatio-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "364de5c1db96338c654eced9421cd3d1d5e9fefc9f35df0583fdc44c2730ec9d",
+   "blocks": 140,
+   "items": [
+    {
+     "slug": "01-opening",
+     "num": "Opening",
+     "title": "Opening",
+     "heading": 5,
+     "start": 6,
+     "end": 10,
+     "section": 0,
+     "words": 217,
+     "firstWords": "Eminentissimi praesides, eminentissimi ac reverendissimi patres."
+    },
+    {
+     "slug": "02-general-report-part-one",
+     "num": "I",
+     "title": "General report, part one: Scripture and tradition",
+     "heading": 11,
+     "start": 12,
+     "end": 42,
+     "section": 0,
+     "words": 3730,
+     "firstWords": "Argumentum hoc sequenti thesi est proponendum, scilicet Christus Dominus beato Petro simul"
+    },
+    {
+     "slug": "03-general-report-part-two",
+     "num": "II",
+     "title": "General report, part two: the definition",
+     "heading": 43,
+     "start": 44,
+     "end": 69,
+     "section": 1,
+     "words": 3068,
+     "firstWords": "Pervenio iam ad secundam partem nostri schematis, id est, ad ipsam definitionem"
+    },
+    {
+     "slug": "04-special-report",
+     "num": "III",
+     "title": "Special report on the emendations",
+     "heading": 70,
+     "start": 71,
+     "end": 138,
+     "section": 2,
+     "words": 5771,
+     "firstWords": "Primas emendationes proponam, et deinde de iis, scilicet usque ad emendationem 20am"
+    }
+   ],
+   "structure": {
+    "sha256": "364de5c1db96338c654eced9421cd3d1d5e9fefc9f35df0583fdc44c2730ec9d",
+    "source": "data/structured/gasser-relatio-on-infallibility-ia-mansi52-gasser-relatio-ne.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      11,
+      "chapter"
+     ],
+     [
+      43,
+      "chapter"
+     ],
+     [
+      70,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "cusa-de-pace-fidei": {
    "partD": {
     "about": "Nicholas of Cusa's De pace fidei (On the Peace of Faith, 1453): a vision in which, after the fall of Constantinople, the saints and angels of heaven call the wise men of every nation and religion before the Word of God and find, in a dialogue with Peter and Paul, one faith behind the many rites. The Latin is read from the Wolfenbüttel scan of the Basel Opera of 1565 and corrected against the page images, with the printer's abbreviations written out; the English beside it is a machine-assisted draft that no person has reviewed. A few misreadings may remain.",

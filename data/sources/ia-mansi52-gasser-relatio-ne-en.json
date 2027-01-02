@@ -1,0 +1,283 @@
+{
+ "id": "ia-mansi52-gasser-relatio-ne-en",
+ "kind": "machine-translation",
+ "workId": "gasser-relatio-on-infallibility",
+ "title": "Report on the Emendations to Chapter Four of the Constitution on the Church, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-ia-mansi52-gasser-relatio-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "addceb9011b3150d69010c45263bbf798d342760b6f9cf084b8419db78a5a23a",
+ "text": "data/texts/ia-mansi52-gasser-relatio-ne-en.txt",
+ "checked": "2027-01-01",
+ "translation": {
+  "original": "ia-mansi52-gasser-relatio-ne",
+  "originalSha256": "364de5c1db96338c654eced9421cd3d1d5e9fefc9f35df0583fdc44c2730ec9d",
+  "originalPrinting": "Mansi, Sacrorum Conciliorum Nova et Amplissima Collectio, vol. 52 (1927), cols. 1203-1230",
+  "model": "Claude Fable 5.2",
+  "modelId": "claude-fable-5-2",
+  "drafted": "2026-12-30",
+  "method": "Claude Fable 5.2 translated the corrected Latin in five parts (the opening and four sections), from the Latin only, one English block for each Latin block, with no published English translation consulted (O'Connor's of 1986 is under copyright). The parts were joined and their wording aligned (Roman pontiff, emendation, Deputation on the Faith, American spelling). Uncertain places were listed per section (kept in the project files).",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Vincent Gasser, Relatio of July 11, 1870 (Mansi, vol. 52, 1927)",
+  "humanReview": null,
+  "blocks": 134,
+  "names": {
+   "petri": "peter",
+   "petro": "peter",
+   "petrum": "peter",
+   "petrus": "peter",
+   "petrique": "peter",
+   "petram": "rock",
+   "iesu": "jesus",
+   "iesus": "jesus",
+   "ierusalem": "jerusalem",
+   "iudaea": "judea",
+   "meldensis": "meaux",
+   "caietanus": "cajetan",
+   "canus": "cano",
+   "romano": "roman",
+   "hieronymus": "jerome",
+   "occidente": "west",
+   "oriens": "east",
+   "oriente": "east",
+   "lugdunensi": "lyons",
+   "lugdunense": "lyons",
+   "ioanne": "john",
+   "lirinensem": "lerins",
+   "lib": "book"
+  },
+  "edits": [
+   "Dec 30: two fresh readers compared all 131 blocks with the Latin (0 serious; 14 minor English slips fixed).",
+   "Jan 1: three headings in square brackets added in both languages so that the speech can be read in parts."
+  ],
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2027-01-01",
+   "blockCount": "134 and 134 (body blocks, header and START line not counted)",
+   "flags": [],
+   "flagsCleared": 31,
+   "note": "With the names map (Petri to Peter, Hieronymus to Jerome and so on) the checker flags 31 places, each in clearedFlags with the class reasons in clearedFlagsWhy; cleared by class."
+  },
+  "clearedFlags": [
+   {
+    "block": 7,
+    "check": "length",
+    "detail": "ratio 2.26"
+   },
+   {
+    "block": 15,
+    "check": "names",
+    "detail": "not in translation: romano"
+   },
+   {
+    "block": 21,
+    "check": "names",
+    "detail": "not in translation: hoc"
+   },
+   {
+    "block": 22,
+    "check": "names",
+    "detail": "not in translation: insuper"
+   },
+   {
+    "block": 23,
+    "check": "names",
+    "detail": "not in translation: demum"
+   },
+   {
+    "block": 28,
+    "check": "numbers",
+    "detail": "original {'IV': 1} missing, translation adds {}"
+   },
+   {
+    "block": 29,
+    "check": "numbers",
+    "detail": "original {'IV': 1} missing, translation adds {}"
+   },
+   {
+    "block": 29,
+    "check": "names",
+    "detail": "not in translation: haec"
+   },
+   {
+    "block": 31,
+    "check": "numbers",
+    "detail": "original {'IV': 1} missing, translation adds {}"
+   },
+   {
+    "block": 32,
+    "check": "numbers",
+    "detail": "original {'II': 1} missing, translation adds {}"
+   },
+   {
+    "block": 33,
+    "check": "numbers",
+    "detail": "original {'III': 1} missing, translation adds {}"
+   },
+   {
+    "block": 33,
+    "check": "names",
+    "detail": "not in translation: sic"
+   },
+   {
+    "block": 38,
+    "check": "numbers",
+    "detail": "original {'III': 1, 'VI': 1} missing, translation adds {}"
+   },
+   {
+    "block": 38,
+    "check": "names",
+    "detail": "not in translation: haec"
+   },
+   {
+    "block": 39,
+    "check": "length",
+    "detail": "ratio 1.97"
+   },
+   {
+    "block": 40,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 74,
+    "check": "names",
+    "detail": "not in translation: sed"
+   },
+   {
+    "block": 75,
+    "check": "numbers",
+    "detail": "original {'IV': 1} missing, translation adds {}"
+   },
+   {
+    "block": 76,
+    "check": "names",
+    "detail": "not in translation: huic"
+   },
+   {
+    "block": 77,
+    "check": "names",
+    "detail": "not in translation: hoc, quorum"
+   },
+   {
+    "block": 102,
+    "check": "numbers",
+    "detail": "original {'XVII': 1} missing, translation adds {}"
+   },
+   {
+    "block": 108,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 109,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 110,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 111,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 112,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 113,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 114,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 117,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 129,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 133,
+    "check": "numbers",
+    "detail": "original {'XVI': 1} missing, translation adds {}"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "names": "Latin words the checker takes for names are common words at the start of a clause (Hoc, Haec, Insuper, Demum, Sic, Sed, Huic, Quorum) or 'Romano' in 'Romano pontifice', which the English gives as 'Roman pontiff'. Cleared by class.",
+   "numbers": "The Latin writes councils, centuries and chapters with Roman numerals and lists with 1°, 2°, 3°; the English writes them as words (the Second Council of Lyons, the seventeenth century, first, second). Cleared by class; the readers who compared every block found no wrong number.",
+   "length": "The two flagged blocks are our own bracketed headings, which are longer in English."
+  },
+  "backTranslation": {
+   "by": "a separate Claude instance that was given only the English of eight blocks and no Latin, December 30, 2026; compared with the hosted Latin on the key terms personal, separate, absolute, ex cathedra, ex se, irreformabilis (all match)",
+   "date": "2026-12-30",
+   "sample": [
+    {
+     "block": 25,
+     "english": "By other most reverend speakers it has been said that these testimonies do not prove a personal, separate, and absolute infallibility of the Roman pontiff. Whatever is to be said of these epithets, to which our discourse will soon return, I reply: it has often been said, but as far as I can see never proved, that in the mind of the holy fathers the efficient cause of the infallibility of the Roman pontiff is anything other than the protection of Christ and of the assisting Holy Spirit, promised to Peter forever, or that the concurrence of the Church is by right a condition without which the dogmatic judgments of the Roman pontiff are not infallible. Did the fathers of Chalcedon, before they hailed the letter of St. Leo to Flavian as uttered by the mouth of Peter, anxiously inquire whether it had been issued after the counsel of the bishops had been taken? Indeed, does history, which reports to us a number of miraculous things about the origin of this letter, make any mention of a concurrence of the bishops that preceded this dogmatic definition of the Roman pontiff?",
+     "back": "Ab aliis reverendissimis oratoribus dictum est, his testimoniis non probari infallibilitatem Romani pontificis personalem, separatam et absolutam. Quidquid sit de his epithetis, ad quae mox sermo noster redibit, respondeo: saepe dictum est, sed quantum ego video nunquam probatum, in mente sanctorum patrum causam efficientem infallibilitatis Romani pontificis aliam esse quam tutelam Christi et Spiritus sancti assistentis, Petro in perpetuum promissam, aut concursum Ecclesiae de iure esse conditionem, sine qua iudicia dogmatica Romani pontificis infallibilia non sint. Num patres Chalcedonenses, antequam epistolam sancti Leonis ad Flavianum tamquam ore Petri prolatam acclamarent, anxie inquisiverunt, utrum adhibito episcoporum consilio edita fuisset? Immo num historia, quae plura mirabilia de origine huius epistolae nobis refert, ullam mentionem facit de concursu episcoporum, qui hanc dogmaticam Romani pontificis definitionem praecesserit?"
+    },
+    {
+     "block": 40,
+     "english": "When we set about determining the state of the question more accurately, there at once present themselves those little words which have so often already been ordered into exile from this hall, but have not yet gone into exile, namely, infallibility personal, separate, and absolute. For in fact the whole question turns on these notions. Let us see, then, as briefly as possible, what their sense is.",
+     "back": "Dum statum quaestionis accuratius determinare aggredimur, statim occurrunt illae voculae, quae toties iam ex hac aula in exilium ire iussae sunt, sed nondum in exilium abierunt, nempe infallibilitas personalis, separata et absoluta. Etenim revera in his notionibus tota quaestio versatur. Videamus igitur quam brevissime, quis sit earum sensus."
+    },
+    {
+     "block": 41,
+     "english": "1. In what sense is the infallibility of the Roman pontiff to be called personal? It is to be called personal in order to exclude the distinction between the Roman pontiff and the Roman Church. Further, infallibility is called personal in order to exclude the distinction between the see and the one who sits in it. Since this distinction found no patrons in the general congregations, I too forbear to add anything about these matters. Rejecting, then, the distinction between the Roman Church and the Roman pontiff, between the see and the one who sits in it, that is, between the whole series and the individual Roman pontiffs who succeed one another in this series, we defend the personal infallibility of the Roman pontiff to this extent, that this prerogative belongs, by the promise of Christ, to each and every legitimate successor of Peter in his chair.",
+     "back": "1. Quo sensu infallibilitas Romani pontificis dicenda est personalis? Dicenda est personalis, ut excludatur distinctio inter Romanum pontificem et Romanam Ecclesiam. Porro infallibilitas dicitur personalis, ut excludatur distinctio inter sedem et sedentem. Cum haec distinctio in congregationibus generalibus nullos patronos invenerit, ego quoque supersedeo de his aliquid addere. Reiecta igitur distinctione inter Ecclesiam Romanam et Romanum pontificem, inter sedem et sedentem, id est, inter seriem universam et singulos Romanos pontifices in hac serie sibi succedentes, personalem Romani pontificis infallibilitatem eatenus defendimus, quatenus haec praerogativa omnibus et singulis legitimis Petri in eius cathedra successoribus ex promissione Christi competit."
+    },
+    {
+     "block": 43,
+     "english": "2. In what sense is the infallibility of the pope to be called separate? It can be called separate, or rather distinct, because it is founded on a special promise of Christ, and therefore also on a special assistance of the Holy Spirit, which is not one and the same with that which the whole body of the teaching Church enjoys when joined with its head. For since Peter and his successor is the center of the Church's unity, whose task it is to preserve the Church in the unity of faith and charity, and to restore her when she has been disturbed, his condition and his relation to the Church are altogether special; and to this special and distinct condition there corresponds a special and distinct privilege. In this sense, therefore, a separate infallibility belongs to the Roman pontiff. But we do not on that account separate the pontiff from his most well-ordered union with the Church. For the pope is infallible only when, exercising the office of teacher of all Christians, and therefore representing the universal Church, he judges and defines what is to be believed or rejected by all. He can no more be separated from the universal Church than a foundation from the building it is meant to bear. Further, we do not separate the pope, when he defines infallibly, from the cooperation and concurrence of the Church, at least in this sense, that we do not exclude this cooperation and this concurrence of the Church. This is clear from the purpose of this divinely granted prerogative.",
+     "back": "2. Quo sensu infallibilitas papae dicenda est separata? Dici potest separata, seu potius distincta, quia nititur speciali promissione Christi, ideoque etiam speciali assistentia Spiritus sancti, quae non est una eademque cum ea, qua gaudet totum corpus Ecclesiae docentis cum suo capite coniunctum. Cum enim Petrus eiusque successor sit centrum unitatis ecclesiasticae, cuius est Ecclesiam in unitate fidei et caritatis conservare, eamque perturbatam restituere, eius conditio eiusque relatio ad Ecclesiam est omnino specialis; et huic speciali ac distinctae conditioni respondet speciale ac distinctum privilegium. Hoc igitur sensu competit Romano pontifici infallibilitas separata. At non ideo pontificem separamus ab ordinatissima sua cum Ecclesia coniunctione. Papa enim solummodo tunc est infallibilis, quando omnium christianorum doctoris munere fungens, ergo universalem Ecclesiam repraesentans, iudicat et definit quid ab omnibus credendum vel reiiciendum sit. Ab Ecclesia universali tam separari non potest, quam fundamentum ab aedificio, cui portando destinatum est. Porro non separamus papam infallibiliter definientem a cooperatione et concursu Ecclesiae, saltem eo sensu, quod hanc cooperationem et hunc concursum Ecclesiae non excludimus. Hoc patet ex fine huius praerogativae divinitus concessae."
+    },
+    {
+     "block": 46,
+     "english": "3. Note. It is asked in what sense the infallibility of the Roman pontiff is absolute. I reply and frankly confess: in no sense is papal infallibility absolute, for absolute infallibility belongs to God alone, the first and essential truth, who can never and nowhere deceive or be deceived. Every other infallibility, being communicated for a definite end, has its limits and its conditions, under which it is held to be present. The same holds also for the infallibility of the Roman pontiff. This too is bound by certain limits and conditions; but what those conditions are must be deduced not a priori, but from the promise itself, that is, from the manifestation of the will of Christ. Now what follows, as regards these conditions, from the promise of Christ made to Peter and to his successor? He promised Peter the gift of inerrancy in his relation to the universal Church: \"You are Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it ...\" [Matth. XVI, 18.]. \"Feed my sheep, feed my lambs\" [Ioann. XXI, 13-17.]. Peter, placed outside this relation to the universal Church, does not in his successors enjoy this charism of truth by virtue of that sure promise of Christ. Accordingly the infallibility of the Roman pontiff is in reality restricted by reason of the subject, when the pope speaks as universal teacher and supreme judge, established in the chair of Peter, that is, at the center; it is restricted by reason of the object, when matters of faith and morals are in question; and by reason of the act, when he defines what is to be believed or rejected by all Christ's faithful.",
+     "back": "3. Nota. Quaeritur quo sensu infallibilitas Romani pontificis sit absoluta. Respondeo et ingenue fateor: nullo sensu infallibilitas pontificia est absoluta, nam infallibilitas absoluta competit soli Deo, primae et essentiali veritati, qui nunquam et nullibi fallere aut falli potest. Omnis alia infallibilitas, utpote communicata ad certum finem, habet suos limites et suas conditiones, sub quibus adesse censetur. Idem valet etiam de infallibilitate Romani pontificis. Etiam haec certis limitibus et conditionibus adstringitur; quaenam vero sint istae conditiones, non a priori, sed ex ipsa promissione, seu ex manifestatione voluntatis Christi deducendum est. Iamvero quid sequitur, quoad has conditiones, ex promissione Christi Petro eiusque successori facta? Promisit Petro donum inerrantiae in sua relatione ad universalem Ecclesiam: \"Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam ...\" [Matth. XVI, 18.]. \"Pasce oves meas, pasce agnos meos\" [Ioann. XXI, 13-17.]. Petrus extra hanc relationem ad Ecclesiam universalem positus, in suis successoribus hoc veritatis charismate ex illa certa Christi promissione non gaudet. Hinc reapse infallibilitas Romani pontificis restricta est ratione subiecti, quando papa loquitur tamquam doctor universalis et iudex supremus in cathedra Petri, id est, in centro constitutus; restricta est ratione obiecti, quando agitur de rebus fidei et morum; et ratione actus, quando definit quid ab omnibus Christi fidelibus credendum vel reiiciendum sit."
+    },
+    {
+     "block": 57,
+     "english": "But again they press the point and say (and this is the third axiom): the agreement of the churches is the rule of faith, which the pope too must follow; and therefore before a definition he must consult the rulers of the churches, so that he may be certain of the agreement of the churches. I reply. The matter has now come down to the last line of battle, and the true must be accurately distinguished from the false, lest we suffer shipwreck in the harbor. It is true that the pope in his definitions ex cathedra has the same sources that the Church has, Scripture and tradition. It is true that the agreement of the present preaching of the whole magisterium of the Church united with its head is a rule of faith even for the definitions of the pontiff. But from this there can in no way be deduced a strict and absolute necessity of seeking out that agreement from the rulers of the churches, that is, from the bishops. For this agreement can very often be deduced from the clear and manifest testimonies of sacred Scripture, from the agreement of antiquity, that is, of the holy fathers, from the opinion of the doctors, or in other private ways, all of which suffice for full information.",
+     "back": "Sed iterum instant et dicunt (et hoc est tertium axioma): consensus ecclesiarum est regula fidei, quam etiam papa sequi debet; ac proinde ante definitionem consulere debet ecclesiarum rectores, ut certus sit de consensu ecclesiarum. Respondeo. Iam ventum est ad extremam aciem, et verum a falso accurate distinguendum est, ne in portu naufragium faciamus. Verum est quod papa in suis definitionibus ex cathedra eosdem habet fontes, quos habet Ecclesia, Scripturam et traditionem. Verum est quod consensio praesentis praedicationis totius magisterii Ecclesiae cum capite suo unitae est regula fidei etiam pro definitionibus pontificis. Sed inde nullatenus deduci potest stricta et absoluta necessitas illam consensionem exquirendi a rectoribus ecclesiarum, seu ab episcopis. Nam ista consensio saepissime deduci potest ex claris et manifestis sacrae Scripturae testimoniis, ex consensione antiquitatis, id est, sanctorum patrum, ex sententia doctorum, vel aliis modis privatis, quae omnia ad plenam informationem sufficiunt."
+    },
+    {
+     "block": 105,
+     "english": "In the same way emendation 45 also is excluded. This one contains two parts. In the first part a certain condition seems to be contained, namely: \"After the inquiry prescribed by law he draws from the faith of the teaching Church.\" Moreover this emendation, or this condition, is also very vague and ambiguous, and accordingly could not be admitted. In the second part of this emendation the most reverend author wishes that in place of \"matters of faith and morals,\" or \"doctrine of faith and morals,\" there be put: \"principles of faith and morals.\" But this emendation too the Deputation on the Faith cannot admit, and that partly because that expression would be altogether new, whereas the expression \"matters of faith and morals,\" \"doctrine of faith and morals,\" is very well known, and every theologian knows what is to be understood under these words. Moreover, principles of morals can be other, merely philosophical ones of natural uprightness, which do not in every respect pertain to the deposit of faith. Emendation 46 is not to be submitted to the vote, because sufficient provision seems to have been made for the mind of this most reverend speaker in the paragraph recently inserted. Emendation 47 also cannot be admitted, but for another reason, not on account of conditions attached, but because the most reverend proposer seems to narrow papal infallibility to controversies of faith alone, whereas the pontiff is also infallible as universal teacher, as supreme witness of tradition, of the deposit of faith. Emendation 48. This emendation too cannot be admitted, at least not according to the mind of the proposer, when he says: \"when the pontiff, discharging his office as head of the Church that always teaches with him, defines, etc.\" Those words certainly yield an ambiguous sense; but on account of this ambiguous sense the emendation cannot be admitted. Emendation 49 also is such as to yield an ambiguous sense, when it says: \"by his apostolic authority, the head of the Church itself being divinely united with the body of the bishops.\" Emendation 50. The most reverend speaker wishes that it say only: \"as head of the Church.\" This desire has certainly been satisfied equivalently by what is contained in the new formula of the definition; since what is said there of the pope defining is to be taken as altogether equivalent to \"as head of the Church.\" Emendation 51. This emendation too does not seem one to be submitted to the vote. The most reverend author wishes that words be inserted taken partly from Father Perrone (mention of whom was omitted through a certain oversight in the last clause), partly from St. Augustine, and that this passage be inserted in our schema. But the former passage could not be inserted, because in fact it found no place; and as regards the words of St. Augustine, \"what the Apostolic See and the Roman Church, with the others, has held perseveringly from of old,\" these words are already contained in the paragraph recently inserted; accordingly, although those words do not occur in altogether the same context, nevertheless the mind of the most reverend proposer seems to have been satisfied: accordingly no votes will be called for. Emendation 52, where it says: \"by his apostolic authority he defines ex cathedra what, concerning matters of faith and morals, is contained in the deposit of tradition, and accordingly what is to be held by all as of faith or rejected as contrary to the faith, he cannot err, through the divine assistance; for he is the head of the body of Christ, etc.\": although all these things can yield a sound sense, nevertheless they are ambiguous; and the mind of the most reverend proposer seems to be that the pope promulgates with the consent of the bishops, or of the teaching Church; it is therefore not to be admitted, according to the mind of the Deputation. Emendation 53 is not submitted to the vote, because it contains only a wish that no conditions be attached in the definition of papal infallibility itself. So much, then, up to this point about the conditions. Now the remaining emendations concern the scope or the extension of papal infallibility; and now at this point there will have to be put to the vote the new formula recently drawn up by the Deputation, which is found on the sheet distributed yesterday, and which, as you know, runs thus: \"Therefore we, faithfully adhering to the tradition received from the beginning of the Christian religion, for the glory of God our Savior, the exaltation of the Catholic faith, and the salvation of Christian peoples, with the approval of the sacred council, teach and define it to be a divinely revealed dogma that the Roman pontiff, when he speaks ex cathedra, that is, when, discharging the office of pastor and teacher of all Christians, by his supreme apostolic authority a doctrine concerning faith... that the definitions of the Roman pontiff are of themselves irreformable.\"",
+     "back": "Eodem modo excluditur etiam emendatio 45a. Haec duas partes continet. In prima parte quaedam conditio contineri videtur, scilicet: \"Praemissa inquisitione iure praescripta, ex fide Ecclesiae docentis haurit.\" Ceterum haec emendatio, seu haec conditio, est etiam valde vaga et ambigua, ac proinde admitti non potuit. In secunda parte huius emendationis reverendissimus auctor vult ut loco \"rerum fidei et morum,\" vel \"doctrinae fidei et morum,\" ponatur: \"principia fidei et morum.\" Sed etiam hanc emendationem Deputatio de fide admittere non potest, et quidem partim quia illa vox esset omnino nova, cum vox \"res fidei et morum,\" \"doctrina fidei et morum,\" sit notissima, et unusquisque theologus sciat quid sub his verbis sit intelligendum. Praeterea principia morum possunt esse alia mere philosophica naturalis honestatis, quae non sub omni respectu pertinent ad depositum fidei. Emendatio 46a non est suffragiis subiicienda, quia menti huius reverendissimi oratoris satis provisum esse videtur in paragrapho nuper inserta. Emendatio 47a etiam admitti non potest, sed ob aliam rationem, non propter conditiones appositas, sed quia reverendissimus proponens videtur coarctare infallibilitatem pontificiam ad solas controversias fidei, cum tamen pontifex sit etiam infallibilis ut doctor universalis, ut supremus testis traditionis, depositi fidei. Emendatio 48a. Etiam haec emendatio admitti non potest, saltem non iuxta mentem proponentis, quando dicit: \"cum pontifex, munere suo fungens tamquam caput Ecclesiae semper cum ipso docentis, definit, etc.\" Illa verba certe ambiguum sensum praebent; sed propter hunc sensum ambiguum emendatio admitti non potest. Emendatio 49a etiam talis est, ut sensum ambiguum praebeat, cum dicit: \"pro apostolica sua auctoritate, ipso capite Ecclesiae cum corpore episcoporum divinitus coniuncto.\" Emendatio 50a. Reverendissimus orator vult ut dicatur tantum: \"tamquam caput Ecclesiae.\" Huic desiderio certe aequivalenter satisfactum est per ea, quae in nova formula definitionis continentur; siquidem ea, quae ibi de papa definiente dicuntur, sumenda sunt ut omnino aequivalentia huic \"tamquam caput Ecclesiae.\" Emendatio 51a. Etiam haec emendatio non videtur suffragiis subiicienda. Reverendissimus auctor vult ut inserantur verba desumpta partim ex patre Perrone (cuius mentio per quamdam oblivionem in ultima clausula omissa est), partim ex sancto Augustino, et ut hic locus in schemate nostro inseratur. Sed prior locus inseri non potuit, quia reapse locum non invenit; et quod attinet ad verba sancti Augustini, \"quod antiquitus apostolica sedes et Romana Ecclesia cum ceteris tenet perseveranter,\" haec verba iam continentur in paragrapho nuper inserta; proinde quamvis illa verba non in eodem omnino contextu occurrant, tamen menti reverendissimi proponentis satisfactum esse videtur: proinde suffragia non rogabuntur. Emendatio 52a, ubi dicit: \"pro apostolica sua auctoritate ex cathedra definit quid de rebus fidei et morum in deposito traditionis contineatur, ac proinde quid ab omnibus tamquam de fide tenendum vel tamquam fidei contrarium reiiciendum sit, errare non potest, per assistentiam divinam; est enim caput corporis Christi, etc.\": quamvis haec omnia sanum sensum praebere possint, tamen ambigua sunt; et mens reverendissimi proponentis videtur esse, ut papa cum consensu episcoporum, vel Ecclesiae docentis, promulget; ideo non est admittenda, iuxta mentem Deputationis. Emendatio 53a non subiicitur suffragiis, quia continet tantum votum, ut nullae conditiones apponantur in ipsa definitione infallibilitatis pontificiae. Haec igitur hactenus de conditionibus. Iam reliquae emendationes spectant ambitum seu extensionem infallibilitatis pontificiae; et iam hoc loco suffragiis subiicienda erit nova formula a Deputatione nuper concinnata, quae habetur in folio heri distributo, et quae, ut nostis, ita sonat: \"Itaque nos traditioni a christianae religionis exordio perceptae fideliter inhaerendo, ad Dei Salvatoris nostri gloriam, fidei catholicae exaltationem et christianorum populorum salutem, sacro approbante concilio, docemus et divinitus revelatum dogma esse definimus: Romanum pontificem, cum ex cathedra loquitur, id est, cum omnium christianorum pastoris et doctoris munere fungens, pro suprema sua apostolica auctoritate doctrinam de fide... Romani pontificis definitiones esse ex sese irreformabiles.\""
+    },
+    {
+     "block": 108,
+     "english": "Second, there is contained the act, or the quality and condition of the act, of an infallible papal definition; namely, the pontiff is said to be infallible when he speaks ex cathedra. This formula is, to be sure, a received one in the schools, and the sense of this formula, as it is found in the very body of the definition, is the following: when the supreme pontiff speaks ex cathedra, first, he does not decree something as a private teacher, nor only as the bishop and ordinary of some diocese or province, but he teaches while discharging the office of supreme pastor and teacher of all Christians. Second, not just any manner of proposing doctrine suffices, even while the pontiff is discharging the office of supreme pastor and teacher, but there is required the manifested intention of defining a doctrine, that is, of putting an end to wavering about some doctrine or matter to be defined, by giving a definitive judgment and by proposing that doctrine as to be held by the universal Church. This last is indeed something intrinsic to every dogmatic definition concerning faith or morals, which are taught by the supreme pastor and teacher of the universal Church and are to be held by the whole Church; but he must also express, at least to some extent, this very property and mark of a definition properly so called, when he defines a doctrine to be held by the universal Church.",
+     "back": "Secundo continetur actus, seu qualitas et conditio actus infallibilis pontificiae definitionis; tunc nempe pontifex dicitur infallibilis, cum loquitur ex cathedra. Haec formula in scholis quidem est recepta, et sensus huius formulae, uti habetur in ipso corpore definitionis, est sequens: quando summus pontifex loquitur ex cathedra, primo, non tamquam doctor privatus, neque solum tamquam episcopus ac ordinarius alicuius dioecesis vel provinciae aliquid decernit, sed docet supremi omnium christianorum pastoris et doctoris munere fungens. Secundo, non sufficit quivis modus proponendi doctrinam, etiam dum pontifex fungitur munere supremi pastoris et doctoris, sed requiritur intentio manifestata definiendi doctrinam, seu fluctuationi finem imponendi circa doctrinam quamdam seu rem definiendam, dando definitivam sententiam, et doctrinam illam proponendo tenendam ab Ecclesia universali. Hoc ultimum est quidem aliquid intrinsecum omni definitioni dogmaticae de fide vel moribus, quae docentur a supremo pastore et doctore universalis Ecclesiae et ab universa Ecclesia tenenda sunt; verum hanc ipsam proprietatem ac notam definitionis proprie dictae aliquatenus saltem etiam debet exprimere, cum doctrinam ab universali Ecclesia tenendam definit."
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "two separate Claude readers given the Latin and English of every block (0 to 64 and 65 to 130), December 30, 2026",
+   "date": "2026-12-30",
+   "scope": "131 of 131 blocks",
+   "findings": [
+    "No serious departure. Fourteen minor English slips and style points, corrected. Twenty-eight doubtful Latin readings, settled on the page images."
+   ]
+  },
+  "priorEnglish": "James T. O'Connor, The Gift of Infallibility (1986), under copyright; not consulted. This translation does not claim to be the first."
+ }
+}

@@ -18894,6 +18894,63 @@
       ]
     },
     {
+      "id": "gasser-relatio-on-infallibility",
+      "title": "Relatio on Papal Infallibility",
+      "author": "Vincent Gasser",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "Bishop Vincent Gasser's report to the First Vatican Council on July 11, 1870, given for the Deputation on the Faith a week before the definition of papal infallibility: what the definition means, what it does not claim, and why each proposed emendation was accepted or declined. The Latin of Mansi's volume 52, with a new English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2027-01-01",
+      "date": "1870 (this text from Mansi, volume 52, 1927)",
+      "editions": [
+        {
+          "id": "ia-mansi52-gasser-relatio-ne",
+          "label": "Transcription of the Internet Archive scan of Mansi, volume 52 (1927), in Latin",
+          "source": "https://archive.org/details/sacrorum-conciliorum-nova-et-amplissima-collectio-52-mansi",
+          "language": "Latin",
+          "contributors": [],
+          "checked": "2027-01-01",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Relatio de emendationibus capitis quarti constitutionis dogmaticae primae de ecclesia Christi",
+          "text": "data/texts/ia-mansi52-gasser-relatio-ne.txt",
+          "sha256": "364de5c1db96338c654eced9421cd3d1d5e9fefc9f35df0583fdc44c2730ec9d",
+          "note": "Bishop Vincent Gasser's report (relatio) for the Deputation on the Faith at the First Vatican Council, July 11, 1870, from Mansi, Sacrorum Conciliorum Nova et Amplissima Collectio, volume 52 (1927), columns 1203 to 1230, as scanned at the Internet Archive (page images 617 to 630). Read by the Tesseract engine column by column and corrected against the page images; two later readers compared every block with the English, and 28 doubtful Latin readings were settled on the images (15 corrected). The printer's misprints are kept (consitutis, substistit, auctoritatem fidei, Ioann. XXI 13-17). Citations that the source prints as footnotes stand in square brackets where they are called. The three headings in square brackets are ours; the source prints none. Not a manual proofread: a few misreadings may remain.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Vincent Gasser, Relatio of July 11, 1870 (Mansi, Sacrorum Conciliorum Nova et Amplissima Collectio, vol. 52, 1927)"
+        },
+        {
+          "id": "ia-mansi52-gasser-relatio-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Vincent Gasser's Relatio of July 11, 1870 (Mansi, vol. 52)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-mansi52-gasser-relatio-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2027-01-01",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as ia-mansi52-gasser-relatio-ne (the speech of 1870, in Mansi's volume 52 of 1927, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin alone, one English block for each Latin block; it was checked by script for block count, numerals, names and length, two fresh readers compared every block with the Latin (no serious departure; minor slips corrected), and eight blocks were translated back blind to test the key terms, but no person has reviewed it. A modern English translation exists (O'Connor, 1986) and is under copyright; this one was made without consulting it and does not claim to be the first.",
+          "sourceTitle": "Report on the Emendations to Chapter Four of the Constitution on the Church, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Vincent Gasser, Relatio of July 11, 1870 (Mansi, vol. 52, 1927)",
+          "translation": {
+            "of": "ia-mansi52-gasser-relatio-ne",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-mansi52-gasser-relatio-ne-en.txt",
+          "sha256": "addceb9011b3150d69010c45263bbf798d342760b6f9cf084b8419db78a5a23a"
+        }
+      ]
+    },
+    {
       "id": "vatican-ii-mbuinga",
       "title": "Vatican II: Questionnement et valorisation du Concile pour une Église synodale",
       "author": "Willy-Pierre Mbuinga Mayunda",

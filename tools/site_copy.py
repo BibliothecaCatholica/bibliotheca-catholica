@@ -361,7 +361,7 @@ def acta_source():
      'Historical feast dates and hagiographic narratives need their own context.</p><p>'
      '<a href="https://actasanctorum.org/about.html" target="_blank" rel="noopener">Translation method and known defects</a> · '
      '<a href="https://actasanctorum.org/rights.html" target="_blank" rel="noopener">Translation license: CC BY-NC 4.0</a>'
-     '</p><p class="small muted">Read at source. This modern translation is separate from the public-domain editions on this shelf; its fidelity has not been independently reviewed here.</p></section>')
+     '</p><p class="small muted">Read at source. This modern translation is separate from the public-domain editions on this shelf, and its fidelity has not been independently reviewed here.</p></section>')
 def about_page(n):
     """The About page (December 30, 2026, Micah: "I like it! well done"): Turner's Venice full width, then four short parts.
     The painting has no caption; its credit is on /credits/#art-about. The licensing, rights, privacy, takedown and name notes live on their own pages."""
@@ -371,7 +371,7 @@ def about_page(n):
      '<div class="about-head-in"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
      '<p class="lede">A free Catholic library, open to everyone.</p></div></div>'
      '<div class="about-body">'
-     '<section><h2>Who we are</h2><p>Bibliotheca Catholica is an independent library of Catholic books, saints, prayers and Church teaching. It has no ads and no accounts. Every book is here to read, and to keep as plain text, with an EPUB and a PDF for nearly all of them.</p></section>'
+     '<section><h2>Who we are</h2><p>Bibliotheca Catholica is an independent library of Catholic books, saints, prayers, and Church teaching. It has no ads and no accounts. Every book is here to read, and to keep as plain text, with an EPUB and a PDF for nearly all of them. Our only website is bibliothecacatholica.com, and we are not affiliated with lookalike domains or other projects of a similar name.</p></section>'
      '<section><h2>How we make our editions</h2><p>Each book comes from a named printing, in the public domain or openly licensed. We keep the original file, compare the words with the page scan, show the page checks we have made, and log every correction we make afterward.</p>'
      '<p class="about-links">'+a('/guides/how-we-make-our-editions/','How we make our editions')+a('/credits/','Credits and corrections')+'</p></section>'
      '<section><h2>Our faithfulness to the Church’s teaching</h2><p>We intend to be faithful to the Magisterium of the Catholic Church. Listing a book is not an endorsement of everything in it.</p>'

@@ -23,8 +23,10 @@ def rules():
 
 class Redirects(unittest.TestCase):
     def test_rules(self):
+        all_rules = rules()
+        self.assertLessEqual(len(all_rules), 1800, f'_redirects has {len(all_rules)} active rules (cap guard: 1800 / CF Pages 2000)')
         seen = set()
-        for parts in rules():
+        for parts in all_rules:
             self.assertEqual(len(parts), 3, parts)
             src, dst, code = parts
             self.assertEqual(code, '301', parts)
@@ -36,6 +38,20 @@ class Redirects(unittest.TestCase):
             self.assertFalse(exists(src), f'{src} is a real page; a redirect would hide it')
             self.assertTrue(exists(dst), f'{dst} has no built page')
             self.assertNotIn(f'<loc>https://bibliothecacatholica.com{src}</loc>', SITEMAP)
+
+    def test_epub_redirects_json(self):
+        import json
+        p = ROOT / 'data' / 'epub-redirects.json'
+        self.assertTrue(p.is_file(), 'data/epub-redirects.json missing')
+        data = json.loads(p.read_text(encoding='utf-8'))
+        self.assertIsInstance(data, dict)
+        self.assertGreater(len(data), 1000)
+        for src_name, dst in data.items():
+            self.assertTrue(src_name.endswith('.epub'), src_name)
+            self.assertTrue(dst.startswith('/downloads/epub/') and dst.endswith('.epub'), (src_name, dst))
+            dst_name = dst[len('/downloads/epub/'):]
+            self.assertNotIn(dst_name, data, f'multi-hop EPUB redirect: {src_name} -> {dst}')
+            self.assertTrue(exists(dst), f'{dst} has no built EPUB')
 
 
 if __name__ == '__main__':

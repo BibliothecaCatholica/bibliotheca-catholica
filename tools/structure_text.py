@@ -351,6 +351,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('kiss-to-the-leper', 'pg-69443'),
                   # Pellico, My Ten Years' Imprisonment (pg-2792), 99 parts, notes after their chapters (January 2, 2027).
                   ('pellico-my-prisons', 'pg-2792'),
+                  # auto_map draft (January 2, 2027): The Cathedral (pg-15067), 16 parts.
+                  ('the-cathedral-huysmans', 'pg-15067'),
+                  # Hand-made map (January 2, 2027): The Dialogues of Plato, vol. II (pg-76464), 23 parts.
+                  ('plato-dialogues-jowett-vol-2', 'pg-76464'),
+                  # Hand-made map (January 2, 2027): Quo Vadis (pg-2853), introductory, 73 chapters, epilogue.
+                  ('quo-vadis', 'pg-2853'),
+                  # Hand-made map (January 2, 2027): Moral Philosophy (pg-8103), two prefaces, 18 chapters in three parts, appendix.
+                  ('moral-philosophy-rickaby', 'pg-8103'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

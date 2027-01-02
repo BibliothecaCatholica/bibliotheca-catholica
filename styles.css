@@ -2550,7 +2550,7 @@ main .sg-body .sg-where span,.sg-where span{display:block;margin:.2rem 0 0;font:
 html,body{overflow-x:clip}
 
 /* ---------- header: one row (brand left, menu right), a flat oxblood bar in both themes; clear over a painting at the top of the page ---------- */
-body:not(.zz-none):not(:has(.zz-none)) .topbar{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:36px;
+body:not(.zz-none):not(:has(.zz-none)) .topbar{--focus:var(--illum);position:sticky;top:0;z-index:30;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:36px;
   min-height:var(--hdr);padding:0 var(--pad);background:var(--ox);color:var(--on-ox);border-bottom:1px solid var(--hair);backdrop-filter:none}
 body:not(.zz-none):not(:has(.zz-none)) .topbar-inner{display:contents}
 body:not(.zz-none):not(:has(.zz-none)) .topbar .brand{grid-column:1;grid-row:1;color:var(--on-ox);margin:0;gap:11px}
@@ -2607,7 +2607,7 @@ body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-ar
 body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
 
 /* ---------- footer: a flat oxblood band on every page ---------- */
-body:not(.in-reader) .footer{background:var(--ox);color:var(--on-ox-soft);border-top:1px solid var(--hair);margin-top:var(--s-8)}
+body:not(.in-reader) .footer{--focus:var(--illum);background:var(--ox);color:var(--on-ox-soft);border-top:1px solid var(--hair);margin-top:var(--s-8)}
 body:not(.in-reader) .footer :is(.footer-title,.footer-links h2){color:var(--on-ox)}
 body:not(.in-reader) .footer :is(.footer-description,.small,.footer-credit-line,.footer-about summary,.footer-about .small,.footer-newsletter .nl-line){color:var(--on-ox-soft)}
 body:not(.in-reader) .footer a{color:var(--on-ox)}

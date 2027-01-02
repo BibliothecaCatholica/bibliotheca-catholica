@@ -354,11 +354,25 @@ def portrait_entries(hub):
     return [a for a in hub['authors'] if a.get('img') and a.get('imgCredit')]
 
 
+def _folded_authors():
+    p = ROOT / 'data' / 'authors-folded.json'
+    if not p.exists():
+        return set()
+    return set(json.loads(p.read_text(encoding='utf-8')).get('ids') or [])
+
+
+FOLDED_AUTHORS = _folded_authors()
+
+
+def author_href(aid):
+    return '/authors/#' + E(aid) if aid in FOLDED_AUTHORS else '/author/' + E(aid) + '/'
+
+
 def portrait_entry(a):
     c = a['imgCredit']
     lic = ext(c['licenseUrl'], E(c['license'])) if c.get('licenseUrl') else E(c['license'])
     src = 'Wikimedia Commons' if 'commons.wikimedia.org' in c['page'] else 'Wikipedia'
-    return ('<li id="portrait-' + E(a['id']) + '"><a href="/author/' + E(a['id']) + '/">' + E(a['name']) + '</a>: portrait'
+    return ('<li id="portrait-' + E(a['id']) + '"><a href="' + author_href(a['id']) + '">' + E(a['name']) + '</a>: portrait'
             + (' by ' + E(c['artist']) if c.get('artist') else '') + ', ' + lic + ', via ' + ext(c['page'], src) + '.</li>')
 
 

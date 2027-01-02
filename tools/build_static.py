@@ -223,12 +223,7 @@ def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
 CC_BY_SA='https://creativecommons.org/licenses/by-sa/4.0/'
 def a(href,label,ext=False):
     return '<a href="'+E(href)+'"'+(' target="_blank" rel="noopener"' if ext else '')+'>'+E(label)+'</a>'
-TAN_REFERRAL='https://lddy.no/1qbrw'
 def resource_li(r, ask=False):
-    # Affiliate preview: the libraries Publishers entry uses the TAN LeadDyno referral link, with the same
-    # "Browse TAN Books" label, rel="noopener sponsored", as work pages (tools/build_print_editions.py).
-    if r.get('url')==TAN_REFERRAL:
-        return '<li>'+E(r['name'])+': <a href="'+E(r['url'])+'" target="_blank" rel="noopener sponsored">Browse TAN Books</a>: '+E(r.get('desc',''))+'</li>'
     btn=(' '+study_partner.ask_button()) if ask and study_partner.is_vatican_url(r.get('url') or '') else ''
     return '<li>'+a(r['url'],r['name'],True)+btn+': '+E(r.get('desc',''))+'</li>'
 def years(au):
@@ -1278,7 +1273,6 @@ def main():
             if k=='resources':
                 from library_desk import magisterium_html
                 extra=friends+extra+magisterium_html()+site_copy.references_saints_credit()
-            if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
         if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
         if k=='scripture':
             extra=('<section class="panel"><h2>Hosted Patristic &amp; Classic Commentaries</h2><ul>'
@@ -1307,6 +1301,12 @@ def main():
             plan_ul='<ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul>'
             extra=site_copy.seasonal('',site_copy.ADVENT_UNTIL,'section','','<h2>Reading plans</h2>'+plan_ul)+'<h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'+site_copy.seasonal(site_copy.LENT_FROM,'','section','','<h2>Past reading plans</h2>'+plan_ul)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
+        elif k=='support':
+            extra=('<div class="sup-grid">'
+                   '<div class="sup-card"><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'
+                   '<div class="sup-card"><h2>Buy Me a Coffee</h2><p>A small one-time gift, or a monthly membership, through Buy Me a Coffee.</p><a class="btn ghost sup-btn" data-support="bmc" href="https://buymeacoffee.com/bibliothecacatholica" target="_blank" rel="noopener">Give on Buy Me a Coffee</a><p class="small muted">Payments are handled on the Buy Me a Coffee page.</p></div>'
+                   '</div>'
+                   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee, and we never see your card details. Our only website is bibliothecacatholica.com, and we are not affiliated with lookalike domains or other projects of a similar name.</p>')
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''

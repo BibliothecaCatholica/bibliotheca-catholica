@@ -136,11 +136,11 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-disciplinadeglis00cava-ne-en | Disciplina degli spirituali | 0% | · | · | yes | · |
 | ia-disciplinarycouncils | Disciplinary Decrees of the General Councils | 0% | map | yes | yes | yes |
 | ia-disciplinarycouncils-full | Disciplinary Decrees of the General Councils, with History and Commentary | 0% | map | yes | yes | yes |
-| ia-discoursesaddres00newm-nb-r3 | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
+| ia-discoursesaddres00newm-nb-r4 | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
 | pg-1004-r2 | Divine Comedy | excluded (verse) | map | yes | yes | yes |
 | pg-62467-r2 | Divorce versus Democracy | 76% | map | yes | yes | yes |
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
-| ia-dogmaticcanonsan00unknuoft-r2 | Dogmatic Canons and Decrees | 0% | map | yes | yes | yes |
+| ia-dogmaticcanonsan00unknuoft-r3 | Dogmatic Canons and Decrees | 0% | map | yes | yes | yes |
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-38326-r2 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus-r2 | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -150,7 +150,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
 | pg-62254-r2 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
-| pg-60164-r2 | Fancies Versus Fads | 96% | map | yes | yes | yes |
+| pg-60164-r3 | Fancies Versus Fads | 96% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | map | yes | yes | yes |
 | ia-30081003676057-c1 | Five Types | 0% | map | yes | yes | yes |
 | ia-flowersofthepassionthoughts | Flowers of the Passion | 0% | map | yes | yes | yes |
@@ -159,7 +159,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-64074-r2 | G. F. Watts | 98% | map | yes | yes | yes |
 | ia-gkcasmcbeingcoll0000gkch | G.K.C. as M.C. | 0% | map | yes | yes | yes |
 | ia-generallyspeakin00ches-r2-ocr2-r2 | Generally Speaking | 0% | map | yes | yes | yes |
-| pg-19535-r2 | George Bernard Shaw | 97% | map | yes | yes | yes |
+| pg-19535-r3 | George Bernard Shaw | 97% | map | yes | yes | yes |
 | pg-14706-r2 | Greybeards at Play | 0% | map | yes | yes | yes |
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
@@ -183,7 +183,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-25795-r2 | Lord Kitchener | 96% | map | yes | yes | yes |
 | pg-14021-r2 | Lord of the World | 99% | map | yes | yes | yes |
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
-| pg-19094 | Magic: A Fantastic Comedy | 91% | map | yes | yes | yes |
+| pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
 | pg-1718-r2 | Manalive | 97% | map | yes | yes | yes |
 | ia-manualforinterio00grouiala | Manual for Interior Souls | 0% | map | yes | yes | yes |
 | ia-marymotherofjes00meynuoft | Mary, the Mother of Jesus: An Essay | 0% | map | yes | yes | yes |
@@ -199,9 +199,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-stcyprianonlords00cypruoft | On the Lord's Prayer | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
 | ia-onnatureofsoulbe0003plot | On the Nature of the Soul (the Fourth Ennead) | 0% | map | yes | yes | yes |
-| ia-OnThePriesthood-ocr2-r3 | On the Priesthood | 0% | map | yes | yes | yes |
+| ia-OnThePriesthood-ocr2-r4 | On the Priesthood | 0% | map | yes | yes | yes |
 | ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
-| ia-onunionwithgod00albeuoft | On Union with God | 0% | map | yes | yes | yes |
+| ia-onunionwithgod00albeuoft-r2 | On Union with God | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | ia-oxfordconference00mcna | Oxford Conferences on Prayer | 0% | map | yes | yes | yes |
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
@@ -210,7 +210,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-22403-r2 | Poems of Gerard Manley Hopkins | excluded (verse) | map | yes | yes | yes |
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-prayerintelligen0000mari | Prayer and Intelligence | 0% | map | yes | yes | yes |
-| ia-stanselmeproslog00anseuoft-r2 | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
+| ia-stanselmeproslog00anseuoft-r3 | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
 | ia-regoledellavitam00cheruoft-ne | Regole della vita matrimoniale | 0% | map | yes | yes | yes |
 | ia-regoledellavitam00cheruoft-ne-en-r2 | Regole della vita matrimoniale | 0% | · | · | yes | · |
 | pg-52958 | Revelations of Divine Love | 85% | map | yes | yes | yes |
@@ -218,15 +218,15 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-13342-r2 | Robert Browning | 80% | map | yes | yes | yes |
 | pga-0900631 | Robert Louis Stevenson | 96% | map | yes | yes | yes |
 | ia-robertlouisstev00nicogoog | Robert Louis Stevenson (Bookman Booklet) | 0% | map | yes | yes | yes |
-| pg-69581 | Sacred and Legendary Art | 88% | map | yes | yes | yes |
+| pg-69581 | Sacred and Legendary Art | 87% | map | yes | yes | yes |
 | pg-7403-r2 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
 | pg-63084-r2 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | map | yes | yes | yes |
 | ia-selectancientiri00meye | Selections from Ancient Irish Poetry | 0% | map | yes | yes | yes |
 | ia-simplicitytolsto00chesuoft | Simplicity and Tolstoy | 0% | map | yes | yes | yes |
-| ia-a591995600mannuoft | Sin and Its Consequences | 0% | map | yes | yes | yes |
+| ia-a591995600mannuoft-r2 | Sin and Its Consequences | 0% | map | yes | yes | yes |
 | pg-70790-r2 | Spiritual Exercises: adapted retreat edition | 91% | map | yes | yes | yes |
-| ia-spiritualletters00fn-nb-r2 | Spiritual Letters of Archbishop Fénelon: Letters to Women | 0% | map | yes | yes | yes |
+| ia-spiritualletters00fn-nb-r3 | Spiritual Letters of Archbishop Fénelon: Letters to Women | 0% | map | yes | yes | yes |
 | ia-thackeray-1890-eulalia | St. Eulalia (Peristephanon III) | excluded (verse) | map | yes | yes | yes |
 | pg-16772 | Story of a Soul | 92% | HTML | yes | yes | yes |
 | ia-summacontragenti01thomuoft | Summa Contra Gentiles, Book I | 0% | map | yes | yes | yes |
@@ -276,11 +276,11 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-libraryofstfranc03fran_0 | The Catholic Controversy | 0% | map | yes | yes | yes |
 | ebible-dra-james | The Catholic Epistle of St. James (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-jude | The Catholic Epistle of St. Jude (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-45304-45305-r2 | The City of God | 82% | map | yes | yes | yes |
+| pg-45304-45305-r3 | The City of God | 82% | map | yes | yes | yes |
 | pg-1696 | The Club of Queer Trades | 99% | map | yes | yes | yes |
 | ia-collectedpoemsof00meyniala-nb2 | The Collected Poems of Alice Meynell | 38% | map | yes | yes | yes |
 | ia-collectedpoemsof0000ches-c1 | The Collected Poems of G. K. Chesterton | 0% | map | yes | yes | yes |
-| ia-confessionsofaco00bensuoft-nb-r2 | The Confessions of a Convert | 0% | map | yes | yes | yes |
+| ia-confessionsofaco00bensuoft-nb-r3 | The Confessions of a Convert | 0% | map | yes | yes | yes |
 | pg-14328-r2 | The Consolation of Philosophy | 65% | map | yes | yes | yes |
 | ia-coward00bens-0 | The Coward | 0% | map | yes | yes | yes |
 | pg-11554-r2 | The Crimes of England | 88% | map | yes | yes | yes |
@@ -318,7 +318,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-timothy-1 | The First Epistle of St. Paul to Timothy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-peter-1 | The First Epistle of St. Peter (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-59239 | The Flying Inn | 93% | map | yes | yes | yes |
-| ia-a580635100fabeuoft | The Foot of the Cross; or, The Sorrows of Mary | 0% | map | yes | yes | yes |
+| ia-a580635100fabeuoft-r2 | The Foot of the Cross; or, The Sorrows of Mary | 0% | map | yes | yes | yes |
 | fp-20090501 | The Footsteps at the Lock | 99% | map | yes | yes | yes |
 | ia-a591664700mannuoft | The Four Great Evils of the Day | 0% | map | yes | yes | yes |
 | ebible-dra-kings-4-r2 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -363,7 +363,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-18482-r2 | The Most Ancient Lives of Saint Patrick | 84% | map | yes | yes | yes |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
 | ia-mysticalknowledg00loui | The Mystical Knowledge of God | 0% | map | yes | yes | yes |
-| pg-20058-r2 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |
+| pg-20058-r3 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |
 | pg-13468 | The New Jerusalem | 68% | map | yes | yes | yes |
 | ia-newlifelavitanuo00dantrich | The New Life (La Vita Nuova) | 0% | map | yes | yes | yes |
 | ia-outlineofsanity0000ches | The Outline of Sanity | 0% | map | yes | yes | yes |
@@ -417,7 +417,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
 | pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | map | yes | yes | yes |
 | ia-a592027600mannuoft | The True Story of the Vatican Council | 0% | map | yes | yes | yes |
-| pg-60057-r2 | The Uses of Diversity | 95% | map | yes | yes | yes |
+| pg-60057-r3 | The Uses of Diversity | 94% | map | yes | yes | yes |
 | pg-18639-r2 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft-ocr2-r3 | The Way of Perfection | 0% | map | yes | yes | yes |
 | pg-12037-r2 | The Wild Knight and Other Poems | 12% | map | yes | yes | yes |
@@ -426,7 +426,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-witwisdomofgkche00ches-c1 | The Wit and Wisdom of G. K. Chesterton | 0% | map | yes | yes | yes |
 | pga-1100451 | The World's Debt to the Catholic Church | 94% | map | yes | yes | yes |
 | pg-77576 | The Writings of the Apostolic Fathers | 64% | map | yes | yes | yes |
-| pg-71159 | Thomas Carlyle (Bookman Booklets) | 92% | map | yes | yes | yes |
+| pg-71159 | Thomas Carlyle (Bookman Booklets) | 93% | map | yes | yes | yes |
 | ia-thetreatiseonpurgatory | Treatise on Purgatory | 0% | map | yes | yes | yes |
 | pg-8092-r2 | Tremendous Trifles | 95% | map | yes | yes | yes |
 | pg-12491-r2 | Twelve Types | 91% | map | yes | yes | yes |
@@ -441,8 +441,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |
 | pg-67639 | William Blake | 72% | map | yes | yes | yes |
 | pga-0900441 | William Cobbett | 97% | map | yes | yes | yes |
-| pg-35115-r2 | Wine, Water, and Song | 4% | map | yes | yes | yes |
-| ia-yearechrists00rickuoft | Ye Are Christ's: Eighty-four Considerations for Boys | 0% | map | yes | yes | yes |
+| pg-35115-r3 | Wine, Water, and Song | 4% | map | yes | yes | yes |
+| ia-yearechrists00rickuoft-r2 | Ye Are Christ's: Eighty-four Considerations for Boys | 0% | map | yes | yes | yes |
 <!-- edition-status:end -->
 
 ## When you are tasked with a hosted book

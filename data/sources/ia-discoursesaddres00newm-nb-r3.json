@@ -1904,7 +1904,7 @@
     }
   ],
   "text": "data/texts/ia-discoursesaddres00newm-nb-r3.txt",
-  "sha256": "774826b10c1912ffbb2701849f0c64c70ecce2cbe7bffc8b24e21562f8d16203",
+  "sha256": "996b4e17ee13dc29da724b7ad3b9562b7de83081a8622a81d54e99ff72fc2d20",
   "checked": "2026-12-24",
   "readGate": {
     "gate": 0.995,
@@ -2006,7 +2006,7 @@
     "foreignWords": {},
     "measured": "2026-12-19"
   },
-  "bytes": 585926,
+  "bytes": 709365,
   "correctedFrom": {
     "edition": "ia-discoursesaddres00newm-nb-r2",
     "text": "data/texts/ia-discoursesaddres00newm-nb-r2.txt",
@@ -2017,11 +2017,5 @@
     "count": 67,
     "date": "2026-12-24",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-discoursesaddres00newm-nb-r2.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 1,
-    "fullBookChecksApplied": 0,
-    "skipped": 0
   }
 }

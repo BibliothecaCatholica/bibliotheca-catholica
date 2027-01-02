@@ -92,7 +92,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chesterton polish batch 3 (November 21, 2026)
                   ('william-cobbett', 'pga-0900441'), ('robert-louis-stevenson-1927', 'pga-0900631'), ('irish-impressions', 'pg-61758-r2'),
                   # Chesterton polish batch 4 (November 21, 2026)
-                  ('napoleon-notting-hill', 'pg-20058-r2'), ('victorian-age-literature', 'pg-18639-r2'), ('four-faultless-felons', 'pga-0300781'),
+                  ('napoleon-notting-hill', 'pg-20058-r3'), ('victorian-age-literature', 'pg-18639-r2'), ('four-faultless-felons', 'pga-0300781'),
                   # Chesterton polish batch 5 (November 21, 2026)
                   ('eugenics-other-evils', 'pg-25308-r2'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
@@ -110,11 +110,11 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chesterton polish batch 6 (November 22, 2026)
                   ('robert-browning', 'pg-13342-r2'), ('superstition-divorce', 'pg-62680-r2'), ('the-defendant', 'pg-12245-r2'),
                   # Chesterton polish batch 7 (November 23, 2026)
-                  ('twelve-types', 'pg-12491-r2'), ('george-bernard-shaw', 'pg-19535-r2'), ('varied-types', 'pg-14203-r2'),
+                  ('twelve-types', 'pg-12491-r2'), ('george-bernard-shaw', 'pg-19535-r3'), ('varied-types', 'pg-14203-r2'),
                   # Chesterton polish batch 8 (November 23, 2026)
                   ('all-things-considered', 'pg-11505-r2'), ('alarms-discursions', 'pg-9656-r2'), ('miscellany-of-men', 'pg-2015-r2'),
                   # Chesterton polish batch 9 (November 23, 2026)
-                  ('crimes-of-england', 'pg-11554-r2'), ('uses-of-diversity', 'pg-60057-r2'), ('fancies-versus-fads', 'pg-60164-r2'),
+                  ('crimes-of-england', 'pg-11554-r2'), ('uses-of-diversity', 'pg-60057-r3'), ('fancies-versus-fads', 'pg-60164-r3'),
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
                   ('what-i-saw-america', 'pg-27250-r2'),
                   # Chapter maps batch 1 (December 10, 2026)
@@ -136,7 +136,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('disciplinary-decrees-with-history-and-commentary', 'ia-disciplinarycouncils-full'),
                   ('dogmatic-constitutions-of-the-first-vatican-council', 'ia-cu31924029359332-vatican-i-english'),
                   ('true-story-of-the-vatican-council', 'ia-a592027600mannuoft'),
-                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft-r2'),
+                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft-r3'),
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
@@ -148,12 +148,12 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 9 (December 17, 2026)
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2-r2'),
                   # Chapter maps batch 12 (December 18, 2026)
-                  ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft-r2'),
+                  ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft-r3'),
                   # Chapter maps batch 13 (December 18, 2026)
                   ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('butler-eulalia-merida', 'ia-butler-1842-eulalia'),
                   # Chapter maps batch 14 (December 18, 2026)
-                  ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184-r2'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706-r2'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795-r2'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
+                  ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184-r2'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r3'), ('greybeards-at-play', 'pg-14706-r2'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795-r2'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
                   ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ia-onchristiandoctr00augu-cd-ne'), ('baring-c', 'pga-0500731'),
@@ -162,13 +162,13 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r3'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r3'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r4'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r3'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r3'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r3'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403-r2'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r4'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r3'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r4'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r4'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
@@ -182,7 +182,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Batch 26 (December 20, 2026): The Imitation of Christ (pg-1653-r2), 114 chapters under the four books.
                   ('imitation-of-christ', 'pg-1653-r2'),
                   # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
-                  ('city-of-god', 'pg-45304-45305-r2'),
+                  ('city-of-god', 'pg-45304-45305-r3'),
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
                   ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r2'),
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
@@ -253,7 +253,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('plotinus-nature-of-the-soul-mackenna', 'ia-onnatureofsoulbe0003plot'),
                   ('hannay-wisdom-of-the-desert', 'ia-wisdomofdesert00birmrich'),
                   ('roper-life-of-sir-thomas-more', 'ia-lifeofsirthomasm00ropeuoft'),
-                  ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),
+                  ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft-r2'),
                   ('knox-spiritual-aeneid', 'ia-spiritualaeneid00knoxuoft'),
                   ('maritain-prayer-and-intelligence', 'ia-prayerintelligen0000mari'),
                   ('taylor-shepherd-of-hermas', 'ia-shepherdhermas01taylgoog'),
@@ -326,7 +326,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Hand-made map (December 30, 2026): Little Book of Eternal Wisdom (ia-littlebookofeter00seusiala-nb2).
                   ('little-book-of-eternal-wisdom', 'ia-littlebookofeter00seusiala-nb2'),
                   # auto_map draft (December 30, 2026): On Union with God (ia-onunionwithgod00albeuoft), 17 parts.
-                  ('on-union-with-god-albert-the-great', 'ia-onunionwithgod00albeuoft'),
+                  ('on-union-with-god-albert-the-great', 'ia-onunionwithgod00albeuoft-r2'),
                   # auto_map draft (December 30, 2026): Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis (ia-catechismonmoder00lemiuoft), 7 parts.
                   ('lemius-catechism-on-modernism', 'ia-catechismonmoder00lemiuoft'),
                   # auto_map draft (December 30, 2026): Blessed Edmund Campion (ia-blessededmundcam00guin), 7 parts.
@@ -336,9 +336,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 30, 2026): The Mystical Knowledge of God (ia-mysticalknowledg00loui), 9 parts.
                   ('mystical-knowledge-of-god-louismet', 'ia-mysticalknowledg00loui'),
                   # auto_map draft (December 30, 2026): Ye Are Christ's: Eighty-four Considerations for Boys (ia-yearechrists00rickuoft), 84 parts.
-                  ('ye-are-christs-rickaby', 'ia-yearechrists00rickuoft'),
+                  ('ye-are-christs-rickaby', 'ia-yearechrists00rickuoft-r2'),
                   # auto_map draft (December 30, 2026): Sin and Its Consequences (ia-a591995600mannuoft), 8 parts.
-                  ('manning-sin-and-its-consequences', 'ia-a591995600mannuoft'),
+                  ('manning-sin-and-its-consequences', 'ia-a591995600mannuoft-r2'),
                   # auto_map draft (December 30, 2026): The Four Great Evils of the Day (ia-a591664700mannuoft), 4 parts.
                   ('manning-four-great-evils-of-the-day', 'ia-a591664700mannuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):

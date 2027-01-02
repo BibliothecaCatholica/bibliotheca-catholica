@@ -378,7 +378,7 @@
     }
   ],
   "text": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
-  "sha256": "84b9a44f2c58607af87b5dc3775ff1102ec8fdae8f6e06c0d2a6ab443bfa3bce",
+  "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
   "checked": "2026-12-24",
   "readGate": {
     "gate": 0.995,
@@ -451,7 +451,7 @@
     "foreignWords": {},
     "measured": "2026-12-19"
   },
-  "bytes": 233148,
+  "bytes": 234169,
   "correctedFrom": {
     "edition": "ia-friendshipofchri00bens-nb",
     "text": "data/texts/ia-friendshipofchri00bens-nb.txt",
@@ -462,11 +462,5 @@
     "count": 18,
     "date": "2026-12-24",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-friendshipofchri00bens-nb.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 1,
-    "fullBookChecksApplied": 0,
-    "skipped": 0
   }
 }

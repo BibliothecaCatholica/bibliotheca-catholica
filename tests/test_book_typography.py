@@ -39,7 +39,7 @@ class BlockKind(unittest.TestCase):
     def test_every_block_keeps_every_character_and_roles_win(self):
         lib = json.loads((ROOT / 'data/library.json').read_text())
         seen = set()
-        for ed in ('ia-interiorcastleor00tere', 'pg-45304-45305-r2', 'pg-22295-r2'):
+        for ed in ('ia-interiorcastleor00tere', 'pg-45304-45305-r3', 'pg-22295-r2'):
             e = next(x for w in lib['works'] for x in w['editions'] if x['id'] == ed)
             e = with_auto_layout(with_structure(e))
             kinds = e['autoLayout'].get('kinds', {})

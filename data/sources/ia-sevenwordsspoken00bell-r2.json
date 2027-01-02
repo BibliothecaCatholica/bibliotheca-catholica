@@ -478,7 +478,7 @@
     }
   ],
   "text": "data/texts/ia-sevenwordsspoken00bell-r2.txt",
-  "sha256": "c0d6feb020b5ccc7647d43030217a2f98ff5b6ca2ab4cc790693137173541e2b",
+  "sha256": "d702bff9fa21d483232bd99589f7124038af41847327d90b533ee52eea1e8ff0",
   "checked": "2026-12-23",
   "handFixes": [
     {
@@ -758,7 +758,7 @@
     "measured": "2026-12-22"
   },
   "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. Title page: London, Burns and Oates, 1877.",
-  "bytes": 327358,
+  "bytes": 328300,
   "correctedFrom": {
     "edition": "ia-sevenwordsspoken00bell",
     "text": "data/texts/ia-sevenwordsspoken00bell.txt",
@@ -769,11 +769,5 @@
     "count": 82,
     "date": "2026-12-23",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-sevenwordsspoken00bell.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 891,
-    "skipped": 7
   }
 }

@@ -436,7 +436,7 @@
     }
   ],
   "text": "data/texts/ia-confessionsofaco00bensuoft-nb-r2.txt",
-  "sha256": "60497096657a0cfd23321d99ebaff45d8a52da9f73522634d241868e3b79d60f",
+  "sha256": "c02525e1a2fcf4052076ad7446d24acde6e935e08cb1f1852a7c1374932600f6",
   "checked": "2026-12-23",
   "readGate": {
     "gate": 0.995,
@@ -502,7 +502,7 @@
     "foreignWords": {},
     "measured": "2026-12-19"
   },
-  "bytes": 198801,
+  "bytes": 199836,
   "correctedFrom": {
     "edition": "ia-confessionsofaco00bensuoft-nb",
     "text": "data/texts/ia-confessionsofaco00bensuoft-nb.txt",
@@ -513,11 +513,5 @@
     "count": 23,
     "date": "2026-12-23",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-confessionsofaco00bensuoft-nb.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 1,
-    "fullBookChecksApplied": 0,
-    "skipped": 0
   }
 }

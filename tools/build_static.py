@@ -226,6 +226,7 @@ def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
     s=sub(r'<main id="main" tabindex="-1">.*?</main>','<main id="main" tabindex="-1"><div class="static-prerender">'+body+'</div></main>',s)
     s=re.sub(r'<script (?:defer )?src="data/data\.js(\?[^"]*)?"></script>',lambda m:'<script>window.BC_BOOT='+json.dumps(route)+'</script>\n'+m.group(0),s,count=1)
     assert 'window.BC_BOOT' in s,'data/data.js script tag not found in index.html'
+    s=drop_book_data(s,route,body)
     if route.startswith('author/') or route=='timeline':  # Phase B item 5: these routes wait for the lazy author detail; fetch it with the core
         s=s.replace('</head>','<link rel="preload" as="script" href="/data/authors-detail.js?v='+DETAIL_V+'">\n</head>',1)
     return s
@@ -290,9 +291,20 @@ def content_tokens(s):
     return ASSET_RE.sub(tok,s)
 # Lazy data files app.js loads through lazy(file,...): each gets ?v= from its own bytes via SITE_COPY.dataV (December 22, 2026).
 # A hand token on data/guides.js let a cached older copy render four newer guides as "Not found". Keep in step with lazy() in app.js.
-LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-matches.js','library-desk.js','open.js','rare.js','rights-pages.js']
+LAZY_DATA=['text-pages.js','epubs.js','authors-detail.js','authorx.js','doctors.js','guides.js','isidore-matches.js','library-desk.js','open.js','rare.js','rights-pages.js']
 def lazy_data_tokens():
     return {f:hashlib.sha256((ROOT/'data'/f).read_bytes()).hexdigest()[:10] for f in LAZY_DATA}
+BOOK_DATA_RE=re.compile(r'<script (?:defer )?src="data/(?:text-pages|epubs)\.js(?:\?[^"]*)?"></script>\n?')
+def book_data_tags():
+    return ''.join('<script defer src="data/%s?v=%s"></script>\n'%(f,hashlib.sha256((ROOT/'data'/f).read_bytes()).hexdigest()[:10]) for f in ('text-pages.js','epubs.js'))
+def drop_book_data(s,route,body=''):
+    """data/text-pages.js and data/epubs.js (1.2 MB) are only read by book pages, the reader, and the paragraph menu on chapter pages; every other page
+    leaves them out, and scripts/library.js loads them when a book page or reader is opened from there (January 2, 2027). The home page file is also the
+    shell every other page is cut from, so it carries none and the pages that need them put them back."""
+    if route.startswith(('work/','read/','editions')) or 'id="reading-p-' in body:
+        if 'data/text-pages.js' in s:return s
+        return s.replace('<script defer src="scripts/library.js',book_data_tags()+'<script defer src="scripts/library.js',1) if '<script defer src="scripts/library.js' in s else s
+    return BOOK_DATA_RE.sub('',s)
 def write_home(tpl,counts,snapshot):
     """v17: the home page IS index.html.  Rewrite only its marked regions (the crawlable landing content
     inside <main> and the WebSite/Organization JSON-LD) and data/site-copy.js, so hand edits elsewhere in
@@ -331,6 +343,7 @@ def write_home(tpl,counts,snapshot):
     s=re.sub(r'data/epubs\.js\?v=[0-9a-f]*','data/epubs.js?v='+hashlib.sha256((ROOT/'data/epubs.js').read_bytes()).hexdigest()[:10],s)  # published EPUBs: content token
     s=re.sub(r'data/print-editions\.js\?v=[0-9a-f]*','data/print-editions.js?v='+hashlib.sha256((ROOT/'data/print-editions.js').read_bytes()).hexdigest()[:10],s)  # affiliate preview: content token
     s=content_tokens(s)  # every local script and stylesheet: a token from its bytes (Search Console fix, December 20, 2026)
+    s=drop_book_data(s,'')
     (ROOT/'index.html').write_text(build_info.stamp(site_copy.apply_season(s),snapshot))
 # --- Affiliate links (owner-approved preview 2026-11-09): data/print-editions.json from tools/build_print_editions.py
 def print_editions():return json.loads((ROOT/'data/print-editions.json').read_text())

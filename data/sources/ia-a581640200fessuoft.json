@@ -1186,7 +1186,7 @@
     }
   ],
   "text": "data/texts/ia-a581640200fessuoft.txt",
-  "sha256": "9453aaffdc684d505187a25856325c6d612c6cc7ad2988946b69885547c8d475",
+  "sha256": "e693141ecf58c3c6539631c6c7058954e40cd947ea8cabdf4f0db84dff58e6fc",
   "checked": "2026-12-30",
   "verifiedWords": [
     "Allocutionibus",
@@ -1211,7 +1211,6 @@
     "Cœna",
     "Definit",
     "Definitio",
-    "Dieces",
     "Disponente",
     "Diœcesanâ",
     "Dogmatica",
@@ -1229,7 +1228,6 @@
     "Gottlosigkeit",
     "Hallier",
     "Harduin",
-    "Hœreticis",
     "Ineffabilis",
     "Innovatio",
     "Iserniensis",
@@ -1448,7 +1446,6 @@
     "pleniorem",
     "potestatibus",
     "potitur",
-    "praedecessoribus",
     "pragmatic",
     "pretio",
     "privationis",
@@ -1621,7 +1618,7 @@
     "hyphenCheck": true,
     "measured": "2026-12-30"
   },
-  "note": "Reread by the home PC on December 30, 2026; page-checked the same day.",
+  "note": "Reread by the home PC on December 30, 2026; page-checked the same day. On January 2, 2027 the whole text was read against every page image by an AI reader: 894 logged changes (docs/research/passing20-2026-12-30/fessler-checks/ledger-page-read.csv), footnote marks restored and each footnote set after its paragraph; four corrected pages were checked again with no slip found. The word counts above are those of the December 30 reading.",
   "pageCheck": {
     "date": "2026-12-30",
     "leaves": [
@@ -1664,5 +1661,25 @@
     "readRate": 0.991,
     "basis": "Dec 30, 2026: a complete, readable book at 99.0% or better is hosted with a short note. The PC recomposed the text with 99 names and Latin words checked on the page images (99.13%). Afterwards 255 of the words still flagged were read on the page images; 59 misprints were corrected from print, and the forms seen in print were added to the verified list. Not a manual proofread.",
     "checked": "2026-12-30"
+  },
+  "pageCorrections": {
+    "date": "2027-01-02",
+    "count": 894,
+    "ledger": "docs/research/passing20-2026-12-30/fessler-checks/ledger-page-read.csv",
+    "method": "Every page image of the same scan read against the text by an AI reader; each change logged; a four-page recheck found no slip."
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "ἐνεργείαι"
+      ],
+      "sampleSize": 1,
+      "sample": [
+        "ἐνεργείαι"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-a581640200fessuoft:grc"
+    }
   }
 }

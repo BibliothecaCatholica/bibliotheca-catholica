@@ -77,3 +77,7 @@ Counted before fixing. Word / punctuation / call / note-text / other.
 Slip: leaf 246, "Born. Serm." for "Bern. Serm." (damaged letter); fixed and logged. No sweep afterwards.
 Rate: 0.2 per 1,000 body words.
 What limits it: ten pages of about 390; one reader comparing by eye, who can read the expected word or miss a faint mark; word counts are body only. Task 1 (0.5 per 1,000) and the sample errors above suggest the true rate is higher than 0.2. It says nothing about the missing pages.
+
+## Greek check for the new edition (January 2, 2027)
+
+The two Greek phrases the read gate did not know were viewed on line strips of the page pictures: leaf 222 note 3 "κληρος" and leaf 394 note 1 "εν αυτω το ναι". Both stand as printed (the printing sets them without accents). No change to the text. The forms are listed in the record under `foreignWords.grc`.

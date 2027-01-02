@@ -72,3 +72,7 @@ The 3 slips fixed. One error of my own repaired (leaf 14: I had split a paragrap
 - Unbalanced quotation marks in the two paragraphs named above.
 - Italic asterisks are uneven in places (e.g. unclosed on leaf 375); straight and curly quotes are mixed.
 - Margin words may remain woven in; this pass found 13 more.
+
+## Greek check for the new edition (January 2, 2027)
+
+Six Greek forms the read gate did not know were viewed on line strips of the page pictures: leaf 13 "Νικητοῦ Σεῤῥῶν", leaf 16 "ἐξηγήσεων", leaf 37 "Ψιλὸς", leaf 311 note a "διπλοῖς" and "ἱερατικὴ". All stand as printed. No change to the text. The forms are listed in the record under `foreignWords.grc`.

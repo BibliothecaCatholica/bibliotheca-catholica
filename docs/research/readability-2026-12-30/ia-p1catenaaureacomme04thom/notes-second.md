@@ -91,3 +91,7 @@ Limits: one reader, by eye, on page strips at about three quarters of scan size,
 - Words the engine may have added where Tesseract is garbled, and margin words woven into sentences, may remain.
 - Margin notes are left out, including substantive ones (leaf 142).
 - Straight and curly quotes are mixed in some notes.
+
+## Greek check for the new edition (January 2, 2027)
+
+Fifteen Greek forms the read gate did not know were viewed on line strips of the page pictures: leaf 21 notes d and e ("ἀντίθεον", "αἴτιην", "παρέχοντα", "κοσμοῦ", "δημιουργῳ"), leaf 27 note k ("νοουμένου"), leaf 41 note r ("συνάφεια"), leaf 52 note e ("κολπὸς"), leaf 73 note y ("συνεγίνετο"), leaf 102 note h ("ἐπμέλειαν", "ἐστερημένου", "πικρότητος"), leaf 110 note l ("θερμότητα"), leaf 173 note d ("Σαμαρείτων", "ἐγκώμιον"). All stand as printed, including the printer's "ἐπμέλειαν", "αἴτιην" and "κοσμοῦ", which are kept. No change to the text. The forms are listed in the record under `foreignWords.grc`.

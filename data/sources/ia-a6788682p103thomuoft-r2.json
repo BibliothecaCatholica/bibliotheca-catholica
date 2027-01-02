@@ -8667,5 +8667,29 @@
     "count": 1955,
     "date": "2027-01-02",
     "method": "The text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,955 corrections are logged. The printed footnotes stand as [Note: ...] paragraphs. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-a6788682p103thomuoft/."
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "Νικητοῦ",
+        "Σεῤῥῶν",
+        "ἐξηγήσεων",
+        "Ψιλὸς",
+        "διπλοῖς",
+        "ἱερατικὴ"
+      ],
+      "sampleSize": 6,
+      "sample": [
+        "Νικητοῦ",
+        "Σεῤῥῶν",
+        "Ψιλὸς",
+        "διπλοῖς",
+        "ἐξηγήσεων",
+        "ἱερατικὴ"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-a6788682p103thomuoft-r2:grc"
+    }
   }
 }

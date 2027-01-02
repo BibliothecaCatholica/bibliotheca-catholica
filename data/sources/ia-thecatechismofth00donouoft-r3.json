@@ -6430,5 +6430,21 @@
     "count": 2343,
     "date": "2027-01-02",
     "method": "The text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 2,343 corrections are logged (the corrections inside the rebuilt footnotes are logged as one row). The footnotes stand as [Note: ...] paragraphs; the side-notes, the Praxis Catechismi and the general index are left out. This scan lacks printed pages 336 and 337 (it photographs pages 338 and 339 twice); their text is supplied from the Internet Archive's reading of another scan of the same plates (catechismofcounc00cathuoft), checked against that scan's page images, 51 corrections logged. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-thecatechismofth00donouoft-r2/."
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "κληρος",
+        "ναι"
+      ],
+      "sampleSize": 2,
+      "sample": [
+        "κληρος",
+        "ναι"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-thecatechismofth00donouoft-r3:grc"
+    }
   }
 }

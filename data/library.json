@@ -17449,8 +17449,33 @@
       "added": "2026-12-22",
       "editions": [
         {
+          "id": "ia-worksofaureliusa07augu-r2",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), corrected",
+          "source": "https://archive.org/details/worksofaureliusa07augu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Arthur West Haddan"
+            },
+            {
+              "role": "editor",
+              "name": "Marcus Dods"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The works of Aurelius Augustine : a new translation (On the Trinity)",
+          "text": "data/texts/ia-worksofaureliusa07augu-r2.txt",
+          "sha256": "965bf0ade0c3b9e6d08b7f4b06b9a6560bf0777916ae57ae6018fcefa2dbb3ec",
+          "note": "The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan and edited by Marcus Dods; Edinburgh: T. & T. Clark, 1873. The text runs to the end of the treatise; the scripture and subject indexes are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 190,063 words, 99.91% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-worksofaureliusa07augu. The earlier text had lost its footnote numbers and carried many misread words, so the text was rebuilt page by page from the second OCR engine's saved reading, with the printed margin references left out of the sentences, and then read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 605 corrections are logged. The footnotes stand as [Note: ...] paragraphs with their calls written [n]. The corners of printed pages 225 and 226 are folded over in this scan; the fifteen words hidden there were read on an untorn copy of the same printing (Internet Archive worksofaureliu07augu). The scripture and subject indexes (pages 441-448) are left out. Final sample: no slip in 4,217 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-worksofaureliusa07augu/.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods (Edinburgh: T. & T. Clark, 1873) and corrected"
+        },
+        {
           "id": "ia-worksofaureliusa07augu",
-          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/worksofaureliusa07augu",
           "language": "English",
           "contributors": [
@@ -17471,7 +17496,11 @@
           "text": "data/texts/ia-worksofaureliusa07augu.txt",
           "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
           "note": "The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan and edited by Marcus Dods; Edinburgh: T. & T. Clark, 1873. The text runs to the end of the treatise; the scripture and subject indexes are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 190,063 words, 99.91% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods (Edinburgh: T. & T. Clark, 1873)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-worksofaureliusa07augu-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

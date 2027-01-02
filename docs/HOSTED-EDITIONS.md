@@ -200,7 +200,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
 | ia-onnatureofsoulbe0003plot | On the Nature of the Soul (the Fourth Ennead) | 0% | map | yes | yes | yes |
 | ia-OnThePriesthood-ocr2-r4 | On the Priesthood | 0% | map | yes | yes | yes |
-| ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
+| ia-worksofaureliusa07augu-r2 | On the Trinity | 0% | map | yes | yes | yes |
 | ia-onunionwithgod00albeuoft-r2 | On Union with God | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | ia-oxfordconference00mcna | Oxford Conferences on Prayer | 0% | map | yes | yes | yes |

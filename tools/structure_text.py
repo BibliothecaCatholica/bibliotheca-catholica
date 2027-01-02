@@ -242,7 +242,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
-                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
+                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
                   ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Luke's Gospel (ia-thegreatcommenta04lapiuoft), 24 parts.

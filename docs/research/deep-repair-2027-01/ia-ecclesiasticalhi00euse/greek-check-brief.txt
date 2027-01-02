@@ -1,0 +1,22 @@
+TASK: check every Greek and Hebrew word in a hosted text of Eusebius's Ecclesiastical History (Cruse's translation, New York 1856) against the page images of that printing, letter by letter.
+
+Files (all in /tmp/eu; write only the one output file named below):
+- /tmp/eu/greek_list.txt : 152 numbered lines: number, the word as the text now has it, "leaf [..]" (where an earlier reader found it; the list can hold a second, unrelated leaf, and can be empty), and the surrounding text.
+- /tmp/eu/blocks.txt : the old text as numbered blocks with an estimated leaf per block (use grep on nearby English words to estimate a leaf when the list gives none; the estimate can be a few leaves off, so go by the printed page content).
+- /tmp/eu/page.sh LEAF [LEAF...] : saves whole pages as /tmp/eu/p/LEAF.jpg (1200 px wide). Run it from /tmp/eu. Many pages are already there.
+- /tmp/eu/zoom.sh LEAF X0 Y0 W H OUT : saves a region (percent of the page) 2000 px wide. Use it for every Greek or Hebrew word: the Greek is often tiny. Always crop WHOLE LINES (W 50 to 96, H 4 to 8), never a single word. Save zooms under /tmp/eu/z/ (create it).
+Use the Read tool to look at images. Run no OCR program of any kind. Do not use your memory of what the Greek "should" be, nor any other edition: report what is printed.
+
+For each list line: find the word on the page, zoom, and compare each letter. Rules:
+1. Report the letters as printed, including printer's errors (if the printer set a wrong letter, keep it and say "printer").
+2. Old Greek type has ligatures: the stigma-like sign ϛ stands for στ (write στ); ȣ stands for ου (write ου). A final sigma shape ς can only end a word; inside a word write σ.
+3. Accents and breathings: the text mostly has none. Add none. If the text has one that is wrong or not printed, say so.
+4. If the word in the text is right, it needs no line in the output beyond OK.
+5. If you cannot read a letter with confidence even zoomed, say UNCLEAR and leave the text as it is.
+6. Also look at the other Greek words of the same phrase that are not in the list (small words such as και, περι, του, εν): if one is wrong, report it the same way, with enough surrounding text to find it.
+7. Hebrew: same method (four words: see the list; also check גר on leaf 72, מחסה on leaf 421 area, ומבחר and שלשיו wherever they are: grep /tmp/eu/new.txt). Report the printed consonants; no vowel points.
+
+OUTPUT: write /tmp/eu/greek_result.tsv, one line per list number, tab-separated:
+number <TAB> leaf actually used <TAB> OK | FIX | UNCLEAR | NOTFOUND <TAB> word as printed (for FIX) <TAB> short note
+and, after those, extra lines starting with "EXTRA" for rule 6 findings: EXTRA <TAB> leaf <TAB> text now <TAB> text as printed <TAB> note.
+Work through all 152; do not stop early; do not sample. Write the file as you go (append every 20 or so) so nothing is lost. Your final message: counts of OK / FIX / UNCLEAR / NOTFOUND and anything odd. /mnt/project-files is not needed for this task; do not touch it.

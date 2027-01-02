@@ -184,7 +184,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
                   ('city-of-god', 'pg-45304-45305-r3'),
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
-                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r2'),
+                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r3'),
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
                   ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
                   # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.

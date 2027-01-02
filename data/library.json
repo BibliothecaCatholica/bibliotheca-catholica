@@ -15647,8 +15647,33 @@
       "added": "2026-12-21",
       "editions": [
         {
-          "id": "ia-ecclesiasticalhi00euse-r2",
+          "id": "ia-ecclesiasticalhi00euse-r3",
           "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856), corrected",
+          "source": "https://archive.org/details/ecclesiasticalhi00euse",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Christian Frederick Cruse"
+            },
+            {
+              "role": "other",
+              "name": "Isaac Boyle (An Historical View of the Council of Nice)"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The ecclesiastical history of Eusebius Pamphilus, bishop of Cesarea, in Palestine",
+          "text": "data/texts/ia-ecclesiasticalhi00euse-r3.txt",
+          "sha256": "a571a95f35de3caeef4bb350be1e8ba6105709b1dcdd877fda32e5d0f8f7d6fc",
+          "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-ecclesiasticalhi00euse; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2027-01-02): replaces ia-ecclesiasticalhi00euse-r2. The whole text was read against the page images of the 1856 printing by eight readers and 2,056 logged corrections were made; footnotes now follow the paragraphs that call them.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856) and corrected"
+        },
+        {
+          "id": "ia-ecclesiasticalhi00euse-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/ecclesiasticalhi00euse",
           "language": "English",
           "contributors": [
@@ -15669,7 +15694,11 @@
           "text": "data/texts/ia-ecclesiasticalhi00euse-r2.txt",
           "sha256": "08b66f8276b327abc555182becebccc9381d842654ca753ebc528417ad9260c8",
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-ecclesiasticalhi00euse; 4 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856) and corrected"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-ecclesiasticalhi00euse-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-ecclesiasticalhi00euse",
@@ -15696,7 +15725,7 @@
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-ecclesiasticalhi00euse-r2",
+            "replacedBy": "ia-ecclesiasticalhi00euse-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }

@@ -1,0 +1,52 @@
+You are proofreading one section of a hosted book against the page images of its scan. Work carefully and steadily; accuracy matters more than speed.
+
+BOOK: Eusebius Pamphilus, "The Ecclesiastical History", translated by C. F. Cruse, with Isaac Boyle's "Historical View of the Council of Nice" (New York, Thomas N. Stanford, 1856). Internet Archive scan ecclesiasticalhi00euse, 568 leaves. The printed page number stands at the top of each page; the leaf is about page + 38 near the start of the History, rising to page + 58 near its end (unnumbered leaves come between the books), so always confirm by the page number you see. Front matter with roman numbers: leaf = number + 16. The Council of Nice at the end has its own page numbers: leaf = page + 518, and the book ends at leaf 558.
+
+FILES (all in /tmp/eu/, do not touch anything outside it):
+- base.txt: the current text. Paragraphs ("blocks") are separated by one blank line. Footnotes are blocks that start with "[Note: " and end with "]". DO NOT EDIT base.txt.
+- blocks.txt: the same text with a header before each block giving its block number and the scan leaf it is estimated to come from (estimates can be off by a leaf or two, more in the front matter).
+- page.sh: "./page.sh 56 57 58" downloads whole-page images of scan leaves 56, 57, 58 to /tmp/eu/p/56.jpg etc. (1200 px wide). View them with the Read tool. Always view whole pages, never crops of single words. If a page's small print is too hard to read, use "./strip.sh LEAF Y0 H OUT.jpg" (a band of the page: Y0 and H in percent of page height, e.g. "./strip.sh 56 60 38 /tmp/eu/p/56b.jpg" for the lower part).
+- engine.py: checks an edit list. "python3 engine.py edits_X" must print "bad 0".
+- edits_X.py (your file, named below): add your edits here, one line each, in page order.
+
+YOUR JOB: read every page of your range (body text and footnotes) against the text, and record every difference as an edit.
+
+EDIT LINES (two kinds only):
+  R(leaf, "exact old text", "new text")
+     The old text must occur EXACTLY ONCE in base.txt (include enough surrounding words to make it unique; keep it as short as that allows). Use \n\n inside the strings for a paragraph break. Curly quotes (‘ ’ “ ”) in base.txt must be matched exactly: copy the old text from base.txt, do not retype it.
+  M(leaf, "words from a footnote", "words from a body paragraph")
+     Moves the footnote block containing the first words so that it sits directly after the body paragraph containing the second words. Each must match exactly one block. If an R edit earlier in your file changed those words, use the words as they are AFTER that edit.
+  Edits are applied in file order, so a later edit sees the result of earlier ones. Never let two R edits overlap the same stretch of text unless the later one uses the already-changed wording.
+
+WHAT TO CORRECT
+1. Misread words, letters, numbers, punctuation: make the text say what the page prints.
+2. KEEP the printing's own spelling and punctuation, even where old-fashioned or a printer's slip (e.g. "shew", "Cesarea", "Saviour" if the page prints them). Never modernise, never improve.
+3. If you cannot read a word on the page, leave the text as it is and list it under DOUBTS in your report. Never fill in a word from memory, from sense, or from another edition: only from what you see on the page image.
+4. Words broken at a line end with a hyphen in the text ("Cal-vin") are joined if the page shows it was only a line break.
+5. Scan leftovers inside the text (running heads such as "62 ECCLESIASTICAL HISTORY." or "COUNCIL OF NICE. 23", page numbers, signature marks such as "2 A" or "14*", library stamps, stray symbols) are removed.
+6. Footnotes. The page prints footnotes at the foot, called from the body by * † ‡ (and sometimes numbers). In the text:
+   - each footnote is its own block: "[Note: * text of the note.]" using the printed mark;
+   - the call mark must stand in the body exactly where printed (e.g. "session,* have"); restore missing marks;
+   - each footnote block sits directly after the body paragraph that contains its call (if a paragraph has several notes, in order);
+   - a footnote that runs over onto the next page is ONE block: join the pieces;
+   - body text that was wrongly put inside a "[Note: ...]" block goes back into the body at its right place, and footnote text standing in the body as a plain paragraph is made a "[Note: ...]" block;
+   - a paragraph that was cut in two by a footnote or page turn is joined again (replace the "\n\n" between the halves with a space), and a missing paragraph break is put in where the page starts a new indented paragraph.
+7. Headings stay on their own lines as printed. Italics are not marked. Latin and other languages are corrected letter by letter from the page like everything else (æ, œ and accents as printed).
+8. Do not rewrite or re-type whole paragraphs. Each edit is the smallest change that fixes one thing (a footnote move or join may be larger).
+
+METHOD
+- Go leaf by leaf in order. For each leaf: download it, view it, read the matching blocks in blocks.txt word by word against it, add edits. Download a few leaves at a time.
+- After every five leaves or so run "python3 engine.py edits_X" and fix anything it reports (it prints the edit whose old text was not found exactly once).
+- Keep your edits file saved as you go, so nothing is lost.
+
+REPORT (your final message, short): the leaf range you finished, the number of edits, "bad 0" confirmed, and a DOUBTS list (leaf, the words, what is unclear). Say plainly if you did not finish the range and where you stopped.
+
+SPECIAL TO THIS BOOK
+- The first blocks of base.txt, down to and including the line "*** START OF THE TRANSCRIPTION ***", are our own header: never edit them. Never edit the line "*** END OF THE TRANSCRIPTION ***" either.
+- Footnotes are in "[Note: * text]" blocks, but a long footnote is often broken into two or more "[Note: ...]" blocks, or its second half stands as a plain paragraph, or body text was swallowed into a note. Make each printed footnote ONE block with its printed mark (*, †, ‡, §, ‖ written as U+2016, or a number), placed after the paragraph that calls it, and restore the call mark in the body where the page prints it.
+- The OCR often printed the dagger † as "+" or "t" and the double dagger ‡ as "{" or "f": write the mark the page prints.
+- Chapter headings: "CHAPTER X." is one block and its title line (in italics on the page) is the next block, as printed. Book headings ("BOOK II.") and "PRELIMINARY." lines are their own blocks.
+- Greek and Hebrew words: correct them only if you can read every letter and mark surely on a band image (strip.sh); otherwise leave them and list them under DOUBTS.
+- Names of persons and places are spelled as the page prints them (Cruse's spellings, e.g. "Cesarea", "Irenæus", "Hegesippus"): never normalise.
+- This is a two-column-free, closely printed book: about 450 words a page. Read every line.
+- The scan photographs some pages twice (the second shot is often blurred or has fingers over it), so a leaf can repeat the page before it. Always go by the printed page number at the top; use the clearer shot; a repeated page needs no second reading.

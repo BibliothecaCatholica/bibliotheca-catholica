@@ -50,6 +50,10 @@ class LazyDataTokens(unittest.TestCase):
         app = (ROOT / 'app.js').read_text()
         files = set(re.findall(r"lazy\('([a-z-]+\.js)'", app))
         self.assertGreater(len(files), 6)
+        lib = (ROOT / 'scripts/library.js').read_text()
+        for f in ('text-pages.js', 'epubs.js'):  # loaded by needBook() in scripts/library.js, not by lazy() (January 2, 2027)
+            self.assertIn("'" + f + "'", lib)
+            files.add(f)
         self.assertEqual(files, set(BS.LAZY_DATA), 'LAZY_DATA in build_static.py must list every file app.js lazy-loads')
         tokens = BS.lazy_data_tokens()
         for f in files:

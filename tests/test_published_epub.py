@@ -102,9 +102,10 @@ class PublishedEpub(unittest.TestCase):
             page = (ROOT / ('work/%s/index.html' % v['work'])).read_text()
             self.assertIn('<a download href="%s">EPUB (this edition)</a>' % (v.get('url') or '/' + v['path']), page)
             self.assertIn('<a download href="%s">EPUB</a>' % (v.get('url') or '/' + v['path']), page)  # first in the ways section
-        idx = (ROOT / 'index.html').read_text()
         tok = hashlib.sha256((ROOT / 'data/epubs.js').read_bytes()).hexdigest()[:10]
-        self.assertIn('data/epubs.js?v=' + tok, idx)
+        self.assertNotIn('data/epubs.js', (ROOT / 'index.html').read_text())  # only book pages carry it; everywhere else library.js loads it (January 2, 2027)
+        self.assertIn('data/epubs.js?v=' + tok, (ROOT / 'work/orthodoxy/index.html').read_text())
+        self.assertIn('"epubs.js":"' + tok + '"', (ROOT / 'data/site-copy.js').read_text())
 
 
 

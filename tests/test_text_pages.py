@@ -98,7 +98,8 @@ class TextPages(unittest.TestCase):
         app=R('app.js');lib=R('scripts/library.js')
         self.assertIn("if(staticOnly(h)){keepStatic(h);return}",app)
         self.assertIn('function partsList(w)',lib);self.assertIn('+partsList(w)+',lib)
-        self.assertRegex(R('index.html'),r'<script defer src="data/text-pages\.js\?v=[0-9a-f]{10}"></script>')
+        self.assertRegex(R('work/orthodoxy/index.html'),r'<script defer src="data/text-pages\.js\?v=[0-9a-f]{10}"></script>')  # book pages carry it; other pages load it on demand (January 2, 2027)
+        self.assertNotIn('data/text-pages.js',R('index.html'))
     def test_father_brown_story_pages(self):
         self.assertEqual({k:(TP[k]['edition'],len(TP[k]['items'])) for k in TP if 'father-brown' in k},
                          {'innocence-father-brown':('pg-204-r2',12),'wisdom-father-brown':('pg-223-r2',12),'incredulity-father-brown':('se-incredulity-father-brown',8),'secret-father-brown':('pg-70175-r2',10)})

@@ -58,3 +58,7 @@ What limits it:
 - No known uncorrected errors.
 - Leaf 129: two line-start quotes print as single marks (broken type?), kept as double; no stop after "outer darkness", as printed.
 - Printed oddities listed by the first reader are kept.
+
+
+## Greek word check for the new edition (January 2, 2027)
+The 17 Greek forms the read gate did not know were each viewed on a line strip of the page image at full resolution (leaves 10, 21, 24, 27, 33, 35, 40, 48, 52, 65, 90, 103, 114, 121, 125, 128). Sixteen stand as read. One was wrong and is corrected in the new edition: leaf 48, note 1, "ἄντιψυχον" to "ἀντίψυχον" (the accent stands on the iota). The record lists the forms under foreignWords.

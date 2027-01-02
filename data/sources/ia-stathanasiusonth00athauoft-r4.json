@@ -447,7 +447,7 @@
     }
   ],
   "text": "data/texts/ia-stathanasiusonth00athauoft-r4.txt",
-  "sha256": "71a0645e02c96c5dc0401b60142ac22ea10bf8f735284bc1b11c789a67c31794",
+  "sha256": "001ab9d186f2088f5b2d4a1287afe9c76f4cccf2e3b4af82e41dfcf9b7b57d9d",
   "checked": "2027-01-02",
   "handFixes": [
     {
@@ -1096,5 +1096,49 @@
     "count": 1237,
     "date": "2027-01-02",
     "method": "The text was read against every page image of the same scan by two separate AI readers, with the saved OCR readings beside them; 1,237 corrections are logged. The footnotes were rebuilt page by page from the second OCR engine's saved reading and stand as [Note: ...] paragraphs; the advertisement leaf and half-title are left out. The preface, introduction and synopsis were not read word by word. Final sample: no slip in 2,950 words. Ledgers and reader notes: docs/research/readability-2026-12-30/ia-stathanasiusonth00athauoft-r3/."
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "Μακάριε",
+        "Τρόπαιον",
+        "θεοποιηθῶμεν",
+        "λογικοί",
+        "λογικὸς",
+        "πύρος",
+        "φαντασιοκοπεῖ",
+        "ἀνακτίσαι",
+        "ἄϋλος",
+        "ἐπιβεβηκέναι",
+        "ἐσιδηροφόρει",
+        "ἕνος",
+        "ἤμβλυνεν",
+        "ὁμοίοις",
+        "ὑπεράϋλον",
+        "ὑπεραΰλως"
+      ],
+      "sampleSize": 16,
+      "sample": [
+        "Μακάριε",
+        "Τρόπαιον",
+        "θεοποιηθῶμεν",
+        "λογικοί",
+        "λογικὸς",
+        "πύρος",
+        "φαντασιοκοπεῖ",
+        "ἀνακτίσαι",
+        "ἄϋλος",
+        "ἐπιβεβηκέναι",
+        "ἐσιδηροφόρει",
+        "ἕνος",
+        "ἤμβλυνεν",
+        "ὁμοίοις",
+        "ὑπεράϋλον",
+        "ὑπεραΰλως"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-stathanasiusonth00athauoft-r4:grc"
+    }
   }
 }

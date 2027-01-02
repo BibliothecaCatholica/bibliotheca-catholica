@@ -6520,7 +6520,7 @@ WORKS = {
    ('56-the-struggles-of-self-will', 'LVI', 'The Struggles of Self-Will', ('LVI.', 'THE STRUGGLES OF SELF-WILL.'), 'Aug. 23, 1703. You see, my dear daughter,', 'courage to give, at least let Him take.'),
    ('57-the-cross-everywhere', 'LVII', 'The Cross Everywhere', ('LVII.', 'THE CROSS EVERYWHERE.'), 'Sept. 23, 1703.... The cross is everywhere. I', 'is the deepest of all death to self.'),
    ('58-a-new-year-s-wish', 'LVIII', "A New Year's Wish", ('LVIII.', "A NEW YEAR'S WISH."), 'Jan. 1, 1704. How heartily I wish you a happy n', 'go straight to Him, and that will do.'),
-   ('59-on-being-kept-back-from-a-sermon', 'LIX', 'On Being Kept Back from a Sermon', ('LIX.', 'ON BEING KEPT BACK FROM A SERMON.'), 'Feb. 10, 1704.', 'the Spirit of the Lord is there is liberty.”¹'),
+   ('59-on-being-kept-back-from-a-sermon', 'LIX', 'On Being Kept Back from a Sermon', ('LIX.', 'ON BEING KEPT BACK FROM A SERMON.'), 'Feb. 10, 1704.', '[Note: ¹ 2 Cor. iii. 17.]'),
    ('60-the-danger-of-self-chosen-plans', 'LX', 'The Danger of Self-Chosen Plans', 'THE DANGER OF SELF-CHOSEN PLANS.', 'March 24, 1712. Resume prayer and communion, my', 'all this over when I see you next.'),
    ('61-to-the-marquise-de-risbourg-on-self-seeking-in-fri', 'LXI', 'To the Marquise de Risbourg: On Self-Seeking in Friendship', ('LXI.', 'TO THE MARQUISE DE RISBOURG. ON SELF-', 'SEEKING IN FRIENDSHIP.'), 'April 24, 1712. You are but seeking self,', 'penance, until it once more becomes your nourishment.'),
    ('62-on-slackness-in-religious-life', 'LXII', 'On Slackness in Religious Life', ('LXII.', 'ON SLACKNESS IN RELIGIOUS LIFE.'), 'April 13, 1713. I CAN find no words better su', 'meditations, your silence, your former simplicity and lowliness.'),

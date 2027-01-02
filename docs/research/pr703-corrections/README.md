@@ -5,7 +5,7 @@ A page check of PR 703's 5,176 text repairs found 31 wrong rows in a random samp
 What was done
 - Manning's Sin and Its Consequences, On Union with God, Ye Are Christ's, On the Priesthood: all 830 applied rows were read against the page images. Rows where the page prints the earlier wording were put back (24, including printer's errors, which the editions keep); rows where neither wording matched were set to what the page prints (14); deleted footnotes were restored as [Note: ...] blocks with the wording read on the page (13), and two deleted printed items (a section number, a speaker label) were put back; three repair comments were removed.
 - Anselm: the arrow notation "_It -> It" removed; two deleted translator's notes restored from the earlier reading (seen printed on the page, wording not re-read letter by letter).
-- Letters of Fenelon to women: a nested "[Note:" removed; its five deleted footnotes are NOT restored yet (held.csv), because the earlier reading of them is too garbled to restore without reading the foot of each page.
+- Letters of Fenelon to women: a nested "[Note:" removed; its five deleted footnotes are restored from the foot of each page image (one reference reads "1 Cor. iv. 3" on the page, where the earlier reading had "iv. 1"), and four paragraphs that were left cut in two at those page turns are joined again.
 - Rows the first pass skipped: 71 applied where the place was identified and viewed on the page (40 of them keep a printed footnote as its own block); 23 held because the footnote wording was not seen on the page.
 - Seven Words (Bellarmine), Athanasius On the Incarnation and The Spiritual Combat are put back to the text before 703 (6 of 40, 1 of 25 and 16 of 25 sampled rows were wrong, and 14 footnotes were deleted). This project already has texts of these three books read twice against every page (research folder readability-2026-12-30 on PR 654); those replace them in a separate PR.
 - Chapter maps (tools/text_pages.py, 32 lines), structure files, Anselm's sentence alignment and one saint-quote position follow the corrected texts.
@@ -14,7 +14,7 @@ What was done
 
 Not done here
 - The EPUB files under downloads/ are not rebuilt. On this branch a build changes all 339 EPUBs, because PR 703's attribution change adds publisher, edition and source tags (bc:publisher and the like) to every chapter file. That is intended, so one EPUB and PDF rebuild belongs at the very end of the big merge.
-- held.csv lists 32 open places.
+- held.csv lists 27 open places.
 - Rows outside the sample in Anselm (1,527), Dogmatic Canons (815) and the Letters (261) were not all read; their samples showed no wrong row (0 of 40, 0 of 40, 0 of 25).
 
 Counts by kind: skipped-row-applied-note-kept 40, skipped-row-applied 31, reverted-to-previous-text 24, footnote-restored 15, corrected-from-page 14, editor-comment-removed 4, printed-words-restored 2, broken-markup-removed 1.

@@ -291,7 +291,7 @@ def ocia_sin_grace_html():
      '<li>How does viewing grace as medicine rather than a scoreboard change how you approach Confession?</li>'
      '<li>Which part of Penance feels most reassuring, and which raises the most questions?</li>'
      '</ol>'
-     '<p>Continue with the <a href="/guides/ocia-primary-source-starter-packet/">OCIA Primary-Source Reading Guide</a>, <a href="/prayers/">Prayers and Devotions</a>, and the <a href="/reading/">Reading Lists</a>.</p>'
+     '<p>Continue with the <a href="/guides/ocia-primary-source-starter-packet/">OCIA Primary-Source Reading Guide</a>, <a href="/prayers/">Prayers and Devotions</a>, and the <a href="/library/">reading room</a>.</p>'
      '</section></div>')
 def ocia_starter_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
@@ -306,7 +306,7 @@ def ocia_starter_html():
      '<tr><td><strong>Stage 4 (Weeks 10 to 12)</strong><br>Councils and Depth</td><td><a href="/councils/">The 21 Ecumenical Councils</a>, <a href="/summa/">Summa Theologiae</a> selections, and <a href="/work/interior-castle/">The Interior Castle</a> (Teresa of Avila)</td><td>How the Church defined the truth about Christ, Aquinas’s clear questions and answers, and contemplative prayer</td></tr>'
      '</tbody></table>'
      '<h2>Preparing for Lenten and March OCIA classes</h2>'
-     '<p>When your class covers sin, grace, and Confession, use our printable <a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>. For seasonal daily readings, see <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</p>'
+     '<p>When your class covers sin, grace, and Confession, use our printable <a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>. For seasonal daily readings, see <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/library/">reading room shelves</a>.</p>'
      '<h2>How to read anywhere and verify quotes</h2>'
      '<ul>'
      '<li>Open any hosted book on your phone from the <a href="/library/">reading room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
@@ -363,7 +363,7 @@ def church_fathers_order_html():
      '<p>As you read later fourth- and fifth-century Fathers, keep <a href="/councils/">The 21 Ecumenical Councils</a> open beside you so the terms settled at Nicaea (325), Ephesus (431), and Chalcedon (451) stay clear in context.</p>'
      '<h2>Step 4: Read alongside the liturgical year and Aquinas</h2>'
      '<ul>'
-     '<li>Pair short patristic readings with the seasons through <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</li>'
+     '<li>Pair short patristic readings with the seasons through <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/library/">reading room shelves</a>.</li>'
      '<li>Trace how medieval theology synthesizes the Fathers in the <a href="/summa/">Summa Theologiae</a>.</li>'
      '<li>Always verify viral or AI-generated quotes against the hosted text using <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'

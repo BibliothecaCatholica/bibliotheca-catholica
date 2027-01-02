@@ -193,7 +193,7 @@ CONTEXTUAL_CTAS={
  },
  'search_helper':{
   'heading':'Go deeper with Magisterium AI',
-  'copy':'Looking for deeper theological synthesis across Church documents, councils, and the Catechism? Try Magisterium AI alongside your library search. Subscribers through our link get up to 25% off Pro.',
+  'copy':'Looking for deeper theological synthesis across Church documents, councils, and the Catechism? Try Magisterium AI alongside your library search. Subscribers through our link get up to 25% off Pro on their first invoice.',
   'cta':'Try Magisterium AI',
   'position':'search_helper',
   'variant':'search_synthesis_helper',
@@ -303,7 +303,7 @@ def why_page():
         'We use it as a finding aid when we want to locate a passage, a feast, or a citation quickly.</p>'
         '<h2>Why we link it</h2>'
         '<p>We recommend it because we use it and find it useful, not because of the commission. '
-        'The questions on our pages are ours. Type or paste one into the tool; we do not pre-fill the question for you. '
+        'The questions on our pages are ours. Type or paste one into the tool, because we do not pre-fill the question for you. '
         'A referral link may include a discount on a paid subscription.</p>'
         '<p class="study-partner-act">'+link(ASK_LINK_TEXT)+'</p>'
         '<h2>Independence</h2>'
@@ -317,7 +317,7 @@ def why_page():
         '<h2>Affiliate disclosure</h2>'
         '<p>Bibliotheca Catholica is a participant in the Magisterium AI affiliate program. Links to Magisterium AI on this site, '
         'including Ask Magisterium AI buttons, use our referral address, '+E(url)+'. If you take out a paid Magisterium AI subscription '
-        'after following one of those links, you may receive up to 25% off Pro on your first invoice (annual plans save the most, because a monthly plan discounts only its first month; a referral counts for 60 days in the same browser), and '
+        'after following one of those links, you may receive up to 25% off Pro on your first invoice (annual plans save the most, because a monthly plan discounts only its first month, and a referral counts for 60 days in the same browser), and '
         'Bibliotheca Catholica may receive a commission (currently 10% of qualifying subscription revenue). Those rates are set by '
         'Magisterium AI and may change. There is no extra cost to you. See also the full <a href="/disclosure/">affiliate disclosure</a>.</p>'
         +disclosure_line()+

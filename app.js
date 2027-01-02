@@ -684,7 +684,7 @@ function support(){var shop=AFF.bookshopShop||'';
    '<li><b>Get the newsletter.</b> <a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a> to hear about new texts and features by email.</li>'+
    '<li><b>Share the library</b> with a friend, a parish, or a homeschool group.</li></ul>'+
    (SC.supportTools||'')+
-   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee; we never see your card details.</p>'+(shop?discl():'');
+   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee, and we never see your card details. Our only website is bibliothecacatholica.com, and we are not affiliated with lookalike domains or other projects of a similar name.</p>'+(shop?discl():'');
   render(h,'support')}
 /* Deep-link gaps (2026-11-09): chapter and story pages (/work/<id>/ch|story/<slug>/) and the related authors' pages (/author/<id>/ for
    LIBRARY_DATA.relatedAuthors) are static documents built by tools/build_static.py, as are the Summa pages

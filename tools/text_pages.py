@@ -7748,12 +7748,12 @@ WORKS = {
    ('03-documents-relating-to-the-council-of-nice', 'Documents', 'Documents relating to the Council of Nice', ('DOCUMENTS', 'RELATING TO THE PRECEDING NARRATIVE.'), 'In the translation of the Letters, which are found', 'any functions belonging to the priests.]'),
   ]),
  # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
- 'great-encyclical-letters-leo-xiii': dict(edition='ia-greatencyclicall00cath', kind='ch', noun='Part', nouns='Parts',
+ 'great-encyclical-letters-leo-xiii': dict(edition='ia-greatencyclicall00cath-r2', kind='ch', noun='Part', nouns='Parts',
   start_after='REVIEW OF HIS PONTIFICATE.....554',
   parts=[
    ('01-on-the-evils-affecting-modern-society', '1', 'On the Evils Affecting Modern Society, Their Causes and Remedies', ('ENCYCLICAL LETTERS OF LEO XIII.', 'ON THE EVILS AFFECTING MODERN SOCIETY.', 'THEIR CAUSES AND REMEDIES.'), 'Encyclical Letter Inscrutahili, April 21, 1878.', '12 Cor. xiii. 13,'),
    ('02-socialism-communism-nihilism', '2', 'Socialism, Communism, Nihilism', 'SOCIALISM, COMMUNISM, NIHILISM.', 'Encyclical Letter Quod Apostolici Muneris, December 28, 1878.', 'gifts, We impart Our Apostolic blessing.'),
-   ('03-the-study-of-scholastic-philosophy', '3', 'The Study of Scholastic Philosophy', 'THE STUDY OF SCHOLASTIC PHILOSOPHY.', 'Encyclical Letter Mtemi Patris, August 4, 1879.', 'i. 17. » Ibid. i. 5.'),
+   ('03-the-study-of-scholastic-philosophy', '3', 'The Study of Scholastic Philosophy', 'THE STUDY OF SCHOLASTIC PHILOSOPHY.', 'Encyclical Letter Mtemi Patris, August 4, 1879.', 'i. 17. » Ibid. i. 5.]'),
    ('04-christian-marriage', '4', 'Christian Marriage', 'CHRISTIAN MARRIAGE.', 'Encyclical Letter Arcanum Divines, February 10, 1880.', 'of Our heart, the Apostolic Benediction.'),
    ('05-freemasonry', '5', 'Freemasonry', 'FREEMASONRY.', 'Encyclical Letter Humanum Genus, April 20, 1884.', 'in the Lord the Apostolic Benediction.'),
    ('06-human-liberty', '6', 'Human Liberty', 'HUMAN LIBERTY.', 'Encyclical Letter Libertas Prcestantissimum, June 20, 1888.', 'in the Lord the Apostolic Benediction.'),
@@ -7762,7 +7762,7 @@ WORKS = {
    ('09-allegiance-to-the-republic', '9', 'Allegiance to the Republic', 'ALLEGIANCE TO THE REPUBLIC.', 'Encyclical Letter Au Milieu des Sollicitudes, February 16, 1892.', 'Catholics of France, the apostolic blessing.'),
    ('10-the-pope-and-the-columbus-tercentenary', '10', 'The Pope and the Columbus Tercentenary', ('THE POPE AND THE COLUMBUS TER-^', 'CENTENARY.'), 'Enq^dical Quarto Abrupto Scvculo, July 16, 1902.', 'be one Fold and one Shepherd.'),
    ('11-catholicity-in-the-united-states', '11', 'Catholicity in the United States', 'CATHOLICITY IN THE UNITED STATES.', 'Encyclical Letter Longinque Oceani, January 6, 1895.', 'clergy and people, Our Apostolic Benediction.'),
-   ('12-to-the-english-people', '12', 'To the English People', 'TO THE ENGLISH PEOPLE.', 'Apostolical Letter Amantissima voluntatis, April 27, 1895.', 'xvii. 11, 17, 20, 21, 23.'),
+   ('12-to-the-english-people', '12', 'To the English People', 'TO THE ENGLISH PEOPLE.', 'Apostolical Letter Amantissima voluntatis, April 27, 1895.', 'xvii. 11, 17, 20, 21, 23.]'),
    ('13-the-unity-of-the-church', '13', 'The Unity of the Church', 'THE UNITY OF THE CHURCH.', 'Encyclical Letter Satis Cognitum, June 20, 1896.', 'clergy and people, Our Apostolic Blessing.'),
    ('14-anglican-orders', '14', 'Anglican Orders', 'ANGLICAN ORDERS.', 'Apostolic Letter Apostolicae Curæ, September 13, 1896.', 'by the showing of these present*.'),
    ('15-the-prohibition-and-censorship-of-books', '15', 'The Prohibition and Censorship of Books', ('THE PROHIBITION AND CENSORSHIP OF', 'BOOKS.'), 'Apostolic Constitution Officiorum ac Munerum, January 25, 1897.', 'the blessed apostles Peter and Paul.'),

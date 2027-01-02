@@ -15313,8 +15313,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-greatencyclicall00cath-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1908), corrected",
+          "source": "https://archive.org/details/greatencyclicall00cath",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "John J. Wynne, S.J. (preface)"
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The great encyclical letters of Pope Leo XIII",
+          "text": "data/texts/ia-greatencyclicall00cath-r2.txt",
+          "sha256": "a06e5961c00ed61d959b2f307b18a044e9f79754494594175dfcff1dc302a08c",
+          "note": "Translations from approved sources, with a preface by John J. Wynne, S.J.; New York: Benziger Brothers, with the imprimatur of August 4, 1908. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 193,858 words, 99.89% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-greatencyclicall00cath (26 stray OCR caret marks removed, 12 footnote lines wrapped in [Note: ...], 1 leaked running head removed, and 1 split paragraph rejoined; not a manual proofread).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Leo XIII, The Great Encyclical Letters of Pope Leo XIII (New York: Benziger Brothers, 1908) and corrected"
+        },
+        {
           "id": "ia-greatencyclicall00cath",
-          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1908)",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1908) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/greatencyclicall00cath",
           "language": "English",
           "contributors": [
@@ -15331,7 +15352,11 @@
           "text": "data/texts/ia-greatencyclicall00cath.txt",
           "sha256": "1e7bda1ec5b797bd198c5042a52e54856966ba04f6a9b2c14f4b4d2c9d8cac08",
           "note": "Translations from approved sources, with a preface by John J. Wynne, S.J.; New York: Benziger Brothers, with the imprimatur of August 4, 1908. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 193,858 words, 99.89% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Leo XIII, The Great Encyclical Letters of Pope Leo XIII (New York: Benziger Brothers, 1908)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-greatencyclicall00cath-r2",
+            "reason": "Replaced by the corrected edition (typographic cleanup of the same transcription). Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

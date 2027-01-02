@@ -186,7 +186,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
                   ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r2'),
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
-                  ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
+                  ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath-r2'),
                   # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.
                   ('life-of-saint-francis-bonaventure', 'ia-lifesaintfranci02bonagoog'),
                   # auto_map draft (December 21, 2026): The Dialogue of St. Catherine of Siena (ia-dialogueofseraph00cath), 5 parts.

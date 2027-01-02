@@ -96,11 +96,22 @@ function policy(){render(EFL.policy_html||'<h1>Fidelity &amp; Editorial Policy</
 /* /rights, /takedown, and /licensing: HTML from tools/rights_pages.py via data/rights-pages.js (same source as the static pages) */
 // Design refresh (November 17, 2026): the licensing page's "On this page" buttons scroll to a section and move focus to its heading
 // (buttons, not #anchors, which the hash router would read as a route).
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-print]');if(b){window.print();return}b=e.target.closest&&e.target.closest('.lic-j');if(!b)return;var t=document.getElementById(b.dataset.jump);if(!t)return;t.scrollIntoView({block:'start'});var h=t.querySelector('h2')||t.querySelector('input');if(h)h.focus({preventScroll:true})});
+function jumpToSection(t){if(!t)return;var h=(t.matches&&t.matches('h1,h2,h3')?t:t.querySelector('h2,h3,input'))||null;if(h)h.focus({preventScroll:true});
+  var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function yOf(){var sm=parseFloat(getComputedStyle(t).scrollMarginTop)||110;return Math.max(0,t.getBoundingClientRect().top+window.scrollY-sm)}
+  window.scrollTo({top:yOf(),behavior:reduced?'instant':'smooth'});
+  setTimeout(function(){var sm=parseFloat(getComputedStyle(t).scrollMarginTop)||110;if(Math.abs(t.getBoundingClientRect().top-sm)>48)window.scrollTo({top:yOf(),behavior:'instant'})},420)}
+/* Shareable/back-restorable filter query helpers for /authors/ and /doctors/ (#39). */
+function routeFilterParams(){var hs=location.hash||'',qi=hs.indexOf('?');if(/^#\//.test(hs)&&qi>=0)return new URLSearchParams(hs.slice(qi+1));return new URLSearchParams(location.search||'')}
+function writeRouteFilters(routeKey,keys,vals){try{if(!window.history||!history.replaceState)return;
+  if(/^#\//.test(location.hash||'')){var base=location.hash.split('?')[0],hp=new URLSearchParams((location.hash.split('?')[1])||'');keys.forEach(function(k){hp.delete(k)});Object.keys(vals).forEach(function(k){if(vals[k])hp.set(k,vals[k])});var qs=hp.toString(),nh=base+(qs?'?'+qs:'');if(nh!==location.hash)history.replaceState(history.state,'',location.pathname+location.search+nh);return}
+  if((window.BC_BOOT||'')!==routeKey)return;
+  var sp=new URLSearchParams(location.search||'');keys.forEach(function(k){sp.delete(k)});Object.keys(vals).forEach(function(k){if(vals[k])sp.set(k,vals[k])});var sq=sp.toString(),ns=sq?'?'+sq:'';if(ns!==location.search)history.replaceState(history.state,'',location.pathname+ns+location.hash)}catch(e){}}
+document.addEventListener('click',function(e){var sk=e.target.closest&&e.target.closest('a.skip');if(sk){var rt=document.body.classList.contains('in-reader')&&document.getElementById('reading-text'),mt=rt||main;if(mt){e.preventDefault();if(!mt.hasAttribute('tabindex'))mt.setAttribute('tabindex','-1');mt.focus({preventScroll:true});mt.scrollIntoView({block:'start'})}return}var b=e.target.closest&&e.target.closest('[data-print]');if(b){window.print();return}b=e.target.closest&&e.target.closest('.lic-j');if(!b)return;var t=document.getElementById(b.dataset.jump);if(!t)return;jumpToSection(t)});
 /* Steering C (2026-11-03): help guides. Same HTML as the static /guides/<slug>/ page (data/guides.js from tools/guide_pages.py). */
-function guidePage(k){if(!k){location.replace('#/reading');return}render('<div class="loading">Loading…</div>','');lazy('guides.js','GUIDES',function(G){var cur=(location.hash.replace(/^#\/?/,'')||(window.BC_BOOT||'')).split('?')[0];if(cur!=='guides/'+k)return;var g=G&&G[k];
+function guidePage(k){if(!k){location.replace('#/reading');return}if(!location.hash&&window.BC_BOOT==='guides/'+k&&main.querySelector('.static-prerender')){setNav('');return}render('<div class="loading">Loading…</div>','');lazy('guides.js','GUIDES',function(G){var cur=(location.hash.replace(/^#\/?/,'')||(window.BC_BOOT||'')).split('?')[0];if(cur!=='guides/'+k)return;var g=G&&G[k];
   if(!g){render('<div class="empty"><h2>Not found</h2><p><a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> · <a href="#/">Return home</a></p></div>','');return}render(g.html,'');document.title=g.title+' · Bibliotheca Catholica'})}
-function rightsPage(k){render('<div class="loading">Loading…</div>','policy');lazy('rights-pages.js','RIGHTS_PAGES',function(P){if(location.hash.replace(/^#\/?/,'').split(/[\/?]/)[0]!==k&&!(window.BC_BOOT===k&&!location.hash))return;
+function rightsPage(k){if(!location.hash&&window.BC_BOOT===k&&main.querySelector('.static-prerender')){setNav('policy');return}render('<div class="loading">Loading…</div>','policy');lazy('rights-pages.js','RIGHTS_PAGES',function(P){if(location.hash.replace(/^#\/?/,'').split(/[\/?]/)[0]!==k&&!(window.BC_BOOT===k&&!location.hash))return;
   render(P&&P[k]||'<div class="empty">This page could not be loaded. <a href="/'+k+'/">Open the plain version</a>.</div>','policy');document.title=(k==='rights'?'Rights & Permissions':k==='licensing'?'Licensing & credits':'Takedown requests')+' · Bibliotheca Catholica'})}
 
 
@@ -120,9 +131,10 @@ function bookshopUrl(isbn,q){var id=(AFF.bookshopId||'').trim();
   return 'https://bookshop.org/search?keywords='+encodeURIComponent(q)}
 function pubUrl(pk,q){var p=(AFF.publishers||{})[pk];if(!p||!p.search)return '';var u=p.search.replace('{q}',encodeURIComponent(q));
   if(p.wrap)return p.wrap.replace('{url}',encodeURIComponent(u));if(p.param)u+=(u.indexOf('?')>=0?'&':'?')+p.param;return u}
-function buyBtns(isbn,title,author,pk){var q=title+(author?' '+author:'');var h='<div class="buy"><span class="buy-l">Buy</span><a class="buy-b bs" href="'+esc(bookshopUrl(isbn,q))+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>';
-  var pu=pk&&pubUrl(pk,title);if(pu)h+='<a class="buy-b" data-pub="'+esc(pk)+'" href="'+esc(pu)+'" target="_blank" rel="noopener sponsored">'+esc(AFF.publishers[pk].name)+'</a>';
-  return h+'</div>'}
+function buyBtns(isbn,title,author,pk){var q=title+(author?' '+author:''),id=(AFF.bookshopId||'').trim(),btns='';
+  if(id)btns+='<a class="buy-b bs" href="'+esc(bookshopUrl(isbn,q))+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>';
+  var pu=pk&&pubUrl(pk,title);if(pu)btns+='<a class="buy-b" data-pub="'+esc(pk)+'" href="'+esc(pu)+'" target="_blank" rel="noopener">'+esc(AFF.publishers[pk].name)+'</a>';
+  return btns?'<div class="buy"><span class="buy-l">Buy</span>'+btns+'</div>':''}
 // Rule 7 (owner, November 14, 2026): one line beside the links, once per page, linking to /disclosure/.
 function discl(){return '<p class="disclosure small">'+esc(AFF.line||'Affiliate links: we may earn a commission.')+' <a href="/disclosure/">Details</a>.</p>'}
 function oneDiscl(){var d=main.querySelectorAll('.disclosure');for(var i=1;i<d.length;i++)d[i].remove()}
@@ -296,9 +308,18 @@ function hsUpdate(el){var max=el.scrollWidth-el.clientWidth;el.classList.toggle(
 function hsInit(){Array.prototype.forEach.call(document.querySelectorAll('.hscroll'),hsUpdate)}
 document.addEventListener('scroll',function(e){var t=e.target;if(t&&t.classList&&t.classList.contains('hscroll'))hsUpdate(t)},true);
 window.addEventListener('resize',hsInit);
-var AF={q:'',eras:{},tags:{},sort:'chron'};
+var AF_BY={authors:{q:'',eras:{},tags:{},sort:'chron'},doctors:{q:'',eras:{},tags:{},sort:'chron'}};
 function authors(opts){
-  opts=opts||{};var doctorsOnly=opts.doctors;
+  opts=opts||{};var doctorsOnly=opts.doctors,rk=doctorsOnly?'doctors':'authors',AF=AF_BY[rk];
+  var ap=routeFilterParams();
+  if(ap.has('q')||ap.has('era')||ap.has('type')||ap.has('order')){
+    AF.q=ap.has('q')?String(ap.get('q')).slice(0,200):'';
+    AF.eras={};if(ap.get('era')&&ERA[ap.get('era')])AF.eras[ap.get('era')]=true;
+    AF.tags={};if(!doctorsOnly&&ap.get('type')&&TAGF.indexOf(ap.get('type'))>=0)AF.tags[ap.get('type')]=true;
+    AF.sort=ap.get('order')==='az'?'az':'chron';
+  }else if(!location.search&&(!/^#\//.test(location.hash)||location.hash.indexOf('?')<0)){
+    AF.q='';AF.eras={};AF.tags={};AF.sort='chron';
+  }
   var h=window.withPageArt(doctorsOnly?'doctors':'authors','<div class="page-head">')+'<div class="eyebrow">'+(doctorsOnly?'Doctores Ecclesiae':'Auctores')+'</div><h1>'+(doctorsOnly?'Doctors of the Church':'Catholic Authors')+'</h1><p class="lede">'+(doctorsOnly?'Thirty-eight saints proclaimed Doctors of the Church, from Irenaeus to Newman.':'From the Apostolic Fathers to the present day. Filter by era or vocation, or type to narrow instantly.')+'</p></div>';
   // Design refresh (owner's pick, November 17, 2026: printed shelf list): one filter bar (find, era, type, order), a jump line of
   // eras, and names with dates in two columns per era; no portraits or descriptions here (they stay on each author page).
@@ -308,10 +329,11 @@ function authors(opts){
    (doctorsOnly?'':'<div class="au-f"><label for="af-tag">Type</label><select id="af-tag"><option value="">All types</option>'+TAGF.map(function(t){return '<option value="'+t+'">'+esc(TAGL[t])+'</option>'}).join('')+'</select></div>')+
    '<div class="au-f"><label for="af-sort">Order</label><select id="af-sort"><option value="chron">By era</option><option value="az">A to Z</option></select></div>'+
    '<p class="result-meta" id="af-meta" role="status"></p></form><p class="au-jump" id="af-jump"></p><div id="af-out"></div>'+(doctorsOnly&&SC.studyAsks&&SC.studyAsks.doctors?SC.studyAsks.doctors:'');
-  render(h,doctorsOnly?'doctors':'authors');
+  render(h,rk);
   $('#af-sort').value=AF.sort;$('#af-era').value=one(AF.eras);if($('#af-tag'))$('#af-tag').value=one(AF.tags);
   function row(a){if(a.folded)return '<li class="au-folded"><span class="au-nm">'+esc(a.name)+'</span> <span class="au-dt">'+esc(dates(a))+'</span><span class="au-ln">'+esc(a.desc||'')+'</span></li>';return '<li><a href="#/author/'+a.id+'">'+esc(a.name)+'</a> <span class="au-dt">'+esc(dates(a))+'</span></li>'}
-  function draw(){var q=norm(AF.q),eras=Object.keys(AF.eras).filter(function(k){return AF.eras[k]}),tags=Object.keys(AF.tags).filter(function(k){return AF.tags[k]});
+  function draw(){writeRouteFilters(rk,['q','era','type','order'],{q:AF.q.trim()?AF.q:'',era:one(AF.eras),type:doctorsOnly?'':one(AF.tags),order:AF.sort==='az'?'az':''});
+    var q=norm(AF.q),eras=Object.keys(AF.eras).filter(function(k){return AF.eras[k]}),tags=Object.keys(AF.tags).filter(function(k){return AF.tags[k]});
     var L=A.filter(function(a){if(doctorsOnly&&!a.doctor)return false;if(eras.length&&eras.indexOf(a.era)<0)return false;if(!doctorsOnly&&tags.length&&!tags.every(function(t){return a.tags.indexOf(t)>=0}))return false;
       if(q){var x=norm(a.name+' '+a.desc+' '+a.wikiDesc+' '+a.tags.join(' ')+' '+a.works.map(function(w){return w.title}).join(' '));return q.split(/\s+/).every(function(t){return x.indexOf(t)>=0})}return true});
     $('#af-meta').textContent=L.length+' of '+(doctorsOnly?A.filter(function(a){return a.doctor}).length:A.length)+' authors';
@@ -328,7 +350,9 @@ function authors(opts){
   $('#af-sort').addEventListener('change',function(e){AF.sort=e.target.value;draw()});
   $('#af-era').addEventListener('change',function(e){AF.eras={};if(e.target.value)AF.eras[e.target.value]=true;draw()});
   if($('#af-tag'))$('#af-tag').addEventListener('change',function(e){AF.tags={};if(e.target.value)AF.tags[e.target.value]=true;draw()});
-  $('#af-jump').addEventListener('click',function(e){var b=e.target.closest('.au-j');if(!b)return;var t=document.getElementById('af-e-'+b.dataset.jump);if(t){var dd=t.closest('details');if(dd)dd.open=true;t.scrollIntoView({block:'start'});t.focus({preventScroll:true})}});
+  $('#af-jump').addEventListener('click',function(e){var b=e.target.closest('.au-j');if(!b)return;var t=document.getElementById('af-e-'+b.dataset.jump);if(t){var dd=t.closest('details');if(dd)dd.open=true;jumpToSection(t)}});
+  setTimeout(function(){if(!$('#af-q')||!$('#af-era')||!$('#af-sort'))return;var dq=$('#af-q').value,de=$('#af-era').value,dt=$('#af-tag')?$('#af-tag').value:'',ds=$('#af-sort').value;
+    if(!AF.q&&!one(AF.eras)&&!one(AF.tags)&&AF.sort==='chron'&&(dq||de||dt||ds==='az')){AF.q=dq;AF.eras={};if(de)AF.eras[de]=true;AF.tags={};if(dt)AF.tags[dt]=true;AF.sort=ds==='az'?'az':'chron';draw()}},0);
 }
 /* ---------- v6: tabbed author profile ---------- */
 var AUTABS=[['works','Works'],['commentaries','Commentaries'],['buy','Buy the Books'],['related','Related']];
@@ -448,7 +472,8 @@ function auComm(a,X,DR){var p=$('#tp-commentaries'),n=0,h='';var cm=(X.comm||[])
 function auBuy(a){var p=$('#tp-buy');var L=GD?GD.editions.filter(function(w){return w.aid===a.id}):[];var T=((window.PRINT_EDITIONS||{}).authors||{})[a.id];
   if(!L.length&&T){p.innerHTML=T.html;auCount('buy',1);return}
   if(!L.length){p.innerHTML='';auCount('buy',0);return}
-  p.innerHTML='<p class="lede small">Our recommended translations and editions of '+esc(a.name)+', with verified ISBNs where we could confirm them. See the full <a href="#/editions">Editions &amp; Translations</a> guide.</p><div class="ed-list">'+L.map(edCard).join('')+'</div><p class="au-buy-more"><a class="btn ghost" href="'+esc(bookshopUrl('',a.name))+'" target="_blank" rel="noopener sponsored">More by '+esc(a.name)+' on Bookshop.org</a>'+(AFF.bookshopShop?'<a class="btn ghost" href="'+esc(AFF.bookshopShop)+'" target="_blank" rel="noopener sponsored">Our Bookshop.org shop</a>':'')+'</p>'+(T?T.html:discl());
+  var bsid=(AFF.bookshopId||'').trim(),more=bsid?'<a class="btn ghost" href="'+esc(bookshopUrl('',a.name))+'" target="_blank" rel="noopener sponsored">More by '+esc(a.name)+' on Bookshop.org</a>':'';
+  p.innerHTML='<p class="lede small">Our recommended translations and editions of '+esc(a.name)+', with verified ISBNs where we could confirm them. See the full <a href="#/editions">Editions &amp; Translations</a> guide.</p><div class="ed-list">'+L.map(edCard).join('')+'</div>'+(more||AFF.bookshopShop?'<p class="au-buy-more">'+more+(AFF.bookshopShop?'<a class="btn ghost" href="'+esc(AFF.bookshopShop)+'" target="_blank" rel="noopener sponsored">Our Bookshop.org shop</a>':'')+'</p>':'')+(T?T.html:(more||AFF.bookshopShop?discl():''));
   auCount('buy',L.reduce(function(n,w){return n+w.picks.length},0))}
 function auRel(a,X){var p=$('#tp-related'),n=0,h='';
   function grp(t,ids){ids=(ids||[]).filter(function(i){return AID[i]&&i!==a.id});if(!ids.length)return;n+=ids.length;h+='<h2>'+t+'</h2><div class="related">'+auNames(ids)+'</div>'}
@@ -641,13 +666,13 @@ function wireVerse(){var f=document.getElementById('verse-form');if(!f||!window.
    if(ok.length===1&&r.results.length===1){location.assign(ok[0].href);return}
    out.innerHTML=r.results.map(function(x){return x.href?'<p><a href="'+esc(x.href)+'">'+esc(x.label)+'</a></p>':'<p>'+esc(x.error)+'</p>'}).join('')+(r.results.length>1?'<p class="small">More than one book goes by this name: the Douay-Rheims numbers the books of Kings differently from modern Bibles.</p>':'')+(ok.some(function(x){return x.psalm})?'<p class="small">Psalm numbers follow the Douay-Rheims (Vulgate) numbering, which differs by one from most modern Bibles for much of the Psalter.</p>':'')})})}
 function findTries(){return '<p class="find-tries"><span>Try</span> '+['Augustine','Aquinas','Confessions','Rosary'].map(function(t){return '<a href="'+searchHref(t)+'">'+t+'</a>'}).join('')+'</p>'}
-function findDoors(more){return '<p class="notfound-ways">'+(more?'Go to the <a href="#/library">reading room</a>, the <a href="#/saints">saints</a>, or the <a href="#/prayers">prayers</a>. ':'')+'You can also browse <a href="/authors/">authors</a>, <a href="/library/">reading editions</a>, or <a href="/saints/">saints</a>'+(more?', or <a href="#/">return home</a>':'')+'.</p>'}
+function findDoors(more){return '<p class="notfound-ways">'+(more?'Go to the ':'Browse the ')+'<a href="/library/">reading room</a>, <a href="/authors/">authors</a>, <a href="/saints/">saints</a>, or <a href="/prayers/">prayers</a>'+(more?', or <a href="/">return home</a>':'')+'.</p>'}
 document.addEventListener('submit',function(e){var f=e.target.closest&&e.target.closest('.find-big');if(!f)return;e.preventDefault();var q=f.lookup.value.trim();if(q)location.hash=searchHref(q)});
 function notfound(){render('<div class="page-head notfound has-art plain-band"><div class="eyebrow">Not on the shelves</div><h1>Page not found</h1><p class="lede">That address is not in the library. It may have moved, or the link may be mistyped.</p></div><div class="find-body">'+findBox()+findTries()+findDoors(true)+'</div>','')}
 /* ---------- v7: Support the Library ---------- */
 var SUPPORT={paypal:'https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A',bmc:'https://buymeacoffee.com/bibliothecacatholica'};
 function support(){var shop=AFF.bookshopShop||'';
-  var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
+  var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Support is a gift. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
    '<div class="sup-grid">'+
    '<div class="sup-card"><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="'+SUPPORT.paypal+'" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'+
    '<div class="sup-card"><h2>Buy Me a Coffee</h2><p>A small one-time gift, or a monthly membership, through Buy Me a Coffee.</p><a class="btn ghost sup-btn" data-support="bmc" href="'+SUPPORT.bmc+'" target="_blank" rel="noopener">Give on Buy Me a Coffee</a><p class="small muted">Payments are handled on the Buy Me a Coffee page.</p></div>'+
@@ -659,7 +684,7 @@ function support(){var shop=AFF.bookshopShop||'';
    '<li><b>Get the newsletter.</b> <a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a> to hear about new texts and features by email.</li>'+
    '<li><b>Share the library</b> with a friend, a parish, or a homeschool group.</li></ul>'+
    (SC.supportTools||'')+
-   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee; we never see your card details.</p>'+discl();
+   '<p class="small muted sup-fine">Bibliotheca Catholica is an independent project. Payments are handled by PayPal and Buy Me a Coffee; we never see your card details.</p>'+(shop?discl():'');
   render(h,'support')}
 /* Deep-link gaps (2026-11-09): chapter and story pages (/work/<id>/ch|story/<slug>/) and the related authors' pages (/author/<id>/ for
    LIBRARY_DATA.relatedAuthors) are static documents built by tools/build_static.py, as are the Summa pages
@@ -678,11 +703,11 @@ function legacyIsidore(p){var rest=p.slice(1).join('/'),go=function(m){var hoste
     location.replace(window.BCSearch.isidoreRedirect(rest,hosted,A))};
   render('<div class="loading">Opening the reading room…</div>','');
   if(/^book\/\d+/.test(rest))lazy('isidore-matches.js','ISIDORE_MATCHES',go);else go(null)}
-function route(){if(creditsAnchor()&&main.querySelector('.static-prerender')){setNav('credits');return}var raw=pageFragment()?window.BC_BOOT:location.hash.replace(/^#\/?/,'');if(!raw&&window.BC_BOOT)raw=window.BC_BOOT;if(raw==='search'&&!location.hash){var lookup=new URLSearchParams(location.search).get('lookup');if(lookup)raw='search/'+encodeURIComponent(lookup.slice(0,300))}var queryAt=raw.indexOf('?');var query=new URLSearchParams(queryAt<0?'':raw.slice(queryAt+1));var path=queryAt<0?raw:raw.slice(0,queryAt);var h;try{h=decodeURIComponent(path)}catch(e){notfound();return}if(staticOnly(h)){keepStatic(h);return}var p=h.split('/');if(p[0]==='search'){searchScope=query.get('scope')==='curated'?'curated':'all';}
+function route(){if(creditsAnchor()&&main.querySelector('.static-prerender')){setNav('credits');scrollToStaticFragment();return}var skipMain=location.hash==='#main';var raw=skipMain?(window.BC_BOOT||''):pageFragment()?window.BC_BOOT:location.hash.replace(/^#\/?/,'');if(!raw&&window.BC_BOOT)raw=window.BC_BOOT;if(raw==='search'&&!location.hash){var lookup=new URLSearchParams(location.search).get('lookup');if(lookup)raw='search/'+encodeURIComponent(lookup.slice(0,300))}var queryAt=raw.indexOf('?');var query=new URLSearchParams(queryAt<0?'':raw.slice(queryAt+1));var path=queryAt<0?raw:raw.slice(0,queryAt);var h;try{h=decodeURIComponent(path)}catch(e){notfound();return}if(staticOnly(h)){keepStatic(h);return}var p=h.split('/');if(p[0]==='search'){searchScope=query.get('scope')==='curated'?'curated':'all';}
   hideSug();if(p[0]!=='search')gaReset('search');
   if(p[0]==='search'&&!p.slice(1).join('/').trim()&&location.search){try{var sq=(new URLSearchParams(location.search).get('q')||'').trim();if(sq){p=['search',sq];if(qi)qi.value=sq}}catch(e){}}
   switch(p[0]){case 'library':window.BCLibrary.library(render,p[1]);break;case 'work':window.BCLibrary.work(render,p[1]);break;case 'read':window.BCLibrary.read(render,p[1],p[2],p[3],p[4]);break;case 'related':window.BCLibrary.related(render);break;case '':home();break;case 'authors':authors();break;case 'doctors':authors({doctors:true});break;case 'author':hubNeed([hubDetail],function(){author(p[1],p[2]||'')});break;case 'timeline':hubNeed([hubDetail],function(){timeline(p[1],p[2])});break;
-   case 'scripture':case 'magisterium':case 'resources':section(p[0]);break;case 'references':case 'media':case 'libraries':case 'projects':case 'substacks':location.replace('/resources/');break;case 'prayers':section('prayers',p[1]||'');break;case 'rare':rare(p[1]||'');break;case 'isidore':case 'books':legacyIsidore(p);break;case 'data':openData();break;case 'support':support();break;case 'policy':policy();break;case 'guides':guidePage(p[1]||'');break;case 'classics':render(SC.classics?window.withPageArt('classics',SC.classics):'<div class="empty">This page could not be loaded. <a href="/classics/">Open the plain version</a>.</div>','classics');break;case 'disclosure':render(SC.disclosure||'<div class="empty">This page could not be loaded. <a href="/disclosure/">Open the plain version</a>.</div>','disclosure');document.title='Affiliate disclosure · Bibliotheca Catholica';break;case 'about':if(p[1]==='magisterium-ai'){render(SC.whyMagisterium||'<div class="empty">This page could not be loaded. <a href="/about/magisterium-ai/">Open the plain version</a>.</div>','about');document.title='Why we use Magisterium AI · Bibliotheca Catholica';break}render(SC.about||'<div class="empty">This page could not be loaded. <a href="/about/">Open the plain version</a>.</div>','about');break;case 'rights':case 'takedown':case 'licensing':rightsPage(p[0]);break;case 'editions':editions(p[1]||'');break;case 'reading':if(p[1]&&window.BCPlans&&window.BCPlans.has(p[1]))window.BCPlans.view(render,p[1]);else location.replace('/library/');break;/* Reading Lists became shelves in the reading room (December 30, 2026) */case 'substacks':substacks();break;case 'search':if(p.slice(1).join('/').trim())results(p.slice(1).join('/'));else{render('<div class="page-head has-art plain-band"><div class="eyebrow">Find a text</div><h1>Search the library</h1><p class="lede">Enter a person, title, or topic.</p></div><div class="find-body">'+findBox()+findTries()+findVerse()+findDoors(false)+'</div>','');wireVerse();document.title='Search and browse · Bibliotheca Catholica'}break;case 'saints':window.BCSaints.view(render,p.slice(1));break;case 'rites':if(window.BCRites)window.BCRites.view(render,p.slice(1));else notfound();break;default:notfound()}
+   case 'scripture':case 'magisterium':case 'resources':section(p[0]);break;case 'documents':location.replace('/magisterium/');break;case 'references':case 'media':case 'libraries':case 'projects':case 'substacks':location.replace('/resources/');break;case 'prayers':section('prayers',p[1]||'');break;case 'rare':rare(p[1]||'');break;case 'isidore':case 'books':legacyIsidore(p);break;case 'data':openData();break;case 'support':support();break;case 'policy':policy();break;case 'guides':guidePage(p[1]||'');break;case 'classics':render(SC.classics?window.withPageArt('classics',SC.classics):'<div class="empty">This page could not be loaded. <a href="/classics/">Open the plain version</a>.</div>','classics');break;case 'disclosure':render(SC.disclosure||'<div class="empty">This page could not be loaded. <a href="/disclosure/">Open the plain version</a>.</div>','disclosure');document.title='Affiliate disclosure · Bibliotheca Catholica';break;case 'about':if(p[1]==='magisterium-ai'){render(SC.whyMagisterium||'<div class="empty">This page could not be loaded. <a href="/about/magisterium-ai/">Open the plain version</a>.</div>','about');document.title='Why we use Magisterium AI · Bibliotheca Catholica';break}render(SC.about||'<div class="empty">This page could not be loaded. <a href="/about/">Open the plain version</a>.</div>','about');break;case 'rights':case 'takedown':case 'licensing':rightsPage(p[0]);break;case 'editions':editions(p[1]||'');break;case 'reading':if(p[1]&&window.BCPlans&&window.BCPlans.has(p[1]))window.BCPlans.view(render,p[1]);else location.replace('/library/');break;/* Reading Lists became shelves in the reading room (December 30, 2026) */case 'substacks':substacks();break;case 'search':if(p.slice(1).join('/').trim())results(p.slice(1).join('/'));else{render('<div class="page-head has-art plain-band"><div class="eyebrow">Find a text</div><h1>Search the library</h1><p class="lede">Enter a person, title, or topic.</p></div><div class="find-body">'+findBox()+findTries()+findVerse()+findDoors(false)+'</div>','');wireVerse();document.title='Search and browse · Bibliotheca Catholica'}break;case 'saints':window.BCSaints.view(render,p.slice(1));break;case 'rites':if(window.BCRites)window.BCRites.view(render,p.slice(1));else notfound();break;default:notfound()}
   if(p[0]==='search'&&typeof searchOpen==='function'){var sq2=p.slice(1).join('/').trim();if(!sq2&&location.search){try{sq2=(new URLSearchParams(location.search).get('q')||'').trim()}catch(e){sq2=''}}if(sq2){if(TB&&SB){TB.classList.add('search-open');SB.setAttribute('aria-expanded','true');SB.setAttribute('aria-label','Close search');if(NS)NS.setAttribute('aria-expanded','true')}}else searchOpen(true)}}
 window.addEventListener('hashchange',route);
 /* Back from a book to a filtered reading room (audit 8, December 30, 2026): the library keeps its filters in the address (?q=...),

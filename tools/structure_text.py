@@ -331,8 +331,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('lemius-catechism-on-modernism', 'ia-catechismonmoder00lemiuoft'),
                   # auto_map draft (December 30, 2026): Blessed Edmund Campion (ia-blessededmundcam00guin), 7 parts.
                   ('guiney-blessed-edmund-campion', 'ia-blessededmundcam00guin'),
-                  # auto_map draft (December 30, 2026): The Grounds of Faith (ia-thegroundsoffait00edwauoft), 4 parts.
-                  ('manning-grounds-of-faith', 'ia-thegroundsoffait00edwauoft'),
+                  # Temporarily withdrawn 2027-01-01 pending full scan proofreading repair (295 slips):
+                  # ('manning-grounds-of-faith', 'ia-thegroundsoffait00edwauoft'),
                   # auto_map draft (December 30, 2026): The Mystical Knowledge of God (ia-mysticalknowledg00loui), 9 parts.
                   ('mystical-knowledge-of-god-louismet', 'ia-mysticalknowledg00loui'),
                   # auto_map draft (December 30, 2026): Ye Are Christ's: Eighty-four Considerations for Boys (ia-yearechrists00rickuoft), 84 parts.

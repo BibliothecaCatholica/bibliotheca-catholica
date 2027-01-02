@@ -8,9 +8,9 @@ contact line only if the reader types one) and the time. **Not kept:** IP addres
 Pages KV binding `MISTAKES` and Cloudflare deletes each after 180 days. A person checks every report against the scan before any
 hosted word changes. A hidden field catches form-filling bots; add a Cloudflare rate-limiting rule on `/api/mistake`.
 
-**Setup still to do (after Micah approves):** create the KV namespace, bind it as `MISTAKES` on the Pages project, add the rate rule, and
-add to the privacy page: "If you send a report from a text, we keep what you typed on the form, the page it came from, and the time,
-for up to 180 days to correct the text. We do not set cookies or ask you to make an account."
+**Live status (verified Jan 1, 2027):** KV namespace `MISTAKES` (`bibliotheca-mistake-reports`, `d88151f3d8cd4d73a0d479a9e551bf0e`) is bound in Cloudflare Pages production, and Cloudflare Pro rate-limiting rules are active on both `POST /api/mistake` (3 req/min/visitor) and `GET /api/magisterium-search` (10 req/min/visitor).
+
+**Setup still to do (after Micah approves):** add to the privacy page: "If you send a report from a text, we keep what you typed on the form, the page it came from, and the time, for up to 180 days to correct the text. We do not set cookies or ask you to make an account."
 
 # Page-check line
 

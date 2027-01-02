@@ -39,57 +39,40 @@ class AffiliateLinkTests(unittest.TestCase):
         cls.isbns = {p['isbn'] for e in guide['editions'] for p in e.get('picks') or [] if p.get('isbn') and p.get('access') != 'ebook'}
 
     def test_config(self):
-        self.assertRegex(self.aff, r"bookshopId:\s*'130222'")
-        self.assertIn("tan: { name: 'TAN Books', url: '" + TAN + "'", self.aff)
+        self.assertRegex(self.aff, r"bookshopId:\s*''")
+        self.assertRegex(self.aff, r"bookshopShop:\s*''")
+        self.assertNotIn("tan: { name: 'TAN Books'", self.aff)
+        self.assertNotIn(TAN, self.aff)
         self.assertIn("magisterium: { name: 'Magisterium AI', url: '" + MAG + "'", self.aff)
         self.assertIn("disclosure: 'Affiliate disclosure: " + FTC + "'", self.aff)  # the fuller statement on /disclosure/
         self.assertIn("line: 'Affiliate links: we may earn a commission.'", self.aff)
-        self.assertEqual(self.pe['bookshopId'], '130222')
+        self.assertEqual(self.pe['bookshopId'], '')
+        self.assertEqual(self.pe['tanUrl'], '')
+        self.assertEqual(self.pe['works'], {})
+        self.assertEqual(self.pe['authors'], {})
 
-    def test_bookshop_links_carry_the_id_and_a_real_isbn(self):
-        n = 0
+    def test_no_bookshop_or_tan_links_on_site(self):
         for name, html in self.pages.items():
-            for m in re.finditer(r'href="https?://(?:www\.)?bookshop\.org/a/([^/"]+)/([^/"]*)"', html):
-                n += 1
-                self.assertEqual(m.group(1), '130222', name)
-                self.assertRegex(m.group(2), r'^97[89]\d{10}$', name)
-                self.assertIn(m.group(2), self.isbns, name + ': ISBN not in an edition guide')
-        self.assertGreater(n, 50)
+            self.assertNotRegex(html, r'href="https?://(?:www\.)?bookshop\.org/(?:a|shop)/', name)
+            self.assertNotIn('lddy.no', html, name)
 
-    def test_work_pages_get_purchase_blocks_after_free_reading(self):
-        works = self.pe['works']
-        self.assertIn('orthodoxy', works); self.assertTrue(works['orthodoxy']['bookshop']); self.assertTrue(works['orthodoxy']['tan'])
-        self.assertGreaterEqual(sum(1 for v in works.values() if v['bookshop']), 15)
-        for wid, v in works.items():
+    def test_work_pages_have_no_purchase_blocks(self):
+        self.assertEqual(self.pe['works'], {})
+        self.assertEqual(self.pe['authors'], {})
+        for wid in ('orthodoxy', 'confessions'):
             html = main_of(self.pages['work/%s/index.html' % wid])
-            # owner, December 6, 2026: Buy in print is the last row of the "More ways to read" panel, after every free option
-            self.assertIn(v['html'].replace('<h2>Buy in print</h2>', ''), html, wid)
-            buy = html.index('<h3>Buy in print</h3>')
-            self.assertNotIn('<h3>Find in a library</h3>', html, wid)  # owner, December 30, 2026: no outside finders on book pages
-            if '>Read here</a>' in html or '>Read</a>' in html:
-                self.assertLess(html.index('class="btn" href="/#/read/'), buy, wid)
-        # never on related (non-Catholic) writers' books, Magisterium documents, or reference works
-        lib = json.loads((ROOT / 'data/library.json').read_text())
-        rel = {w for ra in lib['relatedAuthors'] for w in ra['workIds']}
-        for w in lib['works']:
-            if w['id'] in rel or w['category'] in ('Magisterium', 'Reference'):
-                self.assertFalse(works.get(w['id'], {}).get('tan'), w['id'])
-        self.assertIn('g-k-chesterton', self.pe['authors'])
-        self.assertIn(TAN, main_of(self.pages['author/g-k-chesterton/index.html']))
+            self.assertNotIn('<h3>Buy in print</h3>', html, wid)
+            self.assertNotIn('bookshop.org', html, wid)
+            self.assertNotIn('lddy.no', html, wid)
+        self.assertNotIn(TAN, main_of(self.pages['author/g-k-chesterton/index.html']))
 
     def test_disclosure_beside_every_affiliate_link(self):
         # rule 7 (owner, November 14, 2026): one line beside the links, "Details" to /disclosure/, once per page
         for name, html in self.pages.items():
             m = main_of(html)
-            if name != 'disclosure/index.html' and re.search(r'href="https://(?:bookshop\.org/a/|lddy\.no)', m):
-                self.assertEqual(m.count(DLINE), 1, name)
-                first = re.search(r'href="https://(?:bookshop\.org/a/|lddy\.no)', m).start()
-                self.assertLess(abs(m.index(DLINE) - first), 6000, name + ': the line sits beside the links')
+            self.assertNotRegex(m, r'href="https://(?:bookshop\.org/a/|lddy\.no)', name)
             self.assertLessEqual(m.count('class="disclosure'), 1, name)
             self.assertNotIn(FTC, m if name != 'disclosure/index.html' else '', name)
-            # the TAN link is only the general store link, never a claim about a title
-            for t in re.findall(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>([^<]*)</a>', m):
-                self.assertEqual(t, 'Browse TAN Books', name)
 
     def test_exactly_one_disclosure_line_per_page(self):
         # rule 7: every page with an affiliate link has the one-line disclosure exactly once; pages without one have none
@@ -102,7 +85,7 @@ class AffiliateLinkTests(unittest.TestCase):
             has = bool(re.search(aff, m)); n += has
             self.assertEqual(m.count(DLINE), 1 if has else 0, name)
             self.assertEqual(m.count('class="disclosure'), 1 if has else 0, name)
-        self.assertGreater(n, 200)
+        self.assertGreaterEqual(n, 6)
 
     def test_one_disclosure_size(self):
         # DESIGN.md "Notices": the smallest legible size, 14 px (--t-xs), the same on every page
@@ -125,26 +108,23 @@ class AffiliateLinkTests(unittest.TestCase):
                 self.assertIn('rel="noopener sponsored"', a, name)
                 self.assertNotRegex(a, r'data-(support|ga|track|event)', name)
 
-    def test_resources_page_uses_tan_referral_link(self):
+    def test_resources_page_has_no_tan_referral_link(self):
         m = main_of(self.pages['resources/index.html'])
-        self.assertIn('TAN Books', m)
-        texts = re.findall(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>([^<]*)</a>', m)
-        self.assertEqual(texts, ['Browse TAN Books'])
-        self.assertIn('rel="noopener sponsored"', re.search(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>', m).group(0))
+        self.assertNotIn(TAN, m)
+        self.assertNotIn('Browse TAN Books', m)
         self.assertIn(DLINE, m)
-        self.assertNotIn('https://tanbooks.com/', m)
         hub = json.loads((ROOT / 'data/catholic-hub.json').read_text())
-        tan = [r for r in hub['resources'] if r['name'] == 'TAN Books' and r['category'] == 'Books in print']
-        self.assertEqual(len(tan), 1)
-        self.assertEqual(tan[0]['url'], TAN)
+        tan = [r for r in hub['resources'] if r['name'] == 'TAN Books' and r.get('url') == TAN]
+        self.assertEqual(tan, [])
 
     def test_disclosure_page(self):
         html = self.pages['disclosure/index.html']
         self.assertIn('<h1>Affiliate disclosure</h1>', html)
         self.assertIn('<meta name="robots" content="index,follow">', html)
         self.assertIn('https://bibliothecacatholica.com/disclosure/', (ROOT / 'sitemap.xml').read_text())
-        for s in ('Bookshop.org', 'TAN Books', 'lddy.no', 'Magisterium AI', MAG, FTC, 'Commissions never decide', 'not a donation to the library'):
+        for s in ('Magisterium AI', MAG, FTC, 'Commissions never decide', 'not a donation to the library'):
             self.assertIn(s, html)
+        self.assertNotIn('lddy.no', html)
         self.assertEqual(html.count('googletagmanager.com/gtag/js'), 1)
         self.assertIn("'disclosure'", (ROOT / 'app.js').read_text())
 
@@ -197,7 +177,7 @@ class AffiliateLinkTests(unittest.TestCase):
         pol = self.pages['policy/index.html']
         self.assertIn('The newsletter sign-up form on the Advent reading plan is provided by Substack under its own', pol)
         self.assertIn('affiliate (a referral link', pol)
-        self.assertIn('Some links to Bookshop.org, TAN Books, and Magisterium AI are affiliate links', pol)
+        self.assertIn('Some links to Magisterium AI are affiliate links.', pol)
         self.assertNotIn('Search another collection', pol)  # the Libraries page and its form were retired December 24, 2026
 
     def test_magisterium_on_resources(self):
@@ -208,7 +188,7 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn('target="_blank"', a)
         self.assertIn('Try Magisterium AI Pro', m)
         self.assertNotIn(MAG_LINE, m)  # one disclosure line per page (rule 7); the fuller statement is on /disclosure/
-        self.assertIn('Readers who subscribe to Pro through this link get 25% off their first invoice. Annual plans save the most', m)
+        self.assertIn('Readers who subscribe to Pro through this link get up to 25% off Pro on their first invoice. Annual plans save the most', m)
         sec = re.search(r'<section class="library-affiliate".*?</section>', m, re.S).group(0)
         self.assertEqual(sec.count(DLINE), 1)  # the page's one line sits beside its first affiliate link
         self.assertEqual(m.count('class="disclosure'), 1)
@@ -280,7 +260,7 @@ class AffiliateLinkTests(unittest.TestCase):
                      '/saints/', '/saints/calendar/', '/doctors/', '/prayers/', '/about/magisterium-ai/',
                      '/work/confessions/', '/work/orthodoxy/'):
             self.assertIn('href="' + href + '"', para, href)
-        self.assertIn('Readers who subscribe to Magisterium AI through our links get 25% off their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica.', para)
+        self.assertIn('Readers who subscribe to Magisterium AI through our links get up to 25% off Pro on their first invoice, so annual plans save the most (a monthly plan discounts only its first month). A referral counts for 60 days in the same browser. Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica.', para)
         self.assertIn(MAG, para)
 
     def test_quote_audit_pages_carry_no_referral_link(self):

@@ -68,12 +68,12 @@ def index_page(cards):
     ps = load()
     groups = list(dict.fromkeys(p['group'] for p in ps))
     cards = {c['id']: c for c in cards}
-    nav = ' \u00b7 '.join('<a href="#g-' + str(i) + '">' + E(g) + '</a>' for i, g in enumerate(groups))
+    nav = ' \u00b7 '.join('<a href="/prayers-of-the-saints/#g-' + str(i) + '">' + E(g) + '</a>' for i, g in enumerate(groups))
     sec = ''.join('<section class="sp-group" id="g-' + str(i) + '"><h2>' + E(g) + '</h2>' + ''.join(_item(p, cards) for p in ps if p['group'] == g) + '</section>'
                   for i, g in enumerate(groups))
     head = site_copy.with_art('prayers-of-the-saints', '<div class="page-head"><div class="eyebrow">Pray</div><h1>Prayers of the saints</h1>'
             '<p class="lede">Prayers by the saints, or handed down under their names, gathered by the moment you need them. Each is copied exactly from a named printing, '
-            'and each says plainly how sure we are that the saint wrote it.</p><p><a class="btn" href="#g-0">Begin with the prayers for Mass</a></p></div>')
+            'and each says plainly how sure we are that the saint wrote it.</p><p><a class="btn" href="/prayers-of-the-saints/#g-0">Begin with the prayers for Mass</a></p></div>')
     return (head +
             '<p class="sp-nav">' + nav + '</p>' + sec + NOT_THEIRS
             + '<p class="pc-small"><a href="/prayer-cards/">Pray with the saints: printable prayer cards</a> \u00b7 <a href="/prayers/">Common prayers and devotions</a></p>')

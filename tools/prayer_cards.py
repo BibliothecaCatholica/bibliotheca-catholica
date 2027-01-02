@@ -142,7 +142,7 @@ def tile(c, libw):
         src = ' <a href="/work/' + E(p['workId']) + '/">Read it here</a>.'
     return ('<section class="pc-tile" id="' + E(uid) + '"' + label + '><h2 id="pc-' + E(uid) + '">' + E(c['name']) + '</h2>' + pair(c)
             + '<p class="pc-note">' + E(p.get('note', '')) + src + '</p>'
-            + '<p class="pc-links">' + (('<a href="/work/' + E(p['workId']) + '/">Read the Book of ' + E(c['name']) + '</a>') if c.get('noSaintPage') and p.get('workId') else '<a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a>') + ' \u00b7 <button type="button" class="btn ghost" data-print-card="' + E(uid) + '">Print this card</button></p>'
+            + '<p class="pc-links">' + ((('<a href="/work/' + E(p['workId']) + '/">Read the Book of ' + E(c['name']) + '</a>') if p.get('workId') else '') if c.get('noSaintPage') else '<a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a>') + ('' if c.get('noSaintPage') and not p.get('workId') else ' \u00b7 ') + '<button type="button" class="btn ghost" data-print-card="' + E(uid) + '">Print this card</button></p>'
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 

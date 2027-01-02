@@ -3,11 +3,11 @@
  *
  *  bookshopId  Bookshop.org Affiliate ID (sign up: https://bookshop.org/affiliates). Book links become
  *              https://bookshop.org/a/{bookshopId}/{isbn13}, which pays 10% on sales.
+ *              Disabled per owner, 2027-01-01 (bookshopId and bookshopShop cleared).
  *  partners    Affiliate referral links that are not tied to one book (owner-approved preview 2026-11-09).
- *              tan.url is TAN Books' LeadDyno referral link; it redirects to tanbooks.com (checked 2026-11-09).
- *              Shown only as a general "Browse TAN Books" link (tools/build_print_editions.py).
+ *              TAN Books LeadDyno referral removed per owner, 2027-01-01.
  *              magisterium.url is the Magisterium AI Pro referral (https://www.magisterium.com/pro/micah,
- *              which redirects to /pro?via=micah; 25% off the first invoice of Pro, 10% commission; checked 2026-11-19).
+ *              which redirects to /pro?via=micah, up to 25% off Pro on first invoice, 10% commission, checked 2026-11-19).
  *              Shown in Ask Magisterium AI prompts and buttons on the home page, /scripture/, /saints/,
  *              /doctors/, /prayers/, /resources/, /magisterium/, /councils/, the /summa/ landing page, /study/,
  *              /about/magisterium-ai/, /saints/calendar/, and selected work pages. It does not appear on author, chapter, or
@@ -26,17 +26,15 @@
 var MAGISTERIUM_AFFILIATE_URL = 'https://www.magisterium.com/pro/micah';
 window.MAGISTERIUM_AFFILIATE_URL = MAGISTERIUM_AFFILIATE_URL;
 window.AFFILIATES = {
-  bookshopId: '130222',
-  bookshopShop: 'https://bookshop.org/shop/bibliotheca-catholica', // confirmed by the owner, 2026-11-03
+  bookshopId: '',
+  bookshopShop: '', // removed per owner, 2027-01-01
   line: 'Affiliate links: we may earn a commission.',
   disclosure: 'Affiliate disclosure: Some links are affiliate links. If you buy through them, Bibliotheca Catholica may earn a small commission at no extra cost to you. It helps keep the library free.',
   partners: {
-    tan: { name: 'TAN Books', url: 'https://lddy.no/1qbrw', lands: 'tanbooks.com', program: 'LeadDyno', checked: '2026-11-09' },
     magisterium: { name: 'Magisterium AI', url: 'https://www.magisterium.com/pro/micah', lands: 'magisterium.com/pro', program: 'via=micah', checked: '2026-11-19' }
   },
   publishers: {
     ignatius:   { name: 'Ignatius Press',      search: 'https://ignatius.com/search.php?search_query={q}', wrap: '', param: '', program: 'CJ (10%): https://www.ignatius.com/affiliate-programs/' },
-    tan:        { name: 'TAN Books',           search: 'https://tanbooks.com/search?q={q}',                wrap: '', param: '', program: 'LeadDyno (8%): https://tanbooks.com/affiliate-program/' },
     sophia:     { name: 'Sophia Institute',    search: 'https://sophiainstitute.com/search/?q={q}',        wrap: '', param: '', program: '20%: https://www.sophiainstitute.com/become-an-affiliate/' },
     wof:        { name: 'Word on Fire',        search: 'https://bookstore.wordonfire.org/search?q={q}',    wrap: '', param: '', program: '15%: https://bookstore.wordonfire.org/pages/affiliate-program' },
     baronius:   { name: 'Baronius Press',      search: 'https://www.baronius.com/?s={q}',                  wrap: '', param: '', program: 'no public program' },

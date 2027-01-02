@@ -17,6 +17,7 @@ Nothing is deleted from data/ or from the build output: what left a page is here
 """
 import html
 import json
+import re
 import sys
 import edition_versions as EV
 import urllib.parse
@@ -235,6 +236,26 @@ BASIS = {  # one plain line per rights basis; the same words as BASIS in scripts
 }
 
 
+SUMMA_PART_LABELS = {
+    'pg-17611-r2': 'First Part (Prima Pars)',
+    'pg-17897-r2': 'First Part of the Second Part (Prima Secundae)',
+    'pg-18755-r2': 'Second Part of the Second Part (Secunda Secundae)',
+    'pg-19950-r2': 'Third Part (Tertia Pars)',
+}
+
+
+def clean_credit(s):
+    return re.sub(r'(?: and corrected){2,}', ' and corrected', s or '')
+
+
+def display_label(e):
+    lbl = re.sub(r'(?:, corrected){2,}', ', corrected', e.get('label') or '')
+    part = SUMMA_PART_LABELS.get(e.get('id'))
+    if part and part not in lbl:
+        return part + ', ' + lbl
+    return lbl
+
+
 def ext(href, label):
     return '<a href="' + E(href) + '" target="_blank" rel="noopener">' + label + '</a>'
 
@@ -246,7 +267,8 @@ def basis_line(e):
 
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
-    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + (' ' + E(edition_credit.reuse_sentence(e)) if e.get('editionCredit') else '') + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
+    cr = clean_credit(e.get('editionCredit'))
+    return ('<p class="small colophon">' + (E(cr) + '. ' if cr else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + (' ' + E(edition_credit.reuse_sentence(e)) if cr else '') + ' Source: ' + ext(e['source'], E(display_label(e))) + '. Checked '
             + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>')
 
 
@@ -301,11 +323,12 @@ def checks(r):
 
 def book_record(w, e, libw):
     r = source_record(e['id'])
+    lbl = display_label(e)
     rows = [('Rights', E(e.get('rights', ''))),
             ('Basis', E(BASIS.get(e.get('rightsBasis'), 'Not recorded separately; see the rights statement.'))),
             ('Evidence', E(e['rightsEvidence']) if e.get('rightsEvidence') else ''),
             ('Edition note', E(e['note']) if e.get('note') else ''),
-            ('Source', ext(e['source'], E(e['label']))),
+            ('Source', ext(e['source'], E(lbl))),
             ('Source record', ext(PROVENANCE + e['id'] + '.json', 'provenance/' + E(e['id']) + '.json')),
             ('SHA-256', '<code>' + E(e['sha256']) + '</code>'),
             ('Checks', checks(r)),
@@ -322,7 +345,7 @@ def book_record(w, e, libw):
                         + E(rt['reason'])))
     tr = '<a id="tr-' + E(e['id']) + '"></a>' if '/credits/#tr-' in e['source'] else ''  # a translation of ours links here as its source
     return ('<section class="credit-record" id="ed-' + E(e['id']) + '">' + tr + '<h3><a href="/work/' + E(w['id']) + '/">' + E(w['title']) + '</a>, '
-            + E(w['author']) + '</h3><p class="small muted">' + E(e['label']) + ' (' + E(e['id']) + ')</p><dl class="credit-fields">'
+            + E(w['author']) + '</h3><p class="small muted">' + E(lbl) + ' (' + E(e['id']) + ')</p><dl class="credit-fields">'
             + ''.join('<dt>' + k + '</dt><dd>' + v + '</dd>' for k, v in rows if v) + '</dl></section>')
 
 

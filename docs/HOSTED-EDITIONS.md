@@ -278,7 +278,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-15067 | The Cathedral | 100% | map | yes | yes | yes |
 | pg-76305-r2 | The Catholic Church and Conversion | 84% | map | yes | yes | yes |
 | pg-78085-r2 | The Catholic Church and History | 96% | map | yes | yes | yes |
-| ia-libraryofstfranc03fran_0 | The Catholic Controversy | 0% | map | yes | yes | yes |
+| ia-libraryofstfranc03fran_0-r2 | The Catholic Controversy | 0% | map | yes | yes | yes |
 | ebible-dra-james | The Catholic Epistle of St. James (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-jude | The Catholic Epistle of St. Jude (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-45304-45305-r3 | The City of God | 82% | map | yes | yes | yes |

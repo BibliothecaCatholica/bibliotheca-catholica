@@ -222,7 +222,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
                   ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r4'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
-                  ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
+                  ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0-r2'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
                   ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r3'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.

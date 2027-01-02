@@ -16498,8 +16498,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-libraryofstfranc03fran_0-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909), corrected",
+          "source": "https://archive.org/details/libraryofstfranc03fran_0",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Henry Benedict Mackey, O.S.B."
+            }
+          ],
+          "checked": "2027-01-02",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Library of St. Francis de Sales : Works of this doctor of the church translated into English (Vol. 3: The Catholic Controversy)",
+          "text": "data/texts/ia-libraryofstfranc03fran_0-r2.txt",
+          "sha256": "b3932b9ef3cbe5455d2754676465d94fdfa72e9aaae30f38cf864841b9728276",
+          "note": "First published 1672; translated by Henry Benedict Mackey, O.S.B., Library of St. Francis de Sales, Vol. III; London: Burns and Oates, 1909. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 124,154 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2027-01-02): replaces ia-libraryofstfranc03fran_0. The whole text was read against every page image of the same scan by AI readers working from whole-page pictures, and 1,573 words, marks and footnote placements were corrected to what the page prints; footnotes now stand after the paragraphs that call them, with their printed marks; a recheck of four pages found no slip.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Francis de Sales, The Catholic Controversy, translated by Henry Benedict Mackey, O.S.B. (London: Burns and Oates, 1909) and corrected"
+        },
+        {
           "id": "ia-libraryofstfranc03fran_0",
-          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909)",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/libraryofstfranc03fran_0",
           "language": "English",
           "contributors": [
@@ -16516,7 +16537,11 @@
           "text": "data/texts/ia-libraryofstfranc03fran_0.txt",
           "sha256": "f9f17a2113251cb9bccdf472d6935ff165968b8d1937fc85735e551254fec9b0",
           "note": "First published 1672; translated by Henry Benedict Mackey, O.S.B., Library of St. Francis de Sales, Vol. III; London: Burns and Oates, 1909. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 124,154 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Francis de Sales, The Catholic Controversy, translated by Henry Benedict Mackey, O.S.B. (London: Burns and Oates, 1909)"
+          "retired": {
+            "date": "2027-01-02",
+            "replacedBy": "ia-libraryofstfranc03fran_0-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

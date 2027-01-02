@@ -331,7 +331,7 @@ function authors(opts){
    '<p class="result-meta" id="af-meta" role="status"></p></form><p class="au-jump" id="af-jump"></p><div id="af-out"></div>'+(doctorsOnly&&SC.studyAsks&&SC.studyAsks.doctors?SC.studyAsks.doctors:'');
   render(h,rk);
   $('#af-sort').value=AF.sort;$('#af-era').value=one(AF.eras);if($('#af-tag'))$('#af-tag').value=one(AF.tags);
-  function row(a){if(a.folded)return '<li class="au-folded"><span class="au-nm">'+esc(a.name)+'</span> <span class="au-dt">'+esc(dates(a))+'</span><span class="au-ln">'+esc(a.desc||'')+'</span></li>';return '<li><a href="#/author/'+a.id+'">'+esc(a.name)+'</a> <span class="au-dt">'+esc(dates(a))+'</span></li>'}
+  function row(a){if(a.folded)return '<li class="au-folded" id="'+a.id+'"><span class="au-nm">'+esc(a.name)+'</span> <span class="au-dt">'+esc(dates(a))+'</span><span class="au-ln">'+esc(a.desc||'')+'</span></li>';return '<li><a href="#/author/'+a.id+'">'+esc(a.name)+'</a> <span class="au-dt">'+esc(dates(a))+'</span></li>'}
   function draw(){writeRouteFilters(rk,['q','era','type','order'],{q:AF.q.trim()?AF.q:'',era:one(AF.eras),type:doctorsOnly?'':one(AF.tags),order:AF.sort==='az'?'az':''});
     var q=norm(AF.q),eras=Object.keys(AF.eras).filter(function(k){return AF.eras[k]}),tags=Object.keys(AF.tags).filter(function(k){return AF.tags[k]});
     var L=A.filter(function(a){if(doctorsOnly&&!a.doctor)return false;if(eras.length&&eras.indexOf(a.era)<0)return false;if(!doctorsOnly&&tags.length&&!tags.every(function(t){return a.tags.indexOf(t)>=0}))return false;

@@ -7,7 +7,8 @@
 (function(root){
 'use strict';
 var SITE='https://bibliothecacatholica.com';
-function translators(list){return (list||[]).filter(function(c){return c&&/translator/i.test(c.role||'')}).map(function(c){return String(c.name).split(/, (?=[0-9])/)[0]})}
+function personName(n){n=String(n||'').split(/, (?=[0-9-])/)[0].replace(/\s*\([^)]*\)/g,'').replace(/,\s*-?\d+\??\s*-?\s*\d*\??\s*$/,'').trim();var m=/^([^,]+),\s*([^,]+)$/.exec(n);return m?m[2].trim()+' '+m[1].trim():n}
+function translators(list){return (list||[]).filter(function(c){return c&&/translator/i.test(c.role||'')}).map(function(c){return personName(c.name)})}
 function oxford(xs){return xs.length<3?xs.join(' and '):xs.slice(0,-1).join(', ')+', and '+xs[xs.length-1]}
 function stop(s){s=String(s||'').trim();return !s?'':/[.!?][”"’]?$/.test(s)?s:/”$/.test(s)?s.slice(0,-1)+'.”':s+'.'}
 /* The citation: author, title, translator, part, the edition as credited on the page, the site, and the paragraph URL.

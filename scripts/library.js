@@ -189,8 +189,10 @@ function seriesList(w){return (C.series||[]).filter(function(S){return S.items.s
    "Browse TAN Books", and the disclosure), the same HTML as the static page (data/print-editions.js from tools/build_print_editions.py).
    It comes after every free reading option; plain links, no analytics attributes. */
 function printEditions(w){var P=window.PRINT_EDITIONS,x=P&&P.works&&P.works[w.id];return x?x.html:''}
+/* Catalog names come as "Long, George, 1800-1879" or "St. John, Christopher (Christopher Marie), -1960": show "George Long", "Christopher St. John". */
+function personName(n){n=String(n||'').split(/, (?=[0-9-])/)[0].replace(/\s*\([^)]*\)/g,'').replace(/,\s*-?\d+\??\s*-?\s*\d*\??\s*$/,'').trim();var m=/^([^,]+),\s*([^,]+)$/.exec(n);return m?m[2].trim()+' '+m[1].trim():n}
 function editionReadLabel(edition){
- var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return c.name.split(/, (?=[0-9])/)[0]});
+ var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return personName(c.name)});
  return names.length ? 'Read translation by '+names.join(' and ') : 'Read here';
 }
 function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1].replace(/^[(\[“"]+/,'');if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
@@ -199,7 +201,7 @@ function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z�
 // A recorded page check, in one plain line (mirror: page_check_text() in tools/build_static.py). Only where a real check is on record.
 function pageCheckLine(e){var c=e&&e.pageCheck;if(!c||!c.words)return '';var pct=(Math.round((1-c.slips/c.words)*10000)/100).toFixed(2);return 'Page check: '+c.pages+' pages read in full against the scan, '+c.slips+(c.slips===1?' slip':' slips')+' in '+c.words.toLocaleString('en-US')+' words ('+pct+'% right). Not a full proofread.'}
 function editionRow(w,e,primary){
- var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(c.name)}).join(' · '),sp=w.id==='summa-theologiae'&&!e.retired?SUMMA_PARTS[e.id]:null;
+ var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(/translator/i.test(c.role)?personName(c.name):c.name)}).join(' · '),sp=w.id==='summa-theologiae'&&!e.retired?SUMMA_PARTS[e.id]:null;
  var acts=[];
  if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');if(sp)acts.push('<a href="/summa/'+sp[0]+'/">Questions &amp; articles</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');}
  else{}

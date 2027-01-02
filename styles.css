@@ -399,7 +399,7 @@ main .sr-none h1::after{margin-inline:auto}
 .au-cta.small-cta{padding:14px 18px}
 .au-cta.small-cta p{font-size:15px}
 .au-panel .ed-list{display:grid;gap:14px}
-@media (max-width:720px){.au-head{padding:8px 0 16px}.au-panel{padding:16px 0 26px}.au-tabs{padding:6px 8px 0;margin:0}.au-tabs a{padding:9px 11px 10px;font-size:14px}}
+@media (max-width:720px){.au-head{padding:8px 0 16px}.au-panel{padding:16px 0 26px}.au-tabs{padding:6px 34px 0 8px;margin:0;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent)}.au-tabs a{padding:9px 11px 10px;font-size:14px}}
 .au-panel .linklist .ll-n{flex-basis:100%}
 .au-tabs a.empty .tc{background:transparent;color:var(--muted)}
 .au-tabs a.on.empty .tc{color:var(--rubric);border-color:var(--rubric)}

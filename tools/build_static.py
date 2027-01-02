@@ -53,6 +53,15 @@ def crumb_html(*items):
     return '<nav class="crumbs small" aria-label="Breadcrumb">'+' › '.join('<a href="'+E(u)+'">'+E(n)+'</a>' for n,u in L)+' › <span aria-current="page">'+E(items[-1][0])+'</span></nav>'
 def iso_year(y):return '%04d'%y if isinstance(y,int) and 0<y<10000 else None
 ORDINAL=lambda n:str(n)+({1:'st',2:'nd',3:'rd'}.get(n%10 if n%100 not in(11,12,13) else 0,'th'))
+def person_name(n):
+    """Catalog names come as "Long, George, 1800-1879" or "St. John, Christopher (Christopher Marie), -1960": show "George Long" (mirror: personName() in scripts/library.js)."""
+    n = re.split(r', (?=[0-9-])', str(n or ''))[0]
+    n = re.sub(r'\s*\([^)]*\)', '', n)
+    n = re.sub(r',\s*-?\d+\??\s*-?\s*\d*\??\s*$', '', n).strip()
+    m = re.match(r'^([^,]+),\s*([^,]+)$', n)
+    return m.group(2).strip() + ' ' + m.group(1).strip() if m else n
+
+
 def oxford(xs):
     xs=list(xs)
     return xs[0] if len(xs)==1 else ' and '.join(xs) if len(xs)==2 else ', '.join(xs[:-1])+', and '+xs[-1]
@@ -534,7 +543,7 @@ TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
     keeps its stable anchor, id="reading-p-N" (N: the block number in the hosted TXT), which works without JavaScript."""
-    tr=[re.split(r', (?=[0-9])',c['name'])[0] for c in e.get('contributors') or [] if re.search('translator',c.get('role',''),re.I)]
+    tr=[person_name(c['name']) for c in e.get('contributors') or [] if re.search('translator',c.get('role',''),re.I)]
     lead=d['noun']+' '+x['num']  # mirror: partLabel() in scripts/cite.js
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(credits_page.clean_credit(e.get('editionCredit')) or credits_page.display_label(e)).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
@@ -1125,7 +1134,7 @@ def main():
         for e in live_hosted:
             for c in e.get('contributors',[]):
                 if c.get('role')=='translator' and c.get('name'):
-                    tn=re.sub(r'\s+',' ',c['name']).replace('\u2014',', ').replace('\u2013','-').strip()
+                    tn=person_name(re.sub(r'\s+',' ',c['name']).replace('\u2014',', ').replace('\u2013','-').strip())
                     if tn and tn not in trans_names:trans_names.append(tn)
         has_epub=any(e['id'] in EPUBS for e in live_hosted)
         has_latin=any((ROOT/'data/parallel'/(e['id']+'.json')).exists() for e in live_hosted) or (any(e.get('language')=='Latin' for e in live_hosted) and any(e.get('language')=='English' for e in live_hosted))

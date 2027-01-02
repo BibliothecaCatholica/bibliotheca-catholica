@@ -34,11 +34,10 @@ class EpubGuide(unittest.TestCase):
         self.assertNotRegex(t,r'amzn\.|tag=|ascsubtag|bookshop\.org|/dp/|/gp/product')
         self.assertNotRegex(HTML,r'data-support|data-ga|onclick|gtag')
         self.assertNotIn('href="#',HTML)
-    def test_only_help_links(self):
-        for u in re.findall(r'href="(https?://[^"]+)"',HTML):
-            if 'amazon.' in u:self.assertRegex(u,r'^https://www\.amazon\.com/(gp/help/customer/display\.html\?nodeId=\w+|sendtokindle(/\w+)?)$',u)
-            else:self.assertRegex(u,r'^https://(help\.kobo\.com|support\.apple\.com|support\.google\.com|play\.google\.com/store/apps/details\?id=com\.flyersoft\.moonreader|manual\.calibre-ebook\.com)(/|$)',u)
-        for k,(name,url) in guide_pages.SOURCES.items():self.assertIn(url.replace('&','&amp;'),HTML,k)
+    def test_no_outside_links(self):
+        # December 30, 2026 (owner): outside links belong on Resources; the guide names its sources and stores in plain words
+        self.assertEqual(re.findall(r'href="(https?://[^"]+)"',HTML),[])
+        for k,(name,url) in guide_pages.SOURCES.items():self.assertIn(name.replace('&','&amp;'),HTML,k)
     def test_one_ga_tag(self):
         self.assertEqual(PAGE.count('googletagmanager.com/gtag/js'),1)
 if __name__=='__main__':unittest.main()

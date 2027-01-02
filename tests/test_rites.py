@@ -130,14 +130,12 @@ class RitesPages(unittest.TestCase):
     def test_app_description_is_the_lede(self):
         # December 30, 2026: the visible lede is one short sentence; the longer description stays in the page's meta description only
         for k,pg in J['pages'].items():self.assertEqual(pg['html'].count('<p class="lede">'),1,k);self.assertTrue(120<=len(pg['desc'])<=160,k)
-    def test_resources_carry_rights_status(self):
-        n=0
+    def test_no_outside_resource_links(self):
+        # December 30, 2026 (owner): outside links belong on Resources; Church pages name their sources in plain words
         for r in D['records']:
             h=J['pages'][r['id']]['html']
-            for x in r['resources']:
-                n+=1;self.assertIn('data-rights="'+x['rights']+'"',h);self.assertIn(RP.E(x['url']),h)
-            self.assertEqual(h.count('class="rights-badge'),0,r['id'])  # rule 10 (November 14, 2026): status stays on the link, no badge in lists
-        self.assertGreater(n,20)
+            self.assertNotIn('target="_blank"',h,r['id']);self.assertNotIn('Texts and resources',h,r['id'])
+            self.assertEqual(h.count('class="rights-badge'),0,r['id'])
     def test_wording_rules(self):
         for k,pg in J['pages'].items():
             h=pg['html'];t=text(h)

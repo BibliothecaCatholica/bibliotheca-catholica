@@ -4,7 +4,7 @@ Data: data/museum-editions.json. Images: assets/museum/<workId>-cover-art.webp a
 The cover is drawn in HTML and CSS (spine plus art), so adding a title needs data and two images only.
 Static pages only; the library lists and the standard covers are untouched.
 """
-import html, json
+import html, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +18,10 @@ def load():
 def by_work():
     return {m['workId']: m for m in load()}
 
+
+def unlink(html_):
+    """Credit text without its outside links: the links live on /credits/ only (owner, December 30, 2026)."""
+    return re.sub(r'<a href="https?://[^"]*"[^>]*>(.*?)</a>', r'\1', html_)
 
 def corrected_note(a):
     if not a.get('corrected'):
@@ -41,7 +45,12 @@ def sourced_credit(a):
             + (('<a href="' + E(a['license_url']) + '" target="_blank" rel="noopener">' + E(a['license']) + '</a>') if a.get('license_url') else E(a['license'])) + '.' + corrected_note(a) + (' ' + E(a['note']) if a.get('note') else ''))
 
 
-def credit_line(m):
+def credit_line(m, linked=False):
+    s = _credit_line(m)
+    return s if linked else unlink(s)
+
+
+def _credit_line(m):
     a = m['art']
     if unsourced(m):
         out = ('<cite>' + E(a['title']) + '</cite>. Artist unknown. This is not a museum work and not an open-access work. '
@@ -111,7 +120,7 @@ def edition_page(m, w):
             '<p class="museum-small">' + small + '</p></div></div>'
             + about_html(m)
             + '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(pa['alt']) + '" loading="lazy" decoding="async">'
-            '<figcaption><cite>' + E(pa['title']) + '</cite>, ' + E(pa['artist']) + ', ' + E(pa['date']) + '.<br>' + E(pa.get('credit') or pa['holder']) + ' (' + E(pa['accession']) + '). ' + E(pa['license'].split(' (')[0]) + '.' + corrected_note(pa) + '</figcaption></figure></section>'
+            '<figcaption><cite>' + E(pa['title']) + '</cite>, ' + E(pa['artist']) + ', ' + E(pa['date']) + '.<br>' + E(pa.get('credit') or pa['holder']) + ' (' + E(pa['accession']) + '). ' + E(pa['license'].split(' (')[0]) + '.' + unlink(corrected_note(pa)) + '</figcaption></figure></section>'
             '<section class="museum-title-sec" aria-labelledby="mt-h"><h2 id="mt-h" class="sr-only">Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica \u00b7 Museum edition</p>'
             '<p class="mt-title">' + E(main) + '</p>' + ('<p class="mt-sub">' + E(sub) + '</p>' if sub else '') + '<p class="mt-mark" aria-hidden="true">\u2720</p><p class="mt-author">' + E(w['author']) + '</p>'
             + ('<div class="mt-notes">' + notes + '</div>' if notes else '') + '</div></section>'
@@ -133,4 +142,4 @@ def index_page(libw):
 
 
 def credit_items(libw):
-    return ''.join('<li id="museum-' + E(m['workId']) + '">Museum cover of ' + E(libw[m['workId']]['title']) + ': ' + credit_line(m) + '</li>' for m in load())
+    return ''.join('<li id="museum-' + E(m['workId']) + '">Museum cover of ' + E(libw[m['workId']]['title']) + ': ' + credit_line(m, True) + '</li>' for m in load())

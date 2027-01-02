@@ -96,7 +96,7 @@ def html():
         '<li><h2>The printing</h2><p>We begin by naming the exact printing: ' + E(w['title']) + ', translated by David Lewis, with an introductory essay by Benedict Zimmerman, O.C.D. '
         '(' + E(v['publisher']) + ', London, ' + str(v['year']) + '). The title page, the publisher, the place, and the year have to be read on the page image, because the named printing is what makes the text public domain here. '
         'The work was first published in 1618, and this printing is of 1908. We do not host a book whose printing we cannot name and date.</p></li>'
-        '<li><h2>The scan</h2><p>We work from a public scan of that printing, ' + '<a href="' + E(v['url']) + '" target="_blank" rel="noopener">' + E(v['identifier']) + '</a>'
+        '<li><h2>The scan</h2><p>We work from a public scan of that printing, ' + E(v['identifier']) +
         ' at the Internet Archive, digitized by the Gumberg Library of Duquesne University. We keep the OCR file we started from, and its checksum, in the book’s record.</p></li>'
         '<li><h2>Our transcription</h2><p>Optical character recognition turns the page images into text. For this book we read every page image again, block by block, with an OCR engine, and kept the engine\u2019s reading. '
         'Running heads, page numbers, and library stamps are removed, footnotes are kept apart as notes after the paragraph they belong to, chapter and stanza numerals are kept as headings, and words split at line ends are rejoined. '

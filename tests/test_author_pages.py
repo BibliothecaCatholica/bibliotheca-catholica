@@ -24,7 +24,7 @@ class AuthorPages(unittest.TestCase):
             m=main(page(a['id']))
             self.assertEqual(m.count('<p class="au-intro">'),1,a['id'])
             self.assertNotIn('class="extract"',m,a['id']);self.assertNotIn('wiki-credit',m,a['id']);self.assertNotIn('CC BY-SA',m,a['id'])
-            if any('wikipedia.org/wiki/' in l['url'] for l in a.get('links') or []):self.assertRegex(m,r'href="https://en\.wikipedia\.org/wiki/[^"]+"',a['id'])
+            self.assertNotRegex(m,r'href="https://en\.wikipedia\.org',a['id'])  # December 30, 2026: no outside links on author pages
     def test_hosted_authors_keep_the_credited_excerpt(self):
         for a in AUTH:
             if a['id'] in HOSTED and a.get('extract') and a['extract'] not in (a.get('desc') or a.get('wikiDesc') or ''):
@@ -65,13 +65,13 @@ class AuthorPages(unittest.TestCase):
                 for h in re.findall(r'href="([^"]+)"',li):
                     self.assertNotRegex(h,r'amazon|amzn|bookshop|scotthahn\.com',id)
                     if h!='/rights/':self.assertIn(h,AP.CHECKED,id)
-            for x in a.get('media') or []:self.assertIn(x['url'],AP.CHECKED,id);self.assertIn('href="%s"'%x['url'],m,id)
+            for x in a.get('media') or []:self.assertNotIn('href="%s"'%x['url'],m,id)  # December 30, 2026: no outside links on author pages
         self.assertEqual(len(hub['thomas-e-woods']['books']),4)  # owner, 2026-11-03: list all his books
         self.assertIsNone(hub['trent-horn'].get('born'));self.assertIn('<h1>Trent Horn</h1>',page('trent-horn'))
         sac=next(b for b in hub['thomas-e-woods']['books'] if b['t'].startswith('Sacred Then'));self.assertNotIn('y',sac)
         rep=[b['t'] for b in hub['warren-h-carroll']['books'] if b.get('note')=='ISBN is the 2004 Christendom Press reprint']
         self.assertGreaterEqual(len(rep),4,rep)
-        self.assertIn('href="https://www.youtube.com/@TheCounselofTrent"',page('trent-horn'));self.assertNotIn('defense4thefaith',page('trent-horn'))
+        self.assertNotIn('href="https://www.youtube.com/@TheCounselofTrent"',page('trent-horn'));self.assertNotIn('defense4thefaith',page('trent-horn'))
     def test_official_links_checked(self):
         for a in NOH:
             m=main(page(a['id']))
@@ -83,7 +83,9 @@ class AuthorPages(unittest.TestCase):
               'trent-horn':['https://www.trenthorn.com/','https://www.catholic.com/audio/cot'],'thomas-e-woods':['https://tomwoods.com/']}  # the Isidore Index book link was removed (December 2026); his official site stays
         for id,hs in want.items():
             s=page(id);m=main(s)
-            for h in hs:self.assertIn('href="%s"'%h,m,id)
+            for h in hs:
+                if h.startswith('/'):self.assertIn('href="%s"'%h,m,id)
+                else:self.assertNotIn('href="%s"'%h,m,id)  # December 30, 2026: outside links are gone from author pages
             self.assertEqual(s.count('<h1'),1);self.assertIn('<link rel="canonical" href="https://bibliothecacatholica.com/author/%s/">'%id,s)
             self.assertNotIn('—',re.sub(r'<[^>]+>','',m.split('<p class="au-intro">')[1].split('</p>')[0]))
     def test_unique_titles_one_h1(self):

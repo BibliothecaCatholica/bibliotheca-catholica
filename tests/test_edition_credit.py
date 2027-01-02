@@ -37,7 +37,7 @@ class Versions(unittest.TestCase):
         self.assertEqual(c['line'], 'Bibliotheca Catholica edition · bibliothecacatholica.com/work/' + w['id'] + '/')
 
     def test_checked_against_says_only_what_the_credit_says(self):
-        for eid in ('pg-1653-r2', 'pg-45304-45305-r2', 'ebible-dra-wisdom', 'se-incredulity-father-brown'):
+        for eid in ('pg-1653-r2', 'pg-45304-45305-r3', 'ebible-dra-wisdom', 'se-incredulity-father-brown'):
             w, e, c = get(eid)
             self.assertEqual(c['para'][0], e['editionCredit'] + '.', eid)
             self.assertNotIn('scan', c['para'][0].replace('Internet Archive scan', ''), eid)  # no "read from a scan" claim

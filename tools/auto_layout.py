@@ -226,8 +226,14 @@ NOTE_OPEN = re.compile(r'^\[(\d{1,3})\] \S')
 NOTE_CALL = re.compile(r'\[(\d{1,3})\]')
 
 
+LINKED_NOTES = {'pg-2792'}  # older books whose "[n]" calls and "[n] text" notes are linked like an open-access book's
+
+
 def open_access_book(e):
-    """True for a modern book under its own open license (source kind open-access-book): its notes are linked."""
+    """True for a modern book under its own open license (source kind open-access-book): its notes are linked. Also true for the
+    editions in LINKED_NOTES, whose notes were placed after their chapters in the same "[n]" form."""
+    if e['id'] in LINKED_NOTES:
+        return True
     p = ROOT / 'data/sources' / (e['id'] + '.json')
     return p.exists() and json.loads(p.read_text()).get('kind') == 'open-access-book'
 

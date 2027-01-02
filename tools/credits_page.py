@@ -46,6 +46,10 @@ URL = '/credits/'
 #   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
 # tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
 PAINTINGS = [
+    {'id': 'art-saint-arches', 'used': 'Saints, the wall of arches', 'href': '/saints/', 'title': 'Gilt arch panels (cross, palms, rose window)',
+     'artist': 'Original Bibliotheca Catholica images, made with AI (not credited to any artist)', 'date': '2026', 'museum': 'Not a museum work',
+     'license': 'Our own images, shown under the site\u2019s licences.',
+     'note': 'Three bookbinding designs cropped to the arch, standing in for saints who have no painting yet: the cross, the palms for martyrs, and the rose window.'},
     {'id': 'art-rite-armenian', 'used': 'Rites and Liturgy, Armenian Catholic Church', 'href': '/rites/armenian/', 'title': 'Crossing of the Red Sea',
      'artist': 'Toros Roslin (active 1256 to 1268)', 'date': '1266', 'museum': 'Armenian manuscript of the Kingdom of Cilicia',
      'license': 'Public domain. Photograph via Wikimedia Commons.',

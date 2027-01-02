@@ -1,0 +1,32 @@
+{
+  "id": "schaff-creeds2-nicene-la",
+  "kind": "public-domain-text",
+  "title": "Symbolum Nicaenum and Nicaeno-Constantinopolitanum, Latin (Schaff, The Creeds of Christendom, vol. II, 1878)",
+  "editor": "Schaff, Philip (1819-1893)",
+  "printBasis": "Philip Schaff, The Creeds of Christendom, volume II (New York: Harper & Brothers, 1878), pages 57-58 and 60. The title page is dated 1878 and the copyright notice 1877.",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+  "rightsBasis": "pd-date",
+  "sourceText": "Internet Archive text layer of the scan creedsofchristen02scha",
+  "sourceUrl": "https://archive.org/stream/creedsofchristen02scha/creedsofchristen02scha_djvu.txt",
+  "sourcePage": "https://archive.org/details/creedsofchristen02scha",
+  "sourceFileSha256": "18e60f9d67ab02ffc722037e0b77788ed32236483ad5e7ca4c24e901ede23df7",
+  "sourceFileNote": "SHA-256 of the scan's OCR text as served inline by archive.org/stream/ (UTF-8), January 2, 2027. The hosted text is an excerpt of it, corrected against the page images.",
+  "iaWitness": {
+    "identifier": "creedsofchristen02scha",
+    "url": "https://archive.org/details/creedsofchristen02scha",
+    "year": 1878,
+    "publisher": "New York: Harper & Brothers",
+    "ocr": "creedsofchristen02scha_djvu.txt",
+    "ocrSha256": "18e60f9d67ab02ffc722037e0b77788ed32236483ad5e7ca4c24e901ede23df7",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "pages": "57-58 and 60",
+    "leaves": "70, 71 and 73 of the scan's page images, counting from 0",
+    "copy": "New York Public Library (Lenox collection)"
+  },
+  "collation": "An excerpt: the Latin of Dionysius Exiguus (pages 57-58) and of Hilary (page 60), taken from the archive's machine reading of the scan and read against the page images. 70 corrections, each listed in docs/research/creeds-2027-01/ledger-nicene-latin.csv.",
+  "corrections": 70,
+  "ledger": "docs/research/creeds-2027-01/ledger-nicene-latin.csv",
+  "sha256": "44bbd76b2161190447b8cea5b9a58208cf71bbcaf701eb0711f522314b69f6d2",
+  "bytes": 3010,
+  "checked": "2027-01-02"
+}

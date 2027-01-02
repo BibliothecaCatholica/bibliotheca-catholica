@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-stanselmeproslog00anseuoft-r2.txt",
-  "sha256": "e21dc3fa5ffee6d497d428f3bbe3b46e7422bff63f359229e1b9cf5e94b64b5b",
-  "blocks": 1317,
+  "sha256": "cdaa4c57ca345c3c89b1e2f801c674a9a706ec60a5bd5c987b625a9e2fa8924a",
+  "blocks": 1319,
   "bodyStart": 6,
-  "bodyEnd": 1315
+  "bodyEnd": 1317
  },
  "source": "chapter map (tools/text_pages.py), 6 parts",
  "blocks": [
@@ -29,23 +29,23 @@
    "role": "heading"
   },
   {
-   "block": 650,
+   "block": 651,
    "role": "chapter"
   },
   {
-   "block": 651,
+   "block": 652,
    "role": "heading"
   },
   {
-   "block": 683,
+   "block": 684,
    "role": "chapter"
   },
   {
-   "block": 764,
+   "block": 765,
    "role": "chapter"
   },
   {
-   "block": 1075,
+   "block": 1076,
    "role": "chapter"
   }
  ],
@@ -63,40 +63,40 @@
    "title": "Anselm’s Monologium",
    "heading": 250,
    "start": 252,
-   "end": 649,
-   "words": 31333
+   "end": 650,
+   "words": 31357
   },
   {
    "num": "III",
    "title": "In Behalf of the Fool",
-   "heading": 650,
-   "start": 652,
-   "end": 682,
+   "heading": 651,
+   "start": 653,
+   "end": 683,
    "words": 2493
   },
   {
    "num": "IV",
    "title": "Anselm’s Apologetic",
-   "heading": 683,
-   "start": 684,
-   "end": 763,
+   "heading": 684,
+   "start": 685,
+   "end": 764,
    "words": 5938
   },
   {
    "num": "V",
    "title": "Cur Deus Homo, Preface and Book First",
-   "heading": 764,
-   "start": 765,
-   "end": 1074,
+   "heading": 765,
+   "start": 766,
+   "end": 1075,
    "words": 18743
   },
   {
    "num": "VI",
    "title": "Cur Deus Homo, Book Second",
-   "heading": 1075,
-   "start": 1076,
-   "end": 1315,
-   "words": 14517
+   "heading": 1076,
+   "start": 1077,
+   "end": 1317,
+   "words": 14533
   }
  ],
  "presentation": null,

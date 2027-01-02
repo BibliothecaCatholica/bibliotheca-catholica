@@ -28,7 +28,7 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 87 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (138 of 3814 lines). 16 Greek words restored by verified Board Full book checks are listed in verifiedWords.",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 87 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (138 of 3814 lines).",
   "words": 34995,
   "unknownWords": 86,
   "readRate": 0.9975,
@@ -447,7 +447,7 @@
     }
   ],
   "text": "data/texts/ia-stathanasiusonth00athauoft-r3.txt",
-  "sha256": "acc3a30ab9e12611fa46d9894bfdbd2fc53a63220a3d25fa0446cc53c8d904a3",
+  "sha256": "d5a598f79778dabaa84d6b8799461b33ea31941c0dcccb1253e5be1d719463e1",
   "checked": "2026-12-24",
   "handFixes": [
     {
@@ -1071,7 +1071,7 @@
       }
     ],
     "handFixes": 87,
-    "verifiedWords": 16,
+    "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"
   },
@@ -1085,7 +1085,7 @@
       "pages": "101-108"
     }
   ],
-  "bytes": 194407,
+  "bytes": 194547,
   "correctedFrom": {
     "edition": "ia-stathanasiusonth00athauoft-r2",
     "text": "data/texts/ia-stathanasiusonth00athauoft-r2.txt",
@@ -1096,29 +1096,5 @@
     "count": 91,
     "date": "2026-12-24",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-stathanasiusonth00athauoft-r2.json."
-  },
-  "boardRepairs": {
-    "date": "2027-01-01",
-    "advertCutsApplied": 0,
-    "fullBookChecksApplied": 408,
-    "skipped": 1
-  },
-  "verifiedWords": [
-    "λογικὸς",
-    "λογικοί",
-    "ἀνακτίσαι",
-    "πύρος",
-    "Μακάριε",
-    "ἤμβλυνεν",
-    "ὁμοίοις",
-    "Τρόπαιον",
-    "ἐνδόξου",
-    "ἄυλος",
-    "ὑπεράυλος",
-    "ὑπεράυλον",
-    "ἐπιβεβηκέναι",
-    "ἐσιδηροφόρει",
-    "θεοποιηθῶμεν",
-    "φαντασιοκοπεῖ"
-  ]
+  }
 }

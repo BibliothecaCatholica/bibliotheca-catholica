@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-onunionwithgod00albeuoft.txt",
-  "sha256": "7f6c2ca92db44c8a5191e3afc624d4ac91189896fd34465a986bb7d89fff95bc",
-  "blocks": 449,
+  "sha256": "0a1ff4d2a6e4e02aa335ecc84a5210295fa135c2c3ae59bf321404149ac48476",
+  "blocks": 450,
   "bodyStart": 5,
-  "bodyEnd": 447
+  "bodyEnd": 448
  },
  "source": "chapter map (tools/text_pages.py), 17 chapters",
  "blocks": [
@@ -37,8 +37,12 @@
    "role": "heading"
   },
   {
-   "block": 109,
+   "block": 108,
    "role": "chapter"
+  },
+  {
+   "block": 109,
+   "role": "heading"
   },
   {
    "block": 110,
@@ -49,24 +53,24 @@
    "role": "heading"
   },
   {
-   "block": 112,
-   "role": "heading"
+   "block": 126,
+   "role": "chapter"
   },
   {
    "block": 127,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 128,
    "role": "heading"
   },
   {
-   "block": 129,
-   "role": "heading"
+   "block": 140,
+   "role": "chapter"
   },
   {
    "block": 141,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 142,
@@ -81,12 +85,12 @@
    "role": "heading"
   },
   {
-   "block": 145,
-   "role": "heading"
+   "block": 162,
+   "role": "chapter"
   },
   {
    "block": 163,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 164,
@@ -94,10 +98,6 @@
   },
   {
    "block": 165,
-   "role": "heading"
-  },
-  {
-   "block": 166,
    "role": "heading"
   },
   {
@@ -121,15 +121,15 @@
    "role": "heading"
   },
   {
-   "block": 204,
+   "block": 205,
    "role": "chapter"
   },
   {
-   "block": 205,
+   "block": 206,
    "role": "heading"
   },
   {
-   "block": 206,
+   "block": 207,
    "role": "heading"
   },
   {
@@ -197,8 +197,12 @@
    "role": "heading"
   },
   {
-   "block": 304,
+   "block": 303,
    "role": "chapter"
+  },
+  {
+   "block": 304,
+   "role": "heading"
   },
   {
    "block": 305,
@@ -213,24 +217,24 @@
    "role": "heading"
   },
   {
-   "block": 308,
-   "role": "heading"
+   "block": 329,
+   "role": "chapter"
   },
   {
    "block": 330,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 331,
    "role": "heading"
   },
   {
-   "block": 332,
-   "role": "heading"
+   "block": 352,
+   "role": "chapter"
   },
   {
    "block": 353,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 354,
@@ -245,12 +249,12 @@
    "role": "heading"
   },
   {
-   "block": 357,
-   "role": "heading"
+   "block": 372,
+   "role": "chapter"
   },
   {
    "block": 373,
-   "role": "chapter"
+   "role": "heading"
   },
   {
    "block": 374,
@@ -262,10 +266,6 @@
   },
   {
    "block": 376,
-   "role": "heading"
-  },
-  {
-   "block": 377,
    "role": "heading"
   },
   {
@@ -311,56 +311,56 @@
    "title": "Of the Highest Perfection Which Man Can Attain Unto in This Life",
    "heading": 90,
    "start": 95,
-   "end": 108,
-   "words": 521
+   "end": 107,
+   "words": 511
   },
   {
    "num": "II",
    "title": "How a Man May Despise All Things and Cleave to Christ Alone",
-   "heading": 109,
-   "start": 113,
-   "end": 126,
+   "heading": 108,
+   "start": 112,
+   "end": 125,
    "words": 451
   },
   {
    "num": "III",
    "title": "The Law of Man's Perfection in This Life",
-   "heading": 127,
-   "start": 130,
-   "end": 140,
+   "heading": 126,
+   "start": 129,
+   "end": 139,
    "words": 566
   },
   {
    "num": "IV",
    "title": "That Our Labour Must Be with the Understanding and Not with the Senses",
-   "heading": 141,
-   "start": 146,
-   "end": 162,
+   "heading": 140,
+   "start": 145,
+   "end": 161,
    "words": 795
   },
   {
    "num": "V",
    "title": "Of Purity of Heart, Which Is to Be Sought Above All Else",
-   "heading": 163,
-   "start": 167,
+   "heading": 162,
+   "start": 166,
    "end": 187,
-   "words": 907
+   "words": 915
   },
   {
    "num": "VI",
    "title": "That a Man Truly Devout Must Seek God in Purity of Mind and Heart",
    "heading": 188,
    "start": 193,
-   "end": 203,
-   "words": 601
+   "end": 204,
+   "words": 606
   },
   {
    "num": "VII",
    "title": "On the Practice of Interior Recollection",
-   "heading": 204,
-   "start": 207,
+   "heading": 205,
+   "start": 208,
    "end": 224,
-   "words": 925
+   "words": 915
   },
   {
    "num": "VIII",
@@ -383,40 +383,40 @@
    "title": "That We Should Not Be Too Solicitous for Actual and Sensible Devotion, but Desire Rather the Union of Our Will with God",
    "heading": 278,
    "start": 284,
-   "end": 303,
-   "words": 604
+   "end": 302,
+   "words": 594
   },
   {
    "num": "XI",
    "title": "In What Manner We Should Resist Temptation and Endure Trials",
-   "heading": 304,
-   "start": 309,
-   "end": 329,
+   "heading": 303,
+   "start": 308,
+   "end": 328,
    "words": 939
   },
   {
    "num": "XII",
    "title": "The Power of the Love of God",
-   "heading": 330,
-   "start": 333,
-   "end": 352,
+   "heading": 329,
+   "start": 332,
+   "end": 351,
    "words": 778
   },
   {
    "num": "XIII",
    "title": "Of the Nature and Advantages of Prayer, of Interior Recollection",
-   "heading": 353,
-   "start": 358,
-   "end": 372,
+   "heading": 352,
+   "start": 357,
+   "end": 371,
    "words": 698
   },
   {
    "num": "XIV",
    "title": "That Everything Should Be Judged According to the Testimony of Our Conscience",
-   "heading": 373,
-   "start": 378,
+   "heading": 372,
+   "start": 377,
    "end": 389,
-   "words": 650
+   "words": 655
   },
   {
    "num": "XV",
@@ -431,8 +431,8 @@
    "title": "Of the Providence of God, Which Watches Over All Things",
    "heading": 414,
    "start": 418,
-   "end": 447,
-   "words": 1293
+   "end": 448,
+   "words": 1299
   }
  ],
  "presentation": null,

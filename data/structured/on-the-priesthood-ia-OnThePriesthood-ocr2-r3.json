@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-OnThePriesthood-ocr2-r3.txt",
-  "sha256": "8c5510a147ed72af93720a1ed5fbb89031e4f1c94694aa26a4decef3bd7ebd07",
-  "blocks": 1045,
+  "sha256": "78b05c207f33d99a6ffa1eff7d9993cea0a6024a8a0f0699c4d3d1ae65a20cf6",
+  "blocks": 1034,
   "bodyStart": 7,
-  "bodyEnd": 1043
+  "bodyEnd": 1032
  },
  "source": "chapter map (tools/text_pages.py), 65 chapters",
  "blocks": [
@@ -53,35 +53,47 @@
    "role": "heading"
   },
   {
+   "block": 78,
+   "role": "chapter"
+  },
+  {
    "block": 79,
-   "role": "chapter"
-  },
-  {
-   "block": 80,
    "role": "heading"
   },
   {
-   "block": 92,
+   "block": 90,
    "role": "chapter"
   },
   {
-   "block": 93,
+   "block": 91,
    "role": "heading"
   },
   {
-   "block": 116,
+   "block": 114,
    "role": "chapter"
   },
   {
-   "block": 117,
+   "block": 115,
    "role": "heading"
   },
   {
-   "block": 129,
+   "block": 127,
    "role": "chapter"
   },
   {
-   "block": 130,
+   "block": 128,
+   "role": "heading"
+  },
+  {
+   "block": 156,
+   "role": "heading"
+  },
+  {
+   "block": 157,
+   "role": "heading"
+  },
+  {
+   "block": 158,
    "role": "heading"
   },
   {
@@ -94,78 +106,86 @@
   },
   {
    "block": 161,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 162,
    "role": "heading"
   },
   {
-   "block": 163,
-   "role": "heading"
-  },
-  {
-   "block": 164,
+   "block": 175,
    "role": "chapter"
   },
   {
-   "block": 165,
+   "block": 176,
    "role": "heading"
   },
   {
-   "block": 178,
+   "block": 192,
    "role": "chapter"
   },
   {
-   "block": 179,
+   "block": 193,
    "role": "heading"
   },
   {
-   "block": 195,
+   "block": 203,
    "role": "chapter"
   },
   {
-   "block": 196,
+   "block": 204,
    "role": "heading"
   },
   {
-   "block": 206,
+   "block": 247,
    "role": "chapter"
   },
   {
-   "block": 207,
+   "block": 248,
    "role": "heading"
   },
   {
-   "block": 250,
+   "block": 254,
    "role": "chapter"
   },
   {
-   "block": 251,
+   "block": 255,
    "role": "heading"
   },
   {
-   "block": 257,
+   "block": 262,
    "role": "chapter"
   },
   {
-   "block": 258,
+   "block": 263,
    "role": "heading"
   },
   {
-   "block": 265,
+   "block": 272,
    "role": "chapter"
   },
   {
-   "block": 266,
+   "block": 273,
    "role": "heading"
   },
   {
-   "block": 275,
-   "role": "chapter"
+   "block": 314,
+   "role": "heading"
   },
   {
-   "block": 276,
+   "block": 315,
+   "role": "heading"
+  },
+  {
+   "block": 316,
+   "role": "heading"
+  },
+  {
+   "block": 317,
+   "role": "heading"
+  },
+  {
+   "block": 318,
    "role": "heading"
   },
   {
@@ -174,38 +194,26 @@
   },
   {
    "block": 320,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 321,
    "role": "heading"
   },
   {
-   "block": 322,
-   "role": "heading"
-  },
-  {
-   "block": 323,
-   "role": "heading"
-  },
-  {
-   "block": 324,
-   "role": "heading"
-  },
-  {
-   "block": 325,
+   "block": 330,
    "role": "chapter"
   },
   {
-   "block": 326,
+   "block": 331,
    "role": "heading"
+  },
+  {
+   "block": 334,
+   "role": "chapter"
   },
   {
    "block": 335,
-   "role": "chapter"
-  },
-  {
-   "block": 336,
    "role": "heading"
   },
   {
@@ -217,231 +225,231 @@
    "role": "heading"
   },
   {
-   "block": 344,
+   "block": 350,
    "role": "chapter"
   },
   {
-   "block": 345,
+   "block": 351,
    "role": "heading"
   },
   {
-   "block": 355,
+   "block": 366,
    "role": "chapter"
   },
   {
-   "block": 356,
+   "block": 367,
    "role": "heading"
   },
   {
-   "block": 371,
+   "block": 384,
    "role": "chapter"
   },
   {
-   "block": 372,
+   "block": 385,
    "role": "heading"
   },
   {
-   "block": 388,
+   "block": 397,
    "role": "chapter"
   },
   {
-   "block": 389,
+   "block": 398,
    "role": "heading"
   },
   {
-   "block": 401,
+   "block": 403,
    "role": "chapter"
   },
   {
-   "block": 402,
+   "block": 404,
    "role": "heading"
   },
   {
-   "block": 407,
+   "block": 412,
    "role": "chapter"
   },
   {
-   "block": 408,
+   "block": 413,
    "role": "heading"
   },
   {
-   "block": 415,
+   "block": 425,
    "role": "chapter"
   },
   {
-   "block": 416,
+   "block": 426,
    "role": "heading"
   },
   {
-   "block": 428,
+   "block": 440,
    "role": "chapter"
   },
   {
-   "block": 429,
+   "block": 441,
    "role": "heading"
   },
   {
-   "block": 444,
+   "block": 447,
    "role": "chapter"
   },
   {
-   "block": 445,
+   "block": 448,
    "role": "heading"
   },
   {
-   "block": 451,
+   "block": 455,
    "role": "chapter"
   },
   {
-   "block": 452,
+   "block": 456,
    "role": "heading"
   },
   {
-   "block": 459,
+   "block": 479,
    "role": "chapter"
   },
   {
-   "block": 460,
+   "block": 480,
    "role": "heading"
   },
   {
-   "block": 483,
+   "block": 506,
    "role": "chapter"
   },
   {
-   "block": 484,
+   "block": 507,
    "role": "heading"
   },
   {
-   "block": 512,
+   "block": 508,
+   "role": "heading"
+  },
+  {
+   "block": 533,
    "role": "chapter"
   },
   {
-   "block": 513,
+   "block": 534,
    "role": "heading"
   },
   {
-   "block": 514,
-   "role": "heading"
-  },
-  {
-   "block": 540,
+   "block": 549,
    "role": "chapter"
   },
   {
-   "block": 541,
+   "block": 550,
    "role": "heading"
   },
   {
-   "block": 556,
+   "block": 587,
+   "role": "heading"
+  },
+  {
+   "block": 588,
+   "role": "heading"
+  },
+  {
+   "block": 589,
+   "role": "heading"
+  },
+  {
+   "block": 590,
    "role": "chapter"
   },
   {
-   "block": 557,
+   "block": 591,
    "role": "heading"
   },
   {
-   "block": 594,
-   "role": "heading"
-  },
-  {
-   "block": 595,
-   "role": "heading"
-  },
-  {
-   "block": 596,
-   "role": "heading"
-  },
-  {
-   "block": 597,
+   "block": 628,
    "role": "chapter"
   },
   {
-   "block": 598,
+   "block": 629,
    "role": "heading"
   },
   {
-   "block": 635,
+   "block": 650,
    "role": "chapter"
   },
   {
-   "block": 636,
+   "block": 651,
    "role": "heading"
   },
   {
-   "block": 657,
+   "block": 664,
    "role": "chapter"
   },
   {
-   "block": 658,
+   "block": 665,
    "role": "heading"
   },
   {
-   "block": 671,
+   "block": 677,
    "role": "chapter"
   },
   {
-   "block": 672,
+   "block": 678,
    "role": "heading"
+  },
+  {
+   "block": 683,
+   "role": "chapter"
   },
   {
    "block": 684,
+   "role": "heading"
+  },
+  {
+   "block": 698,
    "role": "chapter"
   },
   {
-   "block": 685,
+   "block": 699,
    "role": "heading"
   },
   {
-   "block": 690,
+   "block": 712,
    "role": "chapter"
   },
   {
-   "block": 691,
+   "block": 713,
    "role": "heading"
   },
   {
-   "block": 705,
+   "block": 727,
    "role": "chapter"
   },
   {
-   "block": 706,
+   "block": 728,
    "role": "heading"
   },
   {
-   "block": 719,
+   "block": 746,
+   "role": "heading"
+  },
+  {
+   "block": 747,
+   "role": "heading"
+  },
+  {
+   "block": 748,
+   "role": "heading"
+  },
+  {
+   "block": 749,
+   "role": "heading"
+  },
+  {
+   "block": 750,
+   "role": "heading"
+  },
+  {
+   "block": 751,
    "role": "chapter"
   },
   {
-   "block": 720,
-   "role": "heading"
-  },
-  {
-   "block": 734,
-   "role": "chapter"
-  },
-  {
-   "block": 735,
-   "role": "heading"
-  },
-  {
-   "block": 753,
-   "role": "heading"
-  },
-  {
-   "block": 754,
-   "role": "heading"
-  },
-  {
-   "block": 755,
-   "role": "heading"
-  },
-  {
-   "block": 756,
-   "role": "heading"
-  },
-  {
-   "block": 757,
+   "block": 752,
    "role": "heading"
   },
   {
@@ -461,51 +469,59 @@
    "role": "heading"
   },
   {
+   "block": 771,
+   "role": "chapter"
+  },
+  {
    "block": 772,
-   "role": "chapter"
-  },
-  {
-   "block": 773,
    "role": "heading"
   },
   {
-   "block": 778,
+   "block": 780,
    "role": "chapter"
   },
   {
-   "block": 779,
+   "block": 781,
    "role": "heading"
   },
   {
-   "block": 787,
+   "block": 790,
    "role": "chapter"
   },
   {
-   "block": 788,
+   "block": 791,
    "role": "heading"
   },
   {
-   "block": 797,
+   "block": 801,
    "role": "chapter"
   },
   {
-   "block": 798,
+   "block": 802,
    "role": "heading"
   },
   {
-   "block": 808,
+   "block": 805,
    "role": "chapter"
   },
   {
-   "block": 809,
+   "block": 806,
    "role": "heading"
   },
   {
-   "block": 812,
-   "role": "chapter"
+   "block": 822,
+   "role": "heading"
   },
   {
-   "block": 813,
+   "block": 823,
+   "role": "heading"
+  },
+  {
+   "block": 824,
+   "role": "heading"
+  },
+  {
+   "block": 825,
    "role": "heading"
   },
   {
@@ -602,138 +618,106 @@
   },
   {
    "block": 849,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 850,
    "role": "heading"
   },
   {
-   "block": 851,
-   "role": "heading"
-  },
-  {
-   "block": 852,
-   "role": "heading"
-  },
-  {
-   "block": 853,
-   "role": "heading"
-  },
-  {
-   "block": 854,
-   "role": "heading"
-  },
-  {
-   "block": 855,
-   "role": "heading"
-  },
-  {
-   "block": 856,
-   "role": "heading"
-  },
-  {
-   "block": 857,
+   "block": 859,
    "role": "chapter"
   },
   {
-   "block": 858,
+   "block": 860,
    "role": "heading"
-  },
-  {
-   "block": 867,
-   "role": "chapter"
   },
   {
    "block": 868,
-   "role": "heading"
-  },
-  {
-   "block": 876,
    "role": "chapter"
   },
   {
-   "block": 877,
+   "block": 869,
    "role": "heading"
   },
   {
-   "block": 887,
+   "block": 878,
    "role": "chapter"
   },
   {
-   "block": 888,
+   "block": 879,
    "role": "heading"
   },
   {
-   "block": 906,
+   "block": 897,
    "role": "chapter"
+  },
+  {
+   "block": 898,
+   "role": "heading"
   },
   {
    "block": 907,
-   "role": "heading"
-  },
-  {
-   "block": 917,
    "role": "chapter"
   },
   {
-   "block": 918,
+   "block": 908,
    "role": "heading"
   },
   {
-   "block": 922,
+   "block": 912,
    "role": "chapter"
   },
   {
-   "block": 923,
+   "block": 913,
    "role": "heading"
   },
   {
-   "block": 938,
+   "block": 928,
    "role": "chapter"
   },
   {
-   "block": 939,
+   "block": 929,
    "role": "heading"
   },
   {
-   "block": 954,
+   "block": 944,
    "role": "chapter"
   },
   {
-   "block": 955,
+   "block": 945,
    "role": "heading"
   },
   {
-   "block": 967,
+   "block": 957,
    "role": "chapter"
   },
   {
-   "block": 968,
+   "block": 958,
    "role": "heading"
   },
   {
-   "block": 975,
+   "block": 965,
    "role": "chapter"
   },
   {
-   "block": 976,
+   "block": 966,
    "role": "heading"
   },
   {
-   "block": 982,
+   "block": 971,
    "role": "chapter"
   },
   {
-   "block": 983,
+   "block": 972,
    "role": "heading"
   },
   {
-   "block": 1023,
+   "block": 1012,
    "role": "chapter"
   },
   {
-   "block": 1024,
+   "block": 1013,
    "role": "heading"
   }
  ],
@@ -775,420 +759,424 @@
    "title": "His mother's lament",
    "heading": 64,
    "start": 66,
-   "end": 78,
+   "end": 77,
    "words": 751
   },
   {
    "num": "VI",
    "title": "The fraud practised by Chrysostom in the matter of Basil's ordination",
-   "heading": 79,
-   "start": 81,
-   "end": 91,
+   "heading": 78,
+   "start": 80,
+   "end": 89,
    "words": 607
   },
   {
    "num": "VII",
    "title": "Basil's meek and gentle reproof",
-   "heading": 92,
-   "start": 94,
-   "end": 115,
+   "heading": 90,
+   "start": 92,
+   "end": 113,
    "words": 1415
   },
   {
    "num": "VIII",
    "title": "Chrysostom's apology and recrimination",
-   "heading": 116,
-   "start": 118,
-   "end": 128,
+   "heading": 114,
+   "start": 116,
+   "end": 126,
    "words": 774
   },
   {
    "num": "IX",
    "title": "The great advantage of timely fraud",
-   "heading": 129,
-   "start": 131,
-   "end": 158,
-   "words": 1061
+   "heading": 127,
+   "start": 129,
+   "end": 155,
+   "words": 1062
   },
   {
    "num": "I",
    "title": "The Priesthood the greatest evidence of love to Christ",
-   "heading": 164,
-   "start": 166,
-   "end": 177,
+   "heading": 161,
+   "start": 163,
+   "end": 174,
    "words": 631,
    "before": [
+    156,
+    157,
+    158,
     159,
-    160,
-    161,
-    162,
-    163
+    160
    ]
   },
   {
    "num": "II",
    "title": "The dignity of the Priesthood greater than that of other offices",
-   "heading": 178,
-   "start": 180,
-   "end": 194,
-   "words": 797
+   "heading": 175,
+   "start": 177,
+   "end": 191,
+   "words": 799
   },
   {
    "num": "III",
    "title": "The Priesthood requires a large and admirable spirit",
-   "heading": 195,
-   "start": 197,
-   "end": 205,
-   "words": 390
+   "heading": 192,
+   "start": 194,
+   "end": 202,
+   "words": 391
   },
   {
    "num": "IV",
    "title": "The Priesthood full of extreme difficulty and danger",
-   "heading": 206,
-   "start": 208,
-   "end": 249,
-   "words": 1851
+   "heading": 203,
+   "start": 205,
+   "end": 246,
+   "words": 1853
   },
   {
    "num": "V",
    "title": "Chrysostom avoided the office out of love to Christ",
-   "heading": 250,
-   "start": 252,
-   "end": 256,
+   "heading": 247,
+   "start": 249,
+   "end": 253,
    "words": 258
   },
   {
    "num": "VI",
    "title": "Proof of the virtue of Basil, and of his great love",
-   "heading": 257,
-   "start": 259,
-   "end": 264,
+   "heading": 254,
+   "start": 256,
+   "end": 261,
    "words": 318
   },
   {
    "num": "VII",
    "title": "Chrysostom did not avoid ordination because he intended to insult those who destined him for it",
-   "heading": 265,
-   "start": 267,
-   "end": 274,
+   "heading": 262,
+   "start": 264,
+   "end": 271,
    "words": 583
   },
   {
    "num": "VIII",
    "title": "Chrysostom even freed his friends from blame by his flight",
-   "heading": 275,
-   "start": 277,
-   "end": 318,
-   "words": 801
+   "heading": 272,
+   "start": 274,
+   "end": 313,
+   "words": 800
   },
   {
    "num": "I",
    "title": "They who suspected him of declining the Priesthood through arrogance, injured their own reputation",
-   "heading": 325,
-   "start": 327,
-   "end": 334,
+   "heading": 320,
+   "start": 322,
+   "end": 329,
    "words": 510,
    "before": [
-    319,
-    320,
-    321,
-    322,
-    323,
-    324
+    314,
+    315,
+    316,
+    317,
+    318,
+    319
    ]
   },
   {
    "num": "II",
    "title": "He did not avoid it through vain glory",
-   "heading": 335,
-   "start": 337,
-   "end": 338,
+   "heading": 330,
+   "start": 332,
+   "end": 333,
    "words": 181
   },
   {
    "num": "III",
    "title": "If he had desired glory he would rather have chosen it",
-   "heading": 339,
-   "start": 341,
-   "end": 343,
+   "heading": 334,
+   "start": 336,
+   "end": 338,
    "words": 161
   },
   {
    "num": "IV",
    "title": "The Priesthood is something tremendous; and the priesthood of the New Testament is a much more solemn business than that of the old law",
-   "heading": 344,
-   "start": 346,
-   "end": 354,
+   "heading": 339,
+   "start": 341,
+   "end": 349,
    "words": 539
   },
   {
    "num": "V",
    "title": "The great authority and honour of priests",
-   "heading": 355,
-   "start": 357,
-   "end": 370,
-   "words": 634
+   "heading": 350,
+   "start": 352,
+   "end": 365,
+   "words": 636
   },
   {
    "num": "VI",
    "title": "Priests the ministers of God's greatest gifts",
-   "heading": 371,
-   "start": 373,
-   "end": 387,
-   "words": 630
+   "heading": 366,
+   "start": 368,
+   "end": 383,
+   "words": 639
   },
   {
    "num": "VII",
    "title": "S. Paul was awestruck when he contemplated the magnitude of this office",
-   "heading": 388,
-   "start": 390,
-   "end": 400,
+   "heading": 384,
+   "start": 386,
+   "end": 396,
    "words": 575
   },
   {
    "num": "VIII",
    "title": "He who enters upon this office is often led into sin unless he be a very noble-minded man",
-   "heading": 401,
-   "start": 403,
-   "end": 406,
+   "heading": 397,
+   "start": 399,
+   "end": 402,
    "words": 176
   },
   {
    "num": "IX",
    "title": "The man who is not of a noble spirit is ensnared by vain-glory, and its attendant evils",
-   "heading": 407,
-   "start": 409,
-   "end": 414,
-   "words": 447
+   "heading": 403,
+   "start": 405,
+   "end": 411,
+   "words": 458
   },
   {
    "num": "X",
    "title": "The Priesthood not the cause of these evils, but our own dullness",
-   "heading": 415,
-   "start": 417,
-   "end": 427,
+   "heading": 412,
+   "start": 414,
+   "end": 424,
    "words": 581
   },
   {
    "num": "XI",
    "title": "The lust of domination is to be cast out of the soul of a Priest",
-   "heading": 428,
-   "start": 430,
-   "end": 443,
-   "words": 570
+   "heading": 425,
+   "start": 427,
+   "end": 439,
+   "words": 573
   },
   {
    "num": "XII",
    "title": "A priest ought to be a very wise man",
-   "heading": 444,
-   "start": 446,
-   "end": 450,
+   "heading": 440,
+   "start": 442,
+   "end": 446,
    "words": 248
   },
   {
    "num": "XIII",
    "title": "Other requirements besides abstinence are looked for in a priest",
-   "heading": 451,
-   "start": 453,
-   "end": 458,
-   "words": 307
+   "heading": 447,
+   "start": 449,
+   "end": 454,
+   "words": 305
   },
   {
    "num": "XIV",
    "title": "Mental purity and activity hindered by nothing so much as by inordinate anger",
-   "heading": 459,
-   "start": 461,
-   "end": 482,
-   "words": 1498
+   "heading": 455,
+   "start": 457,
+   "end": 478,
+   "words": 1499
   },
   {
    "num": "XV",
    "title": "Another kind of conflict which is fraught with peril",
-   "heading": 483,
-   "start": 485,
-   "end": 511,
-   "words": 1638
+   "heading": 479,
+   "start": 481,
+   "end": 505,
+   "words": 1637
   },
   {
    "num": "XVI",
    "title": "What sort of man he must be who has to encounter so many storms",
-   "heading": 512,
-   "start": 515,
-   "end": 539,
-   "words": 1485
+   "heading": 506,
+   "start": 509,
+   "end": 532,
+   "words": 1459
   },
   {
    "num": "XVII",
    "title": "Great caution demanded by the spiritual oversight of virgins",
-   "heading": 540,
-   "start": 542,
-   "end": 555,
+   "heading": 533,
+   "start": 535,
+   "end": 548,
    "words": 1116
   },
   {
    "num": "XVIII",
    "title": "The office of judge a difficult one",
-   "heading": 556,
-   "start": 558,
-   "end": 593,
+   "heading": 549,
+   "start": 551,
+   "end": 586,
    "words": 1016
   },
   {
    "num": "I",
    "title": "Not only those who are anxious to enter the clerical office are severely corrected for the sins they commit, but those also who are constrained to accept it",
-   "heading": 597,
-   "start": 599,
-   "end": 634,
-   "words": 2234,
+   "heading": 590,
+   "start": 592,
+   "end": 627,
+   "words": 2236,
    "before": [
-    594,
-    595,
-    596
+    587,
+    588,
+    589
    ]
   },
   {
    "num": "II",
    "title": "Such as ordain the unworthy will suffer the same punishment, even if they are unacquainted with those who are ordained",
-   "heading": 635,
-   "start": 637,
-   "end": 656,
+   "heading": 628,
+   "start": 630,
+   "end": 649,
    "words": 1183
   },
   {
    "num": "III",
    "title": "Great ability to speak is required of a priest",
-   "heading": 657,
-   "start": 659,
-   "end": 670,
+   "heading": 650,
+   "start": 652,
+   "end": 663,
    "words": 586
   },
   {
    "num": "IV",
    "title": "The priest should be prepared to contend with Greeks (pagans), Jews, and heretics",
-   "heading": 671,
-   "start": 673,
-   "end": 683,
+   "heading": 664,
+   "start": 666,
+   "end": 676,
    "words": 923
   },
   {
    "num": "V",
    "title": "The priest ought to be well skilled in the art of reasoning",
-   "heading": 684,
-   "start": 686,
-   "end": 689,
+   "heading": 677,
+   "start": 679,
+   "end": 682,
    "words": 289
   },
   {
    "num": "VI",
    "title": "Evidence supplied by S. Paul",
-   "heading": 690,
-   "start": 692,
-   "end": 704,
+   "heading": 683,
+   "start": 685,
+   "end": 697,
    "words": 852
   },
   {
    "num": "VII",
    "title": "S. Paul was illustrious, not for his miracles only, but for his eloquence",
-   "heading": 705,
-   "start": 707,
-   "end": 718,
-   "words": 624
+   "heading": 698,
+   "start": 700,
+   "end": 711,
+   "words": 625
   },
   {
    "num": "VIII",
    "title": "S. Paul would have us excel in a similar manner",
-   "heading": 719,
-   "start": 721,
-   "end": 733,
+   "heading": 712,
+   "start": 714,
+   "end": 726,
    "words": 664
   },
   {
    "num": "IX",
    "title": "If a priest is not endowed with such qualifications he must needs do much harm to his people",
-   "heading": 734,
-   "start": 736,
-   "end": 752,
-   "words": 393
+   "heading": 727,
+   "start": 729,
+   "end": 745,
+   "words": 394
   },
   {
    "num": "I",
    "title": "Public discourses require much labour and study",
-   "heading": 758,
-   "start": 760,
-   "end": 764,
+   "heading": 751,
+   "start": 753,
+   "end": 757,
    "words": 311,
    "before": [
-    753,
-    754,
-    755,
-    756,
-    757
+    746,
+    747,
+    748,
+    749,
+    750
    ]
   },
   {
    "num": "II",
    "title": "He that is appointed to the Priesthood ought to despise applause, and to be a powerful speaker",
-   "heading": 765,
-   "start": 767,
-   "end": 771,
+   "heading": 758,
+   "start": 760,
+   "end": 764,
    "words": 262
   },
   {
    "num": "III",
    "title": "He that has not both these endowments will be unprofitable to the people",
-   "heading": 772,
-   "start": 774,
-   "end": 777,
+   "heading": 765,
+   "start": 767,
+   "end": 770,
    "words": 204
   },
   {
    "num": "IV",
    "title": "Detraction should especially be treated with contempt",
-   "heading": 778,
-   "start": 780,
-   "end": 786,
+   "heading": 771,
+   "start": 773,
+   "end": 779,
    "words": 416
   },
   {
    "num": "V",
    "title": "The learned priest requires more diligence than the unlearned",
-   "heading": 787,
-   "start": 789,
-   "end": 796,
+   "heading": 780,
+   "start": 782,
+   "end": 789,
    "words": 498
   },
   {
    "num": "VI",
    "title": "The judgment of the unskilful multitude is not to be wholly despised, nor altogether regarded",
-   "heading": 797,
-   "start": 799,
-   "end": 807,
+   "heading": 790,
+   "start": 792,
+   "end": 800,
    "words": 508
   },
   {
    "num": "VII",
    "title": "What is said should be prepared only with the view of pleasing God",
-   "heading": 808,
-   "start": 810,
-   "end": 811,
+   "heading": 801,
+   "start": 803,
+   "end": 804,
    "words": 128
   },
   {
    "num": "VIII",
    "title": "He who is not supremely indifferent to praise will be subject to many troubles",
-   "heading": 812,
-   "start": 814,
-   "end": 825,
-   "words": 799
+   "heading": 805,
+   "start": 807,
+   "end": 821,
+   "words": 807
   },
   {
    "num": "I",
    "title": "Priests are liable to correction for the sins of other men",
-   "heading": 857,
-   "start": 859,
-   "end": 866,
+   "heading": 849,
+   "start": 851,
+   "end": 858,
    "words": 398,
    "before": [
+    822,
+    823,
+    824,
+    825,
     826,
     827,
     828,
@@ -1211,111 +1199,103 @@
     845,
     846,
     847,
-    848,
-    849,
-    850,
-    851,
-    852,
-    853,
-    854,
-    855,
-    856
+    848
    ]
   },
   {
    "num": "II",
    "title": "Priests require to be more circumspect than monks",
-   "heading": 867,
-   "start": 869,
-   "end": 875,
+   "heading": 859,
+   "start": 861,
+   "end": 867,
    "words": 410
   },
   {
    "num": "III",
    "title": "The monk is less embarrassed than the man who rules in the church",
-   "heading": 876,
-   "start": 878,
-   "end": 886,
-   "words": 410
+   "heading": 868,
+   "start": 870,
+   "end": 877,
+   "words": 404
   },
   {
    "num": "IV",
    "title": "The priest is entrusted with authority over the world, and with other solemn duties",
-   "heading": 887,
-   "start": 889,
-   "end": 905,
+   "heading": 878,
+   "start": 880,
+   "end": 896,
    "words": 1037
   },
   {
    "num": "V",
    "title": "The priest must be qualified for everything",
-   "heading": 906,
-   "start": 908,
-   "end": 916,
-   "words": 373
+   "heading": 897,
+   "start": 899,
+   "end": 906,
+   "words": 371
   },
   {
    "num": "VI",
    "title": "To rule well in the Church is a greater proof of endurance than to be a monk",
-   "heading": 917,
-   "start": 919,
-   "end": 921,
+   "heading": 907,
+   "start": 909,
+   "end": 911,
    "words": 170
   },
   {
    "num": "VII",
    "title": "He who lives apart, and he who leads a public life have different cares",
-   "heading": 922,
-   "start": 924,
-   "end": 937,
+   "heading": 912,
+   "start": 914,
+   "end": 927,
    "words": 696
   },
   {
    "num": "VIII",
    "title": "It is more easy for such as dwell apart to practise virtue, than for such as have the care of many",
-   "heading": 938,
-   "start": 940,
-   "end": 953,
+   "heading": 928,
+   "start": 930,
+   "end": 943,
    "words": 601
   },
   {
    "num": "IX",
    "title": "Popular suspicion is not to be treated with contempt even when unfounded",
-   "heading": 954,
-   "start": 956,
-   "end": 966,
-   "words": 523
+   "heading": 944,
+   "start": 946,
+   "end": 956,
+   "words": 524
   },
   {
    "num": "X",
    "title": "It is no great matter to save one oneself",
-   "heading": 967,
-   "start": 969,
-   "end": 974,
+   "heading": 957,
+   "start": 959,
+   "end": 964,
    "words": 309
   },
   {
    "num": "XI",
    "title": "A far severer punishment awaits the sins of priests than those of common men",
-   "heading": 975,
-   "start": 977,
-   "end": 981,
-   "words": 279
+   "heading": 965,
+   "start": 967,
+   "end": 970,
+   "words": 273
   },
   {
    "num": "XII",
    "title": "Examples to show that sorrow and fear are caused by the anticipation of the priestly office",
-   "heading": 982,
-   "start": 984,
-   "end": 1022,
+   "heading": 971,
+   "start": 973,
+   "end": 1011,
    "words": 2018
   },
   {
    "num": "XIII",
    "title": "Our conflict with the Devil is more grievous than any other",
-   "heading": 1023,
-   "start": 1025,
-   "end": 1043,
+   "heading": 1012,
+   "start": 1014,
+   "end": 1032,
    "words": 1113
   }
  ],

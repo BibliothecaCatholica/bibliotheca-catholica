@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-sevenwordsspoken00bell-r2.txt",
-  "sha256": "c0d6feb020b5ccc7647d43030217a2f98ff5b6ca2ab4cc790693137173541e2b",
-  "blocks": 411,
+  "sha256": "d702bff9fa21d483232bd99589f7124038af41847327d90b533ee52eea1e8ff0",
+  "blocks": 422,
   "bodyStart": 6,
-  "bodyEnd": 409
+  "bodyEnd": 420
  },
  "source": "chapter map (tools/text_pages.py), 37 chapters",
  "blocks": [
@@ -53,115 +53,111 @@
    "role": "heading"
   },
   {
-   "block": 74,
-   "role": "chapter"
-  },
-  {
    "block": 75,
-   "role": "heading"
-  },
-  {
-   "block": 93,
    "role": "chapter"
   },
   {
-   "block": 94,
+   "block": 76,
    "role": "heading"
   },
   {
-   "block": 100,
+   "block": 97,
    "role": "chapter"
   },
   {
-   "block": 101,
+   "block": 98,
    "role": "heading"
+  },
+  {
+   "block": 104,
+   "role": "chapter"
   },
   {
    "block": 105,
-   "role": "chapter"
-  },
-  {
-   "block": 106,
    "role": "heading"
   },
   {
-   "block": 119,
+   "block": 110,
    "role": "chapter"
   },
   {
-   "block": 120,
+   "block": 111,
    "role": "heading"
   },
   {
-   "block": 135,
+   "block": 124,
    "role": "chapter"
   },
   {
-   "block": 136,
+   "block": 125,
    "role": "heading"
-  },
-  {
-   "block": 139,
-   "role": "chapter"
   },
   {
    "block": 140,
-   "role": "heading"
-  },
-  {
-   "block": 146,
    "role": "chapter"
   },
   {
-   "block": 147,
+   "block": 141,
    "role": "heading"
   },
   {
-   "block": 161,
+   "block": 144,
    "role": "chapter"
   },
   {
-   "block": 162,
+   "block": 145,
    "role": "heading"
   },
   {
-   "block": 165,
+   "block": 152,
    "role": "chapter"
   },
   {
-   "block": 166,
+   "block": 153,
    "role": "heading"
   },
   {
    "block": 167,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 168,
    "role": "heading"
   },
   {
-   "block": 181,
+   "block": 171,
    "role": "chapter"
   },
   {
-   "block": 182,
+   "block": 172,
    "role": "heading"
   },
   {
-   "block": 190,
+   "block": 173,
+   "role": "heading"
+  },
+  {
+   "block": 174,
+   "role": "heading"
+  },
+  {
+   "block": 175,
+   "role": "heading"
+  },
+  {
+   "block": 188,
    "role": "chapter"
   },
   {
-   "block": 191,
+   "block": 189,
    "role": "heading"
+  },
+  {
+   "block": 197,
+   "role": "chapter"
   },
   {
    "block": 198,
-   "role": "chapter"
-  },
-  {
-   "block": 199,
    "role": "heading"
   },
   {
@@ -173,35 +169,35 @@
    "role": "heading"
   },
   {
-   "block": 216,
+   "block": 212,
    "role": "chapter"
   },
   {
-   "block": 217,
+   "block": 213,
    "role": "heading"
   },
   {
-   "block": 225,
+   "block": 223,
    "role": "chapter"
   },
   {
-   "block": 226,
+   "block": 224,
    "role": "heading"
   },
   {
-   "block": 230,
+   "block": 232,
    "role": "chapter"
   },
   {
-   "block": 231,
+   "block": 233,
    "role": "heading"
   },
   {
-   "block": 244,
+   "block": 237,
    "role": "chapter"
   },
   {
-   "block": 245,
+   "block": 238,
    "role": "heading"
   },
   {
@@ -213,11 +209,11 @@
    "role": "heading"
   },
   {
-   "block": 271,
+   "block": 258,
    "role": "chapter"
   },
   {
-   "block": 272,
+   "block": 259,
    "role": "heading"
   },
   {
@@ -229,99 +225,107 @@
    "role": "heading"
   },
   {
-   "block": 302,
+   "block": 286,
    "role": "chapter"
   },
   {
-   "block": 303,
+   "block": 287,
    "role": "heading"
   },
   {
-   "block": 307,
+   "block": 310,
    "role": "chapter"
   },
   {
-   "block": 308,
+   "block": 311,
    "role": "heading"
   },
   {
-   "block": 313,
+   "block": 315,
    "role": "chapter"
   },
   {
-   "block": 314,
+   "block": 316,
    "role": "heading"
+  },
+  {
+   "block": 322,
+   "role": "chapter"
   },
   {
    "block": 323,
-   "role": "chapter"
-  },
-  {
-   "block": 324,
    "role": "heading"
   },
   {
-   "block": 326,
+   "block": 333,
    "role": "chapter"
   },
   {
-   "block": 327,
+   "block": 334,
    "role": "heading"
   },
   {
-   "block": 329,
+   "block": 336,
    "role": "chapter"
   },
   {
-   "block": 330,
+   "block": 337,
    "role": "heading"
   },
   {
-   "block": 344,
+   "block": 339,
    "role": "chapter"
   },
   {
-   "block": 345,
+   "block": 340,
    "role": "heading"
   },
   {
-   "block": 352,
+   "block": 354,
    "role": "chapter"
   },
   {
-   "block": 353,
+   "block": 355,
    "role": "heading"
   },
   {
-   "block": 365,
+   "block": 362,
    "role": "chapter"
   },
   {
-   "block": 366,
+   "block": 363,
    "role": "heading"
   },
   {
-   "block": 373,
+   "block": 375,
    "role": "chapter"
   },
   {
-   "block": 374,
+   "block": 376,
    "role": "heading"
   },
   {
-   "block": 379,
+   "block": 384,
    "role": "chapter"
-  },
-  {
-   "block": 380,
-   "role": "heading"
   },
   {
    "block": 385,
+   "role": "heading"
+  },
+  {
+   "block": 390,
    "role": "chapter"
   },
   {
-   "block": 386,
+   "block": 391,
+   "role": "heading"
+  },
+  {
+   "block": 396,
+   "role": "chapter"
+  },
+  {
+   "block": 397,
    "role": "heading"
   }
  ],
@@ -332,7 +336,7 @@
    "heading": 15,
    "start": 16,
    "end": 32,
-   "words": 2391
+   "words": 2412
   },
   {
    "num": "I",
@@ -340,7 +344,7 @@
    "heading": 33,
    "start": 38,
    "end": 48,
-   "words": 2218
+   "words": 2293
   },
   {
    "num": "II",
@@ -348,279 +352,279 @@
    "heading": 49,
    "start": 51,
    "end": 58,
-   "words": 1488
+   "words": 1495
   },
   {
    "num": "III",
    "title": "Book I, Chapter III: The second fruit to be drawn from the consideration of the first word spoken by Christ upon the Cross",
    "heading": 59,
    "start": 61,
-   "end": 73,
-   "words": 2392
+   "end": 74,
+   "words": 2425
   },
   {
    "num": "IV",
    "title": "Book I, Chapter IV: The literal explanation of the second word, “Amen L say to thee, this day thou shalt be with Me in Paradise.”",
-   "heading": 74,
-   "start": 76,
-   "end": 92,
-   "words": 3383
+   "heading": 75,
+   "start": 77,
+   "end": 96,
+   "words": 3397
   },
   {
    "num": "V",
    "title": "Book I, Chapter V: The first fruit to be drawn from the consideration of the second word spoken by Christ upon the Cross",
-   "heading": 93,
-   "start": 95,
-   "end": 99,
-   "words": 1123
+   "heading": 97,
+   "start": 99,
+   "end": 103,
+   "words": 1125
   },
   {
    "num": "VI",
    "title": "Book I, Chapter VI: The second fruit to be drawn from the consideration of the second word spoken by Christ upon the Cross",
-   "heading": 100,
-   "start": 102,
-   "end": 104,
-   "words": 827
+   "heading": 104,
+   "start": 106,
+   "end": 109,
+   "words": 828
   },
   {
    "num": "VII",
    "title": "Book I, Chapter VII: The third fruit to be drawn from the consideration of the second word spoken by Christ upon the Cross",
-   "heading": 105,
-   "start": 107,
-   "end": 118,
-   "words": 2536
+   "heading": 110,
+   "start": 112,
+   "end": 123,
+   "words": 2531
   },
   {
    "num": "VIII",
    "title": "Book I, Chapter VIII: The literal explanation of the third word, “Behold thy Mother.”",
-   "heading": 119,
-   "start": 121,
-   "end": 134,
-   "words": 1554
+   "heading": 124,
+   "start": 126,
+   "end": 139,
+   "words": 1556
   },
   {
    "num": "IX",
    "title": "Book I, Chapter IX: The first fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross",
-   "heading": 135,
-   "start": 137,
-   "end": 138,
-   "words": 771
+   "heading": 140,
+   "start": 142,
+   "end": 143,
+   "words": 765
   },
   {
    "num": "X",
    "title": "Book I, Chapter X: The second trust to be drawn from the consideration of the third word spoken by Christ upon the Cross",
-   "heading": 139,
-   "start": 141,
-   "end": 145,
-   "words": 819
+   "heading": 144,
+   "start": 146,
+   "end": 151,
+   "words": 833
   },
   {
    "num": "XI",
    "title": "Book I, Chapter XI: The third fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross",
-   "heading": 146,
-   "start": 148,
-   "end": 160,
-   "words": 2429
+   "heading": 152,
+   "start": 154,
+   "end": 166,
+   "words": 2432
   },
   {
    "num": "XII",
    "title": "Book I, Chapter XII: The fourth fruit to be drawn from the consideration of the third word spoken by Christ upon the Cross",
-   "heading": 161,
-   "start": 163,
-   "end": 164,
-   "words": 1822
+   "heading": 167,
+   "start": 169,
+   "end": 170,
+   "words": 1827
   },
   {
    "num": "I",
    "title": "Book II, Chapter I: The literal explanation of the fourth word, “My God, My God, why hast Thou abandoned Me?”",
-   "heading": 165,
-   "start": 169,
-   "end": 180,
-   "words": 2411
+   "heading": 171,
+   "start": 176,
+   "end": 187,
+   "words": 2439
   },
   {
    "num": "II",
    "title": "Book II, Chapter II: The first fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
-   "heading": 181,
-   "start": 183,
-   "end": 189,
-   "words": 707
+   "heading": 188,
+   "start": 190,
+   "end": 196,
+   "words": 710
   },
   {
    "num": "III",
    "title": "Book II, Chapter III: The second fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
-   "heading": 190,
-   "start": 192,
-   "end": 197,
-   "words": 672
+   "heading": 197,
+   "start": 199,
+   "end": 204,
+   "words": 675
   },
   {
    "num": "IV",
    "title": "Book II, Chapter IV: The third fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
-   "heading": 198,
-   "start": 200,
-   "end": 204,
-   "words": 1064
+   "heading": 205,
+   "start": 207,
+   "end": 211,
+   "words": 1065
   },
   {
    "num": "V",
    "title": "Book II, Chapter V: The fourth fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
-   "heading": 205,
-   "start": 207,
-   "end": 215,
-   "words": 1483
+   "heading": 212,
+   "start": 214,
+   "end": 222,
+   "words": 1487
   },
   {
    "num": "VI",
    "title": "Book II, Chapter VI: The fifth fruit to be drawn from the consideration of the fourth word spoken by Christ upon the Cross",
-   "heading": 216,
-   "start": 218,
-   "end": 224,
-   "words": 1181
+   "heading": 223,
+   "start": 225,
+   "end": 231,
+   "words": 1189
   },
   {
    "num": "VII",
    "title": "Book II, Chapter VII: The literal explanation of the fifth word, “L thirst.”",
-   "heading": 225,
-   "start": 227,
-   "end": 229,
-   "words": 865
+   "heading": 232,
+   "start": 234,
+   "end": 236,
+   "words": 867
   },
   {
    "num": "VIII",
    "title": "Book II, Chapter VIII: The first fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross",
-   "heading": 230,
-   "start": 232,
-   "end": 243,
-   "words": 1674
+   "heading": 237,
+   "start": 239,
+   "end": 250,
+   "words": 1672
   },
   {
    "num": "IX",
    "title": "Book II, Chapter IX: The second fruit to be derived from the consideration of the fifth word spoken by Christ upon the Cross",
-   "heading": 244,
-   "start": 246,
-   "end": 250,
-   "words": 867
+   "heading": 251,
+   "start": 253,
+   "end": 257,
+   "words": 866
   },
   {
    "num": "X",
    "title": "Book II, Chapter X: The third fruit to be drawn from the consideration of the fifth word spoken by Christ upon the Cross",
-   "heading": 251,
-   "start": 253,
-   "end": 270,
-   "words": 3590
+   "heading": 258,
+   "start": 260,
+   "end": 277,
+   "words": 3595
   },
   {
    "num": "XI",
    "title": "Book II, Chapter XI: The fourth fruit to be drawn from the consideration of the fifth word spoken by Christ upon the Cross",
-   "heading": 271,
-   "start": 273,
-   "end": 277,
-   "words": 1033
+   "heading": 278,
+   "start": 280,
+   "end": 285,
+   "words": 1037
   },
   {
    "num": "XII",
    "title": "Book II, Chapter XII: The literal explanation of the sixth word, “It 7s consummated.”",
-   "heading": 278,
-   "start": 280,
-   "end": 301,
-   "words": 3367
+   "heading": 286,
+   "start": 288,
+   "end": 309,
+   "words": 3406
   },
   {
    "num": "XIII",
    "title": "Book II, Chapter XIII: The first fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross",
-   "heading": 302,
-   "start": 304,
-   "end": 306,
+   "heading": 310,
+   "start": 312,
+   "end": 314,
    "words": 879
   },
   {
    "num": "XIV",
    "title": "Book II, Chapter XIV: The second fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross",
-   "heading": 307,
-   "start": 309,
-   "end": 312,
-   "words": 517
+   "heading": 315,
+   "start": 317,
+   "end": 321,
+   "words": 518
   },
   {
    "num": "XV",
    "title": "Book II, Chapter XV: The third fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross. | The third fruit to be gathered from the consideration of the sixth word is,",
-   "heading": 313,
-   "start": 315,
-   "end": 322,
-   "words": 1668
+   "heading": 322,
+   "start": 324,
+   "end": 332,
+   "words": 1692
   },
   {
    "num": "XVI",
    "title": "Book II, Chapter XVI: The fourth fruit to be drawn from the consideration of the sixth word spoken by Christ upon the Cross",
-   "heading": 323,
-   "start": 325,
-   "end": 325,
-   "words": 607
+   "heading": 333,
+   "start": 335,
+   "end": 335,
+   "words": 605
   },
   {
    "num": "XVII",
    "title": "Book II, Chapter XVII: The fifth fruit fo be drawn from the consideration of the sixth word spoken by Christ upon the Cross.;",
-   "heading": 326,
-   "start": 328,
-   "end": 328,
-   "words": 432
+   "heading": 336,
+   "start": 338,
+   "end": 338,
+   "words": 434
   },
   {
    "num": "XVIII",
    "title": "Book II, Chapter XVIII: The sixth fruit to be drawn from the consideration of the sixth word | spoken by Christ upon the Cross",
-   "heading": 329,
-   "start": 331,
-   "end": 343,
-   "words": 2294
+   "heading": 339,
+   "start": 341,
+   "end": 353,
+   "words": 2300
   },
   {
    "num": "XIX",
    "title": "Book II, Chapter XIX: The literal explanation of the seventh word, \"Father, into Thy hands L commend My spirit.”",
-   "heading": 344,
-   "start": 346,
-   "end": 351,
-   "words": 1440
+   "heading": 354,
+   "start": 356,
+   "end": 361,
+   "words": 1453
   },
   {
    "num": "XX",
    "title": "Book II, Chapter XX: The first fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
-   "heading": 352,
-   "start": 354,
-   "end": 364,
-   "words": 1130
+   "heading": 362,
+   "start": 364,
+   "end": 374,
+   "words": 1129
   },
   {
    "num": "XXI",
    "title": "Book II, Chapter XXI: The second fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
-   "heading": 365,
-   "start": 367,
-   "end": 372,
-   "words": 1134
+   "heading": 375,
+   "start": 377,
+   "end": 383,
+   "words": 1139
   },
   {
    "num": "XXII",
    "title": "Book II, Chapter XXII: The third fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
-   "heading": 373,
-   "start": 375,
-   "end": 378,
-   "words": 715
+   "heading": 384,
+   "start": 386,
+   "end": 389,
+   "words": 716
   },
   {
    "num": "XXIII",
    "title": "Book II, Chapter XXIII: The fourth fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
-   "heading": 379,
-   "start": 381,
-   "end": 384,
-   "words": 1030
+   "heading": 390,
+   "start": 392,
+   "end": 395,
+   "words": 1029
   },
   {
    "num": "XXIV",
    "title": "Book II, Chapter XXIV: The last fruit to be drawn from the consideration of the seventh word spoken by Christ upon the Cross",
-   "heading": 385,
-   "start": 387,
-   "end": 409,
-   "words": 3969
+   "heading": 396,
+   "start": 398,
+   "end": 420,
+   "words": 3989
   }
  ],
  "presentation": null,

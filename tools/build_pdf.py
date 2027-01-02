@@ -48,6 +48,8 @@ section.chapter h2::after{content:'';display:block;width:14mm;border-top:.6pt so
 .reading-verse{margin-left:1.5em}.verse-line{display:block}
 .reading-lines{white-space:pre-wrap;text-align:left;hyphens:manual}
 em.u .us{display:none}
+em.u.b{font-style:normal}
+p.reading-mark{height:0;margin:0;overflow:hidden}
 .reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:5mm 0 2mm;white-space:pre-line;break-after:avoid}
 .reading-break{text-align:center;letter-spacing:.35em;margin:4mm 0}
 .reading-note{font-size:9pt;line-height:1.4;margin:2mm 0 2mm 2mm;text-align:left}

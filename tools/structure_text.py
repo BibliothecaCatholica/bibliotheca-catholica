@@ -294,6 +294,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('cornaeus-ens-rationis', 'mdz-bsb11207929-ne'),
                   # Hand-made map (December 30, 2026): Cusa's De pace fidei (hab-413-theol-2f-de-pace-fidei-ne), 20 parts.
                   ('cusa-de-pace-fidei', 'hab-413-theol-2f-de-pace-fidei-ne'),
+                  # Hand-made map (January 1, 2027): Gasser's relatio of July 11, 1870 (ia-mansi52-gasser-relatio-ne), 4 parts.
+                  ('gasser-relatio-on-infallibility', 'ia-mansi52-gasser-relatio-ne'),
                   # auto_map draft (December 29, 2026): Treatise on Purgatory (ia-thetreatiseonpurgatory), 19 parts.
                   ('treatise-on-purgatory', 'ia-thetreatiseonpurgatory'),
                   # auto_map draft (December 29, 2026): Manual for Interior Souls (ia-manualforinterio00grouiala), 65 parts.

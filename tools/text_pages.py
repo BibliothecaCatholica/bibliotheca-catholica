@@ -10526,6 +10526,14 @@ WORKS = {
    ('86-sonetto-xxix', 'S29', 'Sonetto XXIX', ('XXIX.', "Di quelli che sono troppo pietosi di sè o de' parenti o de' nemici."), "Tre generazion trovo di pietadi Ch'han fatto a molti", "dà l'odio contrario, e dolore."),
    ('87-sonetto-xxx', 'S30', 'Sonetto XXX', ('XXX.', "Delle divisioni, e singolaritadi de' cavalieri di Dio."), "Che ogni regno diviso venga meno, E Cristo 'l", 'battaglie spirituali. Deo gratias. Amen.'),
   ]),
+ 'gasser-relatio-on-infallibility': dict(edition='ia-mansi52-gasser-relatio-ne', kind='ch', noun='Part', nouns='Parts',
+  start_after='*** START OF THE TRANSCRIPTION ***',
+  parts=[
+   ('01-opening', 'Opening', 'Opening', 'RELATIO reverendi patris domini Vincentii Gasser episcopi Brixinensis.', 'Eminentissimi praesides, eminentissimi ac reve', 'tur. Ergo primum argumenta ex sacra Scriptura.'),
+   ('02-general-report-part-one', 'I', 'General report, part one: Scripture and tradition', '[Relatio generalis, pars prima]', 'Argumentum hoc sequenti thesi est proponendum,', 'git s. synodus VI, et sic omnes aliae egerunt.'),
+   ('03-general-report-part-two', 'II', 'General report, part two: the definition', '[Relatio generalis, pars secunda]', 'Pervenio iam ad secundam partem nostri schemat', 'tractando, sententiam communissimam et certam.'),
+   ('04-special-report', 'III', 'Special report on the emendations', '[Relatio specialis de singulis emendationibus]', 'Primas emendationes proponam, et deinde de iis', 'agia, locum sibi in aula assignatum occupent."'),
+  ]),
  'cusa-de-pace-fidei': dict(edition='hab-413-theol-2f-de-pace-fidei-ne', kind='ch', noun='Part', nouns='Parts',
   start_after='*** START OF THE TRANSCRIPTION ***',
   parts=[

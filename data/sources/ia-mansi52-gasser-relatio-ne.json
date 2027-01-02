@@ -1,0 +1,34 @@
+{
+ "id": "ia-mansi52-gasser-relatio-ne",
+ "kind": "ocr-transcription",
+ "title": "Relatio de emendationibus capitis quarti constitutionis dogmaticae primae de ecclesia Christi",
+ "author": "Vincent Gasser",
+ "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "sacrorum-conciliorum-nova-et-amplissima-collectio-52-mansi",
+   "url": "https://archive.org/details/sacrorum-conciliorum-nova-et-amplissima-collectio-52-mansi",
+   "year": 1927,
+   "publisher": "Société Nouvelle d'Édition de la Collection Mansi",
+   "ocr": "Tesseract (Latin) reading of column crops of page images 617 to 630, run in the cloud workspace on December 30, 2026, then corrected against the page images",
+   "ocrSha256": "7e1ce716ca08a1e9cd357316930abf3b8a8bac4adcb7223ebeaccc9d36bc60f9",
+   "ocrNote": "The checksum is of gasser-latin-checked-2026-12-30.txt, the corrected Latin blocks without our three bracketed headings (kept with the project files), not of the raw Tesseract output. The speech fills columns 1203 to 1230.",
+   "leaves": [
+    617,
+    630
+   ]
+  }
+ ],
+ "method": "First reading by the Tesseract engine on each column of the page images (December 30, 2026), corrected against the images section by section (corrections logged per section in the project files). Two fresh Claude readers then read all 131 blocks, Latin beside English: 28 doubtful Latin readings were listed and settled on the page images (15 corrected, 13 confirmed as printed, among them four printer's misprints that are kept). No wording was taken from another edition. No blind page sample was counted for this text, so no measured read rate is claimed. Not a manual proofread.",
+ "words": 12771,
+ "unknownWords": 0,
+ "flaggedBlocks": 0,
+ "text": "data/texts/ia-mansi52-gasser-relatio-ne.txt",
+ "sha256": "364de5c1db96338c654eced9421cd3d1d5e9fefc9f35df0583fdc44c2730ec9d",
+ "checked": "2027-01-01",
+ "hostedText": {
+  "basis": "The corrected Tesseract reading, every block read by a second reader beside its translation (December 30, 2026); not scored by word list and not sampled blind."
+ },
+ "note": "Bishop Vincent Gasser's report (relatio) for the Deputation on the Faith at the First Vatican Council, July 11, 1870, from Mansi, Sacrorum Conciliorum Nova et Amplissima Collectio, volume 52 (1927), columns 1203 to 1230, as scanned at the Internet Archive (page images 617 to 630). Read by the Tesseract engine column by column and corrected against the page images; two later readers compared every block with the English, and 28 doubtful Latin readings were settled on the images (15 corrected). The printer's misprints are kept (consitutis, substistit, auctoritatem fidei, Ioann. XXI 13-17). Citations that the source prints as footnotes stand in square brackets where they are called. The three headings in square brackets are ours; the source prints none. Not a manual proofread: a few misreadings may remain."
+}

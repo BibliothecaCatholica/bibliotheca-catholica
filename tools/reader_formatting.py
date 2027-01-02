@@ -84,7 +84,7 @@ def structure_em(edition, index):
 
 def _no_overlap(spans):
     out, at = [], 0
-    for x in sorted(spans):
+    for x in sorted(spans, key=lambda x: (x[0], x[1])):
         if x[0] >= at:
             out.append(x)
             at = x[1]
@@ -202,7 +202,11 @@ def _emphasis_html(text, spans, marked, marks=None, direct=False):
         else:
             m = marked
         parts.append(_tesc(text, at, a, marks, direct))
-        if m:
+        if m == 'h':  # a mark of the file's that is only hidden (a picture placeholder, an equals sign)
+            parts.append('<em class="u"><span class="us">' + html.escape(text[a:b]) + '</span></em>')
+        elif m == 'b':  # =bold=
+            parts.append('<em class="u b"><span class="us">=</span><b>' + _tesc(text, a + 1, b - 1, marks, direct) + '</b><span class="us">=</span></em>')
+        elif m:
             parts.append('<em class="u"><span class="us">_</span>' + _tesc(text, a + 1, b - 1, marks, direct) + '<span class="us">_</span></em>')
         else:
             parts.append('<em>' + _tesc(text, a, b, marks, direct) + '</em>')
@@ -264,7 +268,7 @@ def reading_block(edition, text, index, anchor=False, direct=False, fnhref=None)
     kind = next((k for k, rs in sorted(a.get('kinds', {}).items()) if any(lo <= index <= hi for lo, hi in rs)), '') \
         if auto and not role and not verse else ''
     # display-only quotation marks and dashes, where automatic layout is on and nothing else designs the block
-    marks = typo_marks(text) if auto and not verse and not vem and role not in ('contents', 'chapter') else {}
+    marks = typo_marks(text) if auto and not a.get('emOnly') and not verse and not vem and role not in ('contents', 'chapter') else {}
     # Linked notes (modern open-access books; auto-layout 'fn'): a call goes to its note, the note's number back to the text.
     # fnhref(block) gives the link to a block (default: its in-page anchor); every character stays, in order.
     fnh = fnhref or (lambda b: '#reading-p-%d' % b)
@@ -294,7 +298,7 @@ def reading_block(edition, text, index, anchor=False, direct=False, fnhref=None)
     elif vem:
         content = _emphasis_html(text, vem, False)
     elif auto or sem:
-        spans = ([(s, e, True) for b, s, e in a['em'] if b == index] if auto else []) + sem
+        spans = ([(s, e, True) for b, s, e in a['em'] if b == index] + [(s, e, k) for b, s, e, k in a.get('marks', []) if b == index] if auto else []) + sem
         content = _emphasis_html(text, _no_overlap(spans), None, marks, direct)
     else:
         content = html.escape(text)

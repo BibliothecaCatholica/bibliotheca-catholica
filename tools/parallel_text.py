@@ -587,6 +587,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne', 'lang': 'fr',
         'la_label': 'Gaume et Cie, Paris, 1888',
     },
+    'ia-mansi52-gasser-relatio-ne-en': {
+        'kind': 'translation', 'work': 'gasser-relatio-on-infallibility', 'original': 'ia-mansi52-gasser-relatio-ne', 'lang': 'la',
+        'la_label': 'Mansi, vol. 52, 1927',
+    },
     'hab-413-theol-2f-de-pace-fidei-ne-en': {
         'kind': 'translation', 'work': 'cusa-de-pace-fidei', 'original': 'hab-413-theol-2f-de-pace-fidei-ne', 'lang': 'la',
         'la_label': 'Basel, 1565',

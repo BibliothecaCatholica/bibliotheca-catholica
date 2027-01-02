@@ -639,6 +639,8 @@ body.has-listen-dock footer{padding-bottom:64px}
 /* Automatic display-only layout (tools/auto_layout.py): the source's underscores stay in the page text, hidden on screen;
    "Original line breaks" in the Aa menu shows every reflowed block exactly as the file breaks it. */
 .reading-text .us,#print-all .us{display:none}
+.reading-text em.u.b,#print-all em.u.b{font-style:normal}
+.reading-text p.reading-mark{height:0;margin:0;padding:0;overflow:hidden}
 .reading-text.orig-breaks p.reading-prose{white-space:pre-wrap}
 .rt-breaks{display:flex;align-items:center;gap:8px}
 /* Part D, beautiful editions (Orthodoxy pilot): chapter openers and endings, a drop cap, and book paragraphs (first-line

@@ -4,7 +4,7 @@ from the painted hero of each saint (data/saints-art.json), the More paintings r
 three prayer-card paintings (Patrick, Michael, Basil: assets/prayer-cards/, PR 664).
 Writes data/saints-wall.json (ordered list of {id, img, w, h}); run tools/build_saints.py afterwards.
 The credits for every painting live on the credits page, not on the wall."""
-import json, sys
+import json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'assets/saint-wall'
@@ -84,8 +84,38 @@ def build():
         name = '%02d-%s.webp' % (n + 1, sid)
         im.save(OUT / name, 'WEBP', quality=76, method=6)
         rows.append({'id': sid, 'img': name, 'w': im.size[0], 'h': im.size[1]})
+    rows += standins(rows)
     (ROOT / 'data/saints-wall.json').write_text(json.dumps({'tiles': rows}, ensure_ascii=False, indent=1) + '\n')
     print(len(rows), 'tiles', sum((OUT / r['img']).stat().st_size for r in rows) // 1024, 'KB')
+
+# Stand-in arches (AG's three designs, Micah: "go with all 3", Dec 30): saints with no painting get the site's gilt arch, always the same one.
+# A cross and C rose window are shared; B palms is for martyrs only. Sources: assets/saint-wall/standins/ (cropped panels of the designs).
+STAND = {'a': (232, 280, 640, 900), 'b': (250, 400, 610, 904), 'c': (230, 270, 640, 880)}
+BIO = json.load(open(ROOT / 'data/saints-bio.json'))
+def standin_kind(s):
+    import zlib
+    b = BIO.get(s['id']) or {}
+    bio = ' '.join(x.get('t', '') for x in b.get('sentences', [])) + ' ' + str((s.get('status') or {}).get('evidence', ''))
+    if re.search(r'\bmartyr', bio, re.I) and not re.search(r'not (a )?martyr|was not martyred', bio, re.I): return 'b'
+    return 'a' if zlib.crc32(s['id'].encode()) % 2 == 0 else 'c'
+def standins(rows):
+    from PIL import Image
+    have = {r['id'] for r in rows}
+    D = json.load(open(ROOT / 'data/saints.json'))
+    saints = D['saints'] if isinstance(D, dict) else D
+    sd = ROOT / 'assets/saint-wall/standins'
+    tiles = {}
+    for k, box in STAND.items():
+        im = Image.open(sd / ('arch-%s.jpg' % k)).convert('RGB').crop(box)
+        w, h = im.size; ch = int(round(w * 7 / 5)); top = max(0, min(h - ch, (h - ch) // 2))
+        im = im.crop((0, top, w, top + ch)).resize((TILE_W, int(round(TILE_W * 7 / 5))), Image.LANCZOS)
+        nm = 'standin-%s.webp' % k; im.save(OUT / nm, 'WEBP', quality=80, method=6); tiles[k] = (nm, im.size)
+    out = []
+    for s in sorted(saints, key=lambda x: x['name']):
+        if s['id'] in have or s.get('tier') == 3 or s.get('kind') != 'person': continue
+        nm, (w, h) = tiles[standin_kind(s)]
+        out.append({'id': s['id'], 'img': nm, 'w': w, 'h': h})
+    return out
 
 def html(rows, names, href, eager=4):
     """Static twin of the wall in scripts/saints.js (same markup)."""

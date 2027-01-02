@@ -249,7 +249,7 @@
   function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
     var facts=v2Facts(s);
     var fig=A?'<figure class="v2-art'+(A.clear?' below':'')+'"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="1200" height="1200" fetchpriority="high"></figure>':'';
-    var cred=A?'<p class="v2-credit">'+A.caption+'</p>':'';
+    var cred='';/* painting credits live on /credits/ only (Micah, Dec 29 and Dec 30) */
     var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'">'+fig+'<div class="v2-in"><div class="v2-txt"><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',(s.years_hidden?'':heroYears(facts))].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
       (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+
       (p.patron&&p.patron.length?'<div class="v2-patron"><span>Patron of</span><ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+'</div>'+cred+'</div></header><div class="v2-body"><div>';
@@ -257,7 +257,7 @@
     if(L){var lw=work(L.work);h+='<section><h2>A short life</h2><p class="v2-life">'+esc(L.text)+'</p><small class="cr">'+esc(L.printing)+'. '+(L.note?esc(L.note)+' ':'')+'<a href="'+readerHref(L)+'">Read the full entry</a></small></section>'}
     if(!L)h+=bioBlock(s);
     h+=emblemBlock(s);
-    if(A&&A.more)h+='<section class="v2-pan"><h2>'+esc(A.more.heading)+'</h2><div class="v2-pan-row">'+A.more.items.map(function(it){return '<figure><img src="/assets/saint-art/'+esc(it.img)+'" alt="" loading="lazy"><figcaption><b>'+esc(it.line)+'</b><small>'+esc(it.credit)+'</small></figcaption></figure>'}).join('')+'</div></section>';
+    if(A&&A.more)h+='<section class="v2-pan"><h2>'+esc(A.more.heading)+'</h2><div class="v2-pan-row">'+A.more.items.map(function(it){return '<figure><img src="/assets/saint-art/'+esc(it.img)+'" alt="" loading="lazy"><figcaption><b>'+esc(it.line)+'</b></figcaption></figure>'}).join('')+'</div></section>';
     if(sa){var w2=work(sa.work),e2=hosted(w2);if(w2&&e2)h+='<section><h2>Start here</h2><a class="v2-start" href="#/read/'+w2.id+'/'+e2.id+'"><img src="/assets/covers/'+esc(e2.id)+'.webp" alt="" width="72" height="108"><div><b>'+esc(w2.title)+'</b><span>'+esc(sa.why)+'</span></div></a></section>'}
     var bk=v2Books(s);if(bk.length)h+='<section><h2>Read here</h2><div class="v2-books">'+bk.map(function(b){return '<a class="v2-b" href="#/read/'+b.w.id+'/'+b.e.id+'"><img src="/assets/covers/'+esc(b.e.id)+'.webp" alt="" loading="lazy" width="104" height="156"><b>'+esc(b.w.title)+'</b>'+esc(b.rel)+'</a>'}).join('')+'</div></section>';
     if((s.related||[]).length)h+='<section><h2>Related saints</h2><div class="v2-rel">'+s.related.map(function(r){var o=D.byId[r.id];return o?'<a href="'+href(o)+'">'+esc(o.name)+'<small>'+esc(r.label)+'</small></a>':''}).join('')+'</div></section>';

@@ -397,6 +397,23 @@ def hosted_authors(lib):
     return {w['authorId'] for w in lib['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
 
 
+def saint_art_items():
+    """The painting at the top of each saint's page and the pictures in its panel: credits live here, not on the saint page (Micah, Dec 29 and Dec 30, 2026)."""
+    art = json.loads((ROOT / 'data/saints-art.json').read_text(encoding='utf-8'))
+    sj = json.loads((ROOT / 'data/saints.json').read_text(encoding='utf-8'))
+    names = {x['id']: x['name'] for x in sj.get('saints') or []}
+    out = []
+    for sid, v in art.items():
+        if sid.startswith('_') or not isinstance(v, dict):
+            continue
+        name = names.get(sid) or sid.replace('-', ' ').title()
+        if v.get('caption'):
+            out.append('<li id="saint-art-' + html.escape(sid) + '">Saint page, <a href="/saints/' + html.escape(sid) + '/">' + html.escape(name) + '</a>: ' + v['caption'] + '</li>')
+        for i, it in enumerate((v.get('more') or {}).get('items') or []):
+            out.append('<li id="saint-art-' + html.escape(sid) + '-' + str(i + 1) + '">Saint page, <a href="/saints/' + html.escape(sid) + '/">' + html.escape(name) + '</a>, ' + html.escape(it.get('line', '')) + ': ' + html.escape(it.get('credit', '')) + '</li>')
+    return ''.join(out)
+
+
 ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), ('councils', 'Councils'), ('saints', 'Saints'),
               ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'),
               ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
@@ -427,5 +444,6 @@ def page_html(lib, hub, hero_credit):
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + forgotten_paintings.credit_items()
+            + saint_art_items()
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'
             + ''.join('<li id="cover-' + k + '">Cover of ' + html.escape(next((w['title'] for w, e in books if e['id'] == k), k)) + ' (' + html.escape(k) + '): ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')
